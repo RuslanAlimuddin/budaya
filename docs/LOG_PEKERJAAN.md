@@ -1,16 +1,16 @@
 # LOG PEKERJAAN — PERPUSTAKAAN BUDAYA MANDARIN
 
-## 2026-11-29 — Sesi awal pemeriksaan dan sistem kesinambungan
+## 2026-11-29 — Uji coba CY ISI dan instruksi evaluasi
 
-- Menetapkan repo `RuslanAlimuddin/budaya` sebagai satu-satunya wilayah kerja.
-- Menetapkan repo `RuslanAlimuddin/mandarin_app` sebagai referensi baca-saja; tidak ada perubahan yang dilakukan.
-- Membaca `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md`.
-- Mengidentifikasi kategori CY, YY, GY, GE serta aturan umum keluaran.
-- Memeriksa riwayat commit repo `budaya`; dua commit terlihat pada pemeriksaan ini.
-- Memeriksa beberapa file referensi aplikasi: `index.html`, `kamus.html`, `shared/core.js`, `shared/style.css`, dan `kamus/kamus-data.js`.
-- Mengonfirmasi pola data kamus utama dimuat dari `data/app_words.json`; data pendukung menggunakan berkas JSON terpisah di `data/`.
-- Nama prompt Bagian 2–4 belum ditemukan pada path yang diuji. Tidak membuat spesifikasi kategori 5–16 berdasarkan asumsi.
-- Menambahkan dokumen status dan panduan kesinambungan agar pekerjaan dapat dilanjutkan lintas percakapan.
+- Pengguna menetapkan Claude sebagai evaluator untuk hasil percobaan awal.
+- Evaluasi dilakukan per entri dengan keputusan DITERIMA, PERLU PERBAIKAN, atau DITOLAK disertai alasan.
+- Pemeriksaan mesin dilakukan terlebih dahulu: JSON sah, kesesuaian jumlah suku kata pinyin dengan jumlah karakter, duplikasi, dan kecocokan kata kunci dengan kamus.
+- Penilaian isi mencakup enam aspek: ketepatan bahasa, ketepatan budaya, konteks pemakaian, kualitas bahasa Indonesia, kesesuaian struktur, dan keunikan.
+- Batas kepastian evaluator: fakta budaya yang dikenal dapat dinilai; sumber/tokoh/kitab yang kurang dikenal harus ditandai perlu verifikasi, bukan diterima tanpa dasar.
+- Catatan pola kesalahan harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI agar berlaku pada percakapan baru.
+- GPT menghasilkan draf CY mode ISI untuk 10 Hanzi: 一举两得、半途而废、画蛇添足、守株待兔、掩耳盗铃、亡羊补牢、井底之蛙、一心一意、三心二意、马马虎虎.
+- **Status penyimpanan:** keluaran JSON masih berada pada jawaban percakapan dan belum disalin utuh ke file repo. Jangan menganggap batch sudah tersimpan atau sudah lolos evaluasi.
+- Tidak ada perubahan pada repo `mandarin_app`.
 
 ### Langkah berikutnya
-Inventarisasi isi repo `budaya` secara lengkap, konfirmasi ketersediaan prompt Bagian 2–4, lalu mulai batch pertama kategori yang dipilih sesuai prompt.
+Simpan keluaran JSON asli tanpa perubahan sebagai `bahan_budaya/CY/batch_01_hasil.json`, lalu pengguna mengirimkan teks yang sama ke Claude. Tunggu evaluasi sebelum membuat batch baru.
