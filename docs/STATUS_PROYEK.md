@@ -2,91 +2,54 @@
 
 Terakhir diperbarui: 2026-11-29
 
-## 1. Tujuan
+## Tujuan dan batas repo
+- Repo kerja tunggal: https://github.com/RuslanAlimuddin/budaya
+- Repo aplikasi https://github.com/RuslanAlimuddin/mandarin_app hanya referensi baca-saja. Tidak boleh mengubah file atau folder di sana.
+- Semua hasil budaya, dokumen pengendali, dan alat bantu disimpan di repo `budaya`.
+- Ikuti prompt kategori secara persis; jangan mengarang skema, sumber, asal-usul, atau atribusi.
 
-Repo ini adalah wilayah kerja penambangan, pendalaman, kurasi, dan penyimpanan materi budaya Mandarin. Hasil akhirnya akan menjadi sumber materi untuk aplikasi Mandarin Interaktif.
+## Prompt yang tersedia
+`PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` memuat BLOK UMUM dan kategori:
+- CY — Chengyu (成语)
+- YY — Pepatah rakyat (谚语)
+- GY — Ungkapan sehari-hari (惯用语)
+- GE — Kata-kata bijak (格言、名言)
 
-- Repo kerja: https://github.com/RuslanAlimuddin/budaya
-- Repo aplikasi referensi (HANYA BACA): https://github.com/RuslanAlimuddin/mandarin_app
-- Branch kerja yang diperiksa: `main`
+Prompt Bagian 2–4 belum ditemukan pada path yang diperiksa. Jangan mengerjakan kategori 5–16 sebelum prompt resminya diberikan.
 
-## 2. Batasan yang tidak boleh dilanggar
-
-1. Jangan mengubah repo `RuslanAlimuddin/mandarin_app` dalam bentuk apa pun.
-2. Semua penambahan materi, dokumen kerja, alat validasi, dan catatan proyek dilakukan hanya di repo `budaya`.
-3. Jangan mengubah prompt instruksi pengguna tanpa persetujuan.
-4. Ikuti prompt kategori yang sesuai secara utuh; jangan mengganti format keluaran dengan skema buatan sendiri.
-5. Jangan mengarang sumber, asal-usul, tokoh, zaman, atribusi, atau arti.
-6. Pisahkan fakta yang terverifikasi dari hal yang masih perlu diperiksa.
-7. Pertahankan hasil mentah; koreksi dan kurasi dilakukan dengan jejak perubahan yang jelas.
-8. Jangan menganggap materi siap dipakai aplikasi sebelum lolos pemeriksaan struktur dan isi.
-
-## 3. Instruksi yang sudah dibaca
-
-- `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md`
-  - BLOK UMUM
-  - CY — Chengyu (成语)
-  - YY — Pepatah rakyat (谚语)
-  - GY — Ungkapan sehari-hari (惯用语)
-  - GE — Kata-kata bijak (格言、名言)
-
-Aturan operasional yang terkonfirmasi dari prompt:
-- 10 entri per batch.
-- Satu percakapan baru untuk setiap batch.
+## Aturan kerja yang terkonfirmasi
+- 10 entri per batch; satu percakapan baru untuk satu batch.
 - Mode ISI atau BUAT.
-- Keluaran satu blok JSON valid.
-- Pinyin per suku kata dengan diakritik, nada dasar, jumlah suku kata sesuai karakter Hanzi.
-- Minimal 3 contoh per entri.
-- 2–5 kata kunci.
-- Tema hanya boleh dari daftar tetap pada prompt.
-- Ketidakpastian wajib dinyatakan; dilarang mengarang.
-- Hanya materi domain publik/tradisional dan kutipan modern singkat dengan atribusi pasti.
+- Satu blok JSON valid sesuai skema prompt.
+- Pinyin bertanda nada; jumlah suku kata sesuai jumlah karakter Hanzi.
+- Minimal 3 contoh per entri; 2–5 kata kunci; tema harus dari daftar prompt.
+- Ketidakpastian sumber harus dinyatakan, bukan ditutupi dengan cerita rekaan.
 
-## 4. Kondisi awal yang diperiksa
+## Hasil percobaan pertama
+Pada percakapan 2026-11-28/29, GPT menghasilkan satu keluaran CY mode ISI berisi 10 Hanzi:
+一举两得、半途而废、画蛇添足、守株待兔、掩耳盗铃、亡羊补牢、井底之蛙、一心一意、三心二意、马马虎虎。
 
-Pada pemeriksaan 2026-11-29:
-- Riwayat commit repo `budaya` yang terlihat berisi dua commit awal: inisialisasi repo dan unggahan prompt Bagian 1.
-- Prompt Bagian 1 tersedia.
-- File prompt Bagian 2–4 belum ditemukan pada nama/path yang diperiksa; jangan menyusun kategori 5–16 sebelum instruksi resminya tersedia.
-- Belum ada hasil batch kategori 1–4 yang berhasil diverifikasi dalam pemeriksaan awal.
-- Repo `mandarin_app` diperiksa secara baca-saja. Aplikasi menggunakan HTML/CSS/JavaScript tanpa framework, memuat data kamus dari berkas JSON di folder `data/`; pola pemuatan utama terlihat pada `kamus/kamus-data.js`. Tidak ada file aplikasi yang diubah.
+Status: **DRAF DIHASILKAN DI PERCAKAPAN — BELUM TERSIMPAN SEBAGAI FILE JSON DAN BELUM DIEVALUASI CLAUDE.**
 
-Catatan: kondisi ini adalah titik awal pemeriksaan, bukan klaim bahwa seluruh isi repo telah terinventarisasi. Perbarui bagian ini setelah pemeriksaan struktur lengkap.
+Penting: jangan menandai batch ini DITERIMA atau siap integrasi. Pengguna akan menempelkan keluaran GPT ke Claude untuk pemeriksaan mesin dan isi. Setelah hasil evaluasi tersedia, catat keputusan per entri: DITERIMA / PERLU PERBAIKAN / DITOLAK, alasan, dan pola kesalahan. Revisi metode harus dituangkan ke BLOK UMUM atau BLOK KATEGORI agar berlaku pada percakapan baru.
 
-## 5. Status pengerjaan
+## Status kategori
+| Kategori | Status |
+|---|---|
+| CY — uji coba ISI 10 entri | Draf di percakapan; menunggu penyimpanan JSON dan evaluasi Claude |
+| YY | Belum dimulai |
+| GY | Belum dimulai |
+| GE | Belum dimulai |
+| Kategori 5–16 | Menunggu prompt resmi |
 
-| Bagian | Status | Catatan |
-|---|---|---|
-| Aturan umum | Dibaca | Mengacu prompt Bagian 1 |
-| Kategori CY | Belum dimulai | Tunggu penentuan batch dan mode |
-| Kategori YY | Belum dimulai | Tunggu penentuan batch dan mode |
-| Kategori GY | Belum dimulai | Tunggu penentuan batch dan mode |
-| Kategori GE | Belum dimulai | Tunggu penentuan batch dan mode |
-| Kategori 5–16 | Menunggu prompt | Jangan mengarang spesifikasi kategori |
-| Audit struktur repo | Awal | Perlu inventarisasi file/folder lebih lengkap |
-| Integrasi aplikasi | Belum dimulai | Repo aplikasi tetap hanya-baca |
+## Langkah berikutnya
+1. Ambil keluaran JSON CY ISI 10 entri dari percakapan uji coba dan simpan utuh sebagai `bahan_budaya/CY/batch_01_hasil.json`; jangan menulis ulang atau meringkas isi.
+2. Tempelkan JSON yang sama ke Claude untuk evaluasi sesuai enam aspek: bahasa, budaya, konteks pemakaian, bahasa Indonesia, struktur, keunikan.
+3. Catat keputusan satu per entri beserta alasan; pemeriksaan mesin dilakukan sebelum penilaian isi.
+4. Terapkan pola koreksi hanya melalui revisi prompt BLOK UMUM/BLOK KATEGORI dan minta pengguna menyetujui/menempelkan revisinya.
+5. Jangan memulai batch/kategori berikutnya sebelum hasil uji coba memenuhi standar.
 
-## 6. Titik lanjut berikutnya
-
-1. Inventarisasi seluruh file/folder repo `budaya` dan catat hasilnya.
-2. Pastikan apakah prompt Bagian 2–4 akan diunggah atau memang belum dibuat.
-3. Tetapkan kategori pertama, mode ISI/BUAT, dan daftar 10 Hanzi (untuk mode ISI) atau daftar Hanzi yang sudah ada (untuk mode BUAT).
-4. Kerjakan satu batch maksimal 10 entri sesuai prompt.
-5. Simpan keluaran sebagai `bahan_budaya/<KODE>/batch_NN_hasil.json`.
-6. Validasi JSON, struktur, pinyin, tema, duplikasi, dan kelengkapan; tandai hal yang memerlukan pemeriksaan manusia.
-7. Perbarui status ini sebelum mengakhiri sesi.
-
-## 7. Aturan pembaruan status
-
-Setiap kali satu unit kerja selesai, catat:
-- kategori dan kode;
-- nomor batch dan mode;
-- jumlah entri lengkap;
-- Hanzi pertama dan terakhir;
-- daftar seluruh Hanzi yang sudah dipakai untuk mencegah duplikasi;
-- nama file keluaran dan commit;
-- hasil validasi otomatis;
-- catatan yang belum terselesaikan;
-- langkah berikutnya yang spesifik.
-
-Jangan menandai batch selesai jika JSON terpotong, entri belum lengkap, atau jumlah entri tidak sesuai tanpa penjelasan.
+## Dokumen pengendali
+- `docs/STATUS_PROYEK.md`
+- `docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md`
+- `docs/LOG_PEKERJAAN.md`
