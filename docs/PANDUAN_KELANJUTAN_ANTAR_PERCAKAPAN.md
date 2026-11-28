@@ -1,86 +1,59 @@
 # PANDUAN KELANJUTAN ANTAR-PERCAKAPAN
 
-Dokumen ini menjadi prosedur baku agar proyek Perpustakaan Budaya Mandarin dapat dilanjutkan di percakapan baru tanpa mengandalkan ingatan percakapan sebelumnya.
+Repo adalah sumber kebenaran; percakapan hanya ruang kerja sementara. Sebelum melanjutkan, baca dokumen status, log, dan prompt kategori terkait.
 
-## Prinsip utama
+## Repo dan batasan
+- Wilayah kerja: https://github.com/RuslanAlimuddin/budaya
+- Referensi baca-saja: https://github.com/RuslanAlimuddin/mandarin_app
+- Jangan pernah mengubah repo aplikasi.
+- Jangan mengubah prompt resmi tanpa persetujuan pengguna.
 
-**Repo adalah sumber kebenaran; percakapan hanya ruang kerja sementara.**
+## Dokumen yang wajib dibaca setiap percakapan baru
+1. `docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md`
+2. `docs/STATUS_PROYEK.md`
+3. `docs/LOG_PEKERJAAN.md`
+4. Prompt resmi kategori yang sedang dikerjakan.
+5. File batch terakhir dan catatan evaluasinya.
 
-Jika konteks percakapan hilang atau batas token hampir tercapai, pekerjaan tidak boleh diteruskan dengan menebak. Baca kembali dokumen status dan file terakhir di GitHub.
+## Prosedur setiap satu putaran umpan balik pengguna
+Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT merespons, catat dampak pentingnya ke dokumen ini:
+- Perbarui `docs/STATUS_PROYEK.md` jika posisi, keputusan, atau langkah berikutnya berubah.
+- Tambahkan catatan bertanggal ke `docs/LOG_PEKERJAAN.md`.
+- Jika ada aturan kerja permanen atau instruksi serah-terima baru, perbarui panduan ini.
+- Jangan mencatat basa-basi; catat keputusan, batasan, hasil, status, dan tindakan berikutnya.
+- Setelah mengubah dokumen, verifikasi commit dan cantumkan lokasi file kepada pengguna.
 
-## Berkas kendali proyek
+## Prosedur batch
+- Satu batch maksimal 10 entri sesuai prompt dan dikerjakan dalam percakapan tersendiri.
+- Simpan keluaran JSON asli secara utuh; jangan diringkas atau ditulis ulang saat dipindahkan ke file.
+- Jangan mulai batch selanjutnya sebelum hasil saat ini tersimpan dan statusnya diperbarui.
+- Catat daftar seluruh Hanzi yang telah dipakai agar tidak duplikat.
+- Tandai dengan jujur apakah validasi otomatis dan pemeriksaan isi sudah dilakukan.
+- Evaluasi eksternal per entri memakai keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasan.
+- Pola kesalahan yang berulang harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI; jangan mengandalkan ingatan percakapan.
 
-- `docs/STATUS_PROYEK.md`: posisi proyek saat ini dan pekerjaan berikutnya.
-- `docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md`: prosedur serah-terima.
-- `docs/LOG_PEKERJAAN.md`: kronologi ringkas perubahan per sesi.
-- Prompt kategori: sumber instruksi utama yang tidak boleh diubah sepihak.
-- `bahan_budaya/<KODE>/`: hasil batch per kategori.
+## Saat mendekati batas percakapan
+1. Hentikan pekerjaan pada batas aman.
+2. Simpan semua hasil lengkap ke repo.
+3. Periksa JSON agar tidak terpotong.
+4. Perbarui status, log, daftar Hanzi, dan langkah berikutnya.
+5. Cantumkan commit terakhir dan file yang berubah.
+6. Jangan menandai pekerjaan selesai bila belum tersimpan atau belum tervalidasi.
 
-## Prosedur sebelum memulai percakapan baru
+## Pesan pemicu percakapan baru
+> Lanjutkan proyek Perpustakaan Budaya Mandarin dari repo https://github.com/RuslanAlimuddin/budaya. Baca docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md, docs/STATUS_PROYEK.md, dan docs/LOG_PEKERJAAN.md. Verifikasi branch, commit, prompt kategori, dan file batch terakhir. Repo https://github.com/RuslanAlimuddin/mandarin_app hanya boleh dibaca sebagai referensi dan tidak boleh diubah. Lanjutkan dari tindakan konkret yang tercatat; jangan mengulang batch atau mengarang konteks.
 
-1. Baca dokumen ini.
-2. Baca `docs/STATUS_PROYEK.md`.
-3. Baca entri terbaru di `docs/LOG_PEKERJAAN.md`.
-4. Baca prompt kategori yang sedang dikerjakan.
-5. Periksa file batch terakhir dan daftar Hanzi yang sudah digunakan.
-6. Verifikasi branch dan commit terbaru repo `budaya`.
-7. Pastikan repo `mandarin_app` tetap hanya dibaca.
-
-## Prosedur saat bekerja
-
-- Kerjakan satu batch dalam satu percakapan, maksimal 10 entri sesuai prompt.
-- Jangan mulai batch berikutnya sebelum hasil batch saat ini tersimpan dan status diperbarui.
-- Simpan JSON sebagai file tersendiri, jangan menimpa batch lama.
-- Gunakan nomor batch berurutan: `batch_01_hasil.json`, `batch_02_hasil.json`, dan seterusnya.
-- Catat daftar Hanzi lengkap untuk mencegah pengulangan.
-- Jika hasil berhenti karena panjang jawaban, hanya entri yang lengkap yang boleh disimpan. Tandai `selesai: false` bila format prompt mengharuskannya.
-- Jangan mengklaim data telah diuji jika pemeriksaan belum benar-benar dilakukan.
-
-## Prosedur ketika mendekati batas token atau percakapan
-
-Hentikan pekerjaan pada batas aman, jangan menunggu sampai jawaban terpotong.
-
-Sebelum berhenti:
-1. Simpan setiap hasil yang sudah lengkap ke repo.
-2. Pastikan JSON dapat dibaca dan tidak terpotong.
-3. Catat entri terakhir yang lengkap.
-4. Catat Hanzi yang sudah dipakai pada batch dan seluruh kategori terkait.
-5. Catat apa yang sudah diperiksa dan apa yang belum.
-6. Perbarui `docs/STATUS_PROYEK.md`.
-7. Tambahkan catatan ke `docs/LOG_PEKERJAAN.md`.
-8. Tulis langkah berikutnya dalam bentuk tindakan konkret, bukan kalimat umum seperti "lanjutkan proyek".
-
-Jika tidak sempat menyelesaikan batch, jangan menyamarkan statusnya sebagai selesai. Tandai sebagai tertunda dan jelaskan apakah ada entri yang perlu diulang atau dilanjutkan.
-
-## Format pesan pemicu untuk percakapan baru
-
-Gunakan pesan berikut:
-
-> Lanjutkan proyek Perpustakaan Budaya Mandarin dari repo https://github.com/RuslanAlimuddin/budaya. Baca terlebih dahulu docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md, docs/STATUS_PROYEK.md, dan docs/LOG_PEKERJAAN.md. Verifikasi kondisi repo dan prompt kategori yang sedang dikerjakan. Repo https://github.com/RuslanAlimuddin/mandarin_app hanya boleh dibaca sebagai referensi dan tidak boleh diubah. Lanjutkan tepat dari langkah berikutnya yang tercatat; jangan mengulang batch atau mengarang konteks yang tidak tercatat.
-
-## Format catatan serah-terima per batch
-
+## Format serah-terima batch
 - Tanggal:
-- Kategori / kode:
-- Nomor batch:
-- Mode: ISI / BUAT
-- Prompt yang digunakan:
+- Kategori/kode:
+- Batch/mode:
+- Prompt:
 - Jumlah entri lengkap:
-- Hanzi entri pertama:
-- Hanzi entri terakhir:
-- Daftar Hanzi yang telah dipakai:
-- File keluaran:
-- Commit:
-- Validasi otomatis:
-- Pemeriksaan manual:
-- Hal yang belum pasti:
-- Status: selesai / tertunda / perlu revisi
+- Daftar Hanzi:
+- File keluaran dan commit:
+- Validasi mesin:
+- Evaluasi per entri:
+- Pola kesalahan/revisi prompt:
+- Hal belum pasti:
+- Status:
 - Langkah berikutnya:
-
-## Aturan keselamatan data
-
-- Jangan hapus batch terdahulu setelah koreksi; buat revisi bernomor atau catatan koreksi.
-- Jangan mengganti file prompt tanpa persetujuan.
-- Jangan menyimpan kata kunci yang tidak cocok ke kamus aplikasi sebagai entri baru secara otomatis; catat terpisah untuk ditinjau.
-- Jangan menyalin lirik lagu modern atau kutipan panjang berhak cipta.
-- Jangan memasukkan materi dengan atribusi palsu hanya untuk melengkapi kolom.
