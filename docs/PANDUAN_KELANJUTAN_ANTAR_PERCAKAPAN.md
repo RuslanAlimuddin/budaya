@@ -25,7 +25,7 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 
 ## Versi prompt yang berlaku
 - Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
-- Untuk Bagian 1, `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md` menggantikan versi 1.0 dan menjadi acuan produksi. Jangan memakai prompt lama `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` untuk menghasilkan batch baru selama v1.1 berlaku.
+- Untuk Bagian 1, `prompt/PROMPT_BUDAYA_Bagian1_v1.2.md` adalah acuan produksi terbaru Bagian 1; v1.2 menggantikan v1.1 setelah evaluasi YY/GY/GE batch 01. Jangan memakai prompt lama `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` untuk menghasilkan batch baru selama v1.1 berlaku.
 - Jangan menganggap prompt Bagian 2–4 tersedia hanya karena disebut di dalam prompt Bagian 1; tunggu berkas resmi dan instruksi pengguna.
 
 ## Prosedur batch
@@ -35,9 +35,9 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Catat daftar seluruh Hanzi yang telah dipakai agar tidak duplikat.
 - Tandai dengan jujur apakah validasi otomatis dan pemeriksaan isi sudah dilakukan.
 - Evaluasi eksternal per entri memakai keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasan.
-- Jika batch belum memenuhi standar, lakukan uji ulang sesuai instruksi evaluator; jangan membuka batch/kategori baru. Untuk uji ulang batch CY 01, gunakan nama `CY/batch_01b_hasil.json` dan 10 Hanzi yang sama.
+- Jika batch belum memenuhi standar, lakukan uji ulang sesuai instruksi evaluator; jangan membuka batch/kategori baru. Pertahankan Hanzi yang sama dan gunakan akhiran `01b`, `01c`, dan seterusnya untuk uji ulang berikutnya.
 - Pola kesalahan yang berulang harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI; jangan mengandalkan ingatan percakapan.
-- CY batch 01b telah lulus evaluasi Claude (10/10 DITERIMA). Batch uji berikutnya adalah YY/GY/GE, masing-masing 5 entri, dan harus dievaluasi sebelum melanjutkan.
+- CY batch 01b telah lulus evaluasi Claude (10/10 DITERIMA). YY/GY/GE batch 01 telah diuji; uji ulang 01b untuk ketiganya sudah terunggah dan menunggu evaluasi Claude. Jangan mulai kategori atau batch baru sebelum evaluasi 01b selesai.
 - Usulan perubahan prompt (misalnya pendalaman asal-usul dengan nama tokoh dan pihak yang berbicara) dicatat sebagai usulan saja; jangan mengubah prompt resmi tanpa persetujuan.
 
 ## Saat mendekati batas percakapan
