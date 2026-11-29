@@ -1,0 +1,327 @@
+{
+  "kategori": "YY",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "YY-001",
+      "kategori": "YY",
+      "hanzi": "三个臭皮匠，顶个诸葛亮",
+      "hanzi_tradisional": null,
+      "pinyin": "sān gè chòu pí jiàng dǐng gè zhū gě liàng",
+      "arti_harfiah": "Tiga tukang kulit yang kurang terampil dapat menandingi Zhuge Liang.",
+      "makna": "Banyak orang biasa yang bekerja sama dapat menghasilkan gagasan sehebat seorang ahli.",
+      "asal_usul": "Pepatah rakyat modern yang membandingkan kerja pikiran bersama dengan kecerdikan Zhuge Liang, ahli strategi terkenal pada masa Tiga Kerajaan. Ini bukan kutipan langsung yang terbukti berasal dari Zhuge Liang.",
+      "contoh": [
+        {
+          "hanzi": "大家一起讨论，终于找到了解决办法，真是三个臭皮匠，顶个诸葛亮。",
+          "pinyin": "dà jiā yī qǐ tǎo lùn zhōng yú zhǎo dào le jiě jué bàn fǎ zhēn shì sān gè chòu pí jiàng dǐng gè zhū gě liàng",
+          "id": "Setelah berdiskusi bersama, akhirnya kami menemukan solusi. Banyak kepala memang dapat menghasilkan gagasan bagus."
+        },
+        {
+          "hanzi": "设计遇到难题时，我们请不同部门的人一起想办法，三个臭皮匠，顶个诸葛亮。",
+          "pinyin": "shè jì yù dào nán tí shí wǒ men qǐng bù tóng bù mén de rén yī qǐ xiǎng bàn fǎ sān gè chòu pí jiàng dǐng gè zhū gě liàng",
+          "id": "Saat desain menemui masalah, kami meminta orang dari berbagai bagian mencari solusi bersama."
+        },
+        {
+          "hanzi": "别小看团队里的新同事，三个臭皮匠，顶个诸葛亮。",
+          "pinyin": "bié xiǎo kàn tuán duì lǐ de xīn tóng shì sān gè chòu pí jiàng dǐng gè zhū gě liàng",
+          "id": "Jangan meremehkan rekan baru; gabungan pendapat dapat menghasilkan solusi cemerlang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "皮匠",
+          "pinyin": "pí jiàng",
+          "id": "perajin kulit"
+        },
+        {
+          "hanzi": "顶",
+          "pinyin": "dǐng",
+          "id": "menandingi"
+        },
+        {
+          "hanzi": "诸葛亮",
+          "pinyin": "zhū gě liàng",
+          "id": "Zhuge Liang"
+        }
+      ],
+      "tema": [
+        "persahabatan",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "hubungan_orang",
+      "pola_kalimat": "tiga orang dibandingkan dengan seorang ahli",
+      "makna_kiasan_lengkap": "Banyak orang biasa yang bekerja sama dapat menghasilkan gagasan sehebat seorang ahli.",
+      "pesan_moral": "Jangan meremehkan kekuatan kerja sama.",
+      "kapan_dipakai": "Saat mendorong diskusi kelompok.",
+      "versi_lain": [],
+      "daerah_dikenal": "umum",
+      "padanan_peribahasa_indonesia": "Berat sama dipikul, ringan sama dijinjing.",
+      "pemakaian_tata_bahasa_menarik": "顶 di sini berarti menandingi atau menyamai."
+    },
+    {
+      "id": "YY-002",
+      "kategori": "YY",
+      "hanzi": "一寸光阴一寸金",
+      "hanzi_tradisional": null,
+      "pinyin": "yī cùn guāng yīn yī cùn jīn",
+      "arti_harfiah": "Satu cun waktu sama berharganya dengan satu cun emas.",
+      "makna": "Waktu sangat berharga dan tidak dapat dibeli kembali.",
+      "asal_usul": "Pepatah tradisional yang membandingkan satuan waktu dengan emas. Tidak perlu dilekatkan kepada tokoh tertentu tanpa bukti sumber yang jelas.",
+      "contoh": [
+        {
+          "hanzi": "考试快到了，一寸光阴一寸金，别把时间都花在玩游戏上。",
+          "pinyin": "kǎo shì kuài dào le yī cùn guāng yīn yī cùn jīn bié bǎ shí jiān dōu huā zài wán yóu xì shàng",
+          "id": "Ujian sudah dekat. Waktu sangat berharga, jadi jangan habiskan semuanya untuk bermain gim."
+        },
+        {
+          "hanzi": "爷爷常说一寸光阴一寸金，提醒我们珍惜每一天。",
+          "pinyin": "yé ye cháng shuō yī cùn guāng yīn yī cùn jīn tí xǐng wǒ men zhēn xī měi yī tiān",
+          "id": "Kakek sering mengingatkan kami agar menghargai setiap hari."
+        },
+        {
+          "hanzi": "项目期限很紧，我们更要记住一寸光阴一寸金。",
+          "pinyin": "xiàng mù qī xiàn hěn jǐn wǒ men gèng yào jì zhù yī cùn guāng yīn yī cùn jīn",
+          "id": "Tenggat proyek dekat, jadi kita harus benar-benar menghargai waktu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "光阴",
+          "pinyin": "guāng yīn",
+          "id": "waktu; masa"
+        },
+        {
+          "hanzi": "珍惜",
+          "pinyin": "zhēn xī",
+          "id": "menghargai"
+        },
+        {
+          "hanzi": "期限",
+          "pinyin": "qī xiàn",
+          "id": "batas waktu"
+        }
+      ],
+      "tema": [
+        "waktu",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "nasihat_hidup",
+      "pola_kalimat": "dua klausa sejajar dengan pengulangan 一寸",
+      "makna_kiasan_lengkap": "Waktu sangat berharga dan tidak dapat dibeli kembali.",
+      "pesan_moral": "Hargai waktu dan gunakan kesempatan dengan bijak.",
+      "kapan_dipakai": "Saat menasihati agar tidak menyia-nyiakan waktu.",
+      "versi_lain": [],
+      "daerah_dikenal": "umum",
+      "padanan_peribahasa_indonesia": "Waktu adalah uang.",
+      "pemakaian_tata_bahasa_menarik": "一寸…一寸… membangun perbandingan berulang."
+    },
+    {
+      "id": "YY-003",
+      "kategori": "YY",
+      "hanzi": "一分耕耘，一分收获",
+      "hanzi_tradisional": null,
+      "pinyin": "yī fēn gēng yún yī fēn shōu huò",
+      "arti_harfiah": "Satu bagian mengolah tanah, satu bagian hasil panen.",
+      "makna": "Hasil biasanya memerlukan usaha dan ketekunan.",
+      "asal_usul": "Pepatah rakyat dengan gambaran pertanian: mengolah tanah dan menuai hasil. Ini menyatakan hubungan usaha dan hasil, bukan jaminan bahwa setiap usaha selalu langsung berhasil.",
+      "contoh": [
+        {
+          "hanzi": "学习没有捷径，一分耕耘，一分收获。",
+          "pinyin": "xué xí méi yǒu jié jìng yī fēn gēng yún yī fēn shōu huò",
+          "id": "Belajar tidak punya jalan pintas; hasil baik membutuhkan usaha."
+        },
+        {
+          "hanzi": "团队连续几个月改进产品，终于得到客户认可，真是一分耕耘，一分收获。",
+          "pinyin": "tuán duì lián xù jǐ gè yuè gǎi jìn chǎn pǐn zhōng yú dé dào kè hù rèn kě zhēn shì yī fēn gēng yún yī fēn shōu huò",
+          "id": "Tim memperbaiki produk selama berbulan-bulan dan akhirnya mendapat pengakuan pelanggan."
+        },
+        {
+          "hanzi": "种植蔬菜要耐心照料，一分耕耘，一分收获。",
+          "pinyin": "zhòng zhí shū cài yào nài xīn zhào liào yī fēn gēng yún yī fēn shōu huò",
+          "id": "Menanam sayuran perlu dirawat dengan sabar; hasil panen datang melalui usaha."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "耕耘",
+          "pinyin": "gēng yún",
+          "id": "mengolah tanah; bekerja keras"
+        },
+        {
+          "hanzi": "收获",
+          "pinyin": "shōu huò",
+          "id": "memanen; memperoleh hasil"
+        },
+        {
+          "hanzi": "捷径",
+          "pinyin": "jié jìng",
+          "id": "jalan pintas"
+        }
+      ],
+      "tema": [
+        "usaha_ketekunan",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "kerja_usaha",
+      "pola_kalimat": "dua klausa sejajar dengan pengulangan 一分",
+      "makna_kiasan_lengkap": "Hasil biasanya memerlukan usaha dan ketekunan.",
+      "pesan_moral": "Berusahalah dengan tekun dan jangan hanya mengharapkan hasil.",
+      "kapan_dipakai": "Saat menyemangati orang yang sedang berusaha.",
+      "versi_lain": [],
+      "daerah_dikenal": "umum",
+      "padanan_peribahasa_indonesia": "Siapa menanam, dia menuai.",
+      "pemakaian_tata_bahasa_menarik": "Pengulangan 一分…一分… memasangkan usaha dengan hasil."
+    },
+    {
+      "id": "YY-004",
+      "kategori": "YY",
+      "hanzi": "种瓜得瓜，种豆得豆",
+      "hanzi_tradisional": null,
+      "pinyin": "zhòng guā dé guā zhòng dòu dé dòu",
+      "arti_harfiah": "Menanam labu memperoleh labu, menanam kacang memperoleh kacang.",
+      "makna": "Tindakan cenderung menghasilkan akibat yang sejenis.",
+      "asal_usul": "Pepatah rakyat berbasis pertanian yang menggambarkan hubungan sebab dan akibat melalui tanaman dan hasil panen.",
+      "contoh": [
+        {
+          "hanzi": "你平时认真准备，今天取得好成绩，种瓜得瓜，种豆得豆。",
+          "pinyin": "nǐ píng shí rèn zhēn zhǔn bèi jīn tiān qǔ dé hǎo chéng jì zhòng guā dé guā zhòng dòu dé dòu",
+          "id": "Kamu mempersiapkan diri dengan baik, jadi hari ini mendapat nilai bagus."
+        },
+        {
+          "hanzi": "他总是尊重别人，也得到了大家的尊重，种瓜得瓜，种豆得豆。",
+          "pinyin": "tā zǒng shì zūn zhòng bié rén yě dé dào le dà jiā de zūn zhòng zhòng guā dé guā zhòng dòu dé dòu",
+          "id": "Dia selalu menghormati orang lain dan akhirnya dihormati semua orang."
+        },
+        {
+          "hanzi": "如果只播下怀疑和冲突，就很难收获信任；种瓜得瓜，种豆得豆。",
+          "pinyin": "rú guǒ zhǐ bō xià huái yí hé chōng tū jiù hěn nán shōu huò xìn rèn zhòng guā dé guā zhòng dòu dé dòu",
+          "id": "Jika yang ditanam hanya kecurigaan dan konflik, kepercayaan sulit tumbuh."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "尊重",
+          "pinyin": "zūn zhòng",
+          "id": "menghormati"
+        },
+        {
+          "hanzi": "冲突",
+          "pinyin": "chōng tū",
+          "id": "konflik"
+        },
+        {
+          "hanzi": "收获",
+          "pinyin": "shōu huò",
+          "id": "memperoleh hasil"
+        }
+      ],
+      "tema": [
+        "moral",
+        "alam",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "nasihat_hidup",
+      "pola_kalimat": "dua klausa sejajar dengan pola A得A，B得B",
+      "makna_kiasan_lengkap": "Tindakan cenderung menghasilkan akibat yang sejenis.",
+      "pesan_moral": "Pikirkan akibat sebelum bertindak.",
+      "kapan_dipakai": "Saat menjelaskan konsekuensi suatu tindakan.",
+      "versi_lain": [],
+      "daerah_dikenal": "umum",
+      "padanan_peribahasa_indonesia": "Siapa menabur angin, akan menuai badai.",
+      "pemakaian_tata_bahasa_menarik": "种…得… menunjukkan hubungan tindakan dan hasil."
+    },
+    {
+      "id": "YY-005",
+      "kategori": "YY",
+      "hanzi": "车到山前必有路",
+      "hanzi_tradisional": null,
+      "pinyin": "chē dào shān qián bì yǒu lù",
+      "arti_harfiah": "Ketika kereta sampai di depan gunung, pasti ada jalan.",
+      "makna": "Jangan cepat putus asa; jalan keluar mungkin ditemukan ketika menghadapi kesulitan.",
+      "asal_usul": "Pepatah rakyat yang memakai perjalanan menuju gunung sebagai gambaran masalah yang tampak menghalangi langkah. Pepatah ini populer sebagai penghiburan saat seseorang belum mengetahui solusi.",
+      "contoh": [
+        {
+          "hanzi": "别太担心，车到山前必有路，我们先把眼前的事做好。",
+          "pinyin": "bié tài dān xīn chē dào shān qián bì yǒu lù wǒ men xiān bǎ yǎn qián de shì zuò hǎo",
+          "id": "Jangan terlalu khawatir. Kita kerjakan dulu hal yang ada di depan."
+        },
+        {
+          "hanzi": "虽然资金还没到位，但车到山前必有路，大家正在寻找办法。",
+          "pinyin": "suī rán zī jīn hái méi dào wèi dàn chē dào shān qián bì yǒu lù dà jiā zhèng zài xún zhǎo bàn fǎ",
+          "id": "Walaupun dana belum tersedia, jangan putus asa; semua orang sedang mencari jalan keluar."
+        },
+        {
+          "hanzi": "遇到新问题时，他总是相信车到山前必有路。",
+          "pinyin": "yù dào xīn wèn tí shí tā zǒng shì xiāng xìn chē dào shān qián bì yǒu lù",
+          "id": "Saat menghadapi masalah baru, dia percaya bahwa jalan keluar akan ditemukan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "到位",
+          "pinyin": "dào wèi",
+          "id": "tersedia pada posisi yang semestinya"
+        },
+        {
+          "hanzi": "资金",
+          "pinyin": "zī jīn",
+          "id": "dana; modal"
+        },
+        {
+          "hanzi": "寻找",
+          "pinyin": "xún zhǎo",
+          "id": "mencari"
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "nasihat_hidup",
+      "pola_kalimat": "klausa waktu + 必有 + nomina",
+      "makna_kiasan_lengkap": "Jangan cepat putus asa; jalan keluar mungkin ditemukan ketika menghadapi kesulitan.",
+      "pesan_moral": "Jangan menyerah sebelum mencari jalan keluar.",
+      "kapan_dipakai": "Saat menghibur orang yang menghadapi ketidakpastian.",
+      "versi_lain": [],
+      "daerah_dikenal": "umum",
+      "padanan_peribahasa_indonesia": "Di mana ada kemauan, di situ ada jalan.",
+      "pemakaian_tata_bahasa_menarik": "必有 berarti 'pasti ada' dan menegaskan keyakinan."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "车到山前必有路",
+  "catatan_batch": "Lima entri sesuai daftar uji pengguna. Data asal-usul yang tidak dapat dipastikan tidak diberi atribusi historis yang tidak terverifikasi."
+}
