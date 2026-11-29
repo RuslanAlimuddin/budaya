@@ -1,0 +1,384 @@
+{
+  "kategori": "GE",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "GE-001",
+      "kategori": "GE",
+      "hanzi": "学而时习之，不亦说乎",
+      "hanzi_tradisional": null,
+      "pinyin": "xué ér shí xí zhī bù yì yuè hū",
+      "arti_harfiah": "Belajar lalu mengulang atau mempraktikkannya pada waktunya, bukankah itu menyenangkan?",
+      "makna": "Belajar lalu mengulang atau mempraktikkannya pada waktunya, bukankah itu menyenangkan?",
+      "asal_usul": "Kalimat pembuka 《论语·学而》. 说 di sini dibaca yuè dan bermakna senang, bukan shuō 'berbicara'.",
+      "contoh": [
+        {
+          "hanzi": "学而时习之，不亦说乎",
+          "pinyin": "xué ér shí xí zhī bù yì yuè hū",
+          "id": "Belajar dan mengulangnya secara berkala, bukankah itu menyenangkan?"
+        },
+        {
+          "hanzi": "老师常提醒我们学而时习之，不能只看一遍就算了。",
+          "pinyin": "lǎo shī cháng tí xǐng wǒ men xué ér shí xí zhī bù néng zhǐ kàn yī biàn jiù suàn le",
+          "id": "Guru mengingatkan kami untuk mengulang pelajaran, bukan sekadar membacanya sekali."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "时",
+          "pinyin": "shí",
+          "id": "pada waktunya; berkala"
+        },
+        {
+          "hanzi": "习",
+          "pinyin": "xí",
+          "id": "mengulang dan mempraktikkan"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "yuè",
+          "id": "senang; gembira dalam pemakaian klasik"
+        }
+      ],
+      "tema": [
+        "moral",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "tokoh": "孔子 (Kǒngzǐ, Konfusius)",
+      "zaman": "Musim Semi dan Gugur",
+      "sumber_karya": "《论语》 (Lúnyǔ, Analek Konfusius)",
+      "bab_atau_bagian": "学而篇",
+      "status_atribusi": "pasti",
+      "konteks": "Kalimat pembuka 《论语·学而》. 说 di sini dibaca yuè dan bermakna senang, bukan shuō 'berbicara'.",
+      "makna_lengkap": "Belajar menjadi menyenangkan ketika pengetahuan diulang dan dipraktikkan. Ucapan ini menekankan proses belajar yang berkelanjutan.",
+      "penerapan_masa_kini": "Pelajar dapat menjadwalkan pengulangan materi dan mempraktikkannya, bukan hanya membaca sekali menjelang ujian.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "时",
+          "pinyin": "shí",
+          "id": "pada waktunya; berkala"
+        },
+        {
+          "hanzi": "习",
+          "pinyin": "xí",
+          "id": "mengulang dan mempraktikkan"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "yuè",
+          "id": "senang; gembira dalam pemakaian klasik"
+        }
+      ],
+      "terjemah_bebas": "Belajar dan mengulangnya secara berkala, bukankah itu menyenangkan?"
+    },
+    {
+      "id": "GE-002",
+      "kategori": "GE",
+      "hanzi": "三人行，必有我师焉",
+      "hanzi_tradisional": null,
+      "pinyin": "sān rén xíng bì yǒu wǒ shī yān",
+      "arti_harfiah": "Di antara tiga orang yang berjalan bersama, pasti ada yang dapat menjadi guruku.",
+      "makna": "Di antara tiga orang yang berjalan bersama, pasti ada yang dapat menjadi guruku.",
+      "asal_usul": "Ucapan ini berasal dari 《论语·述而》. Kelanjutannya mengajarkan untuk meneladani kebaikan orang lain dan memperbaiki kekurangan diri.",
+      "contoh": [
+        {
+          "hanzi": "三人行，必有我师焉",
+          "pinyin": "sān rén xíng bì yǒu wǒ shī yān",
+          "id": "Di antara tiga orang yang berjalan bersama, pasti ada seseorang yang dapat menjadi guruku."
+        },
+        {
+          "hanzi": "看到同事处理问题的方法很好，我想起三人行，必有我师焉。",
+          "pinyin": "kàn dào tóng shì chǔ lǐ wèn tí de fāng fǎ hěn hǎo wǒ xiǎng qǐ sān rén xíng bì yǒu wǒ shī yān",
+          "id": "Melihat rekan menangani masalah dengan baik membuatku ingat bahwa setiap orang bisa menjadi guru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "焉",
+          "pinyin": "yān",
+          "id": "partikel klasik"
+        },
+        {
+          "hanzi": "师",
+          "pinyin": "shī",
+          "id": "guru; teladan"
+        },
+        {
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "id": "berjalan; berada dalam kelompok"
+        }
+      ],
+      "tema": [
+        "moral",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "tokoh": "孔子 (Kǒngzǐ, Konfusius)",
+      "zaman": "Musim Semi dan Gugur",
+      "sumber_karya": "《论语》 (Lúnyǔ, Analek Konfusius)",
+      "bab_atau_bagian": "述而篇",
+      "status_atribusi": "pasti",
+      "konteks": "Ucapan ini berasal dari 《论语·述而》. Kelanjutannya mengajarkan untuk meneladani kebaikan orang lain dan memperbaiki kekurangan diri.",
+      "makna_lengkap": "Setiap orang dapat menjadi sumber pelajaran. Orang lain tidak harus menjadi guru resmi; perilaku dan pengalamannya pun dapat memberi pelajaran.",
+      "penerapan_masa_kini": "Di sekolah atau tempat kerja, amati keahlian rekan dan pelajari keberhasilan maupun kesalahannya.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "焉",
+          "pinyin": "yān",
+          "id": "partikel klasik"
+        },
+        {
+          "hanzi": "师",
+          "pinyin": "shī",
+          "id": "guru; teladan"
+        },
+        {
+          "hanzi": "行",
+          "pinyin": "xíng",
+          "id": "berjalan; berada dalam kelompok"
+        }
+      ],
+      "terjemah_bebas": "Di antara tiga orang yang berjalan bersama, pasti ada seseorang yang dapat menjadi guruku."
+    },
+    {
+      "id": "GE-003",
+      "kategori": "GE",
+      "hanzi": "己所不欲，勿施于人",
+      "hanzi_tradisional": null,
+      "pinyin": "jǐ suǒ bù yù wù shī yú rén",
+      "arti_harfiah": "Apa yang tidak diinginkan untuk diri sendiri, jangan dilakukan kepada orang lain.",
+      "makna": "Apa yang tidak diinginkan untuk diri sendiri, jangan dilakukan kepada orang lain.",
+      "asal_usul": "Dalam 《论语·颜渊》, 仲弓 bertanya tentang 仁, lalu 孔子 menjawab dengan prinsip ini. Gagasan serupa juga muncul pada bagian lain 《论语》。",
+      "contoh": [
+        {
+          "hanzi": "己所不欲，勿施于人",
+          "pinyin": "jǐ suǒ bù yù wù shī yú rén",
+          "id": "Apa yang tidak kita inginkan untuk diri sendiri, janganlah kita lakukan kepada orang lain."
+        },
+        {
+          "hanzi": "开会时要尊重别人，记住己所不欲，勿施于人。",
+          "pinyin": "kāi huì shí yào zūn zhòng bié rén jì zhù jǐ suǒ bù yù wù shī yú rén",
+          "id": "Saat rapat, hormati orang lain dan jangan lakukan hal yang kita sendiri tidak ingin alami."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "欲",
+          "pinyin": "yù",
+          "id": "menginginkan"
+        },
+        {
+          "hanzi": "勿",
+          "pinyin": "wù",
+          "id": "jangan; larangan"
+        },
+        {
+          "hanzi": "施",
+          "pinyin": "shī",
+          "id": "melakukan kepada seseorang"
+        }
+      ],
+      "tema": [
+        "moral",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "tokoh": "孔子 (Kǒngzǐ, Konfusius)",
+      "zaman": "Musim Semi dan Gugur",
+      "sumber_karya": "《论语》 (Lúnyǔ, Analek Konfusius)",
+      "bab_atau_bagian": "颜渊篇",
+      "status_atribusi": "pasti",
+      "konteks": "Dalam 《论语·颜渊》, 仲弓 bertanya tentang 仁, lalu 孔子 menjawab dengan prinsip ini. Gagasan serupa juga muncul pada bagian lain 《论语》。",
+      "makna_lengkap": "Ucapan ini merumuskan prinsip timbal balik. Sebelum bertindak, bayangkan apakah kita sendiri bersedia menerima perlakuan yang sama.",
+      "penerapan_masa_kini": "Terapkan ketika berkomunikasi, membuat aturan, memberi kritik, atau mengambil keputusan yang berdampak pada orang lain.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "欲",
+          "pinyin": "yù",
+          "id": "menginginkan"
+        },
+        {
+          "hanzi": "勿",
+          "pinyin": "wù",
+          "id": "jangan; larangan"
+        },
+        {
+          "hanzi": "施",
+          "pinyin": "shī",
+          "id": "melakukan kepada seseorang"
+        }
+      ],
+      "terjemah_bebas": "Apa yang tidak kita inginkan untuk diri sendiri, janganlah kita lakukan kepada orang lain."
+    },
+    {
+      "id": "GE-004",
+      "kategori": "GE",
+      "hanzi": "知之为知之，不知为不知，是知也",
+      "hanzi_tradisional": null,
+      "pinyin": "zhī zhī wéi zhī zhī bù zhī wéi bù zhī shì zhì yě",
+      "arti_harfiah": "Mengetahui sebagai yang diketahui, tidak mengetahui sebagai yang tidak diketahui; itulah kebijaksanaan.",
+      "makna": "Mengetahui sebagai yang diketahui, tidak mengetahui sebagai yang tidak diketahui; itulah kebijaksanaan.",
+      "asal_usul": "Ucapan ini terdapat dalam 《论语·为政》 dan membahas sikap yang tepat terhadap pengetahuan: kejujuran intelektual merupakan bagian dari belajar.",
+      "contoh": [
+        {
+          "hanzi": "知之为知之，不知为不知，是知也",
+          "pinyin": "zhī zhī wéi zhī zhī bù zhī wéi bù zhī shì zhì yě",
+          "id": "Mengakui apa yang diketahui sebagai pengetahuan dan yang tidak diketahui sebagai ketidaktahuan—itulah kebijaksanaan."
+        },
+        {
+          "hanzi": "研究数据时，不确定的地方就应该承认，知之为知之，不知为不知，是知也。",
+          "pinyin": "yán jiū shù jù shí bù què dìng de dì fang jiù yīng gāi chéng rèn zhī zhī wéi zhī zhī bù zhī wéi bù zhī shì zhì yě",
+          "id": "Saat meneliti data, akui bagian yang belum diketahui."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "为",
+          "pinyin": "wéi",
+          "id": "menganggap sebagai"
+        },
+        {
+          "hanzi": "知",
+          "pinyin": "zhī",
+          "id": "mengetahui"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "id": "inilah; demikian"
+        }
+      ],
+      "tema": [
+        "moral",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "tokoh": "孔子 (Kǒngzǐ, Konfusius)",
+      "zaman": "Musim Semi dan Gugur",
+      "sumber_karya": "《论语》 (Lúnyǔ, Analek Konfusius)",
+      "bab_atau_bagian": "为政篇",
+      "status_atribusi": "pasti",
+      "konteks": "Ucapan ini terdapat dalam 《论语·为政》 dan membahas sikap yang tepat terhadap pengetahuan: kejujuran intelektual merupakan bagian dari belajar.",
+      "makna_lengkap": "Mengakui ketidaktahuan bukan kelemahan. Dari pengakuan itu seseorang dapat mencari penjelasan dan memperbaiki pemahamannya.",
+      "penerapan_masa_kini": "Dalam belajar atau bekerja, akui dengan jelas ketika belum mengetahui sesuatu, lalu cari sumber tepercaya.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "为",
+          "pinyin": "wéi",
+          "id": "menganggap sebagai"
+        },
+        {
+          "hanzi": "知",
+          "pinyin": "zhī",
+          "id": "mengetahui"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "id": "inilah; demikian"
+        }
+      ],
+      "terjemah_bebas": "Mengakui apa yang diketahui sebagai pengetahuan dan yang tidak diketahui sebagai ketidaktahuan—itulah kebijaksanaan."
+    },
+    {
+      "id": "GE-005",
+      "kategori": "GE",
+      "hanzi": "上善若水",
+      "hanzi_tradisional": null,
+      "pinyin": "shàng shàn ruò shuǐ",
+      "arti_harfiah": "Kebajikan tertinggi menyerupai air.",
+      "makna": "Kebajikan tertinggi menyerupai air.",
+      "asal_usul": "Ungkapan ini merupakan pembuka Bab 8 《道德经》. Teks menjelaskan bahwa air memberi manfaat tanpa bersaing dan tinggal di tempat rendah; atribusi karya kepada Laozi bersifat tradisional, sementara sejarah penyusunan teks diperdebatkan.",
+      "contoh": [
+        {
+          "hanzi": "上善若水",
+          "pinyin": "shàng shàn ruò shuǐ",
+          "id": "Kebajikan tertinggi menyerupai air."
+        },
+        {
+          "hanzi": "他做事不争名利，常常帮助别人，让人想到上善若水。",
+          "pinyin": "tā zuò shì bù zhēng míng lì cháng cháng bāng zhù bié rén ràng rén xiǎng dào shàng shàn ruò shuǐ",
+          "id": "Dia bekerja tanpa mengejar pujian dan sering membantu orang lain, mengingatkan kita pada kebajikan seperti air."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "上善",
+          "pinyin": "shàng shàn",
+          "id": "kebajikan tertinggi"
+        },
+        {
+          "hanzi": "若",
+          "pinyin": "ruò",
+          "id": "menyerupai; seperti"
+        },
+        {
+          "hanzi": "争",
+          "pinyin": "zhēng",
+          "id": "bersaing; berebut"
+        }
+      ],
+      "tema": [
+        "moral",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "tokoh": "老子 (Lǎozǐ, Laozi)",
+      "zaman": "Masa Zhou akhir (penanggalan dan sejarah tokoh diperdebatkan)",
+      "sumber_karya": "《道德经》 (Dàodéjīng, Kitab Jalan dan Kebajikan)",
+      "bab_atau_bagian": "Bab 8",
+      "status_atribusi": "umum_dikaitkan",
+      "konteks": "Ungkapan ini merupakan pembuka Bab 8 《道德经》. Teks menjelaskan bahwa air memberi manfaat tanpa bersaing dan tinggal di tempat rendah; atribusi karya kepada Laozi bersifat tradisional, sementara sejarah penyusunan teks diperdebatkan.",
+      "makna_lengkap": "Air menjadi lambang kebajikan yang bermanfaat, rendah hati, tidak memaksakan diri, dan mampu menyesuaikan keadaan.",
+      "penerapan_masa_kini": "Terapkan dengan membantu tanpa mencari pujian, bersikap rendah hati, dan menyesuaikan tindakan tanpa kehilangan prinsip.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "上善",
+          "pinyin": "shàng shàn",
+          "id": "kebajikan tertinggi"
+        },
+        {
+          "hanzi": "若",
+          "pinyin": "ruò",
+          "id": "menyerupai; seperti"
+        },
+        {
+          "hanzi": "争",
+          "pinyin": "zhēng",
+          "id": "bersaing; berebut"
+        }
+      ],
+      "terjemah_bebas": "Kebajikan tertinggi menyerupai air."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "上善若水",
+  "catatan_batch": "Lima entri sesuai daftar uji pengguna. Data asal-usul yang tidak dapat dipastikan tidak diberi atribusi historis yang tidak terverifikasi."
+}
