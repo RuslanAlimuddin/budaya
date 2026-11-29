@@ -37,6 +37,8 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Evaluasi eksternal per entri memakai keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasan.
 - Jika batch belum memenuhi standar, lakukan uji ulang sesuai instruksi evaluator; jangan membuka batch/kategori baru. Untuk uji ulang batch CY 01, gunakan nama `CY/batch_01b_hasil.json` dan 10 Hanzi yang sama.
 - Pola kesalahan yang berulang harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI; jangan mengandalkan ingatan percakapan.
+- CY batch 01b telah lulus evaluasi Claude (10/10 DITERIMA). Batch uji berikutnya adalah YY/GY/GE, masing-masing 5 entri, dan harus dievaluasi sebelum melanjutkan.
+- Usulan perubahan prompt (misalnya pendalaman asal-usul dengan nama tokoh dan pihak yang berbicara) dicatat sebagai usulan saja; jangan mengubah prompt resmi tanpa persetujuan.
 
 ## Saat mendekati batas percakapan
 1. Hentikan pekerjaan pada batas aman.
