@@ -1,0 +1,381 @@
+{
+  "kategori": "GY",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "GY-001",
+      "kategori": "GY",
+      "hanzi": "吃醋",
+      "hanzi_tradisional": null,
+      "pinyin": "chī cù",
+      "arti_harfiah": "Makan cuka.",
+      "makna": "Merasa cemburu, terutama ketika orang yang disayangi memberi perhatian kepada orang lain.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "看到男朋友一直和别人聊天，她有点吃醋了。",
+          "pinyin": "kàn dào nán péng you yī zhí hé bié rén liáo tiān tā yǒu diǎn chī cù le",
+          "id": "Melihat pacarnya terus mengobrol dengan orang lain, dia sedikit cemburu."
+        },
+        {
+          "hanzi": "你不用吃醋，我只是和同事讨论工作。",
+          "pinyin": "nǐ bù yòng chī cù wǒ zhǐ shì hé tóng shì tǎo lùn gōng zuò",
+          "id": "Kamu tidak perlu cemburu; aku hanya membahas pekerjaan dengan rekan."
+        },
+        {
+          "hanzi": "弟弟看见妈妈抱着妹妹，故意说自己吃醋了。",
+          "pinyin": "dì di kàn jiàn mā ma bào zhe mèi mei gù yì shuō zì jǐ chī cù le",
+          "id": "Adik laki-laki melihat Ibu menggendong adiknya lalu bercanda bahwa ia cemburu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "嫉妒",
+          "pinyin": "jí dù",
+          "id": "iri atau cemburu"
+        },
+        {
+          "hanzi": "同事",
+          "pinyin": "tóng shì",
+          "id": "rekan kerja"
+        }
+      ],
+      "tema": [
+        "emosi",
+        "cinta"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bentuk": "verba_objek",
+      "bisa_dipisah": true,
+      "contoh_pemisahan": "她听说他夸奖另一位同事，心里又吃了一次醋。",
+      "register": "santai",
+      "nuansa": "negatif",
+      "makna_kiasan_lengkap": "Biasanya merujuk pada kecemburuan dalam hubungan dekat, tetapi dapat pula dipakai bercanda di antara anggota keluarga atau teman. Tidak selalu berarti kecemburuan romantis.",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你怎么不说话？",
+          "pinyin": "nǐ zěn me bù shuō huà",
+          "id": "Kenapa kamu diam saja?"
+        },
+        {
+          "p": "B",
+          "hanzi": "我才没有吃醋呢。",
+          "pinyin": "wǒ cái méi yǒu chī cù ne",
+          "id": "Aku sama sekali tidak cemburu, kok."
+        }
+      ],
+      "kesalahan_umum": "Jangan mengartikannya sebagai tindakan makan atau rasa suka pada cuka; makna ungkapannya adalah cemburu."
+    },
+    {
+      "id": "GY-002",
+      "kategori": "GY",
+      "hanzi": "拍马屁",
+      "hanzi_tradisional": null,
+      "pinyin": "pāi mǎ pì",
+      "arti_harfiah": "Menepuk pantat kuda.",
+      "makna": "Menjilat atau memuji seseorang secara berlebihan demi mengambil hati atau memperoleh keuntungan.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他总是拍老板的马屁，希望得到升职机会。",
+          "pinyin": "tā zǒng shì pāi lǎo bǎn de mǎ pì xī wàng dé dào shēng zhí jī huì",
+          "id": "Dia selalu menjilat atasan karena berharap mendapat promosi."
+        },
+        {
+          "hanzi": "我不是拍你的马屁，这份报告确实做得很好。",
+          "pinyin": "wǒ bù shì pāi nǐ de mǎ pì zhè fèn bào gào què shí zuò de hěn hǎo",
+          "id": "Aku bukan sedang menjilatmu; laporan ini memang dikerjakan dengan baik."
+        },
+        {
+          "hanzi": "大家都看得出来，他只会拍马屁，却不认真做事。",
+          "pinyin": "dà jiā dōu kàn de chū lái tā zhǐ huì pāi mǎ pì què bù rèn zhēn zuò shì",
+          "id": "Semua orang melihat dia hanya pandai menjilat, tetapi tidak sungguh-sungguh bekerja."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "升职",
+          "pinyin": "shēng zhí",
+          "id": "naik jabatan"
+        },
+        {
+          "hanzi": "确实",
+          "pinyin": "què shí",
+          "id": "memang; benar-benar"
+        },
+        {
+          "hanzi": "奉承",
+          "pinyin": "fèng cheng",
+          "id": "menyanjung untuk mengambil hati"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bentuk": "verba_objek",
+      "bisa_dipisah": true,
+      "contoh_pemisahan": "他为了得到主管的支持，已经拍了主管好几次马屁。",
+      "register": "santai",
+      "nuansa": "ejekan",
+      "makna_kiasan_lengkap": "Ungkapan ini bernada negatif karena pujian diberikan untuk mengambil hati, bukan semata-mata menyampaikan penilaian tulus. Memuji secara wajar tidak otomatis disebut 拍马屁.",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "他又在夸经理了。",
+          "pinyin": "tā yòu zài kuā jīng lǐ le",
+          "id": "Dia memuji manajer lagi."
+        },
+        {
+          "p": "B",
+          "hanzi": "听起来像是在拍马屁。",
+          "pinyin": "tīng qǐ lái xiàng shì zài pāi mǎ pì",
+          "id": "Kedengarannya seperti sedang menjilat."
+        }
+      ],
+      "kesalahan_umum": "Tidak semua pujian adalah menjilat; unsur pentingnya ialah pujian berlebihan atau tidak tulus demi keuntungan."
+    },
+    {
+      "id": "GY-003",
+      "kategori": "GY",
+      "hanzi": "走后门",
+      "hanzi_tradisional": null,
+      "pinyin": "zǒu hòu mén",
+      "arti_harfiah": "Masuk melalui pintu belakang.",
+      "makna": "Memanfaatkan hubungan pribadi atau jalur tidak resmi untuk memperoleh kemudahan atau perlakuan khusus.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "这家公司招聘很公平，不允许任何人走后门。",
+          "pinyin": "zhè jiā gōng sī zhāo pìn hěn gōng píng bù yǔn xǔ rèn hé rén zǒu hòu mén",
+          "id": "Perusahaan ini merekrut secara adil dan tidak mengizinkan siapa pun memakai koneksi orang dalam."
+        },
+        {
+          "hanzi": "他没有走后门，而是通过考试进入了这所学校。",
+          "pinyin": "tā méi yǒu zǒu hòu mén ér shì tōng guò kǎo shì jìn rù le zhè suǒ xué xiào",
+          "id": "Dia tidak memakai jalur orang dalam, melainkan masuk melalui ujian."
+        },
+        {
+          "hanzi": "如果办事必须走后门，说明制度可能有问题。",
+          "pinyin": "rú guǒ bàn shì bì xū zǒu hòu mén shuō míng zhì dù kě néng yǒu wèn tí",
+          "id": "Jika urusan hanya selesai lewat koneksi, mungkin ada masalah dalam sistem."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "招聘",
+          "pinyin": "zhāo pìn",
+          "id": "merekrut"
+        },
+        {
+          "hanzi": "公平",
+          "pinyin": "gōng píng",
+          "id": "adil"
+        },
+        {
+          "hanzi": "制度",
+          "pinyin": "zhì dù",
+          "id": "sistem; tata aturan"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "moral",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bentuk": "verba_objek",
+      "bisa_dipisah": true,
+      "contoh_pemisahan": "他为了拿到合同，托熟人走了公司的后门。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "makna_kiasan_lengkap": "Ungkapan ini mengkritik cara memperoleh keuntungan dengan melangkahi prosedur terbuka. Dapat merujuk pada nepotisme, koneksi pribadi, atau perlakuan khusus yang tidak adil.",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "他怎么这么快就办好了？",
+          "pinyin": "tā zěn me zhè me kuài jiù bàn hǎo le",
+          "id": "Bagaimana dia bisa menyelesaikannya secepat itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "听说他找熟人走了后门。",
+          "pinyin": "tīng shuō tā zhǎo shú rén zǒu le hòu mén",
+          "id": "Katanya dia meminta kenalan memakai jalur orang dalam."
+        }
+      ],
+      "kesalahan_umum": "Dalam pemakaian kiasan, 后门 bukan pintu belakang secara fisik, melainkan jalur tidak resmi atau koneksi orang dalam."
+    },
+    {
+      "id": "GY-004",
+      "kategori": "GY",
+      "hanzi": "开夜车",
+      "hanzi_tradisional": null,
+      "pinyin": "kāi yè chē",
+      "arti_harfiah": "Mengemudikan kendaraan pada malam hari.",
+      "makna": "Bekerja atau belajar hingga larut malam, biasanya untuk mengejar tenggat.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "明天要交报告，我今晚得开夜车了。",
+          "pinyin": "míng tiān yào jiāo bào gào wǒ jīn wǎn děi kāi yè chē le",
+          "id": "Laporan harus dikumpulkan besok, jadi malam ini aku harus bekerja sampai larut."
+        },
+        {
+          "hanzi": "为了准备考试，他连续几天开夜车。",
+          "pinyin": "wèi le zhǔn bèi kǎo shì tā lián xù jǐ tiān kāi yè chē",
+          "id": "Demi ujian, dia belajar sampai larut beberapa hari berturut-turut."
+        },
+        {
+          "hanzi": "别总是开夜车，睡眠不足会影响身体和工作效率。",
+          "pinyin": "bié zǒng shì kāi yè chē shuì mián bù zú huì yǐng xiǎng shēn tǐ hé gōng zuò xiào lǜ",
+          "id": "Jangan terus begadang; kurang tidur memengaruhi kesehatan dan efisiensi kerja."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "连续",
+          "pinyin": "lián xù",
+          "id": "berturut-turut"
+        },
+        {
+          "hanzi": "效率",
+          "pinyin": "xiào lǜ",
+          "id": "efisiensi"
+        },
+        {
+          "hanzi": "睡眠",
+          "pinyin": "shuì mián",
+          "id": "tidur"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "kerja",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bentuk": "verba_objek",
+      "bisa_dipisah": false,
+      "contoh_pemisahan": null,
+      "register": "netral",
+      "nuansa": "netral",
+      "makna_kiasan_lengkap": "Biasanya menggambarkan kerja atau belajar sampai larut malam, sering karena tenggat atau persiapan menumpuk. Tidak otomatis berarti seseorang mengemudikan kendaraan.",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你昨天怎么睡得这么晚？",
+          "pinyin": "nǐ zuó tiān zěn me shuì de zhè me wǎn",
+          "id": "Kenapa kemarin kamu tidur begitu larut?"
+        },
+        {
+          "p": "B",
+          "hanzi": "项目快到期了，我只好开夜车。",
+          "pinyin": "xiàng mù kuài dào qī le wǒ zhǐ hǎo kāi yè chē",
+          "id": "Proyek hampir jatuh tempo, jadi aku terpaksa bekerja sampai larut."
+        }
+      ],
+      "kesalahan_umum": "Jangan menganggapnya selalu sebagai kegiatan mengemudi pada malam hari; konteks umum sering berarti lembur atau belajar hingga larut."
+    },
+    {
+      "id": "GY-005",
+      "kategori": "GY",
+      "hanzi": "炒鱿鱼",
+      "hanzi_tradisional": null,
+      "pinyin": "chǎo yóu yú",
+      "arti_harfiah": "Menumis cumi-cumi.",
+      "makna": "Memecat seseorang dari pekerjaan atau kehilangan pekerjaan karena diberhentikan.",
+      "asal_usul": "Asal-usul ungkapan ini tidak dapat dipastikan. Penjelasan populer mengaitkan cumi-cumi yang menggulung ketika dimasak dengan barang pekerja yang digulung saat meninggalkan tempat kerja, tetapi hubungan itu sebaiknya dipahami sebagai cerita penjelas populer, bukan fakta sejarah yang terbukti.",
+      "contoh": [
+        {
+          "hanzi": "公司订单减少，他担心自己会被老板炒鱿鱼。",
+          "pinyin": "gōng sī dìng dān jiǎn shǎo tā dān xīn zì jǐ huì bèi lǎo bǎn chǎo yóu yú",
+          "id": "Pesanan perusahaan berkurang, sehingga dia khawatir akan dipecat."
+        },
+        {
+          "hanzi": "如果你总是迟到，老板可能会炒你的鱿鱼。",
+          "pinyin": "rú guǒ nǐ zǒng shì chí dào lǎo bǎn kě néng huì chǎo nǐ de yóu yú",
+          "id": "Kalau kamu terus terlambat, bos mungkin akan memecatmu."
+        },
+        {
+          "hanzi": "他被炒鱿鱼以后，开始寻找新的工作机会。",
+          "pinyin": "tā bèi chǎo yóu yú yǐ hòu kāi shǐ xún zhǎo xīn de gōng zuò jī huì",
+          "id": "Setelah dipecat, dia mulai mencari kesempatan kerja baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "订单",
+          "pinyin": "dìng dān",
+          "id": "pesanan"
+        },
+        {
+          "hanzi": "迟到",
+          "pinyin": "chí dào",
+          "id": "terlambat"
+        },
+        {
+          "hanzi": "机会",
+          "pinyin": "jī huì",
+          "id": "kesempatan"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bentuk": "verba_objek",
+      "bisa_dipisah": false,
+      "contoh_pemisahan": null,
+      "register": "santai",
+      "nuansa": "negatif",
+      "makna_kiasan_lengkap": "Umumnya dipakai dalam konteks hubungan kerja, terutama ketika atasan memberhentikan karyawan. Bentuk 被炒鱿鱼 menekankan bahwa seseorang menjadi pihak yang dipecat.",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "小王今天怎么没来上班？",
+          "pinyin": "xiǎo wáng jīn tiān zěn me méi lái shàng bān",
+          "id": "Kenapa Xiao Wang tidak masuk kerja hari ini?"
+        },
+        {
+          "p": "B",
+          "hanzi": "听说他昨天被老板炒鱿鱼了。",
+          "pinyin": "tīng shuō tā zuó tiān bèi lǎo bǎn chǎo yóu yú le",
+          "id": "Katanya kemarin dia dipecat oleh bos."
+        }
+      ],
+      "kesalahan_umum": "Jangan menggunakannya untuk pengunduran diri sukarela; makna utamanya ialah diberhentikan atau dipecat."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "炒鱿鱼",
+  "catatan_batch": "Uji ulang lima entri yang sama menggunakan prompt Bagian 1 v1.2. Perbaikan difokuskan pada temuan evaluasi batch 01; asal-usul yang tidak terverifikasi tidak dipastikan sebagai fakta."
+}
