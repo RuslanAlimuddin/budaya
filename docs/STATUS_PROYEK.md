@@ -8,48 +8,52 @@ Terakhir diperbarui: 2026-11-29
 - Semua hasil budaya, dokumen pengendali, dan alat bantu disimpan di repo `budaya`.
 - Ikuti prompt kategori secara persis; jangan mengarang skema, sumber, asal-usul, atau atribusi.
 
-## Prompt yang tersedia
-`PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` memuat BLOK UMUM dan kategori:
-- CY — Chengyu (成语)
-- YY — Pepatah rakyat (谚语)
-- GY — Ungkapan sehari-hari (惯用语)
-- GE — Kata-kata bijak (格言、名言)
+## Prompt yang berlaku
+- Prompt produksi terbaru: `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md` (295 baris menurut informasi Claude; isi sudah dibaca dari repo).
+- v1.1 menggantikan prompt versi 1.0. Gunakan v1.1 untuk semua pekerjaan berikutnya pada Bagian 1.
+- `prompt/PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` adalah versi lama dan bukan acuan produksi selama v1.1 berlaku.
+- Bagian 1 mencakup CY, YY, GY, GE. Prompt Bagian 2–4 (kategori 5–16) belum tersedia/diotorisasi; jangan mengarang atau mengerjakannya.
 
-Prompt Bagian 2–4 belum ditemukan pada path yang diperiksa. Jangan mengerjakan kategori 5–16 sebelum prompt resminya diberikan.
+## Hasil batch CY 01 — evaluasi pertama
+Berkas asli: `CY/batch_01_hasil.json`  
+Pemeriksaan independen GPT: JSON sah, 10 entri, kategori CY, mode ISI, selesai=true.  
+Daftar Hanzi: 一举两得、半途而废、画蛇添足、守株待兔、掩耳盗铃、亡羊补牢、井底之蛙、一心一意、三心二意、马马虎虎.
 
-## Aturan kerja yang terkonfirmasi
-- 10 entri per batch; satu percakapan baru untuk satu batch.
-- Mode ISI atau BUAT.
-- Satu blok JSON valid sesuai skema prompt.
-- Pinyin bertanda nada; jumlah suku kata sesuai jumlah karakter Hanzi.
-- Minimal 3 contoh per entri; 2–5 kata kunci; tema harus dari daftar prompt.
-- Ketidakpastian sumber harus dinyatakan, bukan ditutupi dengan cerita rekaan.
+Hasil evaluasi Claude:
+- DITERIMA: CY-003 画蛇添足, CY-004 守株待兔, CY-006 亡羊补牢, CY-007 井底之蛙, CY-010 马马虎虎.
+- PERLU PERBAIKAN: CY-001 一举两得, CY-002 半途而废, CY-005 掩耳盗铃, CY-008 一心一意, CY-009 三心二意.
+- DITOLAK: tidak ada.
+- Kesimpulan: batch 01 **belum memenuhi standar** dan harus diuji ulang.
+- Evaluasi rinci dan tujuh pola kesalahan tersimpan di `CY/evaluasi_batch_01_claude.md`.
 
-## Hasil percobaan pertama
-Pada percakapan 2026-11-28/29, GPT menghasilkan satu keluaran CY mode ISI berisi 10 Hanzi:
-一举两得、半途而废、画蛇添足、守株待兔、掩耳盗铃、亡羊补牢、井底之蛙、一心一意、三心二意、马马虎虎。
-
-Status: **DRAF DIHASILKAN DI PERCAKAPAN — BELUM TERSIMPAN SEBAGAI FILE JSON DAN BELUM DIEVALUASI CLAUDE.**
-
-Penting: jangan menandai batch ini DITERIMA atau siap integrasi. Pengguna akan menempelkan keluaran GPT ke Claude untuk pemeriksaan mesin dan isi. Setelah hasil evaluasi tersedia, catat keputusan per entri: DITERIMA / PERLU PERBAIKAN / DITOLAK, alasan, dan pola kesalahan. Revisi metode harus dituangkan ke BLOK UMUM atau BLOK KATEGORI agar berlaku pada percakapan baru.
+## Tujuh perbaikan prompt yang sudah masuk v1.1
+1. `catatan_bunyi` null kecuali bacaan khusus.
+2. 不 selalu `bù`, 一 selalu `yī`, termasuk seluruh contoh; cek ulang.
+3. Padanan Indonesia hanya peribahasa baku yang setara; selain itu null.
+4. Sinonim/antonim hanya chengyu atau ungkapan baku yang benar-benar sepadan.
+5. `struktur` hanya pola singkat; uraian di `catatan`.
+6. Nilai `sumber` dibedakan untuk daftar pengguna + GPT, buatan GPT, dan salinan sumber internet.
+7. Kata kunci hanya kata sulit; tema lebih selektif; terjemahan contoh tidak monoton.
 
 ## Status kategori
 | Kategori | Status |
 |---|---|
-| CY — uji coba ISI 10 entri | Draf di percakapan; menunggu penyimpanan JSON dan evaluasi Claude |
+| CY — batch 01 | Tersimpan dan dievaluasi; BELUM MEMENUHI STANDAR |
+| CY — batch 01b | Menunggu pembuatan ulang memakai prompt v1.1 dalam percakapan baru |
 | YY | Belum dimulai |
 | GY | Belum dimulai |
 | GE | Belum dimulai |
 | Kategori 5–16 | Menunggu prompt resmi |
 
 ## Langkah berikutnya
-1. Ambil keluaran JSON CY ISI 10 entri dari percakapan uji coba dan simpan utuh sebagai `bahan_budaya/CY/batch_01_hasil.json`; jangan menulis ulang atau meringkas isi.
-2. Tempelkan JSON yang sama ke Claude untuk evaluasi sesuai enam aspek: bahasa, budaya, konteks pemakaian, bahasa Indonesia, struktur, keunikan.
-3. Catat keputusan satu per entri beserta alasan; pemeriksaan mesin dilakukan sebelum penilaian isi.
-4. Terapkan pola koreksi hanya melalui revisi prompt BLOK UMUM/BLOK KATEGORI dan minta pengguna menyetujui/menempelkan revisinya.
-5. Jangan memulai batch/kategori berikutnya sebelum hasil uji coba memenuhi standar.
+1. Buka percakapan ChatGPT baru.
+2. Gunakan v1.1: BLOK UMUM (B), BLOK C1 (CY), lalu MODE ISI dengan 10 Hanzi yang sama seperti batch 01.
+3. Simpan hasil sebagai `CY/batch_01b_hasil.json`; validasi JSON dan seluruh aturan v1.1.
+4. Kirim batch 01b ke Claude untuk evaluasi per entri.
+5. Jangan mulai batch baru atau meminta Bagian 2–4 sebelum uji ulang memenuhi standar.
 
 ## Dokumen pengendali
 - `docs/STATUS_PROYEK.md`
 - `docs/PANDUAN_KELANJUTAN_ANTAR_PERCAKAPAN.md`
 - `docs/LOG_PEKERJAAN.md`
+- `CY/evaluasi_batch_01_claude.md`
