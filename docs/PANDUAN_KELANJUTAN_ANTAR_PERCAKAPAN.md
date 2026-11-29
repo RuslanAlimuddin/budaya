@@ -23,6 +23,11 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Jangan mencatat basa-basi; catat keputusan, batasan, hasil, status, dan tindakan berikutnya.
 - Setelah mengubah dokumen, verifikasi commit dan cantumkan lokasi file kepada pengguna.
 
+## Versi prompt yang berlaku
+- Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
+- Untuk Bagian 1, `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md` menggantikan versi 1.0 dan menjadi acuan produksi. Jangan memakai prompt lama `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` untuk menghasilkan batch baru selama v1.1 berlaku.
+- Jangan menganggap prompt Bagian 2–4 tersedia hanya karena disebut di dalam prompt Bagian 1; tunggu berkas resmi dan instruksi pengguna.
+
 ## Prosedur batch
 - Satu batch maksimal 10 entri sesuai prompt dan dikerjakan dalam percakapan tersendiri.
 - Simpan keluaran JSON asli secara utuh; jangan diringkas atau ditulis ulang saat dipindahkan ke file.
@@ -30,6 +35,7 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Catat daftar seluruh Hanzi yang telah dipakai agar tidak duplikat.
 - Tandai dengan jujur apakah validasi otomatis dan pemeriksaan isi sudah dilakukan.
 - Evaluasi eksternal per entri memakai keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasan.
+- Jika batch belum memenuhi standar, lakukan uji ulang sesuai instruksi evaluator; jangan membuka batch/kategori baru. Untuk uji ulang batch CY 01, gunakan nama `CY/batch_01b_hasil.json` dan 10 Hanzi yang sama.
 - Pola kesalahan yang berulang harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI; jangan mengandalkan ingatan percakapan.
 
 ## Saat mendekati batas percakapan
