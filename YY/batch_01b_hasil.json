@@ -100,14 +100,14 @@
           "id": "waktu; masa"
         },
         {
-          "hanzi": "珍惜",
-          "pinyin": "zhēn xī",
-          "id": "menghargai"
+          "hanzi": "寸",
+          "pinyin": "cùn",
+          "id": "satuan panjang tradisional"
         },
         {
-          "hanzi": "期限",
-          "pinyin": "qī xiàn",
-          "id": "batas waktu"
+          "hanzi": "金",
+          "pinyin": "jīn",
+          "id": "emas"
         }
       ],
       "tema": [
@@ -162,17 +162,17 @@
         {
           "hanzi": "耕耘",
           "pinyin": "gēng yún",
-          "id": "mengolah tanah; bekerja keras"
+          "id": "mengolah tanah"
         },
         {
           "hanzi": "收获",
           "pinyin": "shōu huò",
-          "id": "memanen; memperoleh hasil"
+          "id": "menuai hasil"
         },
         {
-          "hanzi": "捷径",
-          "pinyin": "jié jìng",
-          "id": "jalan pintas"
+          "hanzi": "分",
+          "pinyin": "fēn",
+          "id": "bagian; kadar"
         }
       ],
       "tema": [
@@ -223,19 +223,19 @@
       ],
       "kata_kunci": [
         {
-          "hanzi": "尊重",
-          "pinyin": "zūn zhòng",
-          "id": "menghormati"
+          "hanzi": "种",
+          "pinyin": "zhòng",
+          "id": "menanam"
         },
         {
-          "hanzi": "冲突",
-          "pinyin": "chōng tū",
-          "id": "konflik"
+          "hanzi": "得",
+          "pinyin": "dé",
+          "id": "memperoleh; mendapatkan"
         },
         {
-          "hanzi": "收获",
-          "pinyin": "shōu huò",
-          "id": "memperoleh hasil"
+          "hanzi": "瓜",
+          "pinyin": "guā",
+          "id": "labu atau melon"
         }
       ],
       "tema": [
@@ -286,19 +286,19 @@
       ],
       "kata_kunci": [
         {
-          "hanzi": "到位",
-          "pinyin": "dào wèi",
-          "id": "tersedia pada posisi yang semestinya"
+          "hanzi": "山前",
+          "pinyin": "shān qián",
+          "id": "di depan gunung"
         },
         {
-          "hanzi": "资金",
-          "pinyin": "zī jīn",
-          "id": "dana; modal"
+          "hanzi": "必",
+          "pinyin": "bì",
+          "id": "pasti"
         },
         {
-          "hanzi": "寻找",
-          "pinyin": "xún zhǎo",
-          "id": "mencari"
+          "hanzi": "路",
+          "pinyin": "lù",
+          "id": "jalan"
         }
       ],
       "tema": [
