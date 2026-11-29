@@ -1,39 +1,29 @@
 # LOG PEKERJAAN — PERPUSTAKAAN BUDAYA MANDARIN
 
 ## 2026-11-29 — Uji coba CY ISI dan instruksi evaluasi
+- Pengguna menetapkan Claude sebagai evaluator dengan keputusan per entri: DITERIMA, PERLU PERBAIKAN, atau DITOLAK.
+- Pemeriksaan mesin mencakup JSON, kesesuaian jumlah suku kata pinyin dengan karakter, duplikasi, tema, dan kecocokan kata kunci.
+- Penilaian isi mencakup ketepatan bahasa/budaya, konteks pemakaian, kualitas bahasa Indonesia, struktur, dan keunikan.
+- Batch CY 01 pertama menghasilkan 5 diterima dan 5 perlu perbaikan. Evaluasi rinci tersimpan di `CY/evaluasi_batch_01_claude.md`.
+- Prompt v1.1 ditetapkan sebagai acuan terbaru. Repo `mandarin_app` tidak diubah.
 
-- Pengguna menetapkan Claude sebagai evaluator untuk hasil percobaan awal.
-- Evaluasi dilakukan per entri dengan keputusan DITERIMA, PERLU PERBAIKAN, atau DITOLAK disertai alasan.
-- Pemeriksaan mesin dilakukan terlebih dahulu: JSON sah, kesesuaian jumlah suku kata pinyin dengan jumlah karakter, duplikasi, dan kecocokan kata kunci dengan kamus.
-- Penilaian isi mencakup enam aspek: ketepatan bahasa, ketepatan budaya, konteks pemakaian, kualitas bahasa Indonesia, kesesuaian struktur, dan keunikan.
-- Batas kepastian evaluator: fakta budaya yang dikenal dapat dinilai; sumber/tokoh/kitab yang kurang dikenal harus ditandai perlu verifikasi, bukan diterima tanpa dasar.
-- Catatan pola kesalahan harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI agar berlaku pada percakapan baru.
-- GPT menghasilkan draf CY mode ISI untuk 10 Hanzi: 一举两得、半途而废、画蛇添足、守株待兔、掩耳盗铃、亡羊补牢、井底之蛙、一心一意、三心二意、马马虎虎.
-- Berkas batch 01 tersimpan di `CY/batch_01_hasil.json`; evaluasi Claude menyatakan 5 diterima dan 5 perlu perbaikan.
-- Tidak ada perubahan pada repo `mandarin_app`.
+## 2026-11-29 — CY batch 01b lulus
+- Pengguna menyampaikan hasil evaluasi Claude: 10 dari 10 entri CY batch 01b DITERIMA.
+- Ketujuh pola kesalahan batch 01 dinyatakan sudah hilang.
+- Claude melaporkan struktur kolom benar, pinyin sesuai, tema valid, contoh memuat idiom, seluruh 38 kemunculan 不/一 benar sebagai bù/yī, catatan_bunyi null, dan sumber MODE ISI benar.
+- Peringatan awal terhadap yì pada karakter 意 dikoreksi sebagai false positive; yì pada 意 memang benar.
+- BLOK UMUM dan C1 (CY) dinyatakan memenuhi standar.
+- Usulan menambah instruksi tentang tokoh dan pihak yang berbicara dalam asal-usul dicatat, tetapi prompt v1.1 tidak diubah tanpa persetujuan. Tema CY-003 ditunda untuk kurasi Claude; asal-usul 半途而废 tetap kosong sampai diverifikasi.
 
-## 2026-11-29 — Evaluasi Claude batch 01 dan penerapan prompt v1.1
-
-- Pengguna memberikan tautan folder prompt dan hasil batch yang sudah tersimpan di repo.
-- Diverifikasi `CY/batch_01_hasil.json`: JSON sah, kategori CY, mode ISI, 10 entri lengkap, `selesai=true`; Hanzi sesuai daftar uji.
-- Claude memutuskan 5 entri DITERIMA (CY-003, CY-004, CY-006, CY-007, CY-010), 5 PERLU PERBAIKAN (CY-001, CY-002, CY-005, CY-008, CY-009), dan tidak ada DITOLAK. Batch 01 belum memenuhi standar.
-- Tujuh pola kesalahan dan alasan per entri dicatat lengkap dalam `CY/evaluasi_batch_01_claude.md`.
-- Prompt `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md` diverifikasi sebagai acuan terbaru dan menggantikan versi 1.0.
-- Claude meminta batch 01b memakai BLOK UMUM + BLOK C1 dari v1.1 dan 10 Hanzi yang sama.
-- Bagian 2–4 tetap ditahan sampai batch uji ulang memenuhi standar.
-- Tidak ada perubahan pada repo `mandarin_app`.
-
-## 2026-11-29 — Pembuatan dan verifikasi CY batch 01b
-
-- Pengguna secara eksplisit meminta percakapan ini diperlakukan sebagai percakapan baru agar konteks tidak hilang; instruksi ini menjadi pengecualian khusus untuk uji ulang batch 01b.
-- Repo kerja diverifikasi: `RuslanAlimuddin/budaya`, branch default `main`, izin push tersedia. Repo referensi `mandarin_app` tidak disentuh.
-- Prompt resmi v1.1, panduan, status, log, batch 01, dan evaluasi Claude dibaca sebelum bekerja.
-- Dibuat `CY/batch_01b_hasil.json` dalam MODE ISI, menggunakan 10 Hanzi yang sama persis dengan batch 01.
-- File berhasil dibuat pada commit `a36b07a5b0b2a18ed05534e323483ffa94787f43`; setelah itu diambil ulang dari GitHub dan blob SHA cocok dengan hasil unggahan: `0ac7ac9096e443a54ad216ae3627ae08004d8ab5`.
-- Pemeriksaan otomatis setelah unggah: JSON sah; 10 entri; jumlah karakter dan pinyin pada semua entri cocok; semua 30 contoh memuat idiom utuh dan jumlah suku kata pinyinnya cocok dengan jumlah karakter; tidak ada nilai tema di luar daftar; `catatan_bunyi` seluruhnya null; struktur berupa pola singkat; nilai sumber sesuai MODE ISI; tidak ditemukan bentuk pinyin terlarang.
-- Pemeriksaan otomatis tidak dapat memastikan seluruh kebenaran makna, kewajaran contoh, kesepadanan sinonim/antonim, atau ketepatan sumber klasik. Bagian tersebut menunggu evaluasi manusia/Claude.
-- Status batch 01b: TERSIMPAN dan LOLOS PEMERIKSAAN MESIN AWAL; BELUM DINYATAKAN LOLOS STANDAR sampai evaluasi Claude diterima.
-- Tidak ada perubahan pada prompt resmi dan tidak ada perubahan pada repo `mandarin_app`.
+## 2026-11-29 — Pembuatan batch uji YY, GY, GE
+- Atas usulan evaluator, dibuat tiga batch kecil, masing-masing lima entri, dengan BLOK UMUM + blok kategori C2/C3/C4 dari prompt v1.1 dan MODE ISI.
+- YY: `YY/batch_01_hasil.json`, lima pepatah: 三个臭皮匠，顶个诸葛亮 / 一寸光阴一寸金 / 一分耕耘，一分收获 / 种瓜得瓜，种豆得豆 / 车到山前必有路.
+- GY: `GY/batch_01_hasil.json`, lima ungkapan: 吃醋 / 拍马屁 / 走后门 / 开夜车 / 炒鱿鱼.
+- GE: `GE/batch_01_hasil.json`, lima kutipan: 学而时习之，不亦说乎 / 三人行，必有我师焉 / 己所不欲，勿施于人 / 知之为知之，不知为不知，是知也 / 上善若水.
+- Semua file diunggah ke repo `budaya`. GE diperbarui lagi agar setiap entri memiliki minimal tiga contoh sesuai prompt.
+- Validasi pasca-unggah memeriksa parse JSON, jumlah entri, pinyin entri/contoh, dialog mini GY, tema, dan sumber MODE ISI. Ketiga file masih memerlukan evaluasi isi oleh Claude.
+- Commit awal YY: `8c466dbc8fee6e9468431a5ae7df4ddcf223764c`; GY: `b08574c437cb1dd5571896384969c2b4beb77eef`; GE diperbarui pada commit `42cc947d83932ee258319e1efeed14fe9672ae94`.
+- Tidak ada perubahan pada repo referensi `mandarin_app`.
 
 ### Langkah berikutnya
-Kirim file `CY/batch_01b_hasil.json` ke Claude. Simpan evaluasi per entri; jangan mulai batch atau kategori berikutnya sebelum hasil ini memenuhi standar.
+Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri. Jangan mulai batch kategori lain atau Bagian 2–4 sebelum hasil uji ini dinilai.
