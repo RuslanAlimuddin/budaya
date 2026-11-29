@@ -14,3 +14,19 @@
 
 ### Langkah berikutnya
 Simpan keluaran JSON asli tanpa perubahan sebagai `bahan_budaya/CY/batch_01_hasil.json`, lalu pengguna mengirimkan teks yang sama ke Claude. Tunggu evaluasi sebelum membuat batch baru.
+
+
+## 2026-11-29 — Evaluasi Claude batch 01 dan penerapan prompt v1.1
+
+- Pengguna memberikan tautan folder prompt dan hasil batch yang sudah tersimpan di repo.
+- Diverifikasi `CY/batch_01_hasil.json`: JSON sah, kategori CY, mode ISI, 10 entri lengkap, `selesai=true`; Hanzi sesuai daftar uji.
+- Claude memutuskan 5 entri DITERIMA (CY-003, CY-004, CY-006, CY-007, CY-010), 5 PERLU PERBAIKAN (CY-001, CY-002, CY-005, CY-008, CY-009), dan tidak ada DITOLAK. Batch 01 belum memenuhi standar.
+- Hasil pemeriksaan mesin yang dilaporkan Claude: jumlah suku kata pinyin sesuai jumlah Hanzi; tema valid; contoh memuat chengyu; skema sesuai prompt.
+- Tujuh pola kesalahan dan alasan per entri dicatat lengkap dalam `CY/evaluasi_batch_01_claude.md`.
+- Prompt `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md` diverifikasi sebagai acuan terbaru. Prompt ini menggantikan versi 1.0; prompt lama tidak digunakan untuk produksi berikutnya.
+- Instruksi uji ulang: percakapan ChatGPT baru, gunakan BLOK UMUM + BLOK C1 dari v1.1 dan 10 Hanzi yang sama, simpan hasil sebagai `CY/batch_01b_hasil.json`, lalu evaluasi Claude.
+- Bagian 2–4 tetap ditahan sampai batch uji ulang memenuhi standar.
+- Tidak ada perubahan pada repo `mandarin_app`.
+
+### Langkah berikutnya
+Buat batch 01b sesuai prompt v1.1 dalam percakapan baru; validasi dan simpan ke repo; kemudian minta Claude mengevaluasi. Jangan lanjut kategori/batch lain sebelum hasilnya memenuhi standar.
