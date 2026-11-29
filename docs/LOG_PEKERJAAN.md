@@ -27,3 +27,13 @@
 
 ### Langkah berikutnya
 Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri. Jangan mulai batch kategori lain atau Bagian 2–4 sebelum hasil uji ini dinilai.
+
+
+## 2026-11-29 — Uji ulang YY, GY, GE batch 01b dengan prompt v1.2
+- Mengikuti temuan evaluasi Claude atas 15 entri batch 01, dibuat ulang tiga batch kecil memakai prompt resmi `prompt/PROMPT_BUDAYA_Bagian1_v1.2.md`.
+- YY: `YY/batch_01b_hasil.json`; Hanzi sama dengan batch 01. Diperbaiki bentuk alternatif/pasangan pepatah, struktur pola kalimat, nuansa padanan, pesan moral, dan sumber kata kunci.
+- GY: `GY/batch_01b_hasil.json`; Hanzi sama dengan batch 01. Asal-usul yang tidak pasti tidak dipaksakan, pemisahan diuji ulang, contoh pemisahan diperbaiki atau dikosongkan, tanda baca dialog diperbaiki, dan kata kunci yang bukan bagian ungkapan dikosongkan.
+- GE: `GE/batch_01b_hasil.json`; Hanzi sama dengan batch 01. Semua contoh menjadi kalimat pemakaian modern, konteks dibedakan dari asal-usul, dan catatan klasik diperbaiki (termasuk 说 yuè, 知 zhì = 智, serta 子路 sebagai lawan bicara pada kutipan yang relevan).
+- Pemeriksaan otomatis: ketiga file valid JSON, masing-masing 5 entri, kolom kategori tersedia, pinyin entri/contoh/dialog GY sesuai jumlah karakter Hanzi, tidak ada contoh GE yang hanya mengulang kutipan.
+- File berhasil diunggah ke repo. Commit terakhir per file: YY `6e1ddfd57ecc4d6da914b20c4fbe16a52cac1858`; GY `cdce1847971e0572819ca6cc45c6cc34b1be5292`; GE `b93ce252cb8155e66e6e99c11b32e63098bfd8b7`.
+- Status: **MENUNGGU EVALUASI CLAUDE**. Belum memulai kategori baru atau Bagian 2.
