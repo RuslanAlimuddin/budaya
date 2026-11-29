@@ -8,8 +8,8 @@ Terakhir diperbarui: 2026-11-29
 - Ikuti prompt kategori secara persis; jangan mengarang skema, sumber, asal-usul, atau atribusi.
 
 ## Prompt yang berlaku
-- Acuan Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.1.md`.
-- v1.1 menggantikan versi 1.0. Prompt lama bukan acuan produksi.
+- Acuan Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.2.md` (revisi terbaru setelah evaluasi YY/GY/GE batch 01).
+- v1.2 menggantikan v1.1 untuk produksi dan uji ulang. Prompt lama bukan acuan produksi.
 - Bagian 1: CY, YY, GY, GE. Prompt Bagian 2–4 belum tersedia/diotorisasi; jangan mengarang atau mengerjakannya.
 - Ada usulan untuk memperjelas asal-usul dengan menyebut tokoh dan pihak yang berbicara bila diketahui. Usulan ini belum diterapkan ke prompt; tunggu keputusan pengguna/evaluator.
 
@@ -23,7 +23,7 @@ Terakhir diperbarui: 2026-11-29
 - Status CY: **BLOK UMUM dan C1 dinyatakan memenuhi standar**.
 
 ## Batch uji kategori lain — 5 entri per kategori
-Ketiga file dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daftar pengguna:
+Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daftar pengguna:
 - YY: `YY/batch_01_hasil.json` — 三个臭皮匠，顶个诸葛亮 / 一寸光阴一寸金 / 一分耕耘，一分收获 / 种瓜得瓜，种豆得豆 / 车到山前必有路.
 - GY: `GY/batch_01_hasil.json` — 吃醋 / 拍马屁 / 走后门 / 开夜车 / 炒鱿鱼.
 - GE: `GE/batch_01_hasil.json` — 学而时习之，不亦说乎 / 三人行，必有我师焉 / 己所不欲，勿施于人 / 知之为知之，不知为不知，是知也 / 上善若水.
@@ -34,7 +34,15 @@ Ketiga file dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari da
 - GE diperiksa ulang dan dilengkapi menjadi 3 contoh per entri sesuai minimum prompt.
 - Tema menggunakan nilai dari daftar resmi; `catatan_bunyi` null; sumber sesuai MODE ISI.
 - Pemeriksaan mesin bukan penilaian akhir atas kebenaran makna, kealamian, tata bahasa, asal-usul, atribusi, dan kualitas budaya.
-- Status ketiga batch: **TERUNGGAH, MENUNGGU EVALUASI CLAUDE**.
+- Status batch awal: **TERUNGGAH, MENUNGGU EVALUASI CLAUDE**.
+
+### Uji ulang batch 01b dengan prompt v1.2
+- `YY/batch_01b_hasil.json`, `GY/batch_01b_hasil.json`, dan `GE/batch_01b_hasil.json` dibuat dari lima Hanzi yang sama pada batch 01 masing-masing; tidak ada kategori atau Hanzi baru.
+- YY memperbaiki padanan peribahasa yang tidak benar-benar sepadan, menambahkan pasangan/bentuk lengkap yang dikenal pada `versi_lain`, mengubah `pola_kalimat` menjadi struktur tata bahasa, dan membedakan pesan moral serta batas pemakaian.
+- GY menghapus asal-usul yang tidak terverifikasi sebagai fakta, menguji pemisahan verba-objek, memperbaiki contoh pemisahan dan tanda baca dialog, serta mengosongkan `kata_kunci` yang tidak berasal dari ungkapan.
+- GE mengganti contoh yang hanya mengulang kutipan dengan kalimat pemakaian modern, membedakan `makna`/`makna_lengkap`/`konteks`, dan memperbaiki catatan klasik termasuk bacaan 知 zhì = 智 serta konteks 子路.
+- Pemeriksaan mesin pasca-unggah: ketiga JSON berhasil diparse; masing-masing 5 entri; seluruh kolom kategori ada; jumlah suku kata pinyin sesuai jumlah karakter Hanzi pada entri, contoh, dan dialog GY; tidak ada contoh yang hanya mengulang kutipan; semua contoh GE memuat ungkapan target.
+- Pemeriksaan mesin belum menggantikan penilaian ahli atas kewajaran bahasa, ketepatan sejarah, dan tata bahasa pemisahan. **Status 01b: TERUNGGAH, MENUNGGU EVALUASI CLAUDE.**
 
 ## Status ringkas
 | Kategori | Status |
@@ -42,12 +50,15 @@ Ketiga file dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari da
 | CY — batch 01 | Dievaluasi; belum lolos |
 | CY — batch 01b | **10/10 DITERIMA; lulus standar** |
 | YY — batch 01 | Tersimpan; menunggu evaluasi Claude |
+| YY — batch 01b | **Terunggah; menunggu evaluasi Claude** |
 | GY — batch 01 | Tersimpan; menunggu evaluasi Claude |
+| GY — batch 01b | **Terunggah; menunggu evaluasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
+| GE — batch 01b | **Terunggah; menunggu evaluasi Claude** |
 | Kategori 5–16 | Menunggu prompt resmi dan persetujuan |
 
 ## Langkah berikutnya
-1. Kirim YY, GY, dan GE batch 01 kepada Claude untuk evaluasi per entri.
+1. Kirim YY, GY, dan GE batch 01b kepada Claude untuk evaluasi per entri.
 2. Catat keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasannya.
 3. Perbaiki hanya berdasarkan temuan evaluasi, lalu validasi ulang.
 4. Jangan mulai batch berikutnya atau meminta Bagian 2–4 sampai tiga kategori uji ini memenuhi standar.
