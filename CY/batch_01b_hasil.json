@@ -1,0 +1,700 @@
+{
+  "kategori": "CY",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "CY-001",
+      "kategori": "CY",
+      "hanzi": "一举两得",
+      "hanzi_tradisional": null,
+      "pinyin": "yī jǔ liǎng dé",
+      "arti_harfiah": "Melakukan satu tindakan dan memperoleh dua hasil.",
+      "makna": "Dengan satu tindakan atau usaha, seseorang memperoleh dua manfaat sekaligus.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "骑自行车上班既能锻炼身体，又能节省交通费，真是一举两得。",
+          "pinyin": "qí zì xíng chē shàng bān jì néng duàn liàn shēn tǐ yòu néng jié shěng jiāo tōng fèi zhēn shì yī jǔ liǎng dé",
+          "id": "Pergi bekerja dengan sepeda menyehatkan tubuh sekaligus menghemat ongkos perjalanan; sekali jalan, dua manfaat didapat."
+        },
+        {
+          "hanzi": "我们把旧教室改成阅览室，这样既利用了空间，也方便学生读书，真是一举两得。",
+          "pinyin": "wǒ men bǎ jiù jiào shì gǎi chéng yuè lǎn shì zhè yàng jì lì yòng le kōng jiān yě fāng biàn xué shēng dú shū zhēn shì yī jǔ liǎng dé",
+          "id": "Kami mengubah ruang kelas lama menjadi ruang baca. Ruangan jadi terpakai dan murid lebih mudah membaca; dua keuntungan diperoleh sekaligus."
+        },
+        {
+          "hanzi": "周末我们一边打扫院子，一边整理花草，既让环境变干净，又能活动身体，真是一举两得。",
+          "pinyin": "zhōu mò wǒ men yī biān dǎ sǎo yuàn zi yī biān zhěng lǐ huā cǎo jì ràng huán jìng biàn gān jìng yòu néng huó dòng shēn tǐ zhēn shì yī jǔ liǎng dé",
+          "id": "Akhir pekan kami membersihkan halaman sambil merapikan tanaman. Lingkungan menjadi bersih dan tubuh ikut bergerak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "兼顾",
+          "pinyin": "jiān gù",
+          "id": "memperhatikan atau menangani dua hal sekaligus"
+        },
+        {
+          "hanzi": "节省",
+          "pinyin": "jié shěng",
+          "id": "menghemat"
+        }
+      ],
+      "tema": [
+        "usaha_ketekunan",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Ungkapan ini menekankan dua manfaat yang muncul dari satu tindakan yang sama. Tidak harus berarti manfaatnya sama besar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "lainnya",
+      "nuansa": "positif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menggambarkan tindakan yang efisien karena satu usaha menghasilkan dua keuntungan. Biasanya digunakan untuk memuji pilihan atau cara yang sekaligus menyelesaikan dua kebutuhan.",
+      "kapan_dipakai": "Gunakan ketika satu kegiatan memberi dua manfaat nyata, misalnya menghemat waktu sekaligus menghemat biaya.",
+      "sinonim": [
+        "一箭双雕"
+      ],
+      "antonim": [
+        "劳而无功"
+      ],
+      "kesalahan_umum": "Jangan gunakan hanya karena ada dua kegiatan yang dilakukan bersamaan; keduanya harus menghasilkan manfaat dari satu tindakan atau strategi yang sama.",
+      "padanan_peribahasa_indonesia": "Sekali merengkuh dayung, dua tiga pulau terlampaui."
+    },
+    {
+      "id": "CY-002",
+      "kategori": "CY",
+      "hanzi": "半途而废",
+      "hanzi_tradisional": null,
+      "pinyin": "bàn tú ér fèi",
+      "arti_harfiah": "Berhenti dan meninggalkan sesuatu di tengah perjalanan.",
+      "makna": "Menghentikan pekerjaan, usaha, atau rencana sebelum selesai sehingga tujuan tidak tercapai.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "学习一门语言需要耐心，不能半途而废。",
+          "pinyin": "xué xí yī mén yǔ yán xū yào nài xīn bù néng bàn tú ér fèi",
+          "id": "Belajar bahasa membutuhkan kesabaran; jangan berhenti di tengah jalan."
+        },
+        {
+          "hanzi": "工程已经完成了大半，现在放弃就太可惜了，千万不要半途而废。",
+          "pinyin": "gōng chéng yǐ jīng wán chéng le dà bàn xiàn zài fàng qì jiù tài kě xī le qiān wàn bù yào bàn tú ér fèi",
+          "id": "Proyek ini sudah hampir selesai. Sayang sekali kalau ditinggalkan sekarang; jangan sampai usaha terhenti sebelum tuntas."
+        },
+        {
+          "hanzi": "他报名参加马拉松训练后，每天坚持练习，从来没有半途而废。",
+          "pinyin": "tā bào míng cān jiā mǎ lā sōng xùn liàn hòu měi tiān jiān chí liàn xí cóng lái méi yǒu bàn tú ér fèi",
+          "id": "Setelah mendaftar latihan maraton, dia berlatih setiap hari dengan tekun dan tidak pernah menyerah sebelum selesai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "半途",
+          "pinyin": "bàn tú",
+          "id": "pertengahan perjalanan atau proses"
+        },
+        {
+          "hanzi": "废",
+          "pinyin": "fèi",
+          "id": "menghentikan; meninggalkan sehingga tidak berlanjut"
+        },
+        {
+          "hanzi": "坚持",
+          "pinyin": "jiān chí",
+          "id": "bertahan dan terus melakukan sesuatu"
+        }
+      ],
+      "tema": [
+        "usaha_ketekunan",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sering dipakai sebagai nasihat atau kritik terhadap orang yang tidak menuntaskan sesuatu. Fokusnya pada berhenti sebelum pekerjaan selesai, bukan sekadar mengganti rencana secara wajar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "lainnya",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Ungkapan ini menyatakan bahwa seseorang meninggalkan usaha ketika prosesnya belum selesai. Biasanya mengandung penilaian negatif karena ketekunan dan tujuan awal tidak dipertahankan.",
+      "kapan_dipakai": "Dipakai untuk menasihati seseorang agar menyelesaikan pendidikan, pekerjaan, latihan, atau rencana yang sudah dimulai. Dapat pula menjadi kritik ketika seseorang berulang kali tidak menuntaskan komitmennya.",
+      "sinonim": [
+        "有始无终"
+      ],
+      "antonim": [
+        "持之以恒",
+        "善始善终"
+      ],
+      "kesalahan_umum": "Tidak selalu berarti berhenti karena malas; tetapi ungkapan ini menilai tindakan meninggalkan proses sebelum tuntas, tanpa menekankan alasan yang sah seperti keadaan darurat.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-003",
+      "kategori": "CY",
+      "hanzi": "画蛇添足",
+      "hanzi_tradisional": null,
+      "pinyin": "huà shé tiān zú",
+      "arti_harfiah": "Menggambar ular lalu menambahkan kaki.",
+      "makna": "Melakukan tambahan yang tidak diperlukan sehingga sesuatu yang semula sudah baik justru menjadi buruk atau janggal.",
+      "asal_usul": "Kisah ini dikenal melalui 《战国策·齐策二》 (Zhànguó Cè, bagian Qi II). Dalam cerita tersebut, beberapa orang mendapat arak dan sepakat bahwa orang yang paling cepat menggambar ular akan meminumnya. Seseorang selesai lebih dahulu lalu menambahkan kaki pada gambarnya, padahal ular tidak berkaki. Karena tindakannya yang berlebihan itu, ia kehilangan kesempatan menikmati arak.",
+      "contoh": [
+        {
+          "hanzi": "这份报告已经很清楚了，再加一段重复的说明，反而有点画蛇添足。",
+          "pinyin": "zhè fèn bào gào yǐ jīng hěn qīng chǔ le zài jiā yī duàn chóng fù de shuō míng fǎn ér yǒu diǎn huà shé tiān zú",
+          "id": "Laporan ini sudah jelas. Menambahkan penjelasan yang berulang justru terasa berlebihan."
+        },
+        {
+          "hanzi": "做菜时调味要适量，放太多香料可能会画蛇添足。",
+          "pinyin": "zuò cài shí tiáo wèi yào shì liàng fàng tài duō xiāng liào kě néng huì huà shé tiān zú",
+          "id": "Saat memasak, bumbu harus secukupnya. Terlalu banyak rempah malah bisa merusak rasa."
+        },
+        {
+          "hanzi": "设计师删掉了多余的装饰，避免整个页面显得画蛇添足。",
+          "pinyin": "shè jì shī shān diào le duō yú de zhuāng shì bì miǎn zhěng gè yè miàn xiǎn dé huà shé tiān zú",
+          "id": "Perancang itu menghapus hiasan yang tidak perlu agar tampilan halaman tidak terkesan berlebihan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "多余",
+          "pinyin": "duō yú",
+          "id": "berlebihan; tidak diperlukan"
+        },
+        {
+          "hanzi": "装饰",
+          "pinyin": "zhuāng shì",
+          "id": "hiasan; dekorasi"
+        },
+        {
+          "hanzi": "适量",
+          "pinyin": "shì liàng",
+          "id": "dalam jumlah yang sesuai"
+        }
+      ],
+      "tema": [
+        "kehati_hatian",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dapat digunakan untuk tulisan, desain, penjelasan, ucapan, atau tindakan. Tambahan yang dimaksud bukan sekadar tambahan, melainkan sesuatu yang tidak diperlukan dan merusak hasil.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "fabel",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Mengkritik tindakan menambahkan sesuatu yang sebenarnya tidak dibutuhkan. Akibatnya, hasil yang semula sudah cukup baik menjadi tidak tepat, berlebihan, atau malah rusak.",
+      "kapan_dipakai": "Gunakan ketika seseorang menambahkan hiasan, penjelasan, aturan, atau tindakan yang tidak perlu hingga mengganggu hasil akhir.",
+      "sinonim": [
+        "多此一举"
+      ],
+      "antonim": [
+        "恰到好处"
+      ],
+      "kesalahan_umum": "Bukan berarti semua penyempurnaan itu buruk. Ungkapan ini hanya tepat jika tambahan tersebut tidak diperlukan dan membuat hasil menjadi lebih buruk.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-004",
+      "kategori": "CY",
+      "hanzi": "守株待兔",
+      "hanzi_tradisional": null,
+      "pinyin": "shǒu zhū dài tù",
+      "arti_harfiah": "Menjaga tunggul pohon sambil menunggu kelinci.",
+      "makna": "Mengandalkan keberuntungan atau cara lama yang kebetulan pernah berhasil, tanpa berusaha aktif mencari solusi.",
+      "asal_usul": "Kisahnya terdapat dalam 《韩非子·五蠹》 (Hán Fēi Zǐ, bab Wǔ Dù). Seorang petani melihat kelinci berlari dan menabrak tunggul pohon hingga mati. Setelah kejadian itu, petani tersebut berhenti bekerja di ladang dan setiap hari menunggu kelinci lain menabrak tunggul yang sama. Ia akhirnya tidak memperoleh hasil dan menjadi bahan sindiran karena menganggap kejadian kebetulan dapat terus terulang.",
+      "contoh": [
+        {
+          "hanzi": "市场变化很快，企业不能守株待兔，必须主动了解顾客的需要。",
+          "pinyin": "shì chǎng biàn huà hěn kuài qǐ yè bù néng shǒu zhū dài tù bì xū zhǔ dòng liǎo jiě gù kè de xū yào",
+          "id": "Pasar berubah dengan cepat. Perusahaan tidak bisa hanya menunggu keberuntungan; mereka harus aktif memahami kebutuhan pelanggan."
+        },
+        {
+          "hanzi": "找工作不能只在家里守株待兔，还要主动投递简历。",
+          "pinyin": "zhǎo gōng zuò bù néng zhǐ zài jiā lǐ shǒu zhū dài tù hái yào zhǔ dòng tóu dì jiǎn lì",
+          "id": "Mencari pekerjaan tidak cukup hanya menunggu di rumah; kita juga perlu aktif mengirim lamaran."
+        },
+        {
+          "hanzi": "如果只靠一次偶然的成功，以后不再学习和改进，那就是守株待兔。",
+          "pinyin": "rú guǒ zhǐ kào yī cì ǒu rán de chéng gōng yǐ hòu bù zài xué xí hé gǎi jìn nà jiù shì shǒu zhū dài tù",
+          "id": "Jika hanya mengandalkan satu keberhasilan yang kebetulan lalu tidak mau belajar dan memperbaiki diri, itu sama saja dengan menunggu keberuntungan datang lagi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "偶然",
+          "pinyin": "ǒu rán",
+          "id": "kebetulan; terjadi tanpa direncanakan"
+        },
+        {
+          "hanzi": "主动",
+          "pinyin": "zhǔ dòng",
+          "id": "berinisiatif; bertindak lebih dahulu"
+        },
+        {
+          "hanzi": "改进",
+          "pinyin": "gǎi jìn",
+          "id": "memperbaiki agar menjadi lebih baik"
+        }
+      ],
+      "tema": [
+        "usaha_ketekunan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kritik utamanya adalah pasif dan terlalu bergantung pada keberuntungan masa lalu. Tidak sama dengan menunggu secara sabar ketika memang ada alasan dan rencana yang jelas.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "fabel",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menggambarkan orang yang tidak mau berusaha dan hanya berharap kejadian beruntung yang pernah dialaminya akan terulang. Ungkapan ini juga mengkritik sikap kaku yang terus memakai cara lama meskipun keadaan sudah berubah.",
+      "kapan_dipakai": "Dipakai untuk mengkritik sikap pasif dalam mencari pekerjaan, mengembangkan usaha, atau menghadapi perubahan. Cocok ketika seseorang hanya menunggu hasil tanpa melakukan langkah nyata.",
+      "sinonim": [],
+      "antonim": [
+        "随机应变"
+      ],
+      "kesalahan_umum": "Jangan samakan dengan kesabaran atau strategi menunggu yang memang direncanakan. 守株待兔 bernada negatif karena menunggu itu menggantikan usaha, bukan bagian dari rencana yang masuk akal.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-005",
+      "kategori": "CY",
+      "hanzi": "掩耳盗铃",
+      "hanzi_tradisional": null,
+      "pinyin": "yǎn ěr dào líng",
+      "arti_harfiah": "Menutup telinga sendiri sambil mencuri lonceng.",
+      "makna": "Menipu diri sendiri dengan berpura-pura bahwa suatu kenyataan tidak ada, padahal orang lain tetap dapat mengetahuinya.",
+      "asal_usul": "Kisah yang dikenal luas ini tercantum dalam 《吕氏春秋·自知》 (Lǚshì Chūnqiū, bab Zìzhī). Ceritanya berkaitan dengan seseorang yang hendak mengambil lonceng, tetapi khawatir bunyinya terdengar. Ia menutup telinganya sendiri karena mengira dengan begitu suara lonceng tidak akan terdengar. Bentuk dalam kisah klasik sering disebut 掩耳盗钟; bentuk 掩耳盗铃 kemudian menjadi ungkapan yang lazim.",
+      "contoh": [
+        {
+          "hanzi": "明明大家都看见了错误，他却假装不知道，这不是掩耳盗铃吗？",
+          "pinyin": "míng míng dà jiā dōu kàn jiàn le cuò wù tā què jiǎ zhuāng bù zhī dào zhè bù shì yǎn ěr dào líng ma",
+          "id": "Semua orang jelas melihat kesalahan itu, tetapi dia berpura-pura tidak tahu. Bukankah itu sama saja menipu diri sendiri?"
+        },
+        {
+          "hanzi": "删除网上的评论并不能解决问题，只是掩耳盗铃。",
+          "pinyin": "shān chú wǎng shàng de píng lùn bìng bù néng jiě jué wèn tí zhǐ shì yǎn ěr dào líng",
+          "id": "Menghapus komentar di internet tidak menyelesaikan masalah; itu hanya membuat seolah-olah masalahnya tidak ada."
+        },
+        {
+          "hanzi": "如果公司不检查产品质量，只希望顾客发现不了缺陷，就是掩耳盗铃。",
+          "pinyin": "rú guǒ gōng sī bù jiǎn chá chǎn pǐn zhì liàng zhǐ xī wàng gù kè fā xiàn bù liǎo quē xiàn jiù shì yǎn ěr dào líng",
+          "id": "Jika perusahaan tidak memeriksa mutu produk dan hanya berharap pelanggan tidak menemukan cacatnya, itu sama saja menipu diri sendiri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "假装",
+          "pinyin": "jiǎ zhuāng",
+          "id": "berpura-pura"
+        },
+        {
+          "hanzi": "缺陷",
+          "pinyin": "quē xiàn",
+          "id": "cacat; kekurangan"
+        },
+        {
+          "hanzi": "解决",
+          "pinyin": "jiě jué",
+          "id": "menyelesaikan masalah"
+        }
+      ],
+      "tema": [
+        "moral",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bentuk klasik yang sering dikutip adalah 掩耳盗钟 (menutup telinga dan mencuri lonceng). Bentuk modern 掩耳盗铃 mempertahankan makna kiasannya.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "fabel",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menggambarkan usaha menutupi kenyataan dengan cara yang hanya meyakinkan diri sendiri. Orang lain tetap dapat melihat atau mengetahui masalah tersebut, sehingga tindakan menutup-nutupi itu tidak masuk akal.",
+      "kapan_dipakai": "Dipakai untuk mengkritik penyangkalan terhadap kesalahan atau masalah yang sudah jelas diketahui orang lain. Ungkapan ini bernada menyindir.",
+      "sinonim": [
+        "自欺欺人"
+      ],
+      "antonim": [
+        "实事求是"
+      ],
+      "kesalahan_umum": "Bukan sekadar merahasiakan sesuatu. Unsur pentingnya adalah seseorang mengira masalah dapat dihilangkan hanya dengan berpura-pura tidak melihat atau mendengarnya.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-006",
+      "kategori": "CY",
+      "hanzi": "亡羊补牢",
+      "hanzi_tradisional": null,
+      "pinyin": "wáng yáng bǔ láo",
+      "arti_harfiah": "Setelah domba hilang, barulah memperbaiki kandangnya.",
+      "makna": "Memperbaiki kesalahan atau mengambil tindakan pencegahan setelah masalah terjadi agar kerugian tidak berlanjut.",
+      "asal_usul": "Ungkapan ini terdapat dalam 《战国策·楚策四》 (Zhànguó Cè, bagian Chu IV), dalam nasihat yang disampaikan kepada Raja Chu. Perumpamaan tentang domba yang hilang dan kandang yang diperbaiki digunakan untuk menjelaskan bahwa tindakan setelah kerugian terjadi masih dapat berguna. Intinya bukan menyesali kejadian yang sudah lewat, melainkan mencegah kerugian berikutnya.",
+      "contoh": [
+        {
+          "hanzi": "这次考试成绩不好，但现在开始认真复习还不晚，亡羊补牢也有意义。",
+          "pinyin": "zhè cì kǎo shì chéng jì bù hǎo dàn xiàn zài kāi shǐ rèn zhēn fù xí hái bù wǎn wáng yáng bǔ láo yě yǒu yì yì",
+          "id": "Nilai ujian kali ini memang buruk, tetapi mulai belajar dengan sungguh-sungguh sekarang belum terlambat. Memperbaiki keadaan setelah kesalahan tetap ada gunanya."
+        },
+        {
+          "hanzi": "公司发现账目有问题后，马上加强审核制度，希望亡羊补牢，避免再次发生。",
+          "pinyin": "gōng sī fā xiàn zhàng mù yǒu wèn tí hòu mǎ shàng jiā qiáng shěn hé zhì dù xī wàng wáng yáng bǔ láo bì miǎn zài cì fā shēng",
+          "id": "Setelah menemukan masalah dalam pembukuan, perusahaan segera memperketat pemeriksaan agar kejadian serupa tidak terulang."
+        },
+        {
+          "hanzi": "孩子已经摔倒受伤了，家长应该检查楼梯安全，这才算亡羊补牢。",
+          "pinyin": "hái zi yǐ jīng shuāi dǎo shòu shāng le jiā zhǎng yīng gāi jiǎn chá lóu tī ān quán zhè cái suàn wáng yáng bǔ láo",
+          "id": "Anak sudah terjatuh dan terluka. Orang tua sebaiknya memeriksa keamanan tangga supaya kejadian serupa tidak terulang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "审核",
+          "pinyin": "shěn hé",
+          "id": "memeriksa dan menilai secara resmi"
+        },
+        {
+          "hanzi": "制度",
+          "pinyin": "zhì dù",
+          "id": "sistem atau aturan yang berlaku"
+        },
+        {
+          "hanzi": "避免",
+          "pinyin": "bì miǎn",
+          "id": "mencegah; menghindari"
+        }
+      ],
+      "tema": [
+        "kehati_hatian",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ungkapan ini tidak selalu menyalahkan orang yang terlambat bertindak. Justru sering dipakai untuk menegaskan bahwa perbaikan tetap bermanfaat meskipun masalah pertama sudah terjadi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "sejarah",
+      "nuansa": "positif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menjelaskan bahwa tindakan korektif yang dilakukan setelah kesalahan masih dapat mencegah kerugian lebih besar. Ungkapan ini mengandung dorongan untuk belajar dari kejadian dan segera memperbaiki penyebabnya.",
+      "kapan_dipakai": "Dipakai untuk mendorong perbaikan setelah kegagalan, kecelakaan, kesalahan administrasi, atau kelalaian. Tepat ketika tindakan berikutnya dapat mencegah masalah yang sama terulang.",
+      "sinonim": [
+        "知错能改"
+      ],
+      "antonim": [
+        "执迷不悟"
+      ],
+      "kesalahan_umum": "Jangan mengartikannya sebagai tindakan yang sepenuhnya menghapus kerugian masa lalu. Perbaikan dilakukan agar keadaan tidak semakin buruk, bukan untuk membatalkan kejadian yang sudah terjadi.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-007",
+      "kategori": "CY",
+      "hanzi": "井底之蛙",
+      "hanzi_tradisional": null,
+      "pinyin": "jǐng dǐ zhī wā",
+      "arti_harfiah": "Katak yang berada di dasar sumur.",
+      "makna": "Orang yang wawasannya sangat sempit karena hanya mengenal sebagian kecil dunia, tetapi sering tidak menyadari keterbatasan pandangannya.",
+      "asal_usul": "Gambaran katak di sumur dikenal dari 《庄子·秋水》 (Zhuāngzǐ, bab Qiūshuǐ). Dalam teks tersebut, bentuk yang muncul adalah 坎井之蛙, yaitu katak yang hidup di sumur kecil, bukan bentuk modern 井底之蛙. Kisah itu membandingkan pengalaman katak yang terbatas dengan keluasan dunia di luar sumur. Bentuk 井底之蛙 kemudian lazim dipakai untuk menyebut orang yang berpandangan sempit.",
+      "contoh": [
+        {
+          "hanzi": "如果一个人从来不接触外面的世界，就容易成为井底之蛙。",
+          "pinyin": "rú guǒ yī gè rén cóng lái bù jiē chù wài miàn de shì jiè jiù róng yì chéng wéi jǐng dǐ zhī wā",
+          "id": "Orang yang tidak pernah mengenal dunia luar mudah memiliki wawasan seperti katak di dalam tempurung."
+        },
+        {
+          "hanzi": "他只了解自己公司的情况，却评价整个行业，难免被人说成井底之蛙。",
+          "pinyin": "tā zhǐ liǎo jiě zì jǐ gōng sī de qíng kuàng què píng jià zhěng gè háng yè nán miǎn bèi rén shuō chéng jǐng dǐ zhī wā",
+          "id": "Dia hanya memahami keadaan perusahaannya sendiri, tetapi menilai seluruh industri. Tidak heran jika orang menganggap wawasannya sempit."
+        },
+        {
+          "hanzi": "多读不同国家的历史，可以帮助我们避免做井底之蛙。",
+          "pinyin": "duō dú bù tóng guó jiā de lì shǐ kě yǐ bāng zhù wǒ men bì miǎn zuò jǐng dǐ zhī wā",
+          "id": "Membaca sejarah berbagai negara membantu kita agar tidak berpandangan sempit."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "接触",
+          "pinyin": "jiē chù",
+          "id": "berhubungan atau mengenal secara langsung"
+        },
+        {
+          "hanzi": "评价",
+          "pinyin": "píng jià",
+          "id": "menilai; memberikan penilaian"
+        },
+        {
+          "hanzi": "难免",
+          "pinyin": "nán miǎn",
+          "id": "sulit dihindari; kemungkinan besar terjadi"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "sifat_watak",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bentuk klasik dalam 《庄子·秋水》 adalah 坎井之蛙. 井底之蛙 merupakan bentuk yang lebih dikenal dalam bahasa modern. Ungkapan ini dapat terdengar merendahkan jika diarahkan langsung kepada seseorang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "2+2",
+      "jenis_asal": "filsafat",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Melukiskan orang yang hanya memiliki pengalaman atau pengetahuan terbatas sehingga sulit memahami keadaan yang lebih luas. Kadang-kadang juga menyindir orang yang terlalu yakin pada pendapat sendiri meskipun wawasannya belum memadai.",
+      "kapan_dipakai": "Dipakai untuk mengkritik pandangan yang sempit atau mengingatkan pentingnya belajar dari lingkungan dan pengalaman yang lebih luas. Hindari pemakaian langsung jika dapat mempermalukan lawan bicara.",
+      "sinonim": [
+        "坐井观天"
+      ],
+      "antonim": [
+        "见多识广"
+      ],
+      "kesalahan_umum": "Bukan berarti orang tersebut tidak cerdas dalam semua bidang. Maknanya khusus pada keterbatasan wawasan atau pengalaman.",
+      "padanan_peribahasa_indonesia": "Bagai katak dalam tempurung."
+    },
+    {
+      "id": "CY-008",
+      "kategori": "CY",
+      "hanzi": "一心一意",
+      "hanzi_tradisional": null,
+      "pinyin": "yī xīn yī yì",
+      "arti_harfiah": "Satu hati dan satu pikiran.",
+      "makna": "Mencurahkan perhatian, niat, dan kesungguhan pada satu tujuan atau pekerjaan tanpa mudah teralihkan.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "准备考试的时候，她一心一意地复习，没有看手机。",
+          "pinyin": "zhǔn bèi kǎo shì de shí hou tā yī xīn yī yì de fù xí méi yǒu kàn shǒu jī",
+          "id": "Saat mempersiapkan ujian, dia belajar dengan fokus dan tidak sibuk melihat ponsel."
+        },
+        {
+          "hanzi": "他一心一意照顾父亲，细心安排每天的生活。",
+          "pinyin": "tā yī xīn yī yì zhào gù fù qīn xì xīn ān pái měi tiān de shēng huó",
+          "id": "Dia sepenuh perhatian merawat ayahnya dan mengatur kebutuhan sehari-hari dengan cermat."
+        },
+        {
+          "hanzi": "只要一心一意做好眼前的工作，就能逐步提高自己的能力。",
+          "pinyin": "zhǐ yào yī xīn yī yì zuò hǎo yǎn qián de gōng zuò jiù néng zhú bù tí gāo zì jǐ de néng lì",
+          "id": "Asalkan kita sungguh-sungguh mengerjakan tugas yang ada, kemampuan akan meningkat sedikit demi sedikit."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "安排",
+          "pinyin": "ān pái",
+          "id": "mengatur; menyusun rencana"
+        },
+        {
+          "hanzi": "逐步",
+          "pinyin": "zhú bù",
+          "id": "secara bertahap"
+        },
+        {
+          "hanzi": "能力",
+          "pinyin": "néng lì",
+          "id": "kemampuan"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "keluarga",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Dapat digunakan untuk belajar, bekerja, merawat keluarga, atau menjalankan komitmen. Ungkapan ini menekankan fokus dan kesungguhan, bukan berarti seseorang hanya boleh mempunyai satu tujuan dalam hidup.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "paralel",
+      "jenis_asal": "lainnya",
+      "nuansa": "positif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menunjukkan bahwa hati dan pikiran seseorang terarah pada hal yang sedang dikerjakan. Ungkapan ini memuji ketulusan, konsentrasi, dan kesungguhan yang tidak mudah terganggu.",
+      "kapan_dipakai": "Dipakai untuk memuji orang yang tekun dan fokus, atau menasihati seseorang agar mengerjakan sesuatu dengan sungguh-sungguh.",
+      "sinonim": [
+        "全心全意",
+        "专心致志"
+      ],
+      "antonim": [
+        "三心二意",
+        "心不在焉"
+      ],
+      "kesalahan_umum": "Tidak terbatas pada hubungan cinta atau kesetiaan kepada seseorang. Ungkapan ini juga lazim untuk pekerjaan, belajar, dan berbagai tujuan.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-009",
+      "kategori": "CY",
+      "hanzi": "三心二意",
+      "hanzi_tradisional": null,
+      "pinyin": "sān xīn èr yì",
+      "arti_harfiah": "Tiga hati dan dua pikiran.",
+      "makna": "Tidak mempunyai ketetapan hati atau fokus; perhatian mudah berpindah sehingga seseorang tidak sungguh-sungguh pada satu hal.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "学习的时候不要三心二意，先把这一章读完再休息。",
+          "pinyin": "xué xí de shí hou bù yào sān xīn èr yì xiān bǎ zhè yī zhāng dú wán zài xiū xi",
+          "id": "Saat belajar jangan mudah teralihkan. Selesaikan dahulu bab ini, baru beristirahat."
+        },
+        {
+          "hanzi": "他做事总是三心二意，所以很难按时完成任务。",
+          "pinyin": "tā zuò shì zǒng shì sān xīn èr yì suǒ yǐ hěn nán àn shí wán chéng rèn wu",
+          "id": "Dia selalu tidak fokus ketika bekerja sehingga sulit menyelesaikan tugas tepat waktu."
+        },
+        {
+          "hanzi": "如果你想学好汉语，就不能三心二意，应该每天安排固定的练习时间。",
+          "pinyin": "rú guǒ nǐ xiǎng xué hǎo hàn yǔ jiù bù néng sān xīn èr yì yīng gāi měi tiān ān pái gù dìng de liàn xí shí jiān",
+          "id": "Jika ingin menguasai bahasa Mandarin, kamu tidak boleh mudah terpecah perhatian; aturlah waktu latihan setiap hari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "按时",
+          "pinyin": "àn shí",
+          "id": "tepat waktu; sesuai jadwal"
+        },
+        {
+          "hanzi": "任务",
+          "pinyin": "rèn wu",
+          "id": "tugas; pekerjaan yang harus diselesaikan"
+        },
+        {
+          "hanzi": "固定",
+          "pinyin": "gù dìng",
+          "id": "tetap; tidak berubah"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "sifat_watak",
+        "kerja"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Sering digunakan sebagai teguran atau nasihat kepada pelajar, pekerja, atau siapa pun yang tidak konsisten. Angka tiga dan dua merupakan gambaran kiasan, bukan hitungan sebenarnya.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "paralel",
+      "jenis_asal": "lainnya",
+      "nuansa": "negatif",
+      "register": "netral",
+      "makna_kiasan_lengkap": "Menggambarkan perhatian yang terpecah dan niat yang tidak mantap. Orang yang demikian mudah berpindah dari satu hal ke hal lain sehingga pekerjaan atau tujuan sulit diselesaikan dengan baik.",
+      "kapan_dipakai": "Dipakai untuk menegur seseorang yang tidak fokus, mudah berubah keputusan, atau tidak konsisten dalam belajar dan bekerja.",
+      "sinonim": [
+        "心猿意马",
+        "心不在焉"
+      ],
+      "antonim": [
+        "一心一意",
+        "专心致志"
+      ],
+      "kesalahan_umum": "Jangan menafsirkan 三 dan 二 secara harfiah. Ungkapan ini bukan tentang jumlah hati atau pikiran, melainkan ketidakmantapan dan kurangnya fokus.",
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "CY-010",
+      "kategori": "CY",
+      "hanzi": "马马虎虎",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎ mǎ hū hū",
+      "arti_harfiah": "Kuda-kuda dan harimau-harimau (pengulangan bentuk kata 马虎).",
+      "makna": "Dalam menilai pekerjaan atau sikap, berarti ceroboh, kurang teliti, atau asal-asalan. Dalam percakapan santai sebagai jawaban tentang keadaan atau hasil, dapat berarti lumayan atau biasa saja.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "做实验不能马马虎虎，每一个数据都要认真记录。",
+          "pinyin": "zuò shí yàn bù néng mǎ mǎ hū hū měi yī gè shù jù dōu yào rèn zhēn jì lù",
+          "id": "Melakukan eksperimen tidak boleh ceroboh; setiap data harus dicatat dengan teliti."
+        },
+        {
+          "hanzi": "他检查合同太马马虎虎，结果漏掉了一个重要条款。",
+          "pinyin": "tā jiǎn chá hé tóng tài mǎ mǎ hū hū jié guǒ lòu diào le yī gè zhòng yào tiáo kuǎn",
+          "id": "Dia memeriksa kontrak dengan kurang teliti sehingga satu pasal penting terlewat."
+        },
+        {
+          "hanzi": "你最近工作怎么样？还算马马虎虎吧，基本上都按计划完成了。",
+          "pinyin": "nǐ zuì jìn gōng zuò zěn me yàng hái suàn mǎ mǎ hū hū ba jī běn shàng dōu àn jì huà wán chéng le",
+          "id": "Bagaimana pekerjaanmu belakangan ini? Lumayan, pada dasarnya semua selesai sesuai rencana."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "实验",
+          "pinyin": "shí yàn",
+          "id": "percobaan; eksperimen"
+        },
+        {
+          "hanzi": "记录",
+          "pinyin": "jì lù",
+          "id": "mencatat; rekaman catatan"
+        },
+        {
+          "hanzi": "条款",
+          "pinyin": "tiáo kuǎn",
+          "id": "pasal atau ketentuan dalam dokumen"
+        }
+      ],
+      "tema": [
+        "sifat_watak",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Makna ditentukan oleh konteks. Jika menerangkan cara mengerjakan tugas, biasanya bernilai negatif; jika menjadi jawaban santai tentang keadaan atau hasil, dapat bermakna 'lumayan' atau 'biasa saja'.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jumlah_karakter": 4,
+      "struktur": "AABB",
+      "jenis_asal": "lainnya",
+      "nuansa": "negatif",
+      "register": "sehari-hari",
+      "makna_kiasan_lengkap": "Sebagai penilaian terhadap pekerjaan, ungkapan ini menyatakan bahwa seseorang kurang cermat dan tidak memberi perhatian yang cukup pada detail. Dalam percakapan informal, ungkapan yang sama dapat melembutkan jawaban menjadi 'lumayan' atau 'tidak istimewa'.",
+      "kapan_dipakai": "Dipakai dalam percakapan sehari-hari untuk mengkritik pekerjaan yang kurang teliti atau menjawab pertanyaan tentang keadaan secara sederhana. Perhatikan konteks agar tidak salah memahami nuansanya.",
+      "sinonim": [
+        "粗心大意"
+      ],
+      "antonim": [
+        "一丝不苟"
+      ],
+      "kesalahan_umum": "Jangan selalu menerjemahkannya sebagai 'asal-asalan'. Dalam jawaban seperti 还算马马虎虎吧, maknanya dapat netral, yaitu hasilnya lumayan atau cukup.",
+      "padanan_peribahasa_indonesia": null
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "马马虎虎",
+  "catatan_batch": "Sepuluh Hanzi mengikuti daftar pengguna pada batch 01. Asal-usul hanya diisi untuk kisah klasik yang dapat diidentifikasi; bentuk sumber klasik yang berbeda dari idiom modern dijelaskan dalam catatan."
+}
