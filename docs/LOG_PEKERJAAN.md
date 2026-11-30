@@ -46,5 +46,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - ER: seluruh baris null; MG: seluruh bait_utama null. Keputusan konservatif karena status versi lirik/aransemen belum dipastikan. Tidak menyalin lirik yang berpotensi dilindungi.
 - XH: 外甥打灯笼——照舅 dan 孔夫子搬家——净是书 dicatat sebagai 谐音 dengan pasangan bunyi; delapan lainnya sebagai 寓意.
 - Validasi otomatis: JSON sah; jumlah entri tepat; minimal tiga contoh; pinyin cocok dengan Hanzi pada entri, contoh, dialog, dan cerita ulang; 不 dan 一 dicek; YU memiliki 5–8 kalimat cerita ulang; kata_kunci minimal dua; teks lirik kosong ketika status hak cipta bukan domain publik.
-- Commit file terakhir saat log ini dibuat: YU 23c3b28b5b356cd91b24ffc1b9c18052f03b6fb9; ER 0efff7680e20be819c2afce10a2a965ee0f2e1b9; XH 5079532a3c4e4d4d5b1125c17ee236f5bc7ac3de; MG 2cf3c169a245704308c9c87cc272e88eee71284a.
+- Commit file terakhir saat log ini dibuat: YU 23c3b28b5b356cd91b24ffc1b9c18052f03b6fb9; ER 0efff7680e20be819c2afce10a2a965ee0f2e1b9; XH f1b910f7166aacf2e325854697908dbf2d749eb4; MG 2cf3c169a245704308c9c87cc272e88eee71284a.
 - Status: Bagian 2 batch 01 terunggah dan menunggu evaluasi Claude. Validasi mesin tidak menggantikan evaluasi ahli.
