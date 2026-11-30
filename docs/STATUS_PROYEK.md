@@ -1,6 +1,6 @@
 # STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
 
-Terakhir diperbarui: 2026-11-29
+Terakhir diperbarui: 2026-11-30
 
 ## Tujuan dan batas repo
 - Repo kerja: https://github.com/RuslanAlimuddin/budaya
@@ -8,10 +8,10 @@ Terakhir diperbarui: 2026-11-29
 - Ikuti prompt kategori secara persis; jangan mengarang skema, sumber, asal-usul, atau atribusi.
 
 ## Prompt yang berlaku
-- Acuan Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.2.md` (revisi terbaru setelah evaluasi YY/GY/GE batch 01).
-- v1.2 menggantikan v1.1 untuk produksi dan uji ulang. Prompt lama bukan acuan produksi.
-- Bagian 1: CY, YY, GY, GE. Prompt Bagian 2–4 belum tersedia/diotorisasi; jangan mengarang atau mengerjakannya.
-- Ada usulan untuk memperjelas asal-usul dengan menyebut tokoh dan pihak yang berbicara bila diketahui. Usulan ini belum diterapkan ke prompt; tunggu keputusan pengguna/evaluator.
+- Acuan final Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.3.md`; v1.3 menggantikan v1.2.
+- Prompt Bagian 2: `prompt/PROMPT_BUDAYA_Bagian2_Kategori_5-8.md`, digunakan bersama BLOK UMUM v1.3 dan aturan tambahan Bagian 2.
+- Bagian 1 (CY, YY, GY, GE) dinyatakan lulus oleh Claude pada 2026-11-30: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Dua koreksi GY dan penyesuaian kata_kunci GY dikerjakan Claude saat kurasi, tanpa mengulang batch.
+- Bagian 2 (YU, ER, XH, MG) sedang dalam tahap uji batch 01; jangan mulai Bagian 3–4 sebelum evaluasi Claude.
 
 ## CY — batch 01 dan 01b
 - `CY/batch_01_hasil.json`: evaluasi Claude pertama menghasilkan 5 DITERIMA dan 5 PERLU PERBAIKAN; batch pertama belum lolos.
@@ -55,10 +55,32 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | GY — batch 01b | **Terunggah; menunggu evaluasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
 | GE — batch 01b | **Terunggah; menunggu evaluasi Claude** |
-| Kategori 5–16 | Menunggu prompt resmi dan persetujuan |
+| YU — batch 01 | Terunggah; menunggu evaluasi Claude |
+| ER — batch 01 | Terunggah; menunggu evaluasi Claude |
+| XH — batch 01 | Terunggah; menunggu evaluasi Claude |
+| MG — batch 01 | Terunggah; menunggu evaluasi Claude |
+| Kategori 9–16 | Menunggu hasil uji Bagian 2 dan prompt resmi |
 
 ## Langkah berikutnya
-1. Kirim YY, GY, dan GE batch 01b kepada Claude untuk evaluasi per entri.
-2. Catat keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasannya.
-3. Perbaiki hanya berdasarkan temuan evaluasi, lalu validasi ulang.
-4. Jangan mulai batch berikutnya atau meminta Bagian 2–4 sampai tiga kategori uji ini memenuhi standar.
+1. Kirim YU, ER, XH, dan MG batch 01 kepada Claude untuk evaluasi per entri.
+2. Periksa khusus kesetiaan cerita klasik YU, kehati-hatian hak cipta ER/MG, dan kebenaran permainan bunyi XH.
+3. Catat keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasannya.
+4. Jangan mulai Bagian 3 atau batch besar sebelum empat kategori uji Bagian 2 memenuhi standar.
+
+
+## Bagian 1 — keputusan akhir Claude (2026-11-30)
+- YY/GY/GE batch 01b: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Claude menyatakan Bagian 1 memenuhi standar.
+- YY: 5/5 diterima. Catatan YY-005: frasa tentang perahu perlu dimaknai sebagai perahu akan lurus dengan sendirinya.
+- GE: 5/5 diterima.
+- GY-001 s.d. GY-003 diterima. GY-004 开夜车 dan GY-005 炒鱿鱼 perlu koreksi saat kurasi. Claude juga akan mengisi kata_kunci GY yang sesuai.
+- Tidak mengulang batch Bagian 1. Koreksi GY tersebut menjadi pekerjaan kurasi Claude.
+
+## Bagian 2 — batch uji 01
+- Prompt yang dipakai: BLOK UMUM v1.3 dari prompt/PROMPT_BUDAYA_Bagian1_v1.3.md, ditambah aturan dan blok kategori dari prompt/PROMPT_BUDAYA_Bagian2_Kategori_5-8.md.
+- YU/batch_01_hasil.json: 5 fabel/cerita moral.
+- ER/batch_01_hasil.json: 5 lagu/rima anak. Semua teks lagu dikosongkan karena versi teks atau status hak cipta belum dipastikan.
+- XH/batch_01_hasil.json: 10 xiehouyu; dua jenis 谐音 mencantumkan pasangan bunyi, delapan lainnya menjelaskan perumpamaan.
+- MG/batch_01_hasil.json: 5 lagu rakyat. Semua bait dikosongkan; status hak cipta ditandai hati-hati sesuai riwayat versi modern atau ketidakpastian versi populer.
+- Pemeriksaan otomatis: 4 file valid JSON; jumlah entri tepat (YU 5, ER 5, XH 10, MG 5); contoh minimal 3 per entri; pinyin sesuai jumlah Hanzi; 不 dan 一 diperiksa; YU versi sederhana 5–8 kalimat; teks lagu kosong bila status bukan domain publik; kata_kunci minimal 2; tanda baca Indonesia diperiksa.
+- Pemeriksaan mesin bukan validasi ahli. Kebenaran sumber, kewajaran kalimat, ketepatan cerita, permainan bunyi XH, dan status hak cipta tetap perlu ditinjau Claude.
+- Status: TERUNGGAH, MENUNGGU EVALUASI CLAUDE.
