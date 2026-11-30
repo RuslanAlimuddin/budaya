@@ -1,0 +1,743 @@
+{
+  "kategori": "XH",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "XH-001",
+      "kategori": "XH",
+      "hanzi": "外甥打灯笼——照舅",
+      "hanzi_tradisional": null,
+      "pinyin": "wài sheng dǎ dēng long —— zhào jiù",
+      "arti_harfiah": "外甥打灯笼 — 照舅",
+      "makna": "照舅与照旧同音，表示事情仍按原样进行。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他问我事情有没有变化，我回答一切照旧。",
+          "pinyin": "tā wèn wǒ shì qíng yǒu méi yǒu biàn huà wǒ huí dá yī qiè zhào jiù",
+          "id": "Ia bertanya apakah ada perubahan, dan saya menjawab semuanya tetap seperti biasa."
+        },
+        {
+          "hanzi": "外甥打灯笼——照舅，常用来形容情况没有改变。",
+          "pinyin": "wài sheng dǎ dēng long zhào jiù cháng yòng lái xíng róng qíng kuàng méi yǒu gǎi biàn",
+          "id": "Ungkapan ini dipakai untuk menggambarkan keadaan yang tidak berubah."
+        },
+        {
+          "hanzi": "这次安排还是照旧进行。",
+          "pinyin": "zhè cì ān pái hái shì zhào jiù jìn xíng",
+          "id": "Pengaturan kali ini tetap dilaksanakan seperti biasa。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "外甥打灯笼",
+        "pinyin": "wài sheng dǎ dēng long",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "照舅",
+        "pinyin": "zhào jiù",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "谐音",
+      "kunci_permainan_kata": "舅 jiù 与 旧 jiù 同音，借“照旧”表达仍然如常。",
+      "pasangan_bunyi": [
+        {
+          "karakter_di_teks": "舅",
+          "pinyin": "jiù",
+          "karakter_dimaksud": "旧",
+          "pinyin_dimaksud": "jiù"
+        }
+      ],
+      "makna_kiasan": "照舅与照旧同音，表示事情仍按原样进行。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "情况没有改变，或事情仍照原来的方式进行。",
+      "register": "netral",
+      "nuansa": "humor",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“外甥打灯笼”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào wài sheng dǎ dēng long hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“照舅”。",
+          "pinyin": "hòu miàn shì zhào jiù",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-002",
+      "kategori": "XH",
+      "hanzi": "孔夫子搬家——净是书",
+      "hanzi_tradisional": null,
+      "pinyin": "kǒng fū zǐ bān jiā —— jìng shì shū",
+      "arti_harfiah": "孔夫子搬家 — 净是书",
+      "makna": "书与输同音，借“书”表达“输”，用于调侃连续失败。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他考试又没及格，朋友开玩笑说净是书。",
+          "pinyin": "tā kǎo shì yòu méi jí gé péng you kāi wán xiào shuō jìng shì shū",
+          "id": "Ia kembali tidak lulus ujian, lalu temannya bercanda dengan ungkapan tersebut."
+        },
+        {
+          "hanzi": "孔夫子搬家——净是书，是利用书和输的同音。",
+          "pinyin": "kǒng fū zǐ bān jiā jìng shì shū shì lì yòng shū hé shū de tóng yīn",
+          "id": "Ungkapan ini memanfaatkan bunyi sama antara 书 dan 输."
+        },
+        {
+          "hanzi": "这支球队连续输了三场比赛。",
+          "pinyin": "zhè zhī qiú duì lián xù shū le sān chǎng bǐ sài",
+          "id": "Tim ini kalah dalam tiga pertandingan berturut-turut。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "孔夫子搬家",
+        "pinyin": "kǒng fū zǐ bān jiā",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "净是书",
+        "pinyin": "jìng shì shū",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "谐音",
+      "kunci_permainan_kata": "书 shū 与 输 shū 同音，借声音表达“输”。",
+      "pasangan_bunyi": [
+        {
+          "karakter_di_teks": "书",
+          "pinyin": "shū",
+          "karakter_dimaksud": "输",
+          "pinyin_dimaksud": "shū"
+        }
+      ],
+      "makna_kiasan": "书与输同音，借“书”表达“输”，用于调侃连续失败。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "用于调侃接连失败或结果不理想。",
+      "register": "santai",
+      "nuansa": "humor",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“孔夫子搬家”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào kǒng fū zǐ bān jiā hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“净是书”。",
+          "pinyin": "hòu miàn shì jìng shì shū",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-003",
+      "kategori": "XH",
+      "hanzi": "小葱拌豆腐——一清二白",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo cōng bàn dòu fu —— yī qīng èr bái",
+      "arti_harfiah": "小葱拌豆腐 — 一清二白",
+      "makna": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "这份账目一清二白，没有任何问题。",
+          "pinyin": "zhè fèn zhàng mù yī qīng èr bái méi yǒu rèn hé wèn tí",
+          "id": "Pembukuan ini sangat jelas dan tidak memiliki masalah."
+        },
+        {
+          "hanzi": "小葱拌豆腐——一清二白，常用来形容清楚明白。",
+          "pinyin": "xiǎo cōng bàn dòu fu yī qīng èr bái cháng yòng lái xíng róng qīng chu míng bái",
+          "id": "Ungkapan ini digunakan untuk menggambarkan sesuatu yang bersih dan jelas."
+        },
+        {
+          "hanzi": "他把事情的经过解释得一清二白。",
+          "pinyin": "tā bǎ shì qíng de jīng guò jiě shì de yī qīng èr bái",
+          "id": "Ia menjelaskan seluruh kejadian dengan sangat jelas。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "小葱拌豆腐",
+        "pinyin": "xiǎo cōng bàn dòu fu",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "一清二白",
+        "pinyin": "yī qīng èr bái",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Warna hijau daun bawang dan putih tahu membentuk gambaran sesuatu yang terang dan bersih.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Menyatakan perkara atau posisi seseorang sangat jelas dan bersih。",
+      "register": "netral",
+      "nuansa": "positif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“小葱拌豆腐”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào xiǎo cōng bàn dòu fu hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“一清二白”。",
+          "pinyin": "hòu miàn shì yī qīng èr bái",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-004",
+      "kategori": "XH",
+      "hanzi": "哑巴吃黄连——有苦说不出",
+      "hanzi_tradisional": null,
+      "pinyin": "yǎ ba chī huáng lián —— yǒu kǔ shuō bù chū",
+      "arti_harfiah": "哑巴吃黄连 — 有苦说不出",
+      "makna": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "受了委屈，他却有苦说不出。",
+          "pinyin": "shòu le wěi qu tā què yǒu kǔ shuō bù chū",
+          "id": "Ia diperlakukan tidak adil, tetapi tidak mampu mengungkapkan penderitaannya."
+        },
+        {
+          "hanzi": "哑巴吃黄连——有苦说不出，形容心里很难受。",
+          "pinyin": "yǎ ba chī huáng lián yǒu kǔ shuō bù chū xíng róng xīn lǐ hěn nán shòu",
+          "id": "Ungkapan ini menggambarkan perasaan pahit yang tidak dapat diutarakan."
+        },
+        {
+          "hanzi": "他想解释，可是没有机会开口。",
+          "pinyin": "tā xiǎng jiě shì kě shì méi yǒu jī huì kāi kǒu",
+          "id": "Ia ingin menjelaskan, tetapi tidak mendapat kesempatan berbicara。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "哑巴吃黄连",
+        "pinyin": "yǎ ba chī huáng lián",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "有苦说不出",
+        "pinyin": "yǒu kǔ shuō bù chū",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "黄连 rasanya sangat pahit; gambaran ini menyatakan kesulitan yang tidak dapat diceritakan atau dibela.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Ketika seseorang mengalami kesulitan atau ketidakadilan tetapi sulit menjelaskan atau membela diri。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“哑巴吃黄连”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào yǎ ba chī huáng lián hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“有苦说不出”。",
+          "pinyin": "hòu miàn shì yǒu kǔ shuō bù chū",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-005",
+      "kategori": "XH",
+      "hanzi": "泥菩萨过河——自身难保",
+      "hanzi_tradisional": null,
+      "pinyin": "ní pú sà guò hé —— zì shēn nán bǎo",
+      "arti_harfiah": "泥菩萨过河 — 自身难保",
+      "makna": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他自己的麻烦还没解决，真是自身难保。",
+          "pinyin": "tā zì jǐ de má fan hái méi jiě jué zhēn shì zì shēn nán bǎo",
+          "id": "Masalahnya sendiri belum selesai; ia bahkan tidak mampu menjaga dirinya."
+        },
+        {
+          "hanzi": "泥菩萨过河——自身难保，说明自己也处在危险中。",
+          "pinyin": "ní pú sà guò hé zì shēn nán bǎo shuō míng zì jǐ yě chǔ zài wēi xiǎn zhōng",
+          "id": "Ungkapan ini menjelaskan bahwa dirinya sendiri sedang berada dalam bahaya."
+        },
+        {
+          "hanzi": "目前公司资金紧张，暂时无法帮助其他项目。",
+          "pinyin": "mù qián gōng sī zī jīn jǐn zhāng zàn shí wú fǎ bāng zhù qí tā xiàng mù",
+          "id": "Saat ini dana perusahaan terbatas sehingga belum bisa membantu proyek lain。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "泥菩萨过河",
+        "pinyin": "ní pú sà guò hé",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "自身难保",
+        "pinyin": "zì shēn nán bǎo",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Patung tanah liat mudah hancur terkena air, sehingga tidak dapat melindungi pihak lain.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Menggambarkan pihak yang sedang terlalu kesulitan untuk membantu orang lain。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“泥菩萨过河”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào ní pú sà guò hé hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“自身难保”。",
+          "pinyin": "hòu miàn shì zì shēn nán bǎo",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-006",
+      "kategori": "XH",
+      "hanzi": "擀面杖吹火——一窍不通",
+      "hanzi_tradisional": null,
+      "pinyin": "gǎn miàn zhàng chuī huǒ —— yī qiào bù tōng",
+      "arti_harfiah": "擀面杖吹火 — 一窍不通",
+      "makna": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "我对电脑维修一窍不通。",
+          "pinyin": "wǒ duì diàn nǎo wéi xiū yī qiào bù tōng",
+          "id": "Saya sama sekali tidak memahami perbaikan komputer."
+        },
+        {
+          "hanzi": "擀面杖吹火——一窍不通，是一种形象的说法。",
+          "pinyin": "gǎn miàn zhàng chuī huǒ yī qiào bù tōng shì yī zhǒng xíng xiàng de shuō fǎ",
+          "id": "Ungkapan ini merupakan cara kiasan untuk menyatakan tidak paham sama sekali."
+        },
+        {
+          "hanzi": "他第一次接触这个软件，很多功能都不懂。",
+          "pinyin": "tā dì yī cì jiē chù zhè ge ruǎn jiàn hěn duō gōng néng dōu bù dǒng",
+          "id": "Ia baru pertama kali memakai perangkat lunak ini dan belum memahami banyak fiturnya。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "擀面杖吹火",
+        "pinyin": "gǎn miàn zhàng chuī huǒ",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "一窍不通",
+        "pinyin": "yī qiào bù tōng",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "擀面杖 tidak berlubang seperti pipa; gambaran tersebut menjadi kiasan ketidakpahaman total.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Menyebut ketidakpahaman total, biasanya dengan nada mencela atau bercanda。",
+      "register": "santai",
+      "nuansa": "ejekan",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“擀面杖吹火”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào gǎn miàn zhàng chuī huǒ hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“一窍不通”。",
+          "pinyin": "hòu miàn shì yī qiào bù tōng",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-007",
+      "kategori": "XH",
+      "hanzi": "秀才遇到兵——有理说不清",
+      "hanzi_tradisional": null,
+      "pinyin": "xiù cái yù dào bīng —— yǒu lǐ shuō bù qīng",
+      "arti_harfiah": "秀才遇到兵 — 有理说不清",
+      "makna": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "跟不愿意听的人讲道理，有时真是有理说不清。",
+          "pinyin": "gēn bù yuàn yì tīng de rén jiǎng dào lǐ yǒu shí zhēn shì yǒu lǐ shuō bù qīng",
+          "id": "Menjelaskan alasan kepada orang yang tidak mau mendengar kadang tidak membuahkan hasil."
+        },
+        {
+          "hanzi": "秀才遇到兵——有理说不清，表现了沟通的困难。",
+          "pinyin": "xiù cái yù dào bīng yǒu lǐ shuō bù qīng biǎo xiàn le gōu tōng de kùn nán",
+          "id": "Ungkapan ini menggambarkan sulitnya komunikasi."
+        },
+        {
+          "hanzi": "双方都不肯听对方的话，争论一直没有结果。",
+          "pinyin": "shuāng fāng dōu bù kěn tīng duì fāng de huà zhēng lùn yī zhí méi yǒu jié guǒ",
+          "id": "Kedua pihak tidak mau mendengarkan satu sama lain sehingga perdebatan tidak berakhir。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "秀才遇到兵",
+        "pinyin": "xiù cái yù dào bīng",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "有理说不清",
+        "pinyin": "yǒu lǐ shuō bù qīng",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Ungkapan ini menggambarkan ketimpangan antara penjelasan masuk akal dan lawan bicara yang tidak bersedia mendengarkan.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Ketika berdebat dengan orang yang tidak mau mendengar alasan。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“秀才遇到兵”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào xiù cái yù dào bīng hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“有理说不清”。",
+          "pinyin": "hòu miàn shì yǒu lǐ shuō bù qīng",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-008",
+      "kategori": "XH",
+      "hanzi": "竹篮打水——一场空",
+      "hanzi_tradisional": null,
+      "pinyin": "zhú lán dǎ shuǐ —— yī cháng kōng",
+      "arti_harfiah": "竹篮打水 — 一场空",
+      "makna": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他花了很多时间准备，最后却竹篮打水一场空。",
+          "pinyin": "tā huā le hěn duō shí jiān zhǔn bèi zuì hòu què zhú lán dǎ shuǐ yī cháng kōng",
+          "id": "Ia menghabiskan banyak waktu untuk persiapan, tetapi akhirnya usahanya sia-sia."
+        },
+        {
+          "hanzi": "竹篮打水——一场空，常用来形容白费力气。",
+          "pinyin": "zhú lán dǎ shuǐ yī cháng kōng cháng yòng lái xíng róng bái fèi lì qi",
+          "id": "Ungkapan ini digunakan untuk menggambarkan usaha yang terbuang percuma."
+        },
+        {
+          "hanzi": "没有计划就开始工作，可能会浪费时间。",
+          "pinyin": "méi yǒu jì huà jiù kāi shǐ gōng zuò kě néng huì làng fèi shí jiān",
+          "id": "Mulai bekerja tanpa rencana dapat membuang waktu。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "竹篮打水",
+        "pinyin": "zhú lán dǎ shuǐ",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "一场空",
+        "pinyin": "yī cháng kōng",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Keranjang bambu tidak dapat menahan air, sehingga usaha mengambil air dengannya sia-sia.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Menggambarkan usaha yang sia-sia atau hasil yang tidak dapat dipertahankan。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“竹篮打水”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào zhú lán dǎ shuǐ hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“一场空”。",
+          "pinyin": "hòu miàn shì yī cháng kōng",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-009",
+      "kategori": "XH",
+      "hanzi": "老鼠过街——人人喊打",
+      "hanzi_tradisional": null,
+      "pinyin": "lǎo shǔ guò jiē —— rén rén hǎn dǎ",
+      "arti_harfiah": "老鼠过街 — 人人喊打",
+      "makna": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "那个骗子被大家发现后，成了人人喊打的对象。",
+          "pinyin": "nà ge piàn zi bèi dà jiā fā xiàn hòu chéng le rén rén hǎn dǎ de duì xiàng",
+          "id": "Setelah penipu itu terbongkar, ia menjadi sasaran kecaman semua orang."
+        },
+        {
+          "hanzi": "老鼠过街——人人喊打，形容一个人非常招人讨厌。",
+          "pinyin": "lǎo shǔ guò jiē rén rén hǎn dǎ xíng róng yī ge rén fēi cháng zhāo rén tǎo yàn",
+          "id": "Ungkapan ini menggambarkan orang yang sangat dibenci."
+        },
+        {
+          "hanzi": "他的行为伤害了很多人，所以受到批评。",
+          "pinyin": "tā de xíng wéi shāng hài le hěn duō rén suǒ yǐ shòu dào pī píng",
+          "id": "Perbuatannya menyakiti banyak orang sehingga ia mendapat kritik。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "老鼠过街",
+        "pinyin": "lǎo shǔ guò jiē",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "人人喊打",
+        "pinyin": "rén rén hǎn dǎ",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Tikus yang dikejar orang banyak menggambarkan kecaman sosial yang luas.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Menggambarkan orang atau perilaku yang sangat tidak disukai masyarakat。",
+      "register": "netral",
+      "nuansa": "negatif",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“老鼠过街”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào lǎo shǔ guò jiē hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“人人喊打”。",
+          "pinyin": "hòu miàn shì rén rén hǎn dǎ",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    },
+    {
+      "id": "XH-010",
+      "kategori": "XH",
+      "hanzi": "黄鼠狼给鸡拜年——没安好心",
+      "hanzi_tradisional": null,
+      "pinyin": "huáng shǔ láng gěi jī bài nián —— méi ān hǎo xīn",
+      "arti_harfiah": "黄鼠狼给鸡拜年 — 没安好心",
+      "makna": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya。",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他突然送来礼物，我担心他没安好心。",
+          "pinyin": "tā tū rán sòng lái lǐ wù wǒ dān xīn tā méi ān hǎo xīn",
+          "id": "Ia tiba-tiba memberi hadiah, dan saya khawatir ada maksud tersembunyi."
+        },
+        {
+          "hanzi": "黄鼠狼给鸡拜年——没安好心，常用来提醒别人小心假意的好意。",
+          "pinyin": "huáng shǔ láng gěi jī bài nián méi ān hǎo xīn cháng yòng lái tí xǐng bié rén xiǎo xīn jiǎ yì de hǎo yì",
+          "id": "Ungkapan ini mengingatkan orang agar waspada terhadap keramahan yang tidak tulus."
+        },
+        {
+          "hanzi": "他表面上很热情，实际上另有打算。",
+          "pinyin": "tā biǎo miàn shàng hěn rè qíng shí jì shàng lìng yǒu dǎ suàn",
+          "id": "Di permukaan ia tampak ramah, tetapi sebenarnya memiliki rencana lain。"
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "bahasa",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "bagian_depan": {
+        "hanzi": "黄鼠狼给鸡拜年",
+        "pinyin": "huáng shǔ láng gěi jī bài nián",
+        "id": "Bagian pembuka yang membangun gambaran."
+      },
+      "bagian_belakang": {
+        "hanzi": "没安好心",
+        "pinyin": "méi ān hǎo xīn",
+        "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
+      },
+      "jenis": "寓意",
+      "kunci_permainan_kata": "Musang adalah pemangsa ayam; keramahan musang kepada ayam menjadi gambaran niat buruk yang disembunyikan.",
+      "pasangan_bunyi": [],
+      "makna_kiasan": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya。",
+      "bisa_dipotong": true,
+      "kapan_dipakai": "Mencurigai keramahan seseorang yang mungkin menyembunyikan niat buruk。",
+      "register": "santai",
+      "nuansa": "ejekan",
+      "daerah_dikenal": "umum",
+      "dialog_mini": [
+        {
+          "p": "A",
+          "hanzi": "你知道“黄鼠狼给鸡拜年”后面怎么说吗？",
+          "pinyin": "nǐ zhī dào huáng shǔ láng gěi jī bài nián hòu miàn zěn me shuō ma",
+          "id": "Tahukah kamu bagaimana kelanjutan ungkapan itu?"
+        },
+        {
+          "p": "B",
+          "hanzi": "后面是“没安好心”。",
+          "pinyin": "hòu miàn shì méi ān hǎo xīn",
+          "id": "Bagian akhirnya adalah ungkapan tersebut."
+        }
+      ],
+      "padanan_peribahasa_indonesia": null
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "黄鼠狼给鸡拜年——没安好心",
+  "catatan_batch": "Dua entri pertama memakai 谐音 dan pasangan bunyinya dicatat. Delapan entri lain memakai perumpamaan makna. Permainan bunyi dan kewajaran dialog perlu ditinjau evaluator atau penutur asli."
+}
