@@ -9,7 +9,7 @@
       "hanzi_tradisional": null,
       "pinyin": "wài sheng dǎ dēng long —— zhào jiù",
       "arti_harfiah": "外甥打灯笼 — 照舅",
-      "makna": "照舅与照旧同音，表示事情仍按原样进行。",
+      "makna": "照舅与照旧同音,表示事情仍按原样进行.",
       "asal_usul": null,
       "contoh": [
         {
@@ -25,10 +25,26 @@
         {
           "hanzi": "这次安排还是照旧进行。",
           "pinyin": "zhè cì ān pái hái shì zhào jiù jìn xíng",
-          "id": "Pengaturan kali ini tetap dilaksanakan seperti biasa。"
+          "id": "Pengaturan kali ini tetap dilaksanakan seperti biasa."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "外甥",
+          "pinyin": "wài sheng",
+          "id": "keponakan laki-laki dari saudara perempuan"
+        },
+        {
+          "hanzi": "灯笼",
+          "pinyin": "dēng long",
+          "id": "lentera"
+        },
+        {
+          "hanzi": "舅",
+          "pinyin": "jiù",
+          "id": "paman dari pihak ibu"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -50,7 +66,7 @@
         "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
       },
       "jenis": "谐音",
-      "kunci_permainan_kata": "舅 jiù 与 旧 jiù 同音，借“照旧”表达仍然如常。",
+      "kunci_permainan_kata": "舅 jiù 与 旧 jiù 同音,借“照旧”表达仍然如常.",
       "pasangan_bunyi": [
         {
           "karakter_di_teks": "舅",
@@ -59,9 +75,9 @@
           "pinyin_dimaksud": "jiù"
         }
       ],
-      "makna_kiasan": "照舅与照旧同音，表示事情仍按原样进行。",
+      "makna_kiasan": "照舅与照旧同音,表示事情仍按原样进行.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "情况没有改变，或事情仍照原来的方式进行。",
+      "kapan_dipakai": "情况没有改变,或事情仍照原来的方式进行.",
       "register": "netral",
       "nuansa": "humor",
       "daerah_dikenal": "umum",
@@ -88,7 +104,7 @@
       "hanzi_tradisional": null,
       "pinyin": "kǒng fū zǐ bān jiā —— jìng shì shū",
       "arti_harfiah": "孔夫子搬家 — 净是书",
-      "makna": "书与输同音，借“书”表达“输”，用于调侃连续失败。",
+      "makna": "书与输同音,借“书”表达“输”,用于调侃连续失败.",
       "asal_usul": null,
       "contoh": [
         {
@@ -104,10 +120,26 @@
         {
           "hanzi": "这支球队连续输了三场比赛。",
           "pinyin": "zhè zhī qiú duì lián xù shū le sān chǎng bǐ sài",
-          "id": "Tim ini kalah dalam tiga pertandingan berturut-turut。"
+          "id": "Tim ini kalah dalam tiga pertandingan berturut-turut."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "孔夫子",
+          "pinyin": "kǒng fū zǐ",
+          "id": "Konfusius"
+        },
+        {
+          "hanzi": "搬家",
+          "pinyin": "bān jiā",
+          "id": "pindah rumah"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "id": "buku"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -129,7 +161,7 @@
         "id": "Bagian penutup yang menyampaikan permainan bunyi atau makna kiasan."
       },
       "jenis": "谐音",
-      "kunci_permainan_kata": "书 shū 与 输 shū 同音，借声音表达“输”。",
+      "kunci_permainan_kata": "书 shū 与 输 shū 同音,借声音表达“输”.",
       "pasangan_bunyi": [
         {
           "karakter_di_teks": "书",
@@ -138,9 +170,9 @@
           "pinyin_dimaksud": "shū"
         }
       ],
-      "makna_kiasan": "书与输同音，借“书”表达“输”，用于调侃连续失败。",
+      "makna_kiasan": "书与输同音,借“书”表达“输”,用于调侃连续失败.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "用于调侃接连失败或结果不理想。",
+      "kapan_dipakai": "用于调侃接连失败或结果不理想.",
       "register": "santai",
       "nuansa": "humor",
       "daerah_dikenal": "umum",
@@ -167,7 +199,7 @@
       "hanzi_tradisional": null,
       "pinyin": "xiǎo cōng bàn dòu fu —— yī qīng èr bái",
       "arti_harfiah": "小葱拌豆腐 — 一清二白",
-      "makna": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan。",
+      "makna": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan.",
       "asal_usul": null,
       "contoh": [
         {
@@ -183,10 +215,21 @@
         {
           "hanzi": "他把事情的经过解释得一清二白。",
           "pinyin": "tā bǎ shì qíng de jīng guò jiě shì de yī qīng èr bái",
-          "id": "Ia menjelaskan seluruh kejadian dengan sangat jelas。"
+          "id": "Ia menjelaskan seluruh kejadian dengan sangat jelas."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "小葱",
+          "pinyin": "xiǎo cōng",
+          "id": "daun bawang kecil"
+        },
+        {
+          "hanzi": "豆腐",
+          "pinyin": "dòu fu",
+          "id": "tahu"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -210,9 +253,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Warna hijau daun bawang dan putih tahu membentuk gambaran sesuatu yang terang dan bersih.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan。",
+      "makna_kiasan": "Daun bawang hijau dan tahu putih menjadi gambaran keadaan yang jelas, bersih, dan tidak meragukan.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Menyatakan perkara atau posisi seseorang sangat jelas dan bersih。",
+      "kapan_dipakai": "Menyatakan perkara atau posisi seseorang sangat jelas dan bersih.",
       "register": "netral",
       "nuansa": "positif",
       "daerah_dikenal": "umum",
@@ -239,7 +282,7 @@
       "hanzi_tradisional": null,
       "pinyin": "yǎ ba chī huáng lián —— yǒu kǔ shuō bù chū",
       "arti_harfiah": "哑巴吃黄连 — 有苦说不出",
-      "makna": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan。",
+      "makna": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan.",
       "asal_usul": null,
       "contoh": [
         {
@@ -255,10 +298,21 @@
         {
           "hanzi": "他想解释，可是没有机会开口。",
           "pinyin": "tā xiǎng jiě shì kě shì méi yǒu jī huì kāi kǒu",
-          "id": "Ia ingin menjelaskan, tetapi tidak mendapat kesempatan berbicara。"
+          "id": "Ia ingin menjelaskan, tetapi tidak mendapat kesempatan berbicara."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "哑巴",
+          "pinyin": "yǎ ba",
+          "id": "orang bisu"
+        },
+        {
+          "hanzi": "黄连",
+          "pinyin": "huáng lián",
+          "id": "tanaman obat yang sangat pahit"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -282,9 +336,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "黄连 rasanya sangat pahit; gambaran ini menyatakan kesulitan yang tidak dapat diceritakan atau dibela.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan。",
+      "makna_kiasan": "Orang yang menelan rasa pahit tetapi tidak dapat bicara menggambarkan penderitaan yang tidak bisa diungkapkan.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Ketika seseorang mengalami kesulitan atau ketidakadilan tetapi sulit menjelaskan atau membela diri。",
+      "kapan_dipakai": "Ketika seseorang mengalami kesulitan atau ketidakadilan tetapi sulit menjelaskan atau membela diri.",
       "register": "netral",
       "nuansa": "negatif",
       "daerah_dikenal": "umum",
@@ -311,7 +365,7 @@
       "hanzi_tradisional": null,
       "pinyin": "ní pú sà guò hé —— zì shēn nán bǎo",
       "arti_harfiah": "泥菩萨过河 — 自身难保",
-      "makna": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri。",
+      "makna": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri.",
       "asal_usul": null,
       "contoh": [
         {
@@ -327,10 +381,21 @@
         {
           "hanzi": "目前公司资金紧张，暂时无法帮助其他项目。",
           "pinyin": "mù qián gōng sī zī jīn jǐn zhāng zàn shí wú fǎ bāng zhù qí tā xiàng mù",
-          "id": "Saat ini dana perusahaan terbatas sehingga belum bisa membantu proyek lain。"
+          "id": "Saat ini dana perusahaan terbatas sehingga belum bisa membantu proyek lain."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "泥菩萨",
+          "pinyin": "ní pú sà",
+          "id": "patung Bodhisattva dari tanah liat"
+        },
+        {
+          "hanzi": "过河",
+          "pinyin": "guò hé",
+          "id": "menyeberangi sungai"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -354,9 +419,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Patung tanah liat mudah hancur terkena air, sehingga tidak dapat melindungi pihak lain.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri。",
+      "makna_kiasan": "Patung tanah liat yang menyeberangi sungai akan rusak; ia sendiri tidak mampu menyelamatkan diri.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Menggambarkan pihak yang sedang terlalu kesulitan untuk membantu orang lain。",
+      "kapan_dipakai": "Menggambarkan pihak yang sedang terlalu kesulitan untuk membantu orang lain.",
       "register": "netral",
       "nuansa": "negatif",
       "daerah_dikenal": "umum",
@@ -383,7 +448,7 @@
       "hanzi_tradisional": null,
       "pinyin": "gǎn miàn zhàng chuī huǒ —— yī qiào bù tōng",
       "arti_harfiah": "擀面杖吹火 — 一窍不通",
-      "makna": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali。",
+      "makna": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali.",
       "asal_usul": null,
       "contoh": [
         {
@@ -399,10 +464,21 @@
         {
           "hanzi": "他第一次接触这个软件，很多功能都不懂。",
           "pinyin": "tā dì yī cì jiē chù zhè ge ruǎn jiàn hěn duō gōng néng dōu bù dǒng",
-          "id": "Ia baru pertama kali memakai perangkat lunak ini dan belum memahami banyak fiturnya。"
+          "id": "Ia baru pertama kali memakai perangkat lunak ini dan belum memahami banyak fiturnya."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "擀面杖",
+          "pinyin": "gǎn miàn zhàng",
+          "id": "tongkat penggilas adonan"
+        },
+        {
+          "hanzi": "一窍",
+          "pinyin": "yī qiào",
+          "id": "satu lubang atau celah"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -426,9 +502,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "擀面杖 tidak berlubang seperti pipa; gambaran tersebut menjadi kiasan ketidakpahaman total.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali。",
+      "makna_kiasan": "Tongkat penggilas adonan tidak memiliki lubang untuk meniup api; kiasan tidak memahami sesuatu sama sekali.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Menyebut ketidakpahaman total, biasanya dengan nada mencela atau bercanda。",
+      "kapan_dipakai": "Menyebut ketidakpahaman total, biasanya dengan nada mencela atau bercanda.",
       "register": "santai",
       "nuansa": "ejekan",
       "daerah_dikenal": "umum",
@@ -455,7 +531,7 @@
       "hanzi_tradisional": null,
       "pinyin": "xiù cái yù dào bīng —— yǒu lǐ shuō bù qīng",
       "arti_harfiah": "秀才遇到兵 — 有理说不清",
-      "makna": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan。",
+      "makna": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan.",
       "asal_usul": null,
       "contoh": [
         {
@@ -471,10 +547,21 @@
         {
           "hanzi": "双方都不肯听对方的话，争论一直没有结果。",
           "pinyin": "shuāng fāng dōu bù kěn tīng duì fāng de huà zhēng lùn yī zhí méi yǒu jié guǒ",
-          "id": "Kedua pihak tidak mau mendengarkan satu sama lain sehingga perdebatan tidak berakhir。"
+          "id": "Kedua pihak tidak mau mendengarkan satu sama lain sehingga perdebatan tidak berakhir."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "秀才",
+          "pinyin": "xiù cái",
+          "id": "orang terpelajar pada masa kekaisaran"
+        },
+        {
+          "hanzi": "兵",
+          "pinyin": "bīng",
+          "id": "prajurit"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -498,9 +585,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Ungkapan ini menggambarkan ketimpangan antara penjelasan masuk akal dan lawan bicara yang tidak bersedia mendengarkan.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan。",
+      "makna_kiasan": "Orang terpelajar yang mengandalkan alasan berhadapan dengan pihak yang tidak mau mendengar, sehingga kebenaran sulit diterangkan.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Ketika berdebat dengan orang yang tidak mau mendengar alasan。",
+      "kapan_dipakai": "Ketika berdebat dengan orang yang tidak mau mendengar alasan.",
       "register": "netral",
       "nuansa": "negatif",
       "daerah_dikenal": "umum",
@@ -527,7 +614,7 @@
       "hanzi_tradisional": null,
       "pinyin": "zhú lán dǎ shuǐ —— yī cháng kōng",
       "arti_harfiah": "竹篮打水 — 一场空",
-      "makna": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil。",
+      "makna": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil.",
       "asal_usul": null,
       "contoh": [
         {
@@ -543,10 +630,21 @@
         {
           "hanzi": "没有计划就开始工作，可能会浪费时间。",
           "pinyin": "méi yǒu jì huà jiù kāi shǐ gōng zuò kě néng huì làng fèi shí jiān",
-          "id": "Mulai bekerja tanpa rencana dapat membuang waktu。"
+          "id": "Mulai bekerja tanpa rencana dapat membuang waktu."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "竹篮",
+          "pinyin": "zhú lán",
+          "id": "keranjang bambu"
+        },
+        {
+          "hanzi": "打水",
+          "pinyin": "dǎ shuǐ",
+          "id": "menimba air"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -570,9 +668,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Keranjang bambu tidak dapat menahan air, sehingga usaha mengambil air dengannya sia-sia.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil。",
+      "makna_kiasan": "Air yang diambil dengan keranjang bambu akan bocor; usaha berakhir tanpa hasil.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Menggambarkan usaha yang sia-sia atau hasil yang tidak dapat dipertahankan。",
+      "kapan_dipakai": "Menggambarkan usaha yang sia-sia atau hasil yang tidak dapat dipertahankan.",
       "register": "netral",
       "nuansa": "negatif",
       "daerah_dikenal": "umum",
@@ -599,7 +697,7 @@
       "hanzi_tradisional": null,
       "pinyin": "lǎo shǔ guò jiē —— rén rén hǎn dǎ",
       "arti_harfiah": "老鼠过街 — 人人喊打",
-      "makna": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang。",
+      "makna": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang.",
       "asal_usul": null,
       "contoh": [
         {
@@ -615,10 +713,21 @@
         {
           "hanzi": "他的行为伤害了很多人，所以受到批评。",
           "pinyin": "tā de xíng wéi shāng hài le hěn duō rén suǒ yǐ shòu dào pī píng",
-          "id": "Perbuatannya menyakiti banyak orang sehingga ia mendapat kritik。"
+          "id": "Perbuatannya menyakiti banyak orang sehingga ia mendapat kritik."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "老鼠",
+          "pinyin": "lǎo shǔ",
+          "id": "tikus"
+        },
+        {
+          "hanzi": "过街",
+          "pinyin": "guò jiē",
+          "id": "melintasi jalan"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -642,9 +751,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Tikus yang dikejar orang banyak menggambarkan kecaman sosial yang luas.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang。",
+      "makna_kiasan": "Tikus yang melintas di jalan menjadi gambaran pihak yang dibenci dan dikecam banyak orang.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Menggambarkan orang atau perilaku yang sangat tidak disukai masyarakat。",
+      "kapan_dipakai": "Menggambarkan orang atau perilaku yang sangat tidak disukai masyarakat.",
       "register": "netral",
       "nuansa": "negatif",
       "daerah_dikenal": "umum",
@@ -671,7 +780,7 @@
       "hanzi_tradisional": null,
       "pinyin": "huáng shǔ láng gěi jī bài nián —— méi ān hǎo xīn",
       "arti_harfiah": "黄鼠狼给鸡拜年 — 没安好心",
-      "makna": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya。",
+      "makna": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya.",
       "asal_usul": null,
       "contoh": [
         {
@@ -687,10 +796,21 @@
         {
           "hanzi": "他表面上很热情，实际上另有打算。",
           "pinyin": "tā biǎo miàn shàng hěn rè qíng shí jì shàng lìng yǒu dǎ suàn",
-          "id": "Di permukaan ia tampak ramah, tetapi sebenarnya memiliki rencana lain。"
+          "id": "Di permukaan ia tampak ramah, tetapi sebenarnya memiliki rencana lain."
         }
       ],
-      "kata_kunci": [],
+      "kata_kunci": [
+        {
+          "hanzi": "黄鼠狼",
+          "pinyin": "huáng shǔ láng",
+          "id": "musang"
+        },
+        {
+          "hanzi": "拜年",
+          "pinyin": "bài nián",
+          "id": "memberi ucapan tahun baru"
+        }
+      ],
       "tema": [
         "bahasa",
         "budaya"
@@ -714,9 +834,9 @@
       "jenis": "寓意",
       "kunci_permainan_kata": "Musang adalah pemangsa ayam; keramahan musang kepada ayam menjadi gambaran niat buruk yang disembunyikan.",
       "pasangan_bunyi": [],
-      "makna_kiasan": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya。",
+      "makna_kiasan": "Musang yang memberi salam tahun baru kepada ayam memiliki maksud tersembunyi karena ayam adalah mangsanya.",
       "bisa_dipotong": true,
-      "kapan_dipakai": "Mencurigai keramahan seseorang yang mungkin menyembunyikan niat buruk。",
+      "kapan_dipakai": "Mencurigai keramahan seseorang yang mungkin menyembunyikan niat buruk.",
       "register": "santai",
       "nuansa": "ejekan",
       "daerah_dikenal": "umum",
