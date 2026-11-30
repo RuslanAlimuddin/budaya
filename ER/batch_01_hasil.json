@@ -1,0 +1,389 @@
+{
+  "kategori": "ER",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "ER-001",
+      "kategori": "ER",
+      "hanzi": "小老鼠上灯台",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo lǎo shǔ shàng dēng tái",
+      "arti_harfiah": "Tikus kecil naik ke tempat lampu",
+      "makna": "Rima anak tradisional yang menggambarkan tikus kecil naik ke tempat lampu dan turun setelah melihat kucing. Versinya beragam; teks lirik persis tidak dipastikan di sini.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "孩子们认识了老鼠和猫，还了解了这首传统童谣。",
+          "pinyin": "hái zi men rèn shi le lǎo shǔ hé māo hái liǎo jiě le zhè shǒu chuán tǒng tóng yáo",
+          "id": "Anak-anak mengenal tikus dan kucing serta mempelajari rima tradisional ini."
+        },
+        {
+          "hanzi": "老师用灯台这个词教孩子认识旧式灯具。",
+          "pinyin": "lǎo shī yòng dēng tái zhè ge cí jiāo hái zi rèn shi jiù shì dēng jù",
+          "id": "Guru memakai kata dudukan lampu untuk mengenalkan peralatan penerangan zaman dahulu."
+        },
+        {
+          "hanzi": "孩子们用手指表演老鼠上上下下的动作。",
+          "pinyin": "hái zi men yòng shǒu zhǐ biǎo yǎn lǎo shǔ shàng shàng xià xià de dòng zuò",
+          "id": "Anak-anak memakai jari untuk memperagakan gerakan tikus naik dan turun."
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "belajar",
+        "anak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Versi lisan memiliki variasi; teks tidak dikutip sampai satu versi dapat dipastikan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "permainan_dengan_nyanyian",
+      "status_hak_cipta": "tidak_pasti",
+      "baris": null,
+      "pola_bunyi": "Pengulangan bunyi dan pola berirama; rincian rima berbeda menurut versi lisan.",
+      "irama_dan_gerak": "Biasanya dilafalkan berirama; gerak jari dapat menirukan tikus naik dan turun.",
+      "fungsi_belajar": "Melatih kosakata hewan, arah gerak, dan pengenalan bunyi.",
+      "kosakata_dasar": [
+        {
+          "hanzi": "老鼠",
+          "pinyin": "lǎo shǔ",
+          "id": "tikus"
+        },
+        {
+          "hanzi": "灯台",
+          "pinyin": "dēng tái",
+          "id": "dudukan atau tempat lampu"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "id": "kucing"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "id": "naik"
+        },
+        {
+          "hanzi": "下来",
+          "pinyin": "xià lái",
+          "id": "turun ke bawah"
+        }
+      ],
+      "permainan_terkait": null,
+      "daerah_dikenal": "umum",
+      "usia_sasaran": "3–6 tahun",
+      "versi_lain": []
+    },
+    {
+      "id": "ER-002",
+      "kategori": "ER",
+      "hanzi": "拉大锯扯大锯",
+      "hanzi_tradisional": null,
+      "pinyin": "lā dà jù chě dà jù",
+      "arti_harfiah": "Menarik dan menggergaji gergaji besar",
+      "makna": "Rima tradisional yang sering disertai gerakan berpasangan seperti menggergaji: dua anak saling memegang tangan lalu menggerakkannya maju-mundur. Bentuk dan bait tambahannya berbeda menurut keluarga atau daerah.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "两个孩子面对面坐着，练习拉锯子的动作。",
+          "pinyin": "liǎng ge hái zi miàn duì miàn zuò zhe liàn xí lā jù zi de dòng zuò",
+          "id": "Dua anak duduk berhadapan dan berlatih gerakan menarik gergaji."
+        },
+        {
+          "hanzi": "木匠用大锯把木头慢慢锯开。",
+          "pinyin": "mù jiàng yòng dà jù bǎ mù tou màn màn jù kāi",
+          "id": "Tukang kayu menggunakan gergaji besar untuk memotong kayu perlahan-lahan."
+        },
+        {
+          "hanzi": "这个游戏需要两个人合作，动作要有节奏。",
+          "pinyin": "zhè ge yóu xì xū yào liǎng ge rén hé zuò dòng zuò yào yǒu jié zòu",
+          "id": "Permainan ini membutuhkan kerja sama dua orang dan gerakan yang berirama."
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "belajar",
+        "anak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Bentuk dan bait tambahan bervariasi menurut daerah dan keluarga.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "permainan_dengan_nyanyian",
+      "status_hak_cipta": "tidak_pasti",
+      "baris": null,
+      "pola_bunyi": "Pengulangan frasa 拉大锯 dan 扯大锯 membentuk irama berulang.",
+      "irama_dan_gerak": "Dua anak duduk berhadapan, saling memegang tangan, lalu bergerak maju-mundur seperti menggergaji.",
+      "fungsi_belajar": "Melatih koordinasi, gerak berpasangan, dan kosakata alat serta tindakan.",
+      "kosakata_dasar": [
+        {
+          "hanzi": "大锯",
+          "pinyin": "dà jù",
+          "id": "gergaji besar"
+        },
+        {
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "id": "menarik"
+        },
+        {
+          "hanzi": "扯",
+          "pinyin": "chě",
+          "id": "menarik atau menghela"
+        },
+        {
+          "hanzi": "动作",
+          "pinyin": "dòng zuò",
+          "id": "gerakan"
+        },
+        {
+          "hanzi": "合作",
+          "pinyin": "hé zuò",
+          "id": "bekerja sama"
+        }
+      ],
+      "permainan_terkait": null,
+      "daerah_dikenal": "umum",
+      "usia_sasaran": "3–6 tahun",
+      "versi_lain": []
+    },
+    {
+      "id": "ER-003",
+      "kategori": "ER",
+      "hanzi": "一二三四五，上山打老虎",
+      "hanzi_tradisional": null,
+      "pinyin": "yī èr sān sì wǔ shàng shān dǎ lǎo hǔ",
+      "arti_harfiah": "Satu, dua, tiga, empat, lima; naik gunung mencari harimau",
+      "makna": "Rima berhitung tradisional yang memakai urutan angka dan gambaran perjalanan ke gunung untuk mencari harimau. Ada banyak versi lanjutan, sehingga teks lengkap tidak ditetapkan di sini.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "孩子们一边数数，一边用手指表示数字。",
+          "pinyin": "hái zi men yì biān shǔ shù yì biān yòng shǒu zhǐ biǎo shì shù zì",
+          "id": "Anak-anak berhitung sambil menunjukkan angka dengan jari."
+        },
+        {
+          "hanzi": "周末我们带孩子去山上看动物。",
+          "pinyin": "zhōu mò wǒ men dài hái zi qù shān shàng kàn dòng wù",
+          "id": "Akhir pekan kami mengajak anak-anak ke gunung untuk melihat hewan."
+        },
+        {
+          "hanzi": "老虎是大型动物，不能随便靠近。",
+          "pinyin": "lǎo hǔ shì dà xíng dòng wù bù néng suí biàn kào jìn",
+          "id": "Harimau adalah hewan besar dan tidak boleh didekati sembarangan."
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "belajar",
+        "anak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Terdapat banyak sambungan dan variasi lisan; tidak menetapkan satu teks lengkap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "童谣_tradisional",
+      "status_hak_cipta": "tidak_pasti",
+      "baris": null,
+      "pola_bunyi": "Irama hitungan berurutan dari satu sampai lima.",
+      "irama_dan_gerak": "Dapat dilafalkan sambil mengangkat jari sesuai angka; gerak naik gunung dapat diperagakan.",
+      "fungsi_belajar": "Melatih angka 1–5, nama hewan, dan kosakata arah atau perjalanan.",
+      "kosakata_dasar": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "id": "satu"
+        },
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "id": "dua"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "id": "tiga"
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎo hǔ",
+          "id": "harimau"
+        },
+        {
+          "hanzi": "上山",
+          "pinyin": "shàng shān",
+          "id": "naik gunung"
+        },
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "id": "memukul atau memburu, sesuai konteks"
+        }
+      ],
+      "permainan_terkait": null,
+      "daerah_dikenal": "umum",
+      "usia_sasaran": "3–6 tahun",
+      "versi_lain": []
+    },
+    {
+      "id": "ER-004",
+      "kategori": "ER",
+      "hanzi": "两只老虎",
+      "hanzi_tradisional": null,
+      "pinyin": "liǎng zhī lǎo hǔ",
+      "arti_harfiah": "Dua ekor harimau",
+      "makna": "Lagu anak berbahasa Mandarin yang memakai melodi yang dikenal luas dari Frère Jacques. Karena lirik Mandarin yang beredar merupakan adaptasi dan status hak ciptanya belum dipastikan, teks lagu tidak disalin.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "动物园里有两只老虎，孩子们看得很认真。",
+          "pinyin": "dòng wù yuán lǐ yǒu liǎng zhī lǎo hǔ hái zi men kàn de hěn rèn zhēn",
+          "id": "Di kebun binatang ada dua harimau yang diamati anak-anak dengan saksama."
+        },
+        {
+          "hanzi": "老虎的耳朵和尾巴很容易辨认。",
+          "pinyin": "lǎo hǔ de ěr duo hé wěi ba hěn róng yì biàn rèn",
+          "id": "Telinga dan ekor harimau mudah dikenali."
+        },
+        {
+          "hanzi": "老师用动物图片教学生说出眼睛和耳朵。",
+          "pinyin": "lǎo shī yòng dòng wù tú piàn jiāo xué shēng shuō chū yǎn jing hé ěr duo",
+          "id": "Guru menggunakan gambar hewan untuk mengajarkan kata mata dan telinga."
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "belajar",
+        "anak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Adaptasi Mandarin dan versi pertunjukan perlu dibedakan; lirik dikosongkan karena statusnya tidak dipastikan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "儿歌",
+      "status_hak_cipta": "tidak_pasti",
+      "baris": null,
+      "pola_bunyi": "Melodi berulang; lirik tidak dicantumkan.",
+      "irama_dan_gerak": "Sering dinyanyikan berulang; anak dapat menirukan gerakan atau ciri harimau tanpa menyanyikan lirik.",
+      "fungsi_belajar": "Melatih bilangan, kata penggolong 只, nama hewan, dan kosakata bagian tubuh.",
+      "kosakata_dasar": [
+        {
+          "hanzi": "两只",
+          "pinyin": "liǎng zhī",
+          "id": "dua ekor"
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎo hǔ",
+          "id": "harimau"
+        },
+        {
+          "hanzi": "耳朵",
+          "pinyin": "ěr duo",
+          "id": "telinga"
+        },
+        {
+          "hanzi": "尾巴",
+          "pinyin": "wěi ba",
+          "id": "ekor"
+        },
+        {
+          "hanzi": "眼睛",
+          "pinyin": "yǎn jing",
+          "id": "mata"
+        }
+      ],
+      "permainan_terkait": null,
+      "daerah_dikenal": "umum",
+      "usia_sasaran": "3–6 tahun",
+      "versi_lain": []
+    },
+    {
+      "id": "ER-005",
+      "kategori": "ER",
+      "hanzi": "数鸭子",
+      "hanzi_tradisional": null,
+      "pinyin": "shǔ yā zi",
+      "arti_harfiah": "Menghitung bebek",
+      "makna": "Lagu anak modern yang dikenal luas di Tiongkok. Karena merupakan karya modern dengan pencipta dan status hak cipta yang tidak dipastikan dalam pemeriksaan ini, teks lirik dikosongkan.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "孩子们在河边看到一群鸭子。",
+          "pinyin": "hái zi men zài hé biān kàn dào yì qún yā zi",
+          "id": "Anak-anak melihat sekumpulan bebek di tepi sungai."
+        },
+        {
+          "hanzi": "老师让学生练习数鸭子的数量。",
+          "pinyin": "lǎo shī ràng xué shēng liàn xí shǔ yā zi de shù liàng",
+          "id": "Guru meminta murid berlatih menghitung jumlah bebek."
+        },
+        {
+          "hanzi": "鸭子排成一队，慢慢走进水里。",
+          "pinyin": "yā zi pái chéng yí duì màn màn zǒu jìn shuǐ lǐ",
+          "id": "Bebek berbaris lalu perlahan masuk ke air."
+        }
+      ],
+      "kata_kunci": [],
+      "tema": [
+        "belajar",
+        "anak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Karya modern; jangan menyalin lirik atau menganggapnya domain publik tanpa pemeriksaan hak.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "儿歌",
+      "status_hak_cipta": "kemungkinan_berhak_cipta",
+      "baris": null,
+      "pola_bunyi": null,
+      "irama_dan_gerak": "Sering dibawakan dengan irama ceria; gerakan menghitung dapat digunakan tanpa menyanyikan liriknya.",
+      "fungsi_belajar": "Melatih angka, nama hewan, kosakata sungai, bebek, dan kegiatan menghitung.",
+      "kosakata_dasar": [
+        {
+          "hanzi": "鸭子",
+          "pinyin": "yā zi",
+          "id": "bebek"
+        },
+        {
+          "hanzi": "数",
+          "pinyin": "shǔ",
+          "id": "menghitung"
+        },
+        {
+          "hanzi": "河边",
+          "pinyin": "hé biān",
+          "id": "tepi sungai"
+        },
+        {
+          "hanzi": "嘴巴",
+          "pinyin": "zuǐ ba",
+          "id": "mulut atau paruh"
+        },
+        {
+          "hanzi": "队伍",
+          "pinyin": "duì wu",
+          "id": "barisan"
+        }
+      ],
+      "permainan_terkait": null,
+      "daerah_dikenal": "umum",
+      "usia_sasaran": "3–6 tahun",
+      "versi_lain": []
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "数鸭子",
+  "catatan_batch": "Teks lirik seluruh entri dikosongkan karena versi dan status hak cipta belum cukup pasti untuk dikutip dengan aman. Nilai pembelajaran tetap diisi melalui kosakata, tema, fungsi, dan konteks budaya."
+}
