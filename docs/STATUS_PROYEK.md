@@ -9,9 +9,9 @@ Terakhir diperbarui: 2026-11-30
 
 ## Prompt yang berlaku
 - Acuan final Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.3.md`; v1.3 menggantikan v1.2.
-- Prompt Bagian 2: `prompt/PROMPT_BUDAYA_Bagian2_Kategori_5-8.md`, digunakan bersama BLOK UMUM v1.3 dan aturan tambahan Bagian 2.
+- Prompt Bagian 2 terbaru: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md`, digunakan bersama BLOK UMUM v1.3. v2.1 menggantikan `PROMPT_BUDAYA_Bagian2_Kategori_5-8.md`.
 - Bagian 1 (CY, YY, GY, GE) dinyatakan lulus oleh Claude pada 2026-11-30: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Dua koreksi GY dan penyesuaian kata_kunci GY dikerjakan Claude saat kurasi, tanpa mengulang batch.
-- Bagian 2 (YU, ER, XH, MG) sedang dalam tahap uji batch 01; jangan mulai Bagian 3–4 sebelum evaluasi Claude.
+- Bagian 2 (YU, ER, XH, MG): batch 01 dievaluasi Claude (9 DITERIMA, 16 PERLU PERBAIKAN, 0 DITOLAK); batch 01b sudah dibuat dengan prompt v2.1 dan menunggu evaluasi Claude. Jangan mulai Bagian 3–4 sebelum Bagian 2 lulus.
 
 ## CY — batch 01 dan 01b
 - `CY/batch_01_hasil.json`: evaluasi Claude pertama menghasilkan 5 DITERIMA dan 5 PERLU PERBAIKAN; batch pertama belum lolos.
@@ -55,15 +55,15 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | GY — batch 01b | **3 DITERIMA; 2 PERLU PERBAIKAN saat kurasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
 | GE — batch 01b | **5/5 DITERIMA** |
-| YU — batch 01 | Terunggah; menunggu evaluasi Claude |
-| ER — batch 01 | Terunggah; menunggu evaluasi Claude |
-| XH — batch 01 | Terunggah; menunggu evaluasi Claude |
-| MG — batch 01 | Terunggah; menunggu evaluasi Claude |
+| YU — batch 01 | Evaluasi Claude: 4 DITERIMA, 1 PERLU PERBAIKAN |
+| ER — batch 01 | Evaluasi Claude: 5 DITERIMA |
+| XH — batch 01 | Evaluasi Claude: 0 DITERIMA, 10 PERLU PERBAIKAN |
+| MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |
 | Kategori 9–16 | Menunggu hasil uji Bagian 2 dan prompt resmi |
 
 ## Langkah berikutnya
-1. Kirim YU, ER, XH, dan MG batch 01 kepada Claude untuk evaluasi per entri.
-2. Periksa khusus kesetiaan cerita klasik YU, kehati-hatian hak cipta ER/MG, dan kebenaran permainan bunyi XH.
+1. Kirim empat berkas batch 01b kepada Claude untuk evaluasi per entri.
+2. Minta pemeriksaan khusus sumber klasik YU, versi rima ER, ketepatan analisis bunyi/dialog XH, serta fakta musik dan hak cipta MG.
 3. Catat keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasannya.
 4. Jangan mulai Bagian 3 atau batch besar sebelum empat kategori uji Bagian 2 memenuhi standar.
 
@@ -84,3 +84,18 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Pemeriksaan otomatis: 4 file valid JSON; jumlah entri tepat (YU 5, ER 5, XH 10, MG 5); contoh minimal 3 per entri; pinyin sesuai jumlah Hanzi; 不 dan 一 diperiksa; YU versi sederhana 5–8 kalimat; teks lagu kosong bila status bukan domain publik; kata_kunci minimal 2; tanda baca Indonesia diperiksa.
 - Pemeriksaan mesin bukan validasi ahli. Kebenaran sumber, kewajaran kalimat, ketepatan cerita, permainan bunyi XH, dan status hak cipta tetap perlu ditinjau Claude.
 - Status: TERUNGGAH, MENUNGGU EVALUASI CLAUDE.
+
+
+## Bagian 2 — uji ulang batch 01b dengan prompt v2.1 (2026-11-30)
+- Evaluasi Claude batch 01: 9 DITERIMA, 16 PERLU PERBAIKAN, 0 DITOLAK. Rincian: YU 4/1; ER 5/0; XH 0/10; MG 0/5.
+- Prompt terbaru: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md`, dipakai bersama BLOK UMUM v1.3. Prompt v2.1 menggantikan prompt Bagian 2 versi sebelumnya.
+- Dibuat berkas uji ulang dengan daftar Hanzi yang sama dan akhiran 01b; berkas batch 01 tidak ditimpa.
+- YU: kutipan klasik diganti dengan baris naskah, penanggalan 《列子》 diberi catatan diperdebatkan, kata_sulit_klasik diisi 2–3 istilah, 叶公好龙 diklasifikasikan cerita_manusia.
+- ER: tiga rima anonim tradisional diberi teks versi umum (maksimal 8 baris), pola bunyi dan gerak dibuat konkret; dua lagu modern/adaptasi tetap tanpa lirik.
+- XH: arti harfiah dan terjemahan dua bagian diperbaiki; ketiga pasangan bunyi 谐音 dianalisis (舅/旧, 书/输, 青/清); contoh dan dialog diganti agar alami dan berbeda per entri.
+- MG: makna dipisahkan dari status hak cipta; nama pengumpul/penggubah, tema, sejarah, ciri musik, dan penggunaan budaya ditata ulang; semua bait tetap null karena versi populer/aransemen tidak dipastikan bebas hak cipta.
+- Pemeriksaan mesin pasca-unggah: JSON valid; jumlah entri tepat (YU 5, ER 5, XH 10, MG 5); minimal 3 contoh per entri; pinyin cocok dengan jumlah Hanzi pada bidang bertingkat yang diperiksa (pemisah —— tidak dihitung sebagai suku kata); YU versi sederhana 5–8 kalimat; ER maksimal 8 baris; tema berasal dari enum prompt; tidak ada bait MG dengan status hak cipta meragukan.
+- Pemeriksaan otomatis tidak membuktikan kebenaran sumber, kelaziman versi lisan, analisis homofon, fakta musik, atau status hak cipta. Seluruh 25 entri menunggu evaluasi Claude.
+- File: `YU/batch_01b_hasil.json`, `ER/batch_01b_hasil.json`, `XH/batch_01b_hasil.json`, `MG/batch_01b_hasil.json`.
+- Commit berkas: YU `0748a84afa7b29687222cb950ca8b3eeb08b42d2`; ER `4be82f6deb50f91197d0ee3d66b146c3bfc4b2fa`; XH `19bb4e4ce5f7f596af88063692cf202344035659`; MG `1cec2691c936d2de03756a462470d9ffd7ac1af1`.
+- Status: **TERUNGGAH, MENUNGGU EVALUASI CLAUDE**.
