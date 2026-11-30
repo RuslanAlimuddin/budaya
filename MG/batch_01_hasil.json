@@ -1,0 +1,494 @@
+{
+  "kategori": "MG",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "MG-001",
+      "kategori": "MG",
+      "hanzi": "茉莉花",
+      "hanzi_tradisional": null,
+      "pinyin": "mò lì huā",
+      "arti_harfiah": "Bunga melati",
+      "makna": "tidak_pasti",
+      "asal_usul": "Lagu bernuansa lembut yang menggambarkan keindahan bunga melati. Versi populer memiliki sejarah pengumpulan dan aransemen modern, sehingga bait versi populer tidak disalin.",
+      "contoh": [
+        {
+          "hanzi": "院子里的茉莉花开了，香味很淡。",
+          "pinyin": "yuàn zi lǐ de mò lì huā kāi le xiāng wèi hěn dàn",
+          "id": "Bunga melati di halaman mekar dengan aroma yang lembut."
+        },
+        {
+          "hanzi": "奶奶喜欢把茉莉花放在窗边。",
+          "pinyin": "nǎi nai xǐ huan bǎ mò lì huā fàng zài chuāng biān",
+          "id": "Nenek suka meletakkan bunga melati di dekat jendela."
+        },
+        {
+          "hanzi": "这种花的香气让人感到安静。",
+          "pinyin": "zhè zhǒng huā de xiāng qì ràng rén gǎn dào ān jìng",
+          "id": "Aroma bunga ini membuat orang merasa tenang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "茉莉",
+          "pinyin": "mò lì",
+          "id": "melati"
+        },
+        {
+          "hanzi": "花香",
+          "pinyin": "huā xiāng",
+          "id": "aroma bunga"
+        },
+        {
+          "hanzi": "花蕾",
+          "pinyin": "huā lěi",
+          "id": "kuncup bunga"
+        }
+      ],
+      "tema": [
+        "musik",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bait tidak disalin karena status hak cipta atau versi populer perlu pemeriksaan lebih lanjut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "perlu_dicek",
+      "daerah_asal": "Jiangsu; tradisi lagu memiliki beberapa varian daerah.",
+      "jenis": "小调",
+      "status_hak_cipta": "tidak_pasti",
+      "pengumpul_atau_penggubah": "Lagu ini dikenal sebagai lagu daerah yang berhubungan dengan Jiangsu dan memiliki varian lisan. Versi populer dipublikasikan melalui pengumpulan dan aransemen abad ke-20; status teks spesifik perlu dibedakan dari tradisi lisan.",
+      "bait_utama": null,
+      "tema_lagu": "tidak_pasti",
+      "ciri_musik": null,
+      "kosakata_budaya": [
+        {
+          "hanzi": "茉莉",
+          "pinyin": "mò lì",
+          "id": "melati"
+        },
+        {
+          "hanzi": "花香",
+          "pinyin": "huā xiāng",
+          "id": "aroma bunga"
+        },
+        {
+          "hanzi": "花蕾",
+          "pinyin": "huā lěi",
+          "id": "kuncup bunga"
+        },
+        {
+          "hanzi": "采摘",
+          "pinyin": "cǎi zhāi",
+          "id": "memetik"
+        },
+        {
+          "hanzi": "芬芳",
+          "pinyin": "fēn fāng",
+          "id": "harum semerbak"
+        },
+        {
+          "hanzi": "江南",
+          "pinyin": "jiāng nán",
+          "id": "wilayah selatan Sungai Yangtze"
+        }
+      ],
+      "sejarah_singkat": "Lagu bernuansa lembut yang menggambarkan keindahan bunga melati. Versi populer memiliki sejarah pengumpulan dan aransemen modern, sehingga bait versi populer tidak disalin.",
+      "versi_dikenal": "Terdapat versi rekaman dan aransemen berbeda; rincian tiap versi perlu diperiksa.",
+      "penggunaan_budaya": "何仿 (Hé Fǎng) dikenal terkait pengumpulan dan aransemen versi populer; hak atas versi tertentu perlu diperiksa.",
+      "catatan_dialek": null
+    },
+    {
+      "id": "MG-002",
+      "kategori": "MG",
+      "hanzi": "康定情歌",
+      "hanzi_tradisional": null,
+      "pinyin": "kāng dìng qíng gē",
+      "arti_harfiah": "Lagu cinta Kangding",
+      "makna": "kemungkinan_berhak_cipta",
+      "asal_usul": "Lagu cinta yang menggambarkan kekaguman dan suasana romantis di kawasan Kangding. Versi populer dikenal melalui pengumpulan, publikasi, dan aransemen abad ke-20.",
+      "contoh": [
+        {
+          "hanzi": "康定是四川西部的一座城市。",
+          "pinyin": "kāng dìng shì sì chuān xī bù de yí zuò chéng shì",
+          "id": "Kangding adalah kota di bagian barat Sichuan."
+        },
+        {
+          "hanzi": "这首情歌常让人想到山地生活。",
+          "pinyin": "zhè shǒu qíng gē cháng ràng rén xiǎng dào shān dì shēng huó",
+          "id": "Lagu cinta ini mengingatkan orang pada kehidupan pegunungan."
+        },
+        {
+          "hanzi": "研究民歌时，也要了解歌曲的传播历史。",
+          "pinyin": "yán jiū mín gē shí yě yào liǎo jiě gē qǔ de chuán bō lì shǐ",
+          "id": "Saat meneliti lagu rakyat, sejarah penyebarannya juga perlu dipahami."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "康定",
+          "pinyin": "kāng dìng",
+          "id": "Kangding"
+        },
+        {
+          "hanzi": "情歌",
+          "pinyin": "qíng gē",
+          "id": "lagu cinta"
+        },
+        {
+          "hanzi": "溜溜",
+          "pinyin": "liū liū",
+          "id": "ungkapan bunyi khas versi lagu"
+        }
+      ],
+      "tema": [
+        "musik",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bait tidak disalin karena status hak cipta atau versi populer perlu pemeriksaan lebih lanjut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "perlu_dicek",
+      "daerah_asal": "Kangding, Sichuan.",
+      "jenis": "情歌",
+      "status_hak_cipta": "kemungkinan_berhak_cipta",
+      "pengumpul_atau_penggubah": "Lagu ini dikenal sebagai lagu daerah Kangding dan dipopulerkan pada abad ke-20. Riwayat pencatatan, pengolahan, dan kredit versi populer perlu dibedakan; lirik tidak disalin.",
+      "bait_utama": null,
+      "tema_lagu": "kemungkinan_berhak_cipta",
+      "ciri_musik": null,
+      "kosakata_budaya": [
+        {
+          "hanzi": "康定",
+          "pinyin": "kāng dìng",
+          "id": "Kangding"
+        },
+        {
+          "hanzi": "情歌",
+          "pinyin": "qíng gē",
+          "id": "lagu cinta"
+        },
+        {
+          "hanzi": "溜溜",
+          "pinyin": "liū liū",
+          "id": "ungkapan bunyi khas versi lagu"
+        },
+        {
+          "hanzi": "跑马山",
+          "pinyin": "pǎo mǎ shān",
+          "id": "Gunung Paoma"
+        },
+        {
+          "hanzi": "山歌",
+          "pinyin": "shān gē",
+          "id": "nyanyian rakyat pegunungan"
+        },
+        {
+          "hanzi": "情意",
+          "pinyin": "qíng yì",
+          "id": "perasaan kasih"
+        }
+      ],
+      "sejarah_singkat": "Lagu cinta yang menggambarkan kekaguman dan suasana romantis di kawasan Kangding. Versi populer dikenal melalui pengumpulan, publikasi, dan aransemen abad ke-20.",
+      "versi_dikenal": "Terdapat versi rekaman dan aransemen berbeda; rincian tiap versi perlu diperiksa.",
+      "penggunaan_budaya": "Versi populer terkait proses pengumpulan dan aransemen abad ke-20; atribusi spesifik perlu pemeriksaan arsip.",
+      "catatan_dialek": null
+    },
+    {
+      "id": "MG-003",
+      "kategori": "MG",
+      "hanzi": "小河淌水",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo hé tǎng shuǐ",
+      "arti_harfiah": "Sungai kecil mengalirkan air",
+      "makna": "kemungkinan_berhak_cipta",
+      "asal_usul": "Lagu bernuansa malam dan kerinduan, dengan gambaran aliran sungai serta panggilan kepada orang yang dirindukan. Versi populer dikenal melalui pengolahan musik modern.",
+      "contoh": [
+        {
+          "hanzi": "夜晚的月亮照着安静的小河。",
+          "pinyin": "yè wǎn de yuè liang zhào zhe ān jìng de xiǎo hé",
+          "id": "Bulan malam menyinari sungai kecil yang tenang."
+        },
+        {
+          "hanzi": "山谷里的流水声音很清楚。",
+          "pinyin": "shān gǔ lǐ de liú shuǐ shēng yīn hěn qīng chu",
+          "id": "Suara air yang mengalir di lembah terdengar jelas."
+        },
+        {
+          "hanzi": "离开家乡以后，他常常想念家人。",
+          "pinyin": "lí kāi jiā xiāng yǐ hòu tā cháng cháng xiǎng niàn jiā rén",
+          "id": "Setelah meninggalkan kampung halaman, ia sering merindukan keluarga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "小河",
+          "pinyin": "xiǎo hé",
+          "id": "sungai kecil"
+        },
+        {
+          "hanzi": "流水",
+          "pinyin": "liú shuǐ",
+          "id": "air yang mengalir"
+        },
+        {
+          "hanzi": "月亮",
+          "pinyin": "yuè liang",
+          "id": "bulan"
+        }
+      ],
+      "tema": [
+        "musik",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bait tidak disalin karena status hak cipta atau versi populer perlu pemeriksaan lebih lanjut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "perlu_dicek",
+      "daerah_asal": "Yunnan.",
+      "jenis": "山歌",
+      "status_hak_cipta": "kemungkinan_berhak_cipta",
+      "pengumpul_atau_penggubah": "Lagu ini dikenal sebagai lagu dari Yunnan dan dipopulerkan melalui versi panggung pada abad ke-20. Detail asal komunitas dan sejarah versi populer memerlukan sumber etnomusikologi; lirik tidak disalin.",
+      "bait_utama": null,
+      "tema_lagu": "kemungkinan_berhak_cipta",
+      "ciri_musik": null,
+      "kosakata_budaya": [
+        {
+          "hanzi": "小河",
+          "pinyin": "xiǎo hé",
+          "id": "sungai kecil"
+        },
+        {
+          "hanzi": "流水",
+          "pinyin": "liú shuǐ",
+          "id": "air yang mengalir"
+        },
+        {
+          "hanzi": "月亮",
+          "pinyin": "yuè liang",
+          "id": "bulan"
+        },
+        {
+          "hanzi": "夜晚",
+          "pinyin": "yè wǎn",
+          "id": "malam hari"
+        },
+        {
+          "hanzi": "思念",
+          "pinyin": "sī niàn",
+          "id": "rindu"
+        },
+        {
+          "hanzi": "山谷",
+          "pinyin": "shān gǔ",
+          "id": "lembah"
+        }
+      ],
+      "sejarah_singkat": "Lagu bernuansa malam dan kerinduan, dengan gambaran aliran sungai serta panggilan kepada orang yang dirindukan. Versi populer dikenal melalui pengolahan musik modern.",
+      "versi_dikenal": "Terdapat versi rekaman dan aransemen berbeda; rincian tiap versi perlu diperiksa.",
+      "penggunaan_budaya": "Versi populer memiliki sejarah aransemen modern; kredit tiap versi perlu diperiksa.",
+      "catatan_dialek": null
+    },
+    {
+      "id": "MG-004",
+      "kategori": "MG",
+      "hanzi": "敖包相会",
+      "hanzi_tradisional": null,
+      "pinyin": "áo bāo xiāng huì",
+      "arti_harfiah": "Bertemu di ovoo",
+      "makna": "kemungkinan_berhak_cipta",
+      "asal_usul": "Lagu romantis yang memakai citra budaya Mongol dan pertemuan di dekat ovoo, tumpukan batu yang memiliki makna ritual dalam tradisi setempat. Versi terkenalnya berasal dari produksi film abad ke-20.",
+      "contoh": [
+        {
+          "hanzi": "蒙古族的敖包有重要的文化意义。",
+          "pinyin": "měng gǔ zú de áo bāo yǒu zhòng yào de wén huà yì yì",
+          "id": "Ovoo memiliki makna budaya penting bagi masyarakat Mongol."
+        },
+        {
+          "hanzi": "草原上的牧民熟悉当地的传统。",
+          "pinyin": "cǎo yuán shàng de mù mín shú xī dāng dì de chuán tǒng",
+          "id": "Para penggembala di padang rumput mengenal tradisi setempat."
+        },
+        {
+          "hanzi": "节日活动中，人们会介绍敖包的习俗。",
+          "pinyin": "jié rì huó dòng zhōng rén men huì jiè shào áo bāo de xí sú",
+          "id": "Dalam festival, orang-orang memperkenalkan tradisi ovoo."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "ovoo, tumpukan batu ritual dalam tradisi Mongol"
+        },
+        {
+          "hanzi": "相会",
+          "pinyin": "xiāng huì",
+          "id": "bertemu"
+        },
+        {
+          "hanzi": "草原",
+          "pinyin": "cǎo yuán",
+          "id": "padang rumput"
+        }
+      ],
+      "tema": [
+        "musik",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bait tidak disalin karena status hak cipta atau versi populer perlu pemeriksaan lebih lanjut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "perlu_dicek",
+      "daerah_asal": "Budaya Mongol; versi lagu populer terkait kawasan padang rumput Mongolia Dalam.",
+      "jenis": "情歌",
+      "status_hak_cipta": "kemungkinan_berhak_cipta",
+      "pengumpul_atau_penggubah": "Lagu ini dikenal luas melalui film 《草原上的人们》 pada 1950-an dan tidak tepat diperlakukan begitu saja sebagai teks anonim tradisional. Kredit pencipta dan hak atas versi populer perlu diperiksa; bait dikosongkan.",
+      "bait_utama": null,
+      "tema_lagu": "kemungkinan_berhak_cipta",
+      "ciri_musik": null,
+      "kosakata_budaya": [
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "ovoo, tumpukan batu ritual dalam tradisi Mongol"
+        },
+        {
+          "hanzi": "相会",
+          "pinyin": "xiāng huì",
+          "id": "bertemu"
+        },
+        {
+          "hanzi": "草原",
+          "pinyin": "cǎo yuán",
+          "id": "padang rumput"
+        },
+        {
+          "hanzi": "牧民",
+          "pinyin": "mù mín",
+          "id": "penggembala"
+        },
+        {
+          "hanzi": "蒙古族",
+          "pinyin": "měng gǔ zú",
+          "id": "suku Mongol"
+        },
+        {
+          "hanzi": "约会",
+          "pinyin": "yuē huì",
+          "id": "janji bertemu"
+        }
+      ],
+      "sejarah_singkat": "Lagu romantis yang memakai citra budaya Mongol dan pertemuan di dekat ovoo, tumpukan batu yang memiliki makna ritual dalam tradisi setempat. Versi terkenalnya berasal dari produksi film abad ke-20.",
+      "versi_dikenal": "Terdapat versi rekaman dan aransemen berbeda; rincian tiap versi perlu diperiksa.",
+      "penggunaan_budaya": "Versi film abad ke-20 memiliki kredit penggubah atau penulis; nama dan pembagian hak tiap versi perlu diverifikasi.",
+      "catatan_dialek": null
+    },
+    {
+      "id": "MG-005",
+      "kategori": "MG",
+      "hanzi": "在那遥远的地方",
+      "hanzi_tradisional": null,
+      "pinyin": "zài nà yáo yuǎn de dì fang",
+      "arti_harfiah": "Di tempat yang jauh itu",
+      "makna": "kemungkinan_berhak_cipta",
+      "asal_usul": "Lagu cinta yang menggambarkan seorang perempuan yang dikagumi dari kejauhan, dengan latar tempat yang luas dan bernuansa pastoral. Lagu ini merupakan ciptaan abad ke-20, bukan lagu anonim tradisional.",
+      "contoh": [
+        {
+          "hanzi": "那个遥远的地方一直吸引着旅行者。",
+          "pinyin": "nà ge yáo yuǎn de dì fang yī zhí xī yǐn zhe lǚ xíng zhě",
+          "id": "Tempat yang jauh itu terus menarik para pelancong."
+        },
+        {
+          "hanzi": "她很想念住在远方的朋友。",
+          "pinyin": "tā hěn xiǎng niàn zhù zài yuǎn fāng de péng you",
+          "id": "Ia sangat merindukan teman yang tinggal jauh."
+        },
+        {
+          "hanzi": "草原的风景给人留下深刻的印象。",
+          "pinyin": "cǎo yuán de fēng jǐng gěi rén liú xià shēn kè de yìn xiàng",
+          "id": "Pemandangan padang rumput meninggalkan kesan mendalam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "遥远",
+          "pinyin": "yáo yuǎn",
+          "id": "jauh"
+        },
+        {
+          "hanzi": "地方",
+          "pinyin": "dì fang",
+          "id": "tempat"
+        },
+        {
+          "hanzi": "姑娘",
+          "pinyin": "gū niang",
+          "id": "gadis"
+        }
+      ],
+      "tema": [
+        "musik",
+        "budaya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bait tidak disalin karena status hak cipta atau versi populer perlu pemeriksaan lebih lanjut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "perlu_dicek",
+      "daerah_asal": "Qinghai dan kawasan barat laut Tiongkok.",
+      "jenis": "情歌",
+      "status_hak_cipta": "kemungkinan_berhak_cipta",
+      "pengumpul_atau_penggubah": "Lagu ini dikenal sebagai karya Wang Luobin pada 1939 setelah perjalanannya ke kawasan Qinghai. Lagu tersebut terinspirasi oleh pengalaman dan musik lokal, tetapi teks dan aransemen versi populer tetap diperlakukan sebagai karya yang mungkin dilindungi.",
+      "bait_utama": null,
+      "tema_lagu": "kemungkinan_berhak_cipta",
+      "ciri_musik": null,
+      "kosakata_budaya": [
+        {
+          "hanzi": "遥远",
+          "pinyin": "yáo yuǎn",
+          "id": "jauh"
+        },
+        {
+          "hanzi": "地方",
+          "pinyin": "dì fang",
+          "id": "tempat"
+        },
+        {
+          "hanzi": "姑娘",
+          "pinyin": "gū niang",
+          "id": "gadis"
+        },
+        {
+          "hanzi": "草原",
+          "pinyin": "cǎo yuán",
+          "id": "padang rumput"
+        },
+        {
+          "hanzi": "牧歌",
+          "pinyin": "mù gē",
+          "id": "nyanyian penggembala"
+        },
+        {
+          "hanzi": "思念",
+          "pinyin": "sī niàn",
+          "id": "rindu"
+        }
+      ],
+      "sejarah_singkat": "Lagu cinta yang menggambarkan seorang perempuan yang dikagumi dari kejauhan, dengan latar tempat yang luas dan bernuansa pastoral. Lagu ini merupakan ciptaan abad ke-20, bukan lagu anonim tradisional.",
+      "versi_dikenal": "Terdapat versi rekaman dan aransemen berbeda; rincian tiap versi perlu diperiksa.",
+      "penggunaan_budaya": "王洛宾 (Wáng Luòbīn), penggubah dan pengumpul lagu yang dikenal luas di wilayah barat laut Tiongkok.",
+      "catatan_dialek": null
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "在那遥远的地方",
+  "catatan_batch": "Tidak ada bait lagu yang dikutip. Lagu-lagu dengan riwayat versi modern ditandai tidak_pasti atau kemungkinan_berhak_cipta; 茉莉花 juga tidak_pasti karena versi populer dan aransemen perlu dibedakan. Kosakata dan informasi budaya tetap diisi."
+}
