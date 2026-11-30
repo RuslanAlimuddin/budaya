@@ -1,0 +1,586 @@
+{
+  "kategori": "YU",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "YU-001",
+      "kategori": "YU",
+      "hanzi": "愚公移山",
+      "hanzi_tradisional": null,
+      "pinyin": "yú gōng yí shān",
+      "arti_harfiah": "Yu Gong memindahkan gunung",
+      "makna": "Kisah ketekunan menghadapi rintangan besar. Ungkapan ini menggambarkan tekad jangka panjang dan kerja yang diteruskan dari satu generasi ke generasi berikutnya.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "面对困难的工程，大家决定发扬愚公移山的精神。",
+          "pinyin": "miàn duì kùn nán de gōng chéng dà jiā jué dìng fā yáng yú gōng yí shān de jīng shén",
+          "id": "Menghadapi proyek sulit, semua orang memutuskan meneladani semangat Yu Gong."
+        },
+        {
+          "hanzi": "学习中文需要时间，我们要有愚公移山的耐心。",
+          "pinyin": "xué xí zhōng wén xū yào shí jiān wǒ men yào yǒu yú gōng yí shān de nài xīn",
+          "id": "Belajar Mandarin membutuhkan waktu; kita perlu kesabaran seperti Yu Gong."
+        },
+        {
+          "hanzi": "这个社区用十年改善环境，体现了愚公移山的决心。",
+          "pinyin": "zhè ge shè qū yòng shí nián gǎi shàn huán jìng tǐ xiàn le yú gōng yí shān de jué xīn",
+          "id": "Komunitas ini memperbaiki lingkungan selama sepuluh tahun, menunjukkan tekad luar biasa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "愚公",
+          "pinyin": "yú gōng",
+          "id": "Yu Gong, tokoh cerita"
+        },
+        {
+          "hanzi": "太行山",
+          "pinyin": "tài háng shān",
+          "id": "Pegunungan Taihang"
+        },
+        {
+          "hanzi": "王屋山",
+          "pinyin": "wáng wū shān",
+          "id": "Gunung Wangwu"
+        }
+      ],
+      "tema": [
+        "usaha_ketekunan",
+        "alam",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "perumpamaan_filsafat",
+      "pengarang_atau_kitab": "《列子》 (Lièzǐ, Kitab Liezi)",
+      "zaman": "Penanggalan dan lapisan penyusunan 《列子》 diperdebatkan; tradisi mengaitkannya dengan masa pra-Qin, sedangkan bentuk teks yang diwariskan diperkirakan melalui penyusunan kemudian.",
+      "status_atribusi": "umum_dikaitkan",
+      "status_hak_cipta": "domain_publik",
+      "tokoh_cerita": [
+        {
+          "hanzi": "愚公",
+          "pinyin": "yú gōng",
+          "id": "Orang tua yang bertekad memindahkan gunung."
+        },
+        {
+          "hanzi": "智叟",
+          "pinyin": "zhì sǒu",
+          "id": "Orang tua yang mengejek rencana Yu Gong."
+        },
+        {
+          "hanzi": "天帝",
+          "pinyin": "tiān dì",
+          "id": "Penguasa langit dalam kisah."
+        }
+      ],
+      "ringkasan_cerita": "Di depan rumah Yu Gong terdapat dua gunung besar yang menghalangi jalan. Yu Gong yang sudah tua mengajak keluarganya menggali gunung agar perjalanan lebih mudah. Seorang tetangga tua bernama Zhisou mengejek karena pekerjaan itu tampak mustahil diselesaikan dalam satu masa hidup. Yu Gong menjawab bahwa keturunannya dapat meneruskan pekerjaan itu, sedangkan gunung tidak bertambah besar. Dalam versi kisah yang dikenal, Kaisar Langit tersentuh oleh keteguhan Yu Gong dan memerintahkan dua dewa kuat memindahkan gunung tersebut.",
+      "versi_sederhana": [
+        {
+          "hanzi": "愚公家门前有两座大山。",
+          "pinyin": "yú gōng jiā mén qián yǒu liǎng zuò dà shān",
+          "id": "Di depan rumah Yu Gong ada dua gunung besar."
+        },
+        {
+          "hanzi": "他觉得大山挡住了大家的路。",
+          "pinyin": "tā jué de dà shān dǎng zhù le dà jiā de lù",
+          "id": "Ia merasa gunung menghalangi jalan semua orang."
+        },
+        {
+          "hanzi": "所以他和家人开始挖山。",
+          "pinyin": "suǒ yǐ tā hé jiā rén kāi shǐ wā shān",
+          "id": "Karena itu ia dan keluarganya mulai menggali gunung."
+        },
+        {
+          "hanzi": "一个老人笑他，说这件事太难了。",
+          "pinyin": "yī ge lǎo rén xiào tā shuō zhè jiàn shì tài nán le",
+          "id": "Seorang lelaki tua menertawakannya dan berkata pekerjaan itu terlalu sulit."
+        },
+        {
+          "hanzi": "愚公说，孩子和孙子可以继续做。",
+          "pinyin": "yú gōng shuō hái zi hé sūn zi kě yǐ jì xù zuò",
+          "id": "Yu Gong berkata anak dan cucunya dapat melanjutkannya."
+        },
+        {
+          "hanzi": "天帝知道以后，派人把山移走了。",
+          "pinyin": "tiān dì zhī dào yǐ hòu pài rén bǎ shān yí zǒu le",
+          "id": "Setelah mengetahuinya, Kaisar Langit mengutus orang untuk memindahkan gunung."
+        }
+      ],
+      "teks_asli_singkat": "北山愚公者，年且九十。",
+      "pesan_moral": "Tekad, kerja bersama, dan kesinambungan antargenerasi dapat mengatasi rintangan yang tampak sangat besar.",
+      "chengyu_terkait": [],
+      "kapan_dikutip": "Dikutip untuk menyemangati proyek jangka panjang yang membutuhkan ketekunan dan kerja lintas generasi.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "且",
+          "pinyin": "qiě",
+          "id": "hampir; pada teks klasik ini menunjukkan usia yang mendekati sembilan puluh, bandingkan penggunaan modern yang lebih umum bermakna 'dan/serta'."
+        }
+      ]
+    },
+    {
+      "id": "YU-002",
+      "kategori": "YU",
+      "hanzi": "狐假虎威",
+      "hanzi_tradisional": null,
+      "pinyin": "hú jiǎ hǔ wēi",
+      "arti_harfiah": "Rubah meminjam wibawa harimau",
+      "makna": "Seseorang yang tidak memiliki kekuasaan sendiri menakut-nakuti orang lain dengan meminjam kekuasaan pihak yang lebih kuat.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他只是经理的朋友，却总用经理的名字吓唬同事，真是狐假虎威。",
+          "pinyin": "tā zhǐ shì jīng lǐ de péng you què zǒng yòng jīng lǐ de míng zi xià hu tóng shì zhēn shì hú jiǎ hǔ wēi",
+          "id": "Ia hanya teman manajer, tetapi selalu menakut-nakuti rekan kerja dengan nama manajer."
+        },
+        {
+          "hanzi": "不要狐假虎威，应该靠自己的能力解决问题。",
+          "pinyin": "bù yào hú jiǎ hǔ wēi yīng gāi kào zì jǐ de néng lì jiě jué wèn tí",
+          "id": "Jangan berlindung di balik kekuasaan orang lain; selesaikan masalah dengan kemampuan sendiri."
+        },
+        {
+          "hanzi": "那个小官员借上级的权力狐假虎威，大家都不喜欢他。",
+          "pinyin": "nà ge xiǎo guān yuán jiè shàng jí de quán lì hú jiǎ hǔ wēi dà jiā dōu bù xǐ huan tā",
+          "id": "Pejabat kecil itu memakai kekuasaan atasannya untuk menekan orang lain."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "狐狸",
+          "pinyin": "hú li",
+          "id": "rubah"
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎo hǔ",
+          "id": "harimau"
+        },
+        {
+          "hanzi": "威风",
+          "pinyin": "wēi fēng",
+          "id": "wibawa atau kegagahan"
+        }
+      ],
+      "tema": [
+        "sifat_watak",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "fabel_hewan",
+      "pengarang_atau_kitab": "《战国策·楚策一》 (Zhànguó Cè, Strategi Negara-Negara Berperang, Bagian Chu)",
+      "zaman": "Periode Negara-Negara Berperang",
+      "status_atribusi": "pasti",
+      "status_hak_cipta": "domain_publik",
+      "tokoh_cerita": [
+        {
+          "hanzi": "狐狸",
+          "pinyin": "hú li",
+          "id": "Rubah yang tertangkap harimau."
+        },
+        {
+          "hanzi": "老虎",
+          "pinyin": "lǎo hǔ",
+          "id": "Harimau yang hendak memangsa rubah."
+        },
+        {
+          "hanzi": "百兽",
+          "pinyin": "bǎi shòu",
+          "id": "Berbagai hewan di hutan."
+        }
+      ],
+      "ringkasan_cerita": "Seekor harimau menangkap seekor rubah dan hendak memakannya. Rubah berkata bahwa ia sebenarnya diutus penguasa langit untuk menjadi pemimpin semua hewan. Untuk membuktikannya, rubah meminta harimau berjalan di belakangnya melewati hutan. Hewan-hewan yang melihat mereka segera lari ketakutan. Harimau mengira semua hewan takut kepada rubah, padahal mereka sebenarnya takut kepada harimau yang mengikutinya.",
+      "versi_sederhana": [
+        {
+          "hanzi": "一只老虎抓住了一只狐狸。",
+          "pinyin": "yī zhī lǎo hǔ zhuā zhù le yī zhī hú li",
+          "id": "Seekor harimau menangkap seekor rubah."
+        },
+        {
+          "hanzi": "狐狸说，大家都怕它。",
+          "pinyin": "hú li shuō dà jiā dōu pà tā",
+          "id": "Rubah berkata bahwa semua hewan takut kepadanya."
+        },
+        {
+          "hanzi": "老虎不相信狐狸的话。",
+          "pinyin": "lǎo hǔ bù xiāng xìn hú li de huà",
+          "id": "Harimau tidak percaya pada perkataan rubah."
+        },
+        {
+          "hanzi": "狐狸让老虎跟在自己后面走。",
+          "pinyin": "hú li ràng lǎo hǔ gēn zài zì jǐ hòu miàn zǒu",
+          "id": "Rubah menyuruh harimau berjalan di belakangnya."
+        },
+        {
+          "hanzi": "森林里的动物看见老虎，都跑开了。",
+          "pinyin": "sēn lín lǐ de dòng wù kàn jiàn lǎo hǔ dōu pǎo kāi le",
+          "id": "Hewan-hewan di hutan melihat harimau lalu lari."
+        },
+        {
+          "hanzi": "老虎不知道，动物其实怕的是自己。",
+          "pinyin": "lǎo hǔ bù zhī dào dòng wù qí shí pà de shì zì jǐ",
+          "id": "Harimau tidak tahu bahwa hewan-hewan sebenarnya takut kepadanya."
+        }
+      ],
+      "teks_asli_singkat": "虎求百兽而食之，得狐。",
+      "pesan_moral": "Jangan tertipu oleh orang yang memamerkan kekuasaan pinjaman; periksa siapa sumber pengaruh sebenarnya.",
+      "chengyu_terkait": [],
+      "kapan_dikutip": "Dipakai untuk mengkritik orang yang menindas atau menyombongkan diri dengan mengatasnamakan atasan atau pihak berkuasa.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "百兽",
+          "pinyin": "bǎi shòu",
+          "id": "segala jenis binatang; gabungan klasik 百 (seratus/banyak) + 兽 (hewan), bukan hitungan tepat seratus."
+        }
+      ]
+    },
+    {
+      "id": "YU-003",
+      "kategori": "YU",
+      "hanzi": "刻舟求剑",
+      "hanzi_tradisional": null,
+      "pinyin": "kè zhōu qiú jiàn",
+      "arti_harfiah": "Menggores perahu untuk mencari pedang",
+      "makna": "Menggunakan cara lama yang tidak lagi sesuai dengan keadaan yang sudah berubah.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "市场已经变了，还照旧经营，简直是刻舟求剑。",
+          "pinyin": "shì chǎng yǐ jīng biàn le hái zhào jiù jīng yíng jiǎn zhí shì kè zhōu qiú jiàn",
+          "id": "Pasar sudah berubah, tetapi ia tetap berbisnis dengan cara lama."
+        },
+        {
+          "hanzi": "解决新问题不能只用旧办法，否则就是刻舟求剑。",
+          "pinyin": "jiě jué xīn wèn tí bù néng zhǐ yòng jiù bàn fǎ fǒu zé jiù shì kè zhōu qiú jiàn",
+          "id": "Masalah baru tidak bisa diselesaikan hanya dengan cara lama."
+        },
+        {
+          "hanzi": "技术更新很快，学习方法也要调整，不能刻舟求剑。",
+          "pinyin": "jì shù gēng xīn hěn kuài xué xí fāng fǎ yě yào tiáo zhěng bù néng kè zhōu qiú jiàn",
+          "id": "Teknologi berubah cepat, jadi cara belajar juga harus disesuaikan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "刻",
+          "pinyin": "kè",
+          "id": "menggores atau mengukir"
+        },
+        {
+          "hanzi": "舟",
+          "pinyin": "zhōu",
+          "id": "perahu"
+        },
+        {
+          "hanzi": "剑",
+          "pinyin": "jiàn",
+          "id": "pedang"
+        }
+      ],
+      "tema": [
+        "kehati_hatian",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "cerita_manusia",
+      "pengarang_atau_kitab": "《吕氏春秋·察今》 (Lǚshì Chūnqiū, Musim Semi dan Gugur Tuan Lü, Memeriksa Masa Kini)",
+      "zaman": "Akhir Periode Negara-Negara Berperang",
+      "status_atribusi": "pasti",
+      "status_hak_cipta": "domain_publik",
+      "tokoh_cerita": [
+        {
+          "hanzi": "楚人",
+          "pinyin": "chǔ rén",
+          "id": "Orang dari negeri Chu yang menjatuhkan pedangnya."
+        }
+      ],
+      "ringkasan_cerita": "Seorang lelaki dari negeri Chu sedang menyeberangi sungai dengan perahu. Pedangnya jatuh ke air, lalu ia membuat tanda pada sisi perahu di tempat pedang itu jatuh. Penumpang lain heran, tetapi ia yakin tanda itu akan menunjukkan tempat pedangnya. Setelah perahu tiba di tepi seberang, ia menyelam mencari pedang tepat di bawah tanda tersebut. Karena perahu sudah bergerak sementara pedang tetap berada di tempat jatuhnya, pencarian itu tidak berhasil.",
+      "versi_sederhana": [
+        {
+          "hanzi": "一个楚国人坐船过河。",
+          "pinyin": "yī ge chǔ guó rén zuò chuán guò hé",
+          "id": "Seorang warga Chu naik perahu menyeberangi sungai."
+        },
+        {
+          "hanzi": "他的剑掉进了水里。",
+          "pinyin": "tā de jiàn diào jìn le shuǐ lǐ",
+          "id": "Pedangnya jatuh ke dalam air."
+        },
+        {
+          "hanzi": "他马上在船边做了一个记号。",
+          "pinyin": "tā mǎ shàng zài chuán biān zuò le yī ge jì hào",
+          "id": "Ia segera membuat tanda di sisi perahu."
+        },
+        {
+          "hanzi": "船继续向前走。",
+          "pinyin": "chuán jì xù xiàng qián zǒu",
+          "id": "Perahu terus bergerak maju."
+        },
+        {
+          "hanzi": "到了岸边，他从记号下面找剑。",
+          "pinyin": "dào le àn biān tā cóng jì hào xià miàn zhǎo jiàn",
+          "id": "Setelah sampai di tepi, ia mencari pedang di bawah tanda itu."
+        },
+        {
+          "hanzi": "可是剑没有在那里。",
+          "pinyin": "kě shì jiàn méi yǒu zài nà lǐ",
+          "id": "Namun pedang itu tidak ada di sana."
+        }
+      ],
+      "teks_asli_singkat": "楚人有涉江者，其剑自舟中坠于水。",
+      "pesan_moral": "Cara dan keputusan harus disesuaikan dengan keadaan; jangan menganggap kondisi akan tetap sama setelah berubah.",
+      "chengyu_terkait": [],
+      "kapan_dikutip": "Dikutip ketika seseorang bersikeras memakai aturan atau strategi lama meskipun situasinya telah berubah.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "涉",
+          "pinyin": "shè",
+          "id": "menyeberangi atau mengarungi; dalam teks ini menyeberangi sungai."
+        }
+      ]
+    },
+    {
+      "id": "YU-004",
+      "kategori": "YU",
+      "hanzi": "叶公好龙",
+      "hanzi_tradisional": null,
+      "pinyin": "yè gōng hào lóng",
+      "arti_harfiah": "Tuan Ye menyukai naga",
+      "makna": "Seseorang mengaku menyukai atau mendukung sesuatu, tetapi takut atau menolaknya ketika berhadapan dengan kenyataan.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "他总说喜欢冒险，可真要出发时又退缩，真是叶公好龙。",
+          "pinyin": "tā zǒng shuō xǐ huan mào xiǎn kě zhēn yào chū fā shí yòu tuì suō zhēn shì yè gōng hào lóng",
+          "id": "Ia selalu mengaku suka petualangan, tetapi mundur saat harus berangkat."
+        },
+        {
+          "hanzi": "不要叶公好龙，支持环保就要从行动开始。",
+          "pinyin": "bù yào yè gōng hào lóng zhī chí huán bǎo jiù yào cóng xíng dòng kāi shǐ",
+          "id": "Jangan hanya mengaku peduli lingkungan; dukungan harus dimulai dari tindakan."
+        },
+        {
+          "hanzi": "她说自己喜欢猫，见到大猫却害怕，朋友笑她叶公好龙。",
+          "pinyin": "tā shuō zì jǐ xǐ huan māo jiàn dào dà māo què hài pà péng you xiào tā yè gōng hào lóng",
+          "id": "Ia berkata suka kucing, tetapi takut saat melihat kucing besar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "叶公",
+          "pinyin": "yè gōng",
+          "id": "Tuan Ye"
+        },
+        {
+          "hanzi": "龙",
+          "pinyin": "lóng",
+          "id": "naga"
+        }
+      ],
+      "tema": [
+        "sifat_watak",
+        "moral",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "cerita_manusia",
+      "pengarang_atau_kitab": "《新序·杂事五》 (Xīnxù, Kumpulan Baru, Aneka Kisah Bagian Lima; Liu Xiang)",
+      "zaman": "Dinasti Han Barat",
+      "status_atribusi": "pasti",
+      "status_hak_cipta": "domain_publik",
+      "tokoh_cerita": [
+        {
+          "hanzi": "叶公",
+          "pinyin": "yè gōng",
+          "id": "Orang yang mengaku sangat menyukai naga."
+        },
+        {
+          "hanzi": "真龙",
+          "pinyin": "zhēn lóng",
+          "id": "Naga sungguhan yang datang mengunjunginya."
+        }
+      ],
+      "ringkasan_cerita": "Tuan Ye sangat menyukai naga dan menghias rumahnya dengan gambar serta ukiran naga. Naga yang tinggal di langit mendengar hal itu dan merasa senang. Naga sungguhan kemudian turun dan menampakkan kepala melalui jendela serta ekornya di ruang dalam. Ketika melihat naga yang nyata, Tuan Ye ketakutan dan melarikan diri. Kisah ini menyindir orang yang hanya menyukai gambaran atau nama sesuatu, tetapi tidak sanggup menerimanya dalam kenyataan.",
+      "versi_sederhana": [
+        {
+          "hanzi": "叶公很喜欢龙。",
+          "pinyin": "yè gōng hěn xǐ huan lóng",
+          "id": "Tuan Ye sangat menyukai naga."
+        },
+        {
+          "hanzi": "他的房子里有很多龙的图画。",
+          "pinyin": "tā de fáng zi lǐ yǒu hěn duō lóng de tú huà",
+          "id": "Di rumahnya ada banyak gambar naga."
+        },
+        {
+          "hanzi": "一条真龙听说了这件事。",
+          "pinyin": "yī tiáo zhēn lóng tīng shuō le zhè jiàn shì",
+          "id": "Seekor naga sungguhan mendengar hal itu."
+        },
+        {
+          "hanzi": "真龙来到叶公的家。",
+          "pinyin": "zhēn lóng lái dào yè gōng de jiā",
+          "id": "Naga sungguhan datang ke rumah Tuan Ye."
+        },
+        {
+          "hanzi": "叶公看见真龙，非常害怕。",
+          "pinyin": "yè gōng kàn jiàn zhēn lóng fēi cháng hài pà",
+          "id": "Tuan Ye melihat naga sungguhan dan sangat ketakutan."
+        },
+        {
+          "hanzi": "原来他喜欢的只是画里的龙。",
+          "pinyin": "yuán lái tā xǐ huan de zhǐ shì huà lǐ de lóng",
+          "id": "Ternyata yang disukainya hanyalah naga di dalam gambar."
+        }
+      ],
+      "teks_asli_singkat": "叶公子高好龙，钩以写龙，凿以写龙。",
+      "pesan_moral": "Jangan berhenti pada kesukaan yang hanya bersifat simbolis; pastikan kita siap menghadapi kenyataan dari hal yang kita dukung.",
+      "chengyu_terkait": [],
+      "kapan_dikutip": "Dipakai untuk menyindir ketidaksesuaian antara pengakuan dan tindakan.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "id": "menggambarkan atau melukiskan; dalam teks klasik bukan terutama 'menulis'."
+        }
+      ]
+    },
+    {
+      "id": "YU-005",
+      "kategori": "YU",
+      "hanzi": "塞翁失马",
+      "hanzi_tradisional": null,
+      "pinyin": "sài wēng shī mǎ",
+      "arti_harfiah": "Orang tua di perbatasan kehilangan kuda",
+      "makna": "Peristiwa yang tampak buruk belum tentu berakhir buruk, dan kejadian yang tampak menguntungkan belum tentu membawa kebaikan.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "这次失败后来带来了新机会，真是塞翁失马。",
+          "pinyin": "zhè cì shī bài hòu lái dài lái le xīn jī huì zhēn shì sài wēng shī mǎ",
+          "id": "Kegagalan kali ini ternyata membawa kesempatan baru."
+        },
+        {
+          "hanzi": "先别着急，塞翁失马，焉知非福。",
+          "pinyin": "xiān bié zháo jí sài wēng shī mǎ yān zhī fēi fú",
+          "id": "Jangan terburu-buru cemas; siapa tahu kejadian buruk ini justru membawa keberuntungan."
+        },
+        {
+          "hanzi": "他失去了那份工作，却找到了更适合自己的方向，大家说塞翁失马。",
+          "pinyin": "tā shī qù le nà fèn gōng zuò què zhǎo dào le gèng shì hé zì jǐ de fāng xiàng dà jiā shuō sài wēng shī mǎ",
+          "id": "Ia kehilangan pekerjaan, tetapi menemukan arah yang lebih cocok."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "塞翁",
+          "pinyin": "sài wēng",
+          "id": "orang tua di perbatasan"
+        },
+        {
+          "hanzi": "边塞",
+          "pinyin": "biān sài",
+          "id": "wilayah perbatasan"
+        },
+        {
+          "hanzi": "祸福",
+          "pinyin": "huò fú",
+          "id": "kemalangan dan keberuntungan"
+        }
+      ],
+      "tema": [
+        "nasihat_hidup",
+        "emosi"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": null,
+      "keyakinan": "yakin",
+      "jenis": "perumpamaan_filsafat",
+      "pengarang_atau_kitab": "《淮南子·人间训》 (Huáinánzǐ, Kitab Para Tuan Huainan, Pelajaran tentang Kehidupan Manusia)",
+      "zaman": "Dinasti Han Barat",
+      "status_atribusi": "pasti",
+      "status_hak_cipta": "domain_publik",
+      "tokoh_cerita": [
+        {
+          "hanzi": "塞翁",
+          "pinyin": "sài wēng",
+          "id": "Orang tua yang tinggal di daerah perbatasan."
+        },
+        {
+          "hanzi": "其子",
+          "pinyin": "qí zǐ",
+          "id": "Anak lelaki yang kemudian jatuh dari kuda."
+        }
+      ],
+      "ringkasan_cerita": "Seorang lelaki tua yang tinggal di perbatasan kehilangan kudanya, dan orang-orang menghiburnya. Ia justru mengatakan bahwa kehilangan itu mungkin membawa keberuntungan. Beberapa waktu kemudian kuda tersebut pulang bersama seekor kuda bagus, tetapi anak lelaki si orang tua jatuh dari kuda baru itu dan patah kaki. Ketika perang pecah, para pemuda dipanggil untuk berperang, sedangkan anak yang cedera tidak ikut dikirim. Rangkaian kejadian itu menunjukkan bahwa untung dan malang dapat saling berubah.",
+      "versi_sederhana": [
+        {
+          "hanzi": "边塞有一位老人。",
+          "pinyin": "biān sài yǒu yī wèi lǎo rén",
+          "id": "Di perbatasan tinggal seorang lelaki tua."
+        },
+        {
+          "hanzi": "有一天，他的马跑丢了。",
+          "pinyin": "yǒu yī tiān tā de mǎ pǎo diū le",
+          "id": "Suatu hari kudanya hilang."
+        },
+        {
+          "hanzi": "过了一段时间，马带着一匹好马回来了。",
+          "pinyin": "guò le yī duàn shí jiān mǎ dài zhe yī pǐ hǎo mǎ huí lái le",
+          "id": "Beberapa waktu kemudian, kuda itu pulang bersama seekor kuda bagus."
+        },
+        {
+          "hanzi": "老人的儿子骑马时摔伤了腿。",
+          "pinyin": "lǎo rén de ér zi qí mǎ shí shuāi shāng le tuǐ",
+          "id": "Anak lelaki orang tua itu terluka kakinya saat menunggang kuda."
+        },
+        {
+          "hanzi": "后来战争来了，年轻人都要去打仗。",
+          "pinyin": "hòu lái zhàn zhēng lái le nián qīng rén dōu yào qù dǎ zhàng",
+          "id": "Kemudian perang datang dan para pemuda harus pergi berperang."
+        },
+        {
+          "hanzi": "因为腿受了伤，他的儿子没有去。",
+          "pinyin": "yīn wèi tuǐ shòu le shāng tā de ér zi méi yǒu qù",
+          "id": "Karena kakinya terluka, anaknya tidak ikut pergi."
+        }
+      ],
+      "teks_asli_singkat": "近塞上之人有善术者，马无故亡而入胡。",
+      "pesan_moral": "Jangan terlalu cepat menilai suatu kejadian sebagai untung atau malang karena akibat akhirnya belum tentu terlihat saat itu.",
+      "chengyu_terkait": [],
+      "kapan_dikutip": "Dipakai untuk menenangkan orang yang mengalami kemunduran atau mengingatkan agar tidak terlena oleh keberhasilan sementara.",
+      "kata_sulit_klasik": [
+        {
+          "hanzi": "亡",
+          "pinyin": "wáng",
+          "id": "hilang atau pergi; dalam teks ini kuda melarikan diri, bukan 'meninggal'."
+        }
+      ]
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "塞翁失马",
+  "catatan_batch": "Lima fabel klasik. Teks asli hanya berupa kutipan sangat singkat; cerita ulang Mandarin ditulis baru. Atribusi dan rincian sejarah mengikuti kehati-hatian prompt."
+}
