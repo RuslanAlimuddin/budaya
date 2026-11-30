@@ -37,3 +37,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan otomatis: ketiga file valid JSON, masing-masing 5 entri, kolom kategori tersedia, pinyin entri/contoh/dialog GY sesuai jumlah karakter Hanzi, tidak ada contoh GE yang hanya mengulang kutipan.
 - File berhasil diunggah ke repo. Commit terakhir per file: YY `6e1ddfd57ecc4d6da914b20c4fbe16a52cac1858`; GY `cdce1847971e0572819ca6cc45c6cc34b1be5292`; GE `b93ce252cb8155e66e6e99c11b32e63098bfd8b7`.
 - Status: **MENUNGGU EVALUASI CLAUDE**. Belum memulai kategori baru atau Bagian 2.
+
+
+## 2026-11-30 — Bagian 1 lulus; Bagian 2 batch uji 01 dibuat
+- Evaluasi Claude untuk YY/GY/GE batch 01b: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Bagian 1 dinyatakan memenuhi standar. YY 5/5 dan GE 5/5 diterima; GY-004 开夜车 dan GY-005 炒鱿鱼 akan dikoreksi Claude saat kurasi bersama kata_kunci GY. Tidak mengulang batch Bagian 1.
+- Membaca prompt resmi Bagian 1 v1.3 dan Bagian 2 kategori 5–8. Mengikuti daftar uji yang ditetapkan.
+- Membuat dan mengunggah YU/batch_01_hasil.json (5 entri), ER/batch_01_hasil.json (5 entri), XH/batch_01_hasil.json (10 entri), dan MG/batch_01_hasil.json (5 entri).
+- ER: seluruh baris null; MG: seluruh bait_utama null. Keputusan konservatif karena status versi lirik/aransemen belum dipastikan. Tidak menyalin lirik yang berpotensi dilindungi.
+- XH: 外甥打灯笼——照舅 dan 孔夫子搬家——净是书 dicatat sebagai 谐音 dengan pasangan bunyi; delapan lainnya sebagai 寓意.
+- Validasi otomatis: JSON sah; jumlah entri tepat; minimal tiga contoh; pinyin cocok dengan Hanzi pada entri, contoh, dialog, dan cerita ulang; 不 dan 一 dicek; YU memiliki 5–8 kalimat cerita ulang; kata_kunci minimal dua; teks lirik kosong ketika status hak cipta bukan domain publik.
+- Commit file terakhir saat log ini dibuat: YU 23c3b28b5b356cd91b24ffc1b9c18052f03b6fb9; ER 0efff7680e20be819c2afce10a2a965ee0f2e1b9; XH 5079532a3c4e4d4d5b1125c17ee236f5bc7ac3de; MG 2cf3c169a245704308c9c87cc272e88eee71284a.
+- Status: Bagian 2 batch 01 terunggah dan menunggu evaluasi Claude. Validasi mesin tidak menggantikan evaluasi ahli.
