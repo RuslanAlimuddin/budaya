@@ -48,3 +48,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi otomatis: JSON sah; jumlah entri tepat; minimal tiga contoh; pinyin cocok dengan Hanzi pada entri, contoh, dialog, dan cerita ulang; 不 dan 一 dicek; YU memiliki 5–8 kalimat cerita ulang; kata_kunci minimal dua; teks lirik kosong ketika status hak cipta bukan domain publik.
 - Commit file terakhir saat log ini dibuat: YU 23c3b28b5b356cd91b24ffc1b9c18052f03b6fb9; ER 0efff7680e20be819c2afce10a2a965ee0f2e1b9; XH f1b910f7166aacf2e325854697908dbf2d749eb4; MG 2cf3c169a245704308c9c87cc272e88eee71284a.
 - Status: Bagian 2 batch 01 terunggah dan menunggu evaluasi Claude. Validasi mesin tidak menggantikan evaluasi ahli.
+
+
+## 2026-11-30 — Revisi Bagian 2 batch 01b dengan prompt v2.1
+- Membaca prompt terbaru `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md` bersama BLOK UMUM v1.3. Prompt v2.1 menggantikan prompt Bagian 2 sebelumnya.
+- Hasil evaluasi Claude atas batch 01 menjadi dasar revisi: 9 DITERIMA, 16 PERLU PERBAIKAN, 0 DITOLAK. YU: 4/1; ER: 5/0; XH: 0/10; MG: 0/5.
+- Membuat batch 01b dengan daftar entri yang sama. File batch 01 tidak diubah.
+- YU: mengganti teks_asli_singkat dengan kutipan naskah klasik, menambah kosakata klasik, menandai penanggalan 《列子》 sebagai diperdebatkan, mengubah jenis 叶公好龙 menjadi cerita_manusia.
+- ER: memasukkan tiga versi rima tradisional anonim yang umum (masing-masing 4 baris), membuat pola bunyi/gerak konkret, dan mempertahankan baris null untuk 两只老虎 serta 数鸭子.
+- XH: memperbaiki arti_harfiah dan terjemahan bagian depan/belakang; menyusun ulang penjelasan dan contoh; membuat dialog mini kontekstual; mencatat pasangan bunyi 舅/旧, 书/输, dan 青/清 sebagai 谐音.
+- MG: makna kini berupa ringkasan lagu; pengumpul/penggubah berupa nama atau null; tema_lagu, ciri_musik, sejarah_singkat, versi_dikenal, dan penggunaan_budaya diisi terpisah. Bait tetap null karena status versi populer/aransemen tidak dipastikan bebas hak cipta.
+- Pemeriksaan mesin: keempat JSON sah; jumlah entri tepat; contoh minimal tiga per entri; pinyin sesuai jumlah Hanzi pada struktur yang diperiksa (pemisah XH —— dikecualikan); versi_sederhana YU 5–8 kalimat; baris ER tidak lebih dari 8; tema sesuai daftar v2.1; MG tidak memuat bait dengan status hak cipta meragukan.
+- Catatan validasi: pemeriksaan mesin tidak dapat membuktikan ketepatan sumber klasik, kelaziman versi rima, kebenaran permainan kata, fakta musik, atau status hukum hak cipta. Evaluasi Claude tetap diperlukan.
+- File dan commit terakhir: YU `0748a84afa7b29687222cb950ca8b3eeb08b42d2`; ER `4be82f6deb50f91197d0ee3d66b146c3bfc4b2fa`; XH `19bb4e4ce5f7f596af88063692cf202344035659`; MG `1cec2691c936d2de03756a462470d9ffd7ac1af1`.
+- Status: **MENUNGGU EVALUASI CLAUDE**. Bagian 3–4 tetap ditunda.
