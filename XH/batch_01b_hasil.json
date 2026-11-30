@@ -232,7 +232,7 @@
       ],
       "tema": [
         "makanan",
-        "kejujuran",
+        "budaya_tradisi",
         "bahasa_permainan_kata"
       ],
       "tingkat": "menengah",
@@ -323,7 +323,6 @@
       ],
       "tema": [
         "emosi",
-        "kesehatan",
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
@@ -406,7 +405,7 @@
         }
       ],
       "tema": [
-        "kesulitan",
+        "kehati_hatian",
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
@@ -572,8 +571,8 @@
         }
       ],
       "tema": [
-        "komunikasi",
-        "konflik"
+        "moral",
+        "kerja"
       ],
       "tingkat": "menengah",
       "catatan": null,
@@ -655,8 +654,8 @@
         }
       ],
       "tema": [
-        "kerja",
-        "usaha_ketekunan"
+        "usaha_ketekunan",
+        "kerja"
       ],
       "tingkat": "menengah",
       "catatan": null,
@@ -738,8 +737,8 @@
         }
       ],
       "tema": [
-        "masyarakat",
-        "sifat_watak"
+        "sifat_watak",
+        "moral"
       ],
       "tingkat": "menengah",
       "catatan": null,
@@ -821,8 +820,8 @@
         }
       ],
       "tema": [
-        "hubungan_sosial",
-        "kehati_hatian"
+        "kehati_hatian",
+        "sifat_watak"
       ],
       "tingkat": "menengah",
       "catatan": null,
