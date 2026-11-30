@@ -26,7 +26,7 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 ## Versi prompt yang berlaku
 - Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
 - Untuk Bagian 1, acuan final adalah prompt/PROMPT_BUDAYA_Bagian1_v1.3.md; v1.3 menggantikan v1.2.
-- Untuk Bagian 2, gunakan prompt/PROMPT_BUDAYA_Bagian2_Kategori_5-8.md bersama BLOK UMUM v1.3 dan aturan tambahan Bagian 2.
+- Untuk Bagian 2, gunakan prompt/PROMPT_BUDAYA_Bagian2_v2.1.md bersama BLOK UMUM v1.3; v2.1 menggantikan prompt Bagian 2 versi sebelumnya.
 - Jangan mulai Bagian 3–4 sebelum hasil uji Bagian 2 dievaluasi dan prompt resminya tersedia.
 
 ## Prosedur batch
@@ -73,3 +73,12 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Bagian 1 lulus evaluasi Claude: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK; dua koreksi GY ditangani Claude saat kurasi.
 - Bagian 2 batch uji 01 sudah ada di YU/batch_01_hasil.json, ER/batch_01_hasil.json, XH/batch_01_hasil.json, dan MG/batch_01_hasil.json; semua menunggu evaluasi Claude.
 - Untuk ER/MG, teks lirik tidak dicantumkan jika hak cipta atau versi belum dapat dipastikan.
+
+
+## Pembaruan serah-terima — 2026-11-30 (Bagian 2 batch 01b)
+- Prompt Bagian 2 yang berlaku: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md` + BLOK UMUM v1.3.
+- Evaluasi batch 01: YU 4 diterima/1 revisi; ER 5 diterima; XH 10 revisi; MG 5 revisi. Total 9 diterima, 16 perlu perbaikan, 0 ditolak.
+- Empat berkas retest sudah tersedia: `YU/batch_01b_hasil.json`, `ER/batch_01b_hasil.json`, `XH/batch_01b_hasil.json`, `MG/batch_01b_hasil.json`. Batch 01 asli tetap disimpan.
+- Validasi mesin dasar telah dilakukan. Evaluasi Claude masih diperlukan untuk kebenaran isi, sumber, budaya, dan hak cipta.
+- Tindakan berikutnya: serahkan keempat berkas 01b kepada Claude; jangan membuat batch baru dan jangan memulai Bagian 3–4 sampai hasil evaluasi menyatakan Bagian 2 memenuhi standar.
+- Commit dokumen status: `cc985f3ea2a7ba84d3e75435c14e377ade907622`; log: `05941b07e16c8bda45b63ac080720b6970ea4801`.
