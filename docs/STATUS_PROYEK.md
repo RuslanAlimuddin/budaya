@@ -50,11 +50,11 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | CY — batch 01 | Dievaluasi; belum lolos |
 | CY — batch 01b | **10/10 DITERIMA; lulus standar** |
 | YY — batch 01 | Tersimpan; menunggu evaluasi Claude |
-| YY — batch 01b | **Terunggah; menunggu evaluasi Claude** |
+| YY — batch 01b | **5/5 DITERIMA** |
 | GY — batch 01 | Tersimpan; menunggu evaluasi Claude |
-| GY — batch 01b | **Terunggah; menunggu evaluasi Claude** |
+| GY — batch 01b | **3 DITERIMA; 2 PERLU PERBAIKAN saat kurasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
-| GE — batch 01b | **Terunggah; menunggu evaluasi Claude** |
+| GE — batch 01b | **5/5 DITERIMA** |
 | YU — batch 01 | Terunggah; menunggu evaluasi Claude |
 | ER — batch 01 | Terunggah; menunggu evaluasi Claude |
 | XH — batch 01 | Terunggah; menunggu evaluasi Claude |
