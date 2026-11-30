@@ -25,8 +25,9 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 
 ## Versi prompt yang berlaku
 - Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
-- Untuk Bagian 1, `prompt/PROMPT_BUDAYA_Bagian1_v1.2.md` adalah acuan produksi terbaru Bagian 1; v1.2 menggantikan v1.1 setelah evaluasi YY/GY/GE batch 01. Jangan memakai prompt lama `PROMPT_BUDAYA_Bagian1_Umum_dan_Kategori_1-4.md` untuk menghasilkan batch baru selama v1.1 berlaku.
-- Jangan menganggap prompt Bagian 2–4 tersedia hanya karena disebut di dalam prompt Bagian 1; tunggu berkas resmi dan instruksi pengguna.
+- Untuk Bagian 1, acuan final adalah prompt/PROMPT_BUDAYA_Bagian1_v1.3.md; v1.3 menggantikan v1.2.
+- Untuk Bagian 2, gunakan prompt/PROMPT_BUDAYA_Bagian2_Kategori_5-8.md bersama BLOK UMUM v1.3 dan aturan tambahan Bagian 2.
+- Jangan mulai Bagian 3–4 sebelum hasil uji Bagian 2 dievaluasi dan prompt resminya tersedia.
 
 ## Prosedur batch
 - Satu batch maksimal 10 entri sesuai prompt dan dikerjakan dalam percakapan tersendiri.
@@ -36,8 +37,9 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Tandai dengan jujur apakah validasi otomatis dan pemeriksaan isi sudah dilakukan.
 - Evaluasi eksternal per entri memakai keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasan.
 - Jika batch belum memenuhi standar, lakukan uji ulang sesuai instruksi evaluator; jangan membuka batch/kategori baru. Pertahankan Hanzi yang sama dan gunakan akhiran `01b`, `01c`, dan seterusnya untuk uji ulang berikutnya.
+- Hak cipta Bagian 2: bila status lirik/naskah tidak pasti atau kemungkinan masih dilindungi, isi status sesuai prompt dan kosongkan baris/bait_utama; jangan menebak atau menyalin lirik.
 - Pola kesalahan yang berulang harus dimasukkan ke revisi BLOK UMUM atau BLOK KATEGORI; jangan mengandalkan ingatan percakapan.
-- CY batch 01b telah lulus evaluasi Claude (10/10 DITERIMA). YY/GY/GE batch 01 telah diuji; uji ulang 01b untuk ketiganya sudah terunggah dan menunggu evaluasi Claude. Jangan mulai kategori atau batch baru sebelum evaluasi 01b selesai.
+- CY batch 01b lulus (10/10 DITERIMA). Bagian 1 dinyatakan lulus oleh Claude setelah YY/GY/GE 01b (13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK); koreksi GY-004, GY-005, dan kata_kunci GY ditangani Claude saat kurasi. Bagian 2 batch uji YU/ER/XH/MG 01 sudah terunggah dan menunggu evaluasi Claude. Jangan mulai Bagian 3 sebelum evaluasi selesai.
 - Usulan perubahan prompt (misalnya pendalaman asal-usul dengan nama tokoh dan pihak yang berbicara) dicatat sebagai usulan saja; jangan mengubah prompt resmi tanpa persetujuan.
 
 ## Saat mendekati batas percakapan
@@ -65,3 +67,9 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Hal belum pasti:
 - Status:
 - Langkah berikutnya:
+
+
+## Status per 2026-11-30
+- Bagian 1 lulus evaluasi Claude: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK; dua koreksi GY ditangani Claude saat kurasi.
+- Bagian 2 batch uji 01 sudah ada di YU/batch_01_hasil.json, ER/batch_01_hasil.json, XH/batch_01_hasil.json, dan MG/batch_01_hasil.json; semua menunggu evaluasi Claude.
+- Untuk ER/MG, teks lirik tidak dicantumkan jika hak cipta atau versi belum dapat dipastikan.
