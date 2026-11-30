@@ -117,9 +117,19 @@
       "kapan_dikutip": "Dikutip untuk menyemangati proyek jangka panjang yang membutuhkan ketekunan dan kerja lintas generasi.",
       "kata_sulit_klasik": [
         {
-          "hanzi": "且",
-          "pinyin": "qiě",
-          "id": "hampir; pada teks klasik ini menunjukkan usia yang mendekati sembilan puluh, bandingkan penggunaan modern yang lebih umum bermakna 'dan/serta'."
+          "hanzi": "北山",
+          "pinyin": "běi shān",
+          "id": "Gunung Utara (nama tempat dalam teks)"
+        },
+        {
+          "hanzi": "年且",
+          "pinyin": "nián qiě",
+          "id": "berusia hampir; 且 menunjukkan perkiraan usia"
+        },
+        {
+          "hanzi": "九十",
+          "pinyin": "jiǔ shí",
+          "id": "sembilan puluh; penanda usia dalam ungkapan klasik"
         }
       ]
     },
@@ -239,7 +249,17 @@
         {
           "hanzi": "百兽",
           "pinyin": "bǎi shòu",
-          "id": "segala jenis binatang; gabungan klasik 百 (seratus/banyak) + 兽 (hewan), bukan hitungan tepat seratus."
+          "id": "segala jenis binatang"
+        },
+        {
+          "hanzi": "食之",
+          "pinyin": "shí zhī",
+          "id": "memakannya; 之 merujuk kepada para binatang"
+        },
+        {
+          "hanzi": "得狐",
+          "pinyin": "dé hú",
+          "id": "berhasil menangkap seekor rubah"
         }
       ]
     },
@@ -347,9 +367,19 @@
       "kapan_dikutip": "Dikutip ketika seseorang bersikeras memakai aturan atau strategi lama meskipun situasinya telah berubah.",
       "kata_sulit_klasik": [
         {
-          "hanzi": "涉",
-          "pinyin": "shè",
-          "id": "menyeberangi atau mengarungi; dalam teks ini menyeberangi sungai."
+          "hanzi": "涉江",
+          "pinyin": "shè jiāng",
+          "id": "menyeberangi sungai"
+        },
+        {
+          "hanzi": "自舟",
+          "pinyin": "zì zhōu",
+          "id": "dari perahu"
+        },
+        {
+          "hanzi": "坠于",
+          "pinyin": "zhuì yú",
+          "id": "jatuh ke dalam/ke arah"
         }
       ]
     },
@@ -458,9 +488,19 @@
       "kapan_dikutip": "Dipakai untuk menyindir ketidaksesuaian antara pengakuan dan tindakan.",
       "kata_sulit_klasik": [
         {
-          "hanzi": "写",
-          "pinyin": "xiě",
-          "id": "menggambarkan atau melukiskan; dalam teks klasik bukan terutama 'menulis'."
+          "hanzi": "子高",
+          "pinyin": "zǐ gāo",
+          "id": "nama kehormatan Ye Gong"
+        },
+        {
+          "hanzi": "钩",
+          "pinyin": "gōu",
+          "id": "alat pengait atau kait"
+        },
+        {
+          "hanzi": "凿",
+          "pinyin": "záo",
+          "id": "pahat; melubangi atau memahat"
         }
       ]
     },
@@ -573,9 +613,19 @@
       "kapan_dikutip": "Dipakai untuk menenangkan orang yang mengalami kemunduran atau mengingatkan agar tidak terlena oleh keberhasilan sementara.",
       "kata_sulit_klasik": [
         {
+          "hanzi": "近塞",
+          "pinyin": "jìn sài",
+          "id": "dekat daerah perbatasan"
+        },
+        {
+          "hanzi": "善术",
+          "pinyin": "shàn shù",
+          "id": "mahir dalam ilmu/kemampuan tertentu"
+        },
+        {
           "hanzi": "亡",
           "pinyin": "wáng",
-          "id": "hilang atau pergi; dalam teks ini kuda melarikan diri, bukan 'meninggal'."
+          "id": "hilang atau melarikan diri; bukan meninggal"
         }
       ]
     }
