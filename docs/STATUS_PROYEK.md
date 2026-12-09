@@ -11,7 +11,7 @@ Terakhir diperbarui: 2026-11-30
 - Acuan final Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.3.md`; v1.3 menggantikan v1.2.
 - Prompt Bagian 2 terbaru: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md`, digunakan bersama BLOK UMUM v1.3. v2.1 menggantikan `PROMPT_BUDAYA_Bagian2_Kategori_5-8.md`.
 - Bagian 1 (CY, YY, GY, GE) dinyatakan lulus oleh Claude pada 2026-11-30: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Dua koreksi GY dan penyesuaian kata_kunci GY dikerjakan Claude saat kurasi, tanpa mengulang batch.
-- Bagian 2 (YU, ER, XH, MG): batch 01 dievaluasi Claude (9 DITERIMA, 16 PERLU PERBAIKAN, 0 DITOLAK); batch 01b sudah dibuat dengan prompt v2.1 dan menunggu evaluasi Claude. Jangan mulai Bagian 3–4 sebelum Bagian 2 lulus.
+- Bagian 2 (YU, ER, XH, MG): batch 01b dievaluasi Claude pada 2026-12-09: **22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK**. Claude menyatakan Bagian 2 memenuhi standar; tiga koreksi minor ditangani Claude saat kurasi. Tunggu prompt v2.2 dan prompt Bagian 3 sebelum memulai kategori 9–12.
 
 ## CY — batch 01 dan 01b
 - `CY/batch_01_hasil.json`: evaluasi Claude pertama menghasilkan 5 DITERIMA dan 5 PERLU PERBAIKAN; batch pertama belum lolos.
@@ -55,10 +55,10 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | GY — batch 01b | **3 DITERIMA; 2 PERLU PERBAIKAN saat kurasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
 | GE — batch 01b | **5/5 DITERIMA** |
-| YU — batch 01 | Evaluasi Claude: 4 DITERIMA, 1 PERLU PERBAIKAN |
-| ER — batch 01 | Evaluasi Claude: 5 DITERIMA |
-| XH — batch 01 | Evaluasi Claude: 0 DITERIMA, 10 PERLU PERBAIKAN |
-| MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |
+| YU — batch 01 | Evaluasi Claude: 4 DITERIMA, 1 PERLU PERBAIKAN |\n| YU — batch 01b | **5/5 DITERIMA** |
+| ER — batch 01 | Evaluasi Claude: 5 DITERIMA |\n| ER — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (ER-001) |
+| XH — batch 01 | Evaluasi Claude: 0 DITERIMA, 10 PERLU PERBAIKAN |\n| XH — batch 01b | 9 DITERIMA, 1 PERLU PERBAIKAN (XH-002) |
+| MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |\n| MG — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (MG-002) |
 | Kategori 9–16 | Menunggu hasil uji Bagian 2 dan prompt resmi |
 
 ## Langkah berikutnya
@@ -99,3 +99,14 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - File: `YU/batch_01b_hasil.json`, `ER/batch_01b_hasil.json`, `XH/batch_01b_hasil.json`, `MG/batch_01b_hasil.json`.
 - Commit berkas: YU `0748a84afa7b29687222cb950ca8b3eeb08b42d2`; ER `4be82f6deb50f91197d0ee3d66b146c3bfc4b2fa`; XH `19bb4e4ce5f7f596af88063692cf202344035659`; MG `1cec2691c936d2de03756a462470d9ffd7ac1af1`.
 - Status: **TERUNGGAH, MENUNGGU EVALUASI CLAUDE**.
+
+
+## Bagian 2 — keputusan evaluasi batch 01b (2026-12-09)
+- Hasil Claude: **22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK** dari 25 entri. Perbandingan batch 01: 9 diterima, 16 perlu perbaikan. Kategori: YU 5/5 diterima; ER 4 diterima + ER-001 revisi; XH 9 diterima + XH-002 revisi; MG 4 diterima + MG-002 revisi.
+- Claude menyatakan **Bagian 2 memenuhi standar**. Tiga koreksi minor akan ditangani Claude saat kurasi, tidak perlu uji ulang penuh.
+- Koreksi: ER-001 ringkasan tidak boleh menyebut kucing karena empat baris versi yang digunakan tidak memuatnya; XH-002 transliterasi Kong Fuzi/Konfusius dan contoh ketiga harus diperbaiki; MG-002 atribusi 王洛宾 diragukan dan perlu null kecuali terverifikasi.
+- Pola kecil untuk prompt v2.2: cegah boilerplate/komentar meta dan salinan catatan antar-entri; atribusi tokoh hanya jika yakin; transliterasi nama diperiksa; aturan chengyu_terkait untuk YU dan kata_kunci agar tidak diisi kata dasar HSK 1–3; pastikan kolom Indonesia tidak berisi Mandarin; contoh harus berupa pemakaian alami, bukan definisi.
+- Catatan evaluasi lain: makna XH-001 dan XH-002 masih perlu Indonesia; beberapa contoh XH-003 dan MG-002 bernada definisi. Ini dicatat untuk kurasi minor.
+- Keputusan copyright: tidak ada lirik/bait yang berstatus berhak cipta yang disalin; 两只老虎, 数鸭子, 敖包相会, 在那遥远的地方 tidak dikutip.
+- Tahap berikutnya: tunggu prompt Bagian 2 v2.2 dan prompt Bagian 3 kategori 9–12 dari Claude. Kategori Bagian 3: 谜语, 中国哲学, 吉祥文化, 传统节日. Sebelum batch, audit aturan verifikasi teka-teki, atribusi filsafat, dan tanggal festival. Jangan mulai batch Bagian 3 tanpa prompt resmi.
+- Batch 01b tetap menjadi hasil uji yang dinilai: YU/batch_01b_hasil.json, ER/batch_01b_hasil.json, XH/batch_01b_hasil.json, MG/batch_01b_hasil.json.
