@@ -62,3 +62,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Catatan validasi: pemeriksaan mesin tidak dapat membuktikan ketepatan sumber klasik, kelaziman versi rima, kebenaran permainan kata, fakta musik, atau status hukum hak cipta. Evaluasi Claude tetap diperlukan.
 - File dan commit terakhir: YU `0748a84afa7b29687222cb950ca8b3eeb08b42d2`; ER `4be82f6deb50f91197d0ee3d66b146c3bfc4b2fa`; XH `19bb4e4ce5f7f596af88063692cf202344035659`; MG `1cec2691c936d2de03756a462470d9ffd7ac1af1`.
 - Status: **MENUNGGU EVALUASI CLAUDE**. Bagian 3–4 tetap ditunda.
+
+
+## 2026-12-09 — Bagian 2 batch 01b memenuhi standar
+- Claude mengevaluasi 25 entri batch 01b: 22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK. Dibanding batch 01 (9 diterima, 16 perlu perbaikan), peningkatan menjadi 22 diterima.
+- Rincian: YU 5/5 diterima; ER 4 diterima, ER-001 perlu perbaikan; XH 9 diterima, XH-002 perlu perbaikan; MG 4 diterima, MG-002 perlu perbaikan.
+- Claude menyatakan Bagian 2 memenuhi standar. Tidak diperlukan uji ulang penuh. Tiga koreksi minor akan dilakukan Claude pada tahap kurasi.
+- ER-001: makna harus konsisten dengan teks empat baris rima; hapus keterangan bahwa tikus turun setelah melihat kucing karena teks yang dipakai tidak menyebut kucing.
+- XH-002: koreksi nama Kong Huzi menjadi Kong Fuzi/Konfusius; ubah contoh ketiga yang menggunakan bentuk terpotong dan tidak idiomatis.
+- MG-002: atribusi 王洛宾 pada 康定情歌 diragukan; kolom pengumpul/penggubah harus null kecuali sumber tepercaya memastikan nama dan perannya.
+- Catatan kecil: makna XH-001/002 perlu Indonesia; hindari boilerplate dan komentar meta berulang pada catatan/versi_lain; kata_kunci jangan diisi kata HSK dasar; YU perlu chengyu_terkait relevan (mis. 塞翁失马 — 焉知非福); beberapa contoh perlu berupa pemakaian nyata, bukan definisi.
+- Hak cipta: Claude mengonfirmasi tidak ada lirik yang statusnya berhak cipta disalin. Lagu modern/aransemen yang statusnya tidak pasti tetap tanpa kutipan lirik.
+- Prompt v2.2 direncanakan menambahkan aturan anti-boilerplate, atribusi hanya jika yakin, pemeriksaan transliterasi nama, chengyu_terkait dan kata_kunci. Prompt tersebut belum tersedia dalam repo saat catatan ini dibuat.
+- Langkah berikutnya: tunggu Claude menyelesaikan kurasi tiga entri dan menyerahkan prompt Bagian 2 v2.2 serta prompt Bagian 3 kategori 9–12. Audit prompt Bagian 3 sebelum membuat batch. Jangan mulai tanpa prompt resmi.
+- Repo mandarin_app tetap baca-saja; tidak ada perubahan di sana.
