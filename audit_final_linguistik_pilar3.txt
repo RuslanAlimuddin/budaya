@@ -1,0 +1,935 @@
+==============================================================================
+AUDIT FINAL LINGUISTIK PILAR 3 — LAPORAN
+Waktu mulai: 2026-12-10 06:48:10
+==============================================================================
+File A : C:\mandarin_app\data\pelajaran\New folder\pilar_3.json
+File B : C:\mandarin_app\data\pelajaran\New folder\pilar_3_fixed.json
+Laporan: C:\mandarin_app\audit_final_linguistik_pilar3.txt
+
+
+==============================================================================
+BAGIAN 1 — RINGKASAN EKSEKUTIF
+==============================================================================
+Total contoh terdeteksi: 177 (A=96, B=81)
+
+Distribusi kategori (eksklusif):
+  1 DASAR)                  : A=83, B=71
+  2 MENENGAH/LANJUTAN)      : A=5, B=0
+  3 KHUSUS)                 : A=2, B=0
+  4 KESALAHAN DISENGAJA)    : A=0, B=0
+  5 CALON KESALAHAN)        : A=0, B=4
+  6 PERLU PEMERIKSAAN MANUAL): A=6, B=6
+
+Duplikat identik internal:
+  Versi A : 8 grup, 17 baris terlibat
+  Versi B : 9 grup, 22 baris terlibat
+
+Perbandingan A↔B:
+  Hanzi sama        : 24
+  Hanya di A        : 62
+  Hanya di B        : 43
+  Pasangan identik  : 0
+  Pasangan beda arti: 8
+  Pasangan beda pinyin: 0
+
+Catatan: Kategori utama diberikan berdasarkan heuristik format & sinyal
+linguistik yang dapat dideteksi Python. Kebenaran linguistik akhir
+TIDAK dapat dipastikan otomatis dan memerlukan peninjauan manusia.
+
+==============================================================================
+BAGIAN 2 — IDENTITAS DAN SHA256 KEDUA SUMBER
+==============================================================================
+Versi A
+  path         : C:\mandarin_app\data\pelajaran\New folder\pilar_3.json
+  ukuran       : 65640 byte
+  SHA256 (awal): 83078d957b25f299f3ccf8219638016c0a7af6c6990bf0242fb742bddf5fb9b2
+  SHA256 (akhir): 83078d957b25f299f3ccf8219638016c0a7af6c6990bf0242fb742bddf5fb9b2
+  perubahan    : TIDAK BERUBAH
+  acuan        : 83078d957b25f299f3ccf8219638016c0a7af6c6990bf0242fb742bddf5fb9b2
+  status acuan : COCOK dengan audit sebelumnya
+
+Versi B
+  path         : C:\mandarin_app\data\pelajaran\New folder\pilar_3_fixed.json
+  ukuran       : 50109 byte
+  SHA256 (awal): 32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffcde
+  SHA256 (akhir): 32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffcde
+  perubahan    : TIDAK BERUBAH
+  acuan        : 32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffcde
+  status acuan : COCOK dengan audit sebelumnya
+
+Kesimpulan: file sumber hanya DIBACA. Tidak ada modifikasi.
+
+==============================================================================
+BAGIAN 3 — VALIDITAS JSON DAN STRUKTUR
+==============================================================================
+Versi A: 20 bagian terdeteksi
+  - Bagian 1: 1. Konsep Dasar: Mengapa Mandarin Membutuhkan 量词
+  - Bagian 2: 2. Angka Satu, Kata Penunjuk, dan Posisi 量词
+  - Bagian 3: 3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai
+  - Bagian 4: 4. Manusia: 个, 位, 名, 口 dan Nuansa Sosial
+  - Bagian 5: 5. Kata Bantu Berdasarkan Bentuk: 只, 条, 张, 颗, 粒, 根, 棵, 朵, 座, 层
+  - Bagian 6: 6. Kendaraan, Mesin, dan Benda Berstruktur: 辆, 架, 艘
+  - Bagian 7: 7. Pakaian dan Aksesori: 件, 双, 条, 顶 serta Perbedaan Unit
+  - Bagian 8: 8. Kelompok, Tumpukan, Set, dan Pasangan: 群, 堆, 套, 副
+  ... (+12 lagi)
+  contoh terdeteksi: 96
+  field digunakan  : arti, catatan, hanzi, pinyin
+
+Versi B: 20 bagian terdeteksi
+  - Bagian 1: 1. Konsep Dasar dan Rumus Utama
+  - Bagian 2: 2. Penghilangan Angka Satu dan Kata Tanya Jumlah
+  - Bagian 3: 3. Kata Bantu Umum dan Serba Guna
+  - Bagian 4: 4. Kata Bantu untuk Manusia dan Profesi
+  - Bagian 5: 5. Kata Bantu Berdasarkan Bentuk Fisik
+  - Bagian 6: 6. Kata Bantu untuk Kendaraan dan Mesin
+  - Bagian 7: 7. Kata Bantu untuk Pakaian dan Aksesori
+  - Bagian 8: 8. Kata Bantu untuk Kelompok, Gugus, Tumpukan, dan Set
+  ... (+12 lagi)
+  contoh terdeteksi: 81
+  field digunakan  : arti, catatan, hanzi, pinyin
+
+
+==============================================================================
+BAGIAN 4 — STATISTIK MATERI A DAN B
+==============================================================================
+Versi A
+  total contoh       : 96
+  hanzi unik         : 86
+  duplikat identik   : 8 grup, 17 baris
+  Distribusi tipe frasa:
+    - frasa: 51
+    - kalimat: 42
+    - pertanyaan: 3
+  Distribusi kategori:
+    1 DASAR: 83
+    2 MENENGAH/LANJUTAN: 5
+    3 KHUSUS: 2
+    4 KESALAHAN DISENGAJA: 0
+    5 CALON KESALAHAN: 0
+    6 PERLU PEMERIKSAAN MANUAL: 6
+
+Versi B
+  total contoh       : 81
+  hanzi unik         : 67
+  duplikat identik   : 9 grup, 22 baris
+  Distribusi tipe frasa:
+    - frasa: 76
+    - pertanyaan: 5
+  Distribusi kategori:
+    1 DASAR: 71
+    2 MENENGAH/LANJUTAN: 0
+    3 KHUSUS: 0
+    4 KESALAHAN DISENGAJA: 0
+    5 CALON KESALAHAN: 4
+    6 PERLU PEMERIKSAAN MANUAL: 6
+
+
+==============================================================================
+BAGIAN 5 — HASIL AUDIT LINGUISTIK
+==============================================================================
+Versi A
+  Ringkasan warning format:
+    (tidak ada)
+  Contoh dengan warning (maks 10):
+
+Versi B
+  Ringkasan warning format:
+    (tidak ada)
+  Contoh dengan warning (maks 10):
+
+Status pemeriksaan otomatis per contoh:
+  LULUS OTOMATIS   : tanpa warning
+  PERINGATAN       : ada warning format
+  PERLU PEMERIKSAAN: kategori 5/6 atau mengandung temuan 量词
+
+==============================================================================
+BAGIAN 6 — HASIL AUDIT KATA PENGGOLONG (量词)
+==============================================================================
+Versi A
+  contoh dengan temuan 量词 kuat : 0
+  contoh dengan temuan 量词 lunak: 6
+  contoh dengan pemakaian kreatif: 2
+
+Versi B
+  contoh dengan temuan 量词 kuat : 4
+  contoh dengan temuan 量词 lunak: 6
+  contoh dengan pemakaian kreatif: 0
+
+
+------------------------------------------------------------------------------
+Pemeriksaan terhadap contoh yang diminta
+------------------------------------------------------------------------------
+• 一座山
+  B | pinyin=yí zuò shān | arti=sebuah gunung
+    → SESUAI: 量词 '座' sesuai untuk '山'
+    path: [5].isi[2].daftar[5]
+  B | pinyin=yí zuò shān | arti=sebuah gunung
+    → SESUAI: 量词 '座' sesuai untuk '山'
+    path: [11].isi[1].daftar[1]
+  B | pinyin=yí zuò shān | arti=sebuah gunung
+    → SESUAI: 量词 '座' sesuai untuk '山'
+    path: [20].isi[2].daftar[2]
+
+• 一棵树
+  B | pinyin=yì kē shù | arti=sebuah pohon
+    → SESUAI: 量词 '棵' sesuai untuk '树'
+    path: [11].isi[1].daftar[5]
+
+• 一架飞机
+  B | pinyin=yí jià fēijī | arti=satu pesawat
+    → SESUAI: 量词 '架' sesuai untuk '飞机'
+    path: [6].isi[1].daftar[1]
+  B | pinyin=yí jià fēijī | arti=sebuah pesawat
+    → SESUAI: 量词 '架' sesuai untuk '飞机'
+    path: [11].isi[1].daftar[3]
+
+• 一张纸
+  A | pinyin=yì zhāng zhǐ | arti=selembar kertas
+    → SESUAI: 量词 '张' sesuai untuk '纸'
+    path: [11].isi[2].daftar[2]
+  B | pinyin=yì zhāng zhǐ | arti=selembar kertas
+    → SESUAI: 量词 '张' sesuai untuk '纸'
+    path: [5].isi[2].daftar[2]
+  B | pinyin=yì zhāng zhǐ | arti=selembar kertas
+    → SESUAI: 量词 '张' sesuai untuk '纸'
+    path: [12].isi[1].daftar[2]
+  B | pinyin=yì zhāng zhǐ | arti=selembar kertas
+    → SESUAI: 量词 '张' sesuai untuk '纸'
+    path: [17].isi[1].daftar[3]
+
+• 一本纸
+  B | pinyin=yì běn zhǐ | arti=satu buku yang terbuat dari kertas
+    → DUGAAN SALAH: 量词 '本' tidak tepat untuk '纸'; lazimnya: 张
+      keyakinan: sedang (berbasis peta noun→量词)
+    path: [12].isi[1].daftar[5]
+
+• 一个山
+  B | pinyin=yí gè shān | arti=bentuk yang dianggap salah dalam materi sumber
+    → DUGAAN SALAH: 量词 '个' tidak tepat untuk '山'; lazimnya: 座
+      keyakinan: sedang (berbasis peta noun→量词)
+    path: [11].isi[1].daftar[0]
+
+• 一个树
+  B | pinyin=yí gè shù | arti=bentuk yang dianggap salah dalam materi sumber
+    → DUGAAN SALAH: 量词 '个' tidak tepat untuk '树'; lazimnya: 棵
+      keyakinan: sedang (berbasis peta noun→量词)
+    path: [11].isi[1].daftar[4]
+
+• 一个飞机
+  B | pinyin=yí gè fēijī | arti=bentuk yang dianggap salah dalam materi sumber
+    → DUGAAN SALAH: 量词 '个' tidak tepat untuk '飞机'; lazimnya: 架
+      keyakinan: sedang (berbasis peta noun→量词)
+    path: [11].isi[1].daftar[2]
+
+• 一只狗
+  A | pinyin=yì zhī gǒu | arti=seekor anjing
+    → SESUAI: 量词 '只' sesuai untuk '狗'
+    path: [5].isi[2].daftar[0]
+  B | pinyin=yì zhī gǒu | arti=satu anjing
+    → SESUAI: 量词 '只' sesuai untuk '狗'
+    path: [5].isi[2].daftar[0]
+
+• 一双鞋
+  A | pinyin=yì shuāng xié | arti=sepasang sepatu
+    → SESUAI: 量词 '双' sesuai untuk '鞋'
+    path: [7].isi[2].daftar[1]
+  A | pinyin=wǒ mǎi le yì shuāng xié. | arti=Saya membeli sepasang sepatu.
+    → SESUAI: 量词 '双' sesuai untuk '鞋'
+    path: [17].isi[2].daftar[2]
+  A | pinyin=yì shuāng xié | arti=sepasang sepatu
+    → SESUAI: 量词 '双' sesuai untuk '鞋'
+    path: [20].isi[3].daftar[1]
+  B | pinyin=yì shuāng xié | arti=satu pasang sepatu
+    → SESUAI: 量词 '双' sesuai untuk '鞋'
+    path: [7].isi[1].daftar[1]
+
+• 一顶帽子
+  A | pinyin=yì dǐng màozi | arti=sebuah topi
+    → SESUAI: 量词 '顶' sesuai untuk '帽子'
+    path: [7].isi[2].daftar[4]
+  B | pinyin=yì dǐng màozi | arti=satu topi
+    → SESUAI: 量词 '顶' sesuai untuk '帽子'
+    path: [7].isi[1].daftar[3]
+
+• 一包糖
+  A | pinyin=yì bāo táng | arti=satu bungkus permen atau gula
+    → SESUAI: 量词 '包' sesuai untuk '糖'
+    path: [9].isi[2].daftar[0]
+  B | pinyin=yì bāo táng | arti=satu bungkus permen
+    → SESUAI: 量词 '包' sesuai untuk '糖'
+    path: [10].isi[2].daftar[0]
+
+• 一箱十二瓶啤酒
+  A | pinyin=yì xiāng shí'èr píng píjiǔ | arti=satu kardus berisi dua belas botol bir
+    → SESUAI: 量词 '瓶' sesuai untuk '啤酒'
+    path: [13].isi[2].daftar[0]
+  B | pinyin=yì xiāng shí'èr píng píjiǔ | arti=satu kardus berisi 12 botol bir
+    → SESUAI: 量词 '瓶' sesuai untuk '啤酒'
+    path: [13].isi[1].daftar[0]
+  B | pinyin=yì xiāng shí'èr píng píjiǔ | arti=satu kardus berisi 12 botol bir
+    → SESUAI: 量词 '瓶' sesuai untuk '啤酒'
+    path: [20].isi[2].daftar[5]
+
+• 一枚宅男
+  A | pinyin=yì méi zháinán | arti=seorang pria rumahan atau otaku, dengan nuansa bercanda
+    → kreatif/khusus: 枚 lazim untuk benda kecil pipih (koin, medali); di sini dipakai humor/slang
+    path: [15].isi[2].daftar[0]
+
+• 一只小仙女
+  A | pinyin=yì zhī xiǎoxiānnǚ | arti=seorang gadis cantik, dengan nuansa playful atau genit
+    → kreatif/khusus: 只 lazim untuk hewan; di sini dipakai humor/kiasan
+    path: [15].isi[2].daftar[1]
+
+
+------------------------------------------------------------------------------
+Semua temuan 量词 kuat (dugaan salah)
+------------------------------------------------------------------------------
+  [B] 一个山
+    量词 '个' tidak tepat untuk '山'; lazimnya: 座
+    path: [11].isi[1].daftar[0]
+    catatan: Gunakan 一座山 untuk sebuah gunung.
+    → PERLU PEMERIKSAAN MANUAL / verifikasi ahli
+
+  [B] 一个飞机
+    量词 '个' tidak tepat untuk '飞机'; lazimnya: 架
+    path: [11].isi[1].daftar[2]
+    catatan: Gunakan 一架飞机.
+    → PERLU PEMERIKSAAN MANUAL / verifikasi ahli
+
+  [B] 一个树
+    量词 '个' tidak tepat untuk '树'; lazimnya: 棵
+    path: [11].isi[1].daftar[4]
+    catatan: Gunakan 一棵树.
+    → PERLU PEMERIKSAAN MANUAL / verifikasi ahli
+
+  [B] 一本纸
+    量词 '本' tidak tepat untuk '纸'; lazimnya: 张
+    path: [12].isi[1].daftar[5]
+    catatan: Dalam materi sumber, 一本纸 ditafsirkan sebagai buku catatan atau satu buku yang...
+    → PERLU PEMERIKSAAN MANUAL / verifikasi ahli
+
+
+==============================================================================
+BAGIAN 7 — HASIL AUDIT TINGKAT KESULITAN
+==============================================================================
+Prinsip: panjang kalimat BUKAN penentu. Sinyal lanjutan:
+  grammar markers : 把, 被, 比, 得, 过, 虽然, 因为, 如果, 越, dll.
+  vocab abstrak   : 研究, 方法, 意见, 建议, 经验, 发展, dll.
+  Kategori 2 diberikan jika ada ≥1 grammar marker ATAU ≥2 vocab abstrak
+  (atau kalimat panjang + salah satu di atas).
+
+
+------------------------------------------------------------------------------
+Re-evaluasi contoh yang diminta
+------------------------------------------------------------------------------
+• 三个人在门口等我
+  A → kategori 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+
+• 这本书很好看
+  A → kategori 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+
+• 每个人都要参加
+  A → kategori 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+
+• 我们研究三种方法
+  A → kategori 2 (Fitur lanjutan: vocab: 研究, 方法)
+
+
+------------------------------------------------------------------------------
+Contoh yang diklasifikasikan MENENGAH/LANJUTAN (maks 15 per versi)
+------------------------------------------------------------------------------
+Versi A:
+  • [[3].isi[2].daftar[4]] 我们研究三种方法。
+    alasan: Fitur lanjutan: vocab: 研究, 方法
+  • [[10].isi[2].daftar[0]] 我去过北京三次。
+    alasan: Fitur lanjutan: grammar: 过
+  • [[12].isi[2].daftar[1]] 一阵风吹过来了。
+    alasan: Fitur lanjutan: grammar: 过
+  • [[18].isi[2].daftar[3]] 一场比赛
+    alasan: Fitur lanjutan: grammar: 比
+  • [[19].isi[2].daftar[4]] 一场比赛
+    alasan: Fitur lanjutan: grammar: 比
+
+Versi B:
+  (tidak ada)
+
+
+==============================================================================
+BAGIAN 8 — HASIL AUDIT DUPLIKASI
+==============================================================================
+Duplikat internal Versi A: 8 grup
+  - 三本书 | sān běn shū | tiga buku (3 kemunculan)
+      path: [1].isi[2].daftar[0]
+      path: [14].isi[2].daftar[3]
+      path: [20].isi[3].daftar[0]
+  - 一本书 | yì běn shū | satu buku (2 kemunculan)
+      path: [2].isi[2].daftar[0]
+      path: [18].isi[2].daftar[0]
+  - 一个问题 | yí gè wèntí | satu pertanyaan atau masalah (2 kemunculan)
+      path: [3].isi[2].daftar[2]
+      path: [19].isi[2].daftar[0]
+  - 一条鱼 | yì tiáo yú | seekor ikan (2 kemunculan)
+      path: [5].isi[2].daftar[1]
+      path: [11].isi[2].daftar[0]
+  - 一双鞋 | yì shuāng xié | sepasang sepatu (2 kemunculan)
+      path: [7].isi[2].daftar[1]
+      path: [20].isi[3].daftar[1]
+  - 昨天下了一场大雨。 | zuótiān xià le yì chǎng dàyǔ. | Kemarin turun hujan deras. (2 kemunculan)
+      path: [12].isi[2].daftar[0]
+      path: [20].isi[3].daftar[5]
+  - 一张票 | yì zhāng piào | satu tiket (2 kemunculan)
+      path: [18].isi[2].daftar[1]
+      path: [19].isi[2].daftar[1]
+  - 一场比赛 | yì chǎng bǐsài | satu pertandingan (2 kemunculan)
+      path: [18].isi[2].daftar[3]
+      path: [19].isi[2].daftar[4]
+
+Duplikat internal Versi B: 9 grup
+  - 三本书 | sān běn shū | tiga buku (2 kemunculan)
+      path: [1].isi[1].daftar[0]
+      path: [20].isi[2].daftar[0]
+  - 三个人 | sān gè rén | tiga orang (2 kemunculan)
+      path: [1].isi[1].daftar[1]
+      path: [17].isi[1].daftar[0]
+  - 一位老师 | yí wèi lǎoshī | seorang guru (2 kemunculan)
+      path: [4].isi[2].daftar[1]
+      path: [20].isi[2].daftar[1]
+  - 一条鱼 | yì tiáo yú | seekor ikan (4 kemunculan)
+      path: [5].isi[2].daftar[1]
+      path: [12].isi[1].daftar[0]
+      path: [17].isi[1].daftar[2]
+      path: [20].isi[2].daftar[3]
+  - 一张纸 | yì zhāng zhǐ | selembar kertas (3 kemunculan)
+      path: [5].isi[2].daftar[2]
+      path: [12].isi[1].daftar[2]
+      path: [17].isi[1].daftar[3]
+  - 一座山 | yí zuò shān | sebuah gunung (3 kemunculan)
+      path: [5].isi[2].daftar[5]
+      path: [11].isi[1].daftar[1]
+      path: [20].isi[2].daftar[2]
+  - 一辆车 | yí liàng chē | satu mobil (2 kemunculan)
+      path: [6].isi[1].daftar[0]
+      path: [17].isi[1].daftar[6]
+  - 一块鱼 | yí kuài yú | sepotong ikan (2 kemunculan)
+      path: [12].isi[1].daftar[1]
+      path: [20].isi[2].daftar[4]
+  - 一箱十二瓶啤酒 | yì xiāng shí'èr píng píjiǔ | satu kardus berisi 12 botol bir (2 kemunculan)
+      path: [13].isi[1].daftar[0]
+      path: [20].isi[2].daftar[5]
+
+
+------------------------------------------------------------------------------
+Duplikasi lintas A↔B
+------------------------------------------------------------------------------
+Total pasangan hanzi-sama: 24
+  Identik (hanzi+pinyin+arti+catatan) : 0
+  Berbeda arti / variasi              : 8
+  Berbeda pinyin                      : 0
+  Berbeda catatan                     : 24
+
+
+==============================================================================
+BAGIAN 9 — HASIL PERBANDINGAN TERJEMAHAN A DAN B
+==============================================================================
+Klasifikasi perbedaan per-field (rincian, satu pasangan bisa punya
+lebih dari satu jenis perbedaan):
+  - PERBEDAAN_CATATAN: 24
+  - VARIASI_KATA: 8
+
+Contoh-contoh yang diminta periksa:
+
+• 一只狗
+  A: pinyin=yì zhī gǒu | arti=seekor anjing
+  B: pinyin=yì zhī gǒu | arti=satu anjing
+  diff: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+    A='seekor anjing'
+    B='satu anjing'
+  diff: PERBEDAAN_CATATAN
+    A='只 adalah kata bantu umum untuk hewan.'
+    B='只 digunakan untuk hewan tertentu.'
+  penilaian: VARIASI KATA — makna sama, redaksi beda
+
+• 一双鞋
+  A: pinyin=yì shuāng xié | arti=sepasang sepatu
+  B: pinyin=yì shuāng xié | arti=satu pasang sepatu
+  diff: VARIASI_KATA (overlap tinggi (jac=0.50); extra A=[], B=['pasang'])
+    A='sepasang sepatu'
+    B='satu pasang sepatu'
+  diff: PERBEDAAN_CATATAN
+    A='双 menghitung pasangan lengkap.'
+    B='双 menghitung pasangan alami.'
+  penilaian: VARIASI KATA — makna sama, redaksi beda
+
+• 一顶帽子
+  A: pinyin=yì dǐng màozi | arti=sebuah topi
+  B: pinyin=yì dǐng màozi | arti=satu topi
+  diff: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+    A='sebuah topi'
+    B='satu topi'
+  diff: PERBEDAAN_CATATAN
+    A='顶 merupakan pasangan yang sangat lazim dengan 帽子.'
+    B='顶 merupakan kata bantu khusus untuk topi.'
+  penilaian: VARIASI KATA — makna sama, redaksi beda
+
+• 一包糖
+  A: pinyin=yì bāo táng | arti=satu bungkus permen atau gula
+  B: pinyin=yì bāo táng | arti=satu bungkus permen
+  diff: VARIASI_KATA (overlap tinggi (jac=0.67); extra A=['gula'], B=[])
+    A='satu bungkus permen atau gula'
+    B='satu bungkus permen'
+  diff: PERBEDAAN_CATATAN
+    A='包 menunjukkan kemasan.'
+    B='包 menunjukkan bentuk kemasan.'
+  penilaian: VARIASI KATA — makna sama, redaksi beda
+
+Rincian pasangan dengan perbedaan arti (maks 20):
+• 一件衣服
+  A: satu potong pakaian
+  B: satu potong pakaian atau satu baju
+  jenis: VARIASI_KATA (overlap tinggi (jac=0.67); extra A=[], B=['baju'])
+• 一条围巾
+  A: sebuah syal
+  B: satu syal
+  jenis: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+• 一箱十二瓶啤酒
+  A: satu kardus berisi dua belas botol bir
+  B: satu kardus berisi 12 botol bir
+  jenis: VARIASI_KATA (overlap tinggi (jac=0.80); extra A=['belas'], B=[])
+• 一双鞋
+  A: sepasang sepatu
+  B: satu pasang sepatu
+  jenis: VARIASI_KATA (overlap tinggi (jac=0.50); extra A=[], B=['pasang'])
+• 一包糖
+  A: satu bungkus permen atau gula
+  B: satu bungkus permen
+  jenis: VARIASI_KATA (overlap tinggi (jac=0.67); extra A=['gula'], B=[])
+• 一个问题
+  A: satu pertanyaan atau masalah
+  B: satu pertanyaan atau satu masalah
+  jenis: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+• 一顶帽子
+  A: sebuah topi
+  B: satu topi
+  jenis: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+• 一只狗
+  A: seekor anjing
+  B: satu anjing
+  jenis: VARIASI_KATA (hanya berbeda pada kata penggolong/bilangan)
+
+
+==============================================================================
+BAGIAN 10 — MATERI YANG HANYA TERDAPAT DI A
+==============================================================================
+Total: 62 hanzi unik
+
+• 一位老师来找你。 | yí wèi lǎoshī lái zhǎo nǐ. | Seorang guru datang mencarimu.
+  path: [4].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一双手 | yì shuāng shǒu | sepasang tangan
+  path: [19].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一只小仙女 | yì zhī xiǎoxiānnǚ | seorang gadis cantik, dengan nuansa playful ata...
+  path: [15].isi[2].daftar[1] | kategori: 3 (Penanda slang/kiasan: 小仙女)
+• 一只鞋 | yì zhī xié | sebuah sepatu
+  path: [7].isi[2].daftar[2] | kategori: 6 (量词 tidak lazim: 量词 '只' kurang lazim untuk '鞋'; lazimnya: 双)
+• 一场比赛 | yì chǎng bǐsài | satu pertandingan
+  path: [18].isi[2].daftar[3] | kategori: 2 (Fitur lanjutan: grammar: 比)
+• 一封邮件 | yì fēng yóujiàn | sebuah email
+  path: [19].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一张照片 | yì zhāng zhàopiàn | sebuah foto
+  path: [5].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一张票 | yì zhāng piào | satu tiket
+  path: [18].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一条路 | yì tiáo lù | sebuah jalan
+  path: [18].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一枚宅男 | yì méi zháinán | seorang pria rumahan atau otaku, dengan nuansa ...
+  path: [15].isi[2].daftar[0] | kategori: 3 (Penanda slang/kiasan: 宅男)
+• 一根头发 | yì gēn tóufa | sehelai rambut
+  path: [5].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一次机会 | yí cì jīhuì | satu kesempatan
+  path: [18].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一瓶水和一杯咖啡 | yì píng shuǐ hé yì bēi kāfēi | sebotol air dan secangkir kopi
+  path: [20].isi[3].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一群孩子在公园里玩。 | yì qún háizi zài gōngyuán lǐ wán. | Sekelompok anak bermain di taman.
+  path: [8].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一袋五十斤米 | yí dài wǔshí jīn mǐ | satu karung berisi lima puluh jin beras
+  path: [13].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一辆车停在门口。 | yí liàng chē tíng zài ménkǒu. | Sebuah mobil berhenti di depan pintu.
+  path: [6].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一阵风吹过来了。 | yí zhèn fēng chuī guò lái le. | Satu hembusan angin bertiup melewati.
+  path: [12].isi[2].daftar[1] | kategori: 2 (Fitur lanjutan: grammar: 过)
+• 三个人一起走。 | sān gè rén yìqǐ zǒu. | Tiga orang pergi bersama.
+  path: [14].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三个人在门口等我。 | sān gè rén zài ménkǒu děng wǒ. | Tiga orang menungguku di depan pintu.
+  path: [1].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三个人正在开会。 | sān gè rén zhèngzài kāihuì. | Tiga orang sedang rapat.
+  path: [16].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三个学生在教室里。 | sān gè xuésheng zài jiàoshì lǐ. | Tiga murid berada di kelas.
+  path: [4].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三人小组 | sān rén xiǎozǔ | kelompok yang terdiri dari tiga orang
+  path: [14].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三盒十粒药 | sān hé shí lì yào | tiga kotak, masing-masing berisi sepuluh pil
+  path: [13].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两个人 | liǎng gè rén | dua orang
+  path: [1].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两位客人已经到了。 | liǎng wèi kèrén yǐjīng dào le. | Dua tamu sudah tiba.
+  path: [4].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两名记者到达现场。 | liǎng míng jìzhě dàodá xiànchǎng. | Dua wartawan tiba di lokasi.
+  path: [16].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两箱矿泉水 | liǎng xiāng kuàngquánshuǐ | dua kardus air mineral
+  path: [13].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两辆公交车来了。 | liǎng liàng gōngjiāo chē lái le. | Dua bus datang.
+  path: [6].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 他戴着一副眼镜。 | tā dàizhe yí fù yǎnjìng. | Dia memakai kacamata.
+  path: [8].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 他挨了一顿骂。 | tā ái le yí dùn mà. | Dia mendapat satu sesi omelan.
+  path: [12].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 你等一下。 | nǐ děng yíxià. | Tunggu sebentar.
+  path: [10].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 哪位老师来了？ | nǎ wèi lǎoshī lái le? | Guru yang mana yang datang?
+  path: [2].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 哪辆车？ | nǎ liàng chē? | mobil yang mana?
+  path: [1].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 地上有一堆垃圾。 | dìshang yǒu yì duī lājī. | Ada satu tumpukan sampah di lantai.
+  path: [8].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 大厅里放着一架钢琴。 | dàtīng lǐ fàngzhe yí jià gāngqín. | Ada sebuah piano di aula.
+  path: [6].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 我买了一双鞋。 | wǒ mǎi le yì shuāng xié. | Saya membeli sepasang sepatu.
+  path: [17].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 我买了一套书。 | wǒ mǎi le yí tào shū. | Saya membeli satu set buku.
+  path: [8].isi[2].daftar[3] | kategori: 6 (量词 tidak lazim: 量词 '套' kurang lazim untuk '书'; lazimnya: 本)
+• 我买了三本书。 | wǒ mǎi le sān běn shū. | Saya membeli tiga buku.
+  path: [17].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 我们吃了一顿饭。 | wǒmen chī le yí dùn fàn. | Kami makan satu kali.
+  path: [12].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 我们研究三种方法。 | wǒmen yánjiū sān zhǒng fāngfǎ. | Kami meneliti tiga metode.
+  path: [3].isi[2].daftar[4] | kategori: 2 (Fitur lanjutan: vocab: 研究, 方法)
+... (+22 lagi)
+
+==============================================================================
+BAGIAN 11 — MATERI YANG HANYA TERDAPAT DI B
+==============================================================================
+Total: 43 hanzi unik
+
+• 一个山 | yí gè shān | bentuk yang dianggap salah dalam materi sumber
+  path: [11].isi[1].daftar[0] | kategori: 5 (Dugaan 量词 salah: 量词 '个' tidak tepat untuk '山'; lazimnya: 座)
+• 一个树 | yí gè shù | bentuk yang dianggap salah dalam materi sumber
+  path: [11].isi[1].daftar[4] | kategori: 5 (Dugaan 量词 salah: 量词 '个' tidak tepat untuk '树'; lazimnya: 棵)
+• 一个苹果 | yí gè píngguǒ | satu apel
+  path: [3].isi[1].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一个飞机 | yí gè fēijī | bentuk yang dianggap salah dalam materi sumber
+  path: [11].isi[1].daftar[2] | kategori: 5 (Dugaan 量词 salah: 量词 '个' tidak tepat untuk '飞机'; lazimnya: 架)
+• 一副眼镜 | yí fù yǎnjìng | satu kacamata
+  path: [8].isi[1].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一名记者 | yì míng jìzhě | seorang wartawan
+  path: [4].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一场电影 | yì chǎng diànyǐng | satu film
+  path: [15].isi[2].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一场雨 | yì chǎng yǔ | satu kali hujan atau satu peristiwa hujan
+  path: [15].isi[2].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一堆垃圾 | yì duī lājī | satu tumpukan sampah
+  path: [8].isi[1].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一套书 | yí tào shū | satu set buku
+  path: [8].isi[1].daftar[2] | kategori: 6 (量词 tidak lazim: 量词 '套' kurang lazim untuk '书'; lazimnya: 本)
+• 一封信 | yì fēng xìn | sebuah surat
+  path: [15].isi[2].daftar[6] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一座山 | yí zuò shān | sebuah gunung
+  path: [5].isi[2].daftar[5] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一本纸 | yì běn zhǐ | satu buku yang terbuat dari kertas
+  path: [12].isi[1].daftar[5] | kategori: 5 (Dugaan 量词 salah: 量词 '本' tidak tepat untuk '纸'; lazimnya: 张)
+• 一杯茶 | yì bēi chá | secangkir teh
+  path: [17].isi[1].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一架飞机 | yí jià fēijī | satu pesawat
+  path: [6].isi[1].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一棵树 | yì kē shù | sebuah pohon
+  path: [11].isi[1].daftar[5] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一片纸 | yí piàn zhǐ | sehelai atau sekeping kertas
+  path: [12].isi[1].daftar[3] | kategori: 6 (量词 tidak lazim: 量词 '片' kurang lazim untuk '纸'; lazimnya: 张)
+• 一群人 | yì qún rén | sekelompok orang
+  path: [8].isi[1].daftar[0] | kategori: 6 (量词 tidak lazim: 量词 '群' kurang lazim untuk '人'; lazimnya: 个/位/名/口)
+• 一艘船 | yì sōu chuán | satu kapal
+  path: [6].isi[1].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一辆车 | yí liàng chē | satu mobil
+  path: [6].isi[1].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一阵笑声 | yí zhèn xiàoshēng | semburan tawa
+  path: [15].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一阵风 | yí zhèn fēng | semburan atau hembusan angin
+  path: [15].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一顿饭 | yí dùn fàn | satu kali makan
+  path: [15].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一顿骂 | yí dùn mà | satu kali omelan atau kemarahan
+  path: [15].isi[2].daftar[5] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 一颗星星 | yì kē xīngxing | satu bintang
+  path: [5].isi[2].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三个人 | sān gè rén | tiga orang
+  path: [1].isi[1].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三位客人 | sān wèi kèrén | tiga tamu
+  path: [4].isi[2].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 三种颜色 | sān zhǒng yánsè | tiga jenis warna
+  path: [3].isi[3].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两只猫 | liǎng zhī māo | dua ekor kucing
+  path: [17].isi[1].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 两名嫌犯 | liǎng míng xiánfàn | dua tersangka
+  path: [4].isi[2].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 个人 | gè rén | satu orang
+  path: [2].isi[1].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 九只猫 | jiǔ zhī māo | sembilan ekor kucing
+  path: [1].isi[1].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 你家有几口人？ | nǐ jiā yǒu jǐ kǒu rén? | keluargamu ada berapa orang?
+  path: [4].isi[2].daftar[5] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 几个人？ | jǐ gè rén? | berapa orang?
+  path: [2].isi[3].daftar[2] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 几本书？ | jǐ běn shū? | berapa buku?
+  path: [2].isi[3].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 去一回 | qù yì huí | pergi sekali
+  path: [9].isi[1].daftar[4] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 去三次 | qù sān cì | pergi tiga kali
+  path: [9].isi[1].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 多少本书？ | duōshao běn shū? | berapa banyak buku?
+  path: [2].isi[3].daftar[1] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 有多少学生？ | yǒu duōshao xuésheng? | ada berapa murid?
+  path: [2].isi[3].daftar[3] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+• 本书 | běn shū | satu buku
+  path: [2].isi[1].daftar[0] | kategori: 1 (Pola dasar; tanpa fitur lanjutan terdeteksi)
+... (+3 lagi)
+
+==============================================================================
+BAGIAN 12 — MATERI YANG LAYAK DIPERTAHANKAN DARI KEDUA SUMBER
+==============================================================================
+Prinsip: hanzi muncul di A dan B dengan kategori DASAR/MENENGAH dan
+tidak ada temuan 量词 kuat maupun konflik makna → kandidat pertahankan.
+
+Kandidat PERTAHANKAN KEDUANYA: 22 pasangan
+• 一件衣服
+  A: yí jiàn yīfu | satu potong pakaian
+  B: yí jiàn yīfu | satu potong pakaian atau satu baju
+• 一本书
+  A: yì běn shū | satu buku
+  B: yì běn shū | satu buku
+• 三本书
+  A: sān běn shū | tiga buku
+  B: sān běn shū | tiga buku
+• 一位老师
+  A: yí wèi lǎoshī | seorang guru
+  B: yí wèi lǎoshī | seorang guru
+• 一条围巾
+  A: yì tiáo wéijīn | sebuah syal
+  B: yì tiáo wéijīn | satu syal
+• 三心二意
+  A: sān xīn èr yì | ragu-ragu atau tidak fokus
+  B: sān xīn èr yì | ragu-ragu atau tidak fokus
+• 一箱十二瓶啤酒
+  A: yì xiāng shí'èr píng píjiǔ | satu kardus berisi dua belas botol bir
+  B: yì xiāng shí'èr píng píjiǔ | satu kardus berisi 12 botol bir
+• 一瓶水
+  A: yì píng shuǐ | satu botol air
+  B: yì píng shuǐ | satu botol air
+• 一双鞋
+  A: yì shuāng xié | sepasang sepatu
+  B: yì shuāng xié | satu pasang sepatu
+• 三个学生
+  A: sān gè xuésheng | tiga murid
+  B: sān gè xuésheng | tiga murid
+• 一条鱼
+  A: yì tiáo yú | seekor ikan
+  B: yì tiáo yú | seekor ikan
+• 一粒米
+  A: yí lì mǐ | sebutir beras
+  B: yí lì mǐ | sebutir beras
+• 一包糖
+  A: yì bāo táng | satu bungkus permen atau gula
+  B: yì bāo táng | satu bungkus permen
+• 一个问题
+  A: yí gè wèntí | satu pertanyaan atau masalah
+  B: yí gè wèntí | satu pertanyaan atau satu masalah
+• 一顶帽子
+  A: yì dǐng màozi | sebuah topi
+  B: yì dǐng màozi | satu topi
+• 一碗饭
+  A: yì wǎn fàn | satu mangkuk nasi
+  B: yì wǎn fàn | satu mangkuk nasi
+• 一个人
+  A: yí gè rén | satu orang
+  B: yí gè rén | satu orang
+• 一种语言
+  A: yì zhǒng yǔyán | satu jenis bahasa
+  B: yì zhǒng yǔyán | satu jenis bahasa
+• 一张纸
+  A: yì zhāng zhǐ | selembar kertas
+  B: yì zhāng zhǐ | selembar kertas
+• 一盒饼干
+  A: yì hé bǐnggān | satu kotak biskuit
+  B: yì hé bǐnggān | satu kotak biskuit
+• 一杯咖啡
+  A: yì bēi kāfēi | satu cangkir kopi
+  B: yì bēi kāfēi | satu cangkir kopi
+• 一只狗
+  A: yì zhī gǒu | seekor anjing
+  B: yì zhī gǒu | satu anjing
+
+==============================================================================
+BAGIAN 13 — MATERI YANG PERLU KOREKSI
+==============================================================================
+Kandidat koreksi: contoh dengan temuan 量词 kuat (dugaan salah).
+Script TIDAK menyatakan ini definitif — perlu verifikasi ahli.
+
+Versi A:
+  (tidak ada temuan kuat)
+
+Versi B:
+• 一个山
+  alasan : 量词 '个' tidak tepat untuk '山'; lazimnya: 座
+  saran  : ganti dengan 量词 座
+  path   : [11].isi[1].daftar[0]
+  catatan: Gunakan 一座山 untuk sebuah gunung.
+  status : PERLU KOREKSI / VERIFIKASI
+
+• 一个飞机
+  alasan : 量词 '个' tidak tepat untuk '飞机'; lazimnya: 架
+  saran  : ganti dengan 量词 架
+  path   : [11].isi[1].daftar[2]
+  catatan: Gunakan 一架飞机.
+  status : PERLU KOREKSI / VERIFIKASI
+
+• 一个树
+  alasan : 量词 '个' tidak tepat untuk '树'; lazimnya: 棵
+  saran  : ganti dengan 量词 棵
+  path   : [11].isi[1].daftar[4]
+  catatan: Gunakan 一棵树.
+  status : PERLU KOREKSI / VERIFIKASI
+
+• 一本纸
+  alasan : 量词 '本' tidak tepat untuk '纸'; lazimnya: 张
+  saran  : ganti dengan 量词 张
+  path   : [12].isi[1].daftar[5]
+  catatan: Dalam materi sumber, 一本纸 ditafsirkan sebagai buku catatan atau satu buku yang...
+  status : PERLU KOREKSI / VERIFIKASI
+
+
+
+==============================================================================
+BAGIAN 14 — MATERI YANG PERLU PEMERIKSAAN MANUAL
+==============================================================================
+Total item prioritas: 16
+Menampilkan 40 item pertama:
+ 1. [KATEGORI_6] versi=A
+    hanzi: 一只鞋 | pinyin: yì zhī xié
+    arti : sebuah sepatu
+    path : [7].isi[2].daftar[2]
+ 2. [KATEGORI_6] versi=A
+    hanzi: 门口有一群人。 | pinyin: ménkǒu yǒu yì qún rén.
+    arti : Ada sekelompok orang di depan pintu.
+    path : [8].isi[2].daftar[1]
+ 3. [KATEGORI_6] versi=A
+    hanzi: 我买了一套书。 | pinyin: wǒ mǎi le yí tào shū.
+    arti : Saya membeli satu set buku.
+    path : [8].isi[2].daftar[3]
+ 4. [KATEGORI_6] versi=A
+    hanzi: 一块鱼 | pinyin: yí kuài yú
+    arti : sepotong ikan
+    path : [11].isi[2].daftar[1]
+ 5. [KATEGORI_6] versi=A
+    hanzi: 一叠纸 | pinyin: yì dié zhǐ
+    arti : satu tumpukan kertas
+    path : [11].isi[2].daftar[3]
+ 6. [KATEGORI_6] versi=A
+    hanzi: 桌上有一片纸。 | pinyin: zhuō shàng yǒu yí piàn zhǐ.
+    arti : Ada sepotong kertas di atas meja.
+    path : [11].isi[2].daftar[4]
+ 7. [KATEGORI_6] versi=B
+    hanzi: 一群人 | pinyin: yì qún rén
+    arti : sekelompok orang
+    path : [8].isi[1].daftar[0]
+ 8. [KATEGORI_6] versi=B
+    hanzi: 一套书 | pinyin: yí tào shū
+    arti : satu set buku
+    path : [8].isi[1].daftar[2]
+ 9. [KATEGORI_5] versi=B
+    hanzi: 一个山 | pinyin: yí gè shān
+    arti : bentuk yang dianggap salah dalam materi sumber
+    path : [11].isi[1].daftar[0]
+10. [KATEGORI_5] versi=B
+    hanzi: 一个飞机 | pinyin: yí gè fēijī
+    arti : bentuk yang dianggap salah dalam materi sumber
+    path : [11].isi[1].daftar[2]
+11. [KATEGORI_5] versi=B
+    hanzi: 一个树 | pinyin: yí gè shù
+    arti : bentuk yang dianggap salah dalam materi sumber
+    path : [11].isi[1].daftar[4]
+12. [KATEGORI_6] versi=B
+    hanzi: 一块鱼 | pinyin: yí kuài yú
+    arti : sepotong ikan
+    path : [12].isi[1].daftar[1]
+13. [KATEGORI_6] versi=B
+    hanzi: 一片纸 | pinyin: yí piàn zhǐ
+    arti : sehelai atau sekeping kertas
+    path : [12].isi[1].daftar[3]
+14. [KATEGORI_6] versi=B
+    hanzi: 一叠纸 | pinyin: yì dié zhǐ
+    arti : satu tumpukan kertas
+    path : [12].isi[1].daftar[4]
+15. [KATEGORI_5] versi=B
+    hanzi: 一本纸 | pinyin: yì běn zhǐ
+    arti : satu buku yang terbuat dari kertas
+    path : [12].isi[1].daftar[5]
+16. [KATEGORI_6] versi=B
+    hanzi: 一块鱼 | pinyin: yí kuài yú
+    arti : sepotong ikan
+    path : [20].isi[2].daftar[4]
+
+==============================================================================
+BAGIAN 15 — REKOMENDASI STRATEGI PENGGABUNGAN
+==============================================================================
+Rekomendasi HANYA sebagai dasar penyusunan pilar_3_best.json oleh manusia.
+Script TIDAK menggabungkan A dan B.
+
+1. PERTAHANKAN DARI A
+   56 hanzi unik A berkategori DASAR/MENENGAH — kandidat.
+
+2. PERTAHANKAN DARI B
+   36 hanzi unik B berkategori DASAR/MENENGAH — kandidat.
+
+3. PERTAHANKAN KEDUANYA (hanzi sama, keduanya DASAR/MENENGAH)
+   22 pasangan — kandidat.
+
+4. GUNAKAN A DENGAN CATATAN B (atau sebaliknya)
+   Pasangan identik: 0 — redaksi A atau B dapat dipilih.
+   Pasangan beda redaksi arti: 8 — pilih yang lebih jelas bagi pemula.
+
+5. PERLU KOREKSI SEBELUM DIGUNAKAN
+   Contoh dengan temuan 量词 kuat tanpa label kesalahan:
+   4 contoh.
+
+6. PERLU PEMERIKSAAN MANUAL
+   16 contoh (kategori 5/6).
+
+7. JANGAN DIMASUKKAN KE MATERI DASAR, TETAPI BERGUNA SEBAGAI KESALAHAN UMUM
+   6 contoh berlabel kesalahan — kandidat untuk fitur 'kesalahan umum'.
+
+Script TIDAK menetapkan pemenang A atau B. Kedua versi memiliki
+keunggulan berbeda yang tercermin di atas.
+
+==============================================================================
+BAGIAN 16 — KETERBATASAN AUDIT OTOMATIS
+==============================================================================
+1. Pemeriksaan 量词 berbasis peta (noun → 量词 lazim) dan peta (量词,noun) salah.
+   Kombinasi di luar peta tidak dinilai. Ketepatan linguistik akhir butuh ahli.
+2. 'Suspected wrong' adalah dugaan dari peta. Dialek/percakapan bisa menerima
+   bentuk tertentu yang dianggap non-standar dalam tulisan formal.
+3. Klasifikasi kategori (DASAR/MENENGAH/KHUSUS/…) berbasis sinyal yang dapat
+   dideteksi Python. Bukan pemahaman semantik penuh.
+4. Perbedaan terjemahan: deteksi berbasis token (Jaccard) — perbedaan nuansa
+   yang halus (mis. konotasi) tidak dapat dinilai otomatis.
+5. Pinyin tidak diverifikasi per-suku-kata terhadap Hanzi. Hanya dicek rasio
+   kasar dan keberadaan tanda nada.
+6. Arti bahasa Indonesia TIDAK divalidasi semantiknya terhadap Hanzi.
+7. Klasifikasi kesulitan tidak menggunakan kamus tingkat HSK.
+8. Terjemahan satu sisi (hanya A atau hanya B) dengan makna berbeda tidak
+   otomatis dianggap salah — hanya dicatat sebagai konflik.
+9. Kesimpulan rekomendasi bersifat heuristik. Keputusan akhir memerlukan
+   peninjauan manusia, terutama ahli bahasa Mandarin.
+
+AUDIT SELESAI. File sumber tidak diubah.
+
+[KONFIRMASI] SHA256 sebelum == sesudah untuk kedua file.
+            File sumber TIDAK berubah selama audit.
+
+Laporan lengkap: C:\mandarin_app\audit_final_linguistik_pilar3.txt
