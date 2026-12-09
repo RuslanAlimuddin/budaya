@@ -26,8 +26,8 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 ## Versi prompt yang berlaku
 - Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
 - Untuk Bagian 1, acuan final adalah prompt/PROMPT_BUDAYA_Bagian1_v1.3.md; v1.3 menggantikan v1.2.
-- Untuk Bagian 2, gunakan prompt/PROMPT_BUDAYA_Bagian2_v2.1.md bersama BLOK UMUM v1.3; v2.1 menggantikan prompt Bagian 2 versi sebelumnya.
-- Jangan mulai Bagian 3–4 sebelum hasil uji Bagian 2 dievaluasi dan prompt resminya tersedia.
+- Untuk Bagian 2, prompt v2.1 + BLOK UMUM v1.3 dipakai untuk batch 01b. Claude menyatakan Bagian 2 memenuhi standar (22/25 diterima); tunggu prompt v2.2 untuk aturan kurasi final.
+- Bagian 2 dinyatakan memenuhi standar oleh Claude pada 2026-12-09 (22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK). Jangan mulai Bagian 3 sebelum prompt resmi Bagian 3 kategori 9–12 diterima dan diaudit.
 
 ## Prosedur batch
 - Satu batch maksimal 10 entri sesuai prompt dan dikerjakan dalam percakapan tersendiri.
@@ -82,3 +82,12 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Validasi mesin dasar telah dilakukan. Evaluasi Claude masih diperlukan untuk kebenaran isi, sumber, budaya, dan hak cipta.
 - Tindakan berikutnya: serahkan keempat berkas 01b kepada Claude; jangan membuat batch baru dan jangan memulai Bagian 3–4 sampai hasil evaluasi menyatakan Bagian 2 memenuhi standar.
 - Commit dokumen status: `cc985f3ea2a7ba84d3e75435c14e377ade907622`; log: `05941b07e16c8bda45b63ac080720b6970ea4801`.
+
+
+## Pembaruan serah-terima — 2026-12-09 (Bagian 2 lulus)
+- Evaluasi Claude untuk batch 01b: 22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK. Rincian YU 5/5; ER 4/5 (ER-001 revisi); XH 9/10 (XH-002 revisi); MG 4/5 (MG-002 revisi).
+- Claude menyatakan Bagian 2 memenuhi standar. Koreksi tiga entri ditangani Claude pada tahap kurasi; jangan membuat batch 01c atau mengulang 25 entri.
+- Catatan koreksi: ER-001 ringkasan jangan menambahkan kucing yang tidak ada dalam teks; XH-002 gunakan transliterasi Kong Fuzi/Konfusius dan contoh idiomatis; MG-002 atribusi 王洛宾 dikosongkan kecuali diverifikasi.
+- Catatan prompt v2.2: anti-boilerplate/meta, tidak menyalin catatan antar-entri, atribusi hanya bila yakin, transliterasi nama, chengyu_terkait untuk YU, dan kata_kunci bukan kata HSK dasar.
+- Tahap berikutnya menunggu dua artefak Claude: prompt Bagian 2 v2.2 dan prompt Bagian 3 kategori 9–12 (谜语, 中国哲学, 吉祥文化, 传统节日). Setelah tersedia, audit aturan verifikasi jawaban teka-teki, atribusi filsafat, dan tanggal festival. Jangan membuat batch sebelum audit.
+- Data batch 01b tetap arsip hasil uji. Repo mandarin_app tidak boleh diubah.
