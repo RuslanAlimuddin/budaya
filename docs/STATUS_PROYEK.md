@@ -55,17 +55,21 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | GY — batch 01b | **3 DITERIMA; 2 PERLU PERBAIKAN saat kurasi Claude** |
 | GE — batch 01 | Tersimpan; menunggu evaluasi Claude |
 | GE — batch 01b | **5/5 DITERIMA** |
-| YU — batch 01 | Evaluasi Claude: 4 DITERIMA, 1 PERLU PERBAIKAN |\n| YU — batch 01b | **5/5 DITERIMA** |
-| ER — batch 01 | Evaluasi Claude: 5 DITERIMA |\n| ER — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (ER-001) |
-| XH — batch 01 | Evaluasi Claude: 0 DITERIMA, 10 PERLU PERBAIKAN |\n| XH — batch 01b | 9 DITERIMA, 1 PERLU PERBAIKAN (XH-002) |
-| MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |\n| MG — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (MG-002) |
+| YU — batch 01 | Evaluasi Claude: 4 DITERIMA, 1 PERLU PERBAIKAN |
+| YU — batch 01b | **5/5 DITERIMA** |
+| ER — batch 01 | Evaluasi Claude: 5 DITERIMA |
+| ER — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (ER-001) |
+| XH — batch 01 | Evaluasi Claude: 0 DITERIMA, 10 PERLU PERBAIKAN |
+| XH — batch 01b | 9 DITERIMA, 1 PERLU PERBAIKAN (XH-002) |
+| MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |
+| MG — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (MG-002) |
 | Kategori 9–16 | Menunggu hasil uji Bagian 2 dan prompt resmi |
 
 ## Langkah berikutnya
-1. Kirim empat berkas batch 01b kepada Claude untuk evaluasi per entri.
-2. Minta pemeriksaan khusus sumber klasik YU, versi rima ER, ketepatan analisis bunyi/dialog XH, serta fakta musik dan hak cipta MG.
-3. Catat keputusan DITERIMA / PERLU PERBAIKAN / DITOLAK beserta alasannya.
-4. Jangan mulai Bagian 3 atau batch besar sebelum empat kategori uji Bagian 2 memenuhi standar.
+1. Terima hasil kurasi Claude untuk tiga koreksi minor: ER-001, XH-002, dan MG-002.
+2. Terapkan revisi prompt v2.2 setelah Claude menyerahkan berkasnya; jangan mengedit prompt resmi sebelum tersedia.
+3. Tunggu prompt Bagian 3 kategori 9–12 dan audit struktur/aturan verifikasinya sebelum membuat batch baru.
+4. Bagian 2 dinyatakan memenuhi standar; tidak perlu uji ulang penuh.
 
 
 ## Bagian 1 — keputusan akhir Claude (2026-11-30)
