@@ -1,0 +1,11 @@
+==============================================================================
+VERIFIKASI KEPUTUSAN AUDIT PILAR 3
+Waktu mulai: 2026-12-10 07:04:34
+==============================================================================
+File A : C:\mandarin_app\data\pelajaran\New folder\pilar_3.json
+File B : C:\mandarin_app\data\pelajaran\New folder\pilar_3_fixed.json
+Laporan: C:\mandarin_app\audit_verifikasi_keputusan_pilar3.txt
+
+
+[ERROR TIDAK TERDUGA] not enough values to unpack (expected 3, got 2)
+File sumber tidak diubah.
