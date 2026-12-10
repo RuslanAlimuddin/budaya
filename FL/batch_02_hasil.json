@@ -1,0 +1,421 @@
+{
+  "kategori": "FL",
+  "mode": "BUAT",
+  "entri": [
+    {
+      "id": "FL-006",
+      "kategori": "FL",
+      "hanzi": "民为贵",
+      "hanzi_tradisional": "民為貴",
+      "pinyin": "mín wéi guì",
+      "arti_harfiah": "Rakyat adalah yang paling berharga.",
+      "makna": "Dalam pemikiran Mencius, kesejahteraan dan kedudukan rakyat merupakan pertimbangan utama dalam menilai pemerintahan. Ungkapan ini menempatkan rakyat di atas kepentingan negara sebagai institusi dan penguasa, tetapi tidak identik begitu saja dengan konsep demokrasi modern.",
+      "asal_usul": "Ungkapan ini berasal dari《孟子·尽心下》. Mencius membandingkan kedudukan rakyat, altar negara (社稷), dan penguasa, lalu menyatakan bahwa rakyat paling penting, 社稷 berada sesudahnya, sedangkan penguasa paling ringan kedudukannya. Bagian itu membahas legitimasi dan tanggung jawab pemerintahan dalam kerangka etika politik Konfusianisme.",
+      "contoh": [
+        {
+          "hanzi": "老师讲到民为贵时，特别强调政府应该重视百姓的生活。",
+          "pinyin": "lǎo shī jiǎng dào mín wéi guì shí tè bié qiáng diào zhèng fǔ yīng gāi zhòng shì bǎi xìng de shēng huó",
+          "id": "Saat guru membahas 民为贵, ia secara khusus menekankan bahwa pemerintah harus memperhatikan kehidupan rakyat."
+        },
+        {
+          "hanzi": "这篇文章借民为贵的思想，讨论公共政策的责任。",
+          "pinyin": "zhè piān wén zhāng jiè mín wéi guì de sī xiǎng tǎo lùn gōng gòng zhèng cè de zé rèn",
+          "id": "Artikel ini memakai gagasan 民为贵 untuk membahas tanggung jawab kebijakan publik."
+        },
+        {
+          "hanzi": "民为贵提醒管理者，制度不能只服务少数人的利益。",
+          "pinyin": "mín wéi guì tí xǐng guǎn lǐ zhě zhì dù bù néng zhǐ fú wù shǎo shù rén de lì yì",
+          "id": "民为贵 mengingatkan para pengelola bahwa sistem tidak boleh hanya melayani kepentingan segelintir orang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "社稷",
+          "pinyin": "shè jì",
+          "id": "altar dewa tanah dan hasil bumi; kiasan bagi negara"
+        },
+        {
+          "hanzi": "百姓",
+          "pinyin": "bǎi xìng",
+          "id": "rakyat; masyarakat umum"
+        },
+        {
+          "hanzi": "君主",
+          "pinyin": "jūn zhǔ",
+          "id": "penguasa atau raja"
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ungkapan ini menunjukkan prioritas moral rakyat dalam pemikiran Mencius. Jangan langsung menyamakannya dengan demokrasi perwakilan, kedaulatan rakyat modern, atau hak pilih universal.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《孟子·尽心下》, teks pada Chinese Text Project: https://ctext.org/mengzi/jin-xin-ii/zh",
+      "keyakinan": "yakin",
+      "aliran": "儒家",
+      "konsep_inti": "民为贵 menyatakan bahwa rakyat merupakan unsur paling penting dalam suatu negara, disusul 社稷, sementara penguasa berada pada urutan terakhir. Gagasan ini menjadi ukuran etis untuk menilai apakah kekuasaan menjalankan tanggung jawabnya terhadap masyarakat.",
+      "tokoh_utama": [
+        {
+          "hanzi": "孟子",
+          "pinyin": "Mèngzǐ",
+          "peran": "pemikir Konfusianisme yang mengemukakan rumusan 民为贵 dalam《孟子·尽心下》"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "孟子",
+        "pinyin": "Mèng zǐ",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "民为贵，社稷次之，君为轻。",
+        "pinyin": "mín wéi guì, shè jì cì zhī, jūn wéi qīng",
+        "id": "Rakyat paling berharga, negara berada sesudahnya, dan penguasa paling ringan kedudukannya."
+      },
+      "penjelasan_konsep": "Mencius tidak menempatkan penguasa sebagai tujuan tertinggi negara. Kedudukan penguasa bergantung pada tanggung jawab moral dan hubungannya dengan rakyat. Dalam bagian yang sama, pembahasan tentang pergantian penguasa yang membahayakan 社稷 menunjukkan bahwa kekuasaan tidak dipandang kebal dari penilaian etis.",
+      "klasik_vs_tafsir": "Dalam konteks klasik, 民为贵 merupakan argumen etika politik Konfusianisme tentang prioritas rakyat dan kewajiban moral penguasa. Pembaca modern kadang menghubungkannya dengan demokrasi atau kedaulatan rakyat, tetapi teks tersebut tidak secara langsung merumuskan pemilihan umum, hak politik setara, atau lembaga demokrasi modern.",
+      "relevansi_modern": "Gagasan ini dapat dipakai untuk mengkritisi kebijakan publik yang mengabaikan kebutuhan masyarakat. Namun, penerapannya pada tata negara masa kini perlu dibedakan dari sistem politik modern yang memiliki konsep dan lembaga tersendiri.",
+      "istilah_terkait": [
+        "仁政",
+        "民本",
+        "社稷"
+      ]
+    },
+    {
+      "id": "FL-007",
+      "kategori": "FL",
+      "hanzi": "中庸",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng yōng",
+      "arti_harfiah": "Jalan tengah yang tepat dan berkesinambungan.",
+      "makna": "Dalam tradisi Konfusianisme, 中庸 adalah prinsip menjaga ketepatan sikap dan tindakan sesuai keadaan, ukuran, serta tuntutan moral. Maknanya bukan bersikap biasa-biasa saja atau selalu memilih kompromi di antara dua pendapat.",
+      "asal_usul": "中庸 merupakan judul salah satu bagian《礼记》yang kemudian dikenal sebagai salah satu dari Empat Kitab (四书). Tradisi mengaitkan teks ini dengan 子思, cucu Kongzi, meskipun sejarah penyusunan dan transmisinya lebih kompleks daripada atribusi tunggal tersebut. Teksnya membahas sifat manusia, pembinaan diri, ketulusan, dan keteraturan hubungan manusia dengan dunia.",
+      "contoh": [
+        {
+          "hanzi": "老师解释中庸时说，遇到不同情况要作出合适的判断。",
+          "pinyin": "lǎo shī jiě shì zhōng yōng shí shuō yù dào bù tóng qíng kuàng yào zuò chū hé shì de pàn duàn",
+          "id": "Saat menjelaskan 中庸, guru mengatakan bahwa kita perlu membuat penilaian yang tepat ketika menghadapi keadaan yang berbeda."
+        },
+        {
+          "hanzi": "他认为中庸不是没有原则，而是懂得把握分寸。",
+          "pinyin": "tā rèn wéi zhōng yōng bù shì méi yǒu yuán zé ér shì dǒng de bǎ wò fēn cùn",
+          "id": "Menurutnya, 中庸 bukan berarti tidak punya prinsip, melainkan memahami batas dan ukuran yang tepat."
+        },
+        {
+          "hanzi": "讨论中庸思想时，同学们比较了冲动和过度克制的后果。",
+          "pinyin": "tǎo lùn zhōng yōng sī xiǎng shí tóng xué men bǐ jiào le chōng dòng hé guò dù kè zhì de hòu guǒ",
+          "id": "Saat membahas pemikiran 中庸, para siswa membandingkan akibat tindakan impulsif dan pengendalian diri yang berlebihan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "分寸",
+          "pinyin": "fēn cùn",
+          "id": "batas atau ukuran yang tepat dalam bersikap"
+        },
+        {
+          "hanzi": "过度",
+          "pinyin": "guò dù",
+          "id": "berlebihan; melampaui batas"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "id": "keselarasan; keharmonisan"
+        }
+      ],
+      "tema": [
+        "moral",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "中庸 tidak berarti posisi matematis tepat di tengah dua ekstrem. Dalam teks klasik, ketepatan dan keselarasan harus dilihat berdasarkan keadaan serta ukuran moral.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《礼记·中庸》, teks pada Chinese Text Project: https://ctext.org/liji/zhong-yong/ens",
+      "keyakinan": "yakin",
+      "aliran": "儒家",
+      "konsep_inti": "中庸 mengajarkan ketepatan moral yang tidak jatuh pada sikap berlebihan maupun kekurangan. Prinsip ini menuntut kepekaan untuk menilai keadaan dan bertindak sesuai ukuran yang patut, bukan sekadar mengambil jalan paling aman.",
+      "tokoh_utama": [
+        {
+          "hanzi": "子思",
+          "pinyin": "Zǐsī",
+          "peran": "tokoh yang secara tradisional dikaitkan dengan penyusunan atau transmisi《中庸》"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "礼记·中庸",
+        "pinyin": "Lǐ jì · Zhōng yōng",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "喜怒哀乐之未发，谓之中；发而皆中节，谓之和。",
+        "pinyin": "xǐ nù āi lè zhī wèi fā, wèi zhī zhōng; fā ér jiē zhòng jié, wèi zhī hé",
+        "id": "Ketika gembira, marah, sedih, dan senang belum muncul, itulah 中; ketika muncul dan semuanya sesuai ukuran, itulah 和."
+      },
+      "penjelasan_konsep": "Kutipan klasik tersebut membedakan keadaan batin sebelum emosi muncul dan keadaan ketika emosi diekspresikan secara tepat. 中 menunjuk pada keadaan yang belum menyimpang, sedangkan 和 menunjuk pada ekspresi yang selaras dengan ukuran yang semestinya. Teks kemudian menghubungkan keduanya dengan dasar dan jalan keteraturan dunia.",
+      "klasik_vs_tafsir": "Dalam《中庸》, 中 dan 和 merupakan konsep yang berhubungan dengan pembinaan batin dan keselarasan moral. Penggunaan modern yang menerjemahkan 中庸 sebagai moderasi atau kompromi dapat membantu sebagai pendekatan awal, tetapi terlalu sempit bila menghapus tuntutan penilaian etis dan ketepatan tindakan.",
+      "relevansi_modern": "Konsep ini dapat membantu seseorang mengelola emosi dan menimbang keputusan tanpa bertindak secara impulsif. Namun, 中庸 tidak berarti menghindari sikap tegas ketika keadaan memang menuntut ketegasan.",
+      "istilah_terkait": [
+        "和",
+        "诚",
+        "慎独"
+      ]
+    },
+    {
+      "id": "FL-008",
+      "kategori": "FL",
+      "hanzi": "格物致知",
+      "hanzi_tradisional": null,
+      "pinyin": "gé wù zhì zhī",
+      "arti_harfiah": "Menyelidiki perkara dan mengembangkan pengetahuan hingga tuntas.",
+      "makna": "格物致知 adalah prinsip dalam tradisi pembelajaran Konfusianisme yang menghubungkan penyelidikan terhadap hal-hal dengan pengembangan pengetahuan. Cara memahami 格物 dan hubungan keduanya telah diperdebatkan oleh para pemikir, terutama dalam tradisi Zhu Xi dan Wang Yangming.",
+      "asal_usul": "Ungkapan ini terdapat dalam《礼记·大学》, pada rangkaian tahapan pembinaan diri yang menghubungkan 格物、致知、诚意、正心、修身、齐家、治国 dan 平天下. Teks《大学》menyatakan 致知在格物, tetapi tidak memberi penjelasan panjang tentang makna 格物. Karena itu, para pemikir kemudian mengembangkan penafsiran yang berbeda.",
+      "contoh": [
+        {
+          "hanzi": "做研究不能只背结论，还要通过格物致知了解问题的来龙去脉。",
+          "pinyin": "zuò yán jiū bù néng zhǐ bèi jié lùn hái yào tōng guò gé wù zhì zhī liǎo jiě wèn tí de lái lóng qù mài",
+          "id": "Dalam penelitian, kita tidak cukup menghafal kesimpulan; kita juga perlu memahami asal-usul dan perkembangan masalah melalui 格物致知."
+        },
+        {
+          "hanzi": "老师用格物致知说明观察和思考对学习的重要性。",
+          "pinyin": "lǎo shī yòng gé wù zhì zhī shuō míng guān chá hé sī kǎo duì xué xí de zhòng yào xìng",
+          "id": "Guru memakai 格物致知 untuk menjelaskan pentingnya pengamatan dan pemikiran dalam belajar."
+        },
+        {
+          "hanzi": "他把格物致知当作研究习惯，先核实资料，再形成判断。",
+          "pinyin": "tā bǎ gé wù zhì zhī dàng zuò yán jiū xí guàn xiān hé shí zī liào zài xíng chéng pàn duàn",
+          "id": "Ia menjadikan 格物致知 sebagai kebiasaan penelitian: memeriksa sumber terlebih dahulu, lalu membentuk penilaian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "格物",
+          "pinyin": "gé wù",
+          "id": "menyelidiki atau memahami perkara; maknanya ditafsirkan berbeda dalam tradisi filsafat"
+        },
+        {
+          "hanzi": "致知",
+          "pinyin": "zhì zhī",
+          "id": "mengembangkan pengetahuan hingga tuntas"
+        },
+        {
+          "hanzi": "穷理",
+          "pinyin": "qióng lǐ",
+          "id": "menyelidiki prinsip atau alasan sampai mendalam"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Jangan menyajikan satu tafsir 格物 sebagai satu-satunya makna yang disepakati. Teks《大学》memuat rumusan singkat, sedangkan penjelasan terperinci berkembang dalam tradisi komentar kemudian.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《礼记·大学》; pembahasan penafsiran 格物致知 dalam komentar Zhu Xi pada Chinese Text Project: https://ctext.org/wiki.pl?chapter=757812&if=gb",
+      "keyakinan": "yakin",
+      "aliran": "儒家",
+      "konsep_inti": "格物致知 menghubungkan penyelidikan terhadap perkara dengan pencapaian pengetahuan. Dalam《大学》, prinsip ini ditempatkan pada awal rangkaian pembinaan moral dan tata kehidupan, sehingga pengetahuan bukan tujuan yang terpisah dari pembentukan diri.",
+      "tokoh_utama": [
+        {
+          "hanzi": "朱熹",
+          "pinyin": "Zhū Xī",
+          "peran": "pemikir Neo-Konfusianisme yang menafsirkan 格物 sebagai menyelidiki prinsip pada berbagai perkara"
+        },
+        {
+          "hanzi": "王阳明",
+          "pinyin": "Wáng Yángmíng",
+          "peran": "pemikir Ming yang mengembangkan penafsiran berbeda dengan menekankan penyadaran prinsip moral dalam diri"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "礼记·大学",
+        "pinyin": "Lǐ jì · Dà xué",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "致知在格物。",
+        "pinyin": "zhì zhī zài gé wù",
+        "id": "Mengembangkan pengetahuan terletak pada penyelidikan perkara."
+      },
+      "penjelasan_konsep": "Dalam《大学》, 格物致知 merupakan tahap awal dalam urutan pembinaan diri. Zhu Xi menjelaskan 格物 sebagai menyelidiki prinsip pada perkara-perkara hingga pemahaman menjadi luas dan terang. Wang Yangming mengkritik kecenderungan memisahkan pencarian prinsip dari kesadaran moral dan tindakan manusia; karena itu, istilah ini memiliki sejarah penafsiran yang beragam.",
+      "klasik_vs_tafsir": "Rumusan awal《大学》adalah 致知在格物, tanpa uraian rinci tentang metode penyelidikan. Zhu Xi kemudian menekankan penyelidikan prinsip pada berbagai hal (穷理), sedangkan Wang Yangming menempatkan 格物 dalam kerangka meluruskan tindakan dan kehendak agar sesuai dengan prinsip moral. Penjelasan kedua tokoh adalah perkembangan tafsir, bukan kalimat yang secara eksplisit dijabarkan seluruhnya dalam teks awal.",
+      "relevansi_modern": "Konsep ini dapat mendorong kebiasaan memeriksa bukti, memahami persoalan sebelum menyimpulkan, dan menghubungkan pengetahuan dengan pembinaan diri. Namun, istilah klasik ini tidak boleh disamakan begitu saja dengan metode ilmiah modern.",
+      "istilah_terkait": [
+        "致知",
+        "穷理",
+        "诚意",
+        "正心"
+      ]
+    },
+    {
+      "id": "FL-009",
+      "kategori": "FL",
+      "hanzi": "知行合一",
+      "hanzi_tradisional": null,
+      "pinyin": "zhī xíng hé yī",
+      "arti_harfiah": "Pengetahuan dan tindakan menjadi satu kesatuan.",
+      "makna": "Dalam filsafat Wang Yangming, 知行合一 menyatakan bahwa pengetahuan moral yang sungguh-sungguh tidak terpisah dari tindakan. Mengetahui kebaikan bukan hanya memahami definisinya, tetapi juga mengandung dorongan dan tanggung jawab untuk melakukannya.",
+      "asal_usul": "Gagasan ini dikembangkan oleh Wang Yangming pada masa Dinasti Ming dan dibahas dalam《传习录》. Rumusan yang terkenal menyatakan 知是行之始，行是知之成, yaitu pengetahuan merupakan awal tindakan dan tindakan merupakan penyempurnaan pengetahuan. Gagasan tersebut muncul dalam perdebatan dengan pandangan yang memisahkan pengetahuan dan tindakan menjadi dua tahap yang berdiri sendiri.",
+      "contoh": [
+        {
+          "hanzi": "老师用知行合一提醒我们，懂得环保知识还要落实到行动中。",
+          "pinyin": "lǎo shī yòng zhī xíng hé yī tí xǐng wǒ men dǒng de huán bǎo zhī shí hái yào luò shí dào xíng dòng zhōng",
+          "id": "Guru memakai 知行合一 untuk mengingatkan bahwa memahami pengetahuan lingkungan juga harus diwujudkan dalam tindakan."
+        },
+        {
+          "hanzi": "他认为知行合一不是空谈，而是把原则落实到每天的选择里。",
+          "pinyin": "tā rèn wéi zhī xíng hé yī bù shì kōng tán ér shì bǎ yuán zé luò shí dào měi tiān de xuǎn zé lǐ",
+          "id": "Menurutnya, 知行合一 bukan omong kosong, melainkan menerapkan prinsip dalam pilihan sehari-hari."
+        },
+        {
+          "hanzi": "学习急救时，知行合一意味着既要理解步骤，也要认真练习。",
+          "pinyin": "xué xí jí jiù shí zhī xíng hé yī yì wèi zhe jì yào lǐ jiě bù zhòu yě yào rèn zhēn liàn xí",
+          "id": "Saat belajar pertolongan pertama, 知行合一 berarti memahami langkah-langkah sekaligus berlatih dengan sungguh-sungguh."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "知行",
+          "pinyin": "zhī xíng",
+          "id": "pengetahuan dan pelaksanaan atau tindakan"
+        },
+        {
+          "hanzi": "良知",
+          "pinyin": "liáng zhī",
+          "id": "kesadaran moral bawaan dalam pemikiran Wang Yangming"
+        },
+        {
+          "hanzi": "传习录",
+          "pinyin": "chuán xí lù",
+          "id": "Catatan Penyampaian dan Pembelajaran, kumpulan percakapan serta tulisan Wang Yangming"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "moral"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "知行合一 bukan sekadar slogan agar orang mempraktikkan teori. Dalam pemikiran Wang Yangming, pengetahuan moral yang sejati sudah terkait secara internal dengan kehendak dan tindakan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《传习录》上卷, bagian dialog Wang Yangming dengan 徐爱; Wu Zhen,《作为良知伦理学的“知行合一”论》, Princeton University: https://wangyangming.princeton.edu/sites/g/files/toruqf876/files/documents/Wu%20Zhen%20%E5%90%B4%E9%9C%87-%E7%9F%A5%E8%A1%8C%E5%90%88%E4%B8%80.pdf",
+      "keyakinan": "yakin",
+      "aliran": "心学（阳明学）",
+      "konsep_inti": "知行合一 merupakan gagasan utama Wang Yangming bahwa pengetahuan dan tindakan tidak boleh dipisahkan sebagai dua wilayah yang sama sekali terlepas. Pengetahuan moral yang benar tampil dalam tindakan, sementara tindakan menyempurnakan dan memperlihatkan pengetahuan tersebut.",
+      "tokoh_utama": [
+        {
+          "hanzi": "王阳明",
+          "pinyin": "Wáng Yángmíng",
+          "peran": "filsuf Dinasti Ming yang mengembangkan ajaran 心学 dan 知行合一"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "传习录",
+        "pinyin": "Chuán xí lù",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "知是行之始，行是知之成。",
+        "pinyin": "zhī shì xíng zhī shǐ, xíng shì zhī zhī chéng",
+        "id": "Pengetahuan merupakan awal tindakan, sedangkan tindakan merupakan penyempurnaan pengetahuan."
+      },
+      "penjelasan_konsep": "Wang Yangming menolak pemisahan kaku antara mengetahui dan melakukan dalam ranah moral. Seseorang yang benar-benar mengetahui kewajiban moral seharusnya telah memiliki kesadaran untuk bertindak sesuai dengannya. Karena itu, tindakan bukan tambahan yang tidak berhubungan dengan pengetahuan, melainkan bagian dari terwujudnya pengetahuan moral.",
+      "klasik_vs_tafsir": "Dalam《传习录》, 知行合一 dibahas sebagai prinsip pembinaan moral dan berkaitan dengan 良知. Tafsir populer yang menyederhanakannya menjadi “teori harus langsung dipraktikkan” menangkap sebagian pesan, tetapi tidak sepenuhnya mencakup argumen Wang Yangming tentang hubungan batin antara pengetahuan moral, kehendak, dan tindakan.",
+      "relevansi_modern": "Konsep ini berguna untuk mengingatkan bahwa memahami etika, keselamatan, atau tanggung jawab tidak cukup bila perilaku tetap bertentangan dengannya. Dalam pendidikan, gagasan ini dapat mendorong pembelajaran yang menghubungkan pemahaman dengan praktik nyata.",
+      "istilah_terkait": [
+        "良知",
+        "心即理",
+        "致良知"
+      ]
+    },
+    {
+      "id": "FL-010",
+      "kategori": "FL",
+      "hanzi": "道法自然",
+      "hanzi_tradisional": null,
+      "pinyin": "dào fǎ zì rán",
+      "arti_harfiah": "Dao mengikuti apa yang berlangsung dengan sendirinya.",
+      "makna": "Dalam《道德经》, 道法自然 menyatakan bahwa Dao tidak tunduk pada aturan buatan dari luar, melainkan berlangsung menurut sifat dan spontanitasnya sendiri. 自然 di sini terutama berarti “dengan sendirinya” atau “demikian adanya”, bukan semata-mata alam lingkungan.",
+      "asal_usul": "Ungkapan ini terdapat pada akhir Bab 25《道德经》, setelah rangkaian 人法地，地法天，天法道. Teks menggambarkan hubungan manusia, bumi, langit, dan Dao, lalu menyatakan bahwa Dao berlandaskan 自然. Bab tersebut juga memiliki variasi tekstual pada frasa sebelumnya, antara lain 王亦大 dan 人亦大 dalam sejumlah edisi.",
+      "contoh": [
+        {
+          "hanzi": "老师讲道法自然时，提醒我们不要把自然只理解为山川树木。",
+          "pinyin": "lǎo shī jiǎng dào fǎ zì rán shí tí xǐng wǒ men bù yào bǎ zì rán zhǐ lǐ jiě wéi shān chuān shù mù",
+          "id": "Saat menjelaskan 道法自然, guru mengingatkan kami agar tidak memahami 自然 hanya sebagai gunung, sungai, dan pepohonan."
+        },
+        {
+          "hanzi": "他用道法自然说明，做事不必总靠强迫和控制。",
+          "pinyin": "tā yòng dào fǎ zì rán shuō míng zuò shì bù bì zǒng kào qiǎng pò hé kòng zhì",
+          "id": "Ia memakai 道法自然 untuk menjelaskan bahwa melakukan sesuatu tidak selalu harus mengandalkan pemaksaan dan kendali."
+        },
+        {
+          "hanzi": "讨论道法自然时，我们比较了顺势而为和消极不作为。",
+          "pinyin": "tǎo lùn dào fǎ zì rán shí wǒ men bǐ jiào le shùn shì ér wéi hé xiāo jí bù zuò wéi",
+          "id": "Saat membahas 道法自然, kami membandingkan tindakan yang mengikuti keadaan dengan sikap pasif tanpa berbuat apa-apa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "自然",
+          "pinyin": "zì rán",
+          "id": "dengan sendirinya; spontan; demikian adanya"
+        },
+        {
+          "hanzi": "顺势",
+          "pinyin": "shùn shì",
+          "id": "mengikuti kecenderungan atau keadaan yang sedang berlangsung"
+        },
+        {
+          "hanzi": "强迫",
+          "pinyin": "qiǎng pò",
+          "id": "memaksa; melakukan sesuatu dengan tekanan"
+        }
+      ],
+      "tema": [
+        "alam",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dalam frasa klasik ini, 自然 tidak identik dengan lingkungan alam dalam arti modern. Terjemahan “Dao meniru alam” dapat menyesatkan karena mengubah 自然 menjadi objek eksternal yang ditiru.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《道德经》第二十五章, teks dan pembahasan pada Chinese Text Project: https://ctext.org/wiki.pl?chapter=554341&if=gb; teks Bab 25 pada Baidu 汉语: https://hanyu.baidu.com/shici/detail?pid=4e742ae3a9c3032db32cb4caec76af9b",
+      "keyakinan": "yakin",
+      "aliran": "道家",
+      "konsep_inti": "道法自然 menyatakan bahwa Dao berjalan menurut sifatnya sendiri dan tidak bergantung pada pemaksaan atau aturan eksternal. Dalam urutan bab 25, manusia mengambil teladan dari bumi, bumi dari langit, langit dari Dao, sedangkan Dao tidak mengambil teladan dari sesuatu di luar dirinya.",
+      "tokoh_utama": [
+        {
+          "hanzi": "老子",
+          "pinyin": "Lǎozǐ",
+          "peran": "tokoh tradisional yang dikaitkan dengan《道德经》; identitas historis dan proses penyusunan kitab masih diperdebatkan"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "道德经",
+        "pinyin": "Dào dé jīng",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "人法地，地法天，天法道，道法自然。",
+        "pinyin": "rén fǎ dì, dì fǎ tiān, tiān fǎ dào, dào fǎ zì rán",
+        "id": "Manusia mengikuti bumi, bumi mengikuti langit, langit mengikuti Dao, dan Dao mengikuti sifatnya sendiri."
+      },
+      "penjelasan_konsep": "自然 dalam konteks ini berarti keadaan yang terjadi menurut dirinya sendiri, bukan sekadar lanskap atau ekosistem. Dao tidak memaksakan pola dari luar; segala sesuatu berkembang menurut proses dan sifatnya. Gagasan ini berkaitan dengan 无为, tetapi keduanya tidak identik: 无为 menekankan cara bertindak tanpa pemaksaan, sedangkan 道法自然 menerangkan sifat Dao sebagai dasar keteraturan.",
+      "klasik_vs_tafsir": "Dalam teks klasik, 自然 berarti “demikian dengan sendirinya” atau spontan, bukan istilah modern untuk lingkungan hidup. Tafsir ekologis kontemporer dapat mengembangkan inspirasi dari gagasan ini, tetapi tidak boleh dianggap sebagai satu-satunya makna asli Bab 25. Variasi 王亦大 dan 人亦大 pada baris sebelumnya juga perlu diperhatikan ketika mengutip keseluruhan paragraf.",
+      "relevansi_modern": "Konsep ini dapat menjadi bahan refleksi tentang batas kendali manusia, pentingnya memahami keadaan, dan risiko intervensi berlebihan. Hubungannya dengan perlindungan lingkungan merupakan pengembangan kontemporer yang perlu dijelaskan sebagai penerapan modern, bukan makna tunggal teks klasik.",
+      "istilah_terkait": [
+        "道",
+        "无为",
+        "自然",
+        "顺势而为"
+      ]
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "道法自然",
+  "catatan_batch": "Lima konsep baru mencakup etika politik Mencius, etika Konfusianisme, teori pengetahuan Konfusianisme, filsafat Wang Yangming, dan pemikiran Daois. Perbedaan tafsir 格物致知 serta makna klasik 自然 pada 道法自然 diberi catatan agar tidak disederhanakan menjadi pengertian modern."
+}
