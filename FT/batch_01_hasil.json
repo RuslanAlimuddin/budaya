@@ -194,7 +194,7 @@
       "hanzi": "端午节",
       "hanzi_tradisional": null,
       "pinyin": "duān wǔ jié",
-      "arti_harfiah": "Festival Hari Kelima Awal",
+      "arti_harfiah": "Festival hari kelima pada bulan 午 (bulan kelima dalam penanggalan lunar)",
       "makna": "Festival pada hari kelima bulan kelima lunar yang memiliki beragam tradisi, termasuk perlombaan perahu naga, makanan 粽子, dan praktik perlindungan kesehatan dalam budaya rakyat.",
       "asal_usul": "Versi populer: 端午节 sering dikaitkan dengan kisah penyair Qu Yuan yang menurut legenda menenggelamkan diri di Sungai Miluo. Masyarakat konon melempar makanan ke sungai dan mendayung perahu untuk mengenangnya. Namun festival ini memiliki lapisan tradisi yang lebih luas dan tidak dapat dijelaskan hanya melalui satu legenda.",
       "contoh": [
@@ -240,7 +240,7 @@
       "catatan": "Legenda Qu Yuan sangat terkenal, tetapi asal-usul festival memiliki banyak lapisan tradisi; jangan menyederhanakan seluruh sejarahnya menjadi satu peristiwa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Changshu Municipal People's Government, 端午节 (mencatat 粽子 dan 咸鸭蛋): https://www.changshu.gov.cn/zgcs/c100288/201605/0cbbea08492f464d9e2caef362d40dc8.shtml; Suzhou Local Gazetteer Office, 端午与苏州 (mencatat tradisi 五黄 termasuk 咸鸭蛋 di Suzhou): https://dfzb.suzhou.gov.cn/dfzb/szdq/201506/690955fb2b56430e8bfa78c2e3b4b734.shtml; Fuzhou Municipal People's Government, 端午节的起源 (berbagai teori asal-usul, termasuk 屈原、伍子胥 dan 曹娥): https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/msfq/202111/t20211123_4251105.htm; State Administration for Market Regulation of the PRC, 端午节吃粽子的消费提示 (variasi rasa manis di utara dan gurih di selatan): https://www.samr.gov.cn/zt/ndzt/2021n/splyyxkpzpzbpt/azzpjjhf/xfts/art/2023/art_fb6f2aa1573a440e984b24108660e1ec.html; Changshu Municipal People's Government, 端午节 (mencatat kebiasaan lokal makan 粽子 dan 咸鸭蛋 serta tradisi perahu naga): https://www.changshu.gov.cn/zgcs/c100288/201605/0cbbea08492f464d9e2caef362d40dc8.shtml",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Changshu Municipal People's Government, 端午节 (mencatat 粽子 dan 咸鸭蛋): https://www.changshu.gov.cn/zgcs/c100288/201605/0cbbea08492f464d9e2caef362d40dc8.shtml; Suzhou Local Gazetteer Office, 端午与苏州 (mencatat tradisi 五黄 termasuk 咸鸭蛋 di Suzhou): https://dfzb.suzhou.gov.cn/dfzb/szdq/201506/690955fb2b56430e8bfa78c2e3b4b734.shtml; Fuzhou Municipal People's Government, 端午节的起源 (berbagai teori asal-usul, termasuk 屈原、伍子胥 dan 曹娥): https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/msfq/202111/t20211123_4251105.htm; State Administration for Market Regulation of the PRC, 端午节吃粽子的消费提示 (variasi rasa manis di utara dan gurih di selatan): https://www.samr.gov.cn/zt/ndzt/2021n/splyyxkpzpzbpt/azzpjjhf/xfts/art/2023/art_fb6f2aa1573a440e984b24108660e1ec.html; Changshu Municipal People's Government, 端午节 (mencatat kebiasaan lokal makan 粽子 dan 咸鸭蛋 serta tradisi perahu naga): https://www.changshu.gov.cn/zgcs/c100288/201605/0cbbea08492f464d9e2caef362d40dc8.shtml; China Intangible Cultural Heritage Digital Museum, 端午节 (端 berarti awal; 午 berkaitan dengan bulan kelima dan penamaan 端五/端午): https://www.ihchina.cn/art/detail/id/20215.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "五月初五",
       "tanggal_masehi_kira_kira": "akhir Mei–Juni",
@@ -296,9 +296,9 @@
           "id": "Pada malam Festival Pertengahan Musim Gugur, keluarga sering menikmati pemandangan bulan bersama."
         },
         {
-          "hanzi": "我们给外地的亲戚寄了中秋节月饼。",
-          "pinyin": "wǒ men gěi wài dì de qīn qi jì le zhōng qiū jié yuè bǐng.",
-          "id": "Kami mengirim kue bulan Festival Pertengahan Musim Gugur kepada kerabat yang tinggal di luar kota."
+          "hanzi": "我们给住在外地的亲戚寄了月饼。",
+          "pinyin": "wǒ men gěi zhù zài wài dì de qīn qi jì le yuè bǐng.",
+          "id": "Kami mengirim kue bulan kepada kerabat yang tinggal di luar kota."
         },
         {
           "hanzi": "中秋节让许多人想起团圆和家乡。",
