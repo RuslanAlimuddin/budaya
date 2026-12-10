@@ -76,3 +76,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Prompt v2.2 direncanakan menambahkan aturan anti-boilerplate, atribusi hanya jika yakin, pemeriksaan transliterasi nama, chengyu_terkait dan kata_kunci. Prompt tersebut belum tersedia dalam repo saat catatan ini dibuat.
 - Langkah berikutnya: tunggu Claude menyelesaikan kurasi tiga entri dan menyerahkan prompt Bagian 2 v2.2 serta prompt Bagian 3 kategori 9–12. Audit prompt Bagian 3 sebelum membuat batch. Jangan mulai tanpa prompt resmi.
 - Repo mandarin_app tetap baca-saja; tidak ada perubahan di sana.
+
+
+## 2026-12-10 — Prompt v2.2 dan audit awal Bagian 3
+- Pengguna menyerahkan dua prompt baru melalui tautan GitHub. Keduanya diambil langsung dari branch `main` dan dibaca penuh: `prompt/PROMPT_BUDAYA_v2_2_tambahan.md` (SHA `a1ababfda339e5c0b37499c072e6c57f45f815bd`) dan `prompt/PROMPT_BUDAYA_Bagian3_v1_0.md` (SHA `6087ba5e589ffac81d7721769edc636c6b9ec8b3`). BLOK UMUM v1.3 turut diperiksa.
+- Aturan v2.2 poin 11–18 dinilai dapat diterapkan; Bagian 2 tetap lulus dan tidak perlu retest penuh.
+- Audit Bagian 3: struktur TK/FL/SM/FT dan batch 5 entri/kategori pada dasarnya layak. Namun ditemukan ketidaksesuaian TK: `9999` dimasukkan sebagai 谐音谜, sementara jenis 数字谜 tidak ada di daftar jenis. Jawaban acuan `久而久之` tidak disertai derivasi yang meyakinkan; sumber teka-teki angka yang ditemukan mencatat `9999` sebagai `万无一失` dalam konteks `10000-1=9999` (bukan bukti bahwa jawaban itu satu-satunya jawaban, tetapi cukup untuk meminta verifikasi ulang).
+- FL: `法治` perlu dibedakan antara gagasan klasik 法家 dan konsep modern rule of law.
+- Klarifikasi skema yang disarankan: izinkan `kitab_sumber: null` bila sumber tidak diketahui; tetapkan tipe `jawaban` TK sebagai objek/null secara eksplisit; perjelas format `tanggal_lunar` FT.
+- Prinsip hak cipta: teks klasik domain publik tidak membuat terjemahan modern otomatis bebas hak cipta; terjemahan Indonesia harus dibuat sendiri.
+- Tidak ada file batch yang dibuat dan tidak ada prompt resmi yang diedit. Langkah berikutnya: minta revisi/klarifikasi prompt dari penyusun sebelum membuat batch uji TK/FL/SM/FT. Repo `mandarin_app` tidak disentuh.
