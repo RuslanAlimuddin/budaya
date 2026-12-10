@@ -12,27 +12,72 @@
       "makna": "Dalam Konfusianisme, 仁 adalah kebajikan kemanusiaan yang tampak melalui kepedulian, kasih terhadap orang lain, dan perilaku yang menghormati martabat sesama.",
       "asal_usul": "Konsep 仁 telah muncul dalam tradisi pemikiran Tiongkok sebelum dan selama masa Kongzi. Dalam 论语, konsep ini menjadi salah satu pusat pembahasan tentang pembentukan pribadi dan hubungan antarmanusia.",
       "contoh": [
-        {"hanzi": "老师认为，仁应该体现在每天帮助别人的行动中。", "pinyin": "lǎo shī rèn wéi, rén yīng gāi tǐ xiàn zài měi tiān bāng zhù bié rén de xíng dòng zhōng.", "id": "Guru berpendapat bahwa sikap kemanusiaan seharusnya tampak dalam tindakan membantu orang lain setiap hari."},
-        {"hanzi": "他不仅关心家人，也努力把仁的精神带到工作中。", "pinyin": "tā bù jǐn guān xīn jiā rén, yě nǔ lì bǎ rén de jīng shén dài dào gōng zuò zhōng.", "id": "Dia tidak hanya peduli kepada keluarga, tetapi juga berusaha membawa semangat kemanusiaan ke dalam pekerjaannya."},
-        {"hanzi": "讨论仁时，我们也要考虑怎样尊重陌生人的需要。", "pinyin": "tǎo lùn rén shí, wǒ men yě yào kǎo lǜ zěn yàng zūn zhòng mò shēng rén de xū yào.", "id": "Saat membahas 仁, kita juga perlu mempertimbangkan cara menghormati kebutuhan orang yang tidak kita kenal."}
+        {
+          "hanzi": "老师认为，仁应该体现在每天帮助别人的行动中。",
+          "pinyin": "lǎo shī rèn wéi, rén yīng gāi tǐ xiàn zài měi tiān bāng zhù bié rén de xíng dòng zhōng.",
+          "id": "Guru berpendapat bahwa sikap kemanusiaan seharusnya tampak dalam tindakan membantu orang lain setiap hari."
+        },
+        {
+          "hanzi": "他不仅关心家人，也努力把仁的精神带到工作中。",
+          "pinyin": "tā bù jǐn guān xīn jiā rén, yě nǔ lì bǎ rén de jīng shén dài dào gōng zuò zhōng.",
+          "id": "Dia tidak hanya peduli kepada keluarga, tetapi juga berusaha membawa semangat kemanusiaan ke dalam pekerjaannya."
+        },
+        {
+          "hanzi": "讨论仁时，我们也要考虑怎样尊重陌生人的需要。",
+          "pinyin": "tǎo lùn rén shí, wǒ men yě yào kǎo lǜ zěn yàng zūn zhòng mò shēng rén de xū yào.",
+          "id": "Saat membahas 仁, kita juga perlu mempertimbangkan cara menghormati kebutuhan orang yang tidak kita kenal."
+        }
       ],
-      "kata_kunci": [{"hanzi": "仁爱", "pinyin": "rén ài", "id": "cinta kasih dan kepedulian terhadap sesama"}, {"hanzi": "恕", "pinyin": "shù", "id": "sikap tenggang rasa; mempertimbangkan perasaan orang lain"}],
-      "tema": ["moral", "persahabatan", "keluarga"],
+      "kata_kunci": [
+        {
+          "hanzi": "仁爱",
+          "pinyin": "rén ài",
+          "id": "cinta kasih dan kepedulian terhadap sesama"
+        },
+        {
+          "hanzi": "恕",
+          "pinyin": "shù",
+          "id": "sikap tenggang rasa; mempertimbangkan perasaan orang lain"
+        }
+      ],
+      "tema": [
+        "moral",
+        "persahabatan",
+        "keluarga"
+      ],
       "tingkat": "menengah",
       "catatan": "仁 tidak cukup diterjemahkan sebagai kebaikan hati secara umum; dalam Konfusianisme, konsep ini berkaitan dengan pembinaan diri dan hubungan sosial.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "论语·颜渊; 论语·雍也",
       "keyakinan": "yakin",
       "aliran": "儒家",
       "konsep_inti": "仁 adalah kebajikan yang membuat seseorang memperlakukan orang lain dengan kepedulian dan rasa hormat. Konsep ini bukan sekadar emosi kasih, melainkan kualitas moral yang harus diwujudkan dalam tindakan.",
-      "tokoh_utama": [{"hanzi": "孔子", "pinyin": "Kǒngzǐ", "peran": "tokoh utama yang menjadikan 仁 pusat pembinaan moral dalam ajaran Konfusianisme"}],
-      "kitab_sumber": {"hanzi": "论语", "pinyin": "Lún yǔ", "status": "yakin"},
-      "kutipan_pendukung": {"hanzi": "己所不欲，勿施于人。", "pinyin": "jǐ suǒ bù yù, wù shī yú rén.", "id": "Apa yang tidak kamu inginkan terjadi pada dirimu, jangan lakukan kepada orang lain."},
+      "tokoh_utama": [
+        {
+          "hanzi": "孔子",
+          "pinyin": "Kǒngzǐ",
+          "peran": "tokoh utama yang menjadikan 仁 pusat pembinaan moral dalam ajaran Konfusianisme"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "论语",
+        "pinyin": "Lún yǔ",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "己所不欲，勿施于人。",
+        "pinyin": "jǐ suǒ bù yù, wù shī yú rén.",
+        "id": "Apa yang tidak kamu inginkan terjadi pada dirimu, jangan lakukan kepada orang lain."
+      },
       "penjelasan_konsep": "Dalam 论语, 仁 dibahas melalui hubungan dengan orang tua, saudara, sahabat, dan masyarakat. Salah satu wujudnya adalah 恕, yakni mengukur perlakuan kepada orang lain dengan mempertimbangkan apa yang diri sendiri tidak ingin alami. Karena itu, 仁 menghubungkan pembinaan batin dengan perilaku sosial.",
       "klasik_vs_tafsir": "Dalam teks Konfusianisme awal, 仁 terutama tampil sebagai kebajikan relasional dan kualitas moral yang diwujudkan dalam praktik. Tradisi Neo-Konfusianisme kemudian mengembangkan pembahasan metafisik tentang 仁 sebagai prinsip moral yang berhubungan dengan hakikat manusia dan tatanan kosmos; pengembangan ini tidak boleh disamakan begitu saja dengan rumusan awal.",
       "relevansi_modern": "Istilah 仁 masih dipakai dalam pembahasan etika, pendidikan karakter, dan tanggung jawab sosial di Tiongkok modern.",
-      "istilah_terkait": ["义", "礼", "恕"]
+      "istilah_terkait": [
+        "义",
+        "礼",
+        "恕"
+      ]
     },
     {
       "id": "FL-002",
@@ -44,27 +89,71 @@
       "makna": "Dalam Taoisme klasik, 无为 berarti tidak memaksakan kehendak atau campur tangan yang berlebihan, sehingga tindakan mengikuti keadaan dan keteraturan alam.",
       "asal_usul": "Konsep ini menonjol dalam 道德经 dan menjadi salah satu gagasan utama pemikiran 道家. Pemakaiannya berkembang dalam tradisi filsafat dan politik Tiongkok.",
       "contoh": [
-        {"hanzi": "经理采用无为的管理方式，让团队自己协调工作。", "pinyin": "jīng lǐ cǎi yòng wú wéi de guǎn lǐ fāng shì, ràng tuán duì zì jǐ xié tiáo gōng zuò.", "id": "Manajer menerapkan pendekatan pengelolaan tanpa campur tangan berlebihan dan membiarkan tim mengoordinasikan pekerjaan sendiri."},
-        {"hanzi": "无为不是完全不做事，而是不随意干预。", "pinyin": "wú wéi bù shì wán quán bù zuò shì, ér shì bù suí yì gān yù.", "id": "无为 bukan berarti sama sekali tidak melakukan apa pun, melainkan tidak ikut campur secara sewenang-wenang."},
-        {"hanzi": "他尝试用无为的态度处理家庭里的小冲突。", "pinyin": "tā cháng shì yòng wú wéi de tài dù chǔ lǐ jiā tíng lǐ de xiǎo chōng tū.", "id": "Dia mencoba menangani konflik kecil dalam keluarga dengan sikap tidak memaksakan kehendak."}
+        {
+          "hanzi": "经理采用无为的管理方式，让团队自己协调工作。",
+          "pinyin": "jīng lǐ cǎi yòng wú wéi de guǎn lǐ fāng shì, ràng tuán duì zì jǐ xié tiáo gōng zuò.",
+          "id": "Manajer menerapkan pendekatan pengelolaan tanpa campur tangan berlebihan dan membiarkan tim mengoordinasikan pekerjaan sendiri."
+        },
+        {
+          "hanzi": "无为不是完全不做事，而是不随意干预。",
+          "pinyin": "wú wéi bù shì wán quán bù zuò shì, ér shì bù suí yì gān yù.",
+          "id": "无为 bukan berarti sama sekali tidak melakukan apa pun, melainkan tidak ikut campur secara sewenang-wenang."
+        },
+        {
+          "hanzi": "他尝试用无为的态度处理家庭里的小冲突。",
+          "pinyin": "tā cháng shì yòng wú wéi de tài dù chǔ lǐ jiā tíng lǐ de xiǎo chōng tū.",
+          "id": "Dia mencoba menangani konflik kecil dalam keluarga dengan sikap tidak memaksakan kehendak."
+        }
       ],
-      "kata_kunci": [{"hanzi": "道", "pinyin": "dào", "id": "Jalan; prinsip dasar yang mendasari keteraturan alam"}, {"hanzi": "自然", "pinyin": "zì rán", "id": "kealamian; keadaan yang berlangsung menurut sifatnya sendiri"}],
-      "tema": ["nasihat_hidup", "alam"],
+      "kata_kunci": [
+        {
+          "hanzi": "道",
+          "pinyin": "dào",
+          "id": "Jalan; prinsip dasar yang mendasari keteraturan alam"
+        },
+        {
+          "hanzi": "自然",
+          "pinyin": "zì rán",
+          "id": "kealamian; keadaan yang berlangsung menurut sifatnya sendiri"
+        }
+      ],
+      "tema": [
+        "nasihat_hidup",
+        "alam"
+      ],
       "tingkat": "menengah",
       "catatan": "无为 tidak identik dengan kemalasan atau pasif total; maknanya bergantung pada konteks filsafat dan politik yang sedang dibahas.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "道德经·第三十七章; 道德经·第四十八章",
       "keyakinan": "yakin",
       "aliran": "道家",
       "konsep_inti": "无为 adalah cara bertindak yang tidak memaksakan kehendak dan tidak menambah campur tangan yang tidak perlu. Dalam kerangka 道家, tindakan yang tepat muncul ketika manusia tidak melawan pola alami segala sesuatu.",
-      "tokoh_utama": [{"hanzi": "老子", "pinyin": "Lǎozǐ", "peran": "tokoh tradisional yang dikaitkan dengan 道德经"}],
-      "kitab_sumber": {"hanzi": "道德经", "pinyin": "Dào dé jīng", "status": "yakin"},
-      "kutipan_pendukung": {"hanzi": "道常无为而无不为。", "pinyin": "dào cháng wú wéi ér wú bù wéi.", "id": "Jalan senantiasa tidak memaksakan tindakan, namun tidak ada yang terbengkalai."},
+      "tokoh_utama": [
+        {
+          "hanzi": "老子",
+          "pinyin": "Lǎozǐ",
+          "peran": "tokoh tradisional yang dikaitkan dengan 道德经"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "道德经",
+        "pinyin": "Dào dé jīng",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "道常无为而无不为。",
+        "pinyin": "dào cháng wú wéi ér wú bù wéi.",
+        "id": "Jalan senantiasa tidak memaksakan tindakan, namun tidak ada yang terbengkalai."
+      },
       "penjelasan_konsep": "无为 menolak tindakan yang lahir dari ambisi menguasai seluruh keadaan. Pemimpin yang menerapkannya tidak membebani masyarakat dengan aturan dan intervensi yang berlebihan. Dalam kehidupan pribadi, konsep ini mengajak orang membaca keadaan sebelum bertindak, bukan meniadakan tanggung jawab.",
       "klasik_vs_tafsir": "Dalam 道德经, 无为 terkait dengan mengikuti 道 dan menghindari pemaksaan. Dalam sebagian pemikiran politik kemudian, istilah ini ditafsirkan sebagai model pemerintahan minimal atau tata kelola yang tidak mengganggu rakyat; tafsir politik tersebut merupakan pengembangan, bukan satu-satunya arti konsep klasik.",
       "relevansi_modern": "Istilah ini kadang digunakan dalam diskusi kepemimpinan dan manajemen untuk menggambarkan pengurangan intervensi yang tidak perlu, meskipun pemakaian modern itu lebih sederhana daripada konsep klasik.",
-      "istilah_terkait": ["道", "自然", "清静"]
+      "istilah_terkait": [
+        "道",
+        "自然",
+        "清静"
+      ]
     },
     {
       "id": "FL-003",
@@ -76,27 +165,71 @@
       "makna": "Dalam Mohisme, 兼爱 mengajarkan kepedulian yang tidak membatasi perhatian moral hanya pada keluarga atau kelompok sendiri, melainkan memperlakukan orang lain dengan pertimbangan yang setara.",
       "asal_usul": "Gagasan ini dibahas dalam bab-bab 兼爱 pada 墨子 dan menjadi salah satu ciri utama pemikiran 墨家.",
       "contoh": [
-        {"hanzi": "墨家提出兼爱，反对只顾自己家族的利益。", "pinyin": "mò jiā tí chū jiān ài, fǎn duì zhǐ gù zì jǐ jiā zú de lì yì.", "id": "Kaum Mohis mengajukan gagasan kepedulian universal dan menentang sikap yang hanya mementingkan keluarga sendiri."},
-        {"hanzi": "学校讨论兼爱时，也谈到如何公平对待不同同学。", "pinyin": "xué xiào tǎo lùn jiān ài shí, yě tán dào rú hé gōng píng duì dài bù tóng tóng xué.", "id": "Saat sekolah membahas 兼爱, mereka juga mendiskusikan cara memperlakukan siswa yang berbeda secara adil."},
-        {"hanzi": "兼爱要求人们考虑陌生人的安全和利益。", "pinyin": "jiān ài yāo qiú rén men kǎo lǜ mò shēng rén de ān quán hé lì yì.", "id": "兼爱 menuntut orang mempertimbangkan keselamatan dan kepentingan orang yang tidak dikenal."}
+        {
+          "hanzi": "墨家提出兼爱，反对只顾自己家族的利益。",
+          "pinyin": "mò jiā tí chū jiān ài, fǎn duì zhǐ gù zì jǐ jiā zú de lì yì.",
+          "id": "Kaum Mohis mengajukan gagasan kepedulian universal dan menentang sikap yang hanya mementingkan keluarga sendiri."
+        },
+        {
+          "hanzi": "学校讨论兼爱时，也谈到如何公平对待不同同学。",
+          "pinyin": "xué xiào tǎo lùn jiān ài shí, yě tán dào rú hé gōng píng duì dài bù tóng tóng xué.",
+          "id": "Saat sekolah membahas 兼爱, mereka juga mendiskusikan cara memperlakukan siswa yang berbeda secara adil."
+        },
+        {
+          "hanzi": "兼爱要求人们考虑陌生人的安全和利益。",
+          "pinyin": "jiān ài yāo qiú rén men kǎo lǜ mò shēng rén de ān quán hé lì yì.",
+          "id": "兼爱 menuntut orang mempertimbangkan keselamatan dan kepentingan orang yang tidak dikenal."
+        }
       ],
-      "kata_kunci": [{"hanzi": "墨家", "pinyin": "Mò jiā", "id": "aliran Mohisme"}, {"hanzi": "交相利", "pinyin": "jiāo xiāng lì", "id": "saling memberi manfaat"}],
-      "tema": ["moral", "persahabatan"],
+      "kata_kunci": [
+        {
+          "hanzi": "墨家",
+          "pinyin": "Mò jiā",
+          "id": "aliran Mohisme"
+        },
+        {
+          "hanzi": "交相利",
+          "pinyin": "jiāo xiāng lì",
+          "id": "saling memberi manfaat"
+        }
+      ],
+      "tema": [
+        "moral",
+        "persahabatan"
+      ],
       "tingkat": "lanjut",
       "catatan": "兼爱 bukan sekadar perasaan menyukai semua orang; dalam argumen Mohist, gagasan ini berkaitan dengan manfaat sosial dan penolakan terhadap agresi.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "墨子·兼爱上; 墨子·兼爱中; 墨子·兼爱下",
       "keyakinan": "yakin",
       "aliran": "墨家",
       "konsep_inti": "兼爱 adalah kepedulian yang cakupannya tidak berhenti pada keluarga atau kelompok sendiri. Mohisme menghubungkan kepedulian ini dengan prinsip saling menguntungkan dan pengurangan konflik sosial.",
-      "tokoh_utama": [{"hanzi": "墨子", "pinyin": "Mòzǐ", "peran": "tokoh utama yang namanya dikaitkan dengan tradisi Mohisme"}],
-      "kitab_sumber": {"hanzi": "墨子", "pinyin": "Mò zǐ", "status": "yakin"},
-      "kutipan_pendukung": {"hanzi": "视人之国若视其国。", "pinyin": "shì rén zhī guó ruò shì qí guó.", "id": "Pandanglah negeri orang lain sebagaimana engkau memandang negerimu sendiri."},
+      "tokoh_utama": [
+        {
+          "hanzi": "墨子",
+          "pinyin": "Mòzǐ",
+          "peran": "tokoh utama yang namanya dikaitkan dengan tradisi Mohisme"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "墨子",
+        "pinyin": "Mò zǐ",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "视人之国若视其国。",
+        "pinyin": "shì rén zhī guó ruò shì qí guó.",
+        "id": "Pandanglah negeri orang lain sebagaimana engkau memandang negerimu sendiri."
+      },
       "penjelasan_konsep": "Mohisme menilai bahwa keberpihakan yang sempit dapat melahirkan konflik, perampasan, dan peperangan. Jika seseorang memperhitungkan kepentingan orang lain sebagaimana kepentingannya sendiri, tindakan yang merugikan pihak lain akan berkurang. Gagasan ini disampaikan sebagai argumen etis sekaligus sosial-politik.",
       "klasik_vs_tafsir": "Dalam bab 兼爱 pada 墨子, gagasan ini merupakan prinsip normatif untuk memperluas kepedulian dan mendorong manfaat timbal balik. Penafsiran modern yang menyebutnya sebagai kesetaraan universal atau kosmopolitanisme dapat membantu pembaca masa kini, tetapi istilah tersebut adalah kerangka analisis modern, bukan istilah asli teks.",
       "relevansi_modern": "兼爱 sering dibahas dalam perbandingan etika, perdamaian, dan tanggung jawab lintas kelompok.",
-      "istilah_terkait": ["非攻", "尚贤", "交相利"]
+      "istilah_terkait": [
+        "非攻",
+        "尚贤",
+        "交相利"
+      ]
     },
     {
       "id": "FL-004",
@@ -108,27 +241,82 @@
       "makna": "Dalam konteks 法家 klasik, 法治 merujuk pada penggunaan hukum dan standar yang jelas sebagai instrumen pemerintahan. Konsep klasik ini tidak sama dengan negara hukum modern yang menempatkan penguasa juga di bawah hukum.",
       "asal_usul": "Pemikiran 法家 berkembang pada masa Negara-Negara Berperang. Tokoh seperti 商鞅 dan 韩非 membahas hukum, standar, ganjaran, hukuman, serta teknik pengendalian pemerintahan.",
       "contoh": [
-        {"hanzi": "研究法家时，必须先了解法治在古代语境中的意思。", "pinyin": "yán jiū fǎ jiā shí, bì xū xiān liǎo jiě fǎ zhì zài gǔ dài yǔ jìng zhōng de yì si.", "id": "Saat meneliti Legalisme, kita harus terlebih dahulu memahami arti 法治 dalam konteks zaman kuno."},
-        {"hanzi": "现代法治强调政府也必须依法行事。", "pinyin": "xiàn dài fǎ zhì qiáng diào zhèng fǔ yě bì xū yī fǎ xíng shì.", "id": "Negara hukum modern menekankan bahwa pemerintah juga harus bertindak sesuai hukum."},
-        {"hanzi": "老师比较古代法家与现代法治，提醒我们不要混为一谈。", "pinyin": "lǎo shī bǐ jiào gǔ dài fǎ jiā yǔ xiàn dài fǎ zhì, tí xǐng wǒ men bù yào hùn wéi yī tán.", "id": "Guru membandingkan Legalisme kuno dengan negara hukum modern dan mengingatkan kami agar tidak mencampuradukkannya."}
+        {
+          "hanzi": "研究法家时，必须先了解法治在古代语境中的意思。",
+          "pinyin": "yán jiū fǎ jiā shí, bì xū xiān liǎo jiě fǎ zhì zài gǔ dài yǔ jìng zhōng de yì si.",
+          "id": "Saat meneliti Legalisme, kita harus terlebih dahulu memahami arti 法治 dalam konteks zaman kuno."
+        },
+        {
+          "hanzi": "现代法治强调政府也必须依法行事。",
+          "pinyin": "xiàn dài fǎ zhì qiáng diào zhèng fǔ yě bì xū yī fǎ xíng shì.",
+          "id": "Negara hukum modern menekankan bahwa pemerintah juga harus bertindak sesuai hukum."
+        },
+        {
+          "hanzi": "老师比较古代法家与现代法治，提醒我们不要混为一谈。",
+          "pinyin": "lǎo shī bǐ jiào gǔ dài fǎ jiā yǔ xiàn dài fǎ zhì, tí xǐng wǒ men bù yào hùn wéi yī tán.",
+          "id": "Guru membandingkan Legalisme kuno dengan negara hukum modern dan mengingatkan kami agar tidak mencampuradukkannya."
+        }
       ],
-      "kata_kunci": [{"hanzi": "法家", "pinyin": "Fǎ jiā", "id": "aliran Legalisme"}, {"hanzi": "刑赏", "pinyin": "xíng shǎng", "id": "hukuman dan penghargaan"}, {"hanzi": "君主", "pinyin": "jūn zhǔ", "id": "penguasa atau raja"}],
-      "tema": ["politik_sejarah", "moral"],
+      "kata_kunci": [
+        {
+          "hanzi": "法家",
+          "pinyin": "Fǎ jiā",
+          "id": "aliran Legalisme"
+        },
+        {
+          "hanzi": "刑赏",
+          "pinyin": "xíng shǎng",
+          "id": "hukuman dan penghargaan"
+        },
+        {
+          "hanzi": "君主",
+          "pinyin": "jūn zhǔ",
+          "id": "penguasa atau raja"
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "moral"
+      ],
       "tingkat": "lanjut",
       "catatan": "Istilah 法治 memiliki pemakaian modern yang berbeda dari penggunaan dan kerangka konseptual 法家 pada masa pra-Qin.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "韩非子·有度; 韩非子·定法; 商君书·画策",
       "keyakinan": "yakin",
       "aliran": "法家",
       "konsep_inti": "Dalam 法家, hukum tertulis dan standar pemerintahan digunakan untuk mengatur perilaku pejabat dan rakyat melalui sistem ganjaran serta hukuman. Penekanannya adalah efektivitas dan keterkendalian negara, bukan pembatasan kekuasaan penguasa melalui konstitusi modern.",
-      "tokoh_utama": [{"hanzi": "韩非", "pinyin": "Hán Fēi", "peran": "pemikir penting 法家 yang membahas 法、术、势"}, {"hanzi": "商鞅", "pinyin": "Shāng Yāng", "peran": "reformis negara Qin yang dikaitkan dengan penerapan hukum dan standar administratif"}],
-      "kitab_sumber": {"hanzi": "韩非子", "pinyin": "Hán Fēi zǐ", "status": "yakin"},
-      "kutipan_pendukung": {"hanzi": "法不阿贵，绳不挠曲。", "pinyin": "fǎ bù ē guì, shéng bù náo qū.", "id": "Hukum tidak memihak orang berkedudukan tinggi, sebagaimana tali ukur tidak membengkokkan garis."},
+      "tokoh_utama": [
+        {
+          "hanzi": "韩非",
+          "pinyin": "Hán Fēi",
+          "peran": "pemikir penting 法家 yang membahas 法、术、势"
+        },
+        {
+          "hanzi": "商鞅",
+          "pinyin": "Shāng Yāng",
+          "peran": "reformis negara Qin yang dikaitkan dengan penerapan hukum dan standar administratif"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "韩非子",
+        "pinyin": "Hán Fēi zǐ",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "法不阿贵，绳不挠曲。",
+        "pinyin": "fǎ bù ē guì, shéng bù náo qū.",
+        "id": "Hukum tidak memihak orang berkedudukan tinggi, sebagaimana tali ukur tidak membengkokkan garis."
+      },
       "penjelasan_konsep": "法家 menekankan aturan yang diumumkan secara jelas agar standar penilaian tidak bergantung pada hubungan pribadi. Penguasa menggunakan hukum, teknik administrasi, dan kewibawaan posisi untuk mengendalikan negara. Karena kerangka ini berpusat pada efektivitas kekuasaan penguasa, ia tidak otomatis berarti perlindungan hak warga terhadap pemerintah.",
       "klasik_vs_tafsir": "KLASIK 法家: hukum dan standar menjadi alat penguasa untuk menertibkan negara, mengendalikan pejabat, serta menerapkan ganjaran dan hukuman; kerangka ini tidak dengan sendirinya menempatkan penguasa di bawah mekanisme pembatasan hukum modern. MODERN rule of law/negara hukum: prinsip bahwa seluruh pihak, termasuk pemerintah, terikat oleh hukum; kekuasaan dibatasi oleh aturan, prosedur, dan perlindungan hak. Keduanya tidak boleh dianggap satu konsep historis yang sama.",
       "relevansi_modern": "Istilah 法治 dalam bahasa politik modern umumnya merujuk pada tata kelola berdasarkan hukum dan prinsip negara hukum, bukan semata-mata gagasan 法家 klasik.",
-      "istilah_terkait": ["法", "术", "势", "刑赏"]
+      "istilah_terkait": [
+        "法",
+        "术",
+        "势",
+        "刑赏"
+      ]
     },
     {
       "id": "FL-005",
@@ -140,27 +328,71 @@
       "makna": "Ungkapan strategi dari 孙子兵法 yang menekankan pentingnya memahami kemampuan sendiri dan keadaan lawan sebelum mengambil keputusan.",
       "asal_usul": "Ungkapan ini berasal dari 孙子兵法, khususnya bab 谋攻篇, dalam pembahasan tentang penilaian keadaan sebelum perang.",
       "contoh": [
-        {"hanzi": "比赛前，教练要求队员知己知彼，不要低估对手。", "pinyin": "bǐ sài qián, jiào liàn yāo qiú duì yuán zhī jǐ zhī bǐ, bù yào dī gū duì shǒu.", "id": "Sebelum pertandingan, pelatih meminta para pemain memahami diri sendiri dan lawan, serta tidak meremehkan lawan."},
-        {"hanzi": "做市场调查时，企业需要知己知彼。", "pinyin": "zuò shì chǎng diào chá shí, qǐ yè xū yào zhī jǐ zhī bǐ.", "id": "Saat melakukan riset pasar, perusahaan perlu memahami kemampuan sendiri dan kondisi pesaing."},
-        {"hanzi": "知己知彼不等于只收集对方的弱点。", "pinyin": "zhī jǐ zhī bǐ bù děng yú zhǐ shōu jí duì fāng de ruò diǎn.", "id": "Memahami diri sendiri dan lawan bukan berarti hanya mengumpulkan kelemahan pihak lain."}
+        {
+          "hanzi": "比赛前，教练要求队员知己知彼，不要低估对手。",
+          "pinyin": "bǐ sài qián, jiào liàn yāo qiú duì yuán zhī jǐ zhī bǐ, bù yào dī gū duì shǒu.",
+          "id": "Sebelum pertandingan, pelatih meminta para pemain memahami diri sendiri dan lawan, serta tidak meremehkan lawan."
+        },
+        {
+          "hanzi": "做市场调查时，企业需要知己知彼。",
+          "pinyin": "zuò shì chǎng diào chá shí, qǐ yè xū yào zhī jǐ zhī bǐ.",
+          "id": "Saat melakukan riset pasar, perusahaan perlu memahami kemampuan sendiri dan kondisi pesaing."
+        },
+        {
+          "hanzi": "知己知彼不等于只收集对方的弱点。",
+          "pinyin": "zhī jǐ zhī bǐ bù děng yú zhǐ shōu jí duì fāng de ruò diǎn.",
+          "id": "Memahami diri sendiri dan lawan bukan berarti hanya mengumpulkan kelemahan pihak lain."
+        }
       ],
-      "kata_kunci": [{"hanzi": "谋攻", "pinyin": "móu gōng", "id": "perencanaan strategi untuk menundukkan lawan"}, {"hanzi": "形势", "pinyin": "xíng shì", "id": "keadaan dan konfigurasi kekuatan"}],
-      "tema": ["perang_strategi", "kehati_hatian"],
+      "kata_kunci": [
+        {
+          "hanzi": "谋攻",
+          "pinyin": "móu gōng",
+          "id": "perencanaan strategi untuk menundukkan lawan"
+        },
+        {
+          "hanzi": "形势",
+          "pinyin": "xíng shì",
+          "id": "keadaan dan konfigurasi kekuatan"
+        }
+      ],
+      "tema": [
+        "perang_strategi",
+        "kehati_hatian"
+      ],
       "tingkat": "menengah",
       "catatan": "Ungkapan ini sering dipakai di luar konteks militer, tetapi asal pembahasannya berada dalam strategi perang.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "孙子兵法·谋攻篇",
       "keyakinan": "yakin",
       "aliran": "兵家",
       "konsep_inti": "知己知彼 mengajarkan penilaian menyeluruh atas kemampuan sendiri dan keadaan pihak lawan. Pengetahuan ini membantu menentukan apakah suatu tindakan layak dilakukan dan bagaimana risiko harus dikelola.",
-      "tokoh_utama": [{"hanzi": "孙武", "pinyin": "Sūn Wǔ", "peran": "tokoh tradisional yang dikaitkan dengan penyusunan 孙子兵法"}],
-      "kitab_sumber": {"hanzi": "孙子兵法", "pinyin": "Sūn zǐ bīng fǎ", "status": "yakin"},
-      "kutipan_pendukung": {"hanzi": "知彼知己，百战不殆。", "pinyin": "zhī bǐ zhī jǐ, bǎi zhàn bù dài.", "id": "Kenali pihak lain dan kenali diri sendiri, maka dalam seratus pertempuran engkau tidak akan berada dalam bahaya."},
+      "tokoh_utama": [
+        {
+          "hanzi": "孙武",
+          "pinyin": "Sūn Wǔ",
+          "peran": "tokoh tradisional yang dikaitkan dengan penyusunan 孙子兵法"
+        }
+      ],
+      "kitab_sumber": {
+        "hanzi": "孙子兵法",
+        "pinyin": "Sūn zǐ bīng fǎ",
+        "status": "yakin"
+      },
+      "kutipan_pendukung": {
+        "hanzi": "知彼知己，百战不殆。",
+        "pinyin": "zhī bǐ zhī jǐ, bǎi zhàn bù dài.",
+        "id": "Kenali pihak lain dan kenali diri sendiri, maka dalam seratus pertempuran engkau tidak akan berada dalam bahaya."
+      },
       "penjelasan_konsep": "Dalam bab 谋攻篇, pengetahuan tentang lawan dan diri sendiri menjadi dasar untuk menilai hasil konflik. Ungkapan ini bukan janji bahwa seseorang pasti menang, melainkan prinsip pengumpulan informasi dan evaluasi risiko. Penggunaannya di bidang bisnis atau olahraga merupakan perluasan makna dalam bahasa modern.",
       "klasik_vs_tafsir": "Dalam teks klasik, ungkapan ini berada dalam konteks perencanaan perang dan penilaian kekuatan. Pemakaian modern memperluasnya menjadi prinsip memahami pesaing, mitra, atau situasi; perluasan itu bersifat analogis, bukan konteks asli teks.",
       "relevansi_modern": "Ungkapan ini sering digunakan dalam strategi bisnis, negosiasi, olahraga, dan pengambilan keputusan.",
-      "istilah_terkait": ["谋攻", "兵势", "知彼知己"]
+      "istilah_terkait": [
+        "谋攻",
+        "兵势",
+        "知彼知己"
+      ]
     }
   ],
   "selesai": true,
