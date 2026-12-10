@@ -1,4 +1,4 @@
-# PROMPT PENAMBANGAN BAHAN BUDAYA — BAGIAN 3 (VERSI 1.6) — kategori 9–12
+# PROMPT PENAMBANGAN BAHAN BUDAYA — BAGIAN 3 (VERSI 1.7) — kategori 9–12
 # Dipakai BERSAMA "BLOK UMUM" dari PROMPT_BUDAYA_Bagian1_v1.3.md (bagian B) DAN
 # "ATURAN TAMBAHAN v2.2" dari PROMPT_BUDAYA_v2_2_tambahan.md (poin 11–18, WAJIB).
 #   TK = Teka-teki dan permainan bahasa (谜语/文字游戏, termasuk 绕口令 dan 对联)
