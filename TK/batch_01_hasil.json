@@ -207,7 +207,7 @@
       "catatan": "Teka-teki ini memakai bentuk penulisan pecahan 7/8, bukan hasil perhitungan nilai pecahannya. Angka 七 ditempatkan di atas garis pecahan dan 八 di bawahnya; susunan posisi tersebut membentuk ungkapan 七上八下. Tidak ada klaim mengenai pencipta atau asal-usul historis teka-teki ini.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
-      "sumber_ref": "中考网, 初一数学4.1多姿多彩的图形趣味谜语 (八分之七→七上八下 beserta penjelasan posisi angka): https://www.zhongkao.com/e/20091013/4b8bd3c1d99ee.shtml; 優幫助, 數學謎語大全及答案 (mencatat pasangan 八分之七→七上八下): https://www.uhelp.cc/a/202103/17420.html",
+      "sumber_ref": "中考网, 初一数学4.1多姿多彩的图形趣味谜语 (八分之七→七上八下 beserta penjelasan posisi angka): https://www.zhongkao.com/e/20091013/4b8bd3c1d99ee.shtml; 優幫助, 數學謎語大全及答案 (mencatat pasangan 八分之七→七上八下): https://www.uhelp.cc/a/202103/17420.html; 教育部《成語典》2020, 七上八下 (pinyin dan makna gelisah/tidak tenang): https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=416",
       "keyakinan": "yakin",
       "jenis": "数字谜",
       "soal": "八分之七（打一成语）",
@@ -216,7 +216,7 @@
         "pinyin": "qī shàng bā xià",
         "id": "gelisah; hati tidak tenang"
       },
-      "sumber_verifikasi": "中考网 mencatat teka-teki 八分之七（打一成语）→七上八下 dan menjelaskan mekanismenya: tulis 7 di atas garis pecahan dan 8 di bawahnya; posisi itu dibaca sebagai 七上八下. 優幫助 secara terpisah juga mencatat pasangan 八分之七→七上八下, sehingga pasangan jawabannya mendapat dukungan tambahan. Penjelasan utama mencakup seluruh empat karakter: 七 adalah angka di atas, 上 menyatakan posisi atas, 八 adalah angka di bawah, dan 下 menyatakan posisi bawah. Dengan demikian, jawaban tidak bergantung pada asosiasi yang hanya menjelaskan sebagian karakter.",
+      "sumber_verifikasi": "中考网 mencatat teka-teki 八分之七（打一成语）→七上八下 dan menjelaskan mekanismenya: tulis 7 di atas garis pecahan dan 8 di bawahnya; posisi itu dibaca sebagai 七上八下. 優幫助 secara terpisah juga mencatat pasangan 八分之七→七上八下, sehingga pasangan jawabannya mendapat dukungan tambahan. Penjelasan utama mencakup seluruh empat karakter: 七 adalah angka di atas, 上 menyatakan posisi atas, 八 adalah angka di bawah, dan 下 menyatakan posisi bawah. Dengan demikian, jawaban tidak bergantung pada asosiasi yang hanya menjelaskan sebagian karakter. 教育部《成語典》2020 mencatat pinyin qī shàng bā xià dan makna umum berupa keadaan hati yang naik-turun/tidak tenang; ini mendukung arti Indonesia yang dipakai pada jawaban, bukan mekanisme tata letak pecahannya.",
       "penjelasan_logika": "1. 八分之七 berarti pecahan tujuh per delapan (7/8). 2. Dalam penulisan pecahan vertikal, angka 7 sebagai pembilang berada di atas garis pecahan, sedangkan angka 8 sebagai penyebut berada di bawahnya. 3. Posisi itu dinyatakan dengan kata 上 (atas) dan 下 (bawah). 4. Rangkaian angka dan posisi tersebut membentuk 七上八下, yaitu idiom yang berarti gelisah atau hati tidak tenang.",
       "komponen_karakter": [],
       "petunjuk_bertahap": [
