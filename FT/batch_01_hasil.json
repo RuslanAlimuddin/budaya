@@ -53,7 +53,7 @@
       "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas. 汤圆 lebih khas untuk 元宵节 sehingga tidak dimasukkan sebagai makanan utama dalam entri ini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/; Shanghai Municipal Civil Affairs Bureau, 春节传统食品溯源 (mencatat 年糕 dimakan saat 春节 di utara dan selatan): https://mzj.sh.gov.cn/lnb-wsws/20240219/0fabcb012d7f420d97c6368fe1a6014d.html; Ministry of Foreign Affairs of the PRC, 春节民间传说 (年兽怕红色、火光和巨响): https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/202202/t20220201_10638082.shtml",
+      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/; Shanghai Municipal Civil Affairs Bureau, 春节传统食品溯源 (mencatat 年糕 dimakan saat 春节 di utara dan selatan): https://mzj.sh.gov.cn/lnb-wsws/20240219/0fabcb012d7f420d97c6368fe1a6014d.html; Ministry of Foreign Affairs of the PRC, 春节民间传说 (年兽怕红色、火光和巨响): https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/202202/t20220201_10638082.shtml; Jiyuan Municipal Government, 2026年为啥“晚春节”？ (rentang tanggal春节 dalam kalender Gregorian, 21 Januari–20 Februari): https://sjj.jiyuan.gov.cn/sjdd/t997536.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初一",
       "tanggal_masehi_kira_kira": "sekitar 21 Januari–20 Februari",
@@ -400,7 +400,7 @@
         },
         {
           "hanzi": "过去，一些女孩会在七夕祈求心灵手巧。",
-          "pinyin": "guò qù, yī xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.",
+          "pinyin": "guò qù, yì xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.",
           "id": "Pada masa lalu, sebagian perempuan berdoa saat Qixi agar memiliki kecerdasan dan keterampilan tangan."
         }
       ],
