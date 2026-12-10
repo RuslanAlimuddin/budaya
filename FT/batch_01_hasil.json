@@ -53,7 +53,7 @@
       "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas. 汤圆 lebih khas untuk 元宵节 sehingga tidak dimasukkan sebagai makanan utama dalam entri ini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/; Shanghai Municipal Civil Affairs Bureau, 春节传统食品溯源 (mencatat 年糕 dimakan saat 春节 di utara dan selatan): https://mzj.sh.gov.cn/lnb-wsws/20240219/0fabcb012d7f420d97c6368fe1a6014d.html; Ministry of Foreign Affairs of the PRC, 春节民间传说 (年兽怕红色、火光和巨响): https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/202202/t20220201_10638082.shtml; Jiyuan Municipal Government, 2026年为啥“晚春节”？ (rentang tanggal春节 dalam kalender Gregorian, 21 Januari–20 Februari): https://sjj.jiyuan.gov.cn/sjdd/t997536.html",
+      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/; Shanghai Municipal Civil Affairs Bureau, 春节传统食品溯源 (mencatat 年糕 dimakan saat 春节 di utara dan selatan): https://mzj.sh.gov.cn/lnb-wsws/20240219/0fabcb012d7f420d97c6368fe1a6014d.html; Ministry of Foreign Affairs of the PRC, 春节民间传说 (年兽怕红色、火光和巨响): https://www.fmprc.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/202202/t20220201_10638082.shtml; Jiyuan Municipal Government, 2026年为啥“晚春节”？ (rentang tanggal春节 dalam kalender Gregorian, 21 Januari–20 Februari): https://sjj.jiyuan.gov.cn/sjdd/t997536.html; China Central Television (CCTV), 年俗 (北方饺子、南方年糕、年夜饭与春节习俗): https://wlchunwan.cntv.cn/2014/niansu/index.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初一",
       "tanggal_masehi_kira_kira": "sekitar 21 Januari–20 Februari",
@@ -148,7 +148,7 @@
       "catatan": "清明节 mengikuti istilah matahari 清明, bukan tanggal lunar tetap. Karena itu tanggal_lunar diisi null. Praktik penghormatan leluhur juga berbeda menurut keluarga, daerah, dan kepercayaan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "British Council, Year of the Snake Education Pack: https://www.britishcouncil.org/sites/default/files/year_of_the_snake_education_pack.pdf; TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; Zhejiang Federation of Social Sciences, 寻味二十四节气・清明 (清明、寒食、上巳习俗融合): https://www.zjskw.gov.cn/art/2024/8/15/art_1229556995_60177.html; Hunan Provincial Department of Natural Resources, 节日科普 | 清明知多少 (tanggal matahari sekitar 4–6 April dan perkembangan sejarah): https://hnsdzy.hunan.gov.cn/dzy/ysdw/whs/c102216/c102241/202504/t20250407_33632804.html; Yimen County Government, 清明节食俗 (青团 di Jiangnan dan 馓子 di utara maupun selatan): https://www.ym.gov.cn/ymxzfxxgk/zhxxlq/20240404/1524411.html",
+      "sumber_ref": "British Council, Year of the Snake Education Pack: https://www.britishcouncil.org/sites/default/files/year_of_the_snake_education_pack.pdf; TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; Zhejiang Federation of Social Sciences, 寻味二十四节气・清明 (清明、寒食、上巳习俗融合): https://www.zjskw.gov.cn/art/2024/8/15/art_1229556995_60177.html; Hunan Provincial Department of Natural Resources, 节日科普 | 清明知多少 (tanggal matahari sekitar 4–6 April dan perkembangan sejarah): https://hnsdzy.hunan.gov.cn/dzy/ysdw/whs/c102216/c102241/202504/t20250407_33632804.html; Yimen County Government, 清明节食俗 (青团 di Jiangnan dan 馓子 di utara maupun selatan): https://www.ym.gov.cn/ymxzfxxgk/zhxxlq/20240404/1524411.html; Yimen County Government, 清明节的起源和习俗—节日饮食 (青团、馓子及南北馓子差异): https://www.ym.gov.cn/ymxzfxxgk/zhxxlq/20240404/1524411.html; China Intangible Cultural Heritage Digital Museum, 清明节吃什么 (南北各地馓子习俗及南北形制差异): https://www.ihchina.cn/art/detail/id/10335.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "sekitar 4–6 April",
@@ -332,7 +332,7 @@
       "catatan": "Kue bulan dan tradisi menikmati bulan sangat dikenal, tetapi bentuk makanan dan kegiatan berbeda menurut daerah serta komunitas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Hubei Provincial Department of Culture and Tourism, 中秋节有哪些习俗 (mencatat konsumsi berbagai makanan berbahan 桂花, termasuk kue): https://wlt.hubei.gov.cn/bmdt/ztzl/zcwdk/ywzsk/wh/202312/t20231201_4982933.shtml; Doumen District People's Government, 斗门中秋节习俗 (mencatat talas sebagai hidangan dan persembahan lokal saat 中秋节): https://www.doumen.gov.cn/zhsdmqrmzfmhwz/zjdm/dmgs/fsmq/content/post_308446.html; Beijing Municipal Government, 中秋节 (legenda 嫦娥奔月 sebagai salah satu cerita populer): https://www.beijing.gov.cn/renwen/zt/wmdjr/zqj/202303/t20230303_2928408.html",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Hubei Provincial Department of Culture and Tourism, 中秋节有哪些习俗 (mencatat konsumsi berbagai makanan berbahan 桂花, termasuk kue): https://wlt.hubei.gov.cn/bmdt/ztzl/zcwdk/ywzsk/wh/202312/t20231201_4982933.shtml; Doumen District People's Government, 斗门中秋节习俗 (mencatat talas sebagai hidangan dan persembahan lokal saat 中秋节): https://www.doumen.gov.cn/zhsdmqrmzfmhwz/zjdm/dmgs/fsmq/content/post_308446.html; Beijing Municipal Government, 中秋节 (legenda 嫦娥奔月 sebagai salah satu cerita populer): https://www.beijing.gov.cn/renwen/zt/wmdjr/zqj/202303/t20230303_2928408.html; Guangxi Department of Commerce via People's Daily, 桂林桂花糕 (桂花糕 sebagai makanan tradisional khas Guilin): https://gx.people.com.cn/n2/2022/0807/c402630-40070536.html; Zhejiang Provincial Commission for Discipline Inspection, 桂花甜 家乡味 (桂花糕 sebagai makanan tradisional Jinhua): https://www.zjsjw.gov.cn/zhuantizhuanlan/jingtoushouji/jingtou/201710/t20171013_2605887.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月十五",
       "tanggal_masehi_kira_kira": "September–awal Oktober",
@@ -366,7 +366,7 @@
           "hanzi": "桂花糕",
           "pinyin": "guì huā gāo",
           "id": "kue berbahan atau beraroma bunga osmanthus; salah satu bentuk olahan 桂花",
-          "daerah": "sejumlah wilayah yang memiliki tradisi mengolah 桂花; bukan makanan wajib seluruh Tiongkok"
+          "daerah": "Guilin, Guangxi, dan Jinhua, Zhejiang, sebagai contoh tradisi lokal"
         },
         {
           "hanzi": "芋头",
@@ -429,7 +429,7 @@
       "catatan": "Penyebutan 七夕 sebagai Hari Valentine Tiongkok adalah penyederhanaan modern; tradisi historisnya juga mencakup keterampilan perempuan dan ritual musiman.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Miyun District People's Government, 我们的节日 七夕 (mencatat 面条 sebagai salah satu variasi makanan 七夕): https://www.bjmy.gov.cn/zwgk/ztbd/cjqgwmcq/wmdjr/202401/t20240101_173986.html; Ministry of Culture of the PRC, 七夕：中国传统“乞巧节”的来历和习俗 (牛郎织女、鹊桥与乞巧): https://www.mct.gov.cn/whzx/whyw/201112/t20111201_707482.htm; Beijing Municipal Commission for Discipline Inspection, 七夕不只是浪漫 (sejarah bintang dan perkembangan legenda 鹊桥): https://www.ccdi.gov.cn/lswhn/wenhua/wenyuan/201808/t20180817_26980.html; Ministry of Foreign Affairs of the PRC, 七夕节传统与现代习俗 (perubahan modern berupa kencan dan saling memberi hadiah): https://www.mfa.gov.cn/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/201508/t20150820_9330591.shtml",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Miyun District People's Government, 我们的节日 七夕 (mencatat 面条 sebagai salah satu variasi makanan 七夕): https://www.bjmy.gov.cn/zwgk/ztbd/cjqgwmcq/wmdjr/202401/t20240101_173986.html; Ministry of Culture of the PRC, 七夕：中国传统“乞巧节”的来历和习俗 (牛郎织女、鹊桥与乞巧): https://www.mct.gov.cn/whzx/whyw/201112/t20111201_707482.htm; Beijing Municipal Commission for Discipline Inspection, 七夕不只是浪漫 (sejarah bintang dan perkembangan legenda 鹊桥): https://www.ccdi.gov.cn/lswhn/wenhua/wenyuan/201808/t20180817_26980.html; Ministry of Foreign Affairs of the PRC, 七夕节传统与现代习俗 (perubahan modern berupa kencan dan saling memberi hadiah): https://www.mfa.gov.cn/gjhdq_676201/gj_676203/oz_678770/1206_678892/1206x2_678912/201508/t20150820_9330591.shtml; China Intangible Cultural Heritage Digital Museum, 七夕节俗传统的传承与创新 (perubahan 七夕 modern menjadi perayaan cinta dan pengaruh budaya komersial): https://www.ihchina.cn/art/detail/id/7343.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "七月初七",
       "tanggal_masehi_kira_kira": "Juli–Agustus",
@@ -457,7 +457,7 @@
           "hanzi": "巧果",
           "pinyin": "qiǎo guǒ",
           "id": "kue atau kudapan goreng yang dikaitkan dengan tradisi 乞巧",
-          "daerah": "sejumlah wilayah Tiongkok utara dan timur"
+          "daerah": "sejumlah wilayah; bentuk dan nama lokal bervariasi"
         },
         {
           "hanzi": "面条",
