@@ -54,10 +54,12 @@ Aturan di bawah MENGGANTIKAN aturan umum bila bertentangan.
 3. NADA DESKRIPTIF UNTUK KEPERCAYAAN: bagian yang menyangkut keberuntungan/kepercayaan
    rakyat (khusus SM) ditulis dengan nada MENJELASKAN, bukan menganjurkan atau menilai
    benar/salah. Tandai eksplisit sebagai "kepercayaan populer" di kolom yang diminta.
-4. TANGGAL FESTIVAL (khusus FT): tanggal UTAMA WAJIB memakai format kalender LUNAR
-   Tiongkok (mis. "正月初一", "五月初五", "八月十五"), bukan tanggal Masehi tetap (karena
-   festival berbasis lunar bergeser tiap tahun Masehi). Tanggal Masehi hanya untuk
-   festival yang memang tetap (mis. tidak ada dalam daftar uji kategori ini).
+4. TANGGAL FESTIVAL (khusus FT): gunakan kalender sesuai DASAR penetapan hari festival.
+   Festival yang ditetapkan kalender lunar WAJIB memakai tanggal lunar Tiongkok (mis.
+   "正月初一", "五月初五", "八月十五"). PENGECUALIAN: festival yang ditetapkan oleh istilah
+   matahari (节气), khususnya 清明节, WAJIB mengisi "tanggal_lunar": null; isi
+   "tanggal_masehi_kira_kira" dengan rentang yang sesuai dan jelaskan dasar mataharinya
+   di "catatan". Jangan mengarang tanggal lunar tetap untuk festival berbasis 节气.
 5. ADAT DAERAH (khusus FT): adat/makanan yang berbeda per daerah WAJIB disebut nama
    daerahnya eksplisit (mis. "di selatan Tiongkok... sedangkan di utara..."); DILARANG
    menulis satu adat daerah seolah berlaku umum di seluruh Tiongkok.
@@ -76,10 +78,12 @@ Aturan di bawah MENGGANTIKAN aturan umum bila bertentangan.
    menaruh keterangan ini di "konteks_pemakaian" (field itu khusus 对联).
 10. PEMERIKSAAN AKHIR TAMBAHAN sebelum menjawab: (a) tidak ada terjemahan yang disalin dari
    sumber berhak cipta tertentu, (b) kolom kepercayaan (SM) bernada deskriptif dan
-   bertanda "kepercayaan populer", (c) tanggal FT dalam format lunar, (d) adat daerah FT
-   disebut nama daerahnya, (e) tema berbeda-beda per entri dan dari daftar 28, (f) jawaban
-   TK benar dan bisa diverifikasi, (g) istilah teknis dijelaskan, (h) semua poin v2.2
-   (11–18) terpenuhi, (i) entri 灯谜 punya "catatan" berisi konteks Festival Lentera.
+   bertanda "kepercayaan populer", (c) tanggal FT sesuai dasar kalendernya: tanggal lunar
+   wajib untuk festival lunar, sedangkan festival berbasis 节气 seperti 清明节 memakai
+   "tanggal_lunar": null dan rentang Masehi yang sesuai, (d) adat daerah FT disebut nama
+   daerahnya, (e) tema berbeda-beda per entri dan dari daftar 28, (f) jawaban TK benar dan
+   bisa diverifikasi, (g) istilah teknis dijelaskan, (h) semua poin v2.2 (11–18) terpenuhi,
+   (i) entri 灯谜 punya "catatan" berisi konteks Festival Lentera.
 ```
 
 ---
@@ -296,7 +300,9 @@ KOLOM TAMBAHAN:
      "tanggal_masehi_kira_kira" diisi rentang tanggal Masehi yang sesuai (mis. sekitar
      4–6 April). DILARANG mengarang tanggal lunar untuk festival berbasis 节气.
   "tanggal_masehi_kira_kira": rentang tanggal Masehi perkiraan (mis. "akhir Januari–
-     Februari"), atau null bila festival memang tanggal tetap,
+     Februari" untuk festival lunar, "sekitar 4–6 April" untuk 清明节), atau tanggal tetap
+     Masehi bila memang demikian; gunakan null hanya bila tanggalnya tidak diketahui
+     atau tidak relevan. Kolom ini bukan jadwal libur resmi tahunan,
   "asal_usul_legenda": cerita asal-usul, ditandai "versi populer" di awal kalimat; JANGAN
      ditulis seolah fakta sejarah pasti,
   "adat_dan_kegiatan": [ {"kegiatan": "", "daerah": "umum" atau nama daerah spesifik} ]
@@ -333,9 +339,12 @@ Pemeriksaan mesin tambahan Bagian 3 (selain pemeriksaan Bagian 1/2):
   tidak boleh kosong tanpa penjelasan.
 - SM: `status_kepercayaan` selalu "kepercayaan_populer"; `penjelasan_hubungan` untuk jenis
   谐音 wajib menyebut pasangan hanzi+pinyin yang bunyinya sama.
-- FT: `tanggal_lunar` wajib pola bulan lunar (正月–腊月) + tanggal lunar (初一–三十) dalam
-  hanzi, bukan angka Arab/tanggal Masehi di kolom ini; setiap
-  butir `adat_dan_kegiatan`/`makanan_khas` wajib ada field "daerah".
+- FT: validasi `tanggal_lunar` menurut dasar festival. Untuk festival kalender lunar,
+  wajib pola bulan lunar (正月–腊月) + tanggal (初一–三十) dalam hanzi. Untuk festival
+  berbasis 节气 seperti 清明节, wajib null; `tanggal_masehi_kira_kira` berisi rentang yang
+  sesuai dan `catatan` menjelaskan dasar istilah matahari. Jangan menolak null untuk
+  清明节 atau menerima tanggal lunar tetap yang dikarang. Setiap butir
+  `adat_dan_kegiatan`/`makanan_khas` wajib ada field "daerah".
 - Semua kategori: pemeriksaan v2.2 poin 11–18 (boilerplate, komentar meta, atribusi,
   ejaan nama, kata_kunci HSK 1–3, bahasa Indonesia di kolom makna, contoh bernada definisi).
 Nilai manual (sampel): kebenaran logika jawaban TK, ketepatan atribusi tokoh/kitab FL,
@@ -444,4 +453,9 @@ Belum diuji batch sungguhan; menunggu hasil uji pertama kategori TK, FL, SM, dan
 **v1.6** (11 Des 2026, audit kesiapan eksekusi FT) — koreksi pengecualian kalender:
 1. Kolom tanggal FT diperjelas untuk festival berbasis 节气 (istilah matahari). Khusus 清明节, tanggal_lunar harus null karena tanggalnya tidak ditetapkan oleh kalender lunar; alasan dicatat di catatan dan rentang tanggal Masehi diisi pada tanggal_masehi_kira_kira.
 2. Aturan ini mencegah pemaksaan tanggal lunar yang tidak benar. Festival yang memang berbasis lunar tetap wajib memakai format tanggal lunar yang ditentukan.
-Belum mengubah daftar uji FT atau bagian lain.
+3. Sinkronisasi aturan B.4, pemeriksaan akhir B.10, skema C12, dan pemeriksaan mesin D:
+   pengecualian 清明节 kini berlaku konsisten di seluruh prompt; rentang Masehi bukan
+   jadwal libur resmi tahunan.
+4. Skema JSON tidak menambah field baru; hanya aturan validasi nilai tanggal yang
+   diperjelas agar batch lama tetap dapat diperiksa dengan perubahan minimal.
+Belum diuji ulang terhadap batch produksi.
