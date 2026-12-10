@@ -1,6 +1,6 @@
 # STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
 
-Terakhir diperbarui: 2026-11-30
+Terakhir diperbarui: 2026-12-10
 
 ## Tujuan dan batas repo
 - Repo kerja: https://github.com/RuslanAlimuddin/budaya
@@ -9,9 +9,9 @@ Terakhir diperbarui: 2026-11-30
 
 ## Prompt yang berlaku
 - Acuan final Bagian 1: `prompt/PROMPT_BUDAYA_Bagian1_v1.3.md`; v1.3 menggantikan v1.2.
-- Prompt Bagian 2 terbaru: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md`, digunakan bersama BLOK UMUM v1.3. v2.1 menggantikan `PROMPT_BUDAYA_Bagian2_Kategori_5-8.md`.
+- Prompt Bagian 2 yang dipakai untuk batch 01b: `prompt/PROMPT_BUDAYA_Bagian2_v2.1.md` + BLOK UMUM v1.3. Aturan tambahan v2.2 kini tersedia di `prompt/PROMPT_BUDAYA_v2_2_tambahan.md`; Bagian 2 tetap lulus tanpa uji ulang penuh.
 - Bagian 1 (CY, YY, GY, GE) dinyatakan lulus oleh Claude pada 2026-11-30: 13 DITERIMA, 2 PERLU PERBAIKAN, 0 DITOLAK. Dua koreksi GY dan penyesuaian kata_kunci GY dikerjakan Claude saat kurasi, tanpa mengulang batch.
-- Bagian 2 (YU, ER, XH, MG): batch 01b dievaluasi Claude pada 2026-12-09: **22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK**. Claude menyatakan Bagian 2 memenuhi standar; tiga koreksi minor ditangani Claude saat kurasi. Tunggu prompt v2.2 dan prompt Bagian 3 sebelum memulai kategori 9–12.
+- Bagian 2 (YU, ER, XH, MG): batch 01b dievaluasi Claude pada 2026-12-09: **22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK**. Claude menyatakan Bagian 2 memenuhi standar; tiga koreksi minor ditangani Claude saat kurasi.
 
 ## CY — batch 01 dan 01b
 - `CY/batch_01_hasil.json`: evaluasi Claude pertama menghasilkan 5 DITERIMA dan 5 PERLU PERBAIKAN; batch pertama belum lolos.
@@ -63,12 +63,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 | XH — batch 01b | 9 DITERIMA, 1 PERLU PERBAIKAN (XH-002) |
 | MG — batch 01 | Evaluasi Claude: 0 DITERIMA, 5 PERLU PERBAIKAN |
 | MG — batch 01b | 4 DITERIMA, 1 PERLU PERBAIKAN (MG-002) |
-| Kategori 9–16 | Menunggu hasil uji Bagian 2 dan prompt resmi |
+| Kategori 9–12 | Prompt resmi tersedia; audit awal selesai, menunggu klarifikasi beberapa temuan sebelum batch uji |
 
 ## Langkah berikutnya
-1. Terima hasil kurasi Claude untuk tiga koreksi minor: ER-001, XH-002, dan MG-002.
-2. Terapkan revisi prompt v2.2 setelah Claude menyerahkan berkasnya; jangan mengedit prompt resmi sebelum tersedia.
-3. Tunggu prompt Bagian 3 kategori 9–12 dan audit struktur/aturan verifikasinya sebelum membuat batch baru.
+1. Minta klarifikasi/revisi prompt Bagian 3 atas temuan audit: jenis teka-teki angka TK dan jawaban `9999`; konsep `法治` klasik vs modern; serta konsistensi beberapa skema kolom.
+2. Setelah prompt disepakati, jalankan batch uji 5 entri per kategori (TK, FL, SM, FT) sesuai instruksi resmi.
+3. Jangan mengubah prompt resmi secara sepihak; jangan membuat batch sebelum klarifikasi teka-teki dan istilah filsafat selesai.
 4. Bagian 2 dinyatakan memenuhi standar; tidak perlu uji ulang penuh.
 
 
@@ -114,3 +114,14 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Keputusan copyright: tidak ada lirik/bait yang berstatus berhak cipta yang disalin; 两只老虎, 数鸭子, 敖包相会, 在那遥远的地方 tidak dikutip.
 - Tahap berikutnya: tunggu prompt Bagian 2 v2.2 dan prompt Bagian 3 kategori 9–12 dari Claude. Kategori Bagian 3: 谜语, 中国哲学, 吉祥文化, 传统节日. Sebelum batch, audit aturan verifikasi teka-teki, atribusi filsafat, dan tanggal festival. Jangan mulai batch Bagian 3 tanpa prompt resmi.
 - Batch 01b tetap menjadi hasil uji yang dinilai: YU/batch_01b_hasil.json, ER/batch_01b_hasil.json, XH/batch_01b_hasil.json, MG/batch_01b_hasil.json.
+
+
+## Audit prompt Bagian 3 dan aturan v2.2 — 2026-12-10
+- Dua artefak diterima di branch `main`: `prompt/PROMPT_BUDAYA_v2_2_tambahan.md` (blob `a1ababfda339e5c0b37499c072e6c57f45f815bd`) dan `prompt/PROMPT_BUDAYA_Bagian3_v1_0.md` (blob `6087ba5e589ffac81d7721769edc636c6b9ec8b3`). Keduanya dibaca penuh; BLOK UMUM v1.3 juga diperiksa sebagai dependensi.
+- Aturan v2.2 poin 11–18 dinilai konsisten dan layak diterapkan. Bagian 2 tetap lulus tanpa uji ulang penuh; aturan ini menjadi pedoman kurasi dan wajib diterapkan pada Bagian 3/4.
+- Struktur Bagian 3 secara umum kuat: empat kategori TK/FL/SM/FT, lima entri per batch, tema 28 nilai, dan aturan verifikasi khusus. Namun batch belum boleh dibuat sebelum beberapa isu diklarifikasi.
+- Temuan TK: daftar enam jenis belum mencakup 数字谜 (teka-teki angka), padahal daftar uji memakai `9999`. Jawaban acuan `久而久之` tidak dibuktikan oleh prompt. Sumber teka-teki angka yang ditemukan mencatat `9999` sebagai `万无一失` dalam konteks `10000-1=9999`; ini menunjukkan jawaban perlu sumber dan logika eksplisit, bukan dipaksakan. Pertimbangkan menambah 数字谜 sebagai jenis atau mengganti soal dengan 谐音谜 yang benar-benar homofonik.
+- Temuan FL: `法治（法家）` harus membedakan konsep klasik 法家 dari pengertian modern rule of law; jangan menyamakan keduanya tanpa penjelasan historis.
+- Temuan skema: `kitab_sumber` FL sebaiknya mengizinkan null bila sumber tidak diketahui; status `tidak_pasti` tidak seharusnya memaksa objek kosong yang tampak seperti atribusi. `jawaban` TK perlu aturan tipe eksplisit (objek untuk jenis berjawaban, null untuk 绕口令/对联). `tanggal_lunar` FT perlu contoh/validasi format yang tidak ambigu.
+- Temuan hak cipta/epistemik: kutipan teks klasik dapat domain publik, tetapi terjemahan modern tetap dapat dilindungi; terjemahan harus orisinal. Legenda dan kepercayaan populer perlu tetap ditandai sebagai versi/kepercayaan, bukan fakta universal.
+- Keputusan: audit awal selesai, prompt resmi tidak diubah. Minta klarifikasi sebelum batch uji Bagian 3. Repo `mandarin_app` tetap baca-saja.
