@@ -123,7 +123,7 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Contoh ini menggunakan pola 谐音谜 yang secara khusus diberi format 梨花格 dalam sumber yang dirujuk: makna frasa dialihkan menjadi 添斤, lalu bunyinya dipakai untuk memperoleh 天津.",
+      "catatan": "Contoh ini memakai mekanisme homofon langsung (直谐法): 添斤 dan 天津 memiliki bunyi yang sama. Dalam klasifikasi 格灯谜 yang dipakai Sohu, bentuk teka-teki ini secara lebih khusus disebut 梨花格; kedua istilah menjelaskan tingkat klasifikasi yang berbeda, bukan saling meniadakan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Sohu, 元宵节还不会猜灯谜？秘籍拿好！: https://www.sohu.com/a/523005350_121124015; 每日頭條, 謎語、制謎與猜射技巧: https://kknews.cc/zh-tw/news/x3rvg2o.html; 央视网 科教台: https://kejiao.cntv.cn/2013/12/12/ARTI1386828602788725_7.shtml",
@@ -135,8 +135,8 @@
         "pinyin": "tiān jīn",
         "id": "Tianjin, nama kota di Tiongkok"
       },
-      "sumber_verifikasi": "Sohu secara eksplisit mencatat 增加十两（梨花格，打一城市名）→天津 dan menjelaskan bahwa 一斤为十两, sehingga 增加十两 dapat dialihkan menjadi 添斤, lalu memakai bunyi 添斤 untuk memperoleh 天津. Sumber lain juga mencatat pasangan teka-teki dan jawaban. Karena itu, klasifikasi yang lebih khusus adalah 梨花格, bukan sekadar 直谐法.",
-      "penjelasan_logika": "1. Dalam satuan berat yang digunakan pada teka-teki ini, 十两 sama dengan 一斤. 2. Makna 增加 dapat dialihkan menjadi 添, sehingga 增加十两 menjadi 添斤. 3. 添斤 dibaca tiān jīn dan memiliki bunyi yang sama dengan 天津 (Tiānjīn). 4. Dengan petunjuk bahwa jawaban adalah nama kota, jawabannya ialah 天津. Teknik ini dicatat sebagai 梨花格 dalam sumber yang dirujuk.",
+      "sumber_verifikasi": "Sohu secara eksplisit mencatat 增加十两（梨花格，打一城市名）→天津 dan menjelaskan bahwa 一斤为十两, sehingga 增加十两 dapat dialihkan menjadi 添斤, lalu memakai bunyi 添斤 untuk memperoleh 天津. Artikel 每日頭條 mengelompokkan mekanisme penggantian bunyi ini sebagai 直諧法 dan juga memberi contoh yang sama. Jadi 直谐法 menjelaskan teknik homofonnya, sedangkan 梨花格 adalah format/格灯谜 yang disebut oleh sumber Sohu.",
+      "penjelasan_logika": "1. Dalam satuan berat yang digunakan pada teka-teki ini, 十两 sama dengan 一斤. 2. Makna 增加 dapat dialihkan menjadi 添, sehingga 增加十两 menjadi 添斤. 3. 添斤 dibaca tiān jīn dan memiliki bunyi yang sama dengan 天津 (Tiānjīn). 4. Teknik penggantian bunyi ini disebut 直谐法 dalam artikel 每日頭條; Sohu secara lebih khusus menamai format teka-teki ini 梨花格. Dengan petunjuk bahwa jawaban adalah nama kota, jawabannya ialah 天津.",
       "komponen_karakter": [],
       "petunjuk_bertahap": [
         "Perhatikan bahwa teka-teki ini bukan meminta gabungan bentuk karakter.",
