@@ -1,0 +1,307 @@
+{
+  "kategori": "SM",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "SM-006",
+      "kategori": "SM",
+      "hanzi": "石榴",
+      "hanzi_tradisional": null,
+      "pinyin": "shí liu",
+      "arti_harfiah": "buah delima",
+      "makna": "Dalam seni dan ragam hias Tiongkok, buah delima sering melambangkan harapan akan banyak keturunan dan kelangsungan keluarga. Makna ini terutama berkaitan dengan banyaknya biji dalam satu buah.",
+      "asal_usul": "Simbolisme delima terlihat pada karya seni Tiongkok, termasuk benda batu hias dan lukisan. Banyaknya biji menjadi dasar asosiasi visual dengan banyak anak atau keturunan; ini adalah lambang harapan keluarga, bukan makna botani atau kepercayaan yang seragam.",
+      "contoh": [
+        {
+          "hanzi": "这幅画里的石榴籽很多，寓意多子多福。",
+          "pinyin": "zhè fú huà lǐ de shí liu zǐ hěn duō, yù yì duō zǐ duō fú.",
+          "id": "Delima dalam lukisan ini memiliki banyak biji, melambangkan harapan akan banyak keturunan dan berkah."
+        },
+        {
+          "hanzi": "传统吉祥图案常用石榴表达子孙兴旺的愿望。",
+          "pinyin": "chuán tǒng jí xiáng tú àn cháng yòng shí liu biǎo dá zǐ sūn xīng wàng de yuàn wàng.",
+          "id": "Motif keberuntungan tradisional sering memakai delima untuk mengungkapkan harapan agar keturunan berkembang."
+        },
+        {
+          "hanzi": "她在婚礼装饰中选择了石榴图案。",
+          "pinyin": "tā zài hūn lǐ zhuāng shì zhōng xuǎn zé le shí liu tú àn.",
+          "id": "Ia memilih motif delima untuk dekorasi pernikahan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "多子多福",
+          "pinyin": "duō zǐ duō fú",
+          "id": "banyak keturunan dan banyak berkah"
+        },
+        {
+          "hanzi": "子孙兴旺",
+          "pinyin": "zǐ sūn xīng wàng",
+          "id": "keturunan berkembang dan sejahtera"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Makna kesuburan dan banyak keturunan merupakan pembacaan simbolis yang tercatat dalam seni dekoratif; jangan menganggapnya sebagai harapan yang dianut semua keluarga atau sebagai simbol yang hanya bermakna demikian.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "The Metropolitan Museum of Art, Pomegranates (18th century): https://www.metmuseum.org/art/collection/search/44149; The Metropolitan Museum of Art, Qi Baishi, Pomegranates (1947): https://www.metmuseum.org/art/collection/search/773112",
+      "keyakinan": "yakin",
+      "jenis_simbol": "tumbuhan",
+      "makna_keberuntungan": "Delima melambangkan harapan akan banyak anak, keturunan yang berlanjut, dan kemakmuran keluarga.",
+      "dasar_hubungan": "bentuk_tampilan",
+      "penjelasan_hubungan": "Satu buah delima berisi banyak biji. Dalam seni Tiongkok, banyaknya biji itu dibaca sebagai lambang banyak keturunan. The Metropolitan Museum of Art menjelaskan bahwa karakter untuk 'biji' (子 dalam permainan makna yang dipakai pada karya tersebut) juga dapat dibaca sebagai 'anak laki-laki/anak', sehingga citra delima menyampaikan harapan memiliki banyak anak. Hubungan utamanya adalah jumlah biji dan permainan makna, bukan homofon antara nama buah 石榴 dan kata keberuntungan.",
+      "konteks_pemakaian": "Motif delima muncul pada lukisan dan benda seni dekoratif; pada konteks tertentu, motif ini sesuai untuk menyampaikan harapan keluarga dan keturunan.",
+      "status_kepercayaan": "kepercayaan_populer",
+      "variasi_daerah": "Sumber museum mendokumentasikan simbolisme ini dalam seni Tiongkok, tetapi tidak membuktikan bahwa makna tersebut dipakai secara seragam di semua daerah atau keluarga."
+    },
+    {
+      "id": "SM-007",
+      "kategori": "SM",
+      "hanzi": "葫芦",
+      "hanzi_tradisional": null,
+      "pinyin": "hú lu",
+      "arti_harfiah": "labu botol",
+      "makna": "葫芦 dapat melambangkan berkah, kemakmuran, kesuburan, dan keberlanjutan keturunan dalam ragam hias Tiongkok. Maknanya dapat muncul melalui bentuk buah yang berbiji banyak serta permainan bunyi yang mendekati 福禄.",
+      "asal_usul": "Labu botol digunakan sebagai wadah dalam kehidupan sehari-hari dan juga memperoleh makna simbolis dalam seni serta kepercayaan rakyat. Benda seni dari masa Qing memperlihatkan葫芦 sebagai motif keberuntungan; beberapa tradisi mengaitkannya dengan berkah, kemakmuran, banyak keturunan, atau kemampuan menolak pengaruh buruk.",
+      "contoh": [
+        {
+          "hanzi": "葫芦常出现在传统吉祥图案中。",
+          "pinyin": "hú lu cháng chū xiàn zài chuán tǒng jí xiáng tú àn zhōng.",
+          "id": "Labu botol sering muncul dalam motif keberuntungan tradisional."
+        },
+        {
+          "hanzi": "这件瓷瓶用葫芦造型表达福禄绵长的愿望。",
+          "pinyin": "zhè jiàn cí píng yòng hú lu zào xíng biǎo dá fú lù mián cháng de yuàn wàng.",
+          "id": "Vas porselen ini memakai bentuk labu botol untuk menyampaikan harapan agar berkah dan kemakmuran berlangsung lama."
+        },
+        {
+          "hanzi": "有些民间信仰认为葫芦可以纳福避邪。",
+          "pinyin": "yǒu xiē mín jiān xìn yǎng rèn wéi hú lu kě yǐ nà fú bì xié.",
+          "id": "Sebagian kepercayaan rakyat menganggap labu botol dapat menerima berkah dan menangkal pengaruh buruk."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "福禄",
+          "pinyin": "fú lù",
+          "id": "berkah dan kemakmuran/kedudukan"
+        },
+        {
+          "hanzi": "纳福",
+          "pinyin": "nà fú",
+          "id": "menerima atau menyambut berkah"
+        },
+        {
+          "hanzi": "避邪",
+          "pinyin": "bì xié",
+          "id": "menangkal pengaruh jahat menurut kepercayaan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "葫芦 húlu dan 福禄 fúlù bukan homofon sempurna dalam Mandarin baku; kemiripan bunyinya dipakai sebagai permainan kata. Klaim bahwa labu botol menyerap energi buruk harus dipahami sebagai kepercayaan rakyat, bukan fakta yang teruji.",
+      "catatan_bunyi": "葫芦 húlu ~ 福禄 fúlù merupakan permainan bunyi yang mendekati, bukan pasangan homofon sempurna.",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Asian Art Museum, Vase in the Shape of a Bottle Gourd: https://searchcollection.asianart.org/objects/6120/vase-in-the-shape-of-a-bottle-gourd; The Metropolitan Museum of Art, Gourd-shaped Vase with Gourds and Bats: https://www.metmuseum.org/art/collection/search/48559; Palace Museum Youth, Auspicious Gourds: https://young.dpm.org.cn/en/info/1473",
+      "keyakinan": "yakin",
+      "jenis_simbol": "benda",
+      "makna_keberuntungan": "Labu botol dikaitkan dengan berkah, kemakmuran, kesuburan, dan kelangsungan keturunan dalam sejumlah tradisi dekoratif dan kepercayaan rakyat.",
+      "dasar_hubungan": "tradisi_kepercayaan",
+      "penjelasan_hubungan": "Labu botol memiliki banyak biji, sehingga bentuk buahnya dikaitkan dengan kesuburan dan banyak keturunan. Dalam permainan bunyi, 葫芦 húlu diasosiasikan dengan 福禄 fúlù (berkah dan kemakmuran), tetapi pelafalannya tidak identik dalam Mandarin baku. Beberapa sumber museum juga mencatat kepercayaan bahwa labu botol dapat menyerap atau menangkal pengaruh buruk; hal ini dilaporkan sebagai keyakinan tradisional, bukan fakta.",
+      "konteks_pemakaian": "Motif labu botol muncul pada keramik, tekstil, hiasan istana, dan benda dekoratif. Bentuk labu juga pernah dipakai sebagai wadah makanan, minuman, atau obat.",
+      "status_kepercayaan": "kepercayaan_populer",
+      "variasi_daerah": "Sumber museum mendokumentasikan beberapa makna dalam seni Tiongkok, tetapi rincian kepercayaan dan pemakaiannya dapat berbeda menurut masa, daerah, dan jenis benda."
+    },
+    {
+      "id": "SM-008",
+      "kategori": "SM",
+      "hanzi": "喜鹊",
+      "hanzi_tradisional": null,
+      "pinyin": "xǐ què",
+      "arti_harfiah": "burung magpie",
+      "makna": "喜鹊 sering dipandang sebagai pembawa kabar gembira dan lambang kebahagiaan dalam seni dekoratif Tiongkok. Burung ini kerap digambarkan bersama bunga plum untuk membentuk ungkapan 喜上眉梢, yakni kegembiraan yang tampak sampai ke wajah.",
+      "asal_usul": "Simbolisme喜鹊 berkembang dalam lukisan, ukiran batu giok, keramik, dan dekorasi pernikahan. Nama 喜鹊 xǐquè memuat karakter 喜 xǐ (kebahagiaan), yang menguatkan asosiasi burung ini dengan kabar baik. Pasangan burung dan bunga plum juga menghasilkan permainan visual-bunyi pada ungkapan 喜上眉梢.",
+      "contoh": [
+        {
+          "hanzi": "喜鹊停在梅枝上，常被画成报喜的图案。",
+          "pinyin": "xǐ què tíng zài méi zhī shàng, cháng bèi huà chéng bào xǐ de tú àn.",
+          "id": "Burung magpie yang hinggap di dahan plum sering dilukis sebagai motif pembawa kabar gembira."
+        },
+        {
+          "hanzi": "春节前，有人把喜鹊图案贴在门上，寓意好消息。",
+          "pinyin": "chūn jié qián, yǒu rén bǎ xǐ què tú àn tiē zài mén shàng, yù yì hǎo xiāo xi.",
+          "id": "Menjelang Imlek, sebagian orang menempelkan motif magpie di pintu sebagai perlambang kabar baik."
+        },
+        {
+          "hanzi": "这幅画用喜鹊和梅花组成“喜上眉梢”的意象。",
+          "pinyin": "zhè fú huà yòng xǐ què hé méi huā zǔ chéng “xǐ shàng méi shāo” de yì xiàng.",
+          "id": "Lukisan ini memadukan burung magpie dan bunga plum untuk membentuk gambaran 'kebahagiaan sampai ke alis'."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "报喜",
+          "pinyin": "bào xǐ",
+          "id": "membawa kabar gembira"
+        },
+        {
+          "hanzi": "喜上眉梢",
+          "pinyin": "xǐ shàng méi shāo",
+          "id": "kegembiraan terpancar di wajah"
+        }
+      ],
+      "tema": [
+        "hewan",
+        "emosi",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ini adalah simbolisme dalam seni dan kepercayaan populer, bukan anggapan bahwa kemunculan burung magpie benar-benar meramalkan peristiwa. Makna komposisi dapat berubah ketika burung dipasangkan dengan tumbuhan atau objek lain.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Asian Art Museum, Hidden Meanings in Chinese Decorative Motifs: https://asianart.org/wp-content/uploads/2021/01/Hidden-Meanings-in-Chinese-Art.pdf; Asian Art Museum Collection, Magpie: https://searchcollection.asianart.org/objects/5009/magpie; University of Alberta Museums, The Magpie Bridge: Two Cultural Perspectives: https://www.ualberta.ca/en/museums/news/2025/may/the-magpie-bridge-two-cultural-perspectives.html",
+      "keyakinan": "yakin",
+      "jenis_simbol": "hewan",
+      "makna_keberuntungan": "Magpie dikaitkan dengan kebahagiaan dan datangnya kabar baik; bersama bunga plum, motifnya dapat menyampaikan harapan akan kegembiraan.",
+      "dasar_hubungan": "tradisi_kepercayaan",
+      "penjelasan_hubungan": "Nama 喜鹊 xǐquè mengandung karakter 喜 xǐ yang berarti kebahagiaan. Dalam tradisi visual, burung ini diperlakukan sebagai pembawa kabar baik. Ketika digambarkan di antara bunga plum 梅 méi, komposisinya mengacu pada ungkapan 喜上眉梢 xǐ shàng méi shāo. Di sini ada permainan visual dan bunyi antara 梅 méi (plum) dan 眉 méi (alis), bukan homofon antara keseluruhan kata 喜鹊 dan kata 'bahagia'.",
+      "konteks_pemakaian": "Motif magpie muncul pada lukisan burung-dan-bunga, ukiran giok, keramik, serta dekorasi pernikahan. Pasangan magpie dan bunga plum sering dipakai untuk menyampaikan harapan baik.",
+      "status_kepercayaan": "kepercayaan_populer",
+      "variasi_daerah": "Makna burung pembawa kebahagiaan terdokumentasi dalam seni Tiongkok, tetapi kisah rakyat, bentuk motif, dan konteks penggunaannya dapat berbeda menurut daerah dan periode."
+    },
+    {
+      "id": "SM-009",
+      "kategori": "SM",
+      "hanzi": "桃",
+      "hanzi_tradisional": null,
+      "pinyin": "táo",
+      "arti_harfiah": "buah persik",
+      "makna": "Buah persik merupakan lambang umur panjang dalam seni dan kepercayaan tradisional Tiongkok. Makna ini berkaitan dengan legenda persik keabadian milik 西王母 (Xi Wangmu), yang dipercaya dapat memperpanjang hidup.",
+      "asal_usul": "Kisah persik keabadian menjadi tema penting dalam seni Tiongkok, terutama pada benda hadiah dan dekorasi untuk ulang tahun atau penghormatan kepada orang lanjut usia. Pada masa Ming dan Qing, motif persik banyak dipakai untuk menyampaikan harapan umur panjang.",
+      "contoh": [
+        {
+          "hanzi": "寿宴上常用桃子图案表达长寿祝愿。",
+          "pinyin": "shòu yàn shàng cháng yòng táo zi tú àn biǎo dá cháng shòu zhù yuàn.",
+          "id": "Dalam jamuan ulang tahun panjang umur, motif persik sering digunakan untuk menyampaikan doa umur panjang."
+        },
+        {
+          "hanzi": "传说西王母的仙桃能够使人长生。",
+          "pinyin": "chuán shuō xī wáng mǔ de xiān táo néng gòu shǐ rén cháng shēng.",
+          "id": "Menurut legenda, persik dewa milik Xi Wangmu dapat membuat orang hidup abadi."
+        },
+        {
+          "hanzi": "这只玉杯做成桃子的形状，象征长寿。",
+          "pinyin": "zhè zhī yù bēi zuò chéng táo zi de xíng zhuàng, xiàng zhēng cháng shòu.",
+          "id": "Cangkir giok ini dibuat berbentuk persik dan melambangkan umur panjang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "长寿",
+          "pinyin": "cháng shòu",
+          "id": "umur panjang"
+        },
+        {
+          "hanzi": "仙桃",
+          "pinyin": "xiān táo",
+          "id": "persik dewa"
+        },
+        {
+          "hanzi": "西王母",
+          "pinyin": "xī wáng mǔ",
+          "id": "Ratu Ibu dari Barat dalam mitologi Tiongkok"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "keluarga",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kisah persik yang memberi keabadian adalah legenda, bukan catatan sejarah atau klaim khasiat buah persik. Dalam seni, persik terutama berfungsi sebagai lambang umur panjang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "The Metropolitan Museum of Art, Longevity in Chinese Art: https://www.metmuseum.org/es/essays/longevity-in-chinese-art; The Metropolitan Museum of Art, Peach-shaped Cup with Saucer: https://www.metmuseum.org/art/collection/search/43806; Asian Art Museum, Hidden Meanings in Chinese Decorative Motifs: https://asianart.org/wp-content/uploads/2021/01/Hidden-Meanings-in-Chinese-Art.pdf",
+      "keyakinan": "yakin",
+      "jenis_simbol": "tumbuhan",
+      "makna_keberuntungan": "Persik melambangkan umur panjang dan harapan agar penerima hadiah memperoleh kehidupan yang panjang.",
+      "dasar_hubungan": "tradisi_kepercayaan",
+      "penjelasan_hubungan": "Dalam mitologi Tiongkok, 西王母 Xīwángmǔ memiliki kebun persik yang buahnya dapat memberi keabadian. Cerita ini membuat persik menjadi lambang umur panjang dalam lukisan, keramik, cangkir, dan benda hadiah. Hubungan tersebut berasal dari legenda dan tradisi seni, bukan dari permainan bunyi atau khasiat medis buah.",
+      "konteks_pemakaian": "Motif persik digunakan pada hadiah ulang tahun, jamuan penghormatan kepada orang tua, lukisan, keramik, ukiran giok, dan benda dekoratif bertema umur panjang.",
+      "status_kepercayaan": "kepercayaan_populer",
+      "variasi_daerah": "Motif persik umur panjang dikenal dalam seni Tiongkok, khususnya benda dekoratif Ming–Qing; sumber yang dirujuk tidak menetapkan bahwa semua daerah memakai motif ini dengan cara yang sama."
+    },
+    {
+      "id": "SM-010",
+      "kategori": "SM",
+      "hanzi": "牡丹",
+      "hanzi_tradisional": null,
+      "pinyin": "mǔ dān",
+      "arti_harfiah": "bunga peony",
+      "makna": "牡丹 sering disebut 富贵花 (bunga kekayaan dan kemuliaan) dan melambangkan kemakmuran, kehormatan, keindahan, serta status tinggi dalam seni Tiongkok. Simbolisme ini berkaitan dengan kedudukannya sebagai bunga yang digemari kalangan istana dan elite.",
+      "asal_usul": "Peony menjadi motif penting dalam seni dan taman istana, terutama sejak masa Tang dan berlanjut pada dinasti-dinasti berikutnya. Bunga ini dihargai karena bentuk dan warnanya yang mewah, lalu diasosiasikan dengan kekayaan, kedudukan, dan kemakmuran.",
+      "contoh": [
+        {
+          "hanzi": "牡丹常被称为“富贵花”。",
+          "pinyin": "mǔ dān cháng bèi chēng wéi “fù guì huā”.",
+          "id": "Peony sering disebut 'bunga kekayaan dan kemuliaan'."
+        },
+        {
+          "hanzi": "清代瓷器上常见牡丹纹，表达富贵吉祥的愿望。",
+          "pinyin": "qīng dài cí qì shàng cháng jiàn mǔ dān wén, biǎo dá fù guì jí xiáng de yuàn wàng.",
+          "id": "Motif peony sering terlihat pada porselen Dinasti Qing untuk mengungkapkan harapan akan kemakmuran dan keberuntungan."
+        },
+        {
+          "hanzi": "庭院里的牡丹盛开时，显得雍容华贵。",
+          "pinyin": "tíng yuàn lǐ de mǔ dān shèng kāi shí, xiǎn de yōng róng huá guì.",
+          "id": "Saat peony di halaman mekar, tampilannya terlihat anggun dan mewah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "富贵花",
+          "pinyin": "fù guì huā",
+          "id": "bunga kekayaan dan kemuliaan"
+        },
+        {
+          "hanzi": "雍容华贵",
+          "pinyin": "yōng róng huá guì",
+          "id": "anggun, megah, dan mewah"
+        },
+        {
+          "hanzi": "牡丹纹",
+          "pinyin": "mǔ dān wén",
+          "id": "motif peony"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "uang",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Makna kemakmuran dan status terutama didukung dalam konteks seni dekoratif dan budaya istana. Peony tidak selalu bermakna keberuntungan dalam setiap karya atau konteks.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Asian Art Museum Collection, Shallow Bowl with Peonies: https://searchcollection.asianart.org/objects/3362/shallow-bowl-with-peonies-pair-with-b60p1769; Smithsonian National Museum of Asian Art, Peonies: https://asia-archive.si.edu/object/F1901.172/; University of Alberta Museums, Peonies bloom in the imperial garden: https://www.ualberta.ca/en/museums/news/2022/april/peonies-in-the-imperial-garden.html",
+      "keyakinan": "yakin",
+      "jenis_simbol": "tumbuhan",
+      "makna_keberuntungan": "Peony melambangkan kekayaan, kehormatan, kemakmuran, dan status tinggi dalam sejumlah tradisi seni Tiongkok.",
+      "dasar_hubungan": "tradisi_kepercayaan",
+      "penjelasan_hubungan": "Peony tidak memperoleh makna ini melalui homofon. Bentuk bunganya yang besar dan mewah serta kedekatannya dengan taman istana dan kalangan elite menjadikannya lambang kekayaan dan kehormatan. Label koleksi Asian Art Museum menyebutnya 富贵花 fùguìhuā, yaitu 'bunga kekayaan dan kemuliaan', dan mengaitkan kehadirannya dengan harapan akan kemakmuran.",
+      "konteks_pemakaian": "Motif peony muncul pada porselen, lukisan, tekstil, dan dekorasi taman. Dalam seni dekoratif, motif ini dapat menyampaikan harapan kemakmuran atau menegaskan kemewahan dan status.",
+      "status_kepercayaan": "kepercayaan_populer",
+      "variasi_daerah": "Peony memiliki kedudukan penting dalam seni Tiongkok dan budaya istana, tetapi penekanan makna serta penggunaannya dapat berubah menurut periode, daerah, dan jenis karya."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "牡丹",
+  "catatan_batch": "Batch produksi SM kedua berisi lima simbol yang tidak mengulang SM Batch 01: 石榴, 葫芦, 喜鹊, 桃, dan 牡丹. Rujukan utama berasal dari koleksi dan materi interpretasi The Metropolitan Museum of Art, Asian Art Museum, Smithsonian National Museum of Asian Art, Palace Museum Youth, serta University of Alberta Museums. Catatan membedakan homofon dari kemiripan bunyi, legenda dari fakta sejarah, dan simbolisme karya seni dari kepercayaan yang tidak seragam."
+}
