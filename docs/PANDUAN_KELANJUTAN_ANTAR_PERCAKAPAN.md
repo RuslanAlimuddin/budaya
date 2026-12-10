@@ -26,8 +26,8 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 ## Versi prompt yang berlaku
 - Selalu periksa folder `prompt/` di repo kerja dan gunakan versi prompt terbaru yang secara eksplisit ditetapkan pengguna/evaluator.
 - Untuk Bagian 1, acuan final adalah prompt/PROMPT_BUDAYA_Bagian1_v1.3.md; v1.3 menggantikan v1.2.
-- Untuk Bagian 2, prompt v2.1 + BLOK UMUM v1.3 dipakai untuk batch 01b. Claude menyatakan Bagian 2 memenuhi standar (22/25 diterima); tunggu prompt v2.2 untuk aturan kurasi final.
-- Bagian 2 dinyatakan memenuhi standar oleh Claude pada 2026-12-09 (22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK). Jangan mulai Bagian 3 sebelum prompt resmi Bagian 3 kategori 9–12 diterima dan diaudit.
+- Untuk Bagian 2, prompt v2.1 + BLOK UMUM v1.3 dipakai untuk batch 01b. Claude menyatakan Bagian 2 memenuhi standar (22/25 diterima); aturan tambahan v2.2 tersedia di `prompt/PROMPT_BUDAYA_v2_2_tambahan.md`.
+- Bagian 2 dinyatakan memenuhi standar oleh Claude pada 2026-12-09 (22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK). Prompt Bagian 3 `prompt/PROMPT_BUDAYA_Bagian3_v1_0.md` kini tersedia, tetapi batch belum boleh dimulai sebelum klarifikasi temuan audit 2026-12-10.
 
 ## Prosedur batch
 - Satu batch maksimal 10 entri sesuai prompt dan dikerjakan dalam percakapan tersendiri.
@@ -91,3 +91,12 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - Catatan prompt v2.2: anti-boilerplate/meta, tidak menyalin catatan antar-entri, atribusi hanya bila yakin, transliterasi nama, chengyu_terkait untuk YU, dan kata_kunci bukan kata HSK dasar.
 - Tahap berikutnya menunggu dua artefak Claude: prompt Bagian 2 v2.2 dan prompt Bagian 3 kategori 9–12 (谜语, 中国哲学, 吉祥文化, 传统节日). Setelah tersedia, audit aturan verifikasi jawaban teka-teki, atribusi filsafat, dan tanggal festival. Jangan membuat batch sebelum audit.
 - Data batch 01b tetap arsip hasil uji. Repo mandarin_app tidak boleh diubah.
+
+
+## Pembaruan serah-terima — 2026-12-10 (audit prompt Bagian 3)
+- Prompt resmi yang diterima: `prompt/PROMPT_BUDAYA_v2_2_tambahan.md` dan `prompt/PROMPT_BUDAYA_Bagian3_v1_0.md`; keduanya dibaca penuh bersama BLOK UMUM v1.3.
+- Aturan v2.2 poin 11–18 layak diterapkan. Bagian 2 tetap lulus tanpa retest.
+- Audit awal Bagian 3 menemukan isu TK: daftar jenis belum mencakup 数字谜, sedangkan `9999` adalah teka-teki angka dan diklasifikasikan sebagai 谐音谜; jawaban `久而久之` belum terbukti. Perlu verifikasi atau ganti soal/jenis.
+- FL: jelaskan perbedaan 法家 klasik dengan pengertian modern 法治/rule of law.
+- Perjelas tipe `jawaban` (objek/null), izinkan `kitab_sumber` null bila tidak diketahui, dan buat format `tanggal_lunar` FT lebih tegas.
+- Tidak ada batch dibuat dan tidak ada prompt resmi diubah. Minta penyusun memperbaiki/menjelaskan temuan sebelum batch uji 5 entri per kategori. `mandarin_app` tetap hanya baca-saja.
