@@ -202,7 +202,10 @@ otomatis:
    tata letak pecahan: angka 7 ditulis di atas garis pecahan dan angka 8 di bawahnya.
    優幫助 juga mencatat pasangan 八分之七→七上八下:
    https://www.uhelp.cc/a/202103/17420.html
-   Penjelasan mencakup seluruh empat karakter: 七 = angka tujuh, 上 = posisi atas,
+   教育部《成語典》2020 memverifikasi pinyin qī shàng bā xià dan makna umum
+   '心情起伏不定、忐忑不安' (hati gelisah/tidak tenang):
+   https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=416
+   Penjelasan teka-teki mencakup seluruh empat karakter: 七 = angka tujuh, 上 = posisi atas,
    八 = angka delapan, 下 = posisi bawah. Karena itu, teka-teki ini dapat diberi
    "keyakinan": "yakin". Jangan menyatakan bahwa hasil pembagian 7/8 secara numerik
    menghasilkan idiom; mekanismenya adalah posisi angka pada penulisan pecahan.
