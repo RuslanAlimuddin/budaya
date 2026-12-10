@@ -90,12 +90,21 @@ jawaban = idiom/kata lewat bunyi sama, mis. teka-teki angka), 物谜 (tebak bend
 bawah digabung dengan tanda "；" di antaranya).
 
 KOLOM TAMBAHAN:
-  "jenis": "字谜" | "谐音谜" | "物谜" | "灯谜" | "绕口令" | "对联",
+  "jenis": "字谜" | "谐音谜" | "数字谜" | "物谜" | "灯谜" | "绕口令" | "对联",
+     ("数字谜" = teka-teki angka yang jawabannya lewat permainan bunyi angka, mis. 9999;
+     berbeda dari "谐音谜" yang biasanya berupa kata/kalimat, bukan deretan angka.)
 
-  -- UNTUK jenis 字谜/谐音谜/物谜/灯谜 (punya jawaban tunggal); untuk 绕口令/对联 field
-     berikut diisi null atau []:
+  -- UNTUK jenis 字谜/谐音谜/数字谜/物谜/灯谜 (punya jawaban tunggal); untuk 绕口令/对联
+     field berikut WAJIB bernilai null (bukan objek kosong {}) atau [] untuk larik:
   "soal": teks teka-teki yang dibacakan (hanzi; sama dengan "hanzi" bila satu baris),
-  "jawaban": {"hanzi": "", "pinyin": "", "id": "arti jawaban"},
+  "jawaban": {"hanzi": "", "pinyin": "", "id": "arti jawaban"} atau null (绕口令/对联),
+  "sumber_verifikasi": WAJIB untuk 数字谜/谐音谜: jelaskan secara eksplisit operasi/bunyi
+     yang membuktikan jawaban itu benar (mis. untuk angka: operasi matematis + bunyi
+     hasilnya; untuk homofon: bunyi kedua kata memang sama). DILARANG menetapkan jawaban
+     hanya karena "umum diketahui" tanpa pembuktian tertulis ini. Bila kamu tidak yakin
+     jawaban itu benar, tulis "keyakinan": "perlu_dicek" di kolom "keyakinan" dan jelaskan
+     keraguannya di "catatan", JANGAN memaksakan satu jawaban,
+  "keyakinan": "yakin" | "perlu_dicek",
   "penjelasan_logika": uraian LANGKAH DEMI LANGKAH (dalam Indonesia) mengapa jawaban itu
      benar; untuk 谐音谜 jelaskan bunyi yang sama,
   "komponen_karakter": WAJIB untuk 字谜 (selain itu []):
@@ -121,9 +130,11 @@ KOLOM TAMBAHAN:
 ```
 Daftar uji TK (MODE ISI, 5 entri, campuran jenis):
 人靠树下乘凉（字谜，打一字） / 口字里面一个人（字谜，打一字） /
-9999（谐音谜，打一成语） / 四是四，十是十（绕口令） /
+9999（数字谜，打一成语） / 四是四，十是十（绕口令） /
 春回大地；福满人间，横批：欢度春节（对联）
-(Jawaban yang BENAR untuk diperiksa: 休 / 囚 / 久而久之 / tidak ada jawaban (绕口令) /
+(Jawaban yang BENAR untuk diperiksa: 休 / 囚 / 万无一失 (karena 10000−1=9999, "万"
+dikurangi "一" = "万无一失"; ChatGPT WAJIB menulis pembuktian ini sendiri di
+"sumber_verifikasi", bukan sekadar meniru jawaban ini) / tidak ada jawaban (绕口令) /
 tidak ada jawaban (对联).)
 
 ### C10. Kode FL — Filsafat Tiongkok (中国哲学)
@@ -139,7 +150,8 @@ KOLOM TAMBAHAN:
   "konsep_inti": penjelasan makna istilah dalam Indonesia, 2–4 kalimat,
   "tokoh_utama": [ {"hanzi": "", "pinyin": "", "peran": "mis. pencetus, penafsir utama"} ]
      HANYA bila yakin; ragu → [],
-  "kitab_sumber": {"hanzi": "", "pinyin": "", "status": "yakin" | "tidak_pasti"},
+  "kitab_sumber": {"hanzi": "", "pinyin": "", "status": "yakin" | "tidak_pasti"}
+     atau null bila sumber kitabnya memang tidak diketahui/tidak ada kitab tunggal,
   "kutipan_pendukung": {"hanzi": "kutipan klasik pendek asli (domain publik)",
      "pinyin": "", "id": "TERJEMAHANMU SENDIRI, bukan salinan terjemahan penerbit"}
      atau null bila tidak ada kutipan yang kamu yakin,
@@ -154,6 +166,11 @@ KOLOM TAMBAHAN:
 ```
 Daftar uji FL (MODE ISI, 5 istilah): 仁（儒家） / 无为（道家） / 兼爱（墨家） /
 法治（法家） / 知己知彼（兵家，孙子兵法）
+(Khusus 法治: "klasik_vs_tafsir" WAJIB memisahkan tegas dua hal — makna KLASIK di 法家
+[hukum/aturan sebagai alat kekuasaan penguasa demi ketertiban, bukan membatasi penguasa
+itu sendiri] vs konsep MODERN "rule of law"/negara hukum [hukum di atas semua pihak
+termasuk penguasa, berasal dari pemikiran Barat]. DILARANG menulis seolah keduanya satu
+pengertian yang sama.)
 
 ### C11. Kode SM — Simbol dan kepercayaan keberuntungan (吉祥文化)
 
@@ -185,7 +202,11 @@ KATEGORI: FT — Festival dan tradisi Tiongkok.
 "hanzi" = nama festival (mis. 春节, 清明节, 端午节, 中秋节, 七夕).
 
 KOLOM TAMBAHAN:
-  "tanggal_lunar": WAJIB format kalender lunar (mis. "正月初一", "五月初五", "八月十五"),
+  "tanggal_lunar": WAJIB format PERSIS "<bulan lunar>月<tanggal lunar>" dalam hanzi,
+     bulan dari 正月(=1)/二月/三月/.../腊月(=12), tanggal dari 初一...初十/十一...二十/
+     二一...三十 (pola baku kalender lunar Tiongkok, BUKAN angka Arab, BUKAN tanggal
+     Masehi); contoh yang BENAR: "正月初一", "五月初五", "八月十五"; contoh yang SALAH:
+     "1月1日" atau "Januari" atau rentang tanggal,
   "tanggal_masehi_kira_kira": rentang tanggal Masehi perkiraan (mis. "akhir Januari–
      Februari"), atau null bila festival memang tanggal tetap,
   "asal_usul_legenda": cerita asal-usul, ditandai "versi populer" di awal kalimat; JANGAN
@@ -208,14 +229,20 @@ Daftar uji FT (MODE ISI, 5 festival): 春节 / 清明节 / 端午节 / 中秋节
 
 Pemeriksaan mesin tambahan Bagian 3 (selain pemeriksaan Bagian 1/2):
 - `tema` hanya dari 28 nilai; kombinasi tidak identik di semua entri satu batch.
-- TK: jenis punya jawaban → "jawaban"/"penjelasan_logika" wajib terisi nyata, bukan
-  kalimat pengisi; 字谜 wajib "komponen_karakter" terisi; 绕口令/对联 punya "jawaban": null.
+- TK: jenis punya jawaban → "jawaban"/"penjelasan_logika"/"sumber_verifikasi" wajib
+  terisi nyata, bukan kalimat pengisi; 字谜 wajib "komponen_karakter" terisi; 绕口令/对联
+  wajib "jawaban": null (bukan {}); "keyakinan": "perlu_dicek" dilaporkan ke رسلان untuk
+  dicek manual, bukan otomatis ditolak.
+- FL: khusus entri 法治 (atau istilah hukum lain), "klasik_vs_tafsir" wajib memisahkan
+  eksplisit pengertian klasik vs modern (periksa kata "modern"/"rule of law" muncul di
+  salah satu sisi penjelasan); "kitab_sumber" boleh null.
 - FL: `kutipan_pendukung.id` tidak boleh identik kata demi kata dengan terjemahan baku yang
   umum beredar (indikasi disalin) — periksa manual bila mencurigakan; `klasik_vs_tafsir`
   tidak boleh kosong tanpa penjelasan.
 - SM: `status_kepercayaan` selalu "kepercayaan_populer"; `penjelasan_hubungan` untuk jenis
   谐音 wajib menyebut pasangan hanzi+pinyin yang bunyinya sama.
-- FT: `tanggal_lunar` wajib format "X月初/十五Y" (bukan tanggal Masehi di kolom ini); setiap
+- FT: `tanggal_lunar` wajib pola bulan lunar (正月–腊月) + tanggal lunar (初一–三十) dalam
+  hanzi, bukan angka Arab/tanggal Masehi di kolom ini; setiap
   butir `adat_dan_kegiatan`/`makanan_khas` wajib ada field "daerah".
 - Semua kategori: pemeriksaan v2.2 poin 11–18 (boilerplate, komentar meta, atribusi,
   ejaan nama, kata_kunci HSK 1–3, bahasa Indonesia di kolom makna, contoh bernada definisi).
@@ -231,5 +258,17 @@ sendiri sesuai kesepakatan 10 Des 2026).
 **v1.0** (10 Des 2026) — pembuatan pertama Bagian 3, berdasarkan keputusan رسلان:
 cakupan TK mencakup semua 6 jenis termasuk 绕口令 dan 对联; FL mencakup semua aliran
 filsafat; ukuran batch 5 entri (terbuka diperbesar nanti); daftar tema 28 (sudah ada
-sejak v2.1) dipakai sejak awal, tidak disusun ulang. Belum diuji batch sungguhan —
-menunggu رسلان menjalankan uji pertama tiap kategori.
+sejak v2.1) dipakai sejak awal, tidak disusun ulang.
+
+**v1.1** (10 Des 2026, dari audit ChatGPT sebelum uji batch) — perbaikan:
+1. Jawaban acuan 9999 diganti dari 久而久之 (salah, tidak terbukti) menjadi 万无一失
+   (10000−1=9999 → 万 dikurangi 一 → 万无一失); ditambah kolom "sumber_verifikasi" dan
+   "keyakinan" WAJIB untuk jenis berjawaban tunggal, supaya ChatGPT membuktikan sendiri
+   logikanya, bukan menebak/mencontoh.
+2. Jenis "数字谜" (teka-teki angka) ditambahkan ke daftar jenis TK, dipisah dari 谐音谜.
+3. "jawaban" dan field terkait WAJIB null (bukan objek kosong) untuk 绕口令/对联.
+4. FL: ditambah instruksi eksplisit untuk 法治 memisahkan pengertian klasik 法家 dari
+   konsep modern "rule of law"; "kitab_sumber" boleh null.
+5. "tanggal_lunar" FT diberi pola format pasti (bulan 正月–腊月 + tanggal 初一–三十) supaya
+   tidak ditafsirkan beda oleh ChatGPT atau pemeriksa mesin.
+Belum diuji batch sungguhan — menunggu رسلان menjalankan uji pertama tiap kategori.
