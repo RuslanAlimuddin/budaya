@@ -1,0 +1,843 @@
+==============================================================================
+VERIFIKASI KEPUTUSAN AUDIT PILAR 3
+Waktu: 2026-12-10 09:51:01
+==============================================================================
+File A : C:\mandarin_app\data\pelajaran\New folder\pilar_3.json
+File B : C:\mandarin_app\data\pelajaran\New folder\pilar_3_fixed.json
+Laporan: C:\mandarin_app\audit_verifikasi_keputusan_pilar3_20261210_095101.txt
+
+
+==============================================================================
+BAGIAN 1 — INTEGRITAS SUMBER
+==============================================================================
+File A : C:\mandarin_app\data\pelajaran\New folder\pilar_3.json
+  SHA256 : 83078d957b25f299f3ccf8219638016c0a7af6c6990bf0242fb742bddf5fb9b2
+  ukuran : 65640 byte
+  acuan  : 83078d957b25f299f3ccf8219638016c0a7af6c6990bf0242fb742bddf5fb9b2
+  cocok  : YA
+File B : C:\mandarin_app\data\pelajaran\New folder\pilar_3_fixed.json
+  SHA256 : 32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffcde
+  ukuran : 50109 byte
+  acuan  : 32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffcde
+  cocok  : YA
+
+Unit A: 328 | Unit B: 232 | matched: 27
+Laporan audit sebelumnya: ADA (read-only)
+
+==============================================================================
+BAGIAN 2 — VERIFIKASI 5 LATIHAN_KESALAHAN YANG DIMINTA
+==============================================================================
+
+------------------------------------------------------------------------------
+Target A-0013 (这张照片) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama (rekonstruksi): PERTAHANKAN_A
+  ID        : A-0013
+  path      : bagian[0].isi[2].daftar[2]
+  section   : 1. Konsep Dasar: Mengapa Mandarin Membutuhkan 量词
+  hanzi     : 这张照片
+  pinyin    : zhè zhāng zhàopiàn
+  arti      : foto ini
+  catatan   : 张 juga muncul setelah kata penunjuk, bukan hanya setelah angka.
+  node asli :
+    {
+      "hanzi": "这张照片",
+      "pinyin": "zhè zhāng zhàopiàn",
+      "arti": "foto ini",
+      "catatan": "张 juga muncul setelah kata penunjuk, bukan hanya setelah angka."
+    }
+  marker catatan : direct=[] correction=[] negation=[] kreatif=[]
+  marker section : direct=[] correction=['sebaiknya'] context=[]
+  量词 uses :
+    - 这张照 [other]
+  VERDICT   : BUTUH_AHLI — Bukti tidak cukup untuk konfirmasi atau tolak.
+  USUL      : TINJAU_MANUAL
+
+
+------------------------------------------------------------------------------
+Target A-0084 (两辆公交车来了) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama (rekonstruksi): PERTAHANKAN_A
+  ID        : A-0084
+  path      : bagian[5].isi[2].daftar[1]
+  section   : 6. Kendaraan, Mesin, dan Benda Berstruktur: 辆, 架, 艘
+  hanzi     : 两辆公交车来了。
+  pinyin    : liǎng liàng gōngjiāo chē lái le.
+  arti      : Dua bus datang.
+  catatan   : 辆 tetap digunakan meskipun kendaraan bukan mobil pribadi.
+  node asli :
+    {
+      "hanzi": "两辆公交车来了。",
+      "pinyin": "liǎng liàng gōngjiāo chē lái le.",
+      "arti": "Dua bus datang.",
+      "catatan": "辆 tetap digunakan meskipun kendaraan bukan mobil pribadi."
+    }
+  marker catatan : direct=[] correction=[] negation=[] kreatif=[]
+  marker section : direct=[] correction=['seharusnya', 'sebaiknya'] context=[]
+  量词 uses :
+    - 两辆公交车来了 [other]
+  VERDICT   : BUTUH_AHLI — Bukti tidak cukup untuk konfirmasi atau tolak.
+  USUL      : TINJAU_MANUAL
+
+
+------------------------------------------------------------------------------
+Target A-0179 (两箱矿泉水) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama (rekonstruksi): PERTAHANKAN_A
+  ID        : A-0179
+  path      : bagian[12].isi[2].daftar[1]
+  section   : 13. Kata Bantu Ganda: Menghitung Wadah Sekaligus Isinya
+  hanzi     : 两箱矿泉水
+  pinyin    : liǎng xiāng kuàngquánshuǐ
+  arti      : dua kardus air mineral
+  catatan   : Yang dihitung adalah kardus, bukan botol individual.
+  node asli :
+    {
+      "hanzi": "两箱矿泉水",
+      "pinyin": "liǎng xiāng kuàngquánshuǐ",
+      "arti": "dua kardus air mineral",
+      "catatan": "Yang dihitung adalah kardus, bukan botol individual."
+    }
+  marker catatan : direct=[] correction=[] negation=[] kreatif=[]
+  marker section : direct=['salah'] correction=['sebaiknya'] context=[]
+  量词 uses :
+    - 两箱矿泉水 [correct]
+  VERDICT   : REFUTED — 量词 sesuai; tidak ada bukti kesalahan di catatan atau section.
+  USUL      : ubah ke PERTAHANKAN_A
+
+
+------------------------------------------------------------------------------
+Target A-0201 (一枚宅男) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama (rekonstruksi): KATEGORI_KHUSUS
+  ID        : A-0201
+  path      : bagian[14].isi[2].daftar[0]
+  section   : 15. Bahasa Gaul, Internet, dan Kreativitas 量词 Modern
+  hanzi     : 一枚宅男
+  pinyin    : yì méi zháinán
+  arti      : seorang pria rumahan atau otaku, dengan nuansa bercanda
+  catatan   : Penggunaan kreatif internet; bukan bentuk netral untuk manusia.
+  node asli :
+    {
+      "hanzi": "一枚宅男",
+      "pinyin": "yì méi zháinán",
+      "arti": "seorang pria rumahan atau otaku, dengan nuansa bercanda",
+      "catatan": "Penggunaan kreatif internet; bukan bentuk netral untuk manusia."
+    }
+  marker catatan : direct=[] correction=[] negation=[] kreatif=['kreatif', 'internet', 'bukan bentuk netral', 'penggunaan kreatif']
+  marker section : direct=[] correction=['sebaiknya'] context=[]
+  量词 uses :
+    - 一枚宅男 [soft]
+  kreatif   : 宅男
+  VERDICT   : REFUTED — Catatan menyebut pemakaian kreatif/internet (kreatif, internet) — bukan kesalahan tata bahasa; usul KATEGORI_KHUSUS.
+  USUL      : ubah ke KATEGORI_KHUSUS
+
+
+------------------------------------------------------------------------------
+Target B-0028 (三种颜色) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama (rekonstruksi): PERTAHANKAN_B
+  ID        : B-0028
+  path      : bagian[2].isi[3].daftar[1]
+  section   : 3. Kata Bantu Umum dan Serba Guna
+  hanzi     : 三种颜色
+  pinyin    : sān zhǒng yánsè
+  arti      : tiga jenis warna
+  catatan   : Yang dihitung adalah jenis atau kategori, bukan benda satu per satu.
+  node asli :
+    {
+      "hanzi": "三种颜色",
+      "pinyin": "sān zhǒng yánsè",
+      "arti": "tiga jenis warna",
+      "catatan": "Yang dihitung adalah jenis atau kategori, bukan benda satu per satu."
+    }
+  marker catatan : direct=[] correction=[] negation=[] kreatif=[]
+  marker section : direct=[] correction=[] context=[]
+  量词 uses :
+    - 三种颜色 [correct]
+  VERDICT   : REFUTED — 量词 sesuai; tidak ada bukti kesalahan di catatan atau section.
+  USUL      : ubah ke PERTAHANKAN_B
+
+
+==============================================================================
+BAGIAN 3 — VERIFIKASI 4 CALON KESALAHAN DARI B
+==============================================================================
+
+------------------------------------------------------------------------------
+Target B-0118 (一个山) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: PERBAIKI_SEBELUM_DIGUNAKAN
+  ID        : B-0118
+  path      : bagian[10].isi[1].daftar[0]
+  hanzi     : 一个山
+  pinyin    : yí gè shān
+  arti      : bentuk yang dianggap salah dalam materi sumber
+  catatan   : Gunakan 一座山 untuk sebuah gunung.
+  section   : 11. Aturan Besi: 个 Tidak Selalu Dapat Menggantikan Kata Bantu Spesifik
+  node asli :
+    {
+      "hanzi": "一个山",
+      "pinyin": "yí gè shān",
+      "arti": "bentuk yang dianggap salah dalam materi sumber",
+      "catatan": "Gunakan 一座山 untuk sebuah gunung."
+    }
+  量词 uses :
+    - 一个山 [strong]
+  marker catatan : direct=[] correction=[]
+  marker section : direct=['salah'] context=[]
+  VERDICT   : DIRAGUKAN — Bentuk tidak lazim, tanpa label kesalahan eksplisit — sebaiknya diperbaiki.
+  USUL      : PERBAIKI_SEBELUM_DIGUNAKAN
+
+
+------------------------------------------------------------------------------
+Target B-0120 (一个飞机) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: PERBAIKI_SEBELUM_DIGUNAKAN
+  ID        : B-0120
+  path      : bagian[10].isi[1].daftar[2]
+  hanzi     : 一个飞机
+  pinyin    : yí gè fēijī
+  arti      : bentuk yang dianggap salah dalam materi sumber
+  catatan   : Gunakan 一架飞机.
+  section   : 11. Aturan Besi: 个 Tidak Selalu Dapat Menggantikan Kata Bantu Spesifik
+  node asli :
+    {
+      "hanzi": "一个飞机",
+      "pinyin": "yí gè fēijī",
+      "arti": "bentuk yang dianggap salah dalam materi sumber",
+      "catatan": "Gunakan 一架飞机."
+    }
+  量词 uses :
+    - 一个飞机 [strong]
+  marker catatan : direct=[] correction=[]
+  marker section : direct=['salah'] context=[]
+  VERDICT   : DIRAGUKAN — Bentuk tidak lazim, tanpa label kesalahan eksplisit — sebaiknya diperbaiki.
+  USUL      : PERBAIKI_SEBELUM_DIGUNAKAN
+
+
+------------------------------------------------------------------------------
+Target B-0122 (一个树) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: PERBAIKI_SEBELUM_DIGUNAKAN
+  ID        : B-0122
+  path      : bagian[10].isi[1].daftar[4]
+  hanzi     : 一个树
+  pinyin    : yí gè shù
+  arti      : bentuk yang dianggap salah dalam materi sumber
+  catatan   : Gunakan 一棵树.
+  section   : 11. Aturan Besi: 个 Tidak Selalu Dapat Menggantikan Kata Bantu Spesifik
+  node asli :
+    {
+      "hanzi": "一个树",
+      "pinyin": "yí gè shù",
+      "arti": "bentuk yang dianggap salah dalam materi sumber",
+      "catatan": "Gunakan 一棵树."
+    }
+  量词 uses :
+    - 一个树 [strong]
+  marker catatan : direct=[] correction=[]
+  marker section : direct=['salah'] context=[]
+  VERDICT   : DIRAGUKAN — Bentuk tidak lazim, tanpa label kesalahan eksplisit — sebaiknya diperbaiki.
+  USUL      : PERBAIKI_SEBELUM_DIGUNAKAN
+
+
+------------------------------------------------------------------------------
+Target B-0132 (一本纸) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: PERBAIKI_SEBELUM_DIGUNAKAN
+  ID        : B-0132
+  path      : bagian[11].isi[1].daftar[5]
+  hanzi     : 一本纸
+  pinyin    : yì běn zhǐ
+  arti      : satu buku yang terbuat dari kertas
+  catatan   : Dalam materi sumber, 一本纸 ditafsirkan sebagai buku catatan atau satu buku yang terbuat dari kertas.
+  section   : 12. Satu Benda, Banyak Kata Bantu: Perubahan Makna Berdasarkan Perspektif
+  node asli :
+    {
+      "hanzi": "一本纸",
+      "pinyin": "yì běn zhǐ",
+      "arti": "satu buku yang terbuat dari kertas",
+      "catatan": "Dalam materi sumber, 一本纸 ditafsirkan sebagai buku catatan atau satu buku yang terbuat dari kertas."
+    }
+  量词 uses :
+    - 一本纸 [strong]
+  marker catatan : direct=[] correction=[]
+  marker section : direct=[] context=[]
+  VERDICT   : DIRAGUKAN — Bentuk tidak lazim, tanpa label kesalahan eksplisit — sebaiknya diperbaiki.
+  USUL      : PERBAIKI_SEBELUM_DIGUNAKAN
+
+
+==============================================================================
+BAGIAN 4 — VERIFIKASI 3 MATERI TINJAU_MANUAL
+==============================================================================
+
+------------------------------------------------------------------------------
+Target A-0040 (一个问题) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: PERTAHANKAN_KEDUANYA | B match: B-0024
+  ID A      : A-0040
+  ID B      : B-0024
+  hanzi     : 一个问题
+  pinyin A  : yí gè wèntí
+  pinyin B  : yí gè wèntí
+  arti A    : satu pertanyaan atau masalah
+  arti B    : satu pertanyaan atau satu masalah
+  catatan A : Masalah abstrak juga dapat dihitung dengan 个.
+  catatan B : 个 juga dapat digunakan untuk konsep atau hal abstrak tertentu.
+  klasifikasi: VARIASI_REDAKSI (overlap tinggi (jac=1.00); extra A=[] B=[])
+  VERDICT   : REFUTED — Variasi redaksi, bukan perbedaan makna: overlap tinggi (jac=1.00); extra A=[] B=[]
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+Target A-0097 (一件衣服) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: TINJAU_MANUAL | B match: B-0077
+  ID A      : A-0097
+  ID B      : B-0077
+  hanzi     : 一件衣服
+  pinyin A  : yí jiàn yīfu
+  pinyin B  : yí jiàn yīfu
+  arti A    : satu potong pakaian
+  arti B    : satu potong pakaian atau satu baju
+  catatan A : 件 merupakan kata bantu umum untuk pakaian.
+  catatan B : 件 juga digunakan untuk perkara atau hal.
+  klasifikasi: VARIASI_LINGKUP (satu sisi menyebut alternatif ('atau'), jac=0.67)
+  VERDICT   : DIRAGUKAN — Variasi cakupan: satu sisi menyebut alternatif ('atau'), jac=0.67. Satu versi lebih luas, yang lain lebih sempit — keduanya bisa dipertahankan.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+Target A-0124 (一包糖) — resolve: direct_id
+------------------------------------------------------------------------------
+  keputusan lama: TINJAU_MANUAL | B match: B-0111
+  ID A      : A-0124
+  ID B      : B-0111
+  hanzi     : 一包糖
+  pinyin A  : yì bāo táng
+  pinyin B  : yì bāo táng
+  arti A    : satu bungkus permen atau gula
+  arti B    : satu bungkus permen
+  catatan A : 包 menunjukkan kemasan.
+  catatan B : 包 menunjukkan bentuk kemasan.
+  klasifikasi: VARIASI_LINGKUP (satu sisi menyebut alternatif ('atau'), jac=0.67)
+  VERDICT   : DIRAGUKAN — Variasi cakupan: satu sisi menyebut alternatif ('atau'), jac=0.67. Satu versi lebih luas, yang lain lebih sempit — keduanya bisa dipertahankan.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+==============================================================================
+BAGIAN 5 — VERIFIKASI SELURUH GABUNGKAN_KONTEN
+==============================================================================
+Dari rekontruksi: 18 keputusan GABUNGKAN_KONTEN (A-side)
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0011 ↔ B-0005
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0011] 三本书 | pinyin=sān běn shū | arti=tiga buku
+      catatan: Struktur dasar angka + 本 + 书.
+      section: 1. Konsep Dasar: Mengapa Mandarin Membutuhkan 量词 | path: bagian[0].isi[2].daftar[0]
+  B : [B-0005] 三本书 | pinyin=sān běn shū | arti=tiga buku
+      catatan: Struktur: angka 三 + kata bantu 本 + kata benda 书.
+      section: 1. Konsep Dasar dan Rumus Utama | path: bagian[0].isi[1].daftar[0]
+  unik di A: catatan: Struktur dasar angka + 本 + 书.
+  unik di B: catatan: Struktur: angka 三 + kata bantu 本 + kata benda 书.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0025 ↔ B-0169
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0025] 一本书 | pinyin=yì běn shū | arti=satu buku
+      catatan: Cara paling jelas menyatakan satu buku.
+      section: 2. Angka Satu, Kata Penunjuk, dan Posisi 量词 | path: bagian[1].isi[2].daftar[0]
+  B : [B-0169] 一本书 | pinyin=yì běn shū | arti=satu buku
+      catatan: 本 merupakan kata bantu untuk buku.
+      section: 17. Penggunaan Kata Bantu dalam Konteks Angka dan Hitungan | path: bagian[16].isi[1].daftar[5]
+  unik di A: catatan: Cara paling jelas menyatakan satu buku.
+  unik di B: catatan: 本 merupakan kata bantu untuk buku.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0038 ↔ B-0023
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0038] 一个人 | pinyin=yí gè rén | arti=satu orang
+      catatan: 个 adalah bentuk netral yang sangat umum.
+      section: 3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai | path: bagian[2].isi[2].daftar[0]
+  B : [B-0023] 一个人 | pinyin=yí gè rén | arti=satu orang
+      catatan: Penggunaan umum dan netral.
+      section: 3. Kata Bantu Umum dan Serba Guna | path: bagian[2].isi[1].daftar[0]
+  unik di A: catatan: 个 adalah bentuk netral yang sangat umum.
+  unik di B: catatan: Penggunaan umum dan netral.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0039 ↔ B-0037
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0039] 三个学生 | pinyin=sān gè xuésheng | arti=tiga murid
+      catatan: Penggunaan standar untuk manusia.
+      section: 3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai | path: bagian[2].isi[2].daftar[1]
+  B : [B-0037] 三个学生 | pinyin=sān gè xuésheng | arti=tiga murid
+      catatan: Netral.
+      section: 4. Kata Bantu untuk Manusia dan Profesi | path: bagian[3].isi[2].daftar[0]
+  unik di A: catatan: Penggunaan standar untuk manusia.
+  unik di B: catatan: Netral.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0041 ↔ B-0027
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0041] 一种语言 | pinyin=yì zhǒng yǔyán | arti=satu jenis bahasa
+      catatan: Fokusnya adalah kategori bahasa.
+      section: 3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai | path: bagian[2].isi[2].daftar[3]
+  B : [B-0027] 一种语言 | pinyin=yì zhǒng yǔyán | arti=satu jenis bahasa
+      catatan: 种 menekankan kategori atau jenis.
+      section: 3. Kata Bantu Umum dan Serba Guna | path: bagian[2].isi[3].daftar[0]
+  unik di A: catatan: Fokusnya adalah kategori bahasa.
+  unik di B: catatan: 种 menekankan kategori atau jenis.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0071 ↔ B-0058
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0071] 一条鱼 | pinyin=yì tiáo yú | arti=seekor ikan
+      catatan: Ikan sering dihitung dengan 条.
+      section: 5. Kata Bantu Berdasarkan Bentuk: 只, 条, 张, 颗, 粒, 根, 棵, 朵, 座, 层 | path: bagian[4].isi[2].daftar[1]
+  B : [B-0058] 一条鱼 | pinyin=yì tiáo yú | arti=seekor ikan
+      catatan: Dalam materi sumber, 条 dipakai untuk ikan dan benda panjang atau melengkung.
+      section: 5. Kata Bantu Berdasarkan Bentuk Fisik | path: bagian[4].isi[2].daftar[1]
+  unik di A: catatan: Ikan sering dihitung dengan 条.
+  unik di B: catatan: Dalam materi sumber, 条 dipakai untuk ikan dan benda panjang atau melengkung.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0073 ↔ B-0061
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0073] 一粒米 | pinyin=yí lì mǐ | arti=sebutir beras
+      catatan: 粒 menekankan butiran kecil.
+      section: 5. Kata Bantu Berdasarkan Bentuk: 只, 条, 张, 颗, 粒, 根, 棵, 朵, 座, 层 | path: bagian[4].isi[2].daftar[3]
+  B : [B-0061] 一粒米 | pinyin=yí lì mǐ | arti=sebutir beras
+      catatan: 粒 lebih spesifik untuk benda sangat kecil atau berbentuk butiran.
+      section: 5. Kata Bantu Berdasarkan Bentuk Fisik | path: bagian[4].isi[2].daftar[4]
+  unik di A: catatan: 粒 menekankan butiran kecil.
+  unik di B: catatan: 粒 lebih spesifik untuk benda sangat kecil atau berbentuk butiran.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0125 ↔ B-0112
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0125] 一盒饼干 | pinyin=yì hé bǐnggān | arti=satu kotak biskuit
+      catatan: 盒 menunjukkan unit kotak.
+      section: 9. Kata Bantu yang Berasal dari Wadah dan Cara Pengemasan | path: bagian[8].isi[2].daftar[1]
+  B : [B-0112] 一盒饼干 | pinyin=yì hé bǐnggān | arti=satu kotak biskuit
+      catatan: 盒 menunjukkan wadah kotak.
+      section: 10. Kata Bantu yang Berasal dari Wadah atau Cara Pengemasan | path: bagian[9].isi[2].daftar[1]
+  unik di A: catatan: 盒 menunjukkan unit kotak.
+  unik di B: catatan: 盒 menunjukkan wadah kotak.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0126 ↔ B-0113
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0126] 一瓶水 | pinyin=yì píng shuǐ | arti=satu botol air
+      catatan: 瓶 mengukur air berdasarkan botol.
+      section: 9. Kata Bantu yang Berasal dari Wadah dan Cara Pengemasan | path: bagian[8].isi[2].daftar[2]
+  B : [B-0113] 一瓶水 | pinyin=yì píng shuǐ | arti=satu botol air
+      catatan: 瓶 menunjukkan wadah botol.
+      section: 10. Kata Bantu yang Berasal dari Wadah atau Cara Pengemasan | path: bagian[9].isi[2].daftar[2]
+  unik di A: catatan: 瓶 mengukur air berdasarkan botol.
+  unik di B: catatan: 瓶 menunjukkan wadah botol.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0127 ↔ B-0114
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0127] 一碗饭 | pinyin=yì wǎn fàn | arti=satu mangkuk nasi
+      catatan: 碗 menunjukkan unit penyajian.
+      section: 9. Kata Bantu yang Berasal dari Wadah dan Cara Pengemasan | path: bagian[8].isi[2].daftar[3]
+  B : [B-0114] 一碗饭 | pinyin=yì wǎn fàn | arti=satu mangkuk nasi
+      catatan: 碗 menunjukkan penyajian dalam mangkuk.
+      section: 10. Kata Bantu yang Berasal dari Wadah atau Cara Pengemasan | path: bagian[9].isi[2].daftar[3]
+  unik di A: catatan: 碗 menunjukkan unit penyajian.
+  unik di B: catatan: 碗 menunjukkan penyajian dalam mangkuk.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0128 ↔ B-0115
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0128] 一杯咖啡 | pinyin=yì bēi kāfēi | arti=satu cangkir kopi
+      catatan: 杯 menunjukkan jumlah berdasarkan cangkir.
+      section: 9. Kata Bantu yang Berasal dari Wadah dan Cara Pengemasan | path: bagian[8].isi[2].daftar[4]
+  B : [B-0115] 一杯咖啡 | pinyin=yì bēi kāfēi | arti=satu cangkir kopi
+      catatan: 杯 menunjukkan jumlah berdasarkan gelas atau cangkir.
+      section: 10. Kata Bantu yang Berasal dari Wadah atau Cara Pengemasan | path: bagian[9].isi[2].daftar[4]
+  unik di A: catatan: 杯 menunjukkan jumlah berdasarkan cangkir.
+  unik di B: catatan: 杯 menunjukkan jumlah berdasarkan gelas atau cangkir.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0152 ↔ B-0127
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0152] 一条鱼 | pinyin=yì tiáo yú | arti=seekor ikan
+      catatan: Fokus pada ikan sebagai unit utuh.
+      section: 11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama | path: bagian[10].isi[2].daftar[0]
+  B : [B-0127] 一条鱼 | pinyin=yì tiáo yú | arti=seekor ikan
+      catatan: Dalam materi sumber, 条 menggambarkan ikan sebagai benda utuh, hidup, dan panjang.
+      section: 12. Satu Benda, Banyak Kata Bantu: Perubahan Makna Berdasarkan Perspektif | path: bagian[11].isi[1].daftar[0]
+  unik di A: catatan: Fokus pada ikan sebagai unit utuh.
+  unik di B: catatan: Dalam materi sumber, 条 menggambarkan ikan sebagai benda utuh, hidup, dan panj...
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0153 ↔ B-0128
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0153] 一块鱼 | pinyin=yí kuài yú | arti=sepotong ikan
+      catatan: Fokus pada bagian ikan yang telah dipotong.
+      section: 11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama | path: bagian[10].isi[2].daftar[1]
+  B : [B-0128] 一块鱼 | pinyin=yí kuài yú | arti=sepotong ikan
+      catatan: 块 menunjukkan potongan atau bagian yang sudah dipotong untuk dimakan.
+      section: 12. Satu Benda, Banyak Kata Bantu: Perubahan Makna Berdasarkan Perspektif | path: bagian[11].isi[1].daftar[1]
+  unik di A: catatan: Fokus pada bagian ikan yang telah dipotong.
+  unik di B: catatan: 块 menunjukkan potongan atau bagian yang sudah dipotong untuk dimakan.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0154 ↔ B-0059
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0154] 一张纸 | pinyin=yì zhāng zhǐ | arti=selembar kertas
+      catatan: Fokus pada satu lembar utuh.
+      section: 11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama | path: bagian[10].isi[2].daftar[2]
+  B : [B-0059] 一张纸 | pinyin=yì zhāng zhǐ | arti=selembar kertas
+      catatan: 张 menekankan bentuk pipih.
+      section: 5. Kata Bantu Berdasarkan Bentuk Fisik | path: bagian[4].isi[2].daftar[2]
+  unik di A: catatan: Fokus pada satu lembar utuh.
+  unik di B: catatan: 张 menekankan bentuk pipih.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0155 ↔ B-0131
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0155] 一叠纸 | pinyin=yì dié zhǐ | arti=satu tumpukan kertas
+      catatan: Yang dihitung adalah tumpukan.
+      section: 11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama | path: bagian[10].isi[2].daftar[3]
+  B : [B-0131] 一叠纸 | pinyin=yì dié zhǐ | arti=satu tumpukan kertas
+      catatan: 叠 mengubah fokus dari satu lembar menjadi kumpulan yang ditumpuk.
+      section: 12. Satu Benda, Banyak Kata Bantu: Perubahan Makna Berdasarkan Perspektif | path: bagian[11].isi[1].daftar[4]
+  unik di A: catatan: Yang dihitung adalah tumpukan.
+  unik di B: catatan: 叠 mengubah fokus dari satu lembar menjadi kumpulan yang ditumpuk.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0190 ↔ B-0140
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0190] 三心二意 | pinyin=sān xīn èr yì | arti=ragu-ragu atau tidak fokus
+      catatan: 成语 yang sudah membeku.
+      section: 14. Pengecualian, Idiom, dan Bentuk yang Tidak Boleh Digeneralisasikan | path: bagian[13].isi[2].daftar[0]
+  B : [B-0140] 三心二意 | pinyin=sān xīn èr yì | arti=ragu-ragu atau tidak fokus
+      catatan: Secara pola modern, bentuknya dapat dibayangkan sebagai 三个心两个意, tetapi idiom ini merupakan ungkapan tetap.
+      section: 14. Penghilangan Kata Bantu dalam Idiom 成语 | path: bagian[13].isi[1].daftar[0]
+  unik di A: catatan: 成语 yang sudah membeku.
+  unik di B: catatan: Secara pola modern, bentuknya dapat dibayangkan sebagai 三个心两个意, tetapi idiom ...
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0322 ↔ B-0226
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0322] 三本书 | pinyin=sān běn shū | arti=tiga buku
+      catatan: Jawaban latihan struktur dasar.
+      section: 20. Latihan Singkat dan Rekap Akhir Pilar 3 | path: bagian[19].isi[3].daftar[0]
+  B : [B-0226] 三本书 | pinyin=sān běn shū | arti=tiga buku
+      catatan: Contoh dasar struktur Angka + Kata Bantu + Kata Benda.
+      section: 20. Ringkasan Inti Pilar 3 | path: bagian[19].isi[2].daftar[0]
+  unik di A: catatan: Jawaban latihan struktur dasar.
+  unik di B: catatan: Contoh dasar struktur Angka + Kata Bantu + Kata Benda.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+------------------------------------------------------------------------------
+GABUNGKAN_KONTEN A-0325 ↔ B-0227
+------------------------------------------------------------------------------
+  alasan lama: catatan berbeda
+  A : [A-0325] 一位老师 | pinyin=yí wèi lǎoshī | arti=seorang guru
+      catatan: 位 memberi nuansa hormat.
+      section: 20. Latihan Singkat dan Rekap Akhir Pilar 3 | path: bagian[19].isi[3].daftar[3]
+  B : [B-0227] 一位老师 | pinyin=yí wèi lǎoshī | arti=seorang guru
+      catatan: Menunjukkan nuansa hormat.
+      section: 20. Ringkasan Inti Pilar 3 | path: bagian[19].isi[2].daftar[1]
+  unik di A: catatan: 位 memberi nuansa hormat.
+  unik di B: catatan: Menunjukkan nuansa hormat.
+  section sama: TIDAK
+  VERDICT   : DIRAGUKAN — Section berbeda; bisa jadi konteks pengajaran berbeda → PERTAHANKAN_KEDUANYA lebih aman.
+  USUL      : PERTAHANKAN_KEDUANYA
+
+
+==============================================================================
+BAGIAN 6 — VERIFIKASI SELURUH PASANGAN MATCHED
+==============================================================================
+Total matched: 27
+
+  A=[A-0001] B=[B-0001] | match=exact_hash sim=1.00 | kategori=DUPLIKASI_PERSIS
+      A: KATA BANTU BILANGAN (量词 - Liàngcí) |  | 
+      B: KATA BANTU BILANGAN (量词 - Liàngcí) |  | 
+  A=[A-0011] B=[B-0005] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 三本书 | sān běn shū | tiga buku
+      B: 三本书 | sān běn shū | tiga buku
+  A=[A-0025] B=[B-0169] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一本书 | yì běn shū | satu buku
+      B: 一本书 | yì běn shū | satu buku
+  A=[A-0038] B=[B-0023] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 一个人 | yí gè rén | satu orang
+      B: 一个人 | yí gè rén | satu orang
+  A=[A-0039] B=[B-0037] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 三个学生 | sān gè xuésheng | tiga murid
+      B: 三个学生 | sān gè xuésheng | tiga murid
+  A=[A-0040] B=[B-0024] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一个问题 | yí gè wèntí | satu pertanyaan atau masalah
+      B: 一个问题 | yí gè wèntí | satu pertanyaan atau satu masalah
+  A=[A-0041] B=[B-0027] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 一种语言 | yì zhǒng yǔyán | satu jenis bahasa
+      B: 一种语言 | yì zhǒng yǔyán | satu jenis bahasa
+  A=[A-0070] B=[B-0057] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一只狗 | yì zhī gǒu | seekor anjing
+      B: 一只狗 | yì zhī gǒu | satu anjing
+  A=[A-0071] B=[B-0058] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 一条鱼 | yì tiáo yú | seekor ikan
+      B: 一条鱼 | yì tiáo yú | seekor ikan
+  A=[A-0073] B=[B-0061] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 一粒米 | yí lì mǐ | sebutir beras
+      B: 一粒米 | yí lì mǐ | sebutir beras
+  A=[A-0097] B=[B-0077] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一件衣服 | yí jiàn yīfu | satu potong pakaian
+      B: 一件衣服 | yí jiàn yīfu | satu potong pakaian atau satu baju
+  A=[A-0098] B=[B-0078] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一双鞋 | yì shuāng xié | sepasang sepatu
+      B: 一双鞋 | yì shuāng xié | satu pasang sepatu
+  A=[A-0100] B=[B-0079] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一条围巾 | yì tiáo wéijīn | sebuah syal
+      B: 一条围巾 | yì tiáo wéijīn | satu syal
+  A=[A-0101] B=[B-0080] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一顶帽子 | yì dǐng màozi | sebuah topi
+      B: 一顶帽子 | yì dǐng màozi | satu topi
+  A=[A-0124] B=[B-0111] | match=same_hanzi_diff_section sim=0.80 | kategori=VARIASI_REDAKSI
+      A: 一包糖 | yì bāo táng | satu bungkus permen atau gula
+      B: 一包糖 | yì bāo táng | satu bungkus permen
+  A=[A-0125] B=[B-0112] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一盒饼干 | yì hé bǐnggān | satu kotak biskuit
+      B: 一盒饼干 | yì hé bǐnggān | satu kotak biskuit
+  A=[A-0126] B=[B-0113] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一瓶水 | yì píng shuǐ | satu botol air
+      B: 一瓶水 | yì píng shuǐ | satu botol air
+  A=[A-0127] B=[B-0114] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一碗饭 | yì wǎn fàn | satu mangkuk nasi
+      B: 一碗饭 | yì wǎn fàn | satu mangkuk nasi
+  A=[A-0128] B=[B-0115] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一杯咖啡 | yì bēi kāfēi | satu cangkir kopi
+      B: 一杯咖啡 | yì bēi kāfēi | satu cangkir kopi
+  A=[A-0152] B=[B-0127] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一条鱼 | yì tiáo yú | seekor ikan
+      B: 一条鱼 | yì tiáo yú | seekor ikan
+  A=[A-0153] B=[B-0128] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一块鱼 | yí kuài yú | sepotong ikan
+      B: 一块鱼 | yí kuài yú | sepotong ikan
+  A=[A-0154] B=[B-0059] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一张纸 | yì zhāng zhǐ | selembar kertas
+      B: 一张纸 | yì zhāng zhǐ | selembar kertas
+  A=[A-0155] B=[B-0131] | match=same_hanzi_diff_section sim=0.80 | kategori=BEDA_CATATAN
+      A: 一叠纸 | yì dié zhǐ | satu tumpukan kertas
+      B: 一叠纸 | yì dié zhǐ | satu tumpukan kertas
+  A=[A-0178] B=[B-0136] | match=same_section_hanzi sim=0.90 | kategori=VARIASI_REDAKSI
+      A: 一箱十二瓶啤酒 | yì xiāng shí'èr píng píjiǔ | satu kardus berisi dua belas botol bir
+      B: 一箱十二瓶啤酒 | yì xiāng shí'èr píng píjiǔ | satu kardus berisi 12 botol bir
+  A=[A-0190] B=[B-0140] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 三心二意 | sān xīn èr yì | ragu-ragu atau tidak fokus
+      B: 三心二意 | sān xīn èr yì | ragu-ragu atau tidak fokus
+  A=[A-0322] B=[B-0226] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 三本书 | sān běn shū | tiga buku
+      B: 三本书 | sān běn shū | tiga buku
+  A=[A-0325] B=[B-0227] | match=same_section_hanzi sim=0.90 | kategori=BEDA_CATATAN
+      A: 一位老师 | yí wèi lǎoshī | seorang guru
+      B: 一位老师 | yí wèi lǎoshī | seorang guru
+Kategori matched:
+  BEDA_CATATAN: 18
+  VARIASI_REDAKSI: 8
+  DUPLIKASI_PERSIS: 1
+
+==============================================================================
+BAGIAN 7 — AUDIT TABEL INDUK DAN BARIS TABEL
+==============================================================================
+Versi A: 19 tabel, 134 baris, 19 grup
+Versi B: 9 tabel, 40 baris, 9 grup
+
+Temuan inkonsistensi keputusan tabel↔baris: 0
+
+Rekomendasi: pilih SATU strategi konsisten — (1) ambil tabel utuh, ATAU
+(2) ambil baris terpisah tanpa objek tabel induk. Jangan campur.
+
+==============================================================================
+BAGIAN 8 — PETA KESAMAAN TOPIK SECTION A DAN B
+==============================================================================
+Total section A: 20 | B: 20
+
+Pasangan section cocok (sim≥0.6): 1
+  A[9] 9. Kata Bantu yang Berasal dari Wadah dan Cara ... ↔ B[10] 10. Kata Bantu yang Berasal dari Wadah atau Car... (sim=0.74)
+
+Section hanya di A:
+  - A[1] 1. Konsep Dasar: Mengapa Mandarin Membutuhkan 量词
+  - A[2] 2. Angka Satu, Kata Penunjuk, dan Posisi 量词
+  - A[3] 3. 个 dan 种: Dua Kata Bantu Dasar yang Harus Dikuasai
+  - A[4] 4. Manusia: 个, 位, 名, 口 dan Nuansa Sosial
+  - A[5] 5. Kata Bantu Berdasarkan Bentuk: 只, 条, 张, 颗, 粒, 根, 棵, 朵, 座, 层
+  - A[6] 6. Kendaraan, Mesin, dan Benda Berstruktur: 辆, 架, 艘
+  - A[7] 7. Pakaian dan Aksesori: 件, 双, 条, 顶 serta Perbedaan Unit
+  - A[8] 8. Kelompok, Tumpukan, Set, dan Pasangan: 群, 堆, 套, 副
+  - A[10] 10. Kata Bantu Tindakan: 次, 遍, 下, 回 dan Perbedaan Sudut Pandang
+  - A[11] 11. 量词 yang Mengubah Perspektif terhadap Benda yang Sama
+  - A[12] 12. Kata Bantu untuk Benda Abstrak, Peristiwa, Suara, Makan, dan Surat
+  - A[13] 13. Kata Bantu Ganda: Menghitung Wadah Sekaligus Isinya
+  - A[14] 14. Pengecualian, Idiom, dan Bentuk yang Tidak Boleh Digeneralisasikan
+  - A[15] 15. Bahasa Gaul, Internet, dan Kreativitas 量词 Modern
+  - A[16] 16. Variasi Formal, Informal, dan Regional
+  - A[17] 17. Kesalahan Umum Pembelajar Indonesia: Salah vs Benar
+  - A[18] 18. Strategi Memilih 量词 Tanpa Menghafal Ratusan Kata Secara Buta
+  - A[19] 19. Tabel Perbandingan Lengkap 量词 Utama
+  - A[20] 20. Latihan Singkat dan Rekap Akhir Pilar 3
+Section hanya di B:
+  - B[1] 1. Konsep Dasar dan Rumus Utama
+  - B[2] 2. Penghilangan Angka Satu dan Kata Tanya Jumlah
+  - B[3] 3. Kata Bantu Umum dan Serba Guna
+  - B[4] 4. Kata Bantu untuk Manusia dan Profesi
+  - B[5] 5. Kata Bantu Berdasarkan Bentuk Fisik
+  - B[6] 6. Kata Bantu untuk Kendaraan dan Mesin
+  - B[7] 7. Kata Bantu untuk Pakaian dan Aksesori
+  - B[8] 8. Kata Bantu untuk Kelompok, Gugus, Tumpukan, dan Set
+  - B[9] 9. Kata Bantu untuk Tindakan dan Frekuensi
+  - B[11] 11. Aturan Besi: 个 Tidak Selalu Dapat Menggantikan Kata Bantu Spesifik
+  - B[12] 12. Satu Benda, Banyak Kata Bantu: Perubahan Makna Berdasarkan Perspektif
+  - B[13] 13. Kata Bantu Ganda untuk Kemasan dan Isi
+  - B[14] 14. Penghilangan Kata Bantu dalam Idiom 成语
+  - B[15] 15. Kata Bantu untuk Kata Benda Abstrak dan Peristiwa
+  - B[16] 16. Kata Bantu Gaul dan Penggunaan Internet
+  - B[17] 17. Penggunaan Kata Bantu dalam Konteks Angka dan Hitungan
+  - B[18] 18. Prinsip Memilih Kata Bantu: Bentuk, Fungsi, Kelompok, dan Nuansa
+  - B[19] 19. Strategi Belajar dan Prioritas Penguasaan
+  - B[20] 20. Ringkasan Inti Pilar 3
+
+Rekomendasi: kelompokkan section berdasarkan PETA DI ATAS, bukan nomor urut.
+
+==============================================================================
+BAGIAN 9 — DAFTAR KEPUTUSAN YANG HARUS DIKOREKSI
+==============================================================================
+Total usulan koreksi: 28
+  [LATIHAN_KESALAHAN] A-0179 — verdict REFUTED — bukan kesalahan
+  [LATIHAN_KESALAHAN] A-0201 — verdict REFUTED — bukan kesalahan
+  [LATIHAN_KESALAHAN] B-0028 — verdict REFUTED — bukan kesalahan
+  [CALON_KESALAHAN] B-0118 — usul: PERBAIKI_SEBELUM_DIGUNAKAN (verdict DIRAGUKAN)
+  [CALON_KESALAHAN] B-0120 — usul: PERBAIKI_SEBELUM_DIGUNAKAN (verdict DIRAGUKAN)
+  [CALON_KESALAHAN] B-0122 — usul: PERBAIKI_SEBELUM_DIGUNAKAN (verdict DIRAGUKAN)
+  [CALON_KESALAHAN] B-0132 — usul: PERBAIKI_SEBELUM_DIGUNAKAN (verdict DIRAGUKAN)
+  [TINJAU_MANUAL] A-0040 — usul: PERTAHANKAN_KEDUANYA (verdict REFUTED)
+  [TINJAU_MANUAL] A-0097 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [TINJAU_MANUAL] A-0124 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0011 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0025 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0038 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0039 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0041 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0071 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0073 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0125 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0126 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0127 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0128 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0152 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0153 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0154 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0155 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0190 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0322 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+  [GABUNGKAN_KONTEN] A-0325 — usul: PERTAHANKAN_KEDUANYA (verdict DIRAGUKAN)
+
+==============================================================================
+BAGIAN 10 — DAFTAR YANG MASIH MEMBUTUHKAN AHLI BAHASA
+==============================================================================
+Total item BUTUH_AHLI: 2
+  [LATIHAN_KESALAHAN] A-0013 — bukti tidak cukup
+  [LATIHAN_KESALAHAN] A-0084 — bukti tidak cukup
+
+==============================================================================
+BAGIAN 11 — REKOMENDASI RANCANGAN PENGGABUNGAN BERIKUTNYA
+==============================================================================
+1. Terapkan koreksi terverifikasi (Bagian 9) ke RANCANGAN keputusan baru —
+   jangan edit laporan lama.
+2. GABUNGKAN_KONTEN dengan verdict DIRAGUKAN (section beda) → pertimbangkan
+   PERTAHANKAN_KEDUANYA agar konteks pengajaran tidak hilang.
+3. Tabel: pilih SATU strategi (tabel-utuh ATAU baris-terpisah).
+4. Section: kelompokkan berdasarkan peta Bagian 8, bukan nomor urut.
+5. Item BUTUH_AHLI wajib diverifikasi ahli bahasa Mandarin sebelum final.
+6. Susun pilar_3_best.json secara manual. Script ini TIDAK menggabungkan.
