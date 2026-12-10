@@ -53,7 +53,7 @@
       "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas. 汤圆 lebih khas untuk 元宵节 sehingga tidak dimasukkan sebagai makanan utama dalam entri ini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/",
+      "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/; Shanghai Municipal Civil Affairs Bureau, 春节传统食品溯源 (mencatat 年糕 dimakan saat 春节 di utara dan selatan): https://mzj.sh.gov.cn/lnb-wsws/20240219/0fabcb012d7f420d97c6368fe1a6014d.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初一",
       "tanggal_masehi_kira_kira": "akhir Januari–Februari",
@@ -76,8 +76,8 @@
           "daerah": "Tiongkok utara"
         },
         {
-          "kegiatan": "Menyajikan 年糕 atau hidangan beras ketan tertentu lebih menonjol di sejumlah wilayah selatan.",
-          "daerah": "Tiongkok selatan"
+          "kegiatan": "Menyajikan 年糕 atau hidangan beras ketan saat tahun baru; kebiasaan ini ditemukan di wilayah utara maupun selatan dengan bentuk lokal berbeda.",
+          "daerah": "Tiongkok utara dan selatan, dengan variasi lokal"
         }
       ],
       "makanan_khas": [
@@ -91,11 +91,11 @@
           "hanzi": "年糕",
           "pinyin": "nián gāo",
           "id": "kue beras ketan",
-          "daerah": "Tiongkok selatan dan wilayah lain dengan variasi lokal"
+          "daerah": "Tiongkok utara dan selatan, dengan variasi lokal"
         }
       ],
       "makna_filosofis": "春节 menekankan pembaruan, kesinambungan keluarga, penghormatan kepada leluhur, dan harapan baik untuk tahun yang baru.",
-      "variasi_daerah": "Kebiasaan makanan, kunjungan keluarga, pertunjukan, dan dekorasi berbeda menurut wilayah. 饺子 lebih menonjol di utara, sedangkan berbagai kue beras dan hidangan ketan lebih banyak dijumpai di sejumlah wilayah selatan."
+      "variasi_daerah": "Kebiasaan makanan, kunjungan keluarga, pertunjukan, dan dekorasi berbeda menurut wilayah. 饺子 menonjol di banyak wilayah utara, sedangkan 年糕 juga dikonsumsi saat Tahun Baru di wilayah utara maupun selatan dengan bentuk dan kebiasaan lokal yang berbeda."
     },
     {
       "id": "FT-002",
@@ -182,7 +182,7 @@
           "hanzi": "馓子",
           "pinyin": "sǎn zi",
           "id": "makanan adonan goreng berbentuk pilinan atau helaian",
-          "daerah": "sejumlah wilayah utara dan barat laut"
+          "daerah": "sejumlah wilayah Tiongkok utara dan selatan; bentuk dan penyebutan lokal bervariasi"
         }
       ],
       "makna_filosofis": "清明节 menonjolkan ingatan lintas generasi, rasa hormat kepada leluhur, dan hubungan manusia dengan perubahan musim.",
@@ -240,7 +240,7 @@
       "catatan": "Legenda Qu Yuan sangat terkenal, tetapi asal-usul festival memiliki banyak lapisan tradisi; jangan menyederhanakan seluruh sejarahnya menjadi satu peristiwa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Changshu Municipal People's Government, 端午节 (mencatat 粽子 dan 咸鸭蛋): https://www.changshu.gov.cn/zgcs/c100288/201605/0cbbea08492f464d9e2caef362d40dc8.shtml; Suzhou Local Gazetteer Office, 端午与苏州 (mencatat tradisi 五黄 termasuk 咸鸭蛋 di Suzhou): https://dfzb.suzhou.gov.cn/dfzb/szdq/201506/690955fb2b56430e8bfa78c2e3b4b734.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "五月初五",
       "tanggal_masehi_kira_kira": "akhir Mei–Juni",
@@ -274,7 +274,7 @@
           "hanzi": "咸鸭蛋",
           "pinyin": "xián yā dàn",
           "id": "telur bebek asin",
-          "daerah": "berbagai wilayah, sering disajikan bersama hidangan festival"
+          "daerah": "Jiangnan dan sejumlah komunitas lain; bukan kebiasaan seragam seluruh Tiongkok"
         }
       ],
       "makna_filosofis": "Festival ini menggabungkan ingatan terhadap tokoh dan kisah masa lalu, solidaritas komunitas, serta harapan akan keselamatan dan kesehatan.",
@@ -332,7 +332,7 @@
       "catatan": "Kue bulan dan tradisi menikmati bulan sangat dikenal, tetapi bentuk makanan dan kegiatan berbeda menurut daerah serta komunitas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Hubei Provincial Department of Culture and Tourism, 中秋节有哪些习俗 (mencatat konsumsi berbagai makanan berbahan 桂花, termasuk kue): https://wlt.hubei.gov.cn/bmdt/ztzl/zcwdk/ywzsk/wh/202312/t20231201_4982933.shtml; Doumen District People's Government, 斗门中秋节习俗 (mencatat talas sebagai hidangan dan persembahan lokal saat 中秋节): https://www.doumen.gov.cn/zhsdmqrmzfmhwz/zjdm/dmgs/fsmq/content/post_308446.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月十五",
       "tanggal_masehi_kira_kira": "September–awal Oktober",
@@ -365,14 +365,14 @@
         {
           "hanzi": "桂花糕",
           "pinyin": "guì huā gāo",
-          "id": "kue beraroma bunga osmanthus",
-          "daerah": "sejumlah wilayah Jiangnan dan Tiongkok timur"
+          "id": "kue berbahan atau beraroma bunga osmanthus; salah satu bentuk olahan 桂花",
+          "daerah": "sejumlah wilayah yang memiliki tradisi mengolah 桂花; bukan makanan wajib seluruh Tiongkok"
         },
         {
           "hanzi": "芋头",
           "pinyin": "yù tou",
           "id": "talas yang diolah sebagai hidangan musiman",
-          "daerah": "sejumlah wilayah selatan"
+          "daerah": "Doumen, Guangdong, sebagai contoh tradisi lokal"
         }
       ],
       "makna_filosofis": "Bulan purnama menjadi lambang keutuhan dan reuni, sedangkan pertemuan keluarga menegaskan ikatan kekerabatan dan rasa syukur.",
@@ -429,7 +429,7 @@
       "catatan": "Penyebutan 七夕 sebagai Hari Valentine Tiongkok adalah penyederhanaan modern; tradisi historisnya juga mencakup keterampilan perempuan dan ritual musiman.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
+      "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf; Miyun District People's Government, 我们的节日 七夕 (mencatat 面条 sebagai salah satu variasi makanan 七夕): https://www.bjmy.gov.cn/zwgk/ztbd/cjqgwmcq/wmdjr/202401/t20240101_173986.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "七月初七",
       "tanggal_masehi_kira_kira": "Juli–Agustus",
