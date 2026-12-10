@@ -181,8 +181,11 @@ sekadar diklaim "sudah diverifikasi"):
 pembuktiannya sendiri di "sumber_verifikasi", bukan sekadar meniru daftar ini; Claude
 MENILAI MANUAL hasil ChatGPT terhadap catatan di bawah ini saat kurasi, bukan mencocokkan
 otomatis:
-1. 休 (人+木=休, orang bersandar pada pohon) — yakin, dasar sangat umum, tidak perlu
-   sumber khusus.
+1. 休 (人+木=休, orang bersandar pada pohon) — yakin. Sumber yang menampilkan teka-teki
+   sejenis beserta jawaban dan penjelasan bentuk:
+   https://jingyan.baidu.com/article/e52e36151707da01c70c5128.html
+   Bentuk karakter 休 terdiri dari 亻 (orang) dan 木 (pohon); jangan mengklaim bahwa
+   sumber tersebut membuktikan sejarah asal aksara di luar penjelasan yang dicantumkan.
 2. 天津 (Tiānjīn). Mekanisme: "增加十两" = "添十两" = "添一斤" = "添斤" (tiān jīn), yang
    bunyinya sama dengan nama kota "天津" (Tiānjīn) — ini genuinely 谐音 (bunyi), bukan
    bentuk karakter. Diklasifikasikan eksplisit sebagai "直諧法" (metode homofon langsung)
@@ -338,13 +341,6 @@ belum dari kitab sumber primer — PERLU DICEK bila meragukan, dicek dari penget
 sendiri sesuai kesepakatan 10 Des 2026).
 
 
-**v1.5** (11 Des 2026, audit keenam ChatGPT) — perbaikan keterlacakan sumber dan batas klaim:
-1. Tautan 谐音谜 diperbaiki ke URL artikel 每日頭條 yang benar-benar menampilkan contoh 增加十兩→天津 dan penjelasan 添斤/天津.
-2. 物谜 花生 kini mencantumkan URL langsung CFLAS dan CCTV yang mendokumentasikan teka-teki serta jawabannya.
-3. 数字谜 9999→万无一失 kini mencantumkan URL PDF kompilasi teka-teki yang menampilkan pasangan tersebut. Prompt menegaskan bahwa pencatatan pasangan bukan bukti derivasi lengkap; gunakan keyakinan "perlu_dicek" bila seluruh karakter belum dapat dijelaskan.
-4. 灯谜 一箭穿心→必 ditambah tautan buku panduan pengajaran yang memuat contoh dalam kegiatan 元宵节; klaim dibatasi pada konteks yang benar-benar didukung sumber.
-5. FL/SM/FT, skema JSON, aturan hak cipta, dan aturan tambahan v2.2 tidak diubah.
-Belum diuji batch sungguhan; menunggu hasil uji pertama kategori TK, FL, SM, dan FT.
 
 ---
 
@@ -433,3 +429,11 @@ sudah benar (FL/SM/FT, hak cipta, v2.2 tidak diubah):
    terdokumentasi luas), dan 灯谜 (italki.com + chinese-forums.com).
 Belum diuji batch sungguhan — menunggu رسلان menjalankan uji pertama tiap kategori. Belum
 dianggap lolos audit sampai ChatGPT mengonfirmasi v1.4 ini.
+
+**v1.5** (11 Des 2026, audit keenam ChatGPT) — perbaikan keterlacakan sumber dan batas klaim:
+1. Tautan 谐音谜 diperbaiki ke URL artikel 每日頭條 yang benar-benar menampilkan contoh 增加十兩→天津 dan penjelasan 添斤/天津.
+2. 物谜 花生 kini mencantumkan URL langsung CFLAS dan CCTV yang mendokumentasikan teka-teki serta jawabannya.
+3. 数字谜 9999→万无一失 kini mencantumkan URL PDF kompilasi teka-teki yang menampilkan pasangan tersebut. Prompt menegaskan bahwa pencatatan pasangan bukan bukti derivasi lengkap; gunakan keyakinan "perlu_dicek" bila seluruh karakter belum dapat dijelaskan.
+4. 灯谜 一箭穿心→必 ditambah tautan buku panduan pengajaran yang memuat contoh dalam kegiatan 元宵节; klaim dibatasi pada konteks yang benar-benar didukung sumber.
+5. FL/SM/FT, skema JSON, aturan hak cipta, dan aturan tambahan v2.2 tidak diubah.
+Belum diuji batch sungguhan; menunggu hasil uji pertama kategori TK, FL, SM, dan FT.
