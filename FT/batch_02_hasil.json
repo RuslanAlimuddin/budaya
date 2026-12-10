@@ -1,0 +1,489 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-006",
+      "kategori": "FT",
+      "hanzi": "元宵节",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié",
+      "arti_harfiah": "Festival Malam Bulan Purnama Pertama",
+      "makna": "Perayaan tanggal lima belas bulan pertama kalender lunar yang menandai malam bulan purnama pertama tahun baru dan penutup rangkaian utama Imlek. Kegiatan utamanya meliputi melihat lampion, menebak teka-teki lampion, dan menyantap bola ketan.",
+      "asal_usul": "Versi populer: terdapat beberapa penjelasan tentang asal-usul 元宵节 dan tradisi lampion. Salah satu menghubungkannya dengan praktik menyalakan lampu di istana dan kuil pada masa Han. Tradisi ini berkembang selama berabad-abad sehingga tidak tepat menetapkan satu kisah sebagai asal tunggal yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "元宵节是春节庆祝活动的重要尾声。",
+          "pinyin": "yuán xiāo jié shì chūn jié qìng zhù huó dòng de zhòng yào wěi shēng.",
+          "id": "Festival Yuanxiao merupakan penutup penting rangkaian perayaan Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "孩子们晚上提着灯笼去看花灯。",
+          "pinyin": "hái zi men wǎn shàng tí zhe dēng long qù kàn huā dēng.",
+          "id": "Anak-anak membawa lampion pada malam hari untuk melihat pameran lampion."
+        },
+        {
+          "hanzi": "我们一边吃汤圆，一边猜灯谜。",
+          "pinyin": "wǒ men yī biān chī tāng yuán, yī biān cāi dēng mí.",
+          "id": "Kami makan tangyuan sambil menebak teka-teki lampion."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赏花灯",
+          "pinyin": "shǎng huā dēng",
+          "id": "menikmati pameran lampion"
+        },
+        {
+          "hanzi": "猜灯谜",
+          "pinyin": "cāi dēng mí",
+          "id": "menebak teka-teki pada lampion"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "bola ketan berisi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Tradisi lampion dan teka-teki berkembang dalam lintasan sejarah panjang; kisah asal-usul populer bukan satu-satunya penjelasan sejarah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Shanghai Municipal Government, Lantern Festival: https://english.shanghai.gov.cn/en-KeyDatesAndCustoms/20260122/e6bf3e0801514c808f6b3d1545a88a3c.html; https://english.shanghai.gov.cn/en-LearnChinese/20250213/15ce980152ba496d91fb74c5b610c6c9.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Januari–Februari",
+      "asal_usul_legenda": "Berbagai kisah menghubungkan tradisi lampion dengan kebiasaan menyalakan lampu di kuil dan istana pada masa Han. Penjelasan sejarah menunjukkan bahwa perayaan berkembang bertahap selama berabad-abad.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan pameran lampion dan berjalan menikmati hiasan cahaya pada malam hari.",
+          "daerah": "berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Menggantung teka-teki pada lampion dan mengadakan kegiatan menebak jawabannya.",
+          "daerah": "berbagai wilayah; berkembang kuat sejak masa Song"
+        },
+        {
+          "kegiatan": "Menyantap bola ketan manis atau gurih sebagai hidangan khas festival.",
+          "daerah": "berbagai wilayah; cara pembuatan berbeda antara utara dan selatan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "元宵",
+          "pinyin": "yuán xiāo",
+          "id": "bola ketan berisi yang umumnya dibentuk dengan digulingkan dalam tepung",
+          "daerah": "terutama Tiongkok utara"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "bola ketan yang dibentuk dari adonan pembungkus isian dan dapat disajikan dalam kuah",
+          "daerah": "terutama Tiongkok selatan, dikenal luas di wilayah lain"
+        }
+      ],
+      "makna_filosofis": "Bulan purnama pertama dan bentuk bulat hidangan ketan sering dimaknai sebagai keutuhan serta kebersamaan keluarga. Festival ini juga menjadi penutup perayaan Tahun Baru Imlek.",
+      "variasi_daerah": "Nama dan cara pembuatan hidangan berbeda: 元宵 umumnya digulung dalam tepung di utara, sedangkan 汤圆 dibentuk dari adonan yang membungkus isian dan lebih dikenal di selatan."
+    },
+    {
+      "id": "FT-007",
+      "kategori": "FT",
+      "hanzi": "重阳节",
+      "hanzi_tradisional": null,
+      "pinyin": "chóng yáng jié",
+      "arti_harfiah": "Festival Sembilan Ganda",
+      "makna": "Perayaan tanggal sembilan bulan kesembilan kalender lunar. Tradisi meliputi mendaki tempat tinggi, menikmati bunga krisan, mengenakan ranting 茱萸, dan menyantap kue 重阳糕. Sejak 1989 tanggal ini juga ditetapkan sebagai Hari Lansia di Tiongkok.",
+      "asal_usul": "Versi populer: kisah Huan Jing dan gurunya Fei Changfang menceritakan upaya menghindari bencana dengan mendaki tempat tinggi, membawa 茱萸, dan meminum arak krisan pada hari kesembilan bulan kesembilan. Kisah ini merupakan legenda penjelas adat, bukan bukti sejarah pasti tentang asal festival.",
+      "contoh": [
+        {
+          "hanzi": "重阳节那天，爷爷和朋友一起登高。",
+          "pinyin": "chóng yáng jié nà tiān, yé ye hé péng you yī qǐ dēng gāo.",
+          "id": "Pada Festival Chongyang, kakek mendaki tempat tinggi bersama teman-temannya."
+        },
+        {
+          "hanzi": "许多人在重阳节赏菊花、吃重阳糕。",
+          "pinyin": "xǔ duō rén zài chóng yáng jié shǎng jú huā, chī chóng yáng gāo.",
+          "id": "Banyak orang menikmati bunga krisan dan makan kue Chongyang saat festival."
+        },
+        {
+          "hanzi": "学校组织学生去看望社区里的老人。",
+          "pinyin": "xué xiào zǔ zhī xué shēng qù kàn wàng shè qū lǐ de lǎo rén.",
+          "id": "Sekolah mengorganisasi para siswa untuk mengunjungi para lansia di lingkungan masyarakat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "登高",
+          "pinyin": "dēng gāo",
+          "id": "naik ke tempat tinggi atau mendaki"
+        },
+        {
+          "hanzi": "赏菊",
+          "pinyin": "shǎng jú",
+          "id": "menikmati bunga krisan"
+        },
+        {
+          "hanzi": "茱萸",
+          "pinyin": "zhū yú",
+          "id": "tanaman zhuyu yang secara tradisional dikenakan atau dibawa"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Legenda Huan Jing adalah cerita rakyat yang dicatat dalam sumber tradisi, bukan laporan sejarah terverifikasi. Pemaknaan modern juga menonjolkan penghormatan kepada lansia.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Taizhou Information Center: https://en.zjtz.gov.cn/art/2015/10/25/art_1229022770_43464987.html; National Palace Museum: https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=6746; Visit Beijing: https://english.visitbeijing.com.cn/article/47OOHJQSMVv",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月初九",
+      "tanggal_masehi_kira_kira": "September–Oktober",
+      "asal_usul_legenda": "Versi populer: Huan Jing mengikuti peringatan gurunya, membawa keluarganya mendaki, mengenakan 茱萸, dan meminum arak krisan untuk menghindari bencana. Cerita ini dikaitkan dengan adat 登高, tetapi tidak membuktikan asal tunggal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mendaki bukit, gunung, atau menara untuk menikmati pemandangan musim gugur.",
+          "daerah": "berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Mengamati bunga krisan dan, dalam sebagian tradisi, meminum arak krisan.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Mengenakan atau membawa 茱萸 menurut kepercayaan tradisional untuk menghindari kesialan.",
+          "daerah": "tradisi klasik; praktik masa kini tidak seragam"
+        },
+        {
+          "kegiatan": "Mengunjungi dan menghormati orang lanjut usia dalam kegiatan sosial modern.",
+          "daerah": "seluruh Tiongkok"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "kue festival yang juga dikenal sebagai 花糕 atau 五色糕; bentuk dan bahan bervariasi",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "hanzi": "菊花酒",
+          "pinyin": "jú huā jiǔ",
+          "id": "arak yang dibuat atau diberi aroma bunga krisan",
+          "daerah": "tradisi historis di berbagai wilayah"
+        }
+      ],
+      "makna_filosofis": "Festival ini menghubungkan kesehatan, penghormatan kepada orang tua, dan penghargaan terhadap musim gugur. Dalam pemaknaan modern, perhatian kepada lansia menjadi tema sosial yang menonjol.",
+      "variasi_daerah": "Jenis 重阳糕 dan cara menikmatinya berbeda menurut daerah. Tradisi lama mengenakan 茱萸 tidak lagi dilakukan merata; sebagian komunitas lebih menekankan pendakian, bunga krisan, atau kegiatan untuk lansia."
+    },
+    {
+      "id": "FT-008",
+      "kategori": "FT",
+      "hanzi": "腊八节",
+      "hanzi_tradisional": null,
+      "pinyin": "là bā jié",
+      "arti_harfiah": "Festival Hari Kedelapan Bulan La",
+      "makna": "Festival pada hari kedelapan bulan kedua belas kalender lunar, menjelang rangkaian perayaan Tahun Baru Imlek. Tradisi yang paling dikenal adalah memasak 腊八粥; beberapa daerah memiliki makanan dan kebiasaan lokal lain.",
+      "asal_usul": "Versi populer: 腊八节 berkembang dari tradisi persembahan akhir tahun dan kemudian berhubungan dengan praktik Buddhis. Salah satu kisah mengaitkan tanggal ini dengan pencerahan Siddhartha Gautama dan bubur yang diberikan kepadanya. Ini salah satu lapisan tradisi, bukan penjelasan tunggal asal festival.",
+      "contoh": [
+        {
+          "hanzi": "腊八节到了，家家户户开始煮腊八粥。",
+          "pinyin": "là bā jié dào le, jiā jiā hù hù kāi shǐ zhǔ là bā zhōu.",
+          "id": "Saat Festival Laba tiba, keluarga-keluarga mulai memasak bubur Laba."
+        },
+        {
+          "hanzi": "这碗腊八粥里有米、豆子和红枣。",
+          "pinyin": "zhè wǎn là bā zhōu lǐ yǒu mǐ, dòu zi hé hóng zǎo.",
+          "id": "Semangkuk bubur Laba ini berisi beras, kacang-kacangan, dan kurma merah."
+        },
+        {
+          "hanzi": "北方一些地方会在腊八前后腌制腊八蒜。",
+          "pinyin": "běi fāng yī xiē dì fang huì zài là bā qián hòu yān zhì là bā suàn.",
+          "id": "Di sejumlah tempat di utara, orang mengawetkan bawang putih Laba menjelang atau sekitar festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "腊八粥",
+          "pinyin": "là bā zhōu",
+          "id": "bubur Laba dari biji-bijian, kacang, dan buah kering"
+        },
+        {
+          "hanzi": "腊八蒜",
+          "pinyin": "là bā suàn",
+          "id": "bawang putih yang diasamkan dengan cuka"
+        },
+        {
+          "hanzi": "腊月",
+          "pinyin": "là yuè",
+          "id": "bulan kedua belas kalender lunar"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Asal-usul festival memiliki beberapa lapisan, termasuk persembahan akhir tahun dan tradisi Buddhis. Kisah pencerahan Buddha pada hari ini adalah keyakinan tradisional, bukan konsensus sejarah tentang asal festival.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Shanghai Municipal Government: https://english.shanghai.gov.cn/en-LearnChinese/20250108/d8cfe4559df9418390e09583cc8259b7.html; Jinan Municipal Government: https://english.jinan.gov.cn/col108320/art/2025/art_108320_4787426.html; Visit Beijing: https://english.visitbeijing.com.cn/article/47OLPa03lKf; Cambridge University Press: https://assets.cambridge.org/97805211/86599/excerpt/9780521186599_excerpt.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "腊月初八",
+      "tanggal_masehi_kira_kira": "Desember–Januari",
+      "asal_usul_legenda": "Versi populer: tradisi 腊八粥 dihubungkan dengan kisah Buddhis bahwa Siddhartha Gautama menerima bubur sebelum mencapai pencerahan. Festival ini juga berakar pada tradisi persembahan dan doa panen akhir tahun; satu kisah tidak menjelaskan seluruh sejarahnya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memasak dan berbagi bubur dari beras, kacang-kacangan, biji-bijian, serta buah kering.",
+          "daerah": "berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Mengawetkan bawang putih dalam cuka untuk disajikan menjelang Imlek.",
+          "daerah": "Tiongkok utara, termasuk Beijing"
+        },
+        {
+          "kegiatan": "Membuat tahu Laba dengan mengeringkan tahu di bawah sinar matahari.",
+          "daerah": "Anhui"
+        },
+        {
+          "kegiatan": "Melakukan persembahan kepada leluhur atau berdoa untuk panen dan tahun mendatang.",
+          "daerah": "berbagai wilayah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "腊八粥",
+          "pinyin": "là bā zhōu",
+          "id": "bubur campuran beras, kacang-kacangan, biji-bijian, dan buah kering",
+          "daerah": "berbagai wilayah; bahan berbeda menurut daerah"
+        },
+        {
+          "hanzi": "腊八蒜",
+          "pinyin": "là bā suàn",
+          "id": "siung bawang putih direndam dalam cuka hingga berubah kehijauan",
+          "daerah": "terutama Tiongkok utara"
+        },
+        {
+          "hanzi": "腊八豆腐",
+          "pinyin": "là bā dòu fu",
+          "id": "tahu yang diasinkan atau dikeringkan sebagai kudapan tradisional",
+          "daerah": "Anhui"
+        }
+      ],
+      "makna_filosofis": "Festival ini menandai persiapan menuju tahun baru, rasa syukur atas hasil bumi, dan harapan akan kelimpahan. Praktik berbagi bubur juga memperlihatkan nilai kebersamaan.",
+      "variasi_daerah": "Bubur Laba tidak memiliki resep tunggal. Di Shanghai terdapat gaya manis maupun gurih; di sebagian Shaanxi dapat ditambah tahu dan daging, sedangkan di Sichuan terdapat variasi pedas. 腊八蒜 populer di utara dan 腊八豆腐 dikenal di Anhui."
+    },
+    {
+      "id": "FT-009",
+      "kategori": "FT",
+      "hanzi": "冬至",
+      "hanzi_tradisional": null,
+      "pinyin": "dōng zhì",
+      "arti_harfiah": "Titik Balik Musim Dingin",
+      "makna": "冬至 adalah salah satu dari 二十四节气 (24 istilah matahari), saat belahan bumi utara mengalami siang terpendek dan malam terpanjang. Dalam sejarah Tiongkok, hari ini juga menjadi kesempatan berkumpul, menyajikan makanan khusus, dan melakukan penghormatan kepada leluhur di sejumlah masa dan wilayah.",
+      "asal_usul": "冬至 bukan festival dengan satu legenda asal-usul. Perayaan dan ritualnya berkembang dari pengetahuan kalender matahari, pengamatan pergantian musim, serta kebiasaan istana dan masyarakat untuk beristirahat, berkumpul, atau mempersembahkan penghormatan kepada langit dan leluhur.",
+      "contoh": [
+        {
+          "hanzi": "冬至是一年中白天最短的一天。",
+          "pinyin": "dōng zhì shì yī nián zhōng bái tiān zuì duǎn de yī tiān.",
+          "id": "Dongzhi merupakan hari dengan waktu siang terpendek dalam setahun."
+        },
+        {
+          "hanzi": "北方很多家庭在冬至吃饺子。",
+          "pinyin": "běi fāng hěn duō jiā tíng zài dōng zhì chī jiǎo zi.",
+          "id": "Banyak keluarga di wilayah utara makan jiaozi saat Dongzhi."
+        },
+        {
+          "hanzi": "在上海，有些人会在冬至吃汤圆。",
+          "pinyin": "zài shàng hǎi, yǒu xiē rén huì zài dōng zhì chī tāng yuán.",
+          "id": "Di Shanghai, sebagian orang makan tangyuan saat Dongzhi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "二十四节气",
+          "pinyin": "èr shí sì jié qì",
+          "id": "dua puluh empat istilah matahari dalam kalender tradisional Tiongkok"
+        },
+        {
+          "hanzi": "数九",
+          "pinyin": "shǔ jiǔ",
+          "id": "menghitung rangkaian sembilan hari setelah Dongzhi"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "melakukan penghormatan atau persembahan kepada leluhur"
+        }
+      ],
+      "tema": [
+        "alam",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "冬至 ditentukan oleh posisi matahari dalam sistem 节气, bukan tanggal lunar tetap. Karena itu tanggal_lunar diisi null. Tanggal Masehi biasanya sekitar 21–23 Desember; jangan memaksakan tanggal lunar tertentu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "The State Council of the PRC: https://english.www.gov.cn/news/topnews/202212/22/content_WS63a4154fc6d0a757729e4af1.html; China National Intellectual Property Administration: https://english.cnipa.gov.cn/module/download/down.jsp?colID=3261&i_ID=186082; Cambridge University Press: https://assets.cambridge.org/97805211/86599/excerpt/9780521186599_excerpt.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 21–23 Desember",
+      "asal_usul_legenda": "Tidak ada satu legenda asal-usul yang dapat dipastikan untuk 冬至. Hari ini mengikuti titik balik tahunan dalam kalender matahari dan sejak lama dipandang penting dalam penanggalan serta ritual Tiongkok. Pada sejumlah dinasti, penghormatan kepada langit dan leluhur dilakukan pada hari ini.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Berkumpul dan menyantap hidangan khusus keluarga pada titik balik musim dingin.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Menyantap 饺子 sebagai hidangan musiman.",
+          "daerah": "Tiongkok utara"
+        },
+        {
+          "kegiatan": "Menyantap 汤圆 atau makanan berbahan beras ketan.",
+          "daerah": "Shanghai dan sejumlah wilayah selatan"
+        },
+        {
+          "kegiatan": "Melakukan persembahan kepada leluhur dalam tradisi tertentu.",
+          "daerah": "berbagai wilayah dan komunitas keluarga"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "pangsit berisi yang direbus atau dimasak dengan cara lain",
+          "daerah": "Tiongkok utara"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "bola ketan berisi yang disajikan dalam kuah",
+          "daerah": "Shanghai dan sejumlah wilayah selatan"
+        },
+        {
+          "hanzi": "馄饨",
+          "pinyin": "hún tún",
+          "id": "pangsit tipis berisi yang disajikan dalam kuah",
+          "daerah": "Suzhou, Jiangsu"
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "kue beras ketan yang dapat dimasak dengan cara berbeda",
+          "daerah": "Hangzhou, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "冬至 menandai titik balik siklus matahari: setelah hari terpendek, panjang siang berangsur bertambah. Dalam kebudayaan keluarga, makan bersama dan penghormatan leluhur menegaskan kesinambungan serta kebersamaan.",
+      "variasi_daerah": "Pilihan makanan berbeda: jiaozi populer di utara, tangyuan di Shanghai dan sejumlah wilayah selatan, wonton di Suzhou, serta kue beras di Hangzhou. Tradisi persembahan leluhur juga tidak seragam."
+    },
+    {
+      "id": "FT-010",
+      "kategori": "FT",
+      "hanzi": "中元节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng yuán jié",
+      "arti_harfiah": "Festival Pertengahan Yuan",
+      "makna": "Perayaan tanggal lima belas bulan ketujuh kalender lunar yang berkaitan dengan penghormatan kepada leluhur, doa bagi arwah yang telah meninggal, dan ritual keagamaan Tao maupun Buddhis. Bentuk pelaksanaannya beragam menurut komunitas dan daerah.",
+      "asal_usul": "Versi populer: dalam tradisi Tao, 中元 merupakan salah satu dari 三元节 (tiga perayaan Yuan) dan dikaitkan dengan hari kelahiran 地官大帝, penguasa bumi yang dipercaya dapat mengampuni kesalahan. Tradisi Buddhis 盂兰盆节 juga berkembang pada bulan ketujuh dan berhubungan dengan persembahan bagi orang tua yang telah meninggal. Praktik sekarang terbentuk dari pertemuan beberapa tradisi.",
+      "contoh": [
+        {
+          "hanzi": "中元节时，一些家庭会祭拜祖先。",
+          "pinyin": "zhōng yuán jié shí, yī xiē jiā tíng huì jì bài zǔ xiān.",
+          "id": "Saat Festival Zhongyuan, sebagian keluarga melakukan penghormatan kepada leluhur."
+        },
+        {
+          "hanzi": "社区在中元节举行普渡仪式。",
+          "pinyin": "shè qū zài zhōng yuán jié jǔ xíng pǔ dù yí shì.",
+          "id": "Komunitas mengadakan ritual Pudu saat Festival Zhongyuan."
+        },
+        {
+          "hanzi": "不同地区的中元节习俗并不完全相同。",
+          "pinyin": "bù tóng dì qū de zhōng yuán jié xí sú bìng bù wán quán xiāng tóng.",
+          "id": "Kebiasaan Festival Zhongyuan tidak sepenuhnya sama di berbagai daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "普渡",
+          "pinyin": "pǔ dù",
+          "id": "ritual doa dan persembahan bagi arwah menurut kepercayaan setempat"
+        },
+        {
+          "hanzi": "盂兰盆节",
+          "pinyin": "yú lán pén jié",
+          "id": "perayaan Buddhis Ullambana pada bulan ketujuh"
+        },
+        {
+          "hanzi": "地官大帝",
+          "pinyin": "dì guān dà dì",
+          "id": "dewa penguasa bumi dalam tradisi Tao"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "中元节 berkaitan dengan kepercayaan Tao, Buddhis, dan praktik rakyat. Istilah seperti arwah lapar dan gerbang dunia arwah adalah bagian dari kosmologi tradisional, bukan fakta empiris. Ritual di Taiwan, Singapura, dan wilayah Tiongkok dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Singapore Chinese Cultural Centre: https://culturepaedia.singaporeccc.org.sg/social-practices/zhong-yuan-festival-hungry-ghost-festival/; Taiwan Tourism Administration: https://eng.taiwan.net.tw/m1.aspx?sno=0002020; Singapore Chinese Cultural Centre: https://cdn.singaporen.sg/sccc-singaporen-2024/wp-content/uploads/2025/09/22111604/Singapore-Chinese-Cultural-Centre_Zhongyuan-Panels.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十五",
+      "tanggal_masehi_kira_kira": "Juli–Agustus",
+      "asal_usul_legenda": "Versi populer: tradisi Tao menghubungkan tanggal lima belas bulan ketujuh dengan 中元 dan 地官大帝, sementara tradisi Buddhis mengaitkan bulan itu dengan 盂兰盆节 serta kisah penyelamatan arwah ibu oleh murid Buddha. Tradisi keluarga, kuil, dan komunitas berkembang dengan bentuk berbeda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga menyiapkan persembahan dan berdoa untuk leluhur yang telah meninggal.",
+          "daerah": "berbagai komunitas Tionghoa; tanggal ritual keluarga dapat berbeda"
+        },
+        {
+          "kegiatan": "Mengadakan 普渡, ritual komunitas untuk mendoakan dan memberi persembahan kepada arwah yang tidak memiliki keluarga pengurus menurut keyakinan setempat.",
+          "daerah": "Taiwan, Singapura, dan komunitas Tionghoa Asia Tenggara"
+        },
+        {
+          "kegiatan": "Kuil Tao atau Buddhis mengadakan upacara doa sesuai tradisinya.",
+          "daerah": "wilayah dengan komunitas Tao dan Buddhis"
+        },
+        {
+          "kegiatan": "Mengadakan pertunjukan opera atau kegiatan komunitas selama bulan ketujuh.",
+          "daerah": "sejumlah komunitas Hokkien, Kanton, dan Teochew di Singapura serta Asia Tenggara"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "供品",
+          "pinyin": "gòng pǐn",
+          "id": "makanan atau benda persembahan, misalnya buah, hidangan matang, dan kue; bukan satu resep baku",
+          "daerah": "berbagai komunitas; jenis persembahan berbeda"
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐ guǒ",
+          "id": "buah-buahan yang disiapkan sebagai persembahan",
+          "daerah": "berbagai komunitas"
+        },
+        {
+          "hanzi": "糕饼",
+          "pinyin": "gāo bǐng",
+          "id": "kue dan penganan yang disiapkan sebagai persembahan atau dibagikan",
+          "daerah": "berbagai komunitas"
+        }
+      ],
+      "makna_filosofis": "Festival ini mencerminkan kewajiban mengingat leluhur, belas kasih kepada mereka yang telah meninggal, serta tanggung jawab sosial komunitas terhadap orang yang tidak memiliki keluarga yang mengurus ritualnya.",
+      "variasi_daerah": "Ritual keluarga dapat berlangsung pada tanggal lima belas atau enam belas, sementara upacara komunitas di sejumlah tempat berlangsung sepanjang bulan ketujuh. Keelung di Taiwan memiliki perayaan Zhongyuan sekitar satu bulan; praktik di Singapura dan Asia Tenggara juga mencakup pertunjukan dan organisasi komunitas."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "中元节",
+  "catatan_batch": "Batch produksi FT kedua berisi lima perayaan yang tidak mengulang FT Batch 01: 元宵节, 重阳节, 腊八节, 冬至, dan 中元节. 冬至 mengikuti istilah matahari dalam 二十四节气, sehingga tanggal_lunar diisi null dan tanggal Masehi diperkirakan sekitar 21–23 Desember. Asal-usul legenda ditandai sebagai versi populer. Makanan dan adat lokal diberi keterangan daerah; untuk 中元节, kolom makanan menjelaskan persembahan, bukan hidangan festival baku."
+}
