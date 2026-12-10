@@ -12,32 +12,93 @@
       "makna": "Perayaan Tahun Baru berdasarkan kalender lunisolar Tiongkok yang menandai pergantian tahun, reuni keluarga, dan awal siklus baru.",
       "asal_usul": "Versi populer: cerita rakyat mengisahkan makhluk bernama 年 yang datang mengganggu penduduk, lalu diusir dengan bunyi keras, cahaya, dan warna merah. Cerita ini membantu menjelaskan beberapa simbol perayaan, tetapi bukan bukti sejarah tunggal tentang asal-usul 春节. Perayaan tahun baru sendiri berkembang melalui praktik kalender, ritual, dan kebiasaan masyarakat selama berabad-abad.",
       "contoh": [
-        {"hanzi": "春节前，家人一起打扫房子并贴春联。", "pinyin": "chūn jié qián, jiā rén yī qǐ dǎ sǎo fáng zi bìng tiē chūn lián.", "id": "Menjelang Tahun Baru Imlek, keluarga membersihkan rumah bersama dan memasang kuplet musim semi."},
-        {"hanzi": "很多在外地工作的人会在春节回家团聚。", "pinyin": "hěn duō zài wài dì gōng zuò de rén huì zài chūn jié huí jiā tuán jù.", "id": "Banyak orang yang bekerja di luar kota akan pulang untuk berkumpul bersama keluarga saat Tahun Baru Imlek."},
-        {"hanzi": "春节期间，孩子们常收到长辈给的红包。", "pinyin": "chūn jié qī jiān, hái zi men cháng shōu dào zhǎng bèi gěi de hóng bāo.", "id": "Selama Tahun Baru Imlek, anak-anak sering menerima angpao dari orang yang lebih tua."}
+        {
+          "hanzi": "春节前，家人一起打扫房子并贴春联。",
+          "pinyin": "chūn jié qián, jiā rén yī qǐ dǎ sǎo fáng zi bìng tiē chūn lián.",
+          "id": "Menjelang Tahun Baru Imlek, keluarga membersihkan rumah bersama dan memasang kuplet musim semi."
+        },
+        {
+          "hanzi": "很多在外地工作的人会在春节回家团聚。",
+          "pinyin": "hěn duō zài wài dì gōng zuò de rén huì zài chūn jié huí jiā tuán jù.",
+          "id": "Banyak orang yang bekerja di luar kota akan pulang untuk berkumpul bersama keluarga saat Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "春节期间，孩子们常收到长辈给的红包。",
+          "pinyin": "chūn jié qī jiān, hái zi men cháng shōu dào zhǎng bèi gěi de hóng bāo.",
+          "id": "Selama Tahun Baru Imlek, anak-anak sering menerima angpao dari orang yang lebih tua."
+        }
       ],
-      "kata_kunci": [{"hanzi": "春联", "pinyin": "chūn lián", "id": "kuplet musim semi"}, {"hanzi": "年画", "pinyin": "nián huà", "id": "lukisan Tahun Baru"}, {"hanzi": "团圆", "pinyin": "tuán yuán", "id": "berkumpul kembali sebagai keluarga"}],
-      "tema": ["keluarga", "budaya_tradisi"],
+      "kata_kunci": [
+        {
+          "hanzi": "春联",
+          "pinyin": "chūn lián",
+          "id": "kuplet musim semi"
+        },
+        {
+          "hanzi": "年画",
+          "pinyin": "nián huà",
+          "id": "lukisan Tahun Baru"
+        },
+        {
+          "hanzi": "团圆",
+          "pinyin": "tuán yuán",
+          "id": "berkumpul kembali sebagai keluarga"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi"
+      ],
       "tingkat": "pemula",
       "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初一",
       "tanggal_masehi_kira_kira": "akhir Januari–Februari",
       "asal_usul_legenda": "Versi populer: makhluk bernama 年 konon mengganggu penduduk menjelang tahun baru. Penduduk mengusirnya dengan bunyi keras, cahaya, dan warna merah. Cerita ini merupakan legenda penjelas simbol perayaan, bukan fakta sejarah yang telah dibuktikan sebagai asal tunggal 春节.",
       "adat_dan_kegiatan": [
-        {"kegiatan": "Membersihkan rumah, memasang dekorasi merah, dan menempelkan 春联 menjelang tahun baru.", "daerah": "umum"},
-        {"kegiatan": "Reuni keluarga dan makan malam malam tahun baru.", "daerah": "umum"},
-        {"kegiatan": "Memberikan 红包 kepada anak-anak atau anggota keluarga yang lebih muda.", "daerah": "umum"},
-        {"kegiatan": "Makan 饺子 pada malam tahun baru merupakan kebiasaan yang menonjol di banyak wilayah utara.", "daerah": "Tiongkok utara"},
-        {"kegiatan": "Menyajikan 年糕 atau hidangan beras ketan tertentu lebih menonjol di sejumlah wilayah selatan.", "daerah": "Tiongkok selatan"}
+        {
+          "kegiatan": "Membersihkan rumah, memasang dekorasi merah, dan menempelkan 春联 menjelang tahun baru.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Reuni keluarga dan makan malam malam tahun baru.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Memberikan 红包 kepada anak-anak atau anggota keluarga yang lebih muda.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Makan 饺子 pada malam tahun baru merupakan kebiasaan yang menonjol di banyak wilayah utara.",
+          "daerah": "Tiongkok utara"
+        },
+        {
+          "kegiatan": "Menyajikan 年糕 atau hidangan beras ketan tertentu lebih menonjol di sejumlah wilayah selatan.",
+          "daerah": "Tiongkok selatan"
+        }
       ],
       "makanan_khas": [
-        {"hanzi": "饺子", "pinyin": "jiǎo zi", "id": "pangsit rebus", "daerah": "Tiongkok utara"},
-        {"hanzi": "年糕", "pinyin": "nián gāo", "id": "kue beras ketan", "daerah": "Tiongkok selatan dan wilayah lain dengan variasi lokal"},
-        {"hanzi": "汤圆", "pinyin": "tāng yuán", "id": "bola ketan berisi manis", "daerah": "berbagai wilayah, lebih khas untuk 元宵节"}
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "pangsit rebus",
+          "daerah": "Tiongkok utara"
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "kue beras ketan",
+          "daerah": "Tiongkok selatan dan wilayah lain dengan variasi lokal"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "bola ketan berisi manis",
+          "daerah": "berbagai wilayah, lebih khas untuk 元宵节"
+        }
       ],
       "makna_filosofis": "春节 menekankan pembaruan, kesinambungan keluarga, penghormatan kepada leluhur, dan harapan baik untuk tahun yang baru.",
       "variasi_daerah": "Kebiasaan makanan, kunjungan keluarga, pertunjukan, dan dekorasi berbeda menurut wilayah. 饺子 lebih menonjol di utara, sedangkan berbagai kue beras dan hidangan ketan lebih banyak dijumpai di sejumlah wilayah selatan."
@@ -52,30 +113,83 @@
       "makna": "Hari untuk mengenang leluhur dan merawat makam, yang juga berhubungan dengan datangnya musim semi dan kegiatan di alam terbuka.",
       "asal_usul": "Versi populer: legenda Jie Zitui sering dikaitkan dengan asal-usul kegiatan mengenang dan menghormati orang yang telah meninggal. Namun hubungan sejarah antara legenda tersebut dan seluruh praktik 清明节 tidak dapat dipastikan sebagai satu asal tunggal. Hari ini juga berhubungan dengan istilah matahari 清明 dalam sistem 二十四节气.",
       "contoh": [
-        {"hanzi": "清明节时，许多家庭会去扫墓。", "pinyin": "qīng míng jié shí, xǔ duō jiā tíng huì qù sǎo mù.", "id": "Saat Festival Qingming, banyak keluarga pergi membersihkan makam."},
-        {"hanzi": "我们在清明节向祖先表达怀念。", "pinyin": "wǒ men zài qīng míng jié xiàng zǔ xiān biǎo dá huái niàn.", "id": "Saat Qingming, kami menyampaikan rasa rindu dan penghormatan kepada leluhur."},
-        {"hanzi": "天气好的时候，有些人会在清明节前后踏青。", "pinyin": "tiān qì hǎo de shí hou, yǒu xiē rén huì zài qīng míng jié qián hòu tà qīng.", "id": "Saat cuaca baik, sebagian orang melakukan tamasya musim semi di sekitar Festival Qingming."}
+        {
+          "hanzi": "清明节时，许多家庭会去扫墓。",
+          "pinyin": "qīng míng jié shí, xǔ duō jiā tíng huì qù sǎo mù.",
+          "id": "Saat Festival Qingming, banyak keluarga pergi membersihkan makam."
+        },
+        {
+          "hanzi": "我们在清明节向祖先表达怀念。",
+          "pinyin": "wǒ men zài qīng míng jié xiàng zǔ xiān biǎo dá huái niàn.",
+          "id": "Saat Qingming, kami menyampaikan rasa rindu dan penghormatan kepada leluhur."
+        },
+        {
+          "hanzi": "天气好的时候，有些人会在清明节前后踏青。",
+          "pinyin": "tiān qì hǎo de shí hou, yǒu xiē rén huì zài qīng míng jié qián hòu tà qīng.",
+          "id": "Saat cuaca baik, sebagian orang melakukan tamasya musim semi di sekitar Festival Qingming."
+        }
       ],
-      "kata_kunci": [{"hanzi": "扫墓", "pinyin": "sǎo mù", "id": "membersihkan makam"}, {"hanzi": "祭祖", "pinyin": "jì zǔ", "id": "melakukan penghormatan atau persembahan kepada leluhur"}, {"hanzi": "踏青", "pinyin": "tà qīng", "id": "berjalan-jalan menikmati alam pada musim semi"}],
-      "tema": ["keluarga", "budaya_tradisi"],
+      "kata_kunci": [
+        {
+          "hanzi": "扫墓",
+          "pinyin": "sǎo mù",
+          "id": "membersihkan makam"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "melakukan penghormatan atau persembahan kepada leluhur"
+        },
+        {
+          "hanzi": "踏青",
+          "pinyin": "tà qīng",
+          "id": "berjalan-jalan menikmati alam pada musim semi"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi"
+      ],
       "tingkat": "menengah",
       "catatan": "清明节 mengikuti istilah matahari 清明, bukan tanggal lunar tetap. Karena itu tanggal_lunar diisi null. Praktik penghormatan leluhur juga berbeda menurut keluarga, daerah, dan kepercayaan.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "British Council, Year of the Snake Education Pack: https://www.britishcouncil.org/sites/default/files/year_of_the_snake_education_pack.pdf; TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "sekitar 4–6 April",
       "asal_usul_legenda": "Versi populer: kisah Jie Zitui dikaitkan dengan tradisi mengenang orang yang telah meninggal. Kisah tersebut merupakan legenda populer dan tidak boleh diperlakukan sebagai bukti sejarah bahwa semua adat 清明节 berasal dari satu peristiwa.",
       "adat_dan_kegiatan": [
-        {"kegiatan": "Membersihkan makam, merapikan area pemakaman, dan memberi penghormatan kepada leluhur.", "daerah": "umum"},
-        {"kegiatan": "Membawa bunga atau persembahan sesuai kebiasaan keluarga dan setempat.", "daerah": "umum"},
-        {"kegiatan": "Berjalan-jalan menikmati alam musim semi setelah kegiatan keluarga.", "daerah": "berbagai wilayah"},
-        {"kegiatan": "Menyantap 青团, kue ketan berwarna hijau, pada sejumlah komunitas.", "daerah": "wilayah Jiangnan dan sebagian Tiongkok timur"}
+        {
+          "kegiatan": "Membersihkan makam, merapikan area pemakaman, dan memberi penghormatan kepada leluhur.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Membawa bunga atau persembahan sesuai kebiasaan keluarga dan setempat.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Berjalan-jalan menikmati alam musim semi setelah kegiatan keluarga.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Menyantap 青团, kue ketan berwarna hijau, pada sejumlah komunitas.",
+          "daerah": "wilayah Jiangnan dan sebagian Tiongkok timur"
+        }
       ],
       "makanan_khas": [
-        {"hanzi": "青团", "pinyin": "qīng tuán", "id": "kue ketan hijau yang umumnya memakai sari tumbuhan hijau dan isian", "daerah": "Jiangnan dan sebagian Tiongkok timur"},
-        {"hanzi": "馓子", "pinyin": "sǎn zi", "id": "makanan adonan goreng berbentuk pilinan atau helaian", "daerah": "sejumlah wilayah utara dan barat laut"}
+        {
+          "hanzi": "青团",
+          "pinyin": "qīng tuán",
+          "id": "kue ketan hijau yang umumnya memakai sari tumbuhan hijau dan isian",
+          "daerah": "Jiangnan dan sebagian Tiongkok timur"
+        },
+        {
+          "hanzi": "馓子",
+          "pinyin": "sǎn zi",
+          "id": "makanan adonan goreng berbentuk pilinan atau helaian",
+          "daerah": "sejumlah wilayah utara dan barat laut"
+        }
       ],
       "makna_filosofis": "清明节 menonjolkan ingatan lintas generasi, rasa hormat kepada leluhur, dan hubungan manusia dengan perubahan musim.",
       "variasi_daerah": "Bentuk penghormatan makam dan makanan khas berbeda menurut daerah. 青团 lebih dikenal di kawasan Jiangnan, sedangkan jenis makanan dan adat lain berkembang di wilayah berbeda."
@@ -90,30 +204,84 @@
       "makna": "Festival pada hari kelima bulan kelima lunar yang memiliki beragam tradisi, termasuk perlombaan perahu naga, makanan 粽子, dan praktik perlindungan kesehatan dalam budaya rakyat.",
       "asal_usul": "Versi populer: 端午节 sering dikaitkan dengan kisah penyair Qu Yuan yang menurut legenda menenggelamkan diri di Sungai Miluo. Masyarakat konon melempar makanan ke sungai dan mendayung perahu untuk mengenangnya. Namun festival ini memiliki lapisan tradisi yang lebih luas dan tidak dapat dijelaskan hanya melalui satu legenda.",
       "contoh": [
-        {"hanzi": "端午节时，河边常举行龙舟比赛。", "pinyin": "duān wǔ jié shí, hé biān cháng jǔ xíng lóng zhōu bǐ sài.", "id": "Saat Festival Duanwu, perlombaan perahu naga sering diadakan di tepi sungai."},
-        {"hanzi": "奶奶每年端午节都会包粽子。", "pinyin": "nǎi nai měi nián duān wǔ jié dōu huì bāo zòng zi.", "id": "Setiap tahun saat Festival Duanwu, nenek membuat zongzi."},
-        {"hanzi": "学校介绍端午节时，也讲了屈原的传说。", "pinyin": "xué xiào jiè shào duān wǔ jié shí, yě jiǎng le Qū Yuán de chuán shuō.", "id": "Saat memperkenalkan Festival Duanwu, sekolah juga menceritakan legenda Qu Yuan."}
+        {
+          "hanzi": "端午节时，河边常举行龙舟比赛。",
+          "pinyin": "duān wǔ jié shí, hé biān cháng jǔ xíng lóng zhōu bǐ sài.",
+          "id": "Saat Festival Duanwu, perlombaan perahu naga sering diadakan di tepi sungai."
+        },
+        {
+          "hanzi": "奶奶每年端午节都会包粽子。",
+          "pinyin": "nǎi nai měi nián duān wǔ jié dōu huì bāo zòng zi.",
+          "id": "Setiap tahun saat Festival Duanwu, nenek membuat zongzi."
+        },
+        {
+          "hanzi": "学校介绍端午节时，也讲了屈原的传说。",
+          "pinyin": "xué xiào jiè shào duān wǔ jié shí, yě jiǎng le Qū Yuán de chuán shuō.",
+          "id": "Saat memperkenalkan Festival Duanwu, sekolah juga menceritakan legenda Qu Yuan."
+        }
       ],
-      "kata_kunci": [{"hanzi": "龙舟", "pinyin": "lóng zhōu", "id": "perahu naga"}, {"hanzi": "粽子", "pinyin": "zòng zi", "id": "makanan ketan berbungkus daun"}, {"hanzi": "屈原", "pinyin": "Qū Yuán", "id": "penyair dan pejabat negara Chu"}],
-      "tema": ["budaya_tradisi", "makanan", "politik_sejarah"],
+      "kata_kunci": [
+        {
+          "hanzi": "龙舟",
+          "pinyin": "lóng zhōu",
+          "id": "perahu naga"
+        },
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "makanan ketan berbungkus daun"
+        },
+        {
+          "hanzi": "屈原",
+          "pinyin": "Qū Yuán",
+          "id": "penyair dan pejabat negara Chu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "politik_sejarah"
+      ],
       "tingkat": "menengah",
       "catatan": "Legenda Qu Yuan sangat terkenal, tetapi asal-usul festival memiliki banyak lapisan tradisi; jangan menyederhanakan seluruh sejarahnya menjadi satu peristiwa.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
       "keyakinan": "yakin",
       "tanggal_lunar": "五月初五",
       "tanggal_masehi_kira_kira": "akhir Mei–Juni",
       "asal_usul_legenda": "Versi populer: penyair Qu Yuan dikisahkan menenggelamkan diri di Sungai Miluo. Penduduk mendayung perahu dan melempar makanan ke sungai untuk mengenangnya. Kisah ini merupakan salah satu legenda yang melekat pada 端午节, bukan penjelasan tunggal yang telah membuktikan seluruh asal-usul festival.",
       "adat_dan_kegiatan": [
-        {"kegiatan": "Mengadakan perlombaan perahu naga.", "daerah": "berbagai wilayah sungai dan danau, dengan tradisi kuat di selatan Tiongkok"},
-        {"kegiatan": "Membuat dan menyantap 粽子.", "daerah": "umum, dengan bentuk dan isian berbeda menurut daerah"},
-        {"kegiatan": "Menggantung 艾草 atau 菖蒲 dalam sebagian tradisi rakyat.", "daerah": "berbagai wilayah"},
-        {"kegiatan": "Mengenang Qu Yuan melalui cerita, kegiatan budaya, atau perlombaan perahu.", "daerah": "terutama kawasan yang mengembangkan tradisi terkait Qu Yuan"}
+        {
+          "kegiatan": "Mengadakan perlombaan perahu naga.",
+          "daerah": "berbagai wilayah sungai dan danau, dengan tradisi kuat di selatan Tiongkok"
+        },
+        {
+          "kegiatan": "Membuat dan menyantap 粽子.",
+          "daerah": "umum, dengan bentuk dan isian berbeda menurut daerah"
+        },
+        {
+          "kegiatan": "Menggantung 艾草 atau 菖蒲 dalam sebagian tradisi rakyat.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Mengenang Qu Yuan melalui cerita, kegiatan budaya, atau perlombaan perahu.",
+          "daerah": "terutama kawasan yang mengembangkan tradisi terkait Qu Yuan"
+        }
       ],
       "makanan_khas": [
-        {"hanzi": "粽子", "pinyin": "zòng zi", "id": "ketan berisi yang dibungkus daun dan dimasak", "daerah": "utara dan selatan dengan variasi isian serta bentuk"},
-        {"hanzi": "咸鸭蛋", "pinyin": "xián yā dàn", "id": "telur bebek asin", "daerah": "berbagai wilayah, sering disajikan bersama hidangan festival"}
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "ketan berisi yang dibungkus daun dan dimasak",
+          "daerah": "utara dan selatan dengan variasi isian serta bentuk"
+        },
+        {
+          "hanzi": "咸鸭蛋",
+          "pinyin": "xián yā dàn",
+          "id": "telur bebek asin",
+          "daerah": "berbagai wilayah, sering disajikan bersama hidangan festival"
+        }
       ],
       "makna_filosofis": "Festival ini menggabungkan ingatan terhadap tokoh dan kisah masa lalu, solidaritas komunitas, serta harapan akan keselamatan dan kesehatan.",
       "variasi_daerah": "Bentuk 粽子 berbeda: variasi manis lebih dikenal di sejumlah wilayah utara, sedangkan variasi gurih dengan isian daging atau kacang lebih banyak dijumpai di sejumlah wilayah selatan. Tradisi perahu naga juga sangat dipengaruhi kondisi sungai dan komunitas setempat."
@@ -128,31 +296,90 @@
       "makna": "Perayaan pada tanggal lima belas bulan kedelapan lunar yang berhubungan dengan bulan purnama, reuni keluarga, dan rasa syukur atas hasil panen.",
       "asal_usul": "Versi populer: legenda Chang'e yang terbang ke bulan sering diceritakan dalam kaitannya dengan 中秋节. Kisah Hou Yi dan Chang'e memiliki beberapa versi dan merupakan bagian dari tradisi legenda, bukan bukti tunggal tentang asal sejarah festival.",
       "contoh": [
-        {"hanzi": "中秋节晚上，家人常一起赏月。", "pinyin": "zhōng qiū jié wǎn shàng, jiā rén cháng yī qǐ shǎng yuè.", "id": "Pada malam Festival Pertengahan Musim Gugur, keluarga sering menikmati pemandangan bulan bersama."},
-        {"hanzi": "我们给外地的亲戚寄了中秋节月饼。", "pinyin": "wǒ men gěi wài dì de qīn qi jì le zhōng qiū jié yuè bǐng.", "id": "Kami mengirim kue bulan Festival Pertengahan Musim Gugur kepada kerabat yang tinggal di luar kota."},
-        {"hanzi": "中秋节让许多人想起团圆和家乡。", "pinyin": "zhōng qiū jié ràng xǔ duō rén xiǎng qǐ tuán yuán hé jiā xiāng.", "id": "Festival Pertengahan Musim Gugur membuat banyak orang teringat pada reuni keluarga dan kampung halaman."}
+        {
+          "hanzi": "中秋节晚上，家人常一起赏月。",
+          "pinyin": "zhōng qiū jié wǎn shàng, jiā rén cháng yī qǐ shǎng yuè.",
+          "id": "Pada malam Festival Pertengahan Musim Gugur, keluarga sering menikmati pemandangan bulan bersama."
+        },
+        {
+          "hanzi": "我们给外地的亲戚寄了中秋节月饼。",
+          "pinyin": "wǒ men gěi wài dì de qīn qi jì le zhōng qiū jié yuè bǐng.",
+          "id": "Kami mengirim kue bulan Festival Pertengahan Musim Gugur kepada kerabat yang tinggal di luar kota."
+        },
+        {
+          "hanzi": "中秋节让许多人想起团圆和家乡。",
+          "pinyin": "zhōng qiū jié ràng xǔ duō rén xiǎng qǐ tuán yuán hé jiā xiāng.",
+          "id": "Festival Pertengahan Musim Gugur membuat banyak orang teringat pada reuni keluarga dan kampung halaman."
+        }
       ],
-      "kata_kunci": [{"hanzi": "赏月", "pinyin": "shǎng yuè", "id": "menikmati pemandangan bulan"}, {"hanzi": "月饼", "pinyin": "yuè bǐng", "id": "kue bulan"}, {"hanzi": "团圆", "pinyin": "tuán yuán", "id": "reuni keluarga"}],
-      "tema": ["keluarga", "budaya_tradisi", "alam"],
+      "kata_kunci": [
+        {
+          "hanzi": "赏月",
+          "pinyin": "shǎng yuè",
+          "id": "menikmati pemandangan bulan"
+        },
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "kue bulan"
+        },
+        {
+          "hanzi": "团圆",
+          "pinyin": "tuán yuán",
+          "id": "reuni keluarga"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "alam"
+      ],
       "tingkat": "pemula",
       "catatan": "Kue bulan dan tradisi menikmati bulan sangat dikenal, tetapi bentuk makanan dan kegiatan berbeda menurut daerah serta komunitas.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月十五",
       "tanggal_masehi_kira_kira": "September–awal Oktober",
       "asal_usul_legenda": "Versi populer: Chang'e meminum ramuan keabadian dan terbang ke bulan, sementara Hou Yi tertinggal di bumi. Kisah ini memiliki beberapa versi dan berfungsi sebagai legenda yang sering diceritakan saat 中秋节, bukan fakta sejarah yang dapat dipastikan.",
       "adat_dan_kegiatan": [
-        {"kegiatan": "Berkumpul bersama keluarga dan menikmati bulan purnama.", "daerah": "umum"},
-        {"kegiatan": "Memberi dan menyantap 月饼.", "daerah": "umum"},
-        {"kegiatan": "Menyajikan buah musim gugur dan teh saat berkumpul.", "daerah": "berbagai wilayah"},
-        {"kegiatan": "Mengadakan pertunjukan lentera atau kegiatan lokal terkait bulan.", "daerah": "bervariasi menurut kota dan komunitas"}
+        {
+          "kegiatan": "Berkumpul bersama keluarga dan menikmati bulan purnama.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Memberi dan menyantap 月饼.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Menyajikan buah musim gugur dan teh saat berkumpul.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Mengadakan pertunjukan lentera atau kegiatan lokal terkait bulan.",
+          "daerah": "bervariasi menurut kota dan komunitas"
+        }
       ],
       "makanan_khas": [
-        {"hanzi": "月饼", "pinyin": "yuè bǐng", "id": "kue bulan dengan kulit dan isian yang beragam", "daerah": "umum dengan gaya Kanton, Suzhou, Beijing, dan variasi lain"},
-        {"hanzi": "桂花糕", "pinyin": "guì huā gāo", "id": "kue beraroma bunga osmanthus", "daerah": "sejumlah wilayah Jiangnan dan Tiongkok timur"},
-        {"hanzi": "芋头", "pinyin": "yù tou", "id": "talas yang diolah sebagai hidangan musiman", "daerah": "sejumlah wilayah selatan"}
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "kue bulan dengan kulit dan isian yang beragam",
+          "daerah": "umum dengan gaya Kanton, Suzhou, Beijing, dan variasi lain"
+        },
+        {
+          "hanzi": "桂花糕",
+          "pinyin": "guì huā gāo",
+          "id": "kue beraroma bunga osmanthus",
+          "daerah": "sejumlah wilayah Jiangnan dan Tiongkok timur"
+        },
+        {
+          "hanzi": "芋头",
+          "pinyin": "yù tou",
+          "id": "talas yang diolah sebagai hidangan musiman",
+          "daerah": "sejumlah wilayah selatan"
+        }
       ],
       "makna_filosofis": "Bulan purnama menjadi lambang keutuhan dan reuni, sedangkan pertemuan keluarga menegaskan ikatan kekerabatan dan rasa syukur.",
       "variasi_daerah": "Gaya 月饼 berbeda menurut daerah, misalnya gaya Kanton, Suzhou, dan Beijing. Jenis makanan pendamping dan kegiatan malam festival juga tidak sama di setiap wilayah."
@@ -167,30 +394,83 @@
       "makna": "Perayaan pada malam tanggal tujuh bulan ketujuh lunar yang berkaitan dengan legenda 牛郎织女 serta tradisi lama yang menghubungkan perempuan dengan keterampilan menjahit dan menenun.",
       "asal_usul": "Versi populer: 牛郎 dan 织女 dipisahkan oleh Bima Sakti dan hanya dapat bertemu sekali setahun pada malam ketujuh bulan ketujuh, ketika burung magpie membentuk jembatan. Cerita ini mempunyai variasi dan menjadi salah satu legenda cinta paling dikenal dalam budaya Tiongkok.",
       "contoh": [
-        {"hanzi": "七夕那天，商店推出了特别的礼物。", "pinyin": "qī xī nà tiān, shāng diàn tuī chū le tè bié de lǐ wù.", "id": "Pada hari Qixi, toko-toko meluncurkan hadiah khusus."},
-        {"hanzi": "奶奶给我们讲了牛郎织女和七夕的故事。", "pinyin": "nǎi nai gěi wǒ men jiǎng le niú láng zhī nǚ hé qī xī de gù shi.", "id": "Nenek menceritakan kisah Penggembala Sapi dan Penenun serta Festival Qixi kepada kami."},
-        {"hanzi": "过去，一些女孩会在七夕祈求心灵手巧。", "pinyin": "guò qù, yī xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.", "id": "Pada masa lalu, sebagian perempuan berdoa saat Qixi agar memiliki kecerdasan dan keterampilan tangan."}
+        {
+          "hanzi": "七夕那天，商店推出了特别的礼物。",
+          "pinyin": "qī xī nà tiān, shāng diàn tuī chū le tè bié de lǐ wù.",
+          "id": "Pada hari Qixi, toko-toko meluncurkan hadiah khusus."
+        },
+        {
+          "hanzi": "奶奶给我们讲了牛郎织女和七夕的故事。",
+          "pinyin": "nǎi nai gěi wǒ men jiǎng le niú láng zhī nǚ hé qī xī de gù shi.",
+          "id": "Nenek menceritakan kisah Penggembala Sapi dan Penenun serta Festival Qixi kepada kami."
+        },
+        {
+          "hanzi": "过去，一些女孩会在七夕祈求心灵手巧。",
+          "pinyin": "guò qù, yī xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.",
+          "id": "Pada masa lalu, sebagian perempuan berdoa saat Qixi agar memiliki kecerdasan dan keterampilan tangan."
+        }
       ],
-      "kata_kunci": [{"hanzi": "牛郎织女", "pinyin": "niú láng zhī nǚ", "id": "legenda Penggembala Sapi dan Penenun"}, {"hanzi": "乞巧", "pinyin": "qǐ qiǎo", "id": "memohon keterampilan, terutama keterampilan tangan"}, {"hanzi": "鹊桥", "pinyin": "què qiáo", "id": "jembatan burung magpie dalam legenda"}],
-      "tema": ["cinta", "budaya_tradisi"],
+      "kata_kunci": [
+        {
+          "hanzi": "牛郎织女",
+          "pinyin": "niú láng zhī nǚ",
+          "id": "legenda Penggembala Sapi dan Penenun"
+        },
+        {
+          "hanzi": "乞巧",
+          "pinyin": "qǐ qiǎo",
+          "id": "memohon keterampilan, terutama keterampilan tangan"
+        },
+        {
+          "hanzi": "鹊桥",
+          "pinyin": "què qiáo",
+          "id": "jembatan burung magpie dalam legenda"
+        }
+      ],
+      "tema": [
+        "cinta",
+        "budaya_tradisi"
+      ],
       "tingkat": "menengah",
       "catatan": "Penyebutan 七夕 sebagai Hari Valentine Tiongkok adalah penyederhanaan modern; tradisi historisnya juga mencakup keterampilan perempuan dan ritual musiman.",
       "catatan_bunyi": null,
-      "sumber": "data_internet",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "TravelChinaGuide: https://www.travelchinaguide.com/essential/holidays/; FLTRP, 漫读中华—民间传说目录与样章: https://fltrp-gy.oss-cn-shanghai.aliyuncs.com/upload/cms/20250526/%E6%BC%AB%E8%AF%BB%E4%B8%AD%E5%8D%8E-%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%20%E7%9B%AE%E5%BD%95%2B%E6%A0%B7%E7%AB%A0.pdf",
       "keyakinan": "yakin",
       "tanggal_lunar": "七月初七",
       "tanggal_masehi_kira_kira": "Juli–Agustus",
       "asal_usul_legenda": "Versi populer: 牛郎 dan 织女 hidup terpisah oleh Bima Sakti dan hanya bertemu pada malam ketujuh bulan ketujuh. Burung magpie konon membentuk jembatan agar keduanya dapat bertemu. Kisah ini adalah legenda rakyat dengan sejumlah variasi.",
       "adat_dan_kegiatan": [
-        {"kegiatan": "Menceritakan legenda 牛郎织女.", "daerah": "umum"},
-        {"kegiatan": "Dalam tradisi lama, perempuan melakukan kegiatan 乞巧 untuk memohon keterampilan menjahit dan menenun.", "daerah": "berbagai wilayah"},
-        {"kegiatan": "Mengamati langit malam dan mengaitkan bintang dengan tokoh legenda.", "daerah": "berbagai wilayah"},
-        {"kegiatan": "Dalam budaya populer modern, sebagian pasangan bertukar hadiah atau mengadakan kegiatan romantis.", "daerah": "terutama kawasan perkotaan"}
+        {
+          "kegiatan": "Menceritakan legenda 牛郎织女.",
+          "daerah": "umum"
+        },
+        {
+          "kegiatan": "Dalam tradisi lama, perempuan melakukan kegiatan 乞巧 untuk memohon keterampilan menjahit dan menenun.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Mengamati langit malam dan mengaitkan bintang dengan tokoh legenda.",
+          "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Dalam budaya populer modern, sebagian pasangan bertukar hadiah atau mengadakan kegiatan romantis.",
+          "daerah": "terutama kawasan perkotaan"
+        }
       ],
       "makanan_khas": [
-        {"hanzi": "巧果", "pinyin": "qiǎo guǒ", "id": "kue atau kudapan goreng yang dikaitkan dengan tradisi 乞巧", "daerah": "sejumlah wilayah Tiongkok utara dan timur"},
-        {"hanzi": "面条", "pinyin": "miàn tiáo", "id": "mi mi atau hidangan mi", "daerah": "bervariasi; bukan makanan wajib seluruh Tiongkok"}
+        {
+          "hanzi": "巧果",
+          "pinyin": "qiǎo guǒ",
+          "id": "kue atau kudapan goreng yang dikaitkan dengan tradisi 乞巧",
+          "daerah": "sejumlah wilayah Tiongkok utara dan timur"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "id": "mi mi atau hidangan mi",
+          "daerah": "bervariasi; bukan makanan wajib seluruh Tiongkok"
+        }
       ],
       "makna_filosofis": "七夕 menggabungkan tema cinta, kesetiaan, kerinduan, dan penghargaan terhadap keterampilan. Makna yang ditekankan dapat berubah antara tradisi lama dan perayaan populer masa kini.",
       "variasi_daerah": "Tradisi 乞巧 memiliki bentuk lokal yang berbeda. Penggambaran 七夕 sebagai perayaan romantis modern tidak sepenuhnya mewakili praktik historis di semua daerah."
