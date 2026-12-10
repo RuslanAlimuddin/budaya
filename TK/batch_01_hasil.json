@@ -194,7 +194,7 @@
         "bahasa_permainan_kata"
       ],
       "tingkat": "lanjut",
-      "catatan": "Pasangan jawaban tercatat dalam kompilasi, tetapi hubungan 9999=10000−1 hanya menjelaskan unsur 万 dan 一. Makna 无 dan 失 belum diturunkan secara memadai dari angka. Status perlu diperiksa manual.",
+      "catatan": "Pasangan 9999→万无一失 terdokumentasi dalam beberapa kompilasi. Salah satu sumber untuk redaksi 九千九百九十九 memberi label 卷帘格, tetapi label tersebut tidak otomatis berlaku pada redaksi 9999 tunggal di entri ini. Belum ditemukan derivasi lengkap yang menjelaskan seluruh karakter 万无一失; pertahankan keyakinan=perlu_dicek.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Kompilasi teka-teki, bagian 花样谜—数字: https://ks3-cn-beijing.ksyun.com/attachment/eb3ebabf8764c549d96ca96e34f3a087#page=63",
@@ -206,7 +206,7 @@
         "pinyin": "wàn wú yī shī",
         "id": "sama sekali tidak mungkin gagal atau luput"
       },
-      "sumber_verifikasi": "Kompilasi teka-teki pada halaman yang dirujuk mencatat 9999（成语）→万无一失. Namun sumber tersebut tidak memberi penurunan lengkap untuk keempat karakter. 9999=10000−1 hanya menghubungkan nilai 万 dengan pengurangan 一; unsur 无 dan 失 belum terbukti berasal dari operasi tersebut. Karena itu jawaban dicatat sebagai pasangan konvensional, bukan pembuktian logika lengkap.",
+      "sumber_verifikasi": "Kompilasi teka-teki angka pada dokumen 谜语格灯谜专辑 mencatat 9999（成语）→万无一失. Sumber lain juga mencatat redaksi 九千九百九十九→万无一失, termasuk satu daftar yang menandai variannya sebagai 卷帘格. Sumber-sumber tersebut menguatkan bahwa pasangan soal-jawaban ini memang beredar, tetapi tidak memberikan derivasi lengkap yang dapat diverifikasi. Hubungan 9999=10000−1 hanya menghubungkan nilai 万 dengan selisih 一; unsur 无 dan 失 belum terbukti berasal dari mekanisme tersebut. Ada teka-teki berbeda dengan empat angka 9999 dan satu angka 1 di bawahnya yang diberi penjelasan tambahan; penjelasan untuk varian itu tidak boleh dianggap sebagai pembuktian bagi soal 9999 tunggal di sini. Karena itu, jawaban dicatat sebagai pasangan konvensional yang terdokumentasi, bukan logika yang sudah terbukti.",
       "penjelasan_logika": "1. Angka 9999 adalah satu kurang dari 10000. 2. Dalam bahasa Mandarin, 10000 disebut 万, sehingga selisih satu dapat mengingatkan pada 万 dan 一. 3. Kompilasi yang dirujuk memasangkan angka 9999 dengan 万无一失. 4. Akan tetapi, langkah ini belum menjelaskan asal unsur 无 dan 失. Maka teka-teki ini belum mempunyai derivasi lengkap yang dapat dipastikan.",
       "komponen_karakter": [],
       "petunjuk_bertahap": [
