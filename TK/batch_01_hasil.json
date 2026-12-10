@@ -155,66 +155,76 @@
     {
       "id": "TK-003",
       "kategori": "TK",
-      "hanzi": "9999",
+      "hanzi": "八分之七",
       "hanzi_tradisional": null,
-      "pinyin": "jiǔ jiǔ jiǔ jiǔ",
-      "arti_harfiah": "Angka sembilan ribu sembilan ratus sembilan puluh sembilan.",
-      "makna": "Teka-teki angka yang dalam sejumlah kompilasi dipasangkan dengan idiom 万无一失, tetapi derivasi lengkap untuk seluruh karakter belum terbukti.",
+      "pinyin": "bā fēn zhī qī",
+      "arti_harfiah": "Tujuh per delapan.",
+      "makna": "Teka-teki angka yang memakai tata letak pecahan: angka 七 berada di atas garis pecahan dan 八 berada di bawahnya, sehingga membentuk idiom 七上八下.",
       "asal_usul": null,
       "contoh": [
         {
-          "hanzi": "这道数字谜用“9999”来猜一个成语。",
-          "pinyin": "zhè dào shù zì mí yòng jiǔ jiǔ jiǔ jiǔ lái cāi yī gè chéng yǔ.",
-          "id": "Teka-teki angka ini menggunakan “9999” untuk menebak sebuah idiom."
+          "hanzi": "这道数字谜的谜面是“八分之七”，你能猜出谜底吗？",
+          "pinyin": "zhè dào shù zì mí de mí miàn shì bā fēn zhī qī, nǐ néng cāi chū mí dǐ ma?",
+          "id": "Teka-teki angka ini berbunyi “tujuh per delapan”; bisakah kamu menebak jawabannya?"
         },
         {
-          "hanzi": "这道谜语把“9999”与“万无一失”联系起来，但具体解法还需要核实。",
-          "pinyin": "zhè dào mí yǔ bǎ jiǔ jiǔ jiǔ jiǔ yǔ wàn wú yī shī lián xì qǐ lái, dàn jù tǐ jiě fǎ hái xū yào hé shí.",
-          "id": "Teka-teki ini menghubungkan “9999” dengan “万无一失”, tetapi cara pemecahan konkretnya masih perlu diverifikasi."
+          "hanzi": "老师把“八分之七”写成分数，提醒我们注意七和八的位置。",
+          "pinyin": "lǎo shī bǎ bā fēn zhī qī xiě chéng fēn shù, tí xǐng wǒ men zhù yì qī hé bā de wèi zhì.",
+          "id": "Guru menulis “tujuh per delapan” sebagai pecahan dan mengingatkan kami untuk memperhatikan posisi angka tujuh dan delapan."
         },
         {
-          "hanzi": "老师提醒我们，猜“9999”时还要检查解释是否完整。",
-          "pinyin": "lǎo shī tí xǐng wǒ men, cāi jiǔ jiǔ jiǔ jiǔ shí hái yào jiǎn chá jiě shì shì fǒu wán zhěng.",
-          "id": "Guru mengingatkan kami bahwa saat menebak “9999”, kami juga harus memeriksa apakah penjelasannya lengkap."
+          "hanzi": "谜底是“七上八下”，因为七在上面，八在下面。",
+          "pinyin": "mí dǐ shì qī shàng bā xià, yīn wèi qī zài shàng miàn, bā zài xià miàn.",
+          "id": "Jawabannya adalah “七上八下”, karena angka tujuh berada di atas dan angka delapan berada di bawah."
         }
       ],
       "kata_kunci": [
         {
-          "hanzi": "数字谜",
-          "pinyin": "shù zì mí",
-          "id": "teka-teki angka"
+          "hanzi": "分数",
+          "pinyin": "fēn shù",
+          "id": "pecahan"
         },
         {
-          "hanzi": "万无一失",
-          "pinyin": "wàn wú yī shī",
-          "id": "sama sekali tidak mungkin gagal atau luput"
+          "hanzi": "分子",
+          "pinyin": "fēn zǐ",
+          "id": "pembilang dalam pecahan"
+        },
+        {
+          "hanzi": "分母",
+          "pinyin": "fēn mǔ",
+          "id": "penyebut dalam pecahan"
+        },
+        {
+          "hanzi": "七上八下",
+          "pinyin": "qī shàng bā xià",
+          "id": "gelisah; hati tidak tenang"
         }
       ],
       "tema": [
         "bahasa_permainan_kata"
       ],
-      "tingkat": "lanjut",
-      "catatan": "Pasangan 9999→万无一失 terdokumentasi dalam kompilasi teka-teki angka. Interpretasi 万中少一 menjelaskan asosiasi umum dari 9999 ke idiom, tetapi tidak boleh disajikan sebagai pembuktian formal seluruh karakter. Salah satu sumber untuk redaksi 九千九百九十九 memberi label 卷帘格, tetapi label tersebut tidak otomatis berlaku pada redaksi 9999 tunggal. Pertahankan keyakinan=perlu_dicek.",
+      "tingkat": "menengah",
+      "catatan": "Teka-teki ini memakai bentuk penulisan pecahan 7/8, bukan hasil perhitungan nilai pecahannya. Angka 七 ditempatkan di atas garis pecahan dan 八 di bawahnya; susunan posisi tersebut membentuk ungkapan 七上八下. Tidak ada klaim mengenai pencipta atau asal-usul historis teka-teki ini.",
       "catatan_bunyi": null,
-      "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Kompilasi 谜语格灯谜专辑, bagian 花样谜—数字 (9999→万无一失): https://ks3-cn-beijing.ksyun.com/attachment/eb3ebabf8764c549d96ca96e34f3a087#page=63; 谜语大全, 九千九百九十九→万无一失: https://www.qwyd.net/miyu/dengmi/index28.html; 品才网, 猜灯谜作文 (narasi asosiasi 万中少一): https://www.pincai.com/article/1596586.htm; TTSo, 九千九百九十九·卷帘格 (varian redaksi yang diberi label 格): https://www.ttso.cn/a/gvgyjn.html",
-      "keyakinan": "perlu_dicek",
+      "sumber": "data_internet",
+      "sumber_ref": "中考网, 初一数学4.1多姿多彩的图形趣味谜语 (八分之七→七上八下 beserta penjelasan posisi angka): https://www.zhongkao.com/e/20091013/4b8bd3c1d99ee.shtml; 優幫助, 數學謎語大全及答案 (mencatat pasangan 八分之七→七上八下): https://www.uhelp.cc/a/202103/17420.html",
+      "keyakinan": "yakin",
       "jenis": "数字谜",
-      "soal": "9999（打一成语）",
+      "soal": "八分之七（打一成语）",
       "jawaban": {
-        "hanzi": "万无一失",
-        "pinyin": "wàn wú yī shī",
-        "id": "sama sekali tidak mungkin gagal atau luput"
+        "hanzi": "七上八下",
+        "pinyin": "qī shàng bā xià",
+        "id": "gelisah; hati tidak tenang"
       },
-      "sumber_verifikasi": "Kompilasi teka-teki angka 谜语格灯谜专辑 mencatat secara eksplisit 9999（成语）→万无一失 (bagian 花样谜—数字). Daftar teka-teki qwyd.net juga mencatat 九千九百九十九→万无一失, dan secara terpisah mencatat teka-teki lain dengan label 卷帘格; label tersebut tidak otomatis berlaku untuk soal ini. Sebuah narasi kegiatan teka-teki menjelaskan asosiasi 九千九百九十九 sebagai 万中少一, lalu menghubungkannya dengan 万无一失. Penjelasan 万中少一 memberi jembatan asosiasi makna untuk keseluruhan idiom, tetapi bukan derivasi formal karakter demi karakter dan bukan operasi matematis yang membuktikan asal unsur 无 serta 失. Hubungan aritmetis 9999=10000−1 hanya menunjukkan 万 dikurangi 一. Karena sumber-sumber tersebut membuktikan peredaran pasangan dan memberi interpretasi asosiasi, tetapi belum memberikan derivasi lengkap yang dapat diverifikasi, jawaban tetap dicatat sebagai pasangan teka-teki konvensional dengan keyakinan=perlu_dicek.",
-      "penjelasan_logika": "1. Angka 9999 adalah satu kurang dari 10000. 2. Dalam bahasa Mandarin, 10000 disebut 万, sehingga selisih satu dapat mengingatkan pada 万 dan 一. 3. Kompilasi yang dirujuk memasangkan angka 9999 dengan 万无一失. 4. Akan tetapi, langkah ini belum menjelaskan asal unsur 无 dan 失. Maka teka-teki ini belum mempunyai derivasi lengkap yang dapat dipastikan.",
+      "sumber_verifikasi": "中考网 mencatat teka-teki 八分之七（打一成语）→七上八下 dan menjelaskan mekanismenya: tulis 7 di atas garis pecahan dan 8 di bawahnya; posisi itu dibaca sebagai 七上八下. 優幫助 secara terpisah juga mencatat pasangan 八分之七→七上八下, sehingga pasangan jawabannya mendapat dukungan tambahan. Penjelasan utama mencakup seluruh empat karakter: 七 adalah angka di atas, 上 menyatakan posisi atas, 八 adalah angka di bawah, dan 下 menyatakan posisi bawah. Dengan demikian, jawaban tidak bergantung pada asosiasi yang hanya menjelaskan sebagian karakter.",
+      "penjelasan_logika": "1. 八分之七 berarti pecahan tujuh per delapan (7/8). 2. Dalam penulisan pecahan vertikal, angka 7 sebagai pembilang berada di atas garis pecahan, sedangkan angka 8 sebagai penyebut berada di bawahnya. 3. Posisi itu dinyatakan dengan kata 上 (atas) dan 下 (bawah). 4. Rangkaian angka dan posisi tersebut membentuk 七上八下, yaitu idiom yang berarti gelisah atau hati tidak tenang.",
       "komponen_karakter": [],
       "petunjuk_bertahap": [
-        "Perhatikan jarak angka itu dari sepuluh ribu.",
-        "Ingat sebutan Mandarin untuk sepuluh ribu.",
-        "Periksa apakah hubungan angka tersebut cukup untuk membuktikan seluruh idiom."
+        "Jangan hanya menghitung nilai pecahannya; perhatikan cara pecahan itu ditulis.",
+        "Dalam pecahan vertikal, pembilang berada di atas garis dan penyebut berada di bawah.",
+        "Gabungkan angka tujuh dan delapan dengan petunjuk posisi atas dan bawah."
       ],
-      "tingkat_kesulitan": "sulit",
+      "tingkat_kesulitan": "sedang",
       "bunyi_sulit": [],
       "fungsi_latihan": null,
       "lian_atas": null,
