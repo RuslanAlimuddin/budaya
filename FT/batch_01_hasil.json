@@ -89,7 +89,7 @@
       "arti_harfiah": "Festival Hari Kelima Awal",
       "makna": "Festival pada hari kelima bulan kelima lunar yang memiliki beragam tradisi, termasuk perlombaan perahu naga, makanan 粽子, dan praktik perlindungan kesehatan dalam budaya rakyat.",
       "asal_usul": "Versi populer: 端午节 sering dikaitkan dengan kisah penyair Qu Yuan yang menurut legenda menenggelamkan diri di Sungai Miluo. Masyarakat konon melempar makanan ke sungai dan mendayung perahu untuk mengenangnya. Namun festival ini memiliki lapisan tradisi yang lebih luas dan tidak dapat dijelaskan hanya melalui satu legenda.",
-      "conto例": [
+      "contoh": [
         {"hanzi": "端午节时，河边常举行龙舟比赛。", "pinyin": "duān wǔ jié shí, hé biān cháng jǔ xíng lóng zhōu bǐ sài.", "id": "Saat Festival Duanwu, perlombaan perahu naga sering diadakan di tepi sungai."},
         {"hanzi": "奶奶每年端午节都会包粽子。", "pinyin": "nǎi nai měi nián duān wǔ jié dōu huì bāo zòng zi.", "id": "Setiap tahun saat Festival Duanwu, nenek membuat zongzi."},
         {"hanzi": "学校介绍端午节时，也讲了屈原的传说。", "pinyin": "xué xiào jiè shào duān wǔ jié shí, yě jiǎng le Qū Yuán de chuán shuō.", "id": "Saat memperkenalkan Festival Duanwu, sekolah juga menceritakan legenda Qu Yuan."}
@@ -129,7 +129,7 @@
       "asal_usul": "Versi populer: legenda Chang'e yang terbang ke bulan sering diceritakan dalam kaitannya dengan 中秋节. Kisah Hou Yi dan Chang'e memiliki beberapa versi dan merupakan bagian dari tradisi legenda, bukan bukti tunggal tentang asal sejarah festival.",
       "contoh": [
         {"hanzi": "中秋节晚上，家人常一起赏月。", "pinyin": "zhōng qiū jié wǎn shàng, jiā rén cháng yī qǐ shǎng yuè.", "id": "Pada malam Festival Pertengahan Musim Gugur, keluarga sering menikmati pemandangan bulan bersama."},
-        {"hanzi": "我们给外地的亲戚寄了中秋节月饼。", "pinyin": "wǒ men gěi wài dì de qīn qi rén jì le zhōng qiū jié yuè bǐng.", "id": "Kami mengirim kue bulan Festival Pertengahan Musim Gugur kepada kerabat yang tinggal di luar kota."},
+        {"hanzi": "我们给外地的亲戚寄了中秋节月饼。", "pinyin": "wǒ men gěi wài dì de qīn qi jì le zhōng qiū jié yuè bǐng.", "id": "Kami mengirim kue bulan Festival Pertengahan Musim Gugur kepada kerabat yang tinggal di luar kota."},
         {"hanzi": "中秋节让许多人想起团圆和家乡。", "pinyin": "zhōng qiū jié ràng xǔ duō rén xiǎng qǐ tuán yuán hé jiā xiāng.", "id": "Festival Pertengahan Musim Gugur membuat banyak orang teringat pada reuni keluarga dan kampung halaman."}
       ],
       "kata_kunci": [{"hanzi": "赏月", "pinyin": "shǎng yuè", "id": "menikmati pemandangan bulan"}, {"hanzi": "月饼", "pinyin": "yuè bǐng", "id": "kue bulan"}, {"hanzi": "团圆", "pinyin": "tuán yuán", "id": "reuni keluarga"}],
