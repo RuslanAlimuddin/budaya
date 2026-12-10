@@ -50,7 +50,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "pemula",
-      "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas.",
+      "catatan": "Perayaan berlangsung selama beberapa hari dan rangkaian kebiasaan berbeda menurut daerah, keluarga, serta komunitas. 汤圆 lebih khas untuk 元宵节 sehingga tidak dimasukkan sebagai makanan utama dalam entri ini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Fujian Provincial Government, Spring Festival ICH description: https://wb.fujian.gov.cn/English/momentsinfujian/202412/P020241210287892924243.pdf; TravelChinaGuide, Traditional Chinese Holidays and Festivals: https://www.travelchinaguide.com/essential/holidays/",
@@ -92,12 +92,6 @@
           "pinyin": "nián gāo",
           "id": "kue beras ketan",
           "daerah": "Tiongkok selatan dan wilayah lain dengan variasi lokal"
-        },
-        {
-          "hanzi": "汤圆",
-          "pinyin": "tāng yuán",
-          "id": "bola ketan berisi manis",
-          "daerah": "berbagai wilayah, lebih khas untuk 元宵节"
         }
       ],
       "makna_filosofis": "春节 menekankan pembaruan, kesinambungan keluarga, penghormatan kepada leluhur, dan harapan baik untuk tahun yang baru.",
