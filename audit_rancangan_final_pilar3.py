@@ -1,25 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-audit_rancangan_final_pilar3.py — REVISI TARGETED (READ ONLY)
+audit_rancangan_final_pilar3.py — REVISI FINAL (READ ONLY)
 
 Perubahan dari versi sebelumnya:
-  1. Prior reports dibaca & temuan diekstrak (bukan hanya is_file()).
-  2. Overwrite prevention: nama TXT/JSON unik dengan suffix _000, _001, ...
-  3. C.3: identity_confidence != linguistic_confidence; manual_check_required=True.
-  4. Topic map: confidence per section; needs_review list.
-  5. Coverage: unclassified nodes reported jujur; is_complete flag.
-  6. Final validations: 8 checks eksplisit di TXT & JSON; exit code 0 = semua pass.
+  1. Inventaris: stats counter penuh (total_visited, classified, irrelevant,
+     unclassified, depth_exceeded). Primitive/empty dicatat sebagai irrelevant,
+     depth-exceeded sebagai unclassified.
+  2. C.4 diperketat: identity + perbandingan content (pinyin/arti/catatan).
+     Hanzi sama != konteks sama. linguistic_confidence menyesuaikan perbedaan.
+  3. Topic map: sedang+rendah -> needs_review; topik beda -> conflict.
+  4. run_final_validations: 15 checks (8 critical + 2 informational + 5 baru).
+  5. Status akhir 4-level: teknis / inventaris / siap ditinjau / disetujui manusia.
+  6. Output: suffix sama untuk TXT+JSON, tidak menimpa.
 
-BACA (wajib):
-  A = C:\\mandarin_app\\data\\pelajaran\\New folder\\pilar_3.json
-  B = C:\\mandarin_app\\data\\pelajaran\\New folder\\pilar_3_fixed.json
-
-TULIS (timestamped + suffix, tidak menimpa):
-  audit_rancangan_final_pilar3_YYYYMMDD_HHMMSS[_NNN].txt
-  audit_rancangan_final_pilar3_YYYYMMDD_HHMMSS[_NNN].json
-
-TIDAK membuat pilar_3_best.json. TIDAK merge. TIDAK Git/internet.
+TIDAK membuat pilar_3_best.json. TIDAK merge. TIDAK Git/internet. READ-ONLY ke A/B.
 """
 
 from pathlib import Path
@@ -50,8 +45,9 @@ EXPECTED_SHA_B = "32d86fdd9836c78f8b46e0e389000662fa2d6351301808e58ecfc7e95c9ffc
 
 SEP = "=" * 78
 SUB = "-" * 78
-MAX_CMD = 220
-MAX_UNCLASSIFIED_KEPT = 500  # batas agar tidak membanjiri laporan
+MAX_CMD = 240
+MAX_UNCLASSIFIED_KEPT = 100   # batas sample saja, bukan counter
+MAX_DEPTH = 20
 
 D_KA, D_KB, D_KK, D_GK = "PERTAHANKAN_A", "PERTAHANKAN_B", "PERTAHANKAN_KEDUANYA", "GABUNGKAN_KONTEN"
 D_PF, D_KH, D_LK, D_TM = "PERBAIKI_SEBELUM_DIGUNAKAN", "KATEGORI_KHUSUS", "LATIHAN_KESALAHAN", "TINJAU_MANUAL"
@@ -208,11 +204,12 @@ CANONICAL_TOPICS = [
     ("kesalahan", ["kesalahan umum", "salah vs benar"]),
     ("strategi", ["strategi", "memilih"]),
     ("tabel", ["tabel perbandingan", "tabel lengkap"]),
-    ("latihan", ["latihan", "rangkuman", "rekap"]),
+    ("latihan", ["latihan", "rangkaian", "rangkuman", "rekap"]),
 ]
 
 HANZI_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 HTML_RE = re.compile(r"<[^>]+>")
+REVIEW_KEYWORDS_IN_ACTION = ("review", "verifikasi", "manual", "periksa", "tinjau", "bandingkan")
 
 # ================================================================
 # UTIL
@@ -284,23 +281,20 @@ def text_similar(a, b):
     return sum((ga & gb).values()) / float(sum((ga | gb).values()))
 
 # ================================================================
-# OVERWRITE PREVENTION
+# OVERWRITE PREVENTION (suffix sama untuk TXT+JSON)
 # ================================================================
-def _available_path(base_stem, ext):
-    n = 0
-    while n < 1000:
-        suffix = "" if n == 0 else "_%03d" % n
-        cand = base_stem.parent / (base_stem.name + suffix + ext)
-        if not cand.exists(): return cand
-        n += 1
-    raise RuntimeError("Tidak bisa menemukan nama file bebas")
-
 def make_timestamped_paths():
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     base = BASE_DIR / ("audit_rancangan_final_pilar3_%s" % stamp)
-    txt = _available_path(base, ".txt")
-    json_path = _available_path(base, ".json")
-    return txt, json_path
+    n = 0
+    while n < 1000:
+        suffix = "" if n == 0 else "_%03d" % n
+        txt = base.parent / (base.name + suffix + ".txt")
+        js = base.parent / (base.name + suffix + ".json")
+        if not txt.exists() and not js.exists():
+            return txt, js
+        n += 1
+    raise RuntimeError("Tidak bisa menemukan nama file bebas (cek direktori %s)" % BASE_DIR)
 
 # ================================================================
 # REPORTER
@@ -329,7 +323,7 @@ class Reporter:
         except Exception: pass
 
 # ================================================================
-# PRIOR REPORTS (READ + EXTRACT)
+# PRIOR REPORTS
 # ================================================================
 FINDING_PATTERNS = [
     ("total_unit", re.compile(r"total\s+unit[^\d]{0,15}(\d+)", re.IGNORECASE)),
@@ -340,11 +334,8 @@ FINDING_PATTERNS = [
 ]
 
 def read_prior_reports(base_dir):
-    """Baca isi dan ekstrak temuan kunci dari laporan lama."""
     results = {}
     names_to_check = list(REF_REPORTS)
-
-    # Tambahkan laporan timestamped terbaru
     pattern = str(base_dir / REF_TIMESTAMPED_PATTERN)
     files = sorted(glob.glob(pattern))
     if files:
@@ -353,8 +344,7 @@ def read_prior_reports(base_dir):
     for name in names_to_check:
         path = base_dir / name
         if not path.is_file():
-            results[name] = {"exists": False, "analyzed": False,
-                             "parse_status": "not_found"}
+            results[name] = {"exists": False, "analyzed": False, "parse_status": "not_found"}
             continue
         try:
             text = path.read_text(encoding="utf-8", errors="replace")
@@ -362,32 +352,26 @@ def read_prior_reports(base_dir):
             results[name] = {"exists": True, "analyzed": False,
                              "parse_status": "read_error: %s" % e}
             continue
-
         findings = {}
         for fname, pat in FINDING_PATTERNS:
             hits = pat.findall(text)
             if hits:
-                # Ambil sampel maksimal 5 per kategori
                 findings[fname] = [h if isinstance(h, str) else h[0] for h in hits[:5]]
-
-        # Ekstrak judul section (untuk memastikan isi benar-benar dibaca)
         section_titles = re.findall(r"BAGIAN\s+\d+\s*[—-]\s*([^\n]+)", text)[:10]
-
         results[name] = {
-            "exists": True,
-            "analyzed": True,
+            "exists": True, "analyzed": True,
             "size_bytes": len(text.encode("utf-8")),
             "preview": text.split("\n", 1)[0][:150] if text else "",
             "findings_extracted": findings,
             "section_titles_found": section_titles,
             "parse_status": "ok",
-            "note": ("temuan diekstrak via regex; belum menggantikan pembacaan manual penuh"
+            "note": ("temuan diekstrak via regex; bukan pengganti pembacaan manual"
                      if findings else "tidak ada temuan yang bisa diekstrak via regex"),
         }
     return results
 
 # ================================================================
-# INVENTARIS (dengan unclassified tracking + coverage)
+# INVENTARIS (stats penuh)
 # ================================================================
 def find_sections_root(data):
     if isinstance(data, list) and data: return data, ()
@@ -427,8 +411,7 @@ def is_table(node):
 def get_table_data(node):
     header = None
     for hk in TABLE_HEADER_KEYS:
-        if hk in node and isinstance(node[hk], list):
-            header = node[hk]; break
+        if hk in node and isinstance(node[hk], list): header = node[hk]; break
     rows = None; rows_key_used = None
     for rk in TABLE_ROW_KEYS:
         if rk in node and isinstance(node[rk], list):
@@ -455,8 +438,7 @@ def get_typed_kind(node):
     text = None
     for k in ("teks", "text", "isi", "konten", "content"):
         v = node.get(k)
-        if isinstance(v, str) and v.strip():
-            text = v.strip(); break
+        if isinstance(v, str) and v.strip(): text = v.strip(); break
     if "peringatan" in tl or "warning" in tl: return "WARNING", text
     if "paragraf" in tl or "paragraph" in tl: return "PARAGRAPH", text
     if "rumus" in tl or "formula" in tl: return "FORMULA", text
@@ -464,16 +446,33 @@ def get_typed_kind(node):
     if "ringkasan" in tl or "summary" in tl: return "SUMMARY", text
     return None, None
 
+POINT_KEYS = ("daftar", "poin", "items", "list", "bullet")
+
+def _new_stats():
+    return {"total_visited": 0, "classified": 0, "irrelevant": 0,
+            "unclassified": 0, "depth_exceeded": 0}
+
+def _record_unclassified(stats, unclassified, path, reason, node_type=None):
+    stats["unclassified"] += 1
+    if len(unclassified) < MAX_UNCLASSIFIED_KEPT:
+        entry = {"path": path_to_str(path), "reason": reason}
+        if node_type: entry["node_type"] = node_type
+        unclassified.append(entry)
+
 def walk_section(node, path, section_idx, section_title, source, counter, units,
-                 unclassified, depth=0):
-    if depth > 20:
-        if len(unclassified) < MAX_UNCLASSIFIED_KEPT:
-            unclassified.append({"path": path_to_str(path),
-                                 "reason": "max_depth_reached",
-                                 "type": type(node).__name__})
+                 stats, unclassified, depth=0, parent_key=None):
+    stats["total_visited"] += 1
+
+    if depth > MAX_DEPTH:
+        stats["depth_exceeded"] += 1
+        _record_unclassified(stats, unclassified, path, "max_depth_reached",
+                              type(node).__name__)
         return
 
     if isinstance(node, dict):
+        if not node:
+            stats["irrelevant"] += 1
+            return
         ex = extract_example(node)
         if ex:
             counter[0] += 1
@@ -481,13 +480,15 @@ def walk_section(node, path, section_idx, section_title, source, counter, units,
             u = make_unit("EXAMPLE", path, section_idx, section_title, source,
                           counter[0], raw_text=raw, hanzi=ex["hanzi"],
                           pinyin=ex["pinyin"], arti=ex["arti"], catatan=ex["catatan"])
-            extra = [k for k in node.keys()
-                     if k not in HANZI_KEYS + PINYIN_KEYS + ARTI_KEYS + CATATAN_KEYS
-                     and k not in ("tipe", "type", "jenis")]
-            if extra: u["meta"]["extra_keys"] = extra
+            known = set(HANZI_KEYS + PINYIN_KEYS + ARTI_KEYS + CATATAN_KEYS + ["tipe", "type", "jenis"])
+            extra = [k for k in node.keys() if k not in known]
+            if extra:
+                u["meta"]["extra_keys"] = extra
+                stats["total_visited"] += len(extra)
+                stats["irrelevant"] += len(extra)
             units.append(u)
+            stats["classified"] += 1
             return
-
         if is_table(node):
             counter[0] += 1
             tid = "%s-%04d" % (source, counter[0])
@@ -498,61 +499,66 @@ def walk_section(node, path, section_idx, section_title, source, counter, units,
                                    meta={"table_id": tid, "header": header,
                                          "rows": rows, "row_count": len(rows),
                                          "rows_key_used": rk}))
+            stats["classified"] += 1
             return
-
         ttype, ttext = get_typed_kind(node)
         if ttype and ttext:
             counter[0] += 1
-            units.append(make_unit(ttype, path, section_idx, section_title, source,
-                                   counter[0], raw_text=ttext))
+            u = make_unit(ttype, path, section_idx, section_title, source,
+                          counter[0], raw_text=ttext)
+            known = {"tipe", "type", "jenis", "teks", "text", "isi", "konten", "content"}
+            extra = [k for k in node.keys() if k not in known]
+            if extra:
+                u["meta"]["extra_keys"] = extra
+                stats["total_visited"] += len(extra)
+                stats["irrelevant"] += len(extra)
+            units.append(u)
+            stats["classified"] += 1
             return
-
-        # Daftar/poin/items
-        for key in ("daftar", "poin", "items", "list", "bullet"):
-            v = node.get(key)
-            if isinstance(v, list):
-                handled = False
-                for i, item in enumerate(v):
-                    if isinstance(item, str) and item.strip():
-                        counter[0] += 1
-                        units.append(make_unit("POINT", path + (key, i), section_idx,
-                                               section_title, source, counter[0],
-                                               raw_text=item.strip()))
-                        handled = True
-                    elif isinstance(item, dict):
-                        walk_section(item, path + (key, i), section_idx, section_title,
-                                     source, counter, units, unclassified, depth + 1)
-                        handled = True
-                if handled:
-                    for k, val in node.items():
-                        if k in ("daftar", "poin", "items", "list", "bullet"): continue
-                        if isinstance(val, (dict, list)):
-                            walk_section(val, path + (k,), section_idx, section_title,
-                                         source, counter, units, unclassified, depth + 1)
-                    return
-
-        # Rekurs
         for k, v in node.items():
             walk_section(v, path + (k,), section_idx, section_title, source,
-                         counter, units, unclassified, depth + 1)
+                         counter, units, stats, unclassified, depth + 1, parent_key=k)
+        return
 
-    elif isinstance(node, list):
+    if isinstance(node, list):
+        if not node:
+            stats["irrelevant"] += 1
+            return
+        is_point_list = parent_key in POINT_KEYS
         for i, item in enumerate(node):
-            walk_section(item, path + (i,), section_idx, section_title, source,
-                         counter, units, unclassified, depth + 1)
+            if is_point_list and isinstance(item, str) and item.strip():
+                counter[0] += 1
+                units.append(make_unit("POINT", path + (i,), section_idx, section_title,
+                                       source, counter[0], raw_text=item.strip()))
+                stats["classified"] += 1
+                stats["total_visited"] += 1
+            else:
+                walk_section(item, path + (i,), section_idx, section_title, source,
+                             counter, units, stats, unclassified, depth + 1, parent_key=parent_key)
+        return
 
-    elif isinstance(node, str):
+    if isinstance(node, str):
         s = strip_html(node.strip())
-        if not s or s == section_title: return
+        if not s or s == section_title:
+            stats["irrelevant"] += 1
+            return
         utype = "PARAGRAPH" if len(s) > 200 else "TEXT"
         counter[0] += 1
         units.append(make_unit(utype, path, section_idx, section_title, source,
                                counter[0], raw_text=s))
+        stats["classified"] += 1
+        return
 
-    # Tipe lain (int, float, bool, None) — tidak diproses, tidak perlu dicatat
+    if isinstance(node, (int, float, bool)) or node is None:
+        stats["irrelevant"] += 1
+        return
+
+    _record_unclassified(stats, unclassified, path, "unknown_type",
+                          type(node).__name__)
 
 def build_inventory(data, source):
-    units = []; counter = [0]; unclassified = []
+    units = []; counter = [0]; unclassified = []; stats = _new_stats()
+
     if isinstance(data, dict):
         for k in ("judul", "title", "ringkasan", "summary", "deskripsi"):
             v = data.get(k)
@@ -560,28 +566,51 @@ def build_inventory(data, source):
                 counter[0] += 1
                 units.append(make_unit("META", (k,), 0, "(root metadata)", source,
                                        counter[0], raw_text=strip_html(v.strip())))
+                stats["classified"] += 1
+                stats["total_visited"] += 1
+        # Metadata structural (tidak material, tetapi dicatat)
+        for k in ("pilar", "level", "version", "schema_version"):
+            if k in data:
+                stats["total_visited"] += 1
+                stats["irrelevant"] += 1
+
     sections, prefix = find_sections_root(data)
     if sections:
+        stats["total_visited"] += 1  # the "bagian" container
         for i, sec in enumerate(sections):
             title = get_title(sec)
             counter[0] += 1
             units.append(make_unit("HEADING", prefix + (i,), i + 1, title, source,
                                    counter[0], raw_text=title))
-            walk_section(sec, prefix + (i,), i + 1, title, source, counter, units, unclassified)
+            stats["classified"] += 1
+            stats["total_visited"] += 1
+            walk_section(sec, prefix + (i,), i + 1, title, source, counter, units,
+                         stats, unclassified)
     else:
-        walk_section(data, (), 0, "(root)", source, counter, units, unclassified)
-    return units, unclassified
+        walk_section(data, (), 0, "(root)", source, counter, units,
+                     stats, unclassified)
+    return units, unclassified, stats
 
-def coverage_check(units, unclassified, source):
+def coverage_check(units, unclassified, stats, source):
+    containers = max(0, stats["total_visited"] - stats["classified"]
+                     - stats["irrelevant"] - stats["unclassified"])
+    is_complete = (stats["unclassified"] == 0 and stats["depth_exceeded"] == 0)
     return {
         "source": source,
-        "total_classified": len(units),
-        "total_unclassified": len(unclassified),
-        "is_complete": len(unclassified) == 0,
-        "unclassified_sample": unclassified[:20],
-        "note": ("Inventaris lengkap untuk sumber %s" % source
-                 if len(unclassified) == 0
-                 else "%d node tidak terklasifikasi — inventaris BELUM lengkap" % len(unclassified)),
+        "total_visited": stats["total_visited"],
+        "classified": stats["classified"],
+        "irrelevant": stats["irrelevant"],
+        "unclassified": stats["unclassified"],
+        "depth_exceeded": stats["depth_exceeded"],
+        "containers_traversed": containers,
+        "classified_units_count": len(units),
+        "unclassified_sample_count": len(unclassified),
+        "stats_consistent": (stats["classified"] == len(units)),
+        "is_complete": is_complete,
+        "note": ("Inventaris lengkap: semua node terklasifikasi (material/irrelevant)"
+                 if is_complete
+                 else "%d unclassified + %d depth-exceeded — inventaris BELUM lengkap"
+                      % (stats["unclassified"], stats["depth_exceeded"])),
     }
 
 # ================================================================
@@ -642,15 +671,24 @@ def classify_translation(a, b):
     if not ta or not tb: return "PERLU_TINJAU_MANUAL", "tidak bisa ditokenisasi"
     inter = ta & tb; union = ta | tb
     jac = len(inter) / float(len(union)) if union else 0.0
-    extra_a = ta - tb; extra_b = tb - ta
     has_or_a = " atau " in (" " + la + " ")
     has_or_b = " atau " in (" " + lb + " ")
     if has_or_a != has_or_b and jac >= 0.4:
         return "VARIASI_LINGKUP", "satu sisi menyebut 'atau', jac=%.2f" % jac
-    if jac >= 0.5 and len(extra_a) + len(extra_b) <= 2:
+    if jac >= 0.5 and len((ta - tb) | (tb - ta)) <= 2:
         return "VARIASI_REDAKSI", "overlap tinggi (jac=%.2f)" % jac
     if jac >= 0.4: return "VARIASI_LINGKUP", "overlap sebagian, jac=%.2f" % jac
     return "PERBEDAAN_MAKNA", "overlap rendah, jac=%.2f" % jac
+
+def _compare_pair_content(ua, ub):
+    """Bandingkan field content penting; return list of (field, va, vb)."""
+    diffs = []
+    for field in ("hanzi", "pinyin", "arti", "catatan"):
+        va = (ua.get(field) or "").strip()
+        vb = (ub.get(field) or "").strip()
+        if va != vb:
+            diffs.append((field, va, vb))
+    return diffs
 
 # ================================================================
 # MATCHING
@@ -689,8 +727,7 @@ def match_units(units_a, units_b):
                  (a["hanzi"], a.get("pinyin",""), a.get("arti",""), a.get("catatan","")))
     for a in a_du:
         if not a["hanzi"]: continue
-        try_pass(b_by_sec, a, 0.9, "same_context_hanzi", True,
-                 (a["section_idx"], a["hanzi"]))
+        try_pass(b_by_sec, a, 0.9, "same_context_hanzi", True, (a["section_idx"], a["hanzi"]))
     for a in a_du:
         if not a["hanzi"]: continue
         try_pass(b_by_hanzi, a, 0.7, "diff_context_hanzi", False, a["hanzi"])
@@ -797,8 +834,7 @@ def verify_and_apply_override(override_id, spec, units_a, units_b,
         candidates = [u for u in pool
                       if u["unit_type"] == expected_type and u["hanzi"] == expected_hanzi]
         if len(candidates) == 1:
-            unit = candidates[0]
-            matched_by = "unique_hanzi_fallback"
+            unit = candidates[0]; matched_by = "unique_hanzi_fallback"
             mapping_issues.append({
                 "override_id": override_id,
                 "issue": "id_not_found_resolved_by_unique_hanzi",
@@ -817,12 +853,9 @@ def verify_and_apply_override(override_id, spec, units_a, units_b,
                 "severity": "error", "action": "SKIP_OVERRIDE"})
             overrides_stats["skipped"] += 1; return False
 
-    # Verify all attributes
-    for check, actual, expected in (
-        ("hanzi", unit["hanzi"], expected_hanzi),
-        ("unit_type", unit["unit_type"], expected_type),
-        ("source", unit["source"], expected_source),
-    ):
+    for check, actual, expected in (("hanzi", unit["hanzi"], expected_hanzi),
+                                     ("unit_type", unit["unit_type"], expected_type),
+                                     ("source", unit["source"], expected_source)):
         if actual != expected:
             mapping_issues.append({
                 "override_id": override_id, "issue": "%s_mismatch" % check,
@@ -855,12 +888,10 @@ def verify_and_apply_override(override_id, spec, units_a, units_b,
 # TOPIK
 # ================================================================
 def classify_section_topic(title):
-    """Return (key, confidence). Confidence: tinggi/sedang/rendah."""
     tl = title.lower()
     for key, kws in CANONICAL_TOPICS:
         matched = [kw for kw in kws if kw in tl]
         if matched:
-            # ≥2 keyword cocok → tinggi; 1 → sedang
             return key, ("tinggi" if len(matched) >= 2 else "sedang")
     return "unmapped", "rendah"
 
@@ -879,12 +910,18 @@ def audit_section_map(data_a, data_b):
             matched_a.add(ia); matched_b.add(best_ib)
             ta_topic, ta_conf = classify_section_topic(ta)
             tb_topic, tb_conf = classify_section_topic(titles_b[best_ib - 1])
+            # pair confidence: turun jika topik beda/unmapped
+            if ta_topic == tb_topic and ta_topic != "unmapped":
+                pair_conf = "tinggi" if best_sim >= 0.85 else "sedang"
+            elif ta_topic == "unmapped" or tb_topic == "unmapped":
+                pair_conf = "rendah"
+            else:
+                pair_conf = "rendah"  # topics differ
             pairs.append({
                 "a_idx": ia, "a_title": ta, "a_topic": ta_topic, "a_topic_conf": ta_conf,
                 "b_idx": best_ib, "b_title": titles_b[best_ib - 1],
                 "b_topic": tb_topic, "b_topic_conf": tb_conf,
-                "similarity": best_sim,
-                "pair_confidence": "tinggi" if best_sim >= 0.85 else "sedang",
+                "similarity": best_sim, "pair_confidence": pair_conf,
             })
 
     only_a = []; only_b = []
@@ -905,93 +942,160 @@ def audit_section_map(data_a, data_b):
         topic, _ = classify_section_topic(t)
         by_topic[topic]["B"].append({"idx": i, "title": t})
 
-    # Flag yang perlu review manual
     needs_review = []
     for p in pairs:
-        if p["a_topic_conf"] == "rendah" or p["b_topic_conf"] == "rendah":
+        if p["a_topic_conf"] in ("rendah", "sedang") or p["b_topic_conf"] in ("rendah", "sedang"):
             needs_review.append({
                 "type": "low_topic_confidence_in_pair",
                 "a_idx": p["a_idx"], "b_idx": p["b_idx"],
-                "note": "Klasifikasi topik berbasis keyword dengan keyakinan rendah"
+                "a_topic": p["a_topic"], "b_topic": p["b_topic"],
+                "a_conf": p["a_topic_conf"], "b_conf": p["b_topic_conf"],
+                "note": "Topik berbasis keyword dengan keyakinan rendah/sedang — verifikasi manual"
+            })
+        if (p["a_topic"] != "unmapped" and p["b_topic"] != "unmapped"
+                and p["a_topic"] != p["b_topic"]):
+            needs_review.append({
+                "type": "topic_conflict_in_pair",
+                "a_idx": p["a_idx"], "b_idx": p["b_idx"],
+                "a_topic": p["a_topic"], "b_topic": p["b_topic"],
+                "note": "Judul mirip tapi topik kanonik berbeda; verifikasi manual"
             })
     for x in only_a:
-        if x["confidence"] == "rendah":
-            needs_review.append({"type": "unmapped_a_section",
-                                 "a_idx": x["a_idx"], "title": x["a_title"]})
+        if x["confidence"] in ("rendah", "sedang"):
+            needs_review.append({"type": "low_confidence_a_section",
+                                 "a_idx": x["a_idx"], "title": x["a_title"],
+                                 "topic": x["topic"], "conf": x["confidence"]})
     for x in only_b:
-        if x["confidence"] == "rendah":
-            needs_review.append({"type": "unmapped_b_section",
-                                 "b_idx": x["b_idx"], "title": x["b_title"]})
+        if x["confidence"] in ("rendah", "sedang"):
+            needs_review.append({"type": "low_confidence_b_section",
+                                 "b_idx": x["b_idx"], "title": x["b_title"],
+                                 "topic": x["topic"], "conf": x["confidence"]})
 
     return {
-        "matched_pairs": pairs,
-        "only_a": only_a, "only_b": only_b,
+        "matched_pairs": pairs, "only_a": only_a, "only_b": only_b,
         "by_topic": dict(by_topic),
         "total_a": len(titles_a), "total_b": len(titles_b),
         "needs_review": needs_review,
-        "disclaimer": ("Klasifikasi topik berbasis keyword adalah USULAN, "
-                       "bukan keputusan kurikulum final. Perlu review ahli."),
+        "disclaimer": ("Klasifikasi topik berbasis keyword adalah USULAN, bukan "
+                       "keputusan kurikulum final. Pasangan dengan topik berbeda "
+                       "atau keyakinan rendah/sedang WAJIB diperiksa manual."),
     }
 
 # ================================================================
 # FINAL VALIDATIONS
 # ================================================================
-def run_final_validations(units_a, units_b, decisions, matches,
-                            reconciliation, integrity_ok, json_ok,
-                            expected_du_a_count, expected_du_b_unmatched_count):
+def run_final_validations(units_a, units_b, decisions, matches, reconciliation,
+                            integrity_ok, json_ok, cov_a, cov_b,
+                            mapping_issues, topic_map, manual_list):
     checks = []
 
-    # 1. All decisions punya source valid
-    valid_src = all(d.get("source") in ("A", "B") for d in decisions.values())
-    checks.append({"check": "all_decisions_have_valid_source", "pass": valid_src,
-                   "detail": "source harus 'A' atau 'B'"})
-
-    # 2. No duplicate decisions (dict inherently unique, verify count)
+    # --- 1-8: existing ---
+    checks.append({"check": "all_decisions_have_valid_source",
+                   "pass": all(d.get("source") in ("A", "B") for d in decisions.values()),
+                   "critical": True, "detail": "source A/B"})
     checks.append({"check": "no_duplicate_decision_ids",
                    "pass": len(decisions) == len(set(decisions.keys())),
-                   "detail": "%d unique IDs" % len(set(decisions.keys()))})
-
-    # 3. No missed units
+                   "critical": True, "detail": "%d unique" % len(set(decisions.keys()))})
     checks.append({"check": "no_missed_units",
-                   "pass": reconciliation["reconciled_ok"],
-                   "detail": "missing=%d, extra=%d"
-                             % (len(reconciliation["missing_decisions"]),
-                                len(reconciliation["extra_decisions"]))})
+                   "pass": reconciliation["reconciled_ok"], "critical": True,
+                   "detail": "missing=%d, extra=%d" % (len(reconciliation["missing_decisions"]),
+                                                        len(reconciliation["extra_decisions"]))})
 
-    # 4. Table rows punya parent valid
     table_ids = set(u["meta"].get("table_id") for u in units_a + units_b
                     if u["unit_type"] == "TABLE" and u["meta"].get("table_id"))
-    row_parents = set(u["meta"].get("parent_table_id")
-                      for u in units_a + units_b
+    row_parents = set(u["meta"].get("parent_table_id") for u in units_a + units_b
                       if u["unit_type"] == "TABLE_ROW" and u["meta"].get("parent_table_id"))
-    orphan_rows = row_parents - table_ids
-    checks.append({"check": "table_rows_have_valid_parent",
-                   "pass": len(orphan_rows) == 0,
-                   "detail": "orphan parents: %s" % (sorted(orphan_rows) if orphan_rows else "-")})
+    orphan = row_parents - table_ids
+    checks.append({"check": "table_rows_have_valid_parent", "pass": len(orphan) == 0,
+                   "critical": True, "detail": "orphan: %s" % (sorted(orphan) or "-")})
 
-    # 5. Table tidak dihitung ganda (table_id unik, tidak ada row yg jadi TABLE)
     all_table_ids = [u["id"] for u in units_a + units_b if u["unit_type"] == "TABLE"]
     checks.append({"check": "no_double_counted_tables",
                    "pass": len(all_table_ids) == len(set(all_table_ids)),
-                   "detail": "%d tables" % len(all_table_ids)})
+                   "critical": True, "detail": "%d tables" % len(all_table_ids)})
+    checks.append({"check": "json_readback_ok", "pass": json_ok, "critical": True,
+                   "detail": "ok" if json_ok else "JSON gagal"})
+    checks.append({"check": "sha256_unchanged", "pass": integrity_ok, "critical": True,
+                   "detail": "sumber tidak berubah" if integrity_ok else "BERUBAH!"})
 
-    # 6. JSON read-back
-    checks.append({"check": "json_readback_ok", "pass": json_ok,
-                   "detail": "JSON readable dan identik" if json_ok else "JSON FAILED"})
-
-    # 7. SHA256 unchanged
-    checks.append({"check": "sha256_unchanged", "pass": integrity_ok,
-                   "detail": "Sumber A dan B tidak berubah" if integrity_ok
-                             else "PERINGATAN: SHA256 berubah"})
-
-    # 8. Decision IDs correspond to inventory
     all_unit_ids = set(u["id"] for u in units_a + units_b)
-    decision_ids = set(decisions.keys())
-    orphan_decisions = decision_ids - all_unit_ids
-    checks.append({"check": "decision_ids_in_inventory",
-                   "pass": len(orphan_decisions) == 0,
-                   "detail": "orphan decisions: %s"
-                             % (sorted(list(orphan_decisions))[:10] if orphan_decisions else "-")})
+    orphan_dec = set(decisions.keys()) - all_unit_ids
+    checks.append({"check": "decision_ids_in_inventory", "pass": len(orphan_dec) == 0,
+                   "critical": True,
+                   "detail": "orphan: %s" % (sorted(list(orphan_dec))[:10] if orphan_dec else "-")})
+
+    # --- 9-10: inventory completeness ---
+    checks.append({"check": "inventory_complete_a", "pass": cov_a["is_complete"],
+                   "critical": True,
+                   "detail": "unclass=%d depth_exc=%d total_visited=%d"
+                             % (cov_a["unclassified"], cov_a["depth_exceeded"],
+                                cov_a["total_visited"])})
+    checks.append({"check": "inventory_complete_b", "pass": cov_b["is_complete"],
+                   "critical": True,
+                   "detail": "unclass=%d depth_exc=%d total_visited=%d"
+                             % (cov_b["unclassified"], cov_b["depth_exceeded"],
+                                cov_b["total_visited"])})
+
+    # --- 11: stats invariant ---
+    checks.append({"check": "stats_classified_matches_units_count",
+                   "pass": (cov_a["stats_consistent"] and cov_b["stats_consistent"]),
+                   "critical": True,
+                   "detail": "A: units=%d stats=%d | B: units=%d stats=%d"
+                             % (cov_a["classified_units_count"], cov_a["classified"],
+                                cov_b["classified_units_count"], cov_b["classified"])})
+
+    # --- 12: all manual in review list ---
+    decision_manual_ids = set(d["id"] for d in decisions.values() if d["manual_check_required"])
+    manual_list_ids = set(d["id"] for d in manual_list)
+    missing_from_manual = decision_manual_ids - manual_list_ids
+    checks.append({"check": "all_manual_decisions_in_review_list",
+                   "pass": len(missing_from_manual) == 0, "critical": True,
+                   "detail": "missing: %s"
+                             % (sorted(list(missing_from_manual))[:10] if missing_from_manual else "-")})
+
+    # --- 13: consistency of manual flags ---
+    inconsistent = []
+    for d in decisions.values():
+        manual = d.get("manual_check_required", False)
+        lc = d.get("linguistic_confidence", "")
+        na = (d.get("next_action") or "").lower()
+        if manual:
+            if lc not in ("rendah", "sedang"):
+                inconsistent.append((d["id"], "manual=True but linguistic_confidence=%s" % lc))
+            elif not any(kw in na for kw in REVIEW_KEYWORDS_IN_ACTION):
+                inconsistent.append((d["id"], "manual=True but next_action lacks review keyword: '%s'"
+                                     % d.get("next_action")))
+    checks.append({"check": "manual_flags_consistent",
+                   "pass": len(inconsistent) == 0, "critical": True,
+                   "detail": "inconsistent: %s" % (inconsistent[:5] if inconsistent else "-")})
+
+    # --- 14: no duplicate b_id in matches ---
+    b_ids_used = [m["b_id"] for m in matches.values() if m.get("b_id")]
+    dup_b = [bid for bid, cnt in Counter(b_ids_used).items() if cnt > 1]
+    checks.append({"check": "no_duplicate_b_id_in_matches",
+                   "pass": len(dup_b) == 0, "critical": True,
+                   "detail": "duplicates: %s" % (dup_b if dup_b else "-")})
+
+    # --- 15: expected_decision_count used ---
+    expected = len(set(u["id"] for u in units_a if u["unit_type"] != "TABLE_ROW")) + \
+               len(set(u["id"] for u in units_b if u["unit_type"] != "TABLE_ROW") - set(b_ids_used))
+    checks.append({"check": "expected_decision_count_matches",
+                   "pass": expected == reconciliation["expected_decision_count"],
+                   "critical": True,
+                   "detail": "computed=%d vs recorded=%d"
+                             % (expected, reconciliation["expected_decision_count"])})
+
+    # --- informational: overrides accounted ---
+    override_decisions = [d for d in decisions.values() if d.get("override")]
+    checks.append({"check": "overrides_accounted", "critical": False, "pass": True,
+                   "detail": "applied decisions=%d, mapping_issues=%d"
+                             % (len(override_decisions), len(mapping_issues))})
+
+    # --- informational: topic conflicts tracked ---
+    conflicts = [x for x in topic_map["needs_review"]
+                 if x.get("type") == "topic_conflict_in_pair"]
+    checks.append({"check": "topic_conflicts_tracked", "critical": False, "pass": True,
+                   "detail": "%d topic conflicts tracked (informational)" % len(conflicts)})
 
     return checks
 
@@ -1018,8 +1122,8 @@ def write_json_verified(path, doc):
 # ================================================================
 def run_audit(r, json_out_path):
     start_ts = datetime.now().isoformat()
-    r.both(SEP); r.both("AUDIT RANCANGAN FINAL PILAR 3")
-    r.both("Waktu: %s" % start_ts); r.both(SEP)
+    r.both(SEP); r.both("AUDIT RANCANGAN FINAL PILAR 3"); r.both(SEP)
+    r.both("Waktu    : %s" % start_ts)
     r.both("Sumber A : %s" % FILE_A)
     r.both("Sumber B : %s" % FILE_B)
     r.both("Laporan  : %s" % r.path)
@@ -1047,7 +1151,7 @@ def run_audit(r, json_out_path):
         print("PERINGATAN BESAR: SHA256 tidak cocok acuan!")
         print("  A: expected %s, actual %s" % (EXPECTED_SHA_A[:16], sha_a_before[:16]))
         print("  B: expected %s, actual %s" % (EXPECTED_SHA_B[:16], sha_b_before[:16]))
-        print("  Override C.1–C.4 di-DISABLE total.")
+        print("  Override C.1-C.4 di-DISABLE.")
         print("!" * 78 + "\n")
 
     r.progress("Membaca JSON A...")
@@ -1058,12 +1162,11 @@ def run_audit(r, json_out_path):
     if err: r.both("[GAGAL] B: %s" % err); return 1
 
     r.progress("Membangun inventaris A...")
-    units_a, unclass_a = build_inventory(data_a, "A")
+    units_a, unclass_a, stats_a = build_inventory(data_a, "A")
+    cov_a = coverage_check(units_a, unclass_a, stats_a, "A")
     r.progress("Membangun inventaris B...")
-    units_b, unclass_b = build_inventory(data_b, "B")
-
-    cov_a = coverage_check(units_a, unclass_a, "A")
-    cov_b = coverage_check(units_b, unclass_b, "B")
+    units_b, unclass_b, stats_b = build_inventory(data_b, "B")
+    cov_b = coverage_check(units_b, unclass_b, stats_b, "B")
 
     du_a = [u for u in units_a if u["unit_type"] != "TABLE_ROW"]
     du_b = [u for u in units_b if u["unit_type"] != "TABLE_ROW"]
@@ -1080,28 +1183,28 @@ def run_audit(r, json_out_path):
     overrides_stats = {"applied": 0, "skipped": 0, "by_category": {}}
 
     if hash_ok:
-        r.progress("Menerapkan override C.1–C.4...")
+        r.progress("Menerapkan override C.1-C.4...")
         for oid, spec in OVERRIDE_SPECS.items():
             verify_and_apply_override(oid, spec, units_a, units_b, decisions,
                                        mapping_issues, overrides_stats)
 
-        # C.3 — nuance pairs (REVISED: identity vs linguistic confidence)
+        # C.3 — nuance pairs (identity tinggi, linguistic rendah)
         for pair in NUANCE_PAIRS:
             ua = a_by_id.get(pair["a_id"]); ub = b_by_id.get(pair["b_id"])
             identity_ok = (ua is not None and ub is not None
-                          and ua["hanzi"] == pair["hanzi"] and ub["hanzi"] == pair["hanzi"]
-                          and ua["unit_type"] == "EXAMPLE" and ub["unit_type"] == "EXAMPLE")
+                           and ua["hanzi"] == pair["hanzi"] and ub["hanzi"] == pair["hanzi"]
+                           and ua["unit_type"] == "EXAMPLE" and ub["unit_type"] == "EXAMPLE"
+                           and ua["source"] == "A" and ub["source"] == "B")
             if not identity_ok:
                 mapping_issues.append({
                     "override_id": "%s/%s" % (pair["a_id"], pair["b_id"]),
                     "issue": "nuance_pair_not_resolved", "severity": "error",
                     "action": "SKIP_OVERRIDE"})
-                overrides_stats["skipped"] += 1
-                continue
-            reason = ("Pasangan nuansa %s: identitas A dan B terverifikasi, TETAPI "
-                      "script tidak dapat menilai mana terjemahan yang lebih baik. "
-                      "Pertahankan keduanya atau pilih satu setelah review manual."
-                      % pair["hanzi"])
+                overrides_stats["skipped"] += 1; continue
+            diffs = _compare_pair_content(ua, ub)
+            reason = ("Pasangan nuansa %s: identitas terverifikasi. Perbedaan field: %s. "
+                      "Script tidak dapat memilih terjemahan yang lebih baik."
+                      % (pair["hanzi"], diffs if diffs else "tidak ada"))
             for u in (ua, ub):
                 decisions[u["id"]] = {
                     "id": u["id"], "source": u["source"], "path": u["path"],
@@ -1125,18 +1228,39 @@ def run_audit(r, json_out_path):
             overrides_stats["by_category"]["C3_nuance"] = \
                 overrides_stats["by_category"].get("C3_nuance", 0) + 1
 
-        # C.4 — same-content pairs
+        # C.4 — same-content (dengan perbandingan content)
         for a_id, b_id, hanzi in SAME_CONTENT_PAIRS:
             ua = a_by_id.get(a_id); ub = b_by_id.get(b_id)
-            if (ua is None or ub is None or ua["hanzi"] != hanzi or ub["hanzi"] != hanzi):
+            identity_ok = (ua is not None and ub is not None
+                           and ua["hanzi"] == hanzi and ub["hanzi"] == hanzi
+                           and ua["source"] == "A" and ub["source"] == "B"
+                           and ua["unit_type"] == "EXAMPLE" and ub["unit_type"] == "EXAMPLE")
+            if not identity_ok:
                 mapping_issues.append({
                     "override_id": "%s/%s" % (a_id, b_id),
                     "issue": "same_content_pair_not_resolved", "severity": "error",
                     "action": "SKIP_OVERRIDE"})
-                overrides_stats["skipped"] += 1
-                continue
-            reason = ("Hanzi sama (%s) tetapi konteks section berbeda. Pertahankan "
-                      "kedua konteks." % hanzi)
+                overrides_stats["skipped"] += 1; continue
+
+            diffs = _compare_pair_content(ua, ub)
+            diff_fields = set(d[0] for d in diffs)
+
+            if not diffs:
+                linguistic_conf = "tinggi"; manual = False
+                next_action = "Pertahankan kedua konteks (identik)"
+                reason = ("Hanzi %s identik dan semua field sama di A dan B."
+                          % hanzi)
+            elif diff_fields == {"catatan"}:
+                linguistic_conf = "sedang"; manual = True
+                next_action = "Review manual: catatan berbeda, konteks pengajaran bisa berbeda"
+                reason = ("Hanzi %s sama tetapi catatan berbeda. Konteks pengajaran "
+                          "mungkin berbeda; verifikasi manual." % hanzi)
+            else:
+                linguistic_conf = "rendah"; manual = True
+                next_action = "Review manual: pinyin/arti berbeda, perlu ahli bahasa"
+                reason = ("Hanzi %s sama tetapi field %s berbeda: %s. "
+                          "Perlu verifikasi ahli." % (hanzi, sorted(diff_fields), diffs))
+
             for u in (ua, ub):
                 decisions[u["id"]] = {
                     "id": u["id"], "source": u["source"], "path": u["path"],
@@ -1144,12 +1268,13 @@ def run_audit(r, json_out_path):
                     "unit_type": u["unit_type"], "hanzi": u["hanzi"],
                     "pinyin": u.get("pinyin",""), "arti": u.get("arti",""),
                     "catatan": u.get("catatan",""),
-                    "decision": D_KK, "reason": reason, "confidence": "tinggi",
+                    "decision": D_KK, "reason": reason,
+                    "confidence": linguistic_conf,
                     "identity_confidence": "tinggi",
-                    "linguistic_confidence": "tinggi",
-                    "risk_if_wrong": "Duplikasi bila digabung sembarangan",
-                    "next_action": "Pertahankan kedua konteks",
-                    "manual_check_required": False,
+                    "linguistic_confidence": linguistic_conf,
+                    "risk_if_wrong": "Kehilangan nuansa konteks pengajaran" if diffs else "Duplikasi",
+                    "next_action": next_action,
+                    "manual_check_required": manual,
                     "override": True, "override_category": "C4_same_content",
                     "matched_by": "override_C4",
                     "matched_b_id": ub["id"] if u is ua else None,
@@ -1158,7 +1283,7 @@ def run_audit(r, json_out_path):
             overrides_stats["by_category"]["C4_same_content"] = \
                 overrides_stats["by_category"].get("C4_same_content", 0) + 1
     else:
-        r.progress("Hash tidak cocok → override di-SKIP total")
+        r.progress("Hash tidak cocok -> override di-SKIP total")
         for oid in OVERRIDE_SPECS:
             mapping_issues.append({"override_id": oid,
                                    "issue": "overrides_disabled_due_to_hash_mismatch",
@@ -1180,7 +1305,7 @@ def run_audit(r, json_out_path):
         dec, reason, manual = _safe_decide(a, m, mb)
         conf = ("tinggi" if dec == D_KK and m and m.get("is_verified")
                 else "rendah" if dec == D_TM else "sedang")
-        risk = {D_KA: "Kehilangan konteks B bila ada", D_KB: "Kehilangan konteks A bila ada",
+        risk = {D_KA: "Kehilangan konteks B", D_KB: "Kehilangan konteks A",
                 D_KK: "Potensi duplikasi", D_GK: "Kehilangan nuansa",
                 D_PF: "Kesalahan bentuk terbawa", D_KH: "Kategori khusus tercampur",
                 D_LK: "Kesalahan tampak seperti aturan",
@@ -1190,7 +1315,7 @@ def run_audit(r, json_out_path):
                   D_GK: "Gabungkan manual", D_PF: "Perbaiki sebelum digunakan",
                   D_KH: "Pindahkan ke subbagian khusus",
                   D_LK: "Latihan kesalahan + label eksplisit",
-                  D_TM: "Verifikasi ahli bahasa Mandarin"}.get(dec, "-")
+                  D_TM: "Review manual oleh ahli bahasa Mandarin"}.get(dec, "-")
         decisions[a["id"]] = {
             "id": a["id"], "source": "A", "path": a["path"],
             "section_idx": a["section_idx"], "section_title": a["section_title"],
@@ -1225,7 +1350,7 @@ def run_audit(r, json_out_path):
             "linguistic_confidence": "rendah" if dec == D_TM else "sedang",
             "risk_if_wrong": "Keputusan salah karena bukti tidak cukup" if dec == D_TM
                               else "Kehilangan konteks unik",
-            "next_action": "Verifikasi manual" if dec == D_TM else "Gunakan versi B",
+            "next_action": "Review manual" if dec == D_TM else "Gunakan versi B",
             "manual_check_required": manual, "override": False,
             "override_category": None, "matched_by": None,
             "matched_b_id": None, "matched_a_id": None,
@@ -1256,11 +1381,12 @@ def run_audit(r, json_out_path):
     sha_a_after = sha256_file(FILE_A); sha_b_after = sha256_file(FILE_B)
     integrity_ok = (sha_a_before == sha_a_after) and (sha_b_before == sha_b_after)
 
-    # Rekonsiliasi
+    # Rekonsiliasi (termasuk override_decision_ids)
     r.progress("Rekonsiliasi...")
     du_a_ids = set(u["id"] for u in du_a)
     du_b_unmatched_ids = set(u["id"] for u in du_b) - matched_b_ids
-    all_needed = du_a_ids | du_b_unmatched_ids
+    override_decision_ids = set(d["id"] for d in decisions.values() if d.get("override"))
+    all_needed = du_a_ids | du_b_unmatched_ids | override_decision_ids
     all_decision_ids = set(decisions.keys())
     missing = all_needed - all_decision_ids
     extra = all_decision_ids - all_needed
@@ -1269,6 +1395,7 @@ def run_audit(r, json_out_path):
         "decision_units_a": len(du_a), "decision_units_b": len(du_b),
         "matched_b_ids": len(matched_b_ids),
         "du_b_unmatched": len(du_b_unmatched_ids),
+        "override_decision_ids": len(override_decision_ids),
         "expected_decision_count": len(all_needed),
         "actual_decision_count": len(all_decision_ids),
         "missing_decisions": sorted(list(missing)),
@@ -1276,84 +1403,76 @@ def run_audit(r, json_out_path):
         "reconciled_ok": len(missing) == 0 and len(extra) == 0,
     }
 
-    # Tulis TXT
+    # =========== TXT ===========
     r.section(1, "IDENTITAS SUMBER & SHA256")
-    for label, path, sha_before, sha_after, expected, size, ok in (
+    for label, path, sha_b, sha_a, expected, size, ok in (
         ("A", FILE_A, sha_a_before, sha_a_after, EXPECTED_SHA_A, size_a, hash_a_ok),
         ("B", FILE_B, sha_b_before, sha_b_after, EXPECTED_SHA_B, size_b, hash_b_ok),
     ):
         r.both("Sumber %s : %s" % (label, path))
         r.both("  ukuran       : %d byte" % size)
-        r.both("  SHA256 awal  : %s" % sha_before)
-        r.both("  SHA256 akhir : %s" % sha_after)
+        r.both("  SHA256 awal  : %s" % sha_b)
+        r.both("  SHA256 akhir : %s" % sha_a)
         r.both("  acuan        : %s (%s)" % (expected, "COCOK" if ok else "BERBEDA"))
-        r.both("  status       : %s" % ("UTUH" if sha_before == sha_after else "BERUBAH!"))
+        r.both("  status       : %s" % ("UTUH" if sha_b == sha_a else "BERUBAH!"))
         r.both("")
     if not hash_ok:
-        r.both("!! PERINGATAN: hash tidak cocok acuan — override di-DISABLE !!")
+        r.both("!! PERINGATAN: hash tidak cocok acuan - override di-DISABLE !!")
     if integrity_ok:
-        r.both("[KONFIRMASI] Sumber TIDAK berubah (READ-ONLY).")
+        r.both("[KONFIRMASI] Sumber tidak berubah (READ-ONLY).")
     else:
         r.both("[PERINGATAN] SHA256 BERUBAH selama audit!")
 
     r.section(2, "ANALISIS LAPORAN SEBELUMNYA")
     r.both("Laporan hadir    : %d" % reports_present)
-    r.both("Laporan dianalisis: %d (isi dibaca + temuan diekstrak)" % reports_analyzed)
+    r.both("Laporan dianalisis: %d" % reports_analyzed)
     r.both("")
     for name, info in ref_data.items():
         r.both("- %s" % name)
-        if not info.get("exists"):
-            r.both("    status: TIDAK ADA")
-            continue
-        r.both("    size_bytes     : %s" % info.get("size_bytes", "?"))
-        r.both("    analyzed       : %s" % info.get("analyzed", False))
-        r.both("    parse_status   : %s" % info.get("parse_status", "?"))
-        if info.get("preview"):
-            r.both("    preview        : %s" % info["preview"])
+        if not info.get("exists"): r.both("    status: TIDAK ADA"); continue
+        r.both("    size_bytes   : %s" % info.get("size_bytes", "?"))
+        r.both("    analyzed     : %s" % info.get("analyzed", False))
+        r.both("    parse_status : %s" % info.get("parse_status", "?"))
+        if info.get("preview"): r.both("    preview      : %s" % info["preview"])
         if info.get("findings_extracted"):
             for k, vals in info["findings_extracted"].items():
                 r.both("    [%s] : %s" % (k, "; ".join(str(v)[:80] for v in vals[:3])))
-        if info.get("note"):
-            r.both("    note           : %s" % info["note"])
-        if info.get("error"):
-            r.both("    error          : %s" % info["error"])
+        if info.get("note"): r.both("    note         : %s" % info["note"])
     r.both("")
-    r.both("Keterbatasan: temuan di atas diekstrak via regex sederhana. Laporan")
-    r.both("panjang yang formatnya tidak terduga mungkin tidak ter-parse sempurna.")
+    r.both("CATATAN: regex extraction bukan pengganti pembacaan manual penuh.")
     r.both("JSON A dan B tetap sumber kebenaran utama.")
 
     r.section(3, "INVENTARIS & CAKUPAN")
     type_a = Counter(u["unit_type"] for u in units_a)
     type_b = Counter(u["unit_type"] for u in units_b)
-    r.both("Total unit A       : %d" % len(units_a))
-    r.both("Total unit B       : %d" % len(units_b))
-    r.both("Decision units A   : %d (tanpa TABLE_ROW)" % len(du_a))
-    r.both("Decision units B   : %d" % len(du_b))
-    r.both("")
-    for label, cov in (("A", cov_a), ("B", cov_b)):
+    for label, cov, type_cnt in (("A", cov_a, type_a), ("B", cov_b, type_b)):
         r.both("Coverage %s:" % label)
-        r.both("  classified       : %d" % cov["total_classified"])
-        r.both("  unclassified     : %d" % cov["total_unclassified"])
-        r.both("  is_complete      : %s" % cov["is_complete"])
-        r.both("  note             : %s" % cov["note"])
-        if cov["unclassified_sample"]:
-            r.both("  unclassified sample (maks 10):")
-            for x in cov["unclassified_sample"][:10]:
-                r.both("    - %s" % x)
+        r.both("  total_visited        : %d" % cov["total_visited"])
+        r.both("  classified           : %d" % cov["classified"])
+        r.both("  irrelevant           : %d" % cov["irrelevant"])
+        r.both("  unclassified         : %d" % cov["unclassified"])
+        r.both("  depth_exceeded       : %d" % cov["depth_exceeded"])
+        r.both("  containers_traversed : %d" % cov["containers_traversed"])
+        r.both("  classified_units     : %d" % cov["classified_units_count"])
+        r.both("  stats_consistent     : %s" % cov["stats_consistent"])
+        r.both("  is_complete          : %s" % cov["is_complete"])
+        r.both("  note                 : %s" % cov["note"])
+        r.both("  Tipe unit:")
+        for t, n in type_cnt.most_common():
+            r.both("    %-14s : %d" % (t, n))
         r.both("")
-    r.both("Tipe unit A:")
-    for t, n in type_a.most_common(): r.both("  %-14s : %d" % (t, n))
-    r.both("")
-    r.both("Tipe unit B:")
-    for t, n in type_b.most_common(): r.both("  %-14s : %d" % (t, n))
+    if unclass_a or unclass_b:
+        r.both("Sampel unclassified A (maks 10):")
+        for x in unclass_a[:10]: r.both("  %s" % x)
+        r.both("Sampel unclassified B (maks 10):")
+        for x in unclass_b[:10]: r.both("  %s" % x)
 
     r.section(4, "MATCHING KANDIDAT A↔B")
-    r.both("Total kandidat pairs: %d" % len(matches))
     verified_cnt = sum(1 for m in matches.values() if m.get("is_verified"))
     ambiguous_cnt = sum(1 for m in matches.values() if m.get("is_ambiguous"))
-    r.both("  Verified  : %d" % verified_cnt)
-    r.both("  Ambiguous : %d" % ambiguous_cnt)
-    r.both("")
+    r.both("Total kandidat: %d" % len(matches))
+    r.both("  Verified : %d" % verified_cnt)
+    r.both("  Ambiguous: %d" % ambiguous_cnt)
     for cat, n in Counter(m["category"] for m in matches.values()).most_common():
         r.both("  %-22s : %d" % (cat, n))
 
@@ -1363,32 +1482,27 @@ def run_audit(r, json_out_path):
     for d in ALL_DECISIONS:
         r.both("  %-30s : %d" % (d, dec_counter.get(d, 0)))
     r.both("")
-    r.both("Override stats:")
-    r.both("  applied : %d" % overrides_stats["applied"])
-    r.both("  skipped : %d" % overrides_stats["skipped"])
+    r.both("Override applied: %d | skipped: %d"
+           % (overrides_stats["applied"], overrides_stats["skipped"]))
     for cat, n in overrides_stats["by_category"].items():
         r.both("  %s: %d" % (cat, n))
 
     r.section(6, "MAPPING ISSUES")
-    r.both("Total issue: %d" % len(mapping_issues))
+    r.both("Total: %d" % len(mapping_issues))
     for issue in mapping_issues:
         r.both("  [%s] id=%s severity=%s action=%s"
                % (issue.get("issue"), issue.get("override_id"),
                   issue.get("severity"), issue.get("action")))
         for k in ("expected_hanzi", "actual", "expected", "resolved_to", "candidate_ids"):
-            if k in issue: r.both("      %s: %s" % (k, issue[k]))
+            if k in issue: r.both("    %s: %s" % (k, issue[k]))
 
     r.section(7, "STRUKTUR TABEL")
-    r.both("Tabel A: %d | Tabel B: %d"
+    r.both("Tabel A: %d | B: %d"
            % (len(table_structure["tables_a"]), len(table_structure["tables_b"])))
-    for t in table_structure["tables_a"]:
-        r.both("  A [%s] section %d '%s' — %d baris (key: %s)"
+    for t in table_structure["tables_a"] + table_structure["tables_b"]:
+        r.both("  [%s] section %d '%s' - %d baris"
                % (t["table_id"], t["section_idx"], trunc(t["section_title"], 40),
-                  t["row_count"], t["rows_key_used"]))
-    for t in table_structure["tables_b"]:
-        r.both("  B [%s] section %d '%s' — %d baris (key: %s)"
-               % (t["table_id"], t["section_idx"], trunc(t["section_title"], 40),
-                  t["row_count"], t["rows_key_used"]))
+                  t["row_count"]))
 
     r.section(8, "PETA TOPIK (USULAN)")
     r.both(topic_map["disclaimer"])
@@ -1396,23 +1510,22 @@ def run_audit(r, json_out_path):
     r.both("Section A: %d | B: %d" % (topic_map["total_a"], topic_map["total_b"]))
     r.both("Pasangan cocok: %d" % len(topic_map["matched_pairs"]))
     for p in topic_map["matched_pairs"]:
-        r.both("  A[%d] '%s' (%s/%s) ↔ B[%d] '%s' (%s/%s) sim=%.2f"
-               % (p["a_idx"], trunc(p["a_title"], 35), p["a_topic"], p["a_topic_conf"],
-                  p["b_idx"], trunc(p["b_title"], 35), p["b_topic"], p["b_topic_conf"],
-                  p["similarity"]))
+        r.both("  A[%d] '%s' (%s/%s) <-> B[%d] '%s' (%s/%s) sim=%.2f conf=%s"
+               % (p["a_idx"], trunc(p["a_title"], 30), p["a_topic"], p["a_topic_conf"],
+                  p["b_idx"], trunc(p["b_title"], 30), p["b_topic"], p["b_topic_conf"],
+                  p["similarity"], p["pair_confidence"]))
     r.both("")
     r.both("Section hanya di A: %d" % len(topic_map["only_a"]))
     for x in topic_map["only_a"]:
-        r.both("  A[%d] '%s' → %s (%s)"
+        r.both("  A[%d] '%s' -> %s (%s)"
                % (x["a_idx"], trunc(x["a_title"], 50), x["topic"], x["confidence"]))
     r.both("Section hanya di B: %d" % len(topic_map["only_b"]))
     for x in topic_map["only_b"]:
-        r.both("  B[%d] '%s' → %s (%s)"
+        r.both("  B[%d] '%s' -> %s (%s)"
                % (x["b_idx"], trunc(x["b_title"], 50), x["topic"], x["confidence"]))
     r.both("")
-    r.both("Item yang perlu review manual (topik tidak yakin): %d"
-           % len(topic_map["needs_review"]))
-    for x in topic_map["needs_review"][:20]:
+    r.both("Perlu review topik (rendah/sedang/konflik): %d" % len(topic_map["needs_review"]))
+    for x in topic_map["needs_review"][:30]:
         r.both("  %s" % x)
 
     r.section(9, "OVERRIDE DETAIL (C.1–C.4)")
@@ -1422,9 +1535,8 @@ def run_audit(r, json_out_path):
     for cat in sorted(by_cat.keys()):
         r.sub(cat)
         for d in by_cat[cat]:
-            r.both("  [%s] → %s" % (d["id"], d["decision"]))
+            r.both("  [%s] -> %s" % (d["id"], d["decision"]))
             r.both("      hanzi                : %s" % d["hanzi"])
-            r.both("      path                 : %s" % d["path"])
             r.both("      identity_confidence  : %s" % d["identity_confidence"])
             r.both("      linguistic_confidence: %s" % d["linguistic_confidence"])
             r.both("      manual_check_required: %s" % d["manual_check_required"])
@@ -1434,7 +1546,7 @@ def run_audit(r, json_out_path):
     r.section(10, "DAFTAR PEMERIKSAAN MANUAL")
     r.both("Total: %d" % len(manual_list))
     for d in manual_list[:80]:
-        r.both("  [%s] %s — %s" % (d["id"], d["decision"], trunc(d["reason"], 100)))
+        r.both("  [%s] %s - %s" % (d["id"], d["decision"], trunc(d["reason"], 100)))
     if len(manual_list) > 80:
         r.both("  ... (%d lagi; lihat JSON)" % (len(manual_list) - 80))
 
@@ -1447,17 +1559,17 @@ def run_audit(r, json_out_path):
             r.both("  %s : %s" % (k, v))
     r.both("")
     if reconciliation["reconciled_ok"]:
-        r.both("[OK] Setiap decision unit punya tepat satu keputusan.")
+        r.both("[OK] Setiap unit unik punya tepat satu keputusan.")
     else:
-        r.both("[WARN] Ada gap — lihat missing_decisions/extra_decisions di atas.")
+        r.both("[WARN] Ada gap; lihat missing/extra di atas.")
 
-    # ============ JSON ============
+    # =========== JSON ===========
     r.progress("Menyusun JSON document...")
     json_doc = {
         "audit_metadata": {
             "generated_at": start_ts,
-            "script": "audit_rancangan_final_pilar3.py (REVISI 2)",
-            "purpose": "Decision document — BUKAN pilar_3_best.json",
+            "script": "audit_rancangan_final_pilar3.py (REVISI FINAL)",
+            "purpose": "Decision document - BUKAN pilar_3_best.json",
             "integrity_ok": integrity_ok,
             "hashes_match_expected": hash_ok,
             "overrides_applied": hash_ok,
@@ -1477,6 +1589,8 @@ def run_audit(r, json_out_path):
             "units_by_type_a": dict(type_a), "units_by_type_b": dict(type_b),
             "units_a": units_a, "units_b": units_b,
             "coverage_a": cov_a, "coverage_b": cov_b,
+            "unclassified_sample_a": unclass_a,
+            "unclassified_sample_b": unclass_b,
         },
         "matching_candidates": {
             "total": len(matches),
@@ -1502,7 +1616,8 @@ def run_audit(r, json_out_path):
         "manual_review_list": [
             {"id": d["id"], "decision": d["decision"], "reason": d["reason"],
              "identity_confidence": d["identity_confidence"],
-             "linguistic_confidence": d["linguistic_confidence"]}
+             "linguistic_confidence": d["linguistic_confidence"],
+             "next_action": d["next_action"]}
             for d in manual_list
         ],
         "reconciliation": reconciliation,
@@ -1521,31 +1636,57 @@ def run_audit(r, json_out_path):
     r.progress("Final validations...")
     final_checks = run_final_validations(
         units_a, units_b, decisions, matches, reconciliation,
-        integrity_ok, json_ok,
-        expected_du_a_count=len(du_a),
-        expected_du_b_unmatched_count=len(set(u["id"] for u in du_b) - matched_b_ids),
-    )
+        integrity_ok, json_ok, cov_a, cov_b,
+        mapping_issues, topic_map, manual_list)
+    critical_pass = all(c["pass"] for c in final_checks if c.get("critical"))
     all_pass = all(c["pass"] for c in final_checks)
+
+    # Status akhir 4-level
+    audit_teknis_berhasil = integrity_ok and json_ok and critical_pass
+    inventaris_lengkap = cov_a["is_complete"] and cov_b["is_complete"]
+    keputusan_siap_ditinjau = (audit_teknis_berhasil and inventaris_lengkap
+                               and reconciliation["reconciled_ok"]
+                               and not any(i.get("severity") == "error"
+                                          for i in mapping_issues))
+    keputusan_sudah_disetujui_manusia = False  # selalu False
 
     r.section(12, "FINAL VALIDATIONS")
     for c in final_checks:
-        r.both("  [%s] %s — %s"
-               % ("PASS" if c["pass"] else "FAIL", c["check"], c.get("detail", "")))
+        r.both("  [%s] %s%s"
+               % ("PASS" if c["pass"] else "FAIL", c["check"],
+                  " (info)" if not c.get("critical") else ""))
+        if c.get("detail"): r.both("       %s" % c["detail"])
     r.both("")
-    r.both("Overall: %s" % ("SEMUA PASS" if all_pass else "ADA YANG GAGAL"))
-    if not all_pass:
-        r.both("STATUS AUDIT: GAGAL/PARIAL. Lihat detail di atas.")
+    r.both("Semua critical checks PASS: %s" % ("YA" if critical_pass else "TIDAK"))
 
-    # Update JSON with final checks (rewrite)
+    r.section(13, "STATUS AKHIR (4 LEVEL)")
+    r.both("AUDIT TEKNIS BERHASIL              : %s"
+           % ("YA" if audit_teknis_berhasil else "TIDAK"))
+    r.both("  (SHA256 utuh + JSON read-back + critical technical checks)")
+    r.both("INVENTARIS LENGKAP                 : %s"
+           % ("YA" if inventaris_lengkap else "TIDAK"))
+    r.both("  (semua node terklasifikasi: material/irrelevant, no unclassified)")
+    r.both("KEPUTUSAN SIAP DITINJAU            : %s"
+           % ("YA" if keputusan_siap_ditinjau else "TIDAK"))
+    r.both("  (critical checks PASS + inventory lengkap + no critical mapping error)")
+    r.both("KEPUTUSAN SUDAH DISETUJUI MANUSIA  : TIDAK")
+    r.both("  (script tidak dapat menilai ini; diperlukan review ahli bahasa)")
+
+    # Rewrite JSON with validations & status
     json_doc["final_validations"] = final_checks
-    json_doc["overall_status"] = "OK" if all_pass else "FAILED"
+    json_doc["status_akhir"] = {
+        "audit_teknis_berhasil": audit_teknis_berhasil,
+        "inventaris_lengkap": inventaris_lengkap,
+        "keputusan_siap_ditinjau": keputusan_siap_ditinjau,
+        "keputusan_sudah_disetujui_manusia": keputusan_sudah_disetujui_manusia,
+        "note": "script tidak dapat approve; diperlukan review manusia",
+    }
     if json_ok:
         try:
             with json_out_path.open("w", encoding="utf-8") as f:
                 json.dump(json_doc, f, ensure_ascii=False, indent=2)
             with json_out_path.open("r", encoding="utf-8") as f:
                 _ = json.load(f)
-            r.both("[OK] JSON final ditulis ulang dengan validations.")
         except Exception as e:
             r.both("[GAGAL] Rewrite JSON: %s" % e)
             json_ok = False
@@ -1561,47 +1702,46 @@ def run_audit(r, json_out_path):
     print("- B: %s (%s)" % (sha_b_before[:16]+"...", "OK" if hash_b_ok else "MISMATCH"))
     print("- Sumber tidak berubah: %s" % ("YA" if integrity_ok else "TIDAK!"))
     print()
-    print("PRIOR REPORTS:")
-    print("- Hadir     : %d" % reports_present)
-    print("- Dianalisis: %d" % reports_analyzed)
-    print()
     print("INVENTARIS:")
-    print("- Unit A         : %d (class: %d, unclass: %d)"
-          % (len(units_a), cov_a["total_classified"], cov_a["total_unclassified"]))
-    print("- Unit B         : %d (class: %d, unclass: %d)"
-          % (len(units_b), cov_b["total_classified"], cov_b["total_unclassified"]))
-    print("- Decision units : A=%d B=%d" % (len(du_a), len(du_b)))
-    print("- Matched pairs  : %d" % len(matches))
+    for label, cov in (("A", cov_a), ("B", cov_b)):
+        print("- %s: total_visited=%d classified=%d irrelevant=%d unclassified=%d depth_exc=%d"
+              % (label, cov["total_visited"], cov["classified"], cov["irrelevant"],
+                 cov["unclassified"], cov["depth_exceeded"]))
+        print("     is_complete=%s" % cov["is_complete"])
+    print()
+    print("MATCHING: %d pairs (verified=%d, ambiguous=%d)"
+          % (len(matches),
+             sum(1 for m in matches.values() if m.get("is_verified")),
+             sum(1 for m in matches.values() if m.get("is_ambiguous"))))
     print()
     print("KEPUTUSAN:")
     for d in ALL_DECISIONS:
         print("- %-30s : %d" % (d, dec_counter.get(d, 0)))
     print()
-    print("OVERRIDE:")
-    print("- Applied: %d | Skipped: %d"
+    print("OVERRIDE: applied=%d skipped=%d"
           % (overrides_stats["applied"], overrides_stats["skipped"]))
+    print("MANUAL REVIEW: %d item" % len(manual_list))
     print()
-    print("PEMERIKSAAN MANUAL: %d item" % len(manual_list))
-    print()
-    print("REKONSILIASI:")
-    print("- Expected: %d | Actual: %d | Missing: %d | Extra: %d"
+    print("REKONSILIASI: expected=%d actual=%d missing=%d extra=%d -> %s"
           % (reconciliation["expected_decision_count"],
              reconciliation["actual_decision_count"],
              len(reconciliation["missing_decisions"]),
-             len(reconciliation["extra_decisions"])))
+             len(reconciliation["extra_decisions"]),
+             "OK" if reconciliation["reconciled_ok"] else "GAP"))
     print()
-    print("FINAL VALIDATIONS:")
-    for c in final_checks:
-        print("- [%s] %s" % ("PASS" if c["pass"] else "FAIL", c["check"]))
+    print("STATUS AKHIR:")
+    print("- AUDIT TEKNIS BERHASIL            : %s" % ("YA" if audit_teknis_berhasil else "TIDAK"))
+    print("- INVENTARIS LENGKAP               : %s" % ("YA" if inventaris_lengkap else "TIDAK"))
+    print("- KEPUTUSAN SIAP DITINJAU          : %s" % ("YA" if keputusan_siap_ditinjau else "TIDAK"))
+    print("- KEPUTUSAN SUDAH DISETUJUI MANUSIA: TIDAK (perlu review ahli)")
     print()
     print("LAPORAN:")
     print("- TXT : %s" % r.path)
     print("- JSON: %s%s" % (json_out_path, "" if json_ok else " (GAGAL!)"))
-    print()
-    print("STATUS AUDIT: %s" % ("SELESAI — SEMUA PASS" if (all_pass and json_ok and integrity_ok)
-                                 else "GAGAL/PARIAL — lihat detail"))
     print("=" * 56)
-    return 0 if (all_pass and json_ok and integrity_ok) else 3
+
+    return 0 if (audit_teknis_berhasil and inventaris_lengkap
+                 and keputusan_siap_ditinjau) else 3
 
 # ================================================================
 # MAIN
