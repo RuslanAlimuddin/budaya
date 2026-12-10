@@ -168,9 +168,9 @@
           "id": "Teka-teki angka ini menggunakan “9999” untuk menebak sebuah idiom."
         },
         {
-          "hanzi": "看到“9999”，他马上说出了万无一失。",
-          "pinyin": "kàn dào jiǔ jiǔ jiǔ jiǔ, tā mǎ shàng shuō chū le wàn wú yī shī.",
-          "id": "Saat melihat “9999”, dia langsung menyebut 万无一失."
+          "hanzi": "这道谜语把“9999”与“万无一失”联系起来，但具体解法还需要核实。",
+          "pinyin": "zhè dào mí yǔ bǎ jiǔ jiǔ jiǔ jiǔ yǔ wàn wú yī shī lián xì qǐ lái, dàn jù tǐ jiě fǎ hái xū yào hé shí.",
+          "id": "Teka-teki ini menghubungkan “9999” dengan “万无一失”, tetapi cara pemecahan konkretnya masih perlu diverifikasi."
         },
         {
           "hanzi": "老师提醒我们，猜“9999”时还要检查解释是否完整。",
@@ -239,9 +239,9 @@
           "id": "Saat kecil, nenek sering menguji kami dengan teka-teki “rumah berserat, kelambu merah, di dalamnya tinggal si putih gemuk”."
         },
         {
-          "hanzi": "孩子听完“麻屋子，红帐子，里面住着白胖子”，猜是花生。",
-          "pinyin": "hái zi tīng wán má wū zi, hóng zhàng zi, lǐ miàn zhù zhe bái pàng zi, cāi shì huā shēng.",
-          "id": "Setelah mendengar teka-teki itu, anak tersebut menebak bahwa jawabannya kacang tanah."
+          "hanzi": "孩子听完“麻屋子，红帐子，里面住着白胖子”后，猜出了花生。",
+          "pinyin": "hái zi tīng wán má wū zi, hóng zhàng zi, lǐ miàn zhù zhe bái pàng zi hòu, cāi chū le huā shēng.",
+          "id": "Setelah mendengar teka-teki “rumah berserat, kelambu merah, di dalamnya tinggal si putih gemuk”, anak itu berhasil menebak kacang tanah."
         },
         {
           "hanzi": "这道“麻屋子，红帐子，里面住着白胖子”的物谜很形象。",
@@ -307,9 +307,9 @@
       "asal_usul": null,
       "contoh": [
         {
-          "hanzi": "元宵节活动中，主持人拿“一箭穿心”让大家猜字。",
-          "pinyin": "yuán xiāo jié huó dòng zhōng, zhǔ chí rén ná yī jiàn chuān xīn ràng dà jiā cāi zì.",
-          "id": "Dalam kegiatan Festival Lentera, pembawa acara menggunakan teka-teki “satu anak panah menembus hati” untuk meminta semua orang menebak karakter."
+          "hanzi": "元宵节活动中，主持人出示“一箭穿心”，让大家猜一个字。",
+          "pinyin": "yuán xiāo jié huó dòng zhōng, zhǔ chí rén chū shì yī jiàn chuān xīn, ràng dà jiā cāi yī gè zì.",
+          "id": "Dalam kegiatan Festival Lentera, pembawa acara memperlihatkan teka-teki “satu anak panah menembus hati” dan meminta semua orang menebak satu karakter."
         },
         {
           "hanzi": "看到“一箭穿心”，她猜出了必字。",
@@ -507,7 +507,7 @@
         "hanzi": "欢度春节",
         "pinyin": "huān dù chūn jié"
       },
-      "pola_pasangan": "Kedua baris terdiri dari empat karakter. Baris atas menggambarkan kembalinya musim semi ke bumi; baris bawah menyampaikan harapan agar berkah memenuhi dunia manusia. Struktur maknanya paralel, tetapi pasangan kelas katanya tidak sepenuhnya ketat seperti kuplet klasik yang disusun dengan aturan tonal formal.",
+      "pola_pasangan": "Kedua baris masing-masing terdiri dari empat karakter dan memiliki pola sintaksis yang sejajar: nomina + verba + objek. 春 dan 福 sama-sama nomina; 回 dan 满 sama-sama verba; 大地 dan 人间 sama-sama frasa nomina. Dalam pembacaan nada Mandarin modern, karakter kedua 回 (nada 2) berlawanan dengan 满 (nada 3), karakter keempat 地 (nada 4) berlawanan dengan 间 (nada 1), dan baris atas berakhir dengan 仄声 sedangkan baris bawah berakhir dengan 平声. Karakter pertama dapat lebih fleksibel. Pasangan ini memenuhi beberapa kaidah dasar kuplet, meskipun penilaian sebagai kuplet klasik yang sepenuhnya ketat tetap memerlukan pemeriksaan tradisi nada dan ritme yang lebih rinci.",
       "konteks_pemakaian": "Dapat dipasang di pintu atau dinding sebagai dekorasi dan ucapan harapan baik saat Tahun Baru Imlek."
     }
   ],
