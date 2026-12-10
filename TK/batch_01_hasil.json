@@ -40,10 +40,10 @@
         "alam"
       ],
       "tingkat": "pemula",
-      "catatan": "Teks teka-teki ini merupakan rumusan yang lazim dipakai untuk mengarahkan pada karakter 休.",
+      "catatan": "Redaksi 人靠树下乘凉 merupakan varian dari teka-teki tentang orang yang beristirahat di dekat atau di bawah pohon; petunjuknya mengarah pada komponen 亻 dan 木 dalam karakter 休.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Baidu Jingyan, 一个人靠在大树旁猜一个字: https://jingyan.baidu.com/article/e52e36151707da01c70c5128.html",
+      "sumber_ref": "青报网, 第16讲：背靠大树乘凉意为“休”: https://www.dailyqd.com/arc/2014-04/25/content_53049.htm; 漢語多功能字庫, 休字形義通解: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BC%91; Baidu Jingyan, 一个人靠在大树旁猜一个字: https://jingyan.baidu.com/article/e52e36151707da01c70c5128.html",
       "keyakinan": "yakin",
       "jenis": "字谜",
       "soal": "人靠树下乘凉（打一字）",
@@ -52,7 +52,7 @@
         "pinyin": "xiū",
         "id": "beristirahat"
       },
-      "sumber_verifikasi": "亻 melambangkan orang (人), sedangkan 木 berarti pohon. Kedua komponen disatukan menjadi 休. Sumber Baidu Jingyan menampilkan teka-teki sejenis dan jawaban 休 serta menjelaskan hubungan orang dan pohon.",
+      "sumber_verifikasi": "青报网 secara langsung menjelaskan gambaran 背靠大树乘凉 sebagai 休. 漢語多功能字庫 (Chinese University of Hong Kong) menjelaskan bahwa 休 tersusun dari 人 dan 木, dengan makna asal orang beristirahat di bawah naungan pohon. Baidu Jingyan juga mencatat teka-teki sejenis dengan jawaban 休. Sumber-sumber ini mendukung mekanisme karakter dan jawaban, meskipun redaksi teka-teki di sini merupakan varian.",
       "penjelasan_logika": "1. Frasa 人 menunjuk pada orang. 2. Frasa 树 menunjuk pada pohon, yang ditulis 木. 3. Unsur orang 亻 ditempatkan di sisi kiri 木. 4. Gabungan itu membentuk 休, yang bermakna beristirahat.",
       "komponen_karakter": [
         {
@@ -123,10 +123,10 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Contoh ini memakai permainan bunyi dalam bahasa Mandarin; hubungan bunyinya perlu dijelaskan sebagai permainan kata, bukan kesamaan makna.",
+      "catatan": "Contoh ini menggunakan pola 谐音谜 yang secara khusus diberi format 梨花格 dalam sumber yang dirujuk: makna frasa dialihkan menjadi 添斤, lalu bunyinya dipakai untuk memperoleh 天津.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "每日頭條, 謎語、制謎與猜射技巧: https://kknews.cc/zh-tw/news/x3rvg2o.html; 央视网 科教台: https://kejiao.cntv.cn/2013/12/12/ARTI1386828602788725_7.shtml",
+      "sumber_ref": "Sohu, 元宵节还不会猜灯谜？秘籍拿好！: https://www.sohu.com/a/523005350_121124015; 每日頭條, 謎語、制謎與猜射技巧: https://kknews.cc/zh-tw/news/x3rvg2o.html; 央视网 科教台: https://kejiao.cntv.cn/2013/12/12/ARTI1386828602788725_7.shtml",
       "keyakinan": "yakin",
       "jenis": "谐音谜",
       "soal": "增加十两（打一城市）",
@@ -135,8 +135,8 @@
         "pinyin": "tiān jīn",
         "id": "Tianjin, nama kota di Tiongkok"
       },
-      "sumber_verifikasi": "Sumber 每日頭條 dan CCTV mencantumkan contoh 增加十两→天津 dan menjelaskan jalur bunyi: 增加十两 dipelesetkan menjadi 添十两, lalu 添一斤/添斤 (tiān jīn), yang berhomofon dengan 天津 (Tiānjīn). Ini adalah 直谐法, yaitu permainan bunyi langsung.",
-      "penjelasan_logika": "1. 十两 secara konvensional dapat dipahami sebagai 一斤 dalam satuan berat tradisional. 2. Ungkapan 增加十两 dipelesetkan menjadi 添十两, lalu diringkas secara bunyi menjadi 添斤. 3. 添斤 dibaca tiān jīn. 4. Bunyi itu sama dengan 天津, Tiānjīn, nama kota yang menjadi jawaban.",
+      "sumber_verifikasi": "Sohu secara eksplisit mencatat 增加十两（梨花格，打一城市名）→天津 dan menjelaskan bahwa 一斤为十两, sehingga 增加十两 dapat dialihkan menjadi 添斤, lalu memakai bunyi 添斤 untuk memperoleh 天津. Sumber lain juga mencatat pasangan teka-teki dan jawaban. Karena itu, klasifikasi yang lebih khusus adalah 梨花格, bukan sekadar 直谐法.",
+      "penjelasan_logika": "1. Dalam satuan berat yang digunakan pada teka-teki ini, 十两 sama dengan 一斤. 2. Makna 增加 dapat dialihkan menjadi 添, sehingga 增加十两 menjadi 添斤. 3. 添斤 dibaca tiān jīn dan memiliki bunyi yang sama dengan 天津 (Tiānjīn). 4. Dengan petunjuk bahwa jawaban adalah nama kota, jawabannya ialah 天津. Teknik ini dicatat sebagai 梨花格 dalam sumber yang dirujuk.",
       "komponen_karakter": [],
       "petunjuk_bertahap": [
         "Perhatikan bahwa teka-teki ini bukan meminta gabungan bentuk karakter.",
@@ -371,11 +371,11 @@
     {
       "id": "TK-006",
       "kategori": "TK",
-      "hanzi": "四是四，十是十",
+      "hanzi": "四是四，十是十，十四是十四，四十是四十。莫把四字说成十，休将十字说成四。若要分清四十和十四，经常练说十和四。",
       "hanzi_tradisional": null,
-      "pinyin": "sì shì sì, shí shì shí",
-      "arti_harfiah": "Empat adalah empat, sepuluh adalah sepuluh.",
-      "makna": "Pelintir lidah pendek untuk melatih pembedaan bunyi awal s dan sh serta ketepatan pengucapan sì dan shí.",
+      "pinyin": "sì shì sì, shí shì shí, shí sì shì shí sì, sì shí shì sì shí. mò bǎ sì zì shuō chéng shí, xiū jiāng shí zì shuō chéng sì. ruò yào fēn qīng sì shí hé shí sì, jīng cháng liàn shuō shí hé sì.",
+      "arti_harfiah": "Empat adalah empat, sepuluh adalah sepuluh; empat belas adalah empat belas, empat puluh adalah empat puluh. Jangan mengucapkan empat sebagai sepuluh, dan jangan mengucapkan sepuluh sebagai empat. Jika ingin membedakan empat puluh dan empat belas, sering-seringlah berlatih mengucapkan sepuluh dan empat.",
+      "makna": "Pelintir lidah untuk melatih pembedaan bunyi awal s dan sh serta ketepatan pengucapan sì, shí, shí sì, dan sì shí.",
       "asal_usul": null,
       "contoh": [
         {
@@ -411,15 +411,15 @@
         "belajar"
       ],
       "tingkat": "pemula",
-      "catatan": null,
+      "catatan": "Versi lengkap ini tercatat sebagai 十和四 dalam Baidu 汉语; bagian awal 四是四，十是十 sering dipakai sebagai bentuk latihan singkat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": null,
+      "sumber_ref": "Baidu 汉语, 十和四（绕口令）: https://hanyu.baidu.com/raokouling/info?wd=%E5%8D%81%E5%92%8C%E5%9B%9B; 郑州铁路职业技术学院, 普通话绕口令: https://www.zztrc.edu.cn/ggjxb/info/1297/4748.htm",
       "jenis": "绕口令",
       "soal": null,
       "jawaban": null,
-      "sumber_verifikasi": null,
-      "keyakinan": null,
+      "sumber_verifikasi": "Baidu 汉语 mencatat versi lengkap 十和四 dengan susunan yang sama. Materi 普通话绕口令 dari 郑州铁路职业技术学院 juga memuat bentuk latihan 四是四，十是十，十四是十四，四十是四十. Versi yang dipakai di entri ini mengikuti teks lengkap Baidu.",
+      "keyakinan": "yakin",
       "penjelasan_logika": null,
       "komponen_karakter": [],
       "petunjuk_bertahap": [],
