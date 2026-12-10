@@ -1,0 +1,399 @@
+{
+  "kategori": "TK",
+  "mode": "BUAT",
+  "selesai": true,
+  "entri_terakhir": "水落石出",
+  "catatan_batch": "Lima entri baru dipilih dari sumber yang mencatat pasangan teka-teki dan jawaban. Mekanisme jawaban dijabarkan untuk setiap unsur yang relevan; ukuran lima entri mengikuti ketentuan produksi khusus Bagian 3 v1.10.",
+  "entri": [
+    {
+      "id": "TK-008",
+      "kategori": "TK",
+      "hanzi": "一口咬掉牛尾巴",
+      "hanzi_tradisional": null,
+      "pinyin": "yī kǒu yǎo diào niú wěi ba",
+      "arti_harfiah": "Satu mulut menggigit hingga ekor sapi terlepas.",
+      "makna": "Teka-teki bentuk karakter yang mengarahkan pada 告 melalui susunan bagian atas dan bawah.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "老师把“一口咬掉牛尾巴”写在黑板上，让大家猜字。",
+          "pinyin": "lǎo shī bǎ yī kǒu yǎo diào niú wěi ba xiě zài hēi bǎn shàng ràng dà jiā cāi zì",
+          "id": "Guru menulis teka-teki “satu mulut menggigit hingga ekor sapi terlepas” di papan tulis dan meminta semua orang menebak karakternya."
+        },
+        {
+          "hanzi": "我第一次看到“一口咬掉牛尾巴”时，很快猜出了答案。",
+          "pinyin": "wǒ dì yī cì kàn dào yī kǒu yǎo diào niú wěi ba shí hěn kuài cāi chū le dá àn",
+          "id": "Saat pertama kali melihat teka-teki “satu mulut menggigit hingga ekor sapi terlepas”, saya segera menebak jawabannya."
+        },
+        {
+          "hanzi": "孩子们围着桌子讨论“一口咬掉牛尾巴”，每个人都有不同的想法。",
+          "pinyin": "hái zi men wéi zhe zhuō zi tǎo lùn yī kǒu yǎo diào niú wěi ba měi gè rén dōu yǒu bù tóng de xiǎng fǎ",
+          "id": "Anak-anak mengelilingi meja dan membahas teka-teki “satu mulut menggigit hingga ekor sapi terlepas”; setiap orang punya gagasan berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "部件",
+          "pinyin": "bù jiàn",
+          "id": "komponen penyusun karakter"
+        },
+        {
+          "hanzi": "笔画",
+          "pinyin": "bǐ huà",
+          "id": "goresan dalam penulisan karakter"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "郭晓敏,《字谜浅谈》,《现代语文》2008年第9期, 参考网: https://m.fx361.com/news/2008/1231/27502181.html; 百度汉语, 一口咬掉牛尾巴（打一汉字）: https://dict.baidu.com/riddle/detail?sid=eb85d0e103ff16df32c3315962ce9d4b",
+      "keyakinan": "yakin",
+      "jenis": "字谜",
+      "soal": "一口咬掉牛尾巴（打一字）",
+      "jawaban": {
+        "hanzi": "告",
+        "pinyin": "gào",
+        "id": "memberi tahu; mengabarkan"
+      },
+      "sumber_verifikasi": "Artikel《字谜浅谈》mencatat langsung谜面“一口咬掉牛尾巴” dengan谜底“告”. Artikel itu menjelaskan bahwa bagian atas 告 dan 牛 hanya berbeda pada susunan goresan ketiga dan keempat, sedangkan 口 menjadi bagian bawah. Baidu 汉语 juga mencantumkan pasangan teka-teki dan jawaban yang sama beserta penjelasan bentuknya.",
+      "penjelasan_logika": "1. Petunjuk 牛 mengarahkan perhatian pada bentuk bagian atas karakter. 2. Dalam 告, bagian atasnya menyerupai 牛 tetapi susunan dua goresannya berbeda; jadi bukan sekadar menempelkan 牛 utuh. 3. Petunjuk“一口” mengarahkan pada 口 yang berada di bawah. 4. Bentuk atas dan 口 di bawah membentuk 告.",
+      "komponen_karakter": [
+        {
+          "komponen": "bentuk atas yang menyerupai 牛",
+          "peran": "digabung",
+          "hanzi_hasil": "告"
+        },
+        {
+          "komponen": "口",
+          "peran": "digabung",
+          "hanzi_hasil": "告"
+        }
+      ],
+      "petunjuk_bertahap": [
+        "Perhatikan kata 牛 dan perubahan bentuk yang tersirat dalam kata 咬掉.",
+        "Bandingkan bentuk 牛 dengan bagian atas karakter yang dicari.",
+        "Cari karakter yang memiliki 口 di bagian bawah."
+      ],
+      "tingkat_kesulitan": "sedang",
+      "bunyi_sulit": [],
+      "fungsi_latihan": null,
+      "lian_atas": null,
+      "lian_bawah": null,
+      "heng_pi": null,
+      "pola_pasangan": null,
+      "konteks_pemakaian": null
+    },
+    {
+      "id": "TK-009",
+      "kategori": "TK",
+      "hanzi": "废品",
+      "hanzi_tradisional": null,
+      "pinyin": "fèi pǐn",
+      "arti_harfiah": "Barang buangan atau barang yang sudah tidak layak digunakan.",
+      "makna": "Teka-teki homofon yang mengubah makna “tidak berguna” menjadi nama 吴用, tokoh dalam novel klasik《水浒传》.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "老师在黑板上写下“废品”，让我们猜一位《水浒传》人物。",
+          "pinyin": "lǎo shī zài hēi bǎn shàng xiě xià fèi pǐn ràng wǒ men cāi yī wèi shuǐ hǔ zhuàn rén wù",
+          "id": "Guru menulis “barang buangan” di papan tulis dan meminta kami menebak seorang tokoh dari Batas Air."
+        },
+        {
+          "hanzi": "看到“废品”两个字，他立刻想起了《水浒传》里的吴用。",
+          "pinyin": "kàn dào fèi pǐn liǎng gè zì tā lì kè xiǎng qǐ le shuǐ hǔ zhuàn lǐ de wú yòng",
+          "id": "Melihat dua karakter “废品”, dia langsung teringat Wu Yong dalam novel Batas Air."
+        },
+        {
+          "hanzi": "元宵活动中，主持人用“废品”出题，大家很快猜出了吴用。",
+          "pinyin": "yuán xiāo huó dòng zhōng zhǔ chí rén yòng fèi pǐn chū tí dà jiā hěn kuài cāi chū le wú yòng",
+          "id": "Dalam acara Festival Lentera, pembawa acara memakai teka-teki “废品”, dan semua orang segera menebak Wu Yong."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "废品",
+          "pinyin": "fèi pǐn",
+          "id": "barang buangan; barang tak terpakai"
+        },
+        {
+          "hanzi": "谐音",
+          "pinyin": "xié yīn",
+          "id": "permainan bunyi melalui kata yang sama atau mirip bunyinya"
+        },
+        {
+          "hanzi": "水浒传",
+          "pinyin": "shuǐ hǔ zhuàn",
+          "id": "novel klasik Tiongkok Batas Air"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国农业大学网络教学平台,《中国传统文化概论·语言文字：中国语言文字的特点和功能》: https://course.cau-edu.net.cn/course/Z0412/yywzg/se01/slide/slide01.html",
+      "keyakinan": "yakin",
+      "jenis": "谐音谜",
+      "soal": "废品（打一《水浒传》人名）",
+      "jawaban": {
+        "hanzi": "吴用",
+        "pinyin": "wú yòng",
+        "id": "Wu Yong, tokoh dalam novel klasik Batas Air"
+      },
+      "sumber_verifikasi": "Materi kuliah《中国传统文化概论》dari 中国农业大学 mencantumkan langsung teka-teki“废品（打一《水浒》人名）”dengan jawaban“吴（无）用”. Makna 废品 mengarah pada sesuatu yang tidak berguna, yaitu 无用; karakter 无 wú dan 吴 wú memiliki bunyi yang sama, sedangkan 用 yòng tetap. Dengan demikian, rangkaian bunyi 无用 dialihkan menjadi nama 吴用.",
+      "penjelasan_logika": "1. 废品 menggambarkan barang yang tidak berguna atau tidak memiliki kegunaan. 2. Makna itu dapat diringkas sebagai 无用 (wú yòng). 3. Karakter 无 (wú) dan 吴 (wú) memiliki pelafalan yang sama, sementara 用 (yòng) tidak berubah. 4. Hasil penggantian karakter berdasarkan bunyi adalah 吴用, nama tokoh《水浒传》.",
+      "komponen_karakter": [],
+      "petunjuk_bertahap": [
+        "Jangan mencari gabungan bentuk karakter; perhatikan makna kata 废品.",
+        "Ubah makna itu menjadi ungkapan dua karakter yang berarti tidak berguna.",
+        "Ganti karakter pertama dengan nama keluarga yang bunyinya sama."
+      ],
+      "tingkat_kesulitan": "sedang",
+      "bunyi_sulit": [],
+      "fungsi_latihan": null,
+      "lian_atas": null,
+      "lian_bawah": null,
+      "heng_pi": null,
+      "pola_pasangan": null,
+      "konteks_pemakaian": null
+    },
+    {
+      "id": "TK-010",
+      "kategori": "TK",
+      "hanzi": "二三四五六七八九",
+      "hanzi_tradisional": null,
+      "pinyin": "èr sān sì wǔ liù qī bā jiǔ",
+      "arti_harfiah": "Dua, tiga, empat, lima, enam, tujuh, delapan, sembilan.",
+      "makna": "Teka-teki angka yang menyembunyikan ungkapan 缺衣少食 melalui angka yang hilang dan permainan bunyi.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "老师在屏幕上写出“二三四五六七八九”，让同学们猜一个成语。",
+          "pinyin": "lǎo shī zài píng mù shàng xiě chū èr sān sì wǔ liù qī bā jiǔ ràng tóng xué men cāi yī gè chéng yǔ",
+          "id": "Guru menampilkan “dua, tiga, empat, lima, enam, tujuh, delapan, sembilan” di layar dan meminta murid menebak sebuah idiom."
+        },
+        {
+          "hanzi": "我看到“二三四五六七八九”这串数字，马上想到了缺衣少食。",
+          "pinyin": "wǒ kàn dào èr sān sì wǔ liù qī bā jiǔ zhè chuàn shù zì mǎ shàng xiǎng dào le quē yī shǎo shí",
+          "id": "Saat melihat rangkaian angka “dua sampai sembilan”, saya langsung teringat idiom tentang kekurangan pakaian dan makanan."
+        },
+        {
+          "hanzi": "这道题把“二三四五六七八九”作为谜面，大家讨论了好一会儿。",
+          "pinyin": "zhè dào tí bǎ èr sān sì wǔ liù qī bā jiǔ zuò wéi mí miàn dà jiā tǎo lùn le hǎo yī huì ér",
+          "id": "Soal ini memakai “dua, tiga, empat, lima, enam, tujuh, delapan, sembilan” sebagai teka-teki, dan semua orang mendiskusikannya cukup lama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "缺衣少食",
+          "pinyin": "quē yī shǎo shí",
+          "id": "kekurangan pakaian dan makanan; hidup miskin"
+        },
+        {
+          "hanzi": "谐音",
+          "pinyin": "xié yīn",
+          "id": "permainan bunyi melalui kata yang sama atau mirip bunyinya"
+        },
+        {
+          "hanzi": "谜面",
+          "pinyin": "mí miàn",
+          "id": "teks atau kalimat yang menjadi soal teka-teki"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian ini memakai penghilangan angka 一 dan 十. Penafsirannya sebagai 缺衣少食 mengandalkan homofon dalam Mandarin baku, bukan operasi aritmetika.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "Zhang Qingming, tesis doktoral Universidad de Salamanca (2024), pembahasan ungkapan 缺衣少食 dan teka-teki angka 二三四五六七八九: https://gredos.usal.es/bitstream/handle/10366/159103/PDEILL_ZhangQ_Eufemismos.pdf?isAllowed=y&sequence=1#page=156; 教育部《成語典》2020, 缺衣少食: https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=24055&webMd=2",
+      "keyakinan": "yakin",
+      "jenis": "数字谜",
+      "soal": "二三四五六七八九（打一成语）",
+      "jawaban": {
+        "hanzi": "缺衣少食",
+        "pinyin": "quē yī shǎo shí",
+        "id": "kekurangan pakaian dan makanan; hidup miskin"
+      },
+      "sumber_verifikasi": "Tesis doktoral Zhang Qingming dari Universidad de Salamanca mencatat teka-teki angka 二三四五六七八九 dengan jawaban 缺衣少食 dan menjelaskan seluruh mekanismenya: urutan tersebut tidak memuat angka 一 dan 十; 一 yī berhomofon dengan 衣 yī, sedangkan 十 shí berhomofon dengan 食 shí. Angka yang hilang menjadi petunjuk untuk 衣 dan 食, sementara 缺 dan 少 menyatakan ketiadaan atau kekurangan. 教育部《成語典》2020 memverifikasi pinyin quē yī shǎo shí dan makna kekurangan kebutuhan dasar pakaian serta makanan.",
+      "penjelasan_logika": "1. Urutan angka dimulai dari 二 dan berakhir pada 九; angka 一 dan 十 tidak muncul. 2. “Kurang satu” dapat dibaca 缺一, dan bunyi 一 yī sama dengan 衣 yī (pakaian), sehingga terbentuk 缺衣. 3. “Kurang sepuluh” dapat dibaca 少十, dan bunyi 十 shí sama dengan 食 shí (makanan), sehingga terbentuk 少食. 4. Kedua bagian itu membentuk 缺衣少食, yaitu keadaan kekurangan pakaian dan makanan.",
+      "komponen_karakter": [],
+      "petunjuk_bertahap": [
+        "Periksa angka yang tidak muncul dalam urutan tersebut.",
+        "Ubah angka yang hilang menjadi kata lain yang bunyinya sama.",
+        "Gabungkan petunjuk kekurangan satu dan sepuluh menjadi sebuah idiom."
+      ],
+      "tingkat_kesulitan": "sedang",
+      "bunyi_sulit": [],
+      "fungsi_latihan": null,
+      "lian_atas": null,
+      "lian_bawah": null,
+      "heng_pi": null,
+      "pola_pasangan": null,
+      "konteks_pemakaian": null
+    },
+    {
+      "id": "TK-011",
+      "kategori": "TK",
+      "hanzi": "闲时瘦，忙时胖，肚量大，尽喝汤",
+      "hanzi_tradisional": null,
+      "pinyin": "xián shí shòu máng shí pàng dù liàng dà jìn hē tāng",
+      "arti_harfiah": "Saat senggang kurus, saat sibuk gemuk, perutnya besar dan hanya minum sup.",
+      "makna": "Teka-teki benda yang menggambarkan kantong air panas: bentuknya mengembang ketika diisi air.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "奶奶说出“闲时瘦，忙时胖，肚量大，尽喝汤”，让我猜一件生活用品。",
+          "pinyin": "nǎi nai shuō chū xián shí shòu máng shí pàng dù liàng dà jìn hē tāng ràng wǒ cāi yī jiàn shēng huó yòng pǐn",
+          "id": "Nenek mengucapkan teka-teki “saat senggang kurus, saat sibuk gemuk, perutnya besar dan hanya minum sup”, lalu memintaku menebak sebuah perlengkapan rumah tangga."
+        },
+        {
+          "hanzi": "我小时候听到“闲时瘦，忙时胖，肚量大，尽喝汤”，一直猜不出答案。",
+          "pinyin": "wǒ xiǎo shí hou tīng dào xián shí shòu máng shí pàng dù liàng dà jìn hē tāng yī zhí cāi bù chū dá àn",
+          "id": "Saat kecil, saya mendengar teka-teki “saat senggang kurus, saat sibuk gemuk, perutnya besar dan hanya minum sup”, tetapi terus tidak bisa menebak jawabannya."
+        },
+        {
+          "hanzi": "爸爸把“闲时瘦，忙时胖，肚量大，尽喝汤”讲给孩子听，大家都笑了。",
+          "pinyin": "bà ba bǎ xián shí shòu máng shí pàng dù liàng dà jìn hē tāng jiǎng gěi hái zi tīng dà jiā dōu xiào le",
+          "id": "Ayah menceritakan teka-teki “saat senggang kurus, saat sibuk gemuk, perutnya besar dan hanya minum sup” kepada anak-anak, dan mereka semua tertawa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "肚量",
+          "pinyin": "dù liàng",
+          "id": "kapasitas perut; daya tampung"
+        },
+        {
+          "hanzi": "热水袋",
+          "pinyin": "rè shuǐ dài",
+          "id": "kantong air panas"
+        },
+        {
+          "hanzi": "生活用品",
+          "pinyin": "shēng huó yòng pǐn",
+          "id": "perlengkapan kebutuhan sehari-hari"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata",
+        "kesehatan"
+      ],
+      "tingkat": "pemula",
+      "catatan": null,
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "胡杨网, 网络中国节·元宵｜闹元宵猜灯谜，你答对几个？: https://www.huyangnet.cn/content/2024-02/25/content_1869298.html; 搜狐, 元夕月圆，元宵团圆｜猜灯谜，等你来挑战: https://www.sohu.com/a/296023358_488998",
+      "keyakinan": "yakin",
+      "jenis": "物谜",
+      "soal": "闲时瘦，忙时胖，肚量大，尽喝汤。（打一生活用品）",
+      "jawaban": {
+        "hanzi": "热水袋",
+        "pinyin": "rè shuǐ dài",
+        "id": "kantong air panas"
+      },
+      "sumber_verifikasi": "胡杨网 mencantumkan谜面“闲时瘦，忙时胖，肚量大，尽喝汤” dalam kelompok teka-teki benda dan memberikan jawaban“热水袋”. Sohu juga mencatat pasangan谜面 dan谜底 yang sama. Kedua sumber mendukung pasangan teka-teki dan jawaban; mekanisme visualnya dapat dijelaskan dari bentuk kantong yang mengempis saat kosong dan mengembang saat diisi air.",
+      "penjelasan_logika": "1. 闲时瘦 menggambarkan kantong ketika belum dipakai dan masih kosong, sehingga bentuknya pipih. 2. 忙时胖 menggambarkan kantong saat digunakan dan sudah diisi air, sehingga mengembang. 3. 肚量大 menunjuk pada ruang tampung di dalam kantong. 4. 尽喝汤 adalah personifikasi bahwa kantong itu diisi cairan, bukan makanan; keseluruhan petunjuk mengarah pada 热水袋.",
+      "komponen_karakter": [],
+      "petunjuk_bertahap": [
+        "Benda ini biasanya disimpan dalam keadaan kosong.",
+        "Ketika digunakan, benda ini diisi cairan hangat dan bentuknya mengembang.",
+        "Benda ini membantu menghangatkan tubuh saat cuaca dingin."
+      ],
+      "tingkat_kesulitan": "mudah",
+      "bunyi_sulit": [],
+      "fungsi_latihan": null,
+      "lian_atas": null,
+      "lian_bawah": null,
+      "heng_pi": null,
+      "pola_pasangan": null,
+      "konteks_pemakaian": null
+    },
+    {
+      "id": "TK-012",
+      "kategori": "TK",
+      "hanzi": "水落石出",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ luò shí chū",
+      "arti_harfiah": "Air surut, batu muncul.",
+      "makna": "Teka-teki karakter yang memakai susunan vertikal unsur 石 di atas 水 untuk membentuk 泵.",
+      "asal_usul": null,
+      "contoh": [
+        {
+          "hanzi": "老师把“水落石出”写在灯谜卡上，让大家猜一个字。",
+          "pinyin": "lǎo shī bǎ shuǐ luò shí chū xiě zài dēng mí kǎ shàng ràng dà jiā cāi yī gè zì",
+          "id": "Guru menulis “air surut, batu muncul” pada kartu teka-teki lentera dan meminta semua orang menebak satu karakter."
+        },
+        {
+          "hanzi": "这道“水落石出”灯谜让我注意到汉字的上下结构。",
+          "pinyin": "zhè dào shuǐ luò shí chū dēng mí ràng wǒ zhù yì dào hàn zì de shàng xià jié gòu",
+          "id": "Teka-teki lentera “air surut, batu muncul” ini membuat saya memperhatikan struktur atas-bawah dalam karakter Mandarin."
+        },
+        {
+          "hanzi": "元宵节猜灯谜时，我们抽到“水落石出”，答案是泵。",
+          "pinyin": "yuán xiāo jié cāi dēng mí shí wǒ men chōu dào shuǐ luò shí chū dá àn shì bèng",
+          "id": "Saat menebak teka-teki lentera pada Festival Lentera, kami mendapat “air surut, batu muncul”; jawabannya adalah 泵."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "上下结构",
+          "pinyin": "shàng xià jié gòu",
+          "id": "struktur karakter dengan susunan atas dan bawah"
+        },
+        {
+          "hanzi": "灯谜",
+          "pinyin": "dēng mí",
+          "id": "teka-teki lentera"
+        },
+        {
+          "hanzi": "泵",
+          "pinyin": "bèng",
+          "id": "pompa"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Teka-teki ini tercatat sebagai contoh 灯谜 dalam pembahasan teka-teki Festival Lentera (元宵节). Bentuk karakter 泵 menempatkan 石 di atas 水; pembacaan visual ini menghubungkan batu yang muncul di atas dengan air yang berada di bawah.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "人民日报海外版, 灯谜：中文独有的文字游戏（新闻里的学问）, 3 Maret 2026: https://paper.people.com.cn/rmrbhwb/pc/content/202603/03/content_30143092.html",
+      "keyakinan": "yakin",
+      "jenis": "灯谜",
+      "soal": "水落石出（打一字）",
+      "jawaban": {
+        "hanzi": "泵",
+        "pinyin": "bèng",
+        "id": "pompa"
+      },
+      "sumber_verifikasi": "人民日报海外版 pada 3 Maret 2026 mencatat secara eksplisit谜面“水落石出（打一字）”dengan谜底“泵” dalam pembahasan灯谜. Mekanisme bentuknya dapat diperiksa pada karakter 泵: komponen 石 berada di bagian atas dan 水 di bagian bawah. Ungkapan 水落石出 menggambarkan air berada lebih rendah setelah surut sehingga batu tampak di atas; susunan atas-bawah itu membentuk 泵.",
+      "penjelasan_logika": "1. Perhatikan dua unsur utama dalam teka-teki: 水 (air) dan 石 (batu). 2. Frasa 水落 menunjukkan air berada di bawah, sedangkan 石出 menunjukkan batu tampak di atas. 3. Susun 石 di atas 水. 4. Gabungan vertikal kedua unsur itu membentuk karakter 泵.",
+      "komponen_karakter": [],
+      "petunjuk_bertahap": [
+        "Teka-teki ini meminta satu karakter, bukan sebuah idiom.",
+        "Pisahkan dua benda yang disebut dalam kalimat: air dan batu.",
+        "Bayangkan air berada di bawah dan batu tampak di atas; cari karakter dengan susunan itu."
+      ],
+      "tingkat_kesulitan": "sedang",
+      "bunyi_sulit": [],
+      "fungsi_latihan": null,
+      "lian_atas": null,
+      "lian_bawah": null,
+      "heng_pi": null,
+      "pola_pasangan": null,
+      "konteks_pemakaian": null
+    }
+  ]
+}
