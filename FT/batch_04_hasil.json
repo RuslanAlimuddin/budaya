@@ -142,7 +142,7 @@
       "catatan": "Di Dehong, tanggal tradisional yang ditetapkan untuk perayaan utama adalah 正月十五 dan 十六. Jadwal acara kabupaten atau kota dapat disesuaikan, sehingga tanggal kegiatan lokal pada tahun tertentu tidak selalu persis sama.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 景颇族目瑙纵歌 (makna, tarian, tiang utama, tanggal tradisional): https://www.ihchina.cn/ccr_detail/14949/; National Ethnic Affairs Commission of China, 景颇族经典老歌怎么突然火了？ (festival dan perayaan tanggal lunar 15): https://www.neac.gov.cn/seac/xwzx/202605/1189497.shtml; Dehong Prefecture Government, 2026年部分节假日安排 (jadwal lokal 2026 dan perbedaan tanggal acara): https://www.dh.gov.cn/Attach/govpublice/publice20261.pdf; Ministry of Culture and Tourism of China, 云南德宏“目瑙纵歌” (kegiatan budaya dan pameran kuliner): https://www.mct.gov.cn/whzx/qgwhxxlb/yn/201202/t20120207_791181.htm; Lianghe County Culture and Tourism Bureau, 德宏州梁河县举行2024年目瑙纵歌盛会 (acara lokal dan festival kuliner): https://www.dhlh.gov.cn/wtj/Web/_F0_0_5QCAHR5K4130340C8229466B93.htm",
+      "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 景颇族目瑙纵歌 (makna, tarian, tiang utama, tanggal tradisional): https://www.ihchina.cn/ccr_detail/14949/; National Ethnic Affairs Commission of China, 景颇族经典老歌怎么突然火了？ (festival dan perayaan tanggal lunar 15): https://www.neac.gov.cn/seac/xwzx/202605/1189497.shtml; Dehong Prefecture Government, 2026年部分节假日安排 (jadwal lokal 2026 dan perbedaan tanggal acara): https://www.dh.gov.cn/Attach/govpublice/publice20261.pdf; Ministry of Culture and Tourism of China, 云南德宏“目瑙纵歌” (kegiatan budaya dan pameran kuliner): https://www.mct.gov.cn/whzx/qgwhxxlb/yn/201202/t20120207_791181.htm; Lianghe County Culture and Tourism Bureau, 德宏州梁河县举行2024年目瑙纵歌盛会 (acara lokal dan festival kuliner): https://www.dhlh.gov.cn/wtj/Web/_F0_0_5QCAHR5K4130340C8229466B93.htm; Dehong Culture and Tourism Bureau (via The Paper), 乐享云南｜美食·德宏景颇族“绿叶宴” (bahan dan cara penyajian jamuan daun hijau): https://www.thepaper.cn/newsDetail_forward_21396909; Yunnan Daily, 美好生活在云南·畅游德宏 (menu 绿叶宴 termasuk 竹筒烧肉 dan 景颇鬼鸡): https://www.yndaily.com/html/2024/yunxinwen_0926/129265.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
       "tanggal_masehi_kira_kira": "sekitar Februari–Maret; perayaan tradisional utama pada tanggal 15–16 bulan pertama lunar",
@@ -163,10 +163,10 @@
       ],
       "makanan_khas": [
         {
-          "hanzi": "过手米线",
-          "pinyin": "guò shǒu mǐ xiàn",
-          "id": "mi beras yang disantap bersama daging panggang dan saus berbumbu",
-          "daerah": "Husa dan kawasan Longchuan, Dehong; makanan lokal, bukan hidangan wajib festival"
+          "hanzi": "竹筒烧肉",
+          "pinyin": "zhú tǒng shāo ròu",
+          "id": "daging yang dibumbui dan dimasak dalam bambu; salah satu hidangan dalam jamuan daun hijau Jingpo",
+          "daerah": "Dehong, Yunnan; bagian dari ragam hidangan 绿叶宴, bukan makanan wajib setiap perayaan"
         },
         {
           "hanzi": "绿叶宴",
