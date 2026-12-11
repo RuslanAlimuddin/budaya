@@ -1,0 +1,507 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-041",
+      "kategori": "FT",
+      "hanzi": "仡佬族吃新节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú chī xīn jié",
+      "arti_harfiah": "Festival Makan Hasil Baru Gelao; 尝新节 atau 献新节",
+      "makna": "Perayaan agraris saat padi atau tanaman baru mulai matang. Warga memetik hasil pertama, mempersembahkannya kepada leluhur, lalu makan bersama sebagai ungkapan syukur.",
+      "asal_usul": "Berakar pada penghormatan leluhur dan siklus panen, serta ingatan atas leluhur yang membuka lahan dan mewariskan pengetahuan bercocok tanam.",
+      "contoh": [
+        {
+          "hanzi": "吃新节是仡佬族的传统节日。",
+          "pinyin": "chī xīn jié shì gē lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Makan Hasil Baru adalah perayaan tradisional Gelao."
+        },
+        {
+          "hanzi": "人们采摘新谷祭祀祖先。",
+          "pinyin": "rén men cǎi zhāi xīn gǔ jì sì zǔ xiān",
+          "id": "Orang-orang memetik padi baru untuk dipersembahkan kepada leluhur."
+        },
+        {
+          "hanzi": "祭祀以后，大家一起吃新米。",
+          "pinyin": "jì sì yǐ hòu dà jiā yì qǐ chī xīn mǐ",
+          "id": "Setelah ritual, semua orang menyantap beras baru bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "尝新",
+          "pinyin": "cháng xīn",
+          "id": "mencicipi hasil panen baru"
+        },
+        {
+          "hanzi": "新谷",
+          "pinyin": "xīn gǔ",
+          "id": "padi atau biji-bijian baru"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "ritual penghormatan leluhur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada tanggal seragam. Banyak komunitas merayakan saat padi matang, sekitar bulan lunar ketujuh atau kedelapan; Anshun, Pingba, dan Puding memiliki pilihan hari 辰 atau 戌, sedangkan Longlin, Guangxi mencatat praktik lokal pada bulan kedelapan. Tanggal_lunar null karena waktu mengikuti panen dan adat setempat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; Guizhou digital village encyclopedia: https://www.yuncunzhai.com/book/165813.jhtml ; People's Daily: https://travel.people.com.cn/n1/2019/0708/c422585-31220171.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Ketika padi baru matang, umumnya bulan lunar ketujuh–kedelapan; hari tepat berbeda menurut komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memetik sedikit padi atau hasil tanaman yang baru matang.",
+          "daerah": "Komunitas Gelao di Anshun, Pingba, dan Puding, Guizhou"
+        },
+        {
+          "kegiatan": "Mempersembahkan nasi baru, arak, dan hasil bumi kepada leluhur.",
+          "daerah": "Desa-desa Gelao di Guizhou; tata cara berbeda"
+        },
+        {
+          "kegiatan": "Menyantap hasil panen baru bersama keluarga, kerabat, dan tamu.",
+          "daerah": "Komunitas Gelao di Puding, Anshun, serta Longlin, Guangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "nasi dari beras hasil panen baru",
+          "daerah": "Komunitas Gelao di Guizhou ketika padi baru dipanen"
+        },
+        {
+          "hanzi": "糯米粑",
+          "pinyin": "nuò mǐ bā",
+          "id": "kue ketan tumbuk",
+          "daerah": "Desa Gelao di Guizhou; resep bervariasi"
+        },
+        {
+          "hanzi": "鲜鱼",
+          "pinyin": "xiān yú",
+          "id": "ikan segar untuk jamuan",
+          "daerah": "Sebagian komunitas Gelao di Guizhou; bukan menu universal"
+        }
+      ],
+      "makna_filosofis": "Festival menegaskan rasa syukur atas hasil bumi, penghormatan kepada generasi terdahulu, dan kebiasaan berbagi hasil panen.",
+      "variasi_daerah": "Tanggal berbeda menurut daerah: sebagian komunitas Guizhou memilih hari 辰 atau 戌 pada bulan ketujuh; komunitas Longlin memiliki praktik bulan kedelapan. Tidak ada satu pola universal."
+    },
+    {
+      "id": "FT-042",
+      "kategori": "FT",
+      "hanzi": "鄂伦春族古伦木沓节",
+      "hanzi_tradisional": null,
+      "pinyin": "è lún chūn zú gǔ lún mù dá jié",
+      "arti_harfiah": "Festival Gulumuta masyarakat Oroqen; istilah ini bermakna penghormatan kepada dewa api",
+      "makna": "Perayaan tradisional berakar pada penghormatan kepada dewa api, dengan kegiatan ritual, musik, cerita, olahraga tradisional, dan api unggun.",
+      "asal_usul": "Berasal dari kebiasaan menyalakan api di depan rumah pada hari raya atau hari baik, berdoa kepada dewa api, dan mempersembahkan arak serta daging ke perapian.",
+      "contoh": [
+        {
+          "hanzi": "古伦木沓节是鄂伦春族的传统节日。",
+          "pinyin": "gǔ lún mù dá jié shì è lún chūn zú de chuán tǒng jié rì",
+          "id": "Festival Gulumuta adalah perayaan tradisional Oroqen."
+        },
+        {
+          "hanzi": "人们围着篝火唱歌跳舞。",
+          "pinyin": "rén men wéi zhe gōu huǒ chàng gē tiào wǔ",
+          "id": "Orang-orang bernyanyi dan menari mengelilingi api unggun."
+        },
+        {
+          "hanzi": "节日活动包括赛马和射箭。",
+          "pinyin": "jié rì huó dòng bāo kuò sài mǎ hé shè jiàn",
+          "id": "Kegiatan festival mencakup pacuan kuda dan memanah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祭火神",
+          "pinyin": "jì huǒ shén",
+          "id": "ritual penghormatan dewa api"
+        },
+        {
+          "hanzi": "篝火",
+          "pinyin": "gōu huǒ",
+          "id": "api unggun"
+        },
+        {
+          "hanzi": "萨满",
+          "pinyin": "sà mǎn",
+          "id": "pemimpin ritual tradisional atau shaman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH nasional menyebut musim semi; NEAC menyebut awal Juni. Tidak ada tanggal lunar tetap yang konsisten di sumber, sehingga tanggal_lunar null. Tradisi didokumentasikan terutama di komunitas Oroqen Heilongjiang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/art/detail/id/14953.html ; NEAC: https://www.neac.gov.cn/seac/ztzl/elcz/fsxg.shtml ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Biasanya musim semi; NEAC menyebut awal Juni. Waktu kontemporer dapat ditetapkan komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyalakan api unggun dan melakukan doa atau persembahan simbolis kepada dewa api.",
+          "daerah": "Komunitas Oroqen di Heilongjiang, termasuk Aihui dan Xinsheng"
+        },
+        {
+          "kegiatan": "Mengadakan tarian ritual dan penghormatan kepada leluhur.",
+          "daerah": "Kelompok Oroqen di lokasi festival; praktik lama kini dapat berupa pertunjukan budaya"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pacuan kuda, memanah, gulat, nyanyian, tarian, cerita, dan permainan.",
+          "daerah": "Komunitas Oroqen di Heilongjiang; program dapat berubah"
+        },
+        {
+          "kegiatan": "Berkumpul di sekitar api unggun untuk berbagi makanan.",
+          "daerah": "Lokasi pertemuan festival Oroqen yang ditentukan komunitas"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "兽肉",
+          "pinyin": "shòu ròu",
+          "id": "daging hewan buruan atau ternak",
+          "daerah": "Jamuan tradisional Oroqen; jenis mengikuti ketersediaan dan aturan masa kini"
+        },
+        {
+          "hanzi": "鹿肉",
+          "pinyin": "lù ròu",
+          "id": "daging rusa",
+          "daerah": "Catatan pangan historis pemburu Oroqen; bukan menu wajib festival"
+        },
+        {
+          "hanzi": "酒",
+          "pinyin": "jiǔ",
+          "id": "arak atau minuman fermentasi",
+          "daerah": "Persembahan tradisional di sejumlah komunitas Oroqen"
+        }
+      ],
+      "makna_filosofis": "Festival menghubungkan rasa hormat kepada api sebagai sumber kehidupan dengan kebersamaan, perlindungan keluarga, dan kesinambungan ingatan budaya.",
+      "variasi_daerah": "Sumber ICH menggambarkan musim semi, sedangkan NEAC menyebut awal Juni. Festival pernah terhenti dan kemudian dipulihkan; format berubah mengikuti upaya pelestarian."
+    },
+    {
+      "id": "FT-043",
+      "kategori": "FT",
+      "hanzi": "满族颁金节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎn zú bān jīn jié",
+      "arti_harfiah": "Festival Banjin; peringatan penamaan etnonim Manchu",
+      "makna": "Hari peringatan identitas Manchu yang mengenang pengumuman perubahan nama kelompok dari 女真 menjadi 满洲 pada masa Hong Taiji. Perayaan modern mencakup pengenangan sejarah, seni pertunjukan, pakaian, musik, dan pertemuan komunitas.",
+      "asal_usul": "Pada 1635, Hong Taiji mengeluarkan maklumat yang mengganti sebutan 女真 menjadi 满洲. Pertemuan kebudayaan Manchu di Dandong pada 1989 menetapkan hari ke-13 bulan kesepuluh lunar sebagai 颁金节. Sebagian kegiatan modern juga memakai 3 Desember.",
+      "contoh": [
+        {
+          "hanzi": "颁金节是满族纪念族名诞生的节日。",
+          "pinyin": "bān jīn jié shì mǎn zú jì niàn zú míng dàn shēng de jié rì",
+          "id": "Festival Banjin mengenang lahirnya nama etnis Manchu."
+        },
+        {
+          "hanzi": "人们穿上传统服装参加庆祝活动。",
+          "pinyin": "rén men chuān shàng chuán tǒng fú zhuāng cān jiā qìng zhù huó dòng",
+          "id": "Orang-orang mengenakan pakaian tradisional untuk mengikuti perayaan."
+        },
+        {
+          "hanzi": "节日里有歌舞和历史讲述。",
+          "pinyin": "jié rì lǐ yǒu gē wǔ hé lì shǐ jiǎng shù",
+          "id": "Dalam festival terdapat nyanyian, tarian, dan penuturan sejarah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "族名",
+          "pinyin": "zú míng",
+          "id": "nama etnis atau nama kelompok"
+        },
+        {
+          "hanzi": "满洲",
+          "pinyin": "mǎn zhōu",
+          "id": "Manchu; nama yang diumumkan pada 1635"
+        },
+        {
+          "hanzi": "萨满舞",
+          "pinyin": "sà mǎn wǔ",
+          "id": "tarian ritual shaman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal historis adalah 农历十月十三 (hari ke-13 bulan kesepuluh lunar). Tanggal 3 Desember juga digunakan sebagai tanggal perayaan modern dalam sejumlah sumber daerah. Keduanya tidak boleh disamakan: tanggal lunar merujuk pada tanggal maklumat 1635, sedangkan 3 Desember merupakan tanggal kalender sipil untuk acara modern.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Huairou Government: https://www.bjhr.gov.cn/zjhr/lswh/tswh/201910/t20191010_414322.html ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml ; People's Daily Overseas: https://paper.people.com.cn/rmrbhwb/html/2014-12/19/content_1512056.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十月十三",
+      "tanggal_masehi_kira_kira": "Tanggal lunar sepuluh bulan tiga belas; sebagian kegiatan modern juga dijadwalkan pada 3 Desember.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menuturkan sejarah perubahan nama kelompok menjadi 满洲 dan mengenang leluhur.",
+          "daerah": "Komunitas Manchu di Dandong, Heilongjiang, dan Xinjiang"
+        },
+        {
+          "kegiatan": "Mengenakan pakaian tradisional dan menyelenggarakan nyanyian serta tarian rakyat.",
+          "daerah": "Komunitas Manchu pada perayaan Banjin"
+        },
+        {
+          "kegiatan": "Menampilkan tari ritual atau pertunjukan budaya tradisional.",
+          "daerah": "Acara komunitas Manchu; bentuk berbeda menurut penyelenggara"
+        },
+        {
+          "kegiatan": "Mengadakan permainan, teka-teki, dan pertemuan keluarga.",
+          "daerah": "Sejumlah perayaan lokal Manchu, termasuk Huairou dan timur laut"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粘豆包",
+          "pinyin": "nián dòu bāo",
+          "id": "roti kukus ketan isi pasta kacang",
+          "daerah": "Rumah tangga Manchu di timur laut; makanan musiman dan jamuan"
+        },
+        {
+          "hanzi": "白肉血肠",
+          "pinyin": "bái ròu xuè cháng",
+          "id": "daging babi rebus dan sosis darah",
+          "daerah": "Kuliner tradisional Manchu di sejumlah daerah timur laut"
+        },
+        {
+          "hanzi": "酸汤子",
+          "pinyin": "suān tāng zi",
+          "id": "mi jagung fermentasi khas Liaoning",
+          "daerah": "Komunitas Manchu di Liaoning; bukan sajian universal"
+        },
+        {
+          "hanzi": "豆汁",
+          "pinyin": "dòu zhī",
+          "id": "minuman fermentasi kacang",
+          "daerah": "Disebut dalam catatan kegiatan perayaan Manchu tertentu; tidak seragam"
+        }
+      ],
+      "makna_filosofis": "Festival menjadi sarana mengingat sejarah penamaan kelompok, meneguhkan identitas budaya, dan meneruskan seni serta ingatan antargenerasi.",
+      "variasi_daerah": "Tanggal lunar sepuluh bulan tiga belas merujuk pada maklumat 1635. Penetapan 3 Desember sebagai tanggal perayaan modern juga dicatat sumber daerah; praktik berbeda antarkomunitas."
+    },
+    {
+      "id": "FT-044",
+      "kategori": "FT",
+      "hanzi": "鄂温克族瑟宾节",
+      "hanzi_tradisional": null,
+      "pinyin": "è wēn kè zú sè bīn jié",
+      "arti_harfiah": "Festival Sebin; 瑟宾 bermakna kegembiraan dan kedamaian",
+      "makna": "Perayaan tradisional penting Ewenki yang didokumentasikan di Xingwang Ewenki Ethnic Township, Nehe, Heilongjiang. Kegiatan meliputi penghormatan dewa gunung atau ovoo, pertunjukan seni, olahraga, permainan, jamuan, dan api unggun.",
+      "asal_usul": "Berakar pada ritual lama yang berkaitan dengan penghormatan kepada beruang dan dewa gunung. Di wilayah Nenjiang, ritual berkembang menjadi perayaan bersama dengan tarian, olahraga, piknik, dan kegiatan sosial.",
+      "contoh": [
+        {
+          "hanzi": "瑟宾节是鄂温克族的重要传统节日。",
+          "pinyin": "sè bīn jié shì è wēn kè zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Sebin adalah perayaan tradisional penting Ewenki."
+        },
+        {
+          "hanzi": "人们在嫩江边举行庆祝活动。",
+          "pinyin": "rén men zài nèn jiāng biān jǔ xíng qìng zhù huó dòng",
+          "id": "Orang-orang mengadakan perayaan di tepi Sungai Nenjiang."
+        },
+        {
+          "hanzi": "节日期间有歌舞、竞技和篝火晚会。",
+          "pinyin": "jié rì qī jiān yǒu gē wǔ jìng jì hé gōu huǒ wǎn huì",
+          "id": "Selama festival ada nyanyian, tarian, pertandingan, dan malam api unggun."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "瑟宾",
+          "pinyin": "sè bīn",
+          "id": "kegembiraan dan kedamaian"
+        },
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "tumpukan batu atau tempat penghormatan ritual"
+        },
+        {
+          "hanzi": "祭山神",
+          "pinyin": "jì shān shén",
+          "id": "ritual penghormatan dewa gunung"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dilaksanakan pada hari pilihan di pertengahan hingga akhir bulan lunar kelima (阴历五月中下旬), bukan satu tanggal tetap. Sumber ICH mendokumentasikan komunitas Ewenki di Nehe, Heilongjiang; jangan digeneralisasi ke semua kelompok Ewenki.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15282/ ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月中下旬择日",
+      "tanggal_masehi_kira_kira": "Hari pilihan pada pertengahan hingga akhir bulan lunar kelima; tanggal tepat berubah menurut keputusan komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Melakukan penghormatan kepada dewa gunung atau 敖包 untuk memohon keselamatan.",
+          "daerah": "Komunitas Ewenki di Xingwang, Nehe, Heilongjiang"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertunjukan nyanyian dan tarian tradisional.",
+          "daerah": "Komunitas Ewenki di tepi Sungai Nenjiang"
+        },
+        {
+          "kegiatan": "Mengadakan perlombaan dan permainan tradisional, termasuk pacuan kuda serta memanah.",
+          "daerah": "Festival Sebin di Nehe; jenis pertandingan dapat berubah"
+        },
+        {
+          "kegiatan": "Mengadakan piknik atau jamuan bersama dan malam api unggun.",
+          "daerah": "Lembah padang rumput di tepi Nenjiang, Nehe"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu",
+          "daerah": "Komunitas Ewenki dan penggembala di Mongolia Dalam dan timur laut; bukan menu wajib"
+        },
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang disantap dengan tangan",
+          "daerah": "Tradisi kuliner penggembala di Mongolia Dalam; tidak universal bagi semua Ewenki"
+        },
+        {
+          "hanzi": "奶制品",
+          "pinyin": "nǎi zhì pǐn",
+          "id": "produk olahan susu",
+          "daerah": "Komunitas Ewenki penggembala; jenis berbeda menurut daerah"
+        }
+      ],
+      "makna_filosofis": "Festival mengekspresikan harapan hidup damai, rasa hormat terhadap alam dan tempat sakral, serta kegembiraan bersama. Pertunjukan dan permainan menjadi sarana pewarisan identitas.",
+      "variasi_daerah": "Sumber ICH menempatkan bentuk festival yang didaftarkan di Nehe, dengan hari pilihan pada pertengahan hingga akhir bulan lunar kelima. Kelompok Ewenki lain dapat memiliki adat berbeda."
+    },
+    {
+      "id": "FT-045",
+      "kategori": "FT",
+      "hanzi": "赫哲族乌日贡节",
+      "hanzi_tradisional": null,
+      "pinyin": "hè zhé zú wū rì gòng jié",
+      "arti_harfiah": "Festival Wurigong; 乌日贡 dalam bahasa Hezhen bermakna pertemuan gembira atau perayaan",
+      "makna": "Perayaan Hezhen di kawasan Heilongjiang, Songhua, dan Ussuri yang merayakan panen serta menampilkan seni dan olahraga tradisional. Festival modern menyatukan pertunjukan 伊玛堪, nyanyian 嫁令阔, musik, kerajinan, dan kompetisi.",
+      "asal_usul": "Pertemuan budaya modern mulai diselenggarakan pada 1980-an. Pada 1991, sekitar tanggal lunar 15 bulan kelima ditetapkan sebagai hari festival Hezhen. Tradisi syukur panen berkembang menjadi acara budaya bergilir di wilayah permukiman Hezhen.",
+      "contoh": [
+        {
+          "hanzi": "乌日贡节是赫哲族的传统节日。",
+          "pinyin": "wū rì gòng jié shì hè zhé zú de chuán tǒng jié rì",
+          "id": "Festival Wurigong adalah perayaan tradisional Hezhen."
+        },
+        {
+          "hanzi": "人们表演伊玛堪和民间歌舞。",
+          "pinyin": "rén men biǎo yǎn yī mǎ kān hé mín jiān gē wǔ",
+          "id": "Orang-orang menampilkan Imakan serta nyanyian dan tarian rakyat."
+        },
+        {
+          "hanzi": "节日期间还举行传统体育比赛。",
+          "pinyin": "jié rì qī jiān hái jǔ xíng chuán tǒng tǐ yù bǐ sài",
+          "id": "Selama festival juga diadakan pertandingan olahraga tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "乌日贡",
+          "pinyin": "wū rì gòng",
+          "id": "pertemuan gembira atau perayaan"
+        },
+        {
+          "hanzi": "伊玛堪",
+          "pinyin": "yī mǎ kān",
+          "id": "seni tutur epik Hezhen"
+        },
+        {
+          "hanzi": "嫁令阔",
+          "pinyin": "jià lìng kuò",
+          "id": "genre nyanyian rakyat Hezhen"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal festival tahunan 农历五月十五 (hari ke-15 bulan kelima lunar). Namun 乌日贡大会 sebagai pertemuan besar modern diselenggarakan bergilir dan umumnya empat tahunan;大会 bukan berarti berlangsung setiap tahun dalam skala besar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/23619/ ; Heilongjiang Government: https://www.hlj.gov.cn/hlj/c108504/202503/c00_31820373.shtml ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115581/202307/c00_31645994.shtml ; NEAC: https://www.neac.gov.cn/seac/c100475/201710/1083777.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月十五",
+      "tanggal_masehi_kira_kira": "Hari festival tahunan pada bulan lunar kelima tanggal 15;大会 modern bergilir, umumnya setiap empat tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menampilkan seni tutur 伊玛堪, nyanyian 嫁令阔, cerita rakyat, dan musik tradisional.",
+          "daerah": "Komunitas Hezhen di Tongjiang, Fuyuan, Raohe, dan wilayah lain di Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan olahraga tradisional seperti memanah, gulat, permainan kekuatan, dan perlombaan terkait budaya perikanan.",
+          "daerah": "Penyelenggaraan Wurigong di kota dan desa komunitas Hezhen"
+        },
+        {
+          "kegiatan": "Menampilkan kerajinan tradisional, termasuk keterampilan mengolah kulit ikan dan pakaian tradisional.",
+          "daerah": "Komunitas Hezhen di Heilongjiang, terutama wilayah Tongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan pertemuan antardesa untuk merayakan panen dan meneruskan budaya.",
+          "daerah": "Permukiman Hezhen di sepanjang Heilongjiang, Songhua, dan Ussuri"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼松",
+          "pinyin": "yú sōng",
+          "id": "abon ikan",
+          "daerah": "Rumah tangga Hezhen di kawasan Heilongjiang dan Songhua"
+        },
+        {
+          "hanzi": "烤鱼",
+          "pinyin": "kǎo yú",
+          "id": "ikan panggang",
+          "daerah": "Komunitas Hezhen di wilayah sungai dan danau timur laut"
+        },
+        {
+          "hanzi": "鱼肉粥",
+          "pinyin": "yú ròu zhōu",
+          "id": "bubur ikan",
+          "daerah": "Kuliner rumah tangga Hezhen di Heilongjiang"
+        },
+        {
+          "hanzi": "稠李子饼",
+          "pinyin": "chóu lǐ zi bǐng",
+          "id": "kue buah chokecherry",
+          "daerah": "Sebagian rumah tangga Hezhen; tercatat sebagai makanan Tahun Baru, bukan sajian khusus Wurigong"
+        }
+      ],
+      "makna_filosofis": "Wurigong memperlihatkan rasa syukur atas hasil alam, pentingnya sungai bagi kehidupan, serta penghargaan terhadap bahasa, seni tutur, dan keterampilan tradisional.",
+      "variasi_daerah": "Tanggal 15 bulan kelima adalah hari festival tahunan. Pertemuan besar modern tidak diadakan setiap tahun; sejak 1997大会 berformat bergilir empat tahunan dan lokasi tuan rumah berpindah."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-045",
+  "catatan_batch": "Batch 09: festival masyarakat Gelao, Oroqen, Manchu, Ewenki, dan Hezhen. Penanggalan mengikuti prompt v1.6; variasi lokal dan perbedaan sumber dicatat tanpa memaksakan satu tanggal universal."
+}
