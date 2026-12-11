@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-061",
+      "kategori": "FT",
+      "hanzi": "锡伯族西迁节",
+      "hanzi_tradisional": null,
+      "pinyin": "xī bó zú xī qiān jié",
+      "arti_harfiah": "Festival perpindahan ke barat masyarakat Xibe.",
+      "makna": "Hari peringatan sejarah perpindahan masyarakat Xibe dari wilayah Shengjing menuju Ili di Xinjiang pada masa Dinasti Qing. Perayaan menjaga ingatan sejarah, identitas komunitas, serta seni lagu dan tari Xibe.",
+      "asal_usul": "Pada 1764 (tahun ke-29 pemerintahan Qianlong), lebih dari empat ribu prajurit Xibe beserta keluarga berangkat dari Shengjing menuju kawasan Ili untuk bertugas menjaga perbatasan dan membuka lahan. Peristiwa keberangkatan pada tanggal 18 bulan keempat lunar kemudian diperingati sebagai hari penting masyarakat Xibe.",
+      "contoh": [
+        {
+          "hanzi": "西迁节是锡伯族的重要传统节日。",
+          "pinyin": "xī qiān jié shì xī bó zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Xiqian adalah perayaan tradisional penting masyarakat Xibe."
+        },
+        {
+          "hanzi": "人们在四月十八日纪念祖先西迁。",
+          "pinyin": "rén men zài sì yuè shí bā rì jì niàn zǔ xiān xī qiān",
+          "id": "Orang-orang memperingati perpindahan leluhur ke barat pada tanggal delapan belas bulan keempat."
+        },
+        {
+          "hanzi": "节日期间，大家唱歌、跳舞和射箭。",
+          "pinyin": "jié rì qī jiān dà jiā chàng gē tiào wǔ hé shè jiàn",
+          "id": "Selama festival, orang-orang bernyanyi, menari, dan memanah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "西迁",
+          "pinyin": "xī qiān",
+          "id": "perpindahan ke barat"
+        },
+        {
+          "hanzi": "怀亲节",
+          "pinyin": "huái qīn jié",
+          "id": "nama lain festival yang menekankan kerinduan kepada kerabat"
+        },
+        {
+          "hanzi": "西迁之歌",
+          "pinyin": "xī qiān zhī gē",
+          "id": "lagu tentang perjalanan perpindahan ke barat"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tetapnya adalah 农历四月十八. Sumber ICH mengaitkannya dengan keberangkatan pasukan dan keluarga Xibe pada 1764. Perayaan terutama berlangsung di Qapqal Xibe Autonomous County, Ili, Xinjiang. Jangan mencampurkan tanggal lunar ini dengan tanggal Masehi 18 April yang hanya berlaku pada tahun tertentu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14945.html; China ICH: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月十八",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Mei; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan pertemuan dan kegiatan peringatan untuk mengenang perjalanan leluhur ke Xinjiang.",
+          "daerah": "Qapqal Xibe Autonomous County, Ili, Xinjiang"
+        },
+        {
+          "kegiatan": "Menyanyikan 西迁之歌 yang mengisahkan perjalanan dan pengalaman perpindahan.",
+          "daerah": "Komunitas Xibe di Ili, Xinjiang"
+        },
+        {
+          "kegiatan": "Menampilkan tarian 贝勒恩, musik tradisional, serta pertunjukan budaya Xibe.",
+          "daerah": "Qapqal dan komunitas Xibe di Xinjiang"
+        },
+        {
+          "kegiatan": "Mengadakan kegiatan luar ruang seperti memanah, perlombaan, dan jamuan bersama.",
+          "daerah": "Perayaan masyarakat Xibe di Ili"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "高粱米饭",
+          "pinyin": "gāo liáng mǐ fàn",
+          "id": "nasi sorgum",
+          "daerah": "Disebut dalam catatan peringatan tradisional masyarakat Xibe; bukan menu wajib semua acara modern"
+        },
+        {
+          "hanzi": "手抓肉",
+          "pinyin": "shǒu zhuā ròu",
+          "id": "daging rebus yang disantap dengan tangan",
+          "daerah": "Hidangan jamuan di sebagian komunitas Xibe dan kawasan Xinjiang"
+        },
+        {
+          "hanzi": "面食",
+          "pinyin": "miàn shí",
+          "id": "berbagai makanan berbahan tepung",
+          "daerah": "Makanan sehari-hari masyarakat Xibe; jenis dan penyajian bervariasi"
+        }
+      ],
+      "makna_filosofis": "Festival ini merawat memori perpindahan, pengorbanan, dan hubungan keluarga yang terpisah oleh jarak. Lagu serta pertemuan komunitas menjadi sarana mewariskan sejarah kepada generasi berikutnya.",
+      "variasi_daerah": "Perayaan utama berlangsung di kawasan Ili, Xinjiang. Bentuk kegiatan modern dapat berbeda menurut kota, komunitas, dan penyelenggara; inti peringatannya tetap merujuk pada peristiwa 1764."
+    },
+    {
+      "id": "FT-062",
+      "kategori": "FT",
+      "hanzi": "苗族四月八姑娘节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú sì yuè bā gū niang jié",
+      "arti_harfiah": "Festival Gadis tanggal delapan bulan keempat masyarakat Miao; juga dikenal sebagai 黑饭节 atau 跳花跳月节.",
+      "makna": "Perayaan tradisional masyarakat Miao di Suining, Hunan, yang menonjolkan penghormatan leluhur perempuan, hubungan keluarga, makanan hitam tradisional, nyanyian, tarian, dan adat sosial. Perempuan yang telah menikah pulang mengunjungi keluarga asal.",
+      "asal_usul": "Festival ini diwariskan di komunitas Miao Suining dan sekitarnya. Tradisinya memadukan penghormatan leluhur, jamuan keluarga, dan kegiatan seni. Kisah杨金花 yang dinyanyikan dalam festival merupakan cerita rakyat yang hidup dalam tradisi lisan, bukan catatan sejarah yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "四月八姑娘节是苗族的传统节日。",
+          "pinyin": "sì yuè bā gū niang jié shì miáo zú de chuán tǒng jié rì",
+          "id": "Festival Gadis tanggal delapan bulan keempat adalah perayaan tradisional masyarakat Miao."
+        },
+        {
+          "hanzi": "出嫁的女儿回娘家团聚。",
+          "pinyin": "chū jià de nǚ ér huí niáng jiā tuán jù",
+          "id": "Anak perempuan yang telah menikah pulang ke rumah orang tuanya untuk berkumpul."
+        },
+        {
+          "hanzi": "人们吃黑饭，也唱山歌跳舞。",
+          "pinyin": "rén men chī hēi fàn yě chàng shān gē tiào wǔ",
+          "id": "Orang-orang menyantap nasi hitam, menyanyikan lagu rakyat, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黑饭",
+          "pinyin": "hēi fàn",
+          "id": "nasi hitam tradisional"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "ritual penghormatan leluhur"
+        },
+        {
+          "hanzi": "跳花跳月",
+          "pinyin": "tiào huā tiào yuè",
+          "id": "tarian dan pertemuan sosial tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan tetap adalah 农历四月初八. Entri ini secara khusus merujuk pada 四月八姑娘节 di Suining, Hunan, bukan semua tradisi 四月八 yang dijumpai pada kelompok atau daerah lain. Sumber ICH mencatat kegiatan menerima anak perempuan yang telah menikah pulang ke rumah asal, penghormatan leluhur, makan 黑饭, nyanyian, dan tarian.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15098; China ICH: https://www.ihchina.cn/project_details/15099",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar April–Mei; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer mengenai杨金花 muncul dalam lagu dan cerita yang dinyanyikan selama festival. Cerita ini merupakan bagian dari tradisi lisan setempat; detailnya dapat berbeda menurut penutur dan tidak diperlakukan sebagai fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyambut anak perempuan yang telah menikah untuk pulang ke rumah keluarga asal dan berkumpul.",
+          "daerah": "Komunitas Miao di Suining, Hunan"
+        },
+        {
+          "kegiatan": "Melaksanakan penghormatan kepada leluhur dan roh pelindung keluarga.",
+          "daerah": "Desa-desa Miao di Suining dan sekitarnya"
+        },
+        {
+          "kegiatan": "Membuat serta menyantap 黑饭 dan menumbuk 糍粑.",
+          "daerah": "Komunitas Miao di Suining, Hunan"
+        },
+        {
+          "kegiatan": "Menyanyikan山歌, meniup木叶, menari, dan menampilkan kegiatan rakyat setempat.",
+          "daerah": "Wilayah penyelenggara 四月八姑娘节 di Suining"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "黑饭",
+          "pinyin": "hēi fàn",
+          "id": "nasi berwarna gelap yang menjadi sajian penting festival",
+          "daerah": "Komunitas Miao di Suining, Hunan"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "Desa-desa Miao di Hunan; dibuat dan disajikan dalam kegiatan perayaan"
+        },
+        {
+          "hanzi": "酸菜",
+          "pinyin": "suān cài",
+          "id": "sayuran fermentasi asam",
+          "daerah": "Makanan rumah tangga di kawasan Miao Hunan; bukan hidangan wajib khusus festival"
+        }
+      ],
+      "makna_filosofis": "Kepulangan anak perempuan yang telah menikah menegaskan ikatan keluarga lintas rumah tangga. Penghormatan leluhur, makanan, dan nyanyian menjadi sarana meneruskan identitas serta ingatan komunitas.",
+      "variasi_daerah": "Sumber nasional mencatat proyek di Suining, Hunan, sementara tradisi 四月八 juga dikenal di tempat lain dengan bentuk berbeda. Rincian makanan, lagu, dan ritual dalam entri ini dibatasi pada tradisi Suining."
+    },
+    {
+      "id": "FT-063",
+      "kategori": "FT",
+      "hanzi": "苗族独木龙舟节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú dú mù lóng zhōu jié",
+      "arti_harfiah": "Festival perahu naga satu batang kayu masyarakat Miao.",
+      "makna": "Festival masyarakat Miao di Taijiang yang berpusat pada perlombaan perahu naga tradisional di Sungai Qingshui. Pembuatan perahu, ritual pemilihan dan penebangan pohon, penghormatan kepada alam, serta tata lomba menjadi bagian penting perayaan.",
+      "asal_usul": "Tradisi ini berkembang pada masyarakat Miao di sepanjang Sungai Qingshui dan kawasan hilir Sungai Bala, Guizhou. Pembuatan perahu melibatkan pemilihan pohon dan hari baik serta ritual penghormatan kepada dewa langit, gunung, air, dan alam. Perahu utama dibuat dari tiga batang kayu besar yang disatukan atau dibentuk menjadi satu perahu panjang.",
+      "contoh": [
+        {
+          "hanzi": "独木龙舟节是台江苗族的传统节日。",
+          "pinyin": "dú mù lóng zhōu jié shì tái jiāng miáo zú de chuán tǒng jié rì",
+          "id": "Festival perahu naga satu batang kayu adalah perayaan tradisional masyarakat Miao Taijiang."
+        },
+        {
+          "hanzi": "龙舟比赛在清水江上举行。",
+          "pinyin": "lóng zhōu bǐ sài zài qīng shuǐ jiāng shàng jǔ xíng",
+          "id": "Perlombaan perahu naga diselenggarakan di Sungai Qingshui."
+        },
+        {
+          "hanzi": "鼓手击鼓，桨手整齐地划船。",
+          "pinyin": "gǔ shǒu jī gǔ jiǎng shǒu zhěng qí de huá chuán",
+          "id": "Penabuh genderang memukul genderang dan para pendayung mengayuh perahu dengan serempak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "独木龙舟",
+          "pinyin": "dú mù lóng zhōu",
+          "id": "perahu naga tradisional yang dibuat dari kayu besar"
+        },
+        {
+          "hanzi": "鼓主",
+          "pinyin": "gǔ zhǔ",
+          "id": "pemimpin kelompok atau penyelenggara lomba menurut adat"
+        },
+        {
+          "hanzi": "飞歌",
+          "pinyin": "fēi gē",
+          "id": "nyanyian khas masyarakat Miao"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "olahraga",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH mencatat rentang 农历五月二十四日至二十七日. Perayaan berlangsung di Taijiang dan kawasan sekitar Sungai Qingshui serta hilir Sungai Bala, Guizhou. Perlombaan utama berlangsung sekitar tiga hari di bagian tengah Sungai Qingshui dekat Shidong. Jangan menggeneralisasi tata lomba ini ke semua tradisi perahu naga Miao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15096/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月二十四",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Juni–Juli; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memilih pohon dan hari yang dianggap tepat, lalu melakukan penghormatan sebelum menebang pohon untuk bahan perahu.",
+          "daerah": "Komunitas Miao di Taijiang, Guizhou"
+        },
+        {
+          "kegiatan": "Membuat perahu naga tradisional dan menyiapkan perlengkapan serta hiasannya.",
+          "daerah": "Desa-desa Miao di sepanjang Sungai Qingshui dan Sungai Bala"
+        },
+        {
+          "kegiatan": "Mengadakan perlombaan perahu naga dengan鼓头 sebagai penabuh genderang dan pendayung dalam satu regu.",
+          "daerah": "Sungai Qingshui dekat Shidong, Taijiang, Guizhou"
+        },
+        {
+          "kegiatan": "Menyanyikan lagu, mengadakan jamuan, dan menyambut kerabat serta pengunjung dari desa lain.",
+          "daerah": "Taijiang dan komunitas Miao sekitar lokasi lomba"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Komunitas Miao di Taijiang; disiapkan untuk menjamu tamu"
+        },
+        {
+          "hanzi": "鸡鸭鹅",
+          "pinyin": "jī yā é",
+          "id": "hidangan ayam, bebek, dan angsa",
+          "daerah": "Jamuan keluarga Miao di Taijiang selama festival; jenis sajian bervariasi"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "ikan kuah asam khas Guizhou",
+          "daerah": "Makanan regional Guizhou tenggara; bukan menu wajib festival"
+        }
+      ],
+      "makna_filosofis": "Perahu dan lomba mencerminkan kerja sama, disiplin, serta hubungan masyarakat dengan sungai dan alam. Ritual sebelum pembuatan perahu menunjukkan penghormatan terhadap sumber daya alam yang digunakan.",
+      "variasi_daerah": "Tradisi ini terutama dikenal di Taijiang, Shibing, dan desa-desa di sepanjang Sungai Qingshui serta Sungai Bala. Ukuran perahu, tata upacara, dan kelompok peserta mengikuti adat lokal."
+    },
+    {
+      "id": "FT-064",
+      "kategori": "FT",
+      "hanzi": "苗族花山节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú huā shān jié",
+      "arti_harfiah": "Festival Gunung Bunga masyarakat Miao; juga disebut 采花山 dan dalam bahasa Miao 奥道.",
+      "makna": "Perayaan besar masyarakat Miao di Pingbian, Yunnan, yang menggabungkan penghormatan leluhur, pendirian tiang bunga, nyanyian, tarian芦笙, panjat tiang, dan pertemuan sosial. Perayaan menjadi ruang pewarisan ritual serta seni pertunjukan Miao.",
+      "asal_usul": "Sumber ICH menjelaskan bahwa 花山节 berkaitan dengan ritual leluhur dan pertemuan kembali kelompok yang tercerai akibat perang serta perpindahan. Catatan historis dan cerita rakyat menghubungkan tradisi ini dengan masa lampau, tetapi kisah asal-usulnya perlu dibaca sebagai gabungan ingatan sejarah dan penuturan tradisional.",
+      "contoh": [
+        {
+          "hanzi": "花山节是苗族盛大的传统节日。",
+          "pinyin": "huā shān jié shì miáo zú shèng dà de chuán tǒng jié rì",
+          "id": "Festival Huashan adalah perayaan tradisional besar masyarakat Miao."
+        },
+        {
+          "hanzi": "节日开始前，人们立起花杆。",
+          "pinyin": "jié rì kāi shǐ qián rén men lì qǐ huā gān",
+          "id": "Sebelum festival dimulai, orang-orang mendirikan tiang bunga."
+        },
+        {
+          "hanzi": "大家吹芦笙、唱歌、跳舞。",
+          "pinyin": "dà jiā chuī lú shēng chàng gē tiào wǔ",
+          "id": "Orang-orang meniup lusheng, bernyanyi, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花杆",
+          "pinyin": "huā gān",
+          "id": "tiang bunga yang menjadi pusat ritual"
+        },
+        {
+          "hanzi": "芦笙舞",
+          "pinyin": "lú shēng wǔ",
+          "id": "tarian yang diiringi alat musik lusheng"
+        },
+        {
+          "hanzi": "祭杆",
+          "pinyin": "jì gān",
+          "id": "ritual penghormatan di hadapan tiang bunga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Pingbian, Yunnan, perayaan utama berlangsung 农历正月初三至初七. Sumber ICH menyebut rangkaian utama meliputi 立杆、祭杆、闹杆 dan 收杆. Tanggal dan tata ritual ini merujuk pada proyek 花山节 Pingbian, bukan semua festival Huashan yang dikenal di daerah Miao lainnya.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15316/; China ICH: https://www.ihchina.cn/ccr_detail/3776",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初三",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Januari–Februari; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer mengaitkan 花山节 dengan penghormatan kepada leluhur dan usaha mengumpulkan kembali anggota kelompok yang terpisah karena perang atau migrasi. Kisah ini mencerminkan ingatan kolektif dan tidak diperlakukan sebagai satu-satunya penjelasan historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memilih lokasi dan menegakkan花杆 sebelum festival; arah dan tata pemasangan mengikuti aturan adat.",
+          "daerah": "Pingbian Miao Autonomous County, Yunnan"
+        },
+        {
+          "kegiatan": "Mengadakan祭杆 pada hari pertama dengan nyanyian penghormatan dan persembahan di depan tiang bunga.",
+          "daerah": "Komunitas Miao di Pingbian, Yunnan"
+        },
+        {
+          "kegiatan": "Menyelenggarakan对歌, tarian芦笙, panjat tiang, dan pertemuan sosial kaum muda.",
+          "daerah": "Lapangan 花山 di Pingbian"
+        },
+        {
+          "kegiatan": "Menutup festival melalui收杆, disertai nyanyian dan pemindahan tiang sesuai tata adat.",
+          "daerah": "Desa-desa Miao di Pingbian, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā bā",
+          "id": "kue soba",
+          "daerah": "Komunitas Miao di Yunnan; makanan regional, bukan hidangan wajib festival"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Komunitas Miao di Pingbian dan wilayah Yunnan selatan"
+        },
+        {
+          "hanzi": "酸汤",
+          "pinyin": "suān tāng",
+          "id": "kuah asam tradisional",
+          "daerah": "Wilayah Miao dan kelompok etnis lain di Yunnan/Guizhou; variasi resep lokal"
+        }
+      ],
+      "makna_filosofis": "Tiang bunga menjadi lambang ingatan leluhur dan kesinambungan komunitas. Nyanyian, tarian, dan pertemuan memperkuat hubungan antargenerasi serta memberi ruang bagi kaum muda untuk membangun relasi sosial.",
+      "variasi_daerah": "花山节 dikenal di beberapa wilayah Miao dengan waktu dan tata kegiatan yang berbeda. Entri ini merujuk secara khusus pada tradisi Pingbian, Yunnan, yang tercatat sebagai proyek ICH nasional."
+    },
+    {
+      "id": "FT-065",
+      "kategori": "FT",
+      "hanzi": "苗族跳花节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú tiào huā jié",
+      "arti_harfiah": "Festival Menari Bunga masyarakat Miao.",
+      "makna": "Perayaan masyarakat Miao di Anshun, Guizhou, yang memohon cuaca baik, panen melimpah, dan kesejahteraan ternak. Kegiatan berpusat pada花树 atau pohon bunga, nyanyian, tarian, permainan sosial, dan pertemuan antardesa.",
+      "asal_usul": "跳花节 berkembang sebagai perayaan masyarakat Miao untuk menyampaikan harapan atas kesuburan dan kesejahteraan. Di Wayaocun, Anshun, persiapan dimulai dengan pembuatan花树 yang kemudian dibawa ke lokasi perayaan. Pohon bunga menjadi pusat simbolis kegiatan dan penutupan festival.",
+      "contoh": [
+        {
+          "hanzi": "跳花节是贵州苗族的传统节日。",
+          "pinyin": "tiào huā jié shì guì zhōu miáo zú de chuán tǒng jié rì",
+          "id": "Festival Tiaohua adalah perayaan tradisional masyarakat Miao di Guizhou."
+        },
+        {
+          "hanzi": "人们把花树送到跳花坡。",
+          "pinyin": "rén men bǎ huā shù sòng dào tiào huā pō",
+          "id": "Orang-orang membawa pohon bunga ke lereng tempat festival berlangsung."
+        },
+        {
+          "hanzi": "年轻人吹芦笙、唱歌和跳舞。",
+          "pinyin": "nián qīng rén chuī lú shēng chàng gē hé tiào wǔ",
+          "id": "Kaum muda meniup lusheng, bernyanyi, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "跳花坡",
+          "pinyin": "tiào huā pō",
+          "id": "lereng atau tempat pelaksanaan festival"
+        },
+        {
+          "hanzi": "花树",
+          "pinyin": "huā shù",
+          "id": "pohon bunga simbolis untuk rangkaian upacara"
+        },
+        {
+          "hanzi": "寨老",
+          "pinyin": "zhài lǎo",
+          "id": "tetua desa yang memimpin persiapan adat"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menyoroti kegiatan di Wayaocun, Anshun, yang berlangsung 农历正月初七至初九; persiapan花树 dimulai sejak hari keenam. Tanggal ini adalah jadwal lokasi utama yang dicatat, bukan tanggal universal bagi semua kelompok Miao yang memiliki kegiatan bernama 跳花.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15097.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初七",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Januari–Februari; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyusun花树 dari berbagai cabang tanaman hijau dengan dipimpin寨老.",
+          "daerah": "Wayaocun, Anshun, Guizhou"
+        },
+        {
+          "kegiatan": "Mengarak花树 dari rumah keluarga yang mendapat giliran menuju lokasi di lereng.",
+          "daerah": "Wayaocun dan kawasan跳花坡, Anshun"
+        },
+        {
+          "kegiatan": "Berkumpul untuk meniup芦笙, bernyanyi, menari, dan melakukan kegiatan pergaulan kaum muda.",
+          "daerah": "跳花坡 di Anshun, Guizhou"
+        },
+        {
+          "kegiatan": "Menutup rangkaian dengan menyerahkan atau membawa花树 ke rumah keluarga yang memperoleh giliran menurut adat.",
+          "daerah": "Komunitas Miao di Wayaocun, Anshun"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Komunitas Miao di Anshun; sajian keluarga dan jamuan"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "ikan kuah asam khas Guizhou",
+          "daerah": "Guizhou; makanan regional, bukan hidangan wajib khusus 跳花节"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "Komunitas Miao di Guizhou; variasi sajian menurut keluarga"
+        }
+      ],
+      "makna_filosofis": "Pohon bunga menjadi lambang harapan akan kesuburan, kelahiran, dan kesejahteraan. Kegiatan bersama menghubungkan keluarga dan desa, sekaligus memberi ruang bagi kaum muda untuk berkenalan serta meneruskan tradisi.",
+      "variasi_daerah": "跳花节 memiliki variasi di berbagai komunitas Miao. Entri ini mengikuti catatan ICH tentang Wayaocun, Anshun; jadwal, bentuk pohon bunga, dan urutan kegiatan di daerah lain dapat berbeda."
+    }
+  ]
+}
