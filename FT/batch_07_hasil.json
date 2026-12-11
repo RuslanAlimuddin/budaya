@@ -1,0 +1,500 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-031",
+      "kategori": "FT",
+      "hanzi": "三朵节",
+      "hanzi_tradisional": null,
+      "pinyin": "sān duǒ jié",
+      "arti_harfiah": "Festival Sanduo",
+      "makna": "Perayaan Naxi untuk menghormati Sanduo, dewa pelindung yang penting dalam kepercayaan Naxi. Perayaan utama berlangsung di Lijiang pada hari kedelapan bulan kedua lunar.",
+      "asal_usul": "Berakar pada penghormatan kepada 阿普三朵. Kementerian Kebudayaan Tiongkok menghubungkan perayaan dengan tradisi kuil Beiyue di Baisha, Lijiang. Kisah Sanduo sebagai dewa perang adalah tradisi kepercayaan, bukan fakta sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "三朵节是纳西族的重要传统节日。",
+          "pinyin": "sān duǒ jié shì nà xī zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Sanduo adalah hari raya tradisional penting masyarakat Naxi."
+        },
+        {
+          "hanzi": "人们在二月初八祭拜三朵神。",
+          "pinyin": "rén men zài èr yuè chū bā jì bài sān duǒ shén",
+          "id": "Orang-orang menghormati Dewa Sanduo pada hari kedelapan bulan kedua."
+        },
+        {
+          "hanzi": "节日期间，纳西族人唱歌跳舞。",
+          "pinyin": "jié rì qī jiān nà xī zú rén chàng gē tiào wǔ",
+          "id": "Selama festival, masyarakat Naxi bernyanyi dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "纳西族",
+          "pinyin": "nà xī zú",
+          "id": "masyarakat Naxi"
+        },
+        {
+          "hanzi": "保护神",
+          "pinyin": "bǎo hù shén",
+          "id": "dewa pelindung"
+        },
+        {
+          "hanzi": "祭拜",
+          "pinyin": "jì bài",
+          "id": "memberi penghormatan ritual"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kepercayaan",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama 二月初八. NEAC juga mencatat penghormatan kepada Sanduo pada hari 羊日 bulan kedelapan dan hari pertama tahun baru di sejumlah tempat; ritual tersebut bukan festival utama yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission: https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml; Ministry of Culture and Tourism: https://www.mct.gov.cn/whzx/tpxw/200603/t20060309_828269.htm; CCDI: https://www.ccdi.gov.cn/yaowen/201708/t20170817_149493.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初八",
+      "tanggal_masehi_kira_kira": "sekitar Februari–Maret, mengikuti kalender lunar",
+      "asal_usul_legenda": "Dalam kepercayaan Naxi, Sanduo digambarkan sebagai dewa pelindung yang menunggang kuda putih. Ada tradisi yang menghubungkannya dengan Gunung Salju Naga Giok; ini adalah legenda lokal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membakar dupa dan berdoa di tempat pemujaan Sanduo.",
+          "daerah": "Lijiang, terutama kawasan Beiyue"
+        },
+        {
+          "kegiatan": "Melakukan penghormatan kepada Sanduo di rumah.",
+          "daerah": "keluarga Naxi di Lijiang"
+        },
+        {
+          "kegiatan": "Menyelenggarakan nyanyian, tarian, dan pertunjukan musik tradisional.",
+          "daerah": "desa dan kota Naxi di Lijiang"
+        },
+        {
+          "kegiatan": "Berkumpul untuk makan bersama dan berinteraksi dengan kerabat.",
+          "daerah": "sejumlah komunitas Naxi di Lijiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "丽江粑粑",
+          "pinyin": "lì jiāng bā bā",
+          "id": "roti pipih khas Lijiang",
+          "daerah": "Lijiang; kuliner lokal, tidak eksklusif untuk festival"
+        },
+        {
+          "hanzi": "鸡豆凉粉",
+          "pinyin": "jī dòu liáng fěn",
+          "id": "hidangan dingin dari pati kacang",
+          "daerah": "Lijiang; kuliner lokal yang dapat dijumpai saat perayaan"
+        }
+      ],
+      "makna_filosofis": "Perayaan mencerminkan rasa syukur, permohonan perlindungan, dan penguatan identitas budaya Naxi.",
+      "variasi_daerah": "Perayaan utama tanggal 8 bulan kedua dikenal di Lijiang. Penghormatan kepada Sanduo juga dilakukan pada waktu lain di beberapa desa; kegiatan modern mencakup pertunjukan budaya dan wisata."
+    },
+    {
+      "id": "FT-032",
+      "kategori": "FT",
+      "hanzi": "矻扎扎节",
+      "hanzi_tradisional": null,
+      "pinyin": "kū zhā zhā jié",
+      "arti_harfiah": "Festival Kǔzhāzhā; juga disebut 六月节 atau 惹矻扎",
+      "makna": "Perayaan agraris Hani di wilayah Honghe dan sebagian Yunnan, memohon perlindungan tanaman, kesehatan manusia dan ternak, serta hasil panen. Kegiatan dapat mencakup ritual desa, permainan ayunan, nyanyian, dan tarian.",
+      "asal_usul": "Bagian dari kalender pertanian Hani. Di Honghe dikenal sebagai 六月年 dan berkaitan dengan berakhirnya pekerjaan tanam. Nama, waktu, dan upacara berbeda menurut subkelompok Hani dan wilayah.",
+      "contoh": [
+        {
+          "hanzi": "矻扎扎节是哈尼族的农业节日。",
+          "pinyin": "kū zhā zhā jié shì hā ní zú de nóng yè jié rì",
+          "id": "Festival Kǔzhāzhā adalah perayaan pertanian masyarakat Hani."
+        },
+        {
+          "hanzi": "人们祈求庄稼丰收和家人平安。",
+          "pinyin": "rén men qí qiú zhuāng jia fēng shōu hé jiā rén píng ān",
+          "id": "Orang-orang memohon panen melimpah dan keselamatan keluarga."
+        },
+        {
+          "hanzi": "节日期间，村民一起唱歌跳舞。",
+          "pinyin": "jié rì qī jiān cūn mín yì qǐ chàng gē tiào wǔ",
+          "id": "Selama festival, warga desa bernyanyi dan menari bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "哈尼族",
+          "pinyin": "hā ní zú",
+          "id": "masyarakat Hani"
+        },
+        {
+          "hanzi": "磨秋",
+          "pinyin": "mò qiū",
+          "id": "permainan ayunan tradisional"
+        },
+        {
+          "hanzi": "丰收",
+          "pinyin": "fēng shōu",
+          "id": "panen melimpah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "pertanian",
+        "kepercayaan",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal untuk semua Hani. Yuanjiang mencatat kelompok Nuobi memulai pada hari 申 pertama bulan kelima; sumber lain menyebut sekitar 24 bulan keenam lunar atau hari 辰 pertama bulan keenam untuk kelompok tertentu. Tanggal lunar dibiarkan null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Yuanyang County Government: https://www.hhyy.gov.cn/info/3841/311651.htm; NEAC: https://www.neac.gov.cn/seac/ztzl/hnz/fsxg.shtml; Yuanjiang County Government: https://www.yjx.gov.cn/yjxzfxxgk/gzdt10732/20190527/1048969.html; Xinping County Government: https://www.xinping.gov.cn/xpxzfxxgk/gzdt9986/20240718/1543481.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya Mei–Juli; mengikuti kalender pertanian dan penanggalan lokal",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memperbaiki tempat ritual dan lapangan磨秋 sebelum festival.",
+          "daerah": "desa Hani di Yuanyang, Honghe"
+        },
+        {
+          "kegiatan": "Melakukan persembahan dan doa kepada dewa serta leluhur.",
+          "daerah": "komunitas Hani di Honghe"
+        },
+        {
+          "kegiatan": "Menyelenggarakan permainan磨秋, ayunan, nyanyian, dan tarian.",
+          "daerah": "desa Hani di Yuanjiang dan Xinping"
+        },
+        {
+          "kegiatan": "Mengadakan jamuan bersama setelah ritual.",
+          "daerah": "komunitas Hani di Yunnan selatan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "kelompok Hani Nuobi di Yuanjiang"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "desa Hani di Yuanjiang"
+        },
+        {
+          "hanzi": "闷锅酒",
+          "pinyin": "mèn guō jiǔ",
+          "id": "minuman fermentasi tradisional",
+          "daerah": "kelompok Hani Nuobi di Yuanjiang"
+        }
+      ],
+      "makna_filosofis": "Festival mengungkapkan ketergantungan masyarakat agraris pada alam, rasa syukur atas kerja bersama, dan harapan akan panen serta kehidupan desa yang aman.",
+      "variasi_daerah": "Nama lokal mencakup 矻扎扎, 惹矻扎, dan 六月节. Waktu ditentukan menurut kalender lokal, kondisi pertanian, dan tradisi subkelompok."
+    },
+    {
+      "id": "FT-033",
+      "kategori": "FT",
+      "hanzi": "佤族新米节",
+      "hanzi_tradisional": null,
+      "pinyin": "wǎ zú xīn mǐ jié",
+      "arti_harfiah": "Festival Beras Baru masyarakat Wa",
+      "makna": "Perayaan panen Wa untuk menyambut dan mencicipi beras hasil panen baru. Upacara dapat mencakup persembahan kepada roh dan leluhur, penyambutan padi baru, makan bersama, musik, dan tari.",
+      "asal_usul": "Berkaitan dengan kalender pertanian Wa dan rasa syukur atas hasil padi. Di sejumlah wilayah tanggal ditentukan setelah padi matang atau melalui kesepakatan tetua. Sumber resmi mencatat sekitar pertengahan bulan kedelapan lunar, tetapi tanggal berbeda antarwilayah.",
+      "contoh": [
+        {
+          "hanzi": "佤族新米节是庆祝丰收的节日。",
+          "pinyin": "wǎ zú xīn mǐ jié shì qìng zhù fēng shōu de jié rì",
+          "id": "Festival Beras Baru Wa adalah perayaan panen."
+        },
+        {
+          "hanzi": "人们用新米做饭招待亲友。",
+          "pinyin": "rén men yòng xīn mǐ zuò fàn zhāo dài qīn yǒu",
+          "id": "Orang-orang memasak beras baru untuk menjamu kerabat."
+        },
+        {
+          "hanzi": "节日前，长者会商定吉日。",
+          "pinyin": "jié rì qián zhǎng zhě huì shāng dìng jí rì",
+          "id": "Sebelum festival, para tetua bermusyawarah menentukan hari baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "新米",
+          "pinyin": "xīn mǐ",
+          "id": "beras baru"
+        },
+        {
+          "hanzi": "谷魂",
+          "pinyin": "gǔ hún",
+          "id": "roh atau jiwa padi"
+        },
+        {
+          "hanzi": "木鼓舞",
+          "pinyin": "mù gǔ wǔ",
+          "id": "tarian genderang kayu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "pertanian",
+        "makanan",
+        "kepercayaan"
+      ],
+      "tingkat": "pemula",
+      "catatan": "NEAC menyebut sekitar pertengahan bulan kedelapan lunar; Kementerian Pertanian menyebut tanggal 13–15 bulan kedelapan di sejumlah wilayah. Sumber pemerintah Tengchong mencatat desa yang menghidupkan kembali perayaan sekitar Oktober. Tidak ada tanggal universal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/wz/fsxg.shtml; Ministry of Agriculture: https://nmfsj.moa.gov.cn/fswhz/ctxs/201909/t20190918_6328165.htm; Baoshan CPPCC: https://www.bszx.gov.cn/info/1021/4924.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya Agustus–September; beberapa perayaan kontemporer sekitar Oktober setelah padi matang",
+      "asal_usul_legenda": "Dalam tradisi lisan Wa, padi berkaitan dengan谷魂 dan perlindungan leluhur. Ritual menyampaikan rasa terima kasih kepada alam dan kekuatan spiritual; rincian kisah berbeda menurut desa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memilih hari perayaan setelah tetua memeriksa waktu panen.",
+          "daerah": "desa-desa Wa; penentuan hari lokal"
+        },
+        {
+          "kegiatan": "Mengambil bulir padi baru dan menyiapkan beras untuk upacara makan pertama.",
+          "daerah": "komunitas Wa di Cangyuan dan Pu'er"
+        },
+        {
+          "kegiatan": "Mengadakan persembahan kepada roh, leluhur, dan谷魂 sebelum menyantap beras baru.",
+          "daerah": "komunitas Wa; ritual berbeda"
+        },
+        {
+          "kegiatan": "Mengadakan pertunjukan木鼓, nyanyian, dan tarian.",
+          "daerah": "Ximeng dan desa Wa di Yunnan"
+        },
+        {
+          "kegiatan": "Berbagi makanan dan mengundang kerabat atau tetangga.",
+          "daerah": "komunitas Wa; skala jamuan bervariasi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "nasi dari beras panen baru",
+          "daerah": "komunitas Wa; inti simbolis perayaan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "sejumlah desa Wa di Yunnan"
+        },
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "minuman fermentasi tradisional",
+          "daerah": "komunitas Wa; jenis dan penyajian berbeda"
+        }
+      ],
+      "makna_filosofis": "Makan hasil panen baru menyatakan rasa terima kasih kepada alam, leluhur, dan komunitas yang menjaga keberlangsungan pangan.",
+      "variasi_daerah": "Tanggal ditentukan menurut panen atau rentang lokal; bentuk ritual dan penggunaan genderang kayu berbeda menurut desa."
+    },
+    {
+      "id": "FT-034",
+      "kategori": "FT",
+      "hanzi": "葫芦节",
+      "hanzi_tradisional": null,
+      "pinyin": "hú lú jié",
+      "arti_harfiah": "Festival Labu Botol",
+      "makna": "Perayaan budaya Lahu yang dikenal sebagai 阿朋阿龙尼, dengan labu botol sebagai simbol penting dalam kisah asal-usul dan identitas kelompok. Festival resmi di Lancang menggabungkan kegiatan budaya, pertunjukan, dan pertemuan masyarakat.",
+      "asal_usul": "Kabupaten Otonom Lahu Lancang menyetujui tanggal 15–17 bulan kesepuluh lunar pada 1992, lalu mengubahnya pada 2006 menjadi 8–10 April agar bertepatan dengan hari jadi kabupaten. Jadwal resmi saat ini menggunakan kalender Masehi.",
+      "contoh": [
+        {
+          "hanzi": "葫芦节是拉祜族的文化节日。",
+          "pinyin": "hú lú jié shì lā hù zú de wén huà jié rì",
+          "id": "Festival Labu Botol adalah perayaan budaya Lahu."
+        },
+        {
+          "hanzi": "葫芦在拉祜族文化中有特殊意义。",
+          "pinyin": "hú lú zài lā hù zú wén huà zhōng yǒu tè shū yì yì",
+          "id": "Labu botol memiliki makna khusus dalam budaya Lahu."
+        },
+        {
+          "hanzi": "每年四月，人们举行歌舞活动。",
+          "pinyin": "měi nián sì yuè rén men jǔ xíng gē wǔ huó dòng",
+          "id": "Setiap April, masyarakat mengadakan kegiatan nyanyian dan tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拉祜族",
+          "pinyin": "lā hù zú",
+          "id": "masyarakat Lahu"
+        },
+        {
+          "hanzi": "葫芦",
+          "pinyin": "hú lú",
+          "id": "labu botol"
+        },
+        {
+          "hanzi": "芦笙舞",
+          "pinyin": "lú shēng wǔ",
+          "id": "tarian dengan alat musik lusheng"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni_pertunjukan",
+        "keluarga"
+      ],
+      "tingkat": "pemula",
+      "catatan": "Jadwal lama 1992 adalah lunar bulan 10 tanggal 15–17; keputusan 2006 memindahkan festival resmi Lancang menjadi 8–10 April. Ini bukan tanggal universal bagi semua komunitas Lahu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/lhz/fsxg.shtml; Yunnan Ethnic and Religious Affairs Commission: https://mzzj.yn.gov.cn/html/2015/dashiji_0702/9773.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "8–10 April setiap tahun untuk festival resmi Kabupaten Lancang",
+      "asal_usul_legenda": "Labu botol penting dalam tradisi asal-usul Lahu dan menjadi lambang identitas kelompok. Kisah asal-usul merupakan tradisi lisan, bukan sejarah literal yang dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan pertemuan masyarakat dan kegiatan perayaan kabupaten.",
+          "daerah": "Kabupaten Otonom Lahu Lancang, Pu'er"
+        },
+        {
+          "kegiatan": "Menampilkan nyanyian, tarian芦笙, dan pertunjukan seni Lahu.",
+          "daerah": "Lancang; susunan acara berubah tiap tahun"
+        },
+        {
+          "kegiatan": "Memamerkan kerajinan, pakaian, dan unsur budaya Lahu.",
+          "daerah": "festival resmi di Lancang"
+        },
+        {
+          "kegiatan": "Mengadakan permainan tradisional atau kegiatan olahraga.",
+          "daerah": "Lancang; bergantung pada program penyelenggara"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "烤茶",
+          "pinyin": "kǎo chá",
+          "id": "teh panggang tradisional",
+          "daerah": "komunitas Lahu di Yunnan; bukan menu wajib"
+        },
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak di dalam bambu",
+          "daerah": "wilayah pegunungan Yunnan; lintas komunitas"
+        },
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā bā",
+          "id": "kue ketan tumbuk",
+          "daerah": "komunitas Lahu; makanan tradisional setempat"
+        }
+      ],
+      "makna_filosofis": "Labu botol menjadi lambang ingatan asal-usul dan kesinambungan budaya. Festival memperkuat identitas, hubungan keluarga, serta pewarisan seni dan bahasa.",
+      "variasi_daerah": "Tanggal 8–10 April berlaku untuk festival resmi Lancang sejak 2006. Komunitas Lahu di luar Lancang dapat memiliki tradisi berbeda."
+    },
+    {
+      "id": "FT-035",
+      "kategori": "FT",
+      "hanzi": "大十五节",
+      "hanzi_tradisional": null,
+      "pinyin": "dà shí wǔ jié",
+      "arti_harfiah": "Festival Lima Belas Besar",
+      "makna": "Perayaan Pumi di Ninglang, Yunnan, pada malam tanggal 14 bulan kedua belas lunar dan berlanjut pada tanggal 15. Kegiatannya mencakup naik ke bukit, bermalam di luar, api unggun, doa di sekitar tumpukan mani, nyanyian, dan tarian.",
+      "asal_usul": "Tradisi komunitas Pumi di Ninglang. Perayaan berhubungan dengan doa memohon berkah dan keselamatan, sekaligus menjadi ruang pertemuan sosial kaum muda. Sumber resmi membatasi praktik ini pada Pumi Ninglang.",
+      "contoh": [
+        {
+          "hanzi": "大十五节是宁蒗普米族的节日。",
+          "pinyin": "dà shí wǔ jié shì níng làng pǔ mǐ zú de jié rì",
+          "id": "Festival Lima Belas Besar adalah perayaan Pumi di Ninglang."
+        },
+        {
+          "hanzi": "人们在山上露营并举行篝火晚会。",
+          "pinyin": "rén men zài shān shàng lù yíng bìng jǔ xíng gōu huǒ wǎn huì",
+          "id": "Orang-orang berkemah di gunung dan mengadakan malam api unggun."
+        },
+        {
+          "hanzi": "年轻人围着嘛呢堆唱歌跳舞。",
+          "pinyin": "nián qīng rén wéi zhe má ne duī chàng gē tiào wǔ",
+          "id": "Kaum muda bernyanyi dan menari di sekitar tumpukan mani."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "普米族",
+          "pinyin": "pǔ mǐ zú",
+          "id": "masyarakat Pumi"
+        },
+        {
+          "hanzi": "嘛呢堆",
+          "pinyin": "má ne duī",
+          "id": "tumpukan batu doa mani"
+        },
+        {
+          "hanzi": "篝火",
+          "pinyin": "gōu huǒ",
+          "id": "api unggun"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kepercayaan",
+        "seni_pertunjukan",
+        "hubungan_sosial"
+      ],
+      "tingkat": "menengah",
+      "catatan": "NEAC secara spesifik menyebut 宁蒗普米族 dan 腊月十四日, dilanjutkan kegiatan pada tanggal 15. Jangan menggeneralisasi tanggal ini kepada seluruh komunitas Pumi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/pmz/fsxg.shtml; Tibet Autonomous Region Ethnic Affairs Commission: https://mw.xizang.gov.cn/zsbk/mzgk/201903/t20190326_66851.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "腊月十四至十五",
+      "tanggal_masehi_kira_kira": "sekitar Januari–Februari, mengikuti kalender lunar",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengenakan pakaian baru dan naik ke tempat tinggi untuk bermalam.",
+          "daerah": "komunitas Pumi di Ninglang, Yunnan"
+        },
+        {
+          "kegiatan": "Mengadakan api unggun pada malam perayaan.",
+          "daerah": "komunitas Pumi di Ninglang"
+        },
+        {
+          "kegiatan": "Berdoa dan mengitari tumpukan嘛呢 untuk memohon berkah.",
+          "daerah": "komunitas Pumi di Ninglang"
+        },
+        {
+          "kegiatan": "Menyanyi, menari, dan berinteraksi sosial, terutama di kalangan kaum muda.",
+          "daerah": "komunitas Pumi di Ninglang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega",
+          "daerah": "sebagian komunitas Pumi di Ninglang"
+        },
+        {
+          "hanzi": "猪膘肉",
+          "pinyin": "zhū biāo ròu",
+          "id": "daging babi diawetkan dengan lemak",
+          "daerah": "Pumi di Ninglang dan Lanping; bukan hidangan khusus festival"
+        },
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā bā",
+          "id": "kue tepung soba",
+          "daerah": "wilayah Pumi di barat laut Yunnan"
+        }
+      ],
+      "makna_filosofis": "Perayaan menyatukan doa memohon berkah, hubungan dengan alam, dan ikatan sosial. Kegiatan bersama memberi ruang bagi generasi muda untuk saling mengenal.",
+      "variasi_daerah": "大十五节 tercatat khusus di Ninglang. Tradisi Pumi di Lanping dan Weixi memiliki kalender dan perayaan lain."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-035",
+  "catatan_batch": "Batch 07 mencakup Naxi, Hani, Wa, Lahu, dan Pumi. Penanggalan dibedakan antara lunar Tiongkok, kalender pertanian lokal, dan tanggal resmi Masehi. Makanan yang tidak terbukti khusus festival diberi label sebagai kuliner komunitas."
+}
