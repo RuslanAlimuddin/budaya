@@ -347,13 +347,13 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Dilaksanakan pada hari pilihan di pertengahan hingga akhir bulan lunar kelima (阴历五月中下旬), bukan satu tanggal tetap. Sumber ICH mendokumentasikan komunitas Ewenki di Nehe, Heilongjiang; jangan digeneralisasi ke semua kelompok Ewenki.",
+      "catatan": "Dilaksanakan pada hari pilihan di pertengahan hingga akhir bulan lunar kelima (阴历五月中下旬), bukan satu tanggal tetap. Kolom tanggal_lunar mencatat bulan lunar dan rentang pemilihan hari, tanpa mengarang tanggal tertentu. Sumber ICH mendokumentasikan komunitas Ewenki di Nehe, Heilongjiang; jangan digeneralisasi ke semua kelompok Ewenki.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15282/ ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml",
       "keyakinan": "yakin",
-      "tanggal_lunar": "五月中下旬择日",
-      "tanggal_masehi_kira_kira": "Hari pilihan pada pertengahan hingga akhir bulan lunar kelima; tanggal tepat berubah menurut keputusan komunitas.",
+      "tanggal_lunar": "五月（中下旬择日）",
+      "tanggal_masehi_kira_kira": "Hari pilihan pada pertengahan hingga akhir bulan lunar kelima; padanan Masehi berubah setiap tahun dan tanggal tepat ditentukan komunitas.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
