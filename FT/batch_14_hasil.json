@@ -1,0 +1,502 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-066",
+      "kategori": "FT",
+      "hanzi": "彝族年",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú nián",
+      "arti_harfiah": "Tahun Baru masyarakat Yi.",
+      "makna": "Perayaan pergantian tahun masyarakat Yi di Liangshan, Sichuan, yang memadukan penghormatan leluhur, jamuan keluarga, permainan tradisional, dan kunjungan kerabat.",
+      "asal_usul": "彝族年 disebut 库史 dalam bahasa Yi. Tradisi berkembang dari perayaan tahun baru dan penghormatan leluhur; sumber ICH mencatat jejak tertulis terkait perayaan ini sejak masa Tang dan Nanzhao.",
+      "contoh": [
+        {
+          "hanzi": "彝族年是凉山彝族的重要节日。",
+          "pinyin": "yí zú nián shì liáng shān yí zú de zhòng yào jié rì",
+          "id": "Tahun Baru Yi merupakan perayaan penting masyarakat Yi di Liangshan."
+        },
+        {
+          "hanzi": "过年期间，家人一起准备年饭。",
+          "pinyin": "guò nián qī jiān jiā rén yī qǐ zhǔn bèi nián fàn",
+          "id": "Selama tahun baru, keluarga menyiapkan hidangan bersama."
+        },
+        {
+          "hanzi": "人们在节日期间祭祖、唱歌和跳舞。",
+          "pinyin": "rén men zài jié rì qī jiān jì zǔ chàng gē hé tiào wǔ",
+          "id": "Selama festival, orang-orang menghormati leluhur, bernyanyi, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "库史",
+          "pinyin": "kù shǐ",
+          "id": "sebutan 彝族年 dalam bahasa Yi"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "penghormatan kepada leluhur"
+        },
+        {
+          "hanzi": "年饭",
+          "pinyin": "nián fàn",
+          "id": "hidangan perayaan tahun baru"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari perayaan tidak tetap. Di Liangshan, komunitas memilih hari baik setelah panen, umumnya sekitar Oktober atau November; sumber ICH menyebut sekitar 20 November sebagai waktu umum, bukan tanggal baku. Karena itu tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 彝族年: https://www.ihchina.cn/art/detail/id/15287.html; China ICH, 彝族年：浓浓民族风情: https://www.ihchina.cn/project_details/21904.html; Leshan Municipal Government, 彝族古风: https://www.leshan.gov.cn/lsswszf/qtdqsj/202109/23f204f537fe44cdb92caac77829afb0/files/9ccf72b83c734cb3826b2f526e1baa6b.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar November; hari tepat dipilih tiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menentukan hari baik untuk perayaan setelah masa panen.",
+          "daerah": "Liangshan, Sichuan"
+        },
+        {
+          "kegiatan": "Menghormati leluhur dan menyelenggarakan jamuan tahun baru.",
+          "daerah": "Komunitas Yi di Liangshan"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian, tarian, permainan, pacuan kuda, atau gulat.",
+          "daerah": "Berbagai kabupaten di Liangshan"
+        },
+        {
+          "kegiatan": "Mengunjungi kerabat dan orang tua sambil membawa daging atau minuman.",
+          "daerah": "Komunitas Yi di Liangshan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "potongan besar daging rebus atau panggang",
+          "daerah": "Liangshan dan wilayah Yi di Sichuan"
+        },
+        {
+          "hanzi": "荞麦粑",
+          "pinyin": "qiáo mài bā",
+          "id": "penganan dari tepung soba",
+          "daerah": "Wilayah masyarakat Yi di Sichuan"
+        },
+        {
+          "hanzi": "泡水酒",
+          "pinyin": "pào shuǐ jiǔ",
+          "id": "minuman fermentasi tradisional berbahan serealia",
+          "daerah": "Komunitas Yi di Liangshan"
+        }
+      ],
+      "makna_filosofis": "Perayaan meneguhkan ingatan kepada leluhur, hubungan keluarga, dan rasa syukur atas panen. Jamuan dan kunjungan memperkuat ikatan sosial desa.",
+      "variasi_daerah": "彝族年 dirayakan oleh komunitas Yi di Sichuan, Yunnan, Guizhou, dan Guangxi, tetapi waktu serta adat tidak seragam. Rincian entri ini terutama merujuk pada Liangshan."
+    },
+    {
+      "id": "FT-067",
+      "kategori": "FT",
+      "hanzi": "哈尼族十月年",
+      "hanzi_tradisional": null,
+      "pinyin": "hā ní zú shí yuè nián",
+      "arti_harfiah": "Tahun Baru bulan kesepuluh masyarakat Hani.",
+      "makna": "Perayaan tahun baru utama masyarakat Hani setelah panen, berpusat pada penghormatan leluhur, jamuan keluarga, kunjungan kerabat, dan hiburan desa.",
+      "asal_usul": "Masyarakat Hani secara tradisional menempatkan bulan kesepuluh sebagai awal tahun. 十月年 berkembang sebagai perayaan pergantian tahun dan ungkapan syukur atas hasil pertanian.",
+      "contoh": [
+        {
+          "hanzi": "十月年是哈尼族最重要的节日之一。",
+          "pinyin": "shí yuè nián shì hā ní zú zuì zhòng yào de jié rì zhī yī",
+          "id": "Tahun Baru bulan kesepuluh adalah salah satu perayaan terpenting masyarakat Hani."
+        },
+        {
+          "hanzi": "节日期间，亲人回到村寨团聚。",
+          "pinyin": "jié rì qī jiān qīn rén huí dào cūn zhài tuán jù",
+          "id": "Selama festival, kerabat pulang ke desa untuk berkumpul."
+        },
+        {
+          "hanzi": "人们准备糯米粑粑和米酒招待客人。",
+          "pinyin": "rén men zhǔn bèi nuò mǐ bā ba hé mǐ jiǔ zhāo dài kè rén",
+          "id": "Orang-orang menyiapkan kue ketan dan arak beras untuk menjamu tamu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "岁首",
+          "pinyin": "suì shǒu",
+          "id": "awal tahun"
+        },
+        {
+          "hanzi": "长街宴",
+          "pinyin": "cháng jiē yàn",
+          "id": "jamuan bersama di ruang desa"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "penghormatan kepada leluhur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan mengikuti tradisi kalender Hani, bukan satu tanggal lunar Tiongkok yang seragam. Di sejumlah komunitas dimulai pada hari 辰 pertama bulan kesepuluh dan berlangsung beberapa hari; wilayah lain mencatat rentang hingga hari 午. Karena variasi lokal, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Yuanyang County Government, 元阳哈尼族的节日: https://www.hhyy.gov.cn/info/1151/199871.htm; Yuanjiang County Government, 十月年节习俗: https://www.yjx.gov.cn/yjxzfxxgk/gzdt10732/20231129/1495073.html; China ICH, 2019年民俗年历: https://www.ihchina.cn/project_details/18325.html; Yunnan.cn, 载歌载舞哈尼年: https://yn.yunnan.cn/system/2023/12/11/032867978.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Oktober–November, mengikuti kalender tradisional Hani.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Melakukan persembahan dan penghormatan kepada leluhur serta kekuatan alam.",
+          "daerah": "Komunitas Hani di Yuanyang dan Yuanjiang, Yunnan"
+        },
+        {
+          "kegiatan": "Menyambut kerabat yang pulang dan mengadakan jamuan keluarga.",
+          "daerah": "Desa-desa Hani di Yunnan selatan"
+        },
+        {
+          "kegiatan": "Mengadakan jamuan bersama atau 长街宴 di sejumlah desa.",
+          "daerah": "Beberapa komunitas Hani di Yunnan"
+        },
+        {
+          "kegiatan": "Menyalakan api unggun, memainkan alat musik, bernyanyi, dan menari.",
+          "daerah": "Komunitas Hani di Jiangcheng dan wilayah lain di Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā ba",
+          "id": "kue ketan yang ditumbuk atau dibentuk",
+          "daerah": "Komunitas Hani di Yuanyang dan Jiangcheng"
+        },
+        {
+          "hanzi": "焖锅酒",
+          "pinyin": "mèn guō jiǔ",
+          "id": "minuman fermentasi tradisional",
+          "daerah": "Komunitas Hani di Yuanjiang"
+        },
+        {
+          "hanzi": "黄糯米饭",
+          "pinyin": "huáng nuò mǐ fàn",
+          "id": "nasi ketan berwarna kuning",
+          "daerah": "Sebagian komunitas Hani di Jiangcheng"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "bola ketan berisi atau tanpa isi",
+          "daerah": "Komunitas Hani di Yuanyang"
+        }
+      ],
+      "makna_filosofis": "Perayaan menghubungkan pergantian tahun dengan hasil panen, penghormatan leluhur, dan kesinambungan keluarga. Kepulangan kerabat serta jamuan bersama menegaskan solidaritas desa.",
+      "variasi_daerah": "Waktu dan lama perayaan berbeda menurut komunitas Hani. Yuanyang mencatat rentang hari 辰 hingga 午 pada bulan kesepuluh, sedangkan komunitas lain memiliki rangkaian tersendiri."
+    },
+    {
+      "id": "FT-068",
+      "kategori": "FT",
+      "hanzi": "侗族花炮节",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú huā pào jié",
+      "arti_harfiah": "Festival Huapao masyarakat Dong.",
+      "makna": "Perayaan tradisional masyarakat Dong di Sanjiang, Guangxi, yang berpusat pada perebutan lingkaran bunga yang dilontarkan ke udara. Festival menggabungkan doa, pertemuan antardesa, permainan beregu, musik, dan hiburan rakyat.",
+      "asal_usul": "花炮节 juga dikenal sebagai 抢花炮 atau 赶会期. Tradisi ini berkembang sebagai pertemuan tahunan untuk penghormatan, doa, dan hiburan masyarakat Dong. Di Fulu, Sanjiang, perayaan memiliki sejarah panjang.",
+      "contoh": [
+        {
+          "hanzi": "花炮节是侗族重要的传统节日。",
+          "pinyin": "huā pào jié shì dòng zú zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Huapao merupakan perayaan tradisional penting masyarakat Dong."
+        },
+        {
+          "hanzi": "各村的队伍一起参加抢花炮。",
+          "pinyin": "gè cūn de duì wǔ yī qǐ cān jiā qiǎng huā pào",
+          "id": "Tim dari berbagai desa ikut serta dalam perebutan Huapao."
+        },
+        {
+          "hanzi": "节日期间，人们还会唱歌和跳舞。",
+          "pinyin": "jié rì qī jiān rén men hái huì chàng gē hé tiào wǔ",
+          "id": "Selama festival, orang-orang juga bernyanyi dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "抢花炮",
+          "pinyin": "qiǎng huā pào",
+          "id": "perebutan lingkaran bunga yang dilontarkan ke udara"
+        },
+        {
+          "hanzi": "芦笙",
+          "pinyin": "lú shēng",
+          "id": "alat musik tiup tradisional"
+        },
+        {
+          "hanzi": "鼓楼",
+          "pinyin": "gǔ lóu",
+          "id": "menara genderang sebagai ruang berkumpul masyarakat Dong"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Entri ini membatasi cakupan pada perayaan di Fulu, Sanjiang, Guangxi, yang berlangsung pada 三月初三. Di wilayah Sanjiang lain, tanggal 花炮节 dapat berbeda; tanggal Fulu tidak boleh digeneralisasikan ke semua desa Dong.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2020云赏三月三: https://www.ihchina.cn/news_1_details/20749.html; Sanjiang County Culture and Tourism Service: https://www.sanjiangtourism.cn/h-nd-433.html?fromMid=310; Sanjiang Culture and Tourism Public Service: https://www.sanjiangtourism.cn/h-nr.html?groupId=12&jpt=4&m3page=1",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Maret–April; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer: tradisi setempat menghubungkan 花炮 dengan doa untuk keselamatan, hasil panen, dan kesejahteraan desa. Makna simbolis tiap炮 berbeda menurut tempat dan bukan bukti sejarah tunggal tentang awal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan upacara pembuka dan doa sebelum perebutan 花炮.",
+          "daerah": "Fulu, Sanjiang, Guangxi"
+        },
+        {
+          "kegiatan": "Menyelenggarakan perebutan lingkaran bunga oleh tim dari berbagai desa.",
+          "daerah": "Fulu dan sejumlah desa di Sanjiang"
+        },
+        {
+          "kegiatan": "Menampilkan kelompok 芦笙, tari, nyanyian, dan kegiatan budaya Dong.",
+          "daerah": "Fulu, Sanjiang, Guangxi"
+        },
+        {
+          "kegiatan": "Berkumpul, saling mengunjungi, dan menghadiri kegiatan pasar atau hiburan desa.",
+          "daerah": "Berbagai wilayah Dong di Sanjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan yang diawetkan melalui fermentasi asam",
+          "daerah": "Jamuan masyarakat Dong di Sanjiang; bukan hidangan wajib setiap acara 花炮节"
+        },
+        {
+          "hanzi": "酸肉",
+          "pinyin": "suān ròu",
+          "id": "daging yang diawetkan melalui fermentasi asam",
+          "daerah": "Jamuan masyarakat Dong di Sanjiang"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Jamuan tradisional masyarakat Dong di Guangxi"
+        }
+      ],
+      "makna_filosofis": "Perebutan 花炮 menonjolkan kerja sama, keberanian, dan keterampilan tim, sementara pertemuan antardesa memperkuat hubungan sosial.",
+      "variasi_daerah": "Di Sanjiang terdapat beberapa lokasi penyelenggaraan 花炮节 dan tanggalnya tidak selalu sama. Fulu dikenal dengan perayaan hari ketiga bulan ketiga lunar."
+    },
+    {
+      "id": "FT-069",
+      "kategori": "FT",
+      "hanzi": "鄂温克族米阔鲁节",
+      "hanzi_tradisional": null,
+      "pinyin": "è wēn kè zú mǐ kuò lǔ jié",
+      "arti_harfiah": "Festival Mikulu masyarakat Ewenki.",
+      "makna": "Perayaan masyarakat Ewenki di kawasan Sungai Morgele yang menandai pertambahan ternak selama setahun. Kegiatan berhubungan dengan pekerjaan peternakan, keterampilan berkuda, pertemuan kerabat, dan jamuan.",
+      "asal_usul": "米阔鲁节 tumbuh dari siklus peternakan masyarakat Ewenki. Hari perayaan menjadi kesempatan menghitung pertambahan ternak dan melakukan pekerjaan pemeliharaan seperti memberi tanda, memotong surai, serta merawat hewan.",
+      "contoh": [
+        {
+          "hanzi": "米阔鲁节是鄂温克族的传统节日。",
+          "pinyin": "mǐ kuò lǔ jié shì è wēn kè zú de chuán tǒng jié rì",
+          "id": "Festival Mikulu merupakan perayaan tradisional masyarakat Ewenki."
+        },
+        {
+          "hanzi": "牧民在节日期间统计牲畜的数量。",
+          "pinyin": "mù mín zài jié rì qī jiān tǒng jì shēng chù de shù liàng",
+          "id": "Peternak menghitung jumlah ternak selama festival."
+        },
+        {
+          "hanzi": "亲友聚在一起吃肉、喝奶茶。",
+          "pinyin": "qīn yǒu jù zài yī qǐ chī ròu hē nǎi chá",
+          "id": "Kerabat berkumpul untuk makan daging dan minum teh susu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "牧业",
+          "pinyin": "mù yè",
+          "id": "peternakan"
+        },
+        {
+          "hanzi": "烙印",
+          "pinyin": "lào yìn",
+          "id": "tanda bakar pada ternak"
+        },
+        {
+          "hanzi": "剪鬃",
+          "pinyin": "jiǎn zōng",
+          "id": "memotong surai hewan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber etnografi menyebut perayaan berlangsung pada bulan Mei, sementara kalender rakyat mencantumkan tanggal tertentu pada tahun tertentu. Karena jadwal dapat mengikuti kondisi komunitas peternak, entri memakai periode umum dan tidak memaksakan satu tanggal lunar tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Language Resources Monitoring and Research Center for Ethnic Languages, 鄂温克族习俗: https://nmlr.muc.edu.cn/info/1120/1327.htm; China ICH, 2019年民俗年历: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar Mei; tanggal tepat mengikuti komunitas setempat.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menghitung pertambahan jumlah ternak selama satu tahun.",
+          "daerah": "Lembah Sungai Morgele, Hulunbuir, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Memberi tanda bakar pada ternak, memotong surai dan ekor kuda, serta merawat hewan.",
+          "daerah": "Komunitas penggembala Ewenki di kawasan Morgele"
+        },
+        {
+          "kegiatan": "Menampilkan keterampilan menunggang dan menangkap kuda.",
+          "daerah": "Padang rumput komunitas Ewenki di Hulunbuir"
+        },
+        {
+          "kegiatan": "Mengunjungi kerabat dan mengadakan jamuan setelah pekerjaan peternakan selesai.",
+          "daerah": "Komunitas Ewenki di kawasan Morgele"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang disantap dengan tangan",
+          "daerah": "Jamuan masyarakat penggembala Ewenki di Hulunbuir"
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu",
+          "daerah": "Komunitas penggembala Ewenki di Mongolia Dalam"
+        },
+        {
+          "hanzi": "奶制品",
+          "pinyin": "nǎi zhì pǐn",
+          "id": "produk olahan susu",
+          "daerah": "Masyarakat penggembala Ewenki; jenisnya mengikuti ketersediaan lokal"
+        }
+      ],
+      "makna_filosofis": "Festival memperlihatkan hubungan erat antara kehidupan masyarakat Ewenki dan ternak yang menopang mata pencaharian. Perayaan juga menjadi ruang pewarisan keterampilan peternakan dan solidaritas kerabat.",
+      "variasi_daerah": "米阔鲁节 secara khusus dikaitkan dengan masyarakat Ewenki di kawasan Sungai Morgele dan tidak boleh digeneralisasikan kepada seluruh kelompok Ewenki."
+    },
+    {
+      "id": "FT-070",
+      "kategori": "FT",
+      "hanzi": "水族卯节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ zú mǎo jié",
+      "arti_harfiah": "Festival Mao masyarakat Shui.",
+      "makna": "Perayaan tradisional masyarakat Shui setelah kegiatan panen dan penanaman musim panas. Festival menggabungkan penghormatan leluhur, doa untuk hujan dan hasil padi, nyanyian berbalasan, serta pertemuan antardesa.",
+      "asal_usul": "卯节, disebut 借卯 dalam bahasa Shui, berakar pada kalender Shui dan tradisi agraris. Perayaan berkaitan dengan harapan akan panen padi yang baik serta kesejahteraan penduduk. Penentuan hari mengikuti sistem penanggalan Shui dan pemilihan hari baik.",
+      "contoh": [
+        {
+          "hanzi": "卯节是水族重要的传统节日。",
+          "pinyin": "mǎo jié shì shuǐ zú zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Mao merupakan perayaan tradisional penting masyarakat Shui."
+        },
+        {
+          "hanzi": "人们在卯节祭祖并祈求丰收。",
+          "pinyin": "rén men zài mǎo jié jì zǔ bìng qí qiú fēng shōu",
+          "id": "Orang-orang menghormati leluhur dan memohon panen berlimpah saat Festival Mao."
+        },
+        {
+          "hanzi": "节日期间，青年男女对歌交友。",
+          "pinyin": "jié rì qī jiān qīng nián nán nǚ duì gē jiāo yǒu",
+          "id": "Selama festival, pemuda dan pemudi berbalas lagu serta menjalin pertemanan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "借卯",
+          "pinyin": "jiè mǎo",
+          "id": "sebutan Festival Mao dalam bahasa Shui"
+        },
+        {
+          "hanzi": "水书",
+          "pinyin": "shuǐ shū",
+          "id": "sistem tulisan dan pengetahuan tradisional Shui untuk penentuan hari"
+        },
+        {
+          "hanzi": "祭稻秧",
+          "pinyin": "jì dào yāng",
+          "id": "ritual persembahan yang berkaitan dengan bibit padi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival mengikuti kalender Shui, bukan tanggal lunar Tiongkok yang seragam. Waktunya berada pada bulan kesembilan hingga kesepuluh kalender Shui, kira-kira berpadanan dengan bulan kelima hingga keenam kalender lunar Tiongkok. Festival diselenggarakan dalam beberapa giliran; hari yang dipilih berkaitan dengan hari 卯 serta pertimbangan 水书. Karena itu tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Language Resources Monitoring and Research Center for Ethnic Languages, 水族习俗: https://nmlr.muc.edu.cn/info/1120/1347.htm; National Ethnic Affairs Commission, 风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml; sumber pendukung praktik jamuan Shui: https://www.cyctdesign.cn/article.html?id=30",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Mei–Juni; mengikuti kalender Shui dan giliran komunitas setempat.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membersihkan rumah dan lingkungan desa sebelum perayaan.",
+          "daerah": "Komunitas Shui di Libo dan Sandu, Guizhou"
+        },
+        {
+          "kegiatan": "Melakukan penghormatan kepada leluhur dan persembahan yang berkaitan dengan padi serta permohonan hujan.",
+          "daerah": "Desa-desa Shui yang menyelenggarakan 卯节"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian berbalasan dan pertemuan pemuda dari desa sekitar.",
+          "daerah": "Wilayah Sandu dan Libo, Guizhou"
+        },
+        {
+          "kegiatan": "Menyambut kerabat dan tamu dengan jamuan keluarga atau desa.",
+          "daerah": "Komunitas Shui di Guizhou selatan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼包韭菜",
+          "pinyin": "yú bāo jiǔ cài",
+          "id": "ikan yang diolah bersama kucai, dikenal sebagai hidangan persembahan tradisional Shui",
+          "daerah": "Komunitas Shui di Guizhou; terkait tradisi persembahan leluhur"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Jamuan dan persembahan masyarakat Shui di Guizhou"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi berbahan beras",
+          "daerah": "Jamuan perayaan masyarakat Shui di Guizhou"
+        }
+      ],
+      "makna_filosofis": "卯节 menghubungkan penghormatan kepada leluhur dengan harapan atas kesuburan tanah, hujan, dan panen. Nyanyian serta jamuan memperkuat hubungan antarkeluarga dan antardesa.",
+      "variasi_daerah": "卯节 dirayakan dalam beberapa giliran di wilayah Shui, terutama Libo dan Sandu. Tanggalnya ditentukan melalui kalender Shui dan hari yang dianggap baik; praktik serta skala perayaan berbeda menurut desa."
+    }
+  ]
+}
