@@ -1,0 +1,499 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-046",
+      "kategori": "FT",
+      "hanzi": "京族哈节",
+      "hanzi_tradisional": null,
+      "pinyin": "jīng zú hā jié",
+      "arti_harfiah": "Festival Ha atau Festival Nyanyian masyarakat Jing; 哈 berarti nyanyian dalam bahasa Jing.",
+      "makna": "Perayaan terbesar masyarakat Jing di pesisir Dongxing, Guangxi. Kegiatan memadukan penghormatan kepada dewa pelindung laut dan leluhur, jamuan komunal, nyanyian, musik, serta tari.",
+      "asal_usul": "Berkembang sebagai perayaan desa yang berpusat pada 哈亭, balai khusus tempat masyarakat berkumpul untuk ritual dan nyanyian.",
+      "contoh": [
+        {
+          "hanzi": "哈节是京族最重要的传统节日。",
+          "pinyin": "hā jié shì jīng zú zuì zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Ha adalah perayaan tradisional terpenting masyarakat Jing."
+        },
+        {
+          "hanzi": "节日期间，人们在哈亭唱歌。",
+          "pinyin": "jié rì qī jiān rén men zài hā tíng chàng gē",
+          "id": "Selama festival, orang-orang bernyanyi di balai Ha."
+        },
+        {
+          "hanzi": "歌手轮流演唱民间故事和爱情歌曲。",
+          "pinyin": "gē shǒu lún liú yǎn chàng mín jiān gù shì hé ài qíng gē qǔ",
+          "id": "Para penyanyi bergantian membawakan cerita rakyat dan lagu cinta."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "哈亭",
+          "pinyin": "hā tíng",
+          "id": "balai khusus Festival Ha"
+        },
+        {
+          "hanzi": "唱哈",
+          "pinyin": "chàng hā",
+          "id": "menyanyikan lagu tradisional Jing"
+        },
+        {
+          "hanzi": "独弦琴",
+          "pinyin": "dú xián qín",
+          "id": "alat musik petik satu senar khas Jing"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal berbeda menurut desa. 万尾 dan 巫头 umumnya 六月初十; 山心 八月初十; beberapa desa pesisir memiliki tanggal lain, termasuk 正月十五 atau 正月廿五 menurut sumber dan lokasi. Entri memakai tanggal 万尾 sebagai acuan, bukan tanggal universal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/9916/ ; China ICH: https://www.ihchina.cn/art/detail/id/14942.html ; China Folk Literature and Art Association: https://www.cflac.org.cn/syfy/201303/t20130322_177641.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月初十",
+      "tanggal_masehi_kira_kira": "Sekitar Juli–Agustus untuk 万尾 dan 巫头; 山心 umumnya sekitar Agustus–September; tanggal Masehi berubah tiap tahun.",
+      "asal_usul_legenda": "Versi populer: seorang 歌仙 datang ke kepulauan Jing dan mengajarkan lagu untuk menyatukan warga. Kisah ini menjelaskan tradisi bernyanyi, tetapi bukan fakta sejarah yang dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan ritual penghormatan kepada dewa pelindung laut dan leluhur desa.",
+          "daerah": "万尾、巫头、山心 di Dongxing, Guangxi"
+        },
+        {
+          "kegiatan": "Menyelenggarakan sesi 唱哈 di 哈亭, dengan penyanyi pria 哈哥 dan dua penyanyi perempuan 哈妹.",
+          "daerah": "Desa-desa Jing di tiga pulau Dongxing"
+        },
+        {
+          "kegiatan": "Mementaskan nyanyian cerita rakyat, kisah cinta, tari lentera di kepala, dan tari bambu.",
+          "daerah": "Perayaan Ha di Dongxing; program berbeda antardesa"
+        },
+        {
+          "kegiatan": "Mengadakan jamuan dan pertemuan sosial selama beberapa hari.",
+          "daerah": "Komunitas Jing di Dongxing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "海鲜",
+          "pinyin": "hǎi xiān",
+          "id": "hidangan hasil laut",
+          "daerah": "Jamuan komunitas pesisir Jing di Dongxing; jenis mengikuti hasil tangkapan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Hidangan jamuan tradisional komunitas Jing Guangxi"
+        },
+        {
+          "hanzi": "鱼露",
+          "pinyin": "yú lù",
+          "id": "saus ikan fermentasi",
+          "daerah": "Bumbu pesisir Guangxi; bukan sajian wajib khusus Festival Ha"
+        }
+      ],
+      "makna_filosofis": "Festival memperkuat ikatan desa melalui penghormatan bersama, jamuan, dan tradisi bernyanyi. Nyanyian menjadi sarana menyimpan cerita dan ingatan kolektif.",
+      "variasi_daerah": "Tanggal dan rincian kegiatan berbeda menurut desa: 万尾 dan 巫头 lazimnya 六月初十, 山心 八月初十, sedangkan beberapa desa pesisir memiliki tanggal tersendiri. Bentuk jamuan dan urutan ritual mengikuti adat lokal."
+    },
+    {
+      "id": "FT-047",
+      "kategori": "FT",
+      "hanzi": "俄罗斯族巴斯克节",
+      "hanzi_tradisional": null,
+      "pinyin": "é luó sī zú bā sī kè jié",
+      "arti_harfiah": "Festival Paskah masyarakat Rusia; 巴斯克 adalah transliterasi nama Rusia Пасха.",
+      "makna": "Perayaan Paskah dalam tradisi Kristen Ortodoks yang dipraktikkan sebagian komunitas Rusia di Tiongkok. Perayaan berpusat pada kebaktian gereja, salam Paskah, hidangan khusus, dan pertemuan keluarga.",
+      "asal_usul": "Berakar pada peringatan kebangkitan Yesus dalam tradisi Kristen. Komunitas Rusia di Ergun, Mongolia Dalam, mempertahankan bentuk perayaan yang dibawa melalui sejarah migrasi dan kehidupan gerejawi.",
+      "contoh": [
+        {
+          "hanzi": "巴斯克节是俄罗斯族的重要节日。",
+          "pinyin": "bā sī kè jié shì é luó sī zú de zhòng yào jié rì",
+          "id": "Festival Paskah adalah perayaan penting masyarakat Rusia."
+        },
+        {
+          "hanzi": "人们在复活节前准备糕点和彩蛋。",
+          "pinyin": "rén men zài fù huó jié qián zhǔn bèi gāo diǎn hé cǎi dàn",
+          "id": "Orang-orang menyiapkan kue dan telur berwarna sebelum Paskah."
+        },
+        {
+          "hanzi": "节日期间，家人互相祝福。",
+          "pinyin": "jié rì qī jiān jiā rén hù xiāng zhù fú",
+          "id": "Selama festival, anggota keluarga saling menyampaikan doa dan harapan baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "复活节",
+          "pinyin": "fù huó jié",
+          "id": "Paskah"
+        },
+        {
+          "hanzi": "彩蛋",
+          "pinyin": "cǎi dàn",
+          "id": "telur Paskah yang dihias"
+        },
+        {
+          "hanzi": "古里契",
+          "pinyin": "gǔ lǐ qì",
+          "id": "kue Paskah tinggi khas tradisi Rusia"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender gerejawi Kristen Ortodoks, bukan kalender lunar Tiongkok; karena itu tanggal_lunar null. Sumber ICH menyebut umumnya akhir April hingga awal Mei, tetapi tanggal berubah setiap tahun dan dapat berbeda dari Paskah Barat. Entri dibatasi pada komunitas Rusia yang terdokumentasi di Ergun, Mongolia Dalam.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15281/ ; Orthodox Church in America: https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/pascha",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya akhir April hingga awal Mei menurut sumber ICH untuk komunitas Rusia di Ergun; tanggal tepat berubah setiap tahun menurut kalender gerejawi Ortodoks.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengikuti kebaktian dan doa Paskah di gereja Ortodoks.",
+          "daerah": "Komunitas Rusia di Ergun, Hulunbuir, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Mengecat atau menghias telur sebagai lambang Paskah dan membagikannya kepada kerabat.",
+          "daerah": "Rumah tangga Kristen Ortodoks Rusia"
+        },
+        {
+          "kegiatan": "Menyiapkan kue Paskah tradisional dan meja perayaan keluarga.",
+          "daerah": "Komunitas Rusia di Ergun"
+        },
+        {
+          "kegiatan": "Berkunjung dan saling mengucapkan salam Paskah.",
+          "daerah": "Keluarga dan komunitas Rusia di Mongolia Dalam"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "古里契",
+          "pinyin": "gǔ lǐ qì",
+          "id": "kulich, kue Paskah tinggi dengan hiasan gula",
+          "daerah": "Tradisi Paskah Rusia; disebut dalam dokumentasi ICH Ergun"
+        },
+        {
+          "hanzi": "彩蛋",
+          "pinyin": "cǎi dàn",
+          "id": "telur rebus yang dihias atau diwarnai",
+          "daerah": "Rumah tangga Kristen Ortodoks Rusia"
+        },
+        {
+          "hanzi": "帕斯哈奶酪",
+          "pinyin": "pà sī hā nǎi lào",
+          "id": "paskha, hidangan keju manis tradisional Paskah",
+          "daerah": "Sebagian tradisi rumah tangga Ortodoks Rusia; tidak semua keluarga Ergun membuatnya"
+        }
+      ],
+      "makna_filosofis": "Paskah menekankan harapan, pembaruan rohani, dan kebersamaan keluarga. Simbol makanan serta salam perayaan menghubungkan praktik keagamaan dengan pewarisan budaya komunitas.",
+      "variasi_daerah": "Tanggal Paskah Ortodoks dapat berbeda dari Paskah Barat karena metode perhitungan gerejawi. Bentuk makanan dan kebiasaan keluarga bervariasi; dokumentasi ICH terutama merujuk pada komunitas Rusia di Ergun."
+    },
+    {
+      "id": "FT-048",
+      "kategori": "FT",
+      "hanzi": "土族纳顿节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǔ zú nà dùn jié",
+      "arti_harfiah": "Festival Nadun masyarakat Tu; 纳顿 dalam bahasa Tu berarti permainan atau hiburan.",
+      "makna": "Rangkaian perayaan panen masyarakat Tu di wilayah San Chuan, Minhe, Qinghai. Desa-desa menyelenggarakan ritual, pertunjukan 傩舞 dan 傩戏, jamuan, serta kegiatan sosial secara bergiliran selama beberapa minggu.",
+      "asal_usul": "Asal sejarahnya belum didukung catatan tertulis yang pasti. Sebagian peneliti memperkirakan bentuknya berkembang sejak masa Yuan dan matang pada awal Ming berdasarkan unsur tari topeng, drama ritual, dan kostum; perkiraan ini bukan kesimpulan final.",
+      "contoh": [
+        {
+          "hanzi": "纳顿节是土族庆祝丰收的传统活动。",
+          "pinyin": "nà dùn jié shì tǔ zú qìng zhù fēng shōu de chuán tǒng huó dòng",
+          "id": "Festival Nadun adalah kegiatan tradisional masyarakat Tu untuk merayakan panen."
+        },
+        {
+          "hanzi": "各村按照收获季节轮流举办纳顿。",
+          "pinyin": "gè cūn àn zhào shōu huò jì jié lún liú jǔ bàn nà dùn",
+          "id": "Setiap desa bergiliran menyelenggarakan Nadun sesuai musim panen."
+        },
+        {
+          "hanzi": "节日期间有傩舞、傩戏和聚餐。",
+          "pinyin": "jié rì qī jiān yǒu nuó wǔ nuó xì hé jù cān",
+          "id": "Selama festival ada tari ritual, drama ritual, dan makan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "纳顿",
+          "pinyin": "nà dùn",
+          "id": "nama festival; dalam bahasa Tu berarti permainan"
+        },
+        {
+          "hanzi": "傩舞",
+          "pinyin": "nuó wǔ",
+          "id": "tari ritual Nuo"
+        },
+        {
+          "hanzi": "傩戏",
+          "pinyin": "nuó xì",
+          "id": "drama ritual Nuo"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian Nadun di wilayah San Chuan dimulai pada 七月十二 (宋家纳顿) dan berlanjut bergiliran antardesa sampai 九月十五. Tanggal awal ini adalah jadwal desa pertama, bukan satu tanggal tunggal bagi seluruh komunitas Tu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/9887.html ; China ICH: https://www.ihchina.cn/art/detail/id/14972.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十二",
+      "tanggal_masehi_kira_kira": "Rangkaian umumnya berlangsung sekitar akhir musim panas hingga musim gugur; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyelenggarakan Nadun secara bergiliran mengikuti urutan panen desa.",
+          "daerah": "Tujuh wilayah kecamatan dan lebih dari 70 desa di kawasan San Chuan, Minhe, Qinghai"
+        },
+        {
+          "kegiatan": "Mementaskan 傩舞 dan 傩戏 dengan topeng, kostum, dan tokoh tradisional.",
+          "daerah": "Desa-desa Tu di 官亭、中川 dan kawasan San Chuan"
+        },
+        {
+          "kegiatan": "Mengadakan arak-arakan, pertunjukan musik, dan pertemuan antardesa.",
+          "daerah": "Komunitas Tu di Minhe; urutan acara bervariasi"
+        },
+        {
+          "kegiatan": "Mengadakan jamuan dan perayaan setelah pekerjaan panen.",
+          "daerah": "Desa penyelenggara Nadun di Minhe, Qinghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "daging domba rebus yang disantap dengan tangan",
+          "daerah": "Jamuan masyarakat Tu di Qinghai; bukan menu wajib semua desa Nadun"
+        },
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "minuman fermentasi jelai dataran tinggi",
+          "daerah": "Jamuan tradisional di Qinghai dan kawasan Tu"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega",
+          "daerah": "Minuman rumah tangga di sebagian komunitas Qinghai; bukan sajian khusus yang diwajibkan Nadun"
+        }
+      ],
+      "makna_filosofis": "Nadun menautkan kerja pertanian dengan kebersamaan desa dan rasa syukur atas panen. Sistem bergiliran membuat perayaan menjadi jaringan sosial antardesa.",
+      "variasi_daerah": "Nadun yang terdokumentasi dalam daftar warisan budaya berlangsung di kawasan San Chuan, Minhe. Urutan desa, durasi, dan bentuk pertunjukan berbeda menurut hasil panen dan kebiasaan lokal."
+    },
+    {
+      "id": "FT-049",
+      "kategori": "FT",
+      "hanzi": "达斡尔族库木勒节",
+      "hanzi_tradisional": null,
+      "pinyin": "dá wò ěr zú kù mù lè jié",
+      "arti_harfiah": "Festival Kumule masyarakat Daur; 库木勒 adalah 柳蒿芽, pucuk tanaman liar yang dimakan sebagai sayuran.",
+      "makna": "Perayaan musim semi masyarakat Daur yang mengangkat makanan tradisional berupa pucuk 柳蒿芽. Acara modern memadukan pertunjukan seni, olahraga tradisional, permainan, memasak sup kumule, piknik, dan api unggun.",
+      "asal_usul": "Festival modern mulai diselenggarakan pada 1985 untuk mengangkat tradisi kuliner Daur yang telah lama mengenal konsumsi 柳蒿芽. Kebiasaan memanfaatkan tanaman liar berkembang menjadi perayaan identitas dan kebersamaan.",
+      "contoh": [
+        {
+          "hanzi": "库木勒节是达斡尔族的春季节日。",
+          "pinyin": "kù mù lè jié shì dá wò ěr zú de chūn jì jié rì",
+          "id": "Festival Kumule adalah perayaan musim semi masyarakat Daur."
+        },
+        {
+          "hanzi": "人们采摘柳蒿芽制作汤。",
+          "pinyin": "rén men cǎi zhāi liǔ hāo yá zhì zuò tāng",
+          "id": "Orang-orang memetik pucuk liuhao untuk membuat sup."
+        },
+        {
+          "hanzi": "节日里还有歌舞和传统体育比赛。",
+          "pinyin": "jié rì lǐ hái yǒu gē wǔ hé chuán tǒng tǐ yù bǐ sài",
+          "id": "Dalam festival juga ada nyanyian, tarian, dan pertandingan olahraga tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "库木勒",
+          "pinyin": "kù mù lè",
+          "id": "柳蒿芽, pucuk tanaman liar khas pangan Daur"
+        },
+        {
+          "hanzi": "柳蒿芽汤",
+          "pinyin": "liǔ hāo yá tāng",
+          "id": "sup pucuk liuhao"
+        },
+        {
+          "hanzi": "野餐",
+          "pinyin": "yě cān",
+          "id": "piknik atau makan bersama di alam terbuka"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Penyelenggaraan modern di kawasan Meilisi, Qiqihar, umumnya ditetapkan pada salah satu hari Minggu di akhir Mei atau awal Juni. Sumber pemerintah Heilongjiang menyebut setiap tahun Mei akhir–Juni awal; tanggal Masehi tepat dapat berubah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml ; China Civilization Network: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_dwez/201108/t20110824_94706.html ; People's Daily Overseas: https://paper.people.com.cn/rmrbhwb/images/2024-06/27/12/rmrbhwb2024062712.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Salah satu hari Minggu pada akhir Mei atau awal Juni; tanggal resmi tahunan dapat berubah.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memetik dan mengolah 柳蒿芽 untuk sup tradisional.",
+          "daerah": "Komunitas Daur di Meilisi, Qiqihar, Heilongjiang"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertunjukan lagu dan tarian Daur.",
+          "daerah": "Festival Kumule di kawasan Nenjiang, Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan olahraga dan permainan tradisional.",
+          "daerah": "Komunitas Daur di Meilisi; cabang kegiatan mengikuti program tahunan"
+        },
+        {
+          "kegiatan": "Mengadakan piknik, jamuan luar ruang, dan malam api unggun.",
+          "daerah": "Lokasi perayaan Kumule di kawasan padang rumput Nenjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "柳蒿芽汤",
+          "pinyin": "liǔ hāo yá tāng",
+          "id": "sup pucuk liuhao",
+          "daerah": "Makanan yang dikaitkan langsung dengan Festival Kumule Daur di Heilongjiang"
+        },
+        {
+          "hanzi": "稷子米饭",
+          "pinyin": "jì zi mǐ fàn",
+          "id": "nasi dari jewawut atau biji-bijian lokal",
+          "daerah": "Hidangan lokal yang dilaporkan dalam perayaan Daur; resep bervariasi"
+        },
+        {
+          "hanzi": "野菜饼",
+          "pinyin": "yě cài bǐng",
+          "id": "kue pipih sayuran liar",
+          "daerah": "Olahan sayuran liar dalam rumah tangga Daur; bukan menu baku semua perayaan"
+        }
+      ],
+      "makna_filosofis": "Festival mengangkat pengetahuan pangan lokal, hubungan masyarakat dengan lingkungan, dan kebanggaan budaya Daur. Makan bersama mengubah bahan pangan sehari-hari menjadi simbol identitas kolektif.",
+      "variasi_daerah": "Festival modern terutama terdokumentasi di Meilisi, Qiqihar. Waktu dan skala acara mengikuti penyelenggara setempat; tradisi mengonsumsi 柳蒿芽 lebih luas daripada acara festival modern."
+    },
+    {
+      "id": "FT-050",
+      "kategori": "FT",
+      "hanzi": "裕固族东迁节",
+      "hanzi_tradisional": null,
+      "pinyin": "yù gù zú dōng qiān jié",
+      "arti_harfiah": "Festival Migrasi ke Timur masyarakat Yugur.",
+      "makna": "Perayaan tahunan yang mengingat kisah perpindahan leluhur Yugur ke wilayah Gansu. Acara memadukan upacara penghormatan leluhur, cerita asal-usul, nyanyian rakyat, busana, dan kegiatan kebersamaan.",
+      "asal_usul": "Bertumpu pada ingatan kolektif tentang perpindahan leluhur Yugur ke arah timur dan cerita 西至哈至. Bentuk festival sebagai kegiatan tahunan dipulihkan pada 2017 melalui prakarsa tokoh budaya dan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "东迁节是裕固族独有的传统文化节日。",
+          "pinyin": "dōng qiān jié shì yù gù zú dú yǒu de chuán tǒng wén huà jié rì",
+          "id": "Festival Migrasi ke Timur adalah perayaan budaya khas masyarakat Yugur."
+        },
+        {
+          "hanzi": "人们通过节日讲述祖先东迁的故事。",
+          "pinyin": "rén men tōng guò jié rì jiǎng shù zǔ xiān dōng qiān de gù shì",
+          "id": "Orang-orang menceritakan kisah perpindahan leluhur ke timur melalui festival."
+        },
+        {
+          "hanzi": "节日活动包括祭祖、民歌和传统服饰展示。",
+          "pinyin": "jié rì huó dòng bāo kuò jì zǔ mín gē hé chuán tǒng fú shì zhǎn shì",
+          "id": "Kegiatan festival mencakup penghormatan leluhur, lagu rakyat, dan peragaan busana tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "东迁",
+          "pinyin": "dōng qiān",
+          "id": "perpindahan ke arah timur"
+        },
+        {
+          "hanzi": "族源记忆",
+          "pinyin": "zú yuán jì yì",
+          "id": "ingatan kolektif tentang asal-usul kelompok"
+        },
+        {
+          "hanzi": "扫德尔",
+          "pinyin": "sǎo dé ěr",
+          "id": "persembahan ritual yang disebut dalam upacara festival"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival diselenggarakan setiap tahun pada minggu kedua bulan Juni di tepi Danau Xihai, Minghua, Sunan, Gansu. Penanggalan mengikuti kalender sipil Masehi, bukan kalender lunar Tiongkok; karena itu tanggal_lunar null. Unsur cerita asal-usul dicatat sebagai ingatan dan tradisi lisan masyarakat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Ministry of Culture and Tourism of China: https://www.mct.gov.cn/preview/special/kygz/9550/202108/t20210811_927095.htm ; Gansu Culture and Tourism: https://www.gswbj.gov.cn/a/2021/07/27/10331.html ; Gansu Culture and Tourism: https://www.gswbj.gov.cn/a/2025/01/03/23812.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Minggu kedua bulan Juni setiap tahun, di tepi Danau Xihai, Minghua, Sunan, Gansu.",
+      "asal_usul_legenda": "Versi tradisi lisan: kisah 西至哈至 menjadi ingatan asal-usul yang menghubungkan kelompok Yugur dengan perjalanan leluhur ke timur. Kisah ini dicatat sebagai tradisi identitas, bukan kronologi sejarah yang seluruh detailnya telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan upacara penghormatan leluhur dan persembahan ritual 扫德尔.",
+          "daerah": "Minghua, Sunan Yugur Autonomous County, Gansu"
+        },
+        {
+          "kegiatan": "Menuturkan kisah 西至哈至 dan sejarah perpindahan leluhur.",
+          "daerah": "Komunitas Yugur di Minghua dan wilayah Sunan"
+        },
+        {
+          "kegiatan": "Menampilkan lagu rakyat, musik, busana, dan seni tutur tradisional.",
+          "daerah": "Perayaan 东迁节 di tepi Danau Xihai"
+        },
+        {
+          "kegiatan": "Mengadakan pertemuan masyarakat dan kegiatan budaya bersama.",
+          "daerah": "Minghua, Sunan, Gansu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "daging domba rebus yang disantap dengan tangan",
+          "daerah": "Jamuan masyarakat Yugur di Sunan; bukan hidangan ritual wajib"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega",
+          "daerah": "Rumah tangga Yugur dan komunitas pastoral di Gansu"
+        },
+        {
+          "hanzi": "炸油馃",
+          "pinyin": "zhá yóu guǒ",
+          "id": "kue goreng tradisional",
+          "daerah": "Jamuan dan perayaan keluarga Yugur di Gansu; resep bervariasi"
+        }
+      ],
+      "makna_filosofis": "Festival menjaga ingatan asal-usul, penghormatan kepada leluhur, dan rasa saling terhubung antargenerasi. Pemulihan kegiatan tahunan memberi ruang bagi masyarakat untuk meneruskan bahasa, musik, dan cerita budaya.",
+      "variasi_daerah": "Bentuk festival tahunan yang terdokumentasi diselenggarakan di Minghua, Sunan, sejak dipulihkan pada 2017. Cerita migrasi dan tradisi lisan dapat memiliki variasi menurut kelompok dan narasumber Yugur."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-050",
+  "catatan_batch": "Batch 10: festival masyarakat Jing, Rusia, Tu, Daur, dan Yugur. Penanggalan mengikuti dasar kalender dan variasi lokal; klaim dibatasi pada komunitas yang didokumentasikan sumber."
+}
