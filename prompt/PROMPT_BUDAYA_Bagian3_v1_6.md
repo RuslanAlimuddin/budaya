@@ -59,7 +59,11 @@ Aturan di bawah MENGGANTIKAN aturan umum bila bertentangan.
    "正月初一", "五月初五", "八月十五"). PENGECUALIAN: festival yang ditetapkan oleh istilah
    matahari (节气), khususnya 清明节, WAJIB mengisi "tanggal_lunar": null; isi
    "tanggal_masehi_kira_kira" dengan rentang yang sesuai dan jelaskan dasar mataharinya
-   di "catatan". Jangan mengarang tanggal lunar tetap untuk festival berbasis 节气.
+   di "catatan". Festival yang mengikuti kalender etnis/lokal yang berbeda dari kalender
+   lunar Tiongkok (mis. kalender Dai atau kalender Tibet) juga WAJIB mengisi
+   "tanggal_lunar": null; tuliskan nama kalender, tanggal atau periode lokal bila tersedia,
+   serta alasan null di "catatan". Jangan memaksakan tanggal lunar Tiongkok untuk kedua
+   jenis festival tersebut.
 5. ADAT DAERAH (khusus FT): adat/makanan yang berbeda per daerah WAJIB disebut nama
    daerahnya eksplisit (mis. "di selatan Tiongkok... sedangkan di utara..."); DILARANG
    menulis satu adat daerah seolah berlaku umum di seluruh Tiongkok.
@@ -79,8 +83,9 @@ Aturan di bawah MENGGANTIKAN aturan umum bila bertentangan.
 10. PEMERIKSAAN AKHIR TAMBAHAN sebelum menjawab: (a) tidak ada terjemahan yang disalin dari
    sumber berhak cipta tertentu, (b) kolom kepercayaan (SM) bernada deskriptif dan
    bertanda "kepercayaan populer", (c) tanggal FT sesuai dasar kalendernya: tanggal lunar
-   wajib untuk festival lunar, sedangkan festival berbasis 节气 seperti 清明节 memakai
-   "tanggal_lunar": null dan rentang Masehi yang sesuai, (d) adat daerah FT disebut nama
+   wajib untuk festival lunar Tiongkok; festival berbasis 节气 dan festival berbasis
+   kalender etnis/lokal lain memakai "tanggal_lunar": null, dengan dasar kalender serta
+   tanggal/periode lokal dijelaskan di "catatan", (d) adat daerah FT disebut nama
    daerahnya, (e) tema berbeda-beda per entri dan dari daftar 28, (f) jawaban TK benar dan
    bisa diverifikasi, (g) istilah teknis dijelaskan, (h) semua poin v2.2 (11–18) terpenuhi,
    (i) entri 灯谜 punya "catatan" berisi konteks Festival Lentera.
@@ -298,7 +303,10 @@ KOLOM TAMBAHAN:
      oleh istilah matahari (节气), khususnya 清明节, WAJIB mengisi null karena tanggalnya
      tidak tetap pada kalender lunar; alasan ini dijelaskan singkat di "catatan", dan
      "tanggal_masehi_kira_kira" diisi rentang tanggal Masehi yang sesuai (mis. sekitar
-     4–6 April). DILARANG mengarang tanggal lunar untuk festival berbasis 节气.
+     4–6 April). Festival yang mengikuti kalender etnis/lokal selain kalender lunar
+     Tiongkok (mis. kalender Dai atau Tibet) juga WAJIB mengisi null; nama kalender dan
+     tanggal/periode lokal bila tersedia harus dijelaskan di "catatan". DILARANG
+     memaksakan tanggal lunar Tiongkok pada festival berbasis 节气 atau kalender etnis.
   "tanggal_masehi_kira_kira": rentang tanggal Masehi perkiraan (mis. "akhir Januari–
      Februari" untuk festival lunar, "sekitar 4–6 April" untuk 清明节), atau tanggal tetap
      Masehi bila memang demikian; gunakan null hanya bila tanggalnya tidak diketahui
@@ -339,11 +347,12 @@ Pemeriksaan mesin tambahan Bagian 3 (selain pemeriksaan Bagian 1/2):
   tidak boleh kosong tanpa penjelasan.
 - SM: `status_kepercayaan` selalu "kepercayaan_populer"; `penjelasan_hubungan` untuk jenis
   谐音 wajib menyebut pasangan hanzi+pinyin yang bunyinya sama.
-- FT: validasi `tanggal_lunar` menurut dasar festival. Untuk festival kalender lunar,
-  wajib pola bulan lunar (正月–腊月) + tanggal (初一–三十) dalam hanzi. Untuk festival
-  berbasis 节气 seperti 清明节, wajib null; `tanggal_masehi_kira_kira` berisi rentang yang
-  sesuai dan `catatan` menjelaskan dasar istilah matahari. Jangan menolak null untuk
-  清明节 atau menerima tanggal lunar tetap yang dikarang. Setiap butir
+- FT: validasi `tanggal_lunar` menurut dasar festival. Untuk festival kalender lunar
+  Tiongkok, wajib pola bulan lunar (正月–腊月) + tanggal (初一–三十) dalam hanzi. Untuk
+  festival berbasis 节气 seperti 清明节 dan festival berbasis kalender etnis/lokal lain
+  (mis. Dai atau Tibet), wajib null; `tanggal_masehi_kira_kira` berisi rentang yang sesuai
+  dan `catatan` menjelaskan dasar kalendernya. Jangan menolak null yang berdasar atau
+  menerima tanggal lunar Tiongkok yang dipaksakan. Setiap butir
   `adat_dan_kegiatan`/`makanan_khas` wajib ada field "daerah".
 - Semua kategori: pemeriksaan v2.2 poin 11–18 (boilerplate, komentar meta, atribusi,
   ejaan nama, kata_kunci HSK 1–3, bahasa Indonesia di kolom makna, contoh bernada definisi).
