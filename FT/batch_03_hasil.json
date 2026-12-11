@@ -50,7 +50,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya mengikuti kalender Dai, bukan kalender lunar Tiongkok; karena itu tanggal_lunar diisi null. Rentang Masehi sekitar pertengahan April. Bentuk acara dan tanggal resmi dapat berbeda antara Xishuangbanna dan Dehong. 泼水粑粑 adalah makanan khas yang terdokumentasi di komunitas Dai Dehong, bukan hidangan wajib semua daerah Dai.",
+      "catatan": "Tanggalnya mengikuti kalender Dai, bukan kalender lunar Tiongkok; karena itu tanggal_lunar diisi null. Rentang Masehi sekitar pertengahan April. Bentuk acara dan tanggal resmi dapat berbeda antara Xishuangbanna dan Dehong. 泼水粑粑 adalah makanan khas yang terdokumentasi di komunitas Dai Dehong, bukan hidangan wajib semua daerah Dai. 竹筒饭 dicantumkan sebagai makanan tradisional masyarakat Dai, bukan sebagai hidangan khusus yang wajib disajikan saat 泼水节.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 傣族风俗习惯 (kalender Dai, pertengahan April, tiga hari, ritual dan variasi Xishuangbanna): https://www.neac.gov.cn/seac/ztzl/daiz/fsxg.shtml; Ministry of Culture and Tourism of the PRC, 到云南体验“泼天的欢乐” (13–15 April, saling menyiram, lomba perahu naga dan lentera): https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/yn/202404/t20240423_952427.html; China Embassy in Antigua and Barbuda, Water-Splashing Festival of the Dai People (Tahun Baru kalender Dai dan makna air): https://ag.china-embassy.gov.cn/eng/zgyabjw/202302/t20230210_11023704.htm; Changning County Government, 傣家泼水粑粑 (makanan khas lokal yang dahulu dimakan saat festival): https://www.yncn.gov.cn/info/3770/8784640.htm; Yunnan Emergency Management Department, 泼水节“打水仗”，少不了这口美食 (bahan dan cara membuat 泼水粑粑): https://yjglt.yn.gov.cn/html/2026/youyizhongjiaoyunnandeshenghuo_0414/4032847.html; National Ethnic Affairs Commission of China, 傣族风俗习惯 (竹筒饭 sebagai makanan tradisional Dai): https://www.neac.gov.cn/seac/ztzl/daiz/fsxg.shtml",
@@ -86,7 +86,7 @@
         {
           "hanzi": "竹筒饭",
           "pinyin": "zhú tǒng fàn",
-          "id": "nasi yang dimasak di dalam bambu; makanan lokal di sebagian wilayah Yunnan",
+          "id": "nasi ketan yang dimasak di dalam bambu; makanan tradisional Dai, bukan hidangan wajib khusus Festival Siram Air",
           "daerah": "sebagian wilayah Yunnan; bukan hidangan wajib semua komunitas Dai"
         }
       ],
@@ -145,7 +145,7 @@
       "catatan": "Tanggal tidak seragam untuk semua kelompok. Entri ini menggunakan tanggal yang umum bagi sebagian komunitas Yi di Yunnan dan Sichuan, sekitar hari ke-24 bulan keenam lunar; kelompok lain dapat merayakannya pada tanggal berbeda. Jangan menyamaratakan semua adat 火把节.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "National Ethnic Affairs Commission of China, 彝族风俗习惯 (tanggal dan kegiatan 火把节 menurut wilayah): https://www.neac.gov.cn/seac/ztzl/201806/1066827.shtml; Chuxiong Municipal Government, 楚雄彝族火把节 (24–26 bulan keenam lunar, sejarah dan variasi penjelasan): https://www.cxs.gov.cn/info/2914/103919.htm; Shanghai Ethnic and Religious Affairs Bureau, 火把节 (variasi tanggal dan legenda antar-etnis): https://mzzj.sh.gov.cn/2021xwzx_rdyw/20230814/9c84d99afaf8481ea8170cf0a7698d5a.html; Yunnan Provincial United Front Work Department, 少数民族传统节日推动铸牢中华民族共同体意识 (hubungan api dengan kepercayaan alam dan perlindungan tanaman): https://ynswtzb.gov.cn/info/26516; Chuxiong Municipal Government, 国家级非遗—彝族火把节 (jamuan keluarga dengan daging ternak dan ritual festival): https://www.cxs.gov.cn/info/2914/103913.htm",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 彝族风俗习惯 (tanggal dan kegiatan 火把节 menurut wilayah): https://www.neac.gov.cn/seac/ztzl/201806/1066827.shtml; Chuxiong Municipal Government, 楚雄彝族火把节 (24–26 bulan keenam lunar, sejarah dan variasi penjelasan): https://www.cxs.gov.cn/info/2914/103919.htm; Shanghai Ethnic and Religious Affairs Bureau, 火把节 (variasi tanggal dan legenda antar-etnis): https://mzzj.sh.gov.cn/2021xwzx_rdyw/20230814/9c84d99afaf8481ea8170cf0a7698d5a.html; Yunnan Provincial United Front Work Department, 少数民族传统节日推动铸牢中华民族共同体意识 (hubungan api dengan kepercayaan alam dan perlindungan tanaman): https://ynswtzb.gov.cn/info/26516; Chuxiong Municipal Government, 国家级非遗—彝族火把节 (jamuan keluarga dengan daging ternak dan ritual festival): https://www.cxs.gov.cn/info/2914/103913.htm; 彝族人网, 彝族“坨坨肉”食俗文化 (menjelaskan坨坨肉 sebagai bagian jamuan 火把节 dan hidangan bersama keluarga): https://m.yizuren.com/yistudy/yxyjjx/46136.html; 彝族人网, 楚雄市彝族民俗 (makanan tradisional Yi dan penggunaan坨坨肉 pada pesta): https://www.yizuren.com/tradition/gdyzctms/19903.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "六月二十四",
       "tanggal_masehi_kira_kira": "Juli–Agustus (umumnya sekitar akhir Juli; berubah setiap tahun)",
@@ -170,16 +170,16 @@
       ],
       "makanan_khas": [
         {
-          "hanzi": "羊肉",
-          "pinyin": "yáng ròu",
-          "id": "daging domba yang disajikan dalam jamuan bersama",
-          "daerah": "sebagian komunitas Yi di Chuxiong, Yunnan"
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "potongan daging yang dimasak dan disajikan sebagai hidangan bersama dalam perayaan",
+          "daerah": "sebagian komunitas Yi di Liangshan, Sichuan dan Chuxiong, Yunnan"
         },
         {
-          "hanzi": "牛肉",
-          "pinyin": "niú ròu",
-          "id": "daging sapi yang disiapkan untuk jamuan dan persembahan keluarga",
-          "daerah": "sebagian komunitas Yi di Chuxiong, Yunnan"
+          "hanzi": "荞粑",
+          "pinyin": "qiáo bā",
+          "id": "kue atau roti pipih dari tepung soba yang menjadi makanan tradisional masyarakat Yi",
+          "daerah": "komunitas Yi di Yunnan dan Sichuan; tidak selalu khusus disajikan pada Festival Obor"
         }
       ],
       "makna_filosofis": "Api menjadi lambang kehidupan, perlindungan, dan hubungan manusia dengan alam. Perayaan juga menjadi ruang untuk memperkuat solidaritas komunitas dan menyampaikan harapan atas hasil pertanian yang baik.",
@@ -220,7 +220,7 @@
       "catatan": "那达慕 di Mongolia Dalam Tiongkok tidak boleh disamakan begitu saja dengan festival nasional Mongolia yang tanggalnya tetap 11–13 Juli. Acara di Mongolia Dalam diselenggarakan oleh daerah masing-masing, terutama pada musim panas, sehingga tanggalnya bervariasi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "UNESCO Intangible Cultural Heritage, Naadam, Mongolian traditional festival (tiga perlombaan utama dan hubungan dengan kehidupan nomaden): https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395?lang=en; National Sports Administration of China, 内蒙古自治区第24届旅游那达慕大会开幕 (perlombaan, pertunjukan,奶茶 dan hidangan jamuan): https://www.sport.gov.cn/n20001280/n20745751/n20767635/c21070911/content.html; Tongliao Municipal Government, 风俗 (Naadam dan makanan masyarakat Mongol setempat): https://www.tongliao.gov.cn/zjtl/xstl/tlgk/msfq/202503/t20250304_926783.html; Beijing Haidian District Government, A Nadam Festival Takes Place at Haidian Park (asal tradisi dan pengakuan warisan budaya takbenda di Tiongkok): https://en.bjhd.gov.cn/livinginhaidian/events/202611/t20261103_4833310.shtml",
+      "sumber_ref": "UNESCO Intangible Cultural Heritage, Naadam, Mongolian traditional festival (tiga perlombaan utama dan hubungan dengan kehidupan nomaden): https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395?lang=en; National Sports Administration of China, 内蒙古自治区第24届旅游那达慕大会开幕 (perlombaan, pertunjukan,奶茶 dan hidangan jamuan): https://www.sport.gov.cn/n20001280/n20745751/n20767635/c21070911/content.html; Tongliao Municipal Government, 风俗 (Naadam dan makanan masyarakat Mongol setempat): https://www.tongliao.gov.cn/zjtl/xstl/tlgk/msfq/202503/t20250304_926783.html; Beijing Haidian District Government, A Nadam Festival Takes Place at Haidian Park (asal tradisi dan pengakuan warisan budaya takbenda di Tiongkok): https://en.bjhd.gov.cn/livinginhaidian/events/202611/t20261103_4833310.shtml; China Intangible Cultural Heritage Digital Museum, 那达慕 (festival Mongolia Dalam di Xilin Gol, waktu Juli–Agustus dan tiga perlombaan utama): https://www.ihchina.cn/art/detail/id/15006.html; General Administration of Sport of China, 内蒙古自治区第24届旅游那达慕大会开幕 (羊背子、手把肉、奶茶 dan perlombaan): https://www.sport.gov.cn/n20001280/n20745751/n20767635/c21070911/content.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "musim panas, umumnya Juli–Agustus di berbagai daerah Mongolia Dalam; tanggal acara ditetapkan secara lokal",
@@ -424,13 +424,13 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "雪顿节 mengikuti kalender Tibet; tanggalnya tidak boleh dipaksakan menjadi tanggal lunar Tiongkok yang sama. Tanggal Tibet yang digunakan dalam sumber lokal dapat dinyatakan berbeda menurut tahun dan lokasi; rentang Masehi umumnya sekitar Agustus. 酸奶 adalah unsur utama nama dan jamuan festival, sedangkan makanan piknik lain bukan hidangan wajib yang seragam.",
+      "catatan": "雪顿节 mengikuti kalender Tibet; tanggalnya tidak boleh dipaksakan menjadi tanggal lunar Tiongkok yang sama. Tanggal Tibet yang digunakan dalam sumber lokal dapat dinyatakan berbeda menurut tahun dan lokasi; rentang Masehi umumnya sekitar Agustus. 酸奶 adalah unsur utama nama dan jamuan festival, sedangkan makanan piknik lain bukan hidangan wajib yang seragam. Kalender Tibet tidak boleh disamakan dengan kalender lunar Tiongkok; tanggal kalender Tibet 七月初一 digunakan dalam sumber lokal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Lhasa National High-tech Industrial Development Zone Government, 关于雪顿节 (asal-usul abad ke-11, masa tinggal musim panas biksu, yogurt dan展佛): https://lwxq.lasa.gov.cn/lwxqgwh/mfms/201911/6bb274ad52c64c99bc987d7faf107ba6.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal kalender Tibet, perkembangan opera Tibet dan tradisi yogurt): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; Xinhua via State Council Information Office, China's Xizang celebrates traditional Yogurt Festival (thangka, opera Tibet, piknik dan yogurt): https://english.scio.gov.cn/chinavoices/2025-08/25/content_118040814.html; Xinhua via State Council Information Office, Shoton Festival injects new vitality into Tibet's tourism (ritual展佛 dan kegiatan festival): https://english.scio.gov.cn/chinavoices/2023-08/23/content_106556784.htm; Lhasa National High-tech Industrial Development Zone Government, 雪顿节限定快乐：品酸奶、看藏戏、过林卡 (yogurt, 糌粑, dan jamuan festival): https://lwxq.lasa.gov.cn/lwxqgwh/ztbd/202508/9431b776d9ae4e07bb5d2e1651314734.shtml",
+      "sumber_ref": "Lhasa National High-tech Industrial Development Zone Government, 关于雪顿节 (asal-usul abad ke-11, masa tinggal musim panas biksu, yogurt dan展佛): https://lwxq.lasa.gov.cn/lwxqgwh/mfms/201911/6bb274ad52c64c99bc987d7faf107ba6.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal kalender Tibet, perkembangan opera Tibet dan tradisi yogurt): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; Xinhua via State Council Information Office, China's Xizang celebrates traditional Yogurt Festival (thangka, opera Tibet, piknik dan yogurt): https://english.scio.gov.cn/chinavoices/2025-08/25/content_118040814.html; Xinhua via State Council Information Office, Shoton Festival injects new vitality into Tibet's tourism (ritual展佛 dan kegiatan festival): https://english.scio.gov.cn/chinavoices/2023-08/23/content_106556784.htm; Lhasa National High-tech Industrial Development Zone Government, 雪顿节限定快乐：品酸奶、看藏戏、过林卡 (yogurt, 糌粑, dan jamuan festival): https://lwxq.lasa.gov.cn/lwxqgwh/ztbd/202508/9431b776d9ae4e07bb5d2e1651314734.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal Tibet 七月初一 dan urutan kegiatan di Lhasa): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; China Intangible Cultural Heritage Digital Museum, 雪顿节 (asal-usul, yogurt,展佛 dan藏戏): https://www.ihchina.cn/project_details/14974/",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "umumnya sekitar Agustus; tanggal tepat mengikuti kalender Tibet dan pengumuman lokal",
+      "tanggal_masehi_kira_kira": "umumnya Agustus–September; tanggal tepat mengikuti kalender Tibet dan pengumuman lokal",
       "asal_usul_legenda": "Versi populer: setelah masa tinggal musim panas berakhir dan para biksu kembali keluar dari biara, masyarakat menyambut mereka dengan menyajikan yogurt. Tradisi jamuan ini menjadi penjelasan nama dan salah satu asal penting festival; perkembangan berikutnya menambahkan pertunjukan opera Tibet dan ritual展佛.",
       "adat_dan_kegiatan": [
         {
