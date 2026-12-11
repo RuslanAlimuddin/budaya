@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-056",
+      "kategori": "FT",
+      "hanzi": "侗族萨玛节",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú sà mǎ jié",
+      "arti_harfiah": "Festival Sa Ma masyarakat Dong; 萨玛 berarti nenek agung atau leluhur perempuan yang dihormati.",
+      "makna": "Rangkaian upacara masyarakat Dong untuk menghormati 萨玛, figur leluhur perempuan dan pelindung komunitas. Perayaan menggabungkan ritual desa, nyanyian, tarian, dan penguatan ikatan sosial.",
+      "asal_usul": "萨玛节 berkembang dari praktik祭萨 di desa-desa Dong bagian selatan. Sumber ICH menjelaskan 萨玛 sebagai leluhur perempuan yang dipandang melindungi desa, membantu menghadapi bencana, serta membawa ketenteraman dan hasil panen baik. Upacara antardesa berkembang menjadi festival yang diwariskan lintas generasi.",
+      "contoh": [
+        {
+          "hanzi": "萨玛节是侗族的重要传统节日。",
+          "pinyin": "sà mǎ jié shì dòng zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Sa Ma adalah perayaan tradisional penting masyarakat Dong."
+        },
+        {
+          "hanzi": "村民在正月和二月举行祭萨活动。",
+          "pinyin": "cūn mín zài zhēng yuè hé èr yuè jǔ xíng jì sà huó dòng",
+          "id": "Warga desa mengadakan ritual penghormatan kepada Sa pada bulan pertama dan kedua kalender lunar."
+        },
+        {
+          "hanzi": "妇女们围成圆圈，边唱歌边跳舞。",
+          "pinyin": "fù nǚ men wéi chéng yuán quān biān chàng gē biān tiào wǔ",
+          "id": "Para perempuan membentuk lingkaran, bernyanyi sambil menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "萨玛",
+          "pinyin": "sà mǎ",
+          "id": "leluhur perempuan yang dihormati masyarakat Dong"
+        },
+        {
+          "hanzi": "然萨",
+          "pinyin": "rán sà",
+          "id": "rumah atau tempat pemujaan Sa Ma"
+        },
+        {
+          "hanzi": "多耶",
+          "pinyin": "duō yē",
+          "id": "tarian melingkar sambil bernyanyi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival terutama berlangsung pada bulan lunar pertama dan kedua, tetapi sumber ICH menyatakan jadwal dapat dipindah ke bulan lain mengikuti kebutuhan produksi, kehidupan, atau kegiatan penting. Karena tidak ada satu hari lunar tetap, tanggal_lunar diisi null. Pelaksanaan berbeda antardesa; uraian ini terutama merujuk komunitas Dong di Rongjiang, Liping, dan Congjiang, Guizhou.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14968/; China ICH: https://www.ihchina.cn/art/detail/id/14967.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya Januari–Maret, bergantung pada bulan lunar pertama/kedua dan keputusan desa.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan祭萨, yakni ritual penghormatan kepada 萨玛 di tempat pemujaan desa.",
+          "daerah": "Desa-desa Dong di Rongjiang, Liping, dan Congjiang, Guizhou"
+        },
+        {
+          "kegiatan": "Menyajikan teh dan dupa kepada 萨玛 melalui pemimpin ritual setempat.",
+          "daerah": "Komunitas Dong di Guizhou selatan"
+        },
+        {
+          "kegiatan": "Berjalan mengelilingi desa lalu berkumpul di耶坪 untuk bernyanyi dan menari dalam formasi melingkar.",
+          "daerah": "Desa-desa Dong di Rongjiang, terutama kawasan Sanbao"
+        },
+        {
+          "kegiatan": "Menyanyikan 耶歌 dan melakukan 多耶 sebagai bagian dari rangkaian ritual.",
+          "daerah": "Komunitas Dong di Rongjiang dan Liping, Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "minuman atau sajian teh gurih khas sejumlah komunitas Dong",
+          "daerah": "Komunitas Dong di Guizhou; sajian regional, bukan hidangan wajib khusus 萨玛节"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Wilayah Dong di Guizhou; makanan komunitas, bukan ketentuan ritual universal"
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi asam",
+          "daerah": "Komunitas Dong di Guizhou tenggara; makanan regional, bukan menu wajib festival"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menegaskan ingatan leluhur, perlindungan komunitas, dan kerja sama sosial. Peran nyanyian serta tarian bersama memperlihatkan hubungan antara ritual, identitas, dan solidaritas desa.",
+      "variasi_daerah": "Ritual dilakukan per desa atau gabungan beberapa desa. Peserta dapat terbatas pada kelompok tertentu atau melibatkan seluruh warga; di kawasan Sanbao, perempuan menikah menjadi peserta utama, dengan sejumlah tetua laki-laki."
+    },
+    {
+      "id": "FT-057",
+      "kategori": "FT",
+      "hanzi": "苗族鼓藏节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú gǔ zàng jié",
+      "arti_harfiah": "Festival Drum-Guzang masyarakat Miao; juga disebut 吃鼓藏 atau 吃牯脏.",
+      "makna": "Upacara besar masyarakat Miao untuk menghormati leluhur, dengan genderang kayu sebagai unsur utama rangkaian ritual. Pada komunitas Dongliujiang di Rongjiang, perayaan besar diselenggarakan dalam siklus sekitar tiga belas tahun.",
+      "asal_usul": "鼓藏节 merupakan tradisi ritual leluhur masyarakat Miao yang diwariskan dalam komunitas setempat. Sumber ICH mencatat keyakinan masyarakat Dongliujiang bahwa bunyi genderang kayu memanggil leluhur. Karena itu, genderang hadir dalam rangkaian ritual mulai dari penyambutan, membangunkan, memperbaiki atau mengganti, hingga mengantar genderang.",
+      "contoh": [
+        {
+          "hanzi": "鼓藏节是苗族隆重的祭祖节日。",
+          "pinyin": "gǔ zàng jié shì miáo zú lóng zhòng de jì zǔ jié rì",
+          "id": "Festival Guzang adalah upacara penghormatan leluhur yang penting bagi masyarakat Miao."
+        },
+        {
+          "hanzi": "这项仪式通常每十三年举行一次。",
+          "pinyin": "zhè xiàng yí shì tōng cháng měi shí sān nián jǔ xíng yí cì",
+          "id": "Upacara ini biasanya diselenggarakan sekali setiap tiga belas tahun."
+        },
+        {
+          "hanzi": "木鼓贯穿整个节日的仪式活动。",
+          "pinyin": "mù gǔ guàn chuān zhěng gè jié rì de yí shì huó dòng",
+          "id": "Genderang kayu hadir sepanjang rangkaian ritual festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木鼓",
+          "pinyin": "mù gǔ",
+          "id": "genderang kayu"
+        },
+        {
+          "hanzi": "鼓藏头",
+          "pinyin": "gǔ zàng tóu",
+          "id": "pemimpin atau pengorganisasi upacara Guzang"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "ritual penghormatan kepada leluhur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menyebut upacara besar masyarakat Miao Dongliujiang berlangsung setiap tiga belas tahun dan sedikitnya tujuh hari. Ini bukan jadwal seragam seluruh kelompok Miao; waktu pelaksanaan ditentukan oleh siklus komunitas dan persiapan ritual, bukan tanggal lunar tahunan. Karena itu tanggal_lunar diisi null. Entri ini dibatasi pada tradisi Miao di sekitar Rongjiang, Guizhou.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14961.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tidak memiliki tanggal Masehi tahunan tetap; mengikuti siklus sekitar 13 tahun dan keputusan komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan musyawarah dan persiapan ritual oleh pemimpin komunitas serta para pelaksana upacara.",
+          "daerah": "Komunitas Miao Dongliujiang, Rongjiang, Guizhou"
+        },
+        {
+          "kegiatan": "Melakukan rangkaian ritual genderang seperti 接鼓、醒鼓、凿鼓、换鼓 dan 送鼓.",
+          "daerah": "Wilayah tradisi 鼓藏节 di Rongjiang, Guizhou"
+        },
+        {
+          "kegiatan": "Melaksanakan ritual penghormatan leluhur dengan dipimpin 鼓藏头 dan para祭师.",
+          "daerah": "Komunitas Miao di sekitar Sungai Duliu, Rongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan penyembelihan kerbau ritual, persembahan, pembagian daging, dan jamuan bagi tamu sesuai urutan adat.",
+          "daerah": "Komunitas Miao Dongliujiang, Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鼓藏牛肉",
+          "pinyin": "gǔ zàng niú ròu",
+          "id": "daging sapi/kerbau yang terkait jamuan ritual",
+          "daerah": "Rongjiang, Guizhou; terkait rangkaian ritual tertentu, bukan makanan sehari-hari universal"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Komunitas Miao di Guizhou; makanan regional, tidak diklaim sebagai menu wajib"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "ikan kuah asam khas Guizhou",
+          "daerah": "Guizhou tenggara; makanan regional, bukan bukti hidangan khusus 鼓藏节"
+        }
+      ],
+      "makna_filosofis": "Genderang menjadi sarana simbolis untuk menjaga hubungan dengan leluhur dan meneruskan kewajiban antargenerasi. Persiapan kolektif dan pembagian jamuan juga memperkuat tanggung jawab serta keterikatan sosial.",
+      "variasi_daerah": "鼓藏节 memiliki variasi kelompok dan lokasi. Detail siklus tiga belas tahun serta urutan ritual dalam entri ini merujuk khusus pada komunitas Miao Dongliujiang yang didokumentasikan di Rongjiang."
+    },
+    {
+      "id": "FT-058",
+      "kategori": "FT",
+      "hanzi": "畲族三月三",
+      "hanzi_tradisional": null,
+      "pinyin": "shē zú sān yuè sān",
+      "arti_harfiah": "Perayaan tanggal tiga bulan ketiga masyarakat She.",
+      "makna": "Hari raya tradisional masyarakat She yang berpusat pada penghormatan leluhur, makan 乌饭, nyanyian berbalasan, pakaian adat, dan kegiatan seni serta olahraga rakyat. Di Jingning, Zhejiang, hari ini dipandang sebagai salah satu perayaan terpenting masyarakat She.",
+      "asal_usul": "Tradisi 畲族三月三 berkembang sebagai perayaan komunitas She pada hari ketiga bulan lunar ketiga. Cerita rakyat mengaitkan 乌饭 dengan kisah leluhur yang bertahan hidup menggunakan buah 乌稔 ketika menghadapi kesulitan. Kisah tersebut merupakan penjelasan tradisional mengenai makanan perayaan, bukan bukti sejarah yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "畲族三月三是畲族的重要节日。",
+          "pinyin": "shē zú sān yuè sān shì shē zú de zhòng yào jié rì",
+          "id": "Perayaan tanggal tiga bulan ketiga adalah festival penting masyarakat She."
+        },
+        {
+          "hanzi": "节日期间，家家户户制作乌饭。",
+          "pinyin": "jié rì qī jiān jiā jiā hù hù zhì zuò wū fàn",
+          "id": "Selama festival, setiap keluarga membuat nasi hitam tradisional."
+        },
+        {
+          "hanzi": "晚上，大家围在篝火旁对唱山歌。",
+          "pinyin": "wǎn shang dà jiā wéi zài gōu huǒ páng duì chàng shān gē",
+          "id": "Pada malam hari, orang-orang berkumpul di sekitar api unggun dan saling menyanyikan lagu rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "乌饭",
+          "pinyin": "wū fàn",
+          "id": "nasi ketan hitam tradisional masyarakat She"
+        },
+        {
+          "hanzi": "乌稔",
+          "pinyin": "wū rěn",
+          "id": "tumbuhan yang daunnya digunakan untuk memberi warna pada nasi"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "bernyanyi secara berbalasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini dirayakan pada 农历三月初三, sehingga tanggal_lunar ditetapkan demikian. Entri ini khusus membahas tradisi masyarakat She, terutama Jingning, Zhejiang, bukan tradisi 三月三 milik Zhuang, Li, atau kelompok lain. Cerita 雷万兴 dan 乌稔 dicatat sebagai versi legenda rakyat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15094/; China ICH: https://www.ihchina.cn/project_details/10045; China ICH: https://www.ihchina.cn/project_details/27185.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar April; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer: 雷万兴 dan pasukannya dikisahkan terdesak di pegunungan karena kekurangan bahan makanan, lalu memakan buah 乌稔 untuk bertahan hidup. Mereka konon berhasil keluar dari kepungan pada hari ketiga bulan ketiga. Cerita ini dikaitkan dengan kebiasaan membuat 乌饭, tetapi merupakan legenda komunitas dan bukan bukti sejarah pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Melaksanakan penghormatan kepada leluhur dan doa keluarga.",
+          "daerah": "Komunitas She di Jingning, Zhejiang"
+        },
+        {
+          "kegiatan": "Mengenakan pakaian tradisional dan berkumpul dalam perayaan desa.",
+          "daerah": "Jingning She Autonomous County, Zhejiang"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian berbalasan dan pertunjukan lagu She.",
+          "daerah": "Komunitas She di Zhejiang dan Fujian timur"
+        },
+        {
+          "kegiatan": "Menyelenggarakan api unggun, tarian, serta permainan dan olahraga tradisional.",
+          "daerah": "Jingning, Zhejiang; bentuk kegiatan berbeda menurut desa"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌饭",
+          "pinyin": "wū fàn",
+          "id": "nasi ketan yang diwarnai sari daun 乌稔",
+          "daerah": "Jingning, Zhejiang dan komunitas She di Fujian timur"
+        },
+        {
+          "hanzi": "山哈酒",
+          "pinyin": "shān hā jiǔ",
+          "id": "minuman beras tradisional masyarakat She",
+          "daerah": "Komunitas She di Zhejiang; disebut dalam konteks persembahan dan jamuan lokal"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "Komunitas She di wilayah Zhejiang dan Fujian; variasi lokal, bukan hidangan wajib universal"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memelihara ingatan leluhur dan identitas masyarakat She melalui makanan, bahasa, pakaian, serta seni pertunjukan. Nyanyian bersama juga menjadi ruang pewarisan bahasa dan hubungan antargenerasi.",
+      "variasi_daerah": "Jingning di Zhejiang merupakan pusat penting tradisi yang tercatat dalam daftar ICH nasional. Komunitas She di Fujian juga merayakan 三月三, tetapi bentuk pertunjukan, makanan, dan kegiatan dapat berbeda."
+    },
+    {
+      "id": "FT-059",
+      "kategori": "FT",
+      "hanzi": "白族绕三灵",
+      "hanzi_tradisional": null,
+      "pinyin": "bái zú rào sān líng",
+      "arti_harfiah": "Perayaan mengelilingi tiga tempat suci masyarakat Bai; juga dikenal sebagai 观上览.",
+      "makna": "Perayaan komunal masyarakat Bai di sekitar Dali yang menggabungkan perjalanan ritual antarkuil, doa untuk keselamatan dan panen, nyanyian, tarian, serta pertemuan sosial. Kegiatan berlangsung selama beberapa hari menjelang musim sibuk pertanian.",
+      "asal_usul": "绕三灵 merupakan tradisi masyarakat Bai di kawasan Cangshan dan Danau Erhai yang telah diwariskan selama berabad-abad. Sumber ICH menghubungkannya dengan perjalanan dan penghormatan di sejumlah tempat suci atau kuil setempat. Penjelasan tentang asal-usulnya beragam; tidak tepat menyederhanakannya menjadi satu cerita pendiri tunggal.",
+      "contoh": [
+        {
+          "hanzi": "绕三灵是大理白族的传统节日。",
+          "pinyin": "rào sān líng shì dà lǐ bái zú de chuán tǒng jié rì",
+          "id": "Rao San Ling adalah festival tradisional masyarakat Bai di Dali."
+        },
+        {
+          "hanzi": "人们穿上盛装，结队参加活动。",
+          "pinyin": "rén men chuān shàng shèng zhuāng jié duì cān jiā huó dòng",
+          "id": "Orang-orang mengenakan pakaian pesta dan berkelompok untuk mengikuti kegiatan."
+        },
+        {
+          "hanzi": "沿途有祭拜、唱歌和跳舞。",
+          "pinyin": "yán tú yǒu jì bài chàng gē hé tiào wǔ",
+          "id": "Sepanjang perjalanan terdapat penghormatan ritual, nyanyian, dan tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "观上览",
+          "pinyin": "guān shàng lǎn",
+          "id": "nama lain 绕三灵 dalam masyarakat Bai"
+        },
+        {
+          "hanzi": "霸王鞭",
+          "pinyin": "bà wáng biān",
+          "id": "alat musik atau properti tari tradisional"
+        },
+        {
+          "hanzi": "金钱鼓",
+          "pinyin": "jīn qián gǔ",
+          "id": "gendang kecil tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menyebut pelaksanaan utama pada 农历四月二十三日至二十五日. Ada sumber lain yang menyebut rentang mulai tanggal 22, sehingga entri ini menggunakan tanggal 23–25 sebagai jadwal utama yang tercatat pada halaman proyek ICH nasional. Tanggal Masehi berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14999.html; China ICH: https://www.ihchina.cn/tuji_details/8974.html; China ICH: https://www.ihchina.cn/news_1_details/11140.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月廿三",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Mei–Juni; mengikuti kalender lunar dan berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer: tradisi ini kadang dikaitkan dengan sejarah kerajaan Nanzhao dan perjalanan mengunjungi tiga kuil. Sumber-sumber ICH juga mencatat beberapa penjelasan tentang asal-usulnya; hubungan dengan satu peristiwa pendirian tertentu tidak dapat dipastikan sebagai satu-satunya asal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Berkumpul dalam kelompok desa dan melakukan perjalanan bersama di kawasan Dali.",
+          "daerah": "Dali, Eryuan, Binchuan, dan Weishan, Yunnan"
+        },
+        {
+          "kegiatan": "Mengunjungi tempat suci dan melakukan penghormatan serta doa untuk keselamatan keluarga dan hasil panen.",
+          "daerah": "Kawasan Cangshan dan Danau Erhai, Dali"
+        },
+        {
+          "kegiatan": "Menyanyikan lagu rakyat dan menari sambil memainkan霸王鞭、金钱鼓 serta alat musik lokal.",
+          "daerah": "Desa-desa Bai di sekitar Dali"
+        },
+        {
+          "kegiatan": "Mengenakan pakaian pesta dan membawa perlengkapan perjalanan serta makanan untuk rangkaian beberapa hari.",
+          "daerah": "Komunitas Bai di Dali, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乳扇",
+          "pinyin": "rǔ shàn",
+          "id": "lembaran olahan susu khas Bai",
+          "daerah": "Dali, Yunnan; makanan regional, bukan hidangan wajib khusus festival"
+        },
+        {
+          "hanzi": "饵块",
+          "pinyin": "ěr kuài",
+          "id": "olahan kue beras khas Yunnan",
+          "daerah": "Yunnan, termasuk kawasan Dali; sajian regional"
+        },
+        {
+          "hanzi": "生皮",
+          "pinyin": "shēng pí",
+          "id": "hidangan kulit dan daging babi yang disiapkan menurut tradisi lokal",
+          "daerah": "Dali, Yunnan; makanan regional dengan praktik konsumsi yang bervariasi"
+        }
+      ],
+      "makna_filosofis": "Perjalanan bersama dan ritual di ruang desa menghubungkan manusia, tempat suci, alam, serta siklus pertanian. Nyanyian dan tarian memperkuat identitas serta solidaritas masyarakat Bai.",
+      "variasi_daerah": "Perayaan terutama berlangsung di desa-desa Bai sekitar Dali dan Danau Erhai. Jalur perjalanan, kuil yang dikunjungi, susunan rombongan, dan durasi dapat berbeda antardesa."
+    },
+    {
+      "id": "FT-060",
+      "kategori": "FT",
+      "hanzi": "傈僳族阔时节",
+      "hanzi_tradisional": null,
+      "pinyin": "lì sù zú kuò shí jié",
+      "arti_harfiah": "Festival Tahun Baru masyarakat Lisu; 阔时 berarti tahun baru atau tahun yang baru.",
+      "makna": "Perayaan tahun baru tradisional masyarakat Lisu, terutama di kawasan Nujiang, Yunnan. Rangkaian kegiatan meliputi persiapan makanan ketan, penghormatan leluhur, doa keluarga, kunjungan, nyanyian, tarian, dan olahraga rakyat.",
+      "asal_usul": "阔时节 diwariskan dalam masyarakat Lisu dan berkaitan dengan tradisi pergantian tahun. Sumber ICH menyebut tradisi ini telah berusia lebih dari seribu tahun dan dibawa ke kawasan Sungai Nujiang melalui perpindahan leluhur Lisu. Penanggalan tradisional berhubungan dengan kebiasaan lokal dan penanda alam.",
+      "contoh": [
+        {
+          "hanzi": "阔时节是傈僳族最重要的传统节日之一。",
+          "pinyin": "kuò shí jié shì lì sù zú zuì zhòng yào de chuán tǒng jié rì zhī yī",
+          "id": "Festival Kuoshi adalah salah satu perayaan tradisional terpenting masyarakat Lisu."
+        },
+        {
+          "hanzi": "节日期间，家家户户舂糯米粑粑。",
+          "pinyin": "jié rì qī jiān jiā jiā hù hù chōng nuò mǐ bā bā",
+          "id": "Selama festival, setiap keluarga menumbuk ketan untuk membuat kue."
+        },
+        {
+          "hanzi": "节日里，人们唱歌、跳舞，也参加射弩比赛。",
+          "pinyin": "jié rì lǐ rén men chàng gē tiào wǔ yě cān jiā shè nǔ bǐ sài",
+          "id": "Saat festival, orang-orang bernyanyi, menari, dan mengikuti perlombaan panahan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "阔时",
+          "pinyin": "kuò shí",
+          "id": "tahun baru dalam bahasa Lisu"
+        },
+        {
+          "hanzi": "仙米粑粑",
+          "pinyin": "xiān mǐ bā bā",
+          "id": "kue ketan atau millet yang ditumbuk untuk perayaan"
+        },
+        {
+          "hanzi": "射弩",
+          "pinyin": "shè nǔ",
+          "id": "olahraga memanah dengan busur silang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu tradisional tidak seragam di semua daerah. Sumber ICH menyebut rentang sekitar 农历十二月初五 hingga 次年正月初十, dengan hari 属龙 dipilih sebagai awal di banyak tempat; beberapa komunitas menggunakan mekarnya bunga pohon ceri sebagai penanda. Pemerintah Nujiang kemudian menetapkan 20–22 Desember sebagai tanggal festival publik daerah, tetapi tanggal sipil modern ini harus dibedakan dari rentang tradisional. Karena hari tradisional dipilih secara lokal, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/art/detail/id/23616.html; China ICH: https://www.ihchina.cn/project_details/18325",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tradisional: sekitar akhir Desember hingga Januari; perayaan publik Nujiang modern ditetapkan 20–22 Desember.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menumbuk ketan atau millet untuk membuat 仙米粑粑 sebagai makanan dan persembahan.",
+          "daerah": "Komunitas Lisu di Nujiang, Yunnan"
+        },
+        {
+          "kegiatan": "Menyelenggarakan doa dan penghormatan leluhur yang dipimpin anggota keluarga yang lebih tua.",
+          "daerah": "Desa-desa Lisu di Nujiang"
+        },
+        {
+          "kegiatan": "Melakukan penghormatan kepada leluhur dan 三角架 sesuai kepercayaan keluarga setempat.",
+          "daerah": "Komunitas Lisu di Nujiang, terutama pada hari ketiga rangkaian tradisional"
+        },
+        {
+          "kegiatan": "Berkunjung ke kerabat, bernyanyi, menari, bermain ayunan, dan mengikuti射弩 setelah hari-hari ritual.",
+          "daerah": "Lushui, Fugong, Gongshan, dan Lanping, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "仙米粑粑",
+          "pinyin": "xiān mǐ bā bā",
+          "id": "kue ketan atau millet tumbuk yang menjadi makanan dan persembahan festival",
+          "daerah": "Komunitas Lisu di Nujiang, Yunnan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Komunitas Lisu di Yunnan; makanan komunitas, bukan menu wajib universal"
+        },
+        {
+          "hanzi": "漆油鸡",
+          "pinyin": "qī yóu jī",
+          "id": "ayam dimasak dengan minyak buah漆树, hidangan khas kawasan Nujiang",
+          "daerah": "Nujiang, Yunnan; makanan regional, bukan hidangan wajib khusus 阔时节"
+        }
+      ],
+      "makna_filosofis": "阔时节 menandai pembaruan tahun sekaligus menguatkan ikatan keluarga, penghormatan leluhur, dan saling membantu antartetangga. Kegiatan bersama menjadi sarana mempertahankan bahasa, seni, dan identitas masyarakat Lisu.",
+      "variasi_daerah": "Perayaan tersebar di berbagai kabupaten dan kota di Nujiang serta komunitas Lisu di wilayah lain Yunnan. Penanda hari awal dan lama perayaan berbeda menurut kebiasaan setempat; tanggal publik modern 20–22 Desember tidak menghapus variasi tradisional."
+    }
+  ]
+}
