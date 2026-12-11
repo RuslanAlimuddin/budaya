@@ -1,0 +1,475 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-016",
+      "kategori": "FT",
+      "hanzi": "三月街",
+      "hanzi_tradisional": null,
+      "pinyin": "sān yuè jiē",
+      "arti_harfiah": "Pasar/Perayaan Bulan Ketiga",
+      "makna": "Perayaan dan pasar rakyat besar masyarakat Bai di Dali, Yunnan, yang berlangsung mulai hari kelima belas bulan lunar ketiga. Tradisi ini memadukan perdagangan, pertunjukan budaya, olahraga rakyat, dan pertemuan antarkomunitas.",
+      "asal_usul": "三月街 berkembang sebagai pertemuan keagamaan dan pasar berkala di Dali. Sumber pemerintah daerah mengaitkan asal-usul lamanya dengan pertemuan atau pasar yang berhubungan dengan pemujaan Guanyin; kisah Guanyin menaklukkan raksasa Luocha merupakan legenda populer, bukan fakta sejarah yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "三月街是大理白族的重要传统节日。",
+          "pinyin": "sān yuè jiē shì dà lǐ bái zú de zhòng yào chuán tǒng jié rì.",
+          "id": "Sanyuejie adalah festival tradisional penting masyarakat Bai di Dali."
+        },
+        {
+          "hanzi": "每年农历三月十五日，许多人来到大理赶街。",
+          "pinyin": "měi nián nóng lì sān yuè shí wǔ rì, xǔ duō rén lái dào dà lǐ gǎn jiē.",
+          "id": "Setiap tanggal lima belas bulan ketiga kalender lunar, banyak orang datang ke Dali untuk mengunjungi pasar."
+        },
+        {
+          "hanzi": "节日期间，人们可以看赛马和民族歌舞。",
+          "pinyin": "jié rì qī jiān, rén men kě yǐ kàn sài mǎ hé mín zú gē wǔ.",
+          "id": "Selama festival, orang-orang dapat menyaksikan pacuan kuda dan pertunjukan tari serta musik etnis."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赶街",
+          "pinyin": "gǎn jiē",
+          "id": "mengunjungi pasar rakyat"
+        },
+        {
+          "hanzi": "观音古市",
+          "pinyin": "guān yīn gǔ shì",
+          "id": "pasar kuno Guanyin"
+        },
+        {
+          "hanzi": "乳扇",
+          "pinyin": "rǔ shàn",
+          "id": "lembaran keju khas Yunnan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal dimulai pada 三月十五 (hari kelima belas bulan lunar ketiga); lama kegiatan dapat berbeda menurut penyelenggaraan tahunan. Festival ini berpusat di Dali dan tidak mewakili seluruh tradisi Bai di semua wilayah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 白族风俗习惯 (tanggal dan kegiatan 三月街): https://www.neac.gov.cn/seac/ztzl/bz/fsxg.shtml; Yunnan United Front Work Department, 2026年大理“三月街”民族节将于5月1日至5月7日举办 (tanggal lunar dan jadwal 2026): https://www.ynswtzb.gov.cn/info/26864; Yunnan Propaganda Network, 穿越千年的大理“三月街” (sejarah pasar dan legenda Guanyin sebagai narasi populer): https://www.ynxc.gov.cn/html/2025/shouyewenrunyunnan_0407/3022377.html; Yunnan Propaganda Network, 大理三月街：热闹集市感受云南美好生活 (makanan lokal seperti 鸡丝凉米线 dan 烤乳扇): https://www.ynxc.gov.cn/html/2024/whxdfocus_0326/11179.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei; pada 2026 berlangsung 1–7 Mei",
+      "asal_usul_legenda": "Versi populer: Guanyin datang ke Dali untuk menaklukkan Luocha yang konon mengganggu penduduk. Setelah itu, pertemuan keagamaan tahunan berkembang menjadi pasar besar. Kisah ini merupakan legenda yang menjelaskan tradisi setempat, bukan bukti sejarah tunggal tentang awal pasar.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membuka pasar besar untuk perdagangan hasil pertanian, kerajinan, obat tradisional, dan barang kebutuhan.",
+          "daerah": "Kota Dali, Prefektur Otonom Bai Dali, Yunnan"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pacuan kuda, lomba olahraga rakyat, dan pertunjukan seni.",
+          "daerah": "Kawasan 三月街 di Dali"
+        },
+        {
+          "kegiatan": "Menampilkan lagu, tari, musik tradisional, dan kerajinan masyarakat Bai.",
+          "daerah": "Dali dan komunitas sekitar yang mengikuti perayaan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "烤乳扇",
+          "pinyin": "kǎo rǔ shàn",
+          "id": "lembaran keju susu yang dipanggang; kudapan khas Bai di Dali",
+          "daerah": "Dali, Yunnan; dijumpai di kawasan pasar dan kuliner lokal"
+        },
+        {
+          "hanzi": "鸡丝凉米线",
+          "pinyin": "jī sī liáng mǐ xiàn",
+          "id": "mi beras dingin dengan suwiran ayam dan bumbu",
+          "daerah": "Dali, Yunnan; makanan khas setempat, bukan hidangan wajib ritual festival"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan hubungan antara perdagangan, pertukaran budaya, dan kehidupan bersama. Pasar menjadi ruang pertemuan yang memperkuat jaringan sosial antarkampung dan antarkelompok.",
+      "variasi_daerah": "三月街 yang dikenal luas berpusat di Dali dan berakar pada tradisi Bai setempat. Jadwal, skala pasar, dan susunan acaranya berubah dari tahun ke tahun; jangan menyamaratakan bentuknya ke semua komunitas Bai."
+    },
+    {
+      "id": "FT-017",
+      "kategori": "FT",
+      "hanzi": "目瑙纵歌节",
+      "hanzi_tradisional": null,
+      "pinyin": "mù nǎo zòng gē jié",
+      "arti_harfiah": "Festival Nyanyian dan Tarian Bersama",
+      "makna": "Festival tradisional terbesar masyarakat Jingpo di Prefektur Dehong, Yunnan. Puncaknya adalah tarian massal berkelompok yang mengikuti irama musik dan pola gerak tertentu, sebagai perayaan budaya, kebersamaan, serta harapan akan hasil panen yang baik.",
+      "asal_usul": "目瑙纵歌 tumbuh dalam tradisi masyarakat Jingpo di Dehong. Catatan warisan budaya takbenda menjelaskan beragam bentuk tarian dan makna sosialnya; kisah tentang tarian yang meniru gerak burung merupakan salah satu cerita asal-usul populer, bukan satu-satunya penjelasan sejarah.",
+      "contoh": [
+        {
+          "hanzi": "目瑙纵歌节是景颇族隆重的传统节日。",
+          "pinyin": "mù nǎo zòng gē jié shì jǐng pō zú lóng zhòng de chuán tǒng jié rì.",
+          "id": "Festival Munao Zongge adalah festival tradisional yang sangat penting bagi masyarakat Jingpo."
+        },
+        {
+          "hanzi": "人们跟着鼓点一起跳目瑙纵歌。",
+          "pinyin": "rén men gēn zhe gǔ diǎn yī qǐ tiào mù nǎo zòng gē.",
+          "id": "Orang-orang menari Munao Zongge bersama-sama mengikuti irama genderang."
+        },
+        {
+          "hanzi": "舞场中央立着目瑙示栋。",
+          "pinyin": "wǔ chǎng zhōng yāng lì zhe mù nǎo shì dòng.",
+          "id": "Di tengah arena tari berdiri penanda yang disebut Munao Shidong."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "目瑙示栋",
+          "pinyin": "mù nǎo shì dòng",
+          "id": "tiang atau penanda utama arena tarian"
+        },
+        {
+          "hanzi": "景颇族",
+          "pinyin": "jǐng pō zú",
+          "id": "masyarakat Jingpo"
+        },
+        {
+          "hanzi": "纵歌",
+          "pinyin": "zòng gē",
+          "id": "bernyanyi dan menari bersama"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Dehong, tanggal tradisional yang ditetapkan untuk perayaan utama adalah 正月十五 dan 十六. Jadwal acara kabupaten atau kota dapat disesuaikan, sehingga tanggal kegiatan lokal pada tahun tertentu tidak selalu persis sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 景颇族目瑙纵歌 (makna, tarian, tiang utama, tanggal tradisional): https://www.ihchina.cn/ccr_detail/14949/; National Ethnic Affairs Commission of China, 景颇族经典老歌怎么突然火了？ (festival dan perayaan tanggal lunar 15): https://www.neac.gov.cn/seac/xwzx/202605/1189497.shtml; Dehong Prefecture Government, 2026年部分节假日安排 (jadwal lokal 2026 dan perbedaan tanggal acara): https://www.dh.gov.cn/Attach/govpublice/publice20261.pdf; Ministry of Culture and Tourism of China, 云南德宏“目瑙纵歌” (kegiatan budaya dan pameran kuliner): https://www.mct.gov.cn/whzx/qgwhxxlb/yn/201202/t20120207_791181.htm; Lianghe County Culture and Tourism Bureau, 德宏州梁河县举行2024年目瑙纵歌盛会 (acara lokal dan festival kuliner): https://www.dhlh.gov.cn/wtj/Web/_F0_0_5QCAHR5K4130340C8229466B93.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "sekitar Februari–Maret; perayaan tradisional utama pada tanggal 15–16 bulan pertama lunar",
+      "asal_usul_legenda": "Versi populer: sebagian penuturan menghubungkan gerak tarian dengan burung yang terbang berkelompok. Kisah tersebut menjelaskan salah satu gambaran simbolis gerak tari, sedangkan sejarah dan perkembangan festival lebih luas daripada satu legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menari bersama dalam formasi melingkar atau berkelok mengikuti irama genderang dan alat musik tradisional.",
+          "daerah": "komunitas Jingpo di Dehong, Yunnan"
+        },
+        {
+          "kegiatan": "Mendirikan 目瑙示栋 sebagai penanda pusat arena dan panduan pola gerak tarian.",
+          "daerah": "arena utama 目瑙纵歌 di Dehong"
+        },
+        {
+          "kegiatan": "Mengenakan busana tradisional, memainkan musik, dan menyelenggarakan pertunjukan budaya serta kegiatan pertemuan masyarakat.",
+          "daerah": "Mangshi, Longchuan, Lianghe, Ruili, dan komunitas Jingpo lain di Dehong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "过手米线",
+          "pinyin": "guò shǒu mǐ xiàn",
+          "id": "mi beras yang disantap bersama daging panggang dan saus berbumbu",
+          "daerah": "Husa dan kawasan Longchuan, Dehong; makanan lokal, bukan hidangan wajib festival"
+        },
+        {
+          "hanzi": "绿叶宴",
+          "pinyin": "lǜ yè yàn",
+          "id": "hidangan jamuan yang disajikan di atas daun dan memuat aneka masakan lokal",
+          "daerah": "komunitas Jingpo dan acara budaya di Dehong; bentuk sajian dapat berbeda"
+        },
+        {
+          "hanzi": "景颇鬼鸡",
+          "pinyin": "jǐng pō guǐ jī",
+          "id": "olahan ayam suwir berbumbu khas kuliner Jingpo",
+          "daerah": "Dehong, Yunnan; makanan khas setempat yang dapat dijumpai dalam kegiatan kuliner"
+        }
+      ],
+      "makna_filosofis": "Tarian massal menegaskan kebersamaan, identitas, dan solidaritas masyarakat. Perayaan juga menjadi ruang pewarisan sejarah, musik, busana, dan nilai sosial Jingpo.",
+      "variasi_daerah": "Festival tersebar di berbagai wilayah Jingpo di Dehong, termasuk Longchuan, Mangshi, Lianghe, Ruili, dan Yingjiang. Susunan acara dan skala perayaan berbeda menurut penyelenggara lokal."
+    },
+    {
+      "id": "FT-018",
+      "kategori": "FT",
+      "hanzi": "盘王节",
+      "hanzi_tradisional": null,
+      "pinyin": "pán wáng jié",
+      "arti_harfiah": "Festival Raja Pan",
+      "makna": "Festival tradisional masyarakat Yao untuk mengenang leluhur yang disebut Panwang dan memperbarui ikatan komunitas melalui ritual penghormatan, nyanyian, tarian, serta pertemuan keluarga dan kerabat.",
+      "asal_usul": "盘王节 berkembang dari tradisi penghormatan leluhur dalam sejumlah komunitas Yao. Pada 1984, tanggal 16 bulan lunar kesepuluh ditetapkan sebagai tanggal perayaan bersama secara nasional, tetapi bentuk dan waktu tradisi setempat sebelumnya beragam.",
+      "contoh": [
+        {
+          "hanzi": "盘王节是瑶族纪念祖先的重要节日。",
+          "pinyin": "pán wáng jié shì yáo zú jì niàn zǔ xiān de zhòng yào jié rì.",
+          "id": "Festival Panwang adalah perayaan penting masyarakat Yao untuk mengenang leluhur."
+        },
+        {
+          "hanzi": "人们在节日里唱盘王歌，跳长鼓舞。",
+          "pinyin": "rén men zài jié rì lǐ chàng pán wáng gē, tiào cháng gǔ wǔ.",
+          "id": "Saat festival, orang-orang menyanyikan Lagu Panwang dan menarikan Tari Genderang Panjang."
+        },
+        {
+          "hanzi": "亲友穿上民族服装，一起参加庆祝活动。",
+          "pinyin": "qīn yǒu chuān shàng mín zú fú zhuāng, yī qǐ cān jiā qìng zhù huó dòng.",
+          "id": "Kerabat mengenakan pakaian etnis dan mengikuti kegiatan perayaan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "还盘王愿",
+          "pinyin": "huán pán wáng yuàn",
+          "id": "menunaikan nazar kepada Panwang"
+        },
+        {
+          "hanzi": "盘王歌",
+          "pinyin": "pán wáng gē",
+          "id": "nyanyian ritual Panwang"
+        },
+        {
+          "hanzi": "长鼓舞",
+          "pinyin": "cháng gǔ wǔ",
+          "id": "tarian genderang panjang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan bersama yang ditetapkan adalah 农历十月十六. Sebagian komunitas Yao juga memiliki upacara lokal dengan nama, durasi, atau jadwal yang berbeda; uraian ini tidak berarti semua kelompok Yao merayakannya dengan bentuk identik.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 瑶族风俗习惯 (variasi tradisi Yao dan penetapan tanggal bersama): https://www.neac.gov.cn/seac/ztzl/yaoz/fsxg.shtml; Yongzhou Government, 瑶文化—盘王节 (tanggal, nyanyian, tarian, dan versi legenda): https://www.yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml; Hunan Provincial Government, 盘王节 (tanggal dan wilayah perayaan): https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685355.html; Hunan Provincial Government, 瑶族同胞欢庆盘王节 (perayaan kontemporer): https://www.hunan.gov.cn/hnszf/hnyw/jdt2/202512/t20251206_33864058.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十月十六",
+      "tanggal_masehi_kira_kira": "sekitar November–Desember; mengikuti tanggal 16 bulan lunar kesepuluh",
+      "asal_usul_legenda": "Versi populer: sebuah kisah menceritakan leluhur Yao yang terombang-ambing di laut lalu memohon perlindungan Panwang. Setelah selamat, mereka berjanji mengadakan penghormatan dan perayaan. Kisah ini merupakan legenda yang diwariskan dalam komunitas, bukan catatan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan upacara penghormatan kepada Panwang dan leluhur.",
+          "daerah": "komunitas Pan Yao di Jianghua dan Jiangyong, Hunan"
+        },
+        {
+          "kegiatan": "Menyanyikan 盘王歌 dalam rangkaian nyanyian ritual dan cerita leluhur.",
+          "daerah": "komunitas Yao di Hunan dan Guangxi; bentuk nyanyian berbeda menurut kelompok"
+        },
+        {
+          "kegiatan": "Menampilkan 长鼓舞 serta tari dan nyanyian kelompok.",
+          "daerah": "komunitas Yao di Jianghua, Jiangyong, dan wilayah Yao lainnya"
+        },
+        {
+          "kegiatan": "Mengundang kerabat dan masyarakat sekitar untuk berkumpul serta mengikuti perayaan.",
+          "daerah": "berbagai komunitas Yao; skala dan durasi ditentukan setempat"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dibentuk menjadi gumpalan atau kepingan",
+          "daerah": "komunitas Yao di Jianghua dan Jiangyong, Hunan; dibuat untuk jamuan dan penghormatan"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi tradisional dari beras",
+          "daerah": "komunitas Yao di Hunan; disajikan dalam jamuan keluarga dan perayaan"
+        },
+        {
+          "hanzi": "豆腐",
+          "pinyin": "dòu fu",
+          "id": "olahan kedelai yang menjadi bagian dari hidangan jamuan",
+          "daerah": "rumah tangga Yao di wilayah Yongzhou, Hunan; bukan makanan ritual yang seragam"
+        }
+      ],
+      "makna_filosofis": "Penghormatan kepada Panwang menegaskan ingatan terhadap leluhur dan kesinambungan antargenerasi. Nyanyian, tarian, serta jamuan bersama memperkuat solidaritas dan rasa memiliki dalam komunitas.",
+      "variasi_daerah": "Penetapan 16 bulan lunar kesepuluh menjadi tanggal bersama pada 1984, tetapi praktik Yao sangat beragam. Di sebagian tempat terdapat perayaan lokal seperti 耍歌堂 yang memiliki siklus dan susunan acara sendiri."
+    },
+    {
+      "id": "FT-019",
+      "kategori": "FT",
+      "hanzi": "望果节",
+      "hanzi_tradisional": null,
+      "pinyin": "wàng guǒ jié",
+      "arti_harfiah": "Festival Mengelilingi Ladang",
+      "makna": "Tradisi masyarakat Tibet di wilayah pertanian untuk mengelilingi ladang menjelang panen, mengungkapkan harapan akan hasil panen yang baik, dan merayakan kematangan tanaman seperti jelai dataran tinggi.",
+      "asal_usul": "望果节 telah lama berkembang sebagai tradisi agraris di wilayah Tibet. Kegiatan mengelilingi ladang dan memohon hasil panen yang baik kemudian berpadu dengan unsur keagamaan dan pertunjukan masyarakat setempat; waktu pelaksanaannya mengikuti kematangan tanaman dan tidak seragam di seluruh Tibet.",
+      "contoh": [
+        {
+          "hanzi": "望果节是藏族农区庆祝丰收的传统节日。",
+          "pinyin": "wàng guǒ jié shì zàng zú nóng qū qìng zhù fēng shōu de chuán tǒng jié rì.",
+          "id": "Festival Wangguo adalah perayaan tradisional panen masyarakat Tibet di wilayah pertanian."
+        },
+        {
+          "hanzi": "村民绕着田地行走，祈求庄稼丰收。",
+          "pinyin": "cūn mín rào zhe tián dì xíng zǒu, qí qiú zhuāng jia fēng shōu.",
+          "id": "Penduduk desa berjalan mengelilingi ladang untuk memohon hasil panen yang baik."
+        },
+        {
+          "hanzi": "有些地方还会举行赛马和射箭活动。",
+          "pinyin": "yǒu xiē dì fāng hái huì jǔ xíng sài mǎ hé shè jiàn huó dòng.",
+          "id": "Di beberapa tempat juga diselenggarakan pacuan kuda dan kegiatan memanah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "青稞",
+          "pinyin": "qīng kē",
+          "id": "jelai dataran tinggi"
+        },
+        {
+          "hanzi": "转田",
+          "pinyin": "zhuǎn tián",
+          "id": "berarak mengelilingi ladang"
+        },
+        {
+          "hanzi": "丰收",
+          "pinyin": "fēng shōu",
+          "id": "panen melimpah"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini mengikuti kalender Tibet dan siklus pertanian lokal, bukan kalender lunar Tiongkok. Karena tanggalnya ditentukan oleh kematangan tanaman dan keputusan komunitas setempat, tanggal_lunar diisi null. Di banyak wilayah berlangsung pada bulan kalender Tibet ketujuh atau kedelapan, tetapi waktu Masehi dapat berbeda menurut ketinggian dan musim panen.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 望果节 (cakupan wilayah, arti, kalender Tibet, dan penentuan tanggal): https://www.ihchina.cn/project_details/15315/; Shannan Municipal Culture and Tourism Bureau, 望果节 (periode menjelang panen dan kegiatan): https://www.shannan.gov.cn/zjsn/snly/mfms/202601/t20260112_162900.html; Tibet Autonomous Region Department of Culture and Tourism, 藏族群众欢庆丰收的望果节 (wilayah dan variasi tanggal): https://wlt.xizang.gov.cn/xwzx_69/jdxw/201708/t20170831_114334.html; Tibet Autonomous Region Department of Culture and Tourism, 从一粒青稞寻觅故乡 (糌粑 dan 青稞酒 dalam kehidupan serta perayaan Tibet): https://wlt.xizang.gov.cn/xccx/lytg/202410/t20241022_442557.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya sekitar Juli–September, bergantung wilayah, ketinggian, dan waktu panen",
+      "asal_usul_legenda": "Versi populer: tradisi mengelilingi ladang dipahami sebagai ungkapan syukur kepada kekuatan alam dan permohonan agar tanaman terlindungi sampai panen. Penjelasan ini menggambarkan kepercayaan agraris yang berkembang, bukan satu legenda pendiri yang dapat dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Berjalan atau berarak mengelilingi ladang menjelang dimulainya panen.",
+          "daerah": "wilayah pertanian di Lhasa, Shigatse, Shannan, Nyingchi, dan beberapa daerah Tibet lainnya"
+        },
+        {
+          "kegiatan": "Membawa simbol hasil bumi seperti bulir jelai dan hiasan panen dalam arak-arakan.",
+          "daerah": "desa-desa pertanian di Shannan dan lembah Yarlung Tsangpo"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pacuan kuda, panahan, nyanyian, tarian, atau pertunjukan opera Tibet di beberapa lokasi.",
+          "daerah": "sebagian desa di Shannan dan wilayah Tibet lainnya; tidak dilakukan di semua tempat"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang dicampur dengan teh mentega atau cairan lain",
+          "daerah": "komunitas Tibet di wilayah dataran tinggi; makanan pokok, bukan hidangan wajib festival"
+        },
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "minuman fermentasi tradisional dari jelai dataran tinggi",
+          "daerah": "wilayah Tibet; digunakan dalam jamuan dan perayaan setempat"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menghubungkan kehidupan manusia dengan tanah, musim, dan hasil kerja pertanian. Arak-arakan menjelang panen menjadi ungkapan syukur sekaligus harapan atas keberlanjutan pangan komunitas.",
+      "variasi_daerah": "Waktu 望果节 berubah mengikuti kematangan tanaman dan kondisi geografis. Nama dan bentuk kegiatan juga berbeda; di sejumlah tempat terdapat sebutan lokal seperti 雅吉 atau 帮桑, sehingga tidak tepat menetapkan satu tanggal nasional."
+    },
+    {
+      "id": "FT-020",
+      "kategori": "FT",
+      "hanzi": "阿露窝罗节",
+      "hanzi_tradisional": null,
+      "pinyin": "ā lù wō luó jié",
+      "arti_harfiah": "Festival Alu Woluo",
+      "makna": "Festival tradisional terbesar masyarakat Achang di Yunnan, yang menggabungkan penghormatan terhadap leluhur, nyanyian, tarian, dan pertemuan antardesa. Festival ini juga menjadi ruang untuk menampilkan busana, seni, dan identitas budaya Achang.",
+      "asal_usul": "阿露窝罗节 dibentuk melalui penyatuan tradisi Woluojie masyarakat Achang di Lianghe yang mengenang tokoh leluhur mitologis Zhepaima dan Zhemima dengan tradisi Huijie di wilayah Husa. Karena itu, festival modern ini merupakan pertemuan beberapa tradisi lokal, bukan satu upacara kuno yang seragam di semua komunitas Achang.",
+      "contoh": [
+        {
+          "hanzi": "阿露窝罗节是阿昌族最隆重的传统节日。",
+          "pinyin": "ā lù wō luó jié shì ā chāng zú zuì lóng zhòng de chuán tǒng jié rì.",
+          "id": "Festival Alu Woluo adalah festival tradisional paling penting bagi masyarakat Achang."
+        },
+        {
+          "hanzi": "节日期间，人们穿着民族服装唱歌跳舞。",
+          "pinyin": "jié rì qī jiān, rén men chuān zhe mín zú fú zhuāng chàng gē tiào wǔ.",
+          "id": "Selama festival, orang-orang mengenakan pakaian etnis, bernyanyi, dan menari."
+        },
+        {
+          "hanzi": "青龙和白象是节日活动中的重要象征。",
+          "pinyin": "qīng lóng hé bái xiàng shì jié rì huó dòng zhōng de zhòng yào xiàng zhēng.",
+          "id": "Naga hijau dan gajah putih merupakan simbol penting dalam kegiatan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "窝罗舞",
+          "pinyin": "wō luó wǔ",
+          "id": "tarian Wolo"
+        },
+        {
+          "hanzi": "遮帕麻",
+          "pinyin": "zhē pà má",
+          "id": "tokoh leluhur mitologis Achang"
+        },
+        {
+          "hanzi": "遮咪麻",
+          "pinyin": "zhē mī má",
+          "id": "tokoh leluhur mitologis Achang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal resmi perayaan bersama ditetapkan pada 20–21 Maret (kalender Masehi) di Dehong; kegiatan komunitas tertentu dapat berlangsung pada tanggal lain sesuai penyelenggara lokal. Karena tanggal tetapnya menggunakan kalender Masehi, tanggal_lunar diisi null. Makanan yang dicantumkan adalah kuliner Achang regional, bukan menu wajib festival.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 阿昌族风俗习惯 (makanan dan kehidupan tradisional Achang): https://www.neac.gov.cn/seac/ztzl/acz/fsxg.shtml; People's Daily Overseas Edition, 阿昌族 (penyatuan tradisi dan tanggal 20–21 Maret): https://paper.people.com.cn/rmrbhwb/html/2017-11/18/content_1817826.htm; Yunnan Dehong Mangshi Statistical Yearbook (tanggal dan bentuk tradisi): https://www.dhms.gov.cn/tjj/Attach/2403/28D01W0W7K2403141544450341C6DE.pdf; Tengchong Municipal Government, 腾冲市新华乡2026年阿露窝罗节圆满收官 (kegiatan dan tarian Wolo): https://www.tengchong.gov.cn/info/9771/5828313.htm; Longling County Government, 春约龙山 窝罗踏歌 (kegiatan dan tradisi lokal): https://www.longling.gov.cn/info/25984/4361169.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "20–21 Maret (tanggal resmi festival bersama di Prefektur Dehong; acara desa dapat berbeda)",
+      "asal_usul_legenda": "Versi populer: festival mengenang kisah Zhepaima dan Zhemima, tokoh leluhur dalam cerita Achang yang dikisahkan membawa ketertiban dan manfaat bagi manusia. Kisah tersebut merupakan tradisi lisan dan keyakinan budaya, bukan biografi sejarah yang dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyanyikan lagu tradisional dan menarikan 窝罗舞 dengan iringan genderang kaki gajah dan gong.",
+          "daerah": "komunitas Achang di Lianghe, Longchuan, dan Tengchong, Yunnan"
+        },
+        {
+          "kegiatan": "Mengarak atau menampilkan simbol naga hijau dan gajah putih dalam rangkaian festival.",
+          "daerah": "lokasi perayaan 阿露窝罗 di Dehong; bentuk prosesi dapat berbeda"
+        },
+        {
+          "kegiatan": "Mengenakan busana tradisional, mengadakan pertunjukan seni, serta pertemuan antardesa.",
+          "daerah": "komunitas Achang di Dehong dan wilayah sekitarnya"
+        },
+        {
+          "kegiatan": "Menyelenggarakan kegiatan budaya dan kompetisi persahabatan antarkelompok.",
+          "daerah": "acara kabupaten atau desa di Lianghe, Longchuan, Longling, dan Tengchong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "过手米线",
+          "pinyin": "guò shǒu mǐ xiàn",
+          "id": "mi beras yang dimakan bersama daging dan saus berbumbu",
+          "daerah": "Husa, Longchuan, Yunnan; kuliner Achang setempat, bukan makanan wajib festival"
+        },
+        {
+          "hanzi": "黄花粑粑",
+          "pinyin": "huáng huā bā bā",
+          "id": "kue tradisional lokal yang dikenal di komunitas Achang",
+          "daerah": "Lianghe, Yunnan; makanan khas daerah, bukan menu ritual festival"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi tradisional dari beras",
+          "daerah": "rumah tangga Achang di Yunnan; minuman jamuan, tidak khusus untuk 阿露窝罗节"
+        }
+      ],
+      "makna_filosofis": "Festival ini merawat ingatan kolektif, penghormatan terhadap leluhur, dan kebersamaan antarkomunitas. Penyatuan beberapa tradisi lokal juga memperlihatkan kemampuan budaya Achang beradaptasi sambil mempertahankan identitasnya.",
+      "variasi_daerah": "Tradisi Wolo di Lianghe dan tradisi Huijie di Husa memiliki latar yang berbeda sebelum disatukan dalam perayaan 阿露窝罗节. Acara modern di desa-desa seperti Tengchong dan Longling dapat memakai jadwal serta susunan kegiatan lokal."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-020",
+  "catatan_batch": "FT Batch 04: lima festival baru—三月街、目瑙纵歌节、盘王节、望果节、阿露窝罗节. Tanggal mengikuti kalender lunar Tiongkok, kalender Tibet/pertanian lokal, atau tanggal Masehi tetap sesuai dasar masing-masing. Klaim makanan diberi batas sebagai kuliner daerah bila bukan hidangan wajib festival."
+}
