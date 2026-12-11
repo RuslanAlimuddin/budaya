@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-076",
+      "kategori": "FT",
+      "hanzi": "禾丰布依族六月六歌节",
+      "hanzi_tradisional": null,
+      "pinyin": "hé fēng bù yī zú liù yuè liù gē jié",
+      "arti_harfiah": "Pertemuan nyanyian Festival Hari Keenam Bulan Keenam masyarakat Buyei di Hefeng.",
+      "makna": "Perayaan tradisional masyarakat Buyei di kawasan Hefeng, Kaiyang, Guizhou, yang memadukan nyanyian berbalasan, penghormatan kepada leluhur dan dewa pelindung pertanian, serta pertemuan antarkampung. Ini merupakan bentuk lokal dari tradisi 布依族六月六, bukan gambaran seragam seluruh komunitas Buyei.",
+      "asal_usul": "Di Hefeng, Kaiyang, tradisi ini dikaitkan dengan kisah rakyat A Jie dan A Jiang yang saling berbalas nyanyian di tepi Sungai Qinglong. Cerita tersebut menjadi salah satu penjelasan lokal mengenai asal pertemuan nyanyian pada hari keenam bulan keenam lunar. Praktik setempat kemudian ditata sebagai歌节 dengan lokasi penyelenggaraan di tepi sungai.",
+      "contoh": [
+        {
+          "hanzi": "六月六是布依族的传统节日。",
+          "pinyin": "liù yuè liù shì bù yī zú de chuán tǒng jié rì",
+          "id": "Hari keenam bulan keenam merupakan perayaan tradisional masyarakat Buyei."
+        },
+        {
+          "hanzi": "人们在河边唱山歌。",
+          "pinyin": "rén men zài hé biān chàng shān gē",
+          "id": "Orang-orang menyanyikan lagu rakyat di tepi sungai."
+        },
+        {
+          "hanzi": "大家一起庆祝丰收。",
+          "pinyin": "dà jiā yì qǐ qìng zhù fēng shōu",
+          "id": "Semua orang bersama-sama merayakan hasil panen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "布依族",
+          "pinyin": "bù yī zú",
+          "id": "kelompok etnis Buyei"
+        },
+        {
+          "hanzi": "歌节",
+          "pinyin": "gē jié",
+          "id": "perayaan yang berpusat pada nyanyian"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "nyanyian berbalasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Hefeng, Kaiyang,歌节 lokal ini dirayakan pada 农历六月初六. Nama 六月六 digunakan lebih luas oleh komunitas Buyei, tetapi tanggal dan isi perayaannya dapat berbeda menurut daerah; keterangan di sini khusus untuk Hefeng, bukan seluruh Guizhou.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Kaiyang County Government, 布依族“六月六”: https://www.kaiyang.gov.cn/zjky/whly_5777310/msfq/202003/t20200311_64379613.html; National Ethnic Affairs Commission, 风俗习惯: https://www.neac.gov.cn/seac/ztzl/byz/fsxg.shtml; Guizhou Daily, 走进黔南“六月六”: https://szb.eyesnews.cn/pc/cont/202307/27/content_99896.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Juli; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer Hefeng menceritakan A Jie dan A Jiang yang saling bernyanyi di seberang Sungai Qinglong. Ketika A Jie melemparkan penutup kepalanya, benda itu berubah menjadi jembatan warna-warni yang mempertemukan keduanya. Kisah ini merupakan legenda lokal, bukan bukti sejarah asal-usul seluruh perayaan Buyei.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Berkumpul di tepi Sungai Qinglong untuk mengikuti pertemuan nyanyian tradisional.",
+          "daerah": "Hefeng, Kaiyang, Guizhou"
+        },
+        {
+          "kegiatan": "Menyanyikan lagu rakyat secara berbalasan sebagai sarana pergaulan dan ekspresi perasaan.",
+          "daerah": "Komunitas Buyei di Hefeng, Kaiyang"
+        },
+        {
+          "kegiatan": "Melakukan penghormatan kepada leluhur dan kekuatan pelindung pertanian serta memohon hasil panen yang baik.",
+          "daerah": "Sejumlah komunitas Buyei di Kaiyang; bentuk ritual dapat berbeda"
+        },
+        {
+          "kegiatan": "Mengenakan pakaian tradisional dan mengikuti pertunjukan nyanyian serta tari dalam acara publik.",
+          "daerah": "Lokasi penyelenggaraan 六月六 di Kaiyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑",
+          "pinyin": "nuò mǐ bā",
+          "id": "kue atau penganan dari beras ketan",
+          "daerah": "Makanan perayaan masyarakat Buyei di Guizhou; bentuk dan resep berbeda menurut desa"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Hidangan jamuan Buyei di Guizhou; bukan menu wajib khusus Hefeng"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras",
+          "daerah": "Minuman jamuan dalam pertemuan komunitas Buyei di Guizhou"
+        }
+      ],
+      "makna_filosofis": "Nyanyian berbalasan menjadi sarana menjaga hubungan antarkampung dan menyampaikan identitas budaya. Perayaan ini juga memperlihatkan kaitan antara kalender pertanian, rasa syukur, dan kehidupan sosial masyarakat Buyei.",
+      "variasi_daerah": "Perayaan 六月六 terdapat di berbagai wilayah Buyei di Guizhou, tetapi sebutan lokal, tanggal aktual, ritual, dan bentuk acaranya tidak seragam. Uraian utama entri ini mengacu pada歌节 Hefeng di Kaiyang."
+    },
+    {
+      "id": "FT-077",
+      "kategori": "FT",
+      "hanzi": "苗族赶秋节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú gǎn qiū jié",
+      "arti_harfiah": "Festival Menyambut Musim Gugur masyarakat Miao.",
+      "makna": "Perayaan masyarakat Miao pada saat 立秋 (Lìqiū), yaitu awal musim gugur menurut kalender matahari tradisional Tiongkok. Festival ini menggabungkan harapan panen, penghormatan leluhur, pertemuan sosial kaum muda, nyanyian, permainan ayunan tradisional, dan pertunjukan seni.",
+      "asal_usul": "赶秋 berkembang di kawasan Xiangxi, Hunan, dan diwariskan di sejumlah komunitas Miao. Sumber resmi warisan budaya takbenda mengaitkannya dengan musim 立秋, ketika komunitas memilih lokasi pasar atau lapangan untuk menyelenggarakan秋场. Sejarah awalnya memiliki tradisi lisan dan tidak seluruh bagiannya dapat dipastikan melalui catatan tertulis.",
+      "contoh": [
+        {
+          "hanzi": "苗族赶秋在立秋时节举行。",
+          "pinyin": "miáo zú gǎn qiū zài lì qiū shí jié jǔ xíng",
+          "id": "Festival Ganchu masyarakat Miao diselenggarakan pada musim awal gugur."
+        },
+        {
+          "hanzi": "人们唱苗歌、打苗鼓。",
+          "pinyin": "rén men chàng miáo gē dǎ miáo gǔ",
+          "id": "Orang-orang menyanyikan lagu Miao dan memainkan genderang Miao."
+        },
+        {
+          "hanzi": "年轻人参加秋场活动。",
+          "pinyin": "nián qīng rén cān jiā qiū chǎng huó dòng",
+          "id": "Kaum muda mengikuti kegiatan di tempat perayaan musim gugur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "立秋",
+          "pinyin": "lì qiū",
+          "id": "istilah matahari yang menandai awal musim gugur"
+        },
+        {
+          "hanzi": "秋场",
+          "pinyin": "qiū chǎng",
+          "id": "tempat pertemuan atau pasar perayaan musim gugur"
+        },
+        {
+          "hanzi": "苗鼓",
+          "pinyin": "miáo gǔ",
+          "id": "genderang tradisional masyarakat Miao"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini ditetapkan menurut istilah matahari 立秋, bukan tanggal lunar tertentu. Karena itu tanggal_lunar diisi null. 立秋 biasanya jatuh sekitar 7–8 Agustus dalam kalender Gregorian; kegiatan lokal berlangsung mengikuti hari 立秋 dan penentuan秋场 di komunitas setempat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 农历二十四节气（苗族赶秋）: https://www.ihchina.cn/project_details/15065/; China ICH, 苗族赶秋: https://www.ihchina.cn/Article/Index/detail?id=6998; Hunan Provincial Government, 苗族“赶秋节”习俗: https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685341.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 7–8 Agustus, mengikuti istilah matahari 立秋; tanggal tepat berubah tiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menentukan秋场 berdasarkan lokasi pasar atau tempat berkumpul yang digunakan pada tahun tersebut.",
+          "daerah": "Huayuan, Fenghuang, Jishou, dan wilayah Miao di Xiangxi, Hunan"
+        },
+        {
+          "kegiatan": "Mengadakan祭祖 dan upacara penyambutan tamu sebelum rangkaian hiburan.",
+          "daerah": "Komunitas Miao di Huayuan, Xiangxi"
+        },
+        {
+          "kegiatan": "Memainkan秋千 atau 八人秋, ayunan tradisional yang dapat digunakan beberapa orang sambil bernyanyi.",
+          "daerah": "Sejumlah desa Miao di Xiangxi, Hunan"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian gunung, genderang Miao, tarian, permainan rakyat, dan kegiatan olahraga tradisional.",
+          "daerah": "Huayuan dan wilayah Miao sekitar Xiangxi; variasi acara antarkota"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Hidangan jamuan masyarakat Miao di Xiangxi; bukan hidangan wajib seluruh lokasi赶秋"
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi bercita rasa asam",
+          "daerah": "Kuliner sebagian komunitas Miao di Hunan barat; tidak khusus untuk festival"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging yang diawetkan atau diasap",
+          "daerah": "Kuliner rumah tangga Miao di Xiangxi"
+        }
+      ],
+      "makna_filosofis": "Perayaan pada pergantian musim menautkan siklus alam dan pertanian dengan kehidupan sosial. Nyanyian, permainan, serta pertemuan kaum muda juga menjadi cara komunitas mempertahankan hubungan dan mewariskan seni lokal.",
+      "variasi_daerah": "赶秋 terutama dikenal di Huayuan, Hunan barat, tetapi juga tersebar di Fenghuang, Jishou, Baojing, Guzhang, Luxi, serta komunitas Miao di Guizhou, Chongqing, dan Hubei. Bentuk kegiatan dan skala acara berbeda menurut tempat."
+    },
+    {
+      "id": "FT-078",
+      "kategori": "FT",
+      "hanzi": "壮族蚂虫另节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhuàng zú mǎ chóng lìng jié",
+      "arti_harfiah": "Festival Katak masyarakat Zhuang.",
+      "makna": "Perayaan tradisional masyarakat Zhuang di kawasan Sungai Hongshui, Guangxi, yang berpusat pada penghormatan terhadap katak, disebut 蚂虫另 dalam istilah setempat. Rangkaian ritual, nyanyian, dan tarian katak mengungkapkan harapan akan hujan yang cukup, panen melimpah, serta kesejahteraan manusia dan ternak.",
+      "asal_usul": "Menurut kepercayaan rakyat di kawasan Hongshui, katak dikaitkan dengan kekuatan yang mengatur hujan dan kesuburan. Komunitas membangun亭 atau tempat ritual untuk menghormati katak. Perayaan berkembang menjadi rangkaian upacara dan pertunjukan yang diwariskan antargenerasi; penjelasan mitologis ini merupakan kepercayaan lokal, bukan pernyataan ilmiah.",
+      "contoh": [
+        {
+          "hanzi": "蚂虫另节是壮族的传统节日。",
+          "pinyin": "mǎ chóng lìng jié shì zhuàng zú de chuán tǒng jié rì",
+          "id": "Festival Katak merupakan perayaan tradisional masyarakat Zhuang."
+        },
+        {
+          "hanzi": "人们跳蚂虫另舞。",
+          "pinyin": "rén men tiào mǎ chóng lìng wǔ",
+          "id": "Orang-orang menarikan tarian katak."
+        },
+        {
+          "hanzi": "大家祈求风调雨顺。",
+          "pinyin": "dà jiā qí qiú fēng tiáo yǔ shùn",
+          "id": "Semua orang memohon cuaca dan hujan yang mendukung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "蚂虫另",
+          "pinyin": "mǎ chóng lìng",
+          "id": "sebutan lokal Zhuang untuk katak; karakter terakhir ditulis dengan radikal serangga"
+        },
+        {
+          "hanzi": "蚂虫另亭",
+          "pinyin": "mǎ chóng lìng tíng",
+          "id": "bangunan atau tempat ritual untuk menghormati katak"
+        },
+        {
+          "hanzi": "蚂虫另舞",
+          "pinyin": "mǎ chóng lìng wǔ",
+          "id": "tarian yang menirukan gerak katak"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di komunitas Zhuang sepanjang Sungai Hongshui, Guangxi, rangkaian perayaan umumnya berlangsung dari 正月初一 hingga 二月初二. Karena merupakan rentang beberapa minggu, bukan satu tanggal-hari tunggal, tanggal_lunar diisi null. Jadwal rinci dapat berbeda menurut desa.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 壮族蚂虫另节: https://www.ihchina.cn/project_details/14956.html; China ICH, 字里拾“遗”丨这些关于节庆习俗非遗项目的小知识: https://www.ihchina.cn/project_details/26006.html; China ICH, 国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/project.html?cid=450000&tid=10",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Berlangsung sekitar Tahun Baru Imlek hingga hari kedua bulan kedua lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kepercayaan populer di kawasan Hongshui menyebut dewi katak sebagai penguasa hujan, bukan Raja Naga. Masyarakat menghormati katak agar hujan dan panen berjalan baik. Kisah ini dicatat sebagai kepercayaan rakyat setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mencari atau menemukan simbol katak sebagai tahap awal rangkaian ritual.",
+          "daerah": "Desa-desa Zhuang di sepanjang Sungai Hongshui, Guangxi"
+        },
+        {
+          "kegiatan": "Melaksanakan penghormatan dan persembahan kepada katak melalui tahapan ritual komunitas.",
+          "daerah": "Kawasan Hongshui, terutama wilayah Hechi, Guangxi"
+        },
+        {
+          "kegiatan": "Mengadakan prosesi pemakaman simbolis katak sebagai bagian dari urutan ritual tradisional.",
+          "daerah": "Sejumlah desa Zhuang di Guangxi barat laut"
+        },
+        {
+          "kegiatan": "Menarikan tarian yang meniru gerakan katak dan menyanyikan lagu 蚂虫另 bersama iringan musik.",
+          "daerah": "Komunitas Zhuang di tepi Sungai Hongshui"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "Makanan perayaan yang dikenal di sejumlah komunitas Zhuang Guangxi; bukan menu ritual yang diwajibkan khusus dalam semua desa"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "penganan ketan tumbuk",
+          "daerah": "Kuliner tradisional masyarakat Zhuang di Guangxi"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras",
+          "daerah": "Minuman jamuan dalam pertemuan masyarakat pedesaan Guangxi"
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan hubungan simbolis masyarakat agraris dengan air, hujan, dan kesuburan. Tarian serta nyanyian menjadi media untuk mengingat cerita komunitas dan memperkuat kerja sama sosial.",
+      "variasi_daerah": "Tradisi terutama tersebar di desa-desa Zhuang sepanjang Sungai Hongshui di Guangxi barat laut. Rincian tahap ritual, keberadaan亭, dan intensitas perayaan berbeda menurut desa; sebagian praktik sempat melemah dan kemudian dipulihkan."
+    },
+    {
+      "id": "FT-079",
+      "kategori": "FT",
+      "hanzi": "宾阳炮龙节",
+      "hanzi_tradisional": null,
+      "pinyin": "bīn yáng pào lóng jié",
+      "arti_harfiah": "Festival Naga Petasan Binyang.",
+      "makna": "Perayaan rakyat di Kabupaten Binyang, Guangxi, yang menampilkan tarian naga di tengah ledakan petasan. Tradisi ini memadukan unsur budaya Han dan Zhuang serta menjadi acara khas setelah Tahun Baru Imlek. Warga mengaitkannya dengan harapan keberuntungan dan kemakmuran.",
+      "asal_usul": "Menurut legenda populer setempat, pada masa Song, Jenderal Di Qing menggunakan naga dari jerami dan bunyi ledakan bambu ketika bergerak di kawasan Kunlun Pass. Cerita tersebut menjadi salah satu narasi asal-usul festival. Sumber warisan budaya mencatat tradisi ini berkembang sejak masa Song-Yuan dan menjadi matang pada akhir Qing hingga awal Republik.",
+      "contoh": [
+        {
+          "hanzi": "宾阳炮龙节很热闹。",
+          "pinyin": "bīn yáng pào lóng jié hěn rè nào",
+          "id": "Festival Naga Petasan Binyang sangat meriah."
+        },
+        {
+          "hanzi": "人们舞龙迎接新年。",
+          "pinyin": "rén men wǔ lóng yíng jiē xīn nián",
+          "id": "Orang-orang menarikan naga untuk menyambut tahun baru."
+        },
+        {
+          "hanzi": "鞭炮声中，龙队走过街道。",
+          "pinyin": "biān pào shēng zhōng lóng duì zǒu guò jiē dào",
+          "id": "Di tengah bunyi petasan, rombongan naga melintasi jalan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "炮龙",
+          "pinyin": "pào lóng",
+          "id": "naga yang diarak di tengah ledakan petasan"
+        },
+        {
+          "hanzi": "舞龙",
+          "pinyin": "wǔ lóng",
+          "id": "tarian naga"
+        },
+        {
+          "hanzi": "炮仗",
+          "pinyin": "pào zhàng",
+          "id": "petasan atau bahan ledak perayaan tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "nasihat_hidup",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Binyang, kegiatan utama炮龙舞 secara tradisional ditetapkan pada 农历正月十一, dalam rangkaian perayaan Tahun Baru yang dapat berlangsung sekitar 正月初十至十五. Tanggal_lunar mencatat hari utama, bukan seluruh rentang acara.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 宾阳炮龙节: https://www.ihchina.cn/project_details/15095.html; State Council/China ICH, 第二批国家级非物质文化遗产名录: https://www.ihchina.cn/Article/Index/detail?id=11664",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十一",
+      "tanggal_masehi_kira_kira": "Sekitar Februari; tanggal Gregorian berubah mengikuti Tahun Baru Imlek.",
+      "asal_usul_legenda": "Versi populer mengisahkan Jenderal Di Qing pada masa Song yang menggunakan naga jerami dan bunyi ledakan bambu untuk mengelabui lawan di sekitar Kunlun Pass. Cerita ini merupakan legenda asal-usul yang hidup di Binyang, bukan bukti sejarah yang memastikan seluruh detail peristiwa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membuat dan menghias rangka naga yang akan dibawa dalam prosesi.",
+          "daerah": "Kabupaten Binyang, Nanning, Guangxi"
+        },
+        {
+          "kegiatan": "Mengarak naga melalui jalan dan ruang publik dengan iringan tabuhan serta petasan.",
+          "daerah": "Kota Binyang dan desa-desa sekitarnya"
+        },
+        {
+          "kegiatan": "Warga dan pengunjung menyaksikan tarian naga sebagai bagian dari perayaan Tahun Baru.",
+          "daerah": "Binyang, Guangxi"
+        },
+        {
+          "kegiatan": "Mengadakan kegiatan budaya dan pertemuan masyarakat dalam rangkaian perayaan setelah Imlek.",
+          "daerah": "Kabupaten Binyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "白切鸡",
+          "pinyin": "bái qiē jī",
+          "id": "ayam rebus yang dipotong dan disajikan dengan saus",
+          "daerah": "Hidangan jamuan Guangxi; bukan sajian wajib khusus炮龙节"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "penganan ketan tumbuk",
+          "daerah": "Penganan perayaan yang dijumpai di sejumlah komunitas Guangxi"
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "kue beras untuk perayaan tahun baru",
+          "daerah": "Makanan musiman Tahun Baru di berbagai wilayah Tiongkok selatan; bukan makanan eksklusif Binyang"
+        }
+      ],
+      "makna_filosofis": "Naga menjadi lambang keberuntungan dan daya hidup dalam kebudayaan setempat. Prosesi yang melibatkan warga secara luas memperkuat identitas daerah dan rasa kebersamaan pada awal tahun.",
+      "variasi_daerah": "炮龙节 secara khusus merujuk pada tradisi Binyang di Guangxi. Tarian naga dan petasan juga ditemukan dalam perayaan lain di Tiongkok, tetapi bentuk prosesi dan tanggal Binyang tidak boleh dianggap mewakili semua tradisi naga."
+    },
+    {
+      "id": "FT-080",
+      "kategori": "FT",
+      "hanzi": "渔民开洋谢洋节",
+      "hanzi_tradisional": null,
+      "pinyin": "yú mín kāi yáng xiè yáng jié",
+      "arti_harfiah": "Festival Nelayan Berangkat Melaut dan Bersyukur kepada Laut.",
+      "makna": "Rangkaian tradisi pesisir yang terdiri atas 开洋节, ritual sebelum kapal berangkat melaut untuk memohon keselamatan dan hasil tangkapan, serta 谢洋节, ungkapan syukur setelah nelayan pulang dengan selamat. Tradisi ini berpusat pada penghormatan kepada laut dan dewa pelindung pelayaran.",
+      "asal_usul": "Tradisi ini berkembang di komunitas nelayan pesisir Zhejiang dan Shandong. Di Xiangshan, catatan lokal menyebut sejarahnya telah berlangsung lebih dari seribu tahun. Bentuk ritual berbeda menurut pelabuhan dan komunitas, tetapi umumnya menggabungkan persembahan, doa, prosesi, dan seni pertunjukan rakyat.",
+      "contoh": [
+        {
+          "hanzi": "渔民出海前举行开洋节。",
+          "pinyin": "yú mín chū hǎi qián jǔ xíng kāi yáng jié",
+          "id": "Nelayan mengadakan ritual Ka yang sebelum pergi melaut."
+        },
+        {
+          "hanzi": "平安归来后，人们举行谢洋节。",
+          "pinyin": "píng ān guī lái hòu rén men jǔ xíng xiè yáng jié",
+          "id": "Setelah pulang dengan selamat, masyarakat mengadakan perayaan syukur kepada laut."
+        },
+        {
+          "hanzi": "大家祈求出海平安、鱼虾丰收。",
+          "pinyin": "dà jiā qí qiú chū hǎi píng ān yú xiā fēng shōu",
+          "id": "Semua orang memohon keselamatan saat melaut dan hasil ikan serta udang yang melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "开洋",
+          "pinyin": "kāi yáng",
+          "id": "ritual sebelum musim atau kegiatan melaut dimulai"
+        },
+        {
+          "hanzi": "谢洋",
+          "pinyin": "xiè yáng",
+          "id": "ritual syukur setelah kembali dari laut"
+        },
+        {
+          "hanzi": "祭海",
+          "pinyin": "jì hǎi",
+          "id": "upacara penghormatan atau persembahan kepada laut"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "hewan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 开洋、谢洋. Di Xiangshan dan Daishan, ritual mengikuti awal dan akhir musim penangkapan ikan serta jadwal komunitas pelabuhan; di sejumlah lokasi Shandong,祭海 terkait dengan 谷雨 atau tanggal lokal lain. Karena itu tanggal_lunar diisi null dan tanggal aktual harus dibedakan menurut daerah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 渔民开洋、谢洋节: https://www.ihchina.cn/ccr_detail/15089/; Ningbo Intangible Cultural Heritage Network, 渔民开洋节、谢洋节: https://www.ihningbo.cn/directory/show/24; Ministry of Culture and Tourism, 第一批国家级非物质文化遗产名录: https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694679.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Mengikuti awal dan akhir musim penangkapan ikan; waktu berbeda menurut pelabuhan dan komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan祭海 dan persembahan sebelum kapal berangkat untuk memohon keselamatan serta hasil tangkapan.",
+          "daerah": "Xiangshan dan Daishan, Zhejiang"
+        },
+        {
+          "kegiatan": "Mengadakan谢洋 setelah kapal kembali dengan selamat sebagai ungkapan syukur kepada laut.",
+          "daerah": "Komunitas nelayan pesisir Zhejiang, termasuk Xiangshan"
+        },
+        {
+          "kegiatan": "Menyelenggarakan prosesi, pertunjukan seni rakyat, dan arak-arakan yang berkaitan dengan pemujaan Mazu di beberapa komunitas.",
+          "daerah": "Dongmen Island dan pelabuhan Shipu, Xiangshan, Zhejiang"
+        },
+        {
+          "kegiatan": "Mengadakan祭海 sekitar 谷雨 sebagai waktu tradisional menjelang kegiatan penangkapan ikan di perairan setempat.",
+          "daerah": "Yuanqiang Village, Rongcheng, Shandong; praktik ini berbeda dari jadwal Zhejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "海鲜",
+          "pinyin": "hǎi xiān",
+          "id": "hidangan hasil laut",
+          "daerah": "Kuliner komunitas nelayan pesisir Zhejiang dan Shandong; jenis tangkapan berbeda menurut musim"
+        },
+        {
+          "hanzi": "鱼丸",
+          "pinyin": "yú wán",
+          "id": "bakso ikan",
+          "daerah": "Kuliner pesisir Zhejiang, termasuk kawasan Ningbo dan Xiangshan"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras",
+          "daerah": "Minuman jamuan dalam sejumlah komunitas pesisir; bukan persembahan wajib semua lokasi"
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan ketergantungan kehidupan nelayan pada laut dan ketidakpastian pelayaran. Doa sebelum berangkat dan syukur setelah pulang memperkuat solidaritas komunitas serta rasa hormat terhadap alam.",
+      "variasi_daerah": "Tradisi tersebar di Xiangshan, Daishan, Rongcheng, Rizhao, dan Jimo. Di Zhejiang, istilah开洋 dan谢洋 merujuk pada dua tahap yang saling melengkapi; di Shandong, beberapa祭海 memiliki waktu dan tata cara lokal seperti ritual sekitar 谷雨 di Yuanqiang."
+    }
+  ]
+}
