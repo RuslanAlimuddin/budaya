@@ -47,8 +47,7 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "keluarga",
-        "lainnya"
+        "keluarga"
       ],
       "tingkat": "menengah",
       "catatan": "Tanggalnya mengikuti kalender Dai, bukan kalender lunar Tiongkok; karena itu tanggal_lunar diisi null. Rentang Masehi sekitar pertengahan April. Bentuk acara dan tanggal resmi dapat berbeda antara Xishuangbanna dan Dehong. 泼水粑粑 adalah makanan khas yang terdokumentasi di komunitas Dai Dehong, bukan hidangan wajib semua daerah Dai.",
@@ -195,23 +194,6 @@
       "arti_harfiah": "Pertemuan atau perayaan hiburan",
       "makna": "Perayaan tradisional masyarakat Mongol yang menampilkan olahraga, seni pertunjukan, dan pertemuan komunitas padang rumput. Di Mongolia Dalam, acara Naadam diselenggarakan di berbagai daerah dengan jadwal lokal yang dapat berbeda.",
       "asal_usul": "那达慕 berakar pada kehidupan masyarakat Mongol di padang rumput dan tradisi berkumpul untuk perlombaan serta perayaan. Tiga perlombaan yang paling dikenal ialah gulat Mongol, pacuan kuda, dan panahan. Tradisi ini berkembang bersama kehidupan pastoral, pertemuan antarkomunitas, dan perayaan musim panas; tidak tepat menganggap semua festival Naadam di berbagai wilayah memiliki satu jadwal atau format yang identik.",
-      "conto例": [
-        {
-          "hanzi": "那达慕是蒙古族重要的传统盛会。",
-          "pinyin": "nà dá mù shì Měng gǔ zú zhòng yào de chuán tǒng shèng huì.",
-          "id": "Naadam merupakan perayaan tradisional penting masyarakat Mongol."
-        },
-        {
-          "hanzi": "运动员在那达慕上参加摔跤比赛。",
-          "pinyin": "yùn dòng yuán zài nà dá mù shàng cān jiā shuāi jiāo bǐ sài.",
-          "id": "Para atlet mengikuti pertandingan gulat dalam festival Naadam."
-        },
-        {
-          "hanzi": "游客可以欣赏赛马、射箭和民族歌舞。",
-          "pinyin": "yóu kè kě yǐ xīn shǎng sài mǎ, shè jiàn hé mín zú gē wǔ.",
-          "id": "Wisatawan dapat menyaksikan pacuan kuda, panahan, serta nyanyian dan tarian etnis."
-        }
-      ],
       "kata_kunci": [
         {
           "hanzi": "搏克",
@@ -282,7 +264,24 @@
         }
       ],
       "makna_filosofis": "Naadam menegaskan keterampilan, keberanian, ketangkasan, dan kebersamaan masyarakat padang rumput. Tradisi ini juga menjadi sarana meneruskan olahraga, musik, dan identitas budaya Mongol kepada generasi berikutnya.",
-      "variasi_daerah": "Di Mongolia Dalam, festival diselenggarakan oleh liga, panji, dan kota pada tanggal yang berbeda. Tiga perlombaan utama tetap menjadi ciri Naadam, tetapi skala acara, pertunjukan, dan jamuan lokal bervariasi."
+      "variasi_daerah": "Di Mongolia Dalam, festival diselenggarakan oleh liga, panji, dan kota pada tanggal yang berbeda. Tiga perlombaan utama tetap menjadi ciri Naadam, tetapi skala acara, pertunjukan, dan jamuan lokal bervariasi.",
+      "contoh": [
+        {
+          "hanzi": "那达慕是蒙古族重要的传统盛会。",
+          "pinyin": "nà dá mù shì Měng gǔ zú zhòng yào de chuán tǒng shèng huì.",
+          "id": "Naadam merupakan perayaan tradisional penting masyarakat Mongol."
+        },
+        {
+          "hanzi": "运动员在那达慕上参加摔跤比赛。",
+          "pinyin": "yùn dòng yuán zài nà dá mù shàng cān jiā shuāi jiāo bǐ sài.",
+          "id": "Para atlet mengikuti pertandingan gulat dalam festival Naadam."
+        },
+        {
+          "hanzi": "游客可以欣赏赛马、射箭和民族歌舞。",
+          "pinyin": "yóu kè kě yǐ xīn shǎng sài mǎ, shè jiàn hé mín zú gē wǔ.",
+          "id": "Wisatawan dapat menyaksikan pacuan kuda, panahan, serta nyanyian dan tarian etnis."
+        }
+      ]
     },
     {
       "id": "FT-014",
