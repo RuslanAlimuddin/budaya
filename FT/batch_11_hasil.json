@@ -1,0 +1,510 @@
+{
+  "entri": [
+    {
+      "id": "FT-051",
+      "kategori": "FT",
+      "hanzi": "壮族侬峒节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhuàng zú nóng dòng jié",
+      "arti_harfiah": "Festival Nongdong masyarakat Zhuang; 侬峒 merujuk pada perayaan dan pertemuan masyarakat dalam satu 峒.",
+      "makna": "Perayaan tradisional masyarakat Zhuang yang diselenggarakan menurut komunitas atau wilayah 峒. Kegiatannya menggabungkan penghormatan dan doa, pertemuan sosial, nyanyian berbalasan, perdagangan, serta hiburan rakyat.",
+      "asal_usul": "侬峒节 berkembang sebagai kegiatan berkala masyarakat Zhuang yang berpusat pada satuan permukiman dan ruang pertanian. Makna 侬峒 berkaitan dengan kegiatan menyelenggarakan pertemuan dalam suatu 峒; tradisinya menghubungkan ritual, hubungan sosial, dan aktivitas ekonomi desa.",
+      "contoh": [
+        {
+          "hanzi": "侬峒节是壮族的传统节庆活动。",
+          "pinyin": "nóng dòng jié shì zhuàng zú de chuán tǒng jié qìng huó dòng",
+          "id": "Festival Nongdong adalah perayaan tradisional masyarakat Zhuang."
+        },
+        {
+          "hanzi": "村民在侬峒节期间对唱山歌。",
+          "pinyin": "cūn mín zài nóng dòng jié qī jiān duì chàng shān gē",
+          "id": "Warga desa saling membalas nyanyian rakyat selama Festival Nongdong."
+        },
+        {
+          "hanzi": "节庆活动也包括集市和文体娱乐。",
+          "pinyin": "jié qìng huó dòng yě bāo kuò jí shì hé wén tǐ yú lè",
+          "id": "Kegiatan festival juga mencakup pasar dan hiburan budaya serta olahraga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "侬峒",
+          "pinyin": "nóng dòng",
+          "id": "perayaan komunitas berbasis satuan permukiman"
+        },
+        {
+          "hanzi": "出峒",
+          "pinyin": "chū dòng",
+          "id": "mengikuti atau menghadiri perayaan di 峒"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "bernyanyi secara berbalasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "侬峒节 diselenggarakan secara berkala oleh komunitas Zhuang berdasarkan satuan 峒. Sumber ICH menyebut perayaan terutama berlangsung pada musim semi dan musim gugur; Januari hingga April kalender lunar merupakan periode yang paling umum, sementara sebagian kecil berlangsung pada musim gugur. Tidak ada satu tanggal-hari baku untuk semua lokasi, sehingga tanggal_lunar null. Wilayah inti yang terdokumentasi mencakup Longzhou, Daxin, Tiandeng, dan Jiangzhou di Chongzuo, Guangxi, serta Funing di Yunnan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/23610.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya musim semi (terutama sekitar Januari–April kalender lunar) dan sebagian pada musim gugur; tanggal Masehi berubah menurut tahun serta jadwal komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan ritual penghormatan dan doa untuk memohon berkah serta keselamatan komunitas.",
+          "daerah": "Komunitas Zhuang di Longzhou dan Daxin, Chongzuo, Guangxi"
+        },
+        {
+          "kegiatan": "Berkumpul untuk saling berkenalan, mempererat hubungan antarkeluarga, dan menjalin pertemanan.",
+          "daerah": "Berbagai 峒 di Longzhou, Daxin, Tiandeng, dan Jiangzhou, Guangxi"
+        },
+        {
+          "kegiatan": "Menyanyikan lagu rakyat secara berbalasan.",
+          "daerah": "Komunitas Zhuang di wilayah penyelenggara 侬峒节"
+        },
+        {
+          "kegiatan": "Mengadakan perdagangan, pasar rakyat, serta kegiatan olahraga dan hiburan.",
+          "daerah": "Perayaan 侬峒节 di Guangxi barat daya dan Funing, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "Makanan tradisional Zhuang di Guangxi; bukan hidangan wajib setiap 侬峒节"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "Komunitas Zhuang di Guangxi; variasi bentuk dan penyajian menurut daerah"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras tradisional",
+          "daerah": "Jamuan komunitas Zhuang di Guangxi; resep berbeda antarkeluarga"
+        }
+      ],
+      "makna_filosofis": "侬峒节 memperlihatkan bahwa kehidupan desa dibangun melalui ritual bersama, perjumpaan, pertukaran ekonomi, dan nyanyian. Perayaan ini memperkuat solidaritas dalam komunitas lokal.",
+      "variasi_daerah": "Pelaksanaan mengikuti komunitas 峒 dan jadwal lokal, bukan satu tanggal nasional. Inti tradisi tersebar di beberapa wilayah Chongzuo, Guangxi, dan Funing, Yunnan; bentuk acara serta musim pelaksanaan dapat berbeda."
+    },
+    {
+      "id": "FT-052",
+      "kategori": "FT",
+      "hanzi": "秀山苗族羊马节",
+      "hanzi_tradisional": null,
+      "pinyin": "xiù shān miáo zú yáng mǎ jié",
+      "arti_harfiah": "Festival Domba dan Kuda masyarakat Miao di Xiushan.",
+      "makna": "Perayaan tradisional komunitas Miao di Xiushan, Chongqing, untuk mengenang dan membalas budi sayuran, buah-buahan, domba, dan kuda yang menurut tradisi lisan membantu leluhur mereka lolos dari bahaya saat migrasi. Perayaan memadukan ritual penghormatan, nyanyian, tari, pasar, dan jamuan bersama.",
+      "asal_usul": "Menurut kisah yang dituturkan dalam 《羊马古歌》, sayuran dan buah-buahan membantu menenangkan anak yang menangis, sementara domba dan kuda menimbulkan suara serta debu yang mengelabui para pengejar. Kisah ini merupakan legenda asal-usul yang diwariskan komunitas setempat, bukan fakta sejarah yang telah diverifikasi secara independen.",
+      "contoh": [
+        {
+          "hanzi": "羊马节是秀山苗族的重要传统节日。",
+          "pinyin": "yáng mǎ jié shì xiù shān miáo zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Yangma adalah perayaan tradisional penting masyarakat Miao di Xiushan."
+        },
+        {
+          "hanzi": "人们在菜园里祭拜菜娘神。",
+          "pinyin": "rén men zài cài yuán lǐ jì bài cài niáng shén",
+          "id": "Orang-orang melakukan penghormatan kepada Dewi Sayuran di kebun."
+        },
+        {
+          "hanzi": "节日期间，大家一起唱古歌和跳舞。",
+          "pinyin": "jié rì qī jiān dà jiā yī qǐ chàng gǔ gē hé tiào wǔ",
+          "id": "Selama festival, semua orang menyanyikan lagu kuno dan menari bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "羊马古歌",
+          "pinyin": "yáng mǎ gǔ gē",
+          "id": "nyanyian kuno tentang domba dan kuda"
+        },
+        {
+          "hanzi": "报菜节",
+          "pinyin": "bào cài jié",
+          "id": "hari penghormatan kepada sayuran"
+        },
+        {
+          "hanzi": "菜娘神",
+          "pinyin": "cài niáng shén",
+          "id": "dewi pelindung sayuran"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini khususnya diwariskan oleh kelompok Miao setempat, terutama lima marga Wu, Long, Liao, Shi, dan Ma di wilayah pegunungan Chuanhe Gai, Xiushan, Chongqing; jangan digeneralisasi kepada seluruh masyarakat Miao. Sumber ICH mencatat tanggal lunar 四月二十六 sebagai 报菜节, lalu 羊马节 diadakan pada hari pertama bersiklus cabang bumi 午 atau 未 setelahnya. Karena hari perayaan utama bergantung pada hari 午/未 yang jatuh setelah tanggal tersebut, tanggal_lunar diisi null dan aturan pemilihan hari dijelaskan di sini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/23611/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar bulan lunar keempat; hari utama ditentukan menurut hari 午 atau 未 setelah tanggal lunar 26, sehingga tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer menurut 《羊马古歌》: leluhur kelompok Miao setempat selamat dari pengejaran berkat bantuan sayuran, buah-buahan, domba, dan kuda; festival kemudian menjadi ungkapan terima kasih kepada unsur-unsur tersebut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada tanggal lunar 26 bulan keempat, keluarga melakukan penghormatan kepada 菜娘神 di pintu kebun sayur, lalu membawa hasil kebun untuk persembahan di rumah.",
+          "daerah": "Komunitas Miao di Shiti, khususnya Desa Bao'an, Xiushan, Chongqing"
+        },
+        {
+          "kegiatan": "Melakukan penghormatan kepada dewa domba dan kuda; hewan dibiarkan merumput di lereng sekitar tanpa diusir ketika memakan tanaman.",
+          "daerah": "Komunitas Miao di kawasan Chuanhe Gai, Xiushan, Chongqing"
+        },
+        {
+          "kegiatan": "Menyiapkan gerbang hias, altar, persembahan, serta ornamen domba dan kuda untuk menyambut kerabat dan tamu.",
+          "daerah": "Desa Bao'an dan desa penyelenggara di Shiti, Xiushan"
+        },
+        {
+          "kegiatan": "Menyanyikan 《羊马古歌》, menampilkan tari domba-kuda dan tari sayuran, serta pertunjukan rakyat.",
+          "daerah": "Kelompok Miao setempat di Xiushan; terutama Desa Bao'an, Shiti"
+        },
+        {
+          "kegiatan": "Mengadakan pasar dan jamuan bersama, termasuk makan bersama dalam format meja panjang.",
+          "daerah": "Lapangan perayaan 羊马节 di komunitas Miao Xiushan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "刨汤",
+          "pinyin": "páo tāng",
+          "id": "hidangan kuah atau jamuan daging babi segar",
+          "daerah": "Jamuan komunal 羊马节 di Xiushan menurut sumber ICH"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue beras ketan tumbuk",
+          "daerah": "Makanan persiapan jamuan masyarakat Miao di Xiushan; bukan menu wajib yang seragam"
+        },
+        {
+          "hanzi": "时令蔬果",
+          "pinyin": "shí lìng shū guǒ",
+          "id": "sayuran dan buah-buahan musiman",
+          "daerah": "Komunitas Miao setempat; unsur simbolis penting dalam kisah dan ritual 羊马节"
+        }
+      ],
+      "makna_filosofis": "Festival ini mengungkapkan rasa terima kasih kepada alam dan hewan yang dipandang berjasa dalam keselamatan leluhur. Tradisi tersebut menguatkan ingatan kolektif, hubungan antarkeluarga, dan penghormatan terhadap kehidupan.",
+      "variasi_daerah": "Praktik paling terdokumentasi berada di Desa Bao'an, Shiti, dan wilayah sekitar Chuanhe Gai. Tanggal utama mengikuti siklus 午/未 setelah 报菜节, sehingga tidak boleh ditulis sebagai satu hari lunar tetap."
+    },
+    {
+      "id": "FT-053",
+      "kategori": "FT",
+      "hanzi": "德昂族浇花节",
+      "hanzi_tradisional": null,
+      "pinyin": "dé áng zú jiāo huā jié",
+      "arti_harfiah": "Festival Menyiram Bunga masyarakat De'ang.",
+      "makna": "Perayaan tahunan masyarakat De'ang di Prefektur Dehong, Yunnan, yang memadukan ritual Buddhis, penghormatan kepada Buddha, pengambilan air, nyanyian, tarian, serta pertemuan komunitas. Air dan bunga digunakan dalam rangkaian doa untuk keselamatan serta kesejahteraan pada tahun mendatang.",
+      "asal_usul": "浇花节 berkembang dalam kehidupan keagamaan dan sosial masyarakat De'ang. Upacara di rumah ibadah Buddha dan kegiatan mengambil air dari sumur atau mata air menjadi bagian penting tradisi yang diwariskan komunitas.",
+      "contoh": [
+        {
+          "hanzi": "浇花节是德昂族一年一度的传统节日。",
+          "pinyin": "jiāo huā jié shì dé áng zú yī nián yī dù de chuán tǒng jié rì",
+          "id": "Festival Jiaohua adalah perayaan tradisional tahunan masyarakat De'ang."
+        },
+        {
+          "hanzi": "人们带着鲜花和清水来到奘房。",
+          "pinyin": "rén men dài zhe xiān huā hé qīng shuǐ lái dào zàng fáng",
+          "id": "Orang-orang membawa bunga segar dan air bersih ke rumah ibadah."
+        },
+        {
+          "hanzi": "青年们随着象脚鼓的节奏跳舞。",
+          "pinyin": "qīng nián men suí zhe xiàng jiǎo gǔ de jié zòu tiào wǔ",
+          "id": "Para pemuda menari mengikuti irama genderang kaki gajah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "奘房",
+          "pinyin": "zàng fáng",
+          "id": "rumah ibadah atau wihara masyarakat De'ang"
+        },
+        {
+          "hanzi": "象脚鼓",
+          "pinyin": "xiàng jiǎo gǔ",
+          "id": "genderang kaki gajah"
+        },
+        {
+          "hanzi": "堆沙舞",
+          "pinyin": "duī shā wǔ",
+          "id": "tarian menumpuk pasir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kepercayaan",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Menurut sumber ICH, 浇花节 dimulai pada hari ketujuh setelah 清明节 dan berlangsung sekitar tiga hari. Karena tanggal ditentukan relatif terhadap istilah matahari Qingming, bukan hari tetap kalender lunar Tiongkok, tanggal_lunar wajib null. Perayaan terutama terdokumentasi di kalangan masyarakat De'ang di Prefektur Dehong, Yunnan. Rincian ritual dapat berbeda antardesa.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15100.html ; China ICH: https://www.ihchina.cn/search_result/order/0/p/1311.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 11–13 April, yaitu hari ketujuh setelah Qingming yang biasanya jatuh pada 4–6 April; berlangsung sekitar tiga hari. Tanggal aktual bergeser mengikuti kalender matahari dan tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengenakan pakaian tradisional, membawa air bersih dari sumur, makanan, dan bunga menuju 奘房.",
+          "daerah": "Komunitas De'ang di Prefektur Dehong, Yunnan"
+        },
+        {
+          "kegiatan": "Mengikuti upacara penghormatan dan pemandian rupang Buddha dengan air serta bunga.",
+          "daerah": "奘房 atau wihara di desa-desa De'ang, Dehong"
+        },
+        {
+          "kegiatan": "Menabuh 象脚鼓 dan menampilkan 堆沙舞 sebagai bagian dari kegiatan komunal.",
+          "daerah": "Komunitas De'ang di Dehong; susunan pertunjukan mengikuti desa"
+        },
+        {
+          "kegiatan": "Menyajikan makanan persembahan, membaca doa atau syair ritual, kemudian makan bersama.",
+          "daerah": "Wihara dan komunitas desa De'ang di Dehong"
+        },
+        {
+          "kegiatan": "Berjalan bersama menuju sumur atau mata air untuk mengambil air dengan upacara persembahan; pemuda dapat mengadakan nyanyian dan tari.",
+          "daerah": "Desa-desa De'ang di Prefektur Dehong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak dalam bambu",
+          "daerah": "Tradisi kuliner masyarakat De'ang dan kelompok sekitar di Yunnan; bukan sajian wajib khusus 浇花节"
+        },
+        {
+          "hanzi": "酸茶",
+          "pinyin": "suān chá",
+          "id": "teh asam fermentasi",
+          "daerah": "Masyarakat De'ang di Dehong; produk budaya pangan khas, bukan menu wajib upacara"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Jamuan dan makanan tradisional komunitas De'ang di Dehong; bentuk penyajian bervariasi"
+        }
+      ],
+      "makna_filosofis": "Air dan bunga menjadi lambang penyucian, rasa hormat, dan harapan akan kehidupan yang baik. Kegiatan ritual serta kerja bersama memperkuat hubungan antara keyakinan, lingkungan, dan komunitas.",
+      "variasi_daerah": "Tradisi terutama diwariskan di komunitas De'ang di Dehong, Yunnan. Sumber resmi menyebut awal perayaan hari ketujuh setelah Qingming dan durasi tiga hari, tetapi rincian kegiatan serta pelaksanaannya dapat berbeda antardesa."
+    },
+    {
+      "id": "FT-054",
+      "kategori": "FT",
+      "hanzi": "塔塔尔族撒班节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǎ tǎ ěr zú sā bān jié",
+      "arti_harfiah": "Festival Sabantuy atau Festival Mata Bajak masyarakat Tatar.",
+      "makna": "Perayaan agraris masyarakat Tatar yang berhubungan dengan alat bajak dan siklus kerja pertanian. Festival menjadi ruang berkumpul, menampilkan makanan dan pakaian tradisional, musik, tari, permainan, serta pertandingan olahraga.",
+      "asal_usul": "Sumber ICH menghubungkan nama 撒班 dengan istilah Tatar untuk mata bajak. Perayaan berkembang sebagai kegiatan masyarakat setelah pekerjaan pertanian atau pada musim semi-musim panas, kemudian menjadi festival budaya yang menampilkan identitas dan tradisi Tatar.",
+      "contoh": [
+        {
+          "hanzi": "撒班节是塔塔尔族的传统农事节日。",
+          "pinyin": "sā bān jié shì tǎ tǎ ěr zú de chuán tǒng nóng shì jié rì",
+          "id": "Festival Sabantuy adalah perayaan agraris tradisional masyarakat Tatar."
+        },
+        {
+          "hanzi": "节日期间，人们举行体育比赛。",
+          "pinyin": "jié rì qī jiān rén men jǔ xíng tǐ yù bǐ sài",
+          "id": "Selama festival, orang-orang mengadakan pertandingan olahraga."
+        },
+        {
+          "hanzi": "大家穿着民族服装，欣赏音乐和舞蹈。",
+          "pinyin": "dà jiā chuān zhe mín zú fú zhuāng xīn shǎng yīn yuè hé wǔ dǎo",
+          "id": "Semua orang mengenakan pakaian etnis dan menikmati musik serta tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "犁铧",
+          "pinyin": "lí huá",
+          "id": "mata bajak"
+        },
+        {
+          "hanzi": "农事节日",
+          "pinyin": "nóng shì jié rì",
+          "id": "perayaan yang berkaitan dengan kegiatan pertanian"
+        },
+        {
+          "hanzi": "竞技",
+          "pinyin": "jìng jì",
+          "id": "pertandingan atau kompetisi olahraga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "olahraga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH membedakan keterangan umum bahwa festival kini berlangsung pada pertengahan hingga akhir Juni dengan pencatatan proyek perluasan di Qitai yang menyebut tanggal 20–25 Juni. Entri ini menggunakan jendela 20–25 Juni untuk konteks Qitai, bukan sebagai tanggal universal seluruh masyarakat Tatar. Perayaan juga tercatat di Urumqi, Tacheng, dan Ili, Xinjiang. Tanggalnya menggunakan kalender Masehi, bukan kalender lunar Tiongkok.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15102.html ; China ICH, proyek perluasan Qitai: https://www.ihchina.cn/project_details/15103.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Pertengahan hingga akhir Juni; di Qitai, Xinjiang, proyek ICH mencatat 20–25 Juni.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan pertemuan komunitas sebagai ungkapan syukur atas pekerjaan pertanian dan hasil musim tanam.",
+          "daerah": "Komunitas Tatar di Tacheng, Qitai, Urumqi, dan Ili, Xinjiang; waktu serta skala berbeda"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertandingan olahraga dan permainan tradisional sebagai acara utama festival.",
+          "daerah": "Perayaan Sabantuy masyarakat Tatar di Xinjiang"
+        },
+        {
+          "kegiatan": "Menampilkan musik, nyanyian, tarian, serta pakaian tradisional Tatar.",
+          "daerah": "Komunitas Tatar di Tacheng dan Qitai, Xinjiang"
+        },
+        {
+          "kegiatan": "Menyajikan makanan khas dan mengadakan jamuan serta pertemuan sosial.",
+          "daerah": "Keluarga dan komunitas Tatar di Xinjiang"
+        },
+        {
+          "kegiatan": "Mengadakan kegiatan budaya dan hiburan untuk memperkenalkan tradisi kepada generasi muda dan masyarakat sekitar.",
+          "daerah": "Lokasi perayaan Sabantuy di wilayah Tatar Xinjiang; program berubah menurut penyelenggara"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "恰克恰克",
+          "pinyin": "qià kè qià kè",
+          "id": "kue goreng kecil yang disatukan dengan madu; chak-chak",
+          "daerah": "Kuliner Tatar di Xinjiang; hidangan perayaan dan jamuan, bukan menu wajib setiap acara"
+        },
+        {
+          "hanzi": "三角包",
+          "pinyin": "sān jiǎo bāo",
+          "id": "pastri isi berbentuk segitiga",
+          "daerah": "Keluarga Tatar di Xinjiang; isian dan resep bervariasi"
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu",
+          "daerah": "Jamuan keluarga Tatar di Xinjiang; bukan hidangan khusus yang eksklusif untuk Sabantuy"
+        }
+      ],
+      "makna_filosofis": "Sabantuy menandai keterikatan masyarakat dengan kerja pertanian dan alat produksi, sekaligus mengubah kerja musiman menjadi kesempatan untuk saling bertemu. Pertandingan dan jamuan memperkuat identitas serta solidaritas komunitas Tatar.",
+      "variasi_daerah": "Festival tersebar di beberapa komunitas Tatar Xinjiang. Keterangan proyek umum menyebut perubahan waktu ke pertengahan–akhir Juni, sedangkan Qitai memiliki rentang 20–25 Juni yang dicatat secara khusus. Isi acara dan makanan menyesuaikan komunitas setempat."
+    },
+    {
+      "id": "FT-055",
+      "kategori": "FT",
+      "hanzi": "江孜达玛节",
+      "hanzi_tradisional": null,
+      "pinyin": "jiāng zī dá mǎ jié",
+      "arti_harfiah": "Festival Dama di Gyantse; 达玛 adalah nama perayaan tradisional setempat.",
+      "makna": "Perayaan tradisional Tibet di wilayah Gyantse, Xigazê, yang menggabungkan pacuan kuda, panahan, gulat, pertunjukan seni, serta pameran dan perdagangan. Festival menjadi ajang pertemuan masyarakat dan ekspresi budaya lokal.",
+      "asal_usul": "Catatan ICH menghubungkan pembentukan festival dengan pemulihan upacara peringatan pada masa penguasa Gyantse sekitar 1408. Upacara awal mencakup persembahan dan kegiatan keagamaan; kemudian ditambahkan kegiatan hiburan dan pertandingan, termasuk pacuan kuda serta panahan.",
+      "contoh": [
+        {
+          "hanzi": "江孜达玛节是西藏的传统节日。",
+          "pinyin": "jiāng zī dá mǎ jié shì xī zàng de chuán tǒng jié rì",
+          "id": "Festival Dama Gyantse adalah perayaan tradisional Tibet."
+        },
+        {
+          "hanzi": "节日期间，人们举行赛马和射箭比赛。",
+          "pinyin": "jié rì qī jiān rén men jǔ xíng sài mǎ hé shè jiàn bǐ sài",
+          "id": "Selama festival, orang-orang mengadakan pacuan kuda dan pertandingan panahan."
+        },
+        {
+          "hanzi": "游客可以欣赏传统歌舞表演。",
+          "pinyin": "yóu kè kě yǐ xīn shǎng chuán tǒng gē wǔ biǎo yǎn",
+          "id": "Pengunjung dapat menikmati pertunjukan nyanyian dan tarian tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "藏历",
+          "pinyin": "zàng lì",
+          "id": "kalender Tibet"
+        },
+        {
+          "hanzi": "赛马",
+          "pinyin": "sài mǎ",
+          "id": "pacuan kuda"
+        },
+        {
+          "hanzi": "射箭",
+          "pinyin": "shè jiàn",
+          "id": "panahan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "olahraga",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "江孜达玛节 mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber ICH menyebut tanggal 藏历四月十日至二十八日 (hari ke-10 sampai ke-28 bulan keempat kalender Tibet). Karena kalender yang menjadi dasar berbeda, tanggal_lunar diisi null; periode lokal tetap dicatat di sini. Festival terutama berlangsung di Kabupaten Gyantse (江孜县), wilayah Xigazê, Daerah Otonom Tibet.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15101/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Mei–Juni, tetapi konversi kalender Tibet ke Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan kegiatan keagamaan dan penghormatan yang membuka rangkaian perayaan.",
+          "daerah": "Gyantse, Xigazê, Daerah Otonom Tibet"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pacuan kuda sebagai salah satu acara utama festival.",
+          "daerah": "Lapangan dan lokasi perayaan di Gyantse"
+        },
+        {
+          "kegiatan": "Mengadakan pertandingan panahan tradisional dan kompetisi olahraga lainnya.",
+          "daerah": "Komunitas dan arena festival di Gyantse"
+        },
+        {
+          "kegiatan": "Menampilkan pertunjukan seni, nyanyian, tarian, dan kegiatan budaya Tibet.",
+          "daerah": "Gyantse dan komunitas sekitar; susunan pertunjukan mengikuti program lokal"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pameran serta perdagangan barang kebutuhan dan produk lokal.",
+          "daerah": "Lokasi pertemuan dan pasar selama 江孜达玛节 di Gyantse"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang dicampur minuman atau bahan lain",
+          "daerah": "Makanan pokok masyarakat Tibet di wilayah Xigazê; bukan hidangan eksklusif festival"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yak",
+          "daerah": "Jamuan rumah tangga Tibet di Gyantse dan wilayah sekitarnya"
+        },
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "minuman fermentasi dari jelai dataran tinggi",
+          "daerah": "Tradisi jamuan sebagian komunitas Tibet; konsumsi bergantung pada keluarga dan acara"
+        }
+      ],
+      "makna_filosofis": "Festival menggabungkan penghormatan terhadap tradisi dengan keterampilan jasmani, seni, dan pertemuan sosial. Pacuan kuda serta panahan menonjolkan keterampilan dan keberanian, sementara pertunjukan dan pasar mempererat hubungan antarkomunitas.",
+      "variasi_daerah": "Entri ini khusus pada tradisi Gyantse dan tidak boleh digeneralisasi sebagai festival seluruh masyarakat Tibet. Tanggal mengikuti kalender Tibet bulan keempat hari ke-10 sampai ke-28; bentuk kegiatan dapat berkembang menurut penyelenggara lokal."
+    }
+  ]
+}
