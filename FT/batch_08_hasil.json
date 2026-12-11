@@ -1,0 +1,473 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-036",
+      "kategori": "FT",
+      "hanzi": "怒族仙女节",
+      "hanzi_tradisional": null,
+      "pinyin": "nù zú xiān nǚ jié",
+      "arti_harfiah": "Festival Peri masyarakat Nu; disebut juga 鲜花节 (Festival Bunga)",
+      "makna": "Perayaan masyarakat Nu di sekitar 丙中洛乡, Kabupaten 贡山, Yunnan. Kegiatan utamanya meliputi penghormatan di 仙女洞, penyambutan air suci, nyanyian, tarian, dan perlombaan olahraga.",
+      "asal_usul": "Tradisi penghormatan kepada alam dan figur perempuan suci dalam kepercayaan lokal. Kisah 阿茸姑娘 merupakan legenda setempat, bukan fakta sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "仙女节是怒族的重要传统节日。",
+          "pinyin": "xiān nǚ jié shì nù zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Peri adalah perayaan tradisional penting masyarakat Nu."
+        },
+        {
+          "hanzi": "人们到仙女洞祈求平安。",
+          "pinyin": "rén men dào xiān nǚ dòng qí qiú píng ān",
+          "id": "Orang-orang pergi ke Gua Peri untuk memohon keselamatan."
+        },
+        {
+          "hanzi": "节日期间，大家唱歌跳舞。",
+          "pinyin": "jié rì qī jiān dà jiā chàng gē tiào wǔ",
+          "id": "Selama festival, orang-orang bernyanyi dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "仙女洞",
+          "pinyin": "xiān nǚ dòng",
+          "id": "Gua Peri, tempat ritual"
+        },
+        {
+          "hanzi": "圣水",
+          "pinyin": "shèng shuǐ",
+          "id": "air suci"
+        },
+        {
+          "hanzi": "鲜花节",
+          "pinyin": "xiān huā jié",
+          "id": "Festival Bunga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional 农历三月十五日至十七日 (hari ke-15–17 bulan ketiga kalender lunar Tiongkok), berlangsung tiga hari. Persebaran yang terdokumentasi terutama di komunitas Nu 丙中洛乡, Gongshan; bukan festival seragam semua komunitas Nu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14966/ ; NEAC: https://www.neac.gov.cn/seac/ztzl/nz/fsxg.shtml ; Ministry of Culture Folk Culture Center: https://cefla.org.cn/detail/special?id=149",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五日至十七日",
+      "tanggal_masehi_kira_kira": "Berubah setiap tahun mengikuti kalender lunar Tiongkok; umumnya sekitar April–Mei.",
+      "asal_usul_legenda": "Versi populer menceritakan 阿茸姑娘, perempuan yang dihormati sebagai 仙女. Cerita ini menjelaskan salah satu tradisi penghormatan festival, bukan biografi historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengunjungi gua yang dipilih sebagai 仙女洞 dan melakukan persembahan serta doa.",
+          "daerah": "Komunitas Nu di 丙中洛乡, Kabupaten 贡山, Prefektur Nujiang"
+        },
+        {
+          "kegiatan": "Membawa bunga dan persembahan serta menyambut air yang dianggap suci.",
+          "daerah": "Desa-desa Nu sekitar 丙中洛乡"
+        },
+        {
+          "kegiatan": "Menyelenggarakan nyanyian, tarian, dan perlombaan olahraga tradisional.",
+          "daerah": "Komunitas Nu di Kabupaten 贡山; bentuk acara berbeda antardesa"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "玉米",
+          "pinyin": "yù mǐ",
+          "id": "jagung sebagai bahan pangan pokok",
+          "daerah": "Pegunungan Nujiang; pangan regional, bukan hidangan khusus festival"
+        },
+        {
+          "hanzi": "漆油鸡",
+          "pinyin": "qī yóu jī",
+          "id": "ayam dimasak dengan minyak buah漆树",
+          "daerah": "Kuliner Nu dan Lisu di Nujiang; tidak eksklusif festival"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan hubungan masyarakat dengan alam, penghormatan terhadap figur pelindung dalam kepercayaan setempat, dan harapan keselamatan bersama. Nyanyian serta olahraga memperkuat ikatan antarkeluarga dan antardesa.",
+      "variasi_daerah": "Pusat tradisi yang didokumentasikan berada di 丙中洛乡, Kabupaten 贡山. Sebutan 鲜花节 juga digunakan; kegiatan ritual dan hiburan berubah menurut desa dan zaman."
+    },
+    {
+      "id": "FT-037",
+      "kategori": "FT",
+      "hanzi": "特懋克节",
+      "hanzi_tradisional": null,
+      "pinyin": "tè mào kè jié",
+      "arti_harfiah": "Festival Temao Ke; secara harfiah festival menempa besi yang besar",
+      "makna": "Perayaan terpenting masyarakat Jino di kawasan Jinuoshan, Jinghong, Xishuangbanna. Festival mengenang pentingnya alat besi, dan menjadi perayaan pergantian tahun serta persiapan musim tanam.",
+      "asal_usul": "Kemunculan dan penggunaan alat besi memperbaiki kehidupan produksi Jino. Penghormatan genderang besar dan dewa pandai besi berkembang menjadi festival. Tradisi lama mengikuti musim dan keputusan tetua desa; jadwal resmi modern dipusatkan pada 6–8 Februari.",
+      "contoh": [
+        {
+          "hanzi": "特懋克节是基诺族最重要的节日。",
+          "pinyin": "tè mào kè jié shì jī nuò zú zuì zhòng yào de jié rì",
+          "id": "Festival Temao Ke adalah perayaan terpenting masyarakat Jino."
+        },
+        {
+          "hanzi": "节日活动包括祭鼓和祭铁匠神。",
+          "pinyin": "jié rì huó dòng bāo kuò jì gǔ hé jì tiě jiàng shén",
+          "id": "Kegiatan festival mencakup penghormatan genderang dan dewa pandai besi."
+        },
+        {
+          "hanzi": "第三天，人们举行备耕仪式。",
+          "pinyin": "dì sān tiān rén men jǔ xíng bèi gēng yí shì",
+          "id": "Pada hari ketiga, masyarakat mengadakan upacara persiapan bercocok tanam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "基诺族",
+          "pinyin": "jī nuò zú",
+          "id": "masyarakat Jino"
+        },
+        {
+          "hanzi": "祭大鼓",
+          "pinyin": "jì dà gǔ",
+          "id": "ritual penghormatan genderang besar"
+        },
+        {
+          "hanzi": "备耕",
+          "pinyin": "bèi gēng",
+          "id": "mempersiapkan pekerjaan pertanian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal resmi modern 2月6日至8日 (6–8 Februari kalender Masehi), bukan tanggal lunar. Secara tradisional, desa memilih waktu menurut musim dan musyawarah tetua; jadwal resmi bukan satu-satunya pola historis.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/23613.html ; Yunnan Ethnic Affairs Commission: https://mzzj.yn.gov.cn/html/2025/difangdongtai_0212/4058042.html ; China ICH research: https://www.ihchina.cn/luntan_details/24953.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal resmi modern: 6–8 Februari setiap tahun; praktik tradisional antardesa dapat berlangsung pada waktu berbeda di awal tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan ritual penghormatan kepada genderang besar desa disertai tarian genderang.",
+          "daerah": "Desa-desa Jino di Jinuoshan, Jinghong, Xishuangbanna"
+        },
+        {
+          "kegiatan": "Menghormati tempat pandai besi dan keterampilan menempa; demonstrasi dapat mencakup menyalakan tungku dan membuat perkakas.",
+          "daerah": "Komunitas Jino di Jinuoshan"
+        },
+        {
+          "kegiatan": "Melakukan upacara persiapan musim tanam dan doa untuk cuaca serta panen.",
+          "daerah": "Desa-desa Jino di wilayah Jinghong"
+        },
+        {
+          "kegiatan": "Menyelenggarakan tarian, nyanyian, pameran hasil kebun, dan pertemuan masyarakat.",
+          "daerah": "Pusat perayaan di Jinuoshan; format kontemporer dapat berupa kegiatan publik"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak di dalam bambu",
+          "daerah": "Xishuangbanna; kuliner lokal, bukan hidangan ritual wajib"
+        },
+        {
+          "hanzi": "酸笋",
+          "pinyin": "suān sǔn",
+          "id": "rebung fermentasi bercita rasa asam",
+          "daerah": "Yunnan selatan, termasuk Xishuangbanna; makanan regional"
+        }
+      ],
+      "makna_filosofis": "Festival menandai pentingnya pengetahuan teknologi, kerja pandai besi, dan alat pertanian. Urutan ritual menghubungkan penghormatan kepada leluhur dan keterampilan lama dengan harapan musim tanam yang baik.",
+      "variasi_daerah": "Waktu tradisional ditetapkan bergiliran oleh desa dan tetua; tanggal resmi 6–8 Februari dipusatkan sejak 1988. Penelitian mencatat perubahan waktu dan ritual."
+    },
+    {
+      "id": "FT-038",
+      "kategori": "FT",
+      "hanzi": "仫佬族依饭节",
+      "hanzi_tradisional": null,
+      "pinyin": "mù lǎo zú yī fàn jié",
+      "arti_harfiah": "Festival Yifan masyarakat Mulao; juga disebut 喜乐愿",
+      "makna": "Perayaan ritual masyarakat Mulao, terutama di Luocheng, Guangxi, untuk bersyukur, memenuhi nazar, memohon keselamatan, dan merayakan hasil pertanian. Upacara kolektif dikenal sebagai 依饭道场.",
+      "asal_usul": "Berakar pada tradisi kepercayaan dan kehidupan agraris. Sumber warisan budaya mencatat beberapa kisah asal-usul, termasuk legenda tentang leluhur yang ditolong lalu mengadakan ritual sebagai ungkapan terima kasih; kisah tersebut adalah tradisi lisan.",
+      "contoh": [
+        {
+          "hanzi": "依饭节是仫佬族的传统节日。",
+          "pinyin": "yī fàn jié shì mù lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Yifan adalah perayaan tradisional masyarakat Mulao."
+        },
+        {
+          "hanzi": "人们举行仪式，感谢祖先和神灵。",
+          "pinyin": "rén men jǔ xíng yí shì gǎn xiè zǔ xiān hé shén líng",
+          "id": "Orang-orang mengadakan upacara untuk berterima kasih kepada leluhur dan dewa."
+        },
+        {
+          "hanzi": "节日结束后，村民一起吃饭。",
+          "pinyin": "jié rì jié shù hòu cūn mín yì qǐ chī fàn",
+          "id": "Setelah perayaan, warga desa makan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "依饭道场",
+          "pinyin": "yī fàn dào chǎng",
+          "id": "rangkaian ritual Yifan"
+        },
+        {
+          "hanzi": "师公",
+          "pinyin": "shī gōng",
+          "id": "pemimpin ritual atau ahli upacara"
+        },
+        {
+          "hanzi": "还愿",
+          "pinyin": "huán yuàn",
+          "id": "memenuhi nazar sebagai ungkapan syukur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu pelaksanaan sekitar 立冬 (Lìdōng, awal musim dingin dalam 24 istilah matahari) atau hari baik setelahnya; sejumlah sumber menyebut penyelenggaraan tiga tahunan. Karena dasar waktu terkait istilah matahari dan pemilihan hari lokal, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14957.html ; Guangxi Government: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw_192475/zrdl/t27081625.shtml ; China Social Sciences Network: https://www.cssn.cn/mzx/xksy_lswh/202208/t20220803_5447980.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar awal November, pada atau setelah 立冬; tanggal tepat dipilih menurut jadwal lokal dan tidak tetap.",
+      "asal_usul_legenda": "Salah satu versi populer menceritakan leluhur Mulao yang lolos dari bahaya setelah ditolong dua orang dan seorang perempuan penunggang kuda putih. Keturunannya mengadakan ritual sebagai ungkapan terima kasih. Sumber mencatat versi lain; tidak ada satu legenda yang dipastikan sebagai sejarah literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyelenggarakan 依饭道场 dengan tahapan menyiapkan altar, mengundang roh suci, persembahan, nyanyian ritual, dan penutupan.",
+          "daerah": "Desa dan kelompok kerabat Mulao di Luocheng, Guangxi"
+        },
+        {
+          "kegiatan": "Mengundang 师公 memimpin nyanyian, doa, dan tarian ritual; sebagian memakai topeng serta pakaian upacara.",
+          "daerah": "Komunitas Mulao di Luocheng"
+        },
+        {
+          "kegiatan": "Mengadakan jamuan, nyanyian, tarian naga atau barongsai setelah ritual.",
+          "daerah": "Desa-desa Mulao di Luocheng; hiburan berbeda menurut tempat"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "Keluarga Mulao di Luocheng"
+        },
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "ketan berbungkus daun",
+          "daerah": "Rumah tangga Mulao di Luocheng selama perayaan"
+        },
+        {
+          "hanzi": "白馍",
+          "pinyin": "bái mó",
+          "id": "roti kukus putih",
+          "daerah": "Sejumlah komunitas Mulao di Luocheng"
+        }
+      ],
+      "makna_filosofis": "Ritual menonjolkan rasa syukur, ingatan kepada leluhur, dan tanggung jawab sosial menjaga keselamatan serta kesejahteraan bersama. Persiapan dan jamuan kolektif memperkuat kerja sama antarkeluarga.",
+      "variasi_daerah": "Pusat warisan budaya berada di Kabupaten Otonom Mulao Luocheng. Pelaksanaan dapat berlangsung per desa atau kelompok kerabat; sebagian sumber menyebut pola tiga tahunan dan pemilihan hari sekitar 立冬."
+    },
+    {
+      "id": "FT-039",
+      "kategori": "FT",
+      "hanzi": "瑶族祝著节",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú zhù zhuó jié",
+      "arti_harfiah": "Festival Zhuzhu masyarakat Yao; juga disebut 达努节、瑶年 atau 廿九节",
+      "makna": "Perayaan kelompok Yao di kawasan Sungai Hongshui, Guangxi, untuk menghormati leluhur pencipta 密洛陀, merayakan panen, dan mempererat hubungan sosial. Kegiatan meliputi doa, genderang perunggu, permainan tradisional, memanah, dan nyanyian.",
+      "asal_usul": "Berhubungan dengan penghormatan kepada 密洛陀 dalam tradisi lisan Yao. Kisah populer mengaitkan perayaan dengan anak yang berhasil bertani lalu mengadakan perayaan untuk menghormati ibunya; ini legenda asal-usul, bukan catatan sejarah literal.",
+      "contoh": [
+        {
+          "hanzi": "祝著节是瑶族的重要传统节日。",
+          "pinyin": "zhù zhuó jié shì yáo zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Zhuzhu adalah perayaan tradisional penting masyarakat Yao."
+        },
+        {
+          "hanzi": "人们敲铜鼓，纪念祖先密洛陀。",
+          "pinyin": "rén men qiāo tóng gǔ jì niàn zǔ xiān mì luò tuó",
+          "id": "Orang-orang menabuh genderang perunggu untuk mengenang leluhur Miluotuo."
+        },
+        {
+          "hanzi": "节日期间，青年参加射弩比赛。",
+          "pinyin": "jié rì qī jiān qīng nián cān jiā shè nǔ bǐ sài",
+          "id": "Selama festival, kaum muda mengikuti lomba memanah dengan busur silang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "密洛陀",
+          "pinyin": "mì luò tuó",
+          "id": "leluhur pencipta dalam tradisi lisan Yao"
+        },
+        {
+          "hanzi": "铜鼓",
+          "pinyin": "tóng gǔ",
+          "id": "genderang perunggu"
+        },
+        {
+          "hanzi": "射弩",
+          "pinyin": "shè nǔ",
+          "id": "memanah dengan busur silang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama 农历五月二十九 (hari ke-29 bulan kelima kalender lunar Tiongkok), dengan kegiatan sekitar tiga hari. Wilayah inti meliputi Bama, Dahua, Du'an dan komunitas Yao sekitar Sungai Hongshui; tanggal ini tidak otomatis berlaku untuk semua kelompok Yao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/23609.html ; Chinarts: https://www.chinarts.org/d/3055",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月二十九",
+      "tanggal_masehi_kira_kira": "Berubah setiap tahun mengikuti kalender lunar Tiongkok; umumnya sekitar Juni–Juli.",
+      "asal_usul_legenda": "Versi populer kisah 密洛陀 menyebut leluhur memberi genderang perunggu dan kucing kepada anaknya untuk membantu pertanian. Setelah panen berhasil, sang anak mengadakan jamuan dan penghormatan kepada ibunya. Kisah ini menjelaskan nilai bakti dan syukur, bukan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Melakukan ritual dan doa kepada 密洛陀 serta leluhur.",
+          "daerah": "Komunitas Yao di Bama, Dahua, dan Du'an, Guangxi"
+        },
+        {
+          "kegiatan": "Menabuh genderang perunggu dan menyelenggarakan nyanyian tradisional.",
+          "daerah": "Desa-desa Yao di kawasan Sungai Hongshui"
+        },
+        {
+          "kegiatan": "Mengadakan permainan gasing, lomba memanah, dan olahraga tradisional.",
+          "daerah": "Komunitas Yao di Bama dan wilayah sekitar"
+        },
+        {
+          "kegiatan": "Berkumpul beberapa hari untuk jamuan dan pertemuan antardesa.",
+          "daerah": "Desa-desa Yao yang merayakan 祝著节 di Guangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "Komunitas Yao di Guangxi; juga dijumpai pada kelompok etnis lain"
+        },
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "sajian teh minyak gurih",
+          "daerah": "Sebagian komunitas Yao di Guangxi; tidak seragam di seluruh wilayah festival"
+        }
+      ],
+      "makna_filosofis": "Festival mengungkapkan bakti kepada leluhur, rasa syukur atas hasil bumi, dan harapan keselamatan serta kemakmuran. Permainan dan pertemuan lintas desa memperkuat solidaritas dan pewarisan identitas kelompok.",
+      "variasi_daerah": "Nama lain meliputi 达努节、瑶年 dan 廿九节. Pusat perayaan menonjol berada di desa-desa Bama; wilayah sebaran lebih luas meliputi Dahua, Du'an, Donglan, Fengshan dan komunitas sekitar."
+    },
+    {
+      "id": "FT-040",
+      "kategori": "FT",
+      "hanzi": "毛南族分龙节",
+      "hanzi_tradisional": null,
+      "pinyin": "máo nán zú fēn lóng jié",
+      "arti_harfiah": "Festival Fenlong masyarakat Maonan; juga disebut 肥庙 atau 庙节",
+      "makna": "Perayaan utama masyarakat Maonan di Huanjiang, Guangxi, yang berhubungan dengan harapan hujan merata, panen melimpah, dan keselamatan manusia serta ternak. Festival memadukan doa dan penghormatan leluhur dengan nyanyian, tarian, pertunjukan, dan kegiatan komunitas.",
+      "asal_usul": "Berakar pada kalender pertanian dan kepercayaan lokal bahwa naga mengatur hujan. Penghormatan dilakukan pada hari 辰 setelah titik balik musim panas untuk memohon pembagian hujan yang seimbang. Ini kepercayaan tradisional, bukan penjelasan meteorologi ilmiah.",
+      "contoh": [
+        {
+          "hanzi": "分龙节是毛南族的重要节日。",
+          "pinyin": "fēn lóng jié shì máo nán zú de zhòng yào jié rì",
+          "id": "Festival Fenlong adalah perayaan penting masyarakat Maonan."
+        },
+        {
+          "hanzi": "人们祈求风调雨顺和五谷丰登。",
+          "pinyin": "rén men qí qiú fēng tiáo yǔ shùn hé wǔ gǔ fēng dēng",
+          "id": "Orang-orang memohon cuaca baik dan hasil panen melimpah."
+        },
+        {
+          "hanzi": "节日期间，村民唱歌并参加比赛。",
+          "pinyin": "jié rì qī jiān cūn mín chàng gē bìng cān jiā bǐ sài",
+          "id": "Selama festival, warga desa bernyanyi dan mengikuti perlombaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "分龙日",
+          "pinyin": "fēn lóng rì",
+          "id": "hari pembagian hujan naga"
+        },
+        {
+          "hanzi": "三界公",
+          "pinyin": "sān jiè gōng",
+          "id": "figur pelindung dalam kepercayaan Maonan"
+        },
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu ditentukan berdasarkan hari 辰 pertama setelah 夏至 (titik balik musim panas); di wilayah 上南 dan 中南 terdapat tradisi memakai hari 亥 lima hari sebelumnya, sedangkan 下南 menggunakan hari 辰. Karena tanggal bergantung pada istilah matahari dan siklus hari lokal, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/mnz/fsxg.shtml ; Guangxi Government: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw/ftrq/t1003600.shtml ; Hechi Government via China Ethnic Museum: https://m.minwang.com.cn/mzwhzyk/674771/682393/682399/813303/index.html ; People's Daily Guangxi: https://gx.people.com.cn/n2/2026/0629/c179409-41624468.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Juni, setelah 夏至; tanggal Gregorian berubah mengikuti istilah matahari dan siklus hari 辰/亥 setempat.",
+      "asal_usul_legenda": "Dalam kepercayaan populer Maonan, 三界公 dipandang sebagai pelindung ternak dan hasil bumi serta figur yang berkaitan dengan hujan. Cerita ini menjelaskan makna ritual, bukan fakta ilmiah tentang pembentukan hujan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan doa kepada leluhur dan 三界公 untuk memohon hujan cukup dan panen.",
+          "daerah": "Komunitas Maonan di Huanjiang, khususnya 下南乡"
+        },
+        {
+          "kegiatan": "Menyelenggarakan kegiatan tradisional seperti 纳牛仪式 dan pertunjukan budaya; ritual lama yang melibatkan pengorbanan hewan telah banyak dihentikan atau berubah.",
+          "daerah": "Desa-desa Maonan di Huanjiang; praktik berbeda menurut masa dan desa"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian山歌, tarian傩, permainan tradisional, dan perlombaan olahraga.",
+          "daerah": "Huanjiang Maonan Autonomous County, Guangxi"
+        },
+        {
+          "kegiatan": "Menggelar kegiatan kontemporer seperti lomba perahu naga, pameran budaya, dan jamuan masyarakat.",
+          "daerah": "Pusat kegiatan festival di Huanjiang; program modern berubah tiap tahun"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "Rumah tangga Maonan di Huanjiang"
+        },
+        {
+          "hanzi": "粉蒸肉",
+          "pinyin": "fěn zhēng ròu",
+          "id": "daging kukus berlapis tepung beras",
+          "daerah": "Komunitas Maonan di Huanjiang; sajian jamuan"
+        },
+        {
+          "hanzi": "香猪",
+          "pinyin": "xiāng zhū",
+          "id": "babi lokal yang dikenal sebagai babi harum",
+          "daerah": "Huanjiang; bahan kuliner daerah dan jamuan kontemporer"
+        }
+      ],
+      "makna_filosofis": "Festival mencerminkan ketergantungan masyarakat agraris pada keseimbangan alam, rasa syukur, serta kepedulian terhadap ternak dan hasil bumi. Pertemuan warga memperkuat solidaritas dan kelanjutan tradisi.",
+      "variasi_daerah": "Tanggal dan ritual berbeda di Huanjiang: 下南 menggunakan hari 辰 pertama setelah 夏至, sementara 上南 dan 中南 memiliki catatan hari 亥 lima hari sebelumnya. Perayaan modern dapat menambahkan lomba dan pertunjukan."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-040",
+  "catatan_batch": "Batch 08: lima festival masyarakat Nu, Jino, Mulao, Yao, dan Maonan. Tanggal mengikuti aturan v1.6: festival lunar Tiongkok memakai tanggal lunar; festival berbasis istilah matahari, musim, atau siklus hari lokal memakai tanggal_lunar null dengan dasar kalender dijelaskan."
+}
