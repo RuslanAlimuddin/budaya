@@ -1,0 +1,225 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-026",
+      "kategori": "FT",
+      "hanzi": "刀杆节",
+      "hanzi_tradisional": null,
+      "pinyin": "dāo gǎn jié",
+      "arti_harfiah": "Festival Tiang Pisau",
+      "makna": "Perayaan tradisional masyarakat Lisu yang dikenal melalui pertunjukan berjalan atau memanjat susunan bilah pisau dan ritual melintasi bara api. Praktiknya terutama terdokumentasi di wilayah Tengchong dan Dehong, Yunnan, dan tidak boleh dianggap seragam bagi semua komunitas Lisu.",
+      "asal_usul": "刀杆节 merupakan tradisi komunitas Lisu dengan variasi penanggalan dan penjelasan setempat. Sebagian penuturan menghubungkannya dengan penghormatan kepada seorang tokoh yang berjasa; kisah tersebut perlu diperlakukan sebagai tradisi lisan, bukan fakta sejarah yang telah dibuktikan secara independen.",
+      "contoh": [
+        { "hanzi": "傈僳族的刀杆节有独特的传统表演。", "pinyin": "lì sù zú de dāo gǎn jié yǒu dú tè de chuán tǒng biǎo yǎn.", "id": "Festival Tiang Pisau masyarakat Lisu memiliki pertunjukan tradisional yang khas." },
+        { "hanzi": "节日期间，人们会举行下火海和上刀山活动。", "pinyin": "jié rì qī jiān, rén men huì jǔ xíng xià huǒ hǎi hé shàng dāo shān huó dòng.", "id": "Selama festival, orang-orang mengadakan pertunjukan melintasi bara api dan menaiki tangga pisau." },
+        { "hanzi": "不同地方的刀杆节日期可能不一样。", "pinyin": "bù tóng dì fang de dāo gǎn jié rì qī kě néng bù yí yàng.", "id": "Tanggal Festival Tiang Pisau dapat berbeda di tempat yang berlainan." }
+      ],
+      "kata_kunci": [
+        { "hanzi": "上刀山", "pinyin": "shàng dāo shān", "id": "menaiki susunan bilah pisau" },
+        { "hanzi": "下火海", "pinyin": "xià huǒ hǎi", "id": "melintasi atau menari di atas bara api" },
+        { "hanzi": "傈僳族", "pinyin": "lì sù zú", "id": "masyarakat Lisu" }
+      ],
+      "tema": ["budaya_tradisi", "kepercayaan", "seni_pertunjukan"],
+      "tingkat": "menengah",
+      "catatan": "Penanggalan berbeda menurut lokasi dan sumber. Pemerintah Nujiang menyebut umumnya tanggal 15 bulan pertama atau tanggal 8 bulan kedua lunar; catatan pemerintah Tengchong untuk Diantan menyebut kegiatan pada tanggal 7–8 bulan kedua. Entri ini memakai tanggal lokal Diantan sebagai rujukan, bukan tanggal universal semua komunitas Lisu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 傈僳族风俗习惯: https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml; Tengchong Municipal Government, 滇滩镇农历二月初七、初八举行的刀杆节: https://www.tengchong.gov.cn/info/1015/12070.htm; Yunnan People's Congress, 非物质文化遗产如何保护？怒江州这样做: https://www.ynrd.gov.cn/html/2020/gedirenda_1026/9882.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初八",
+      "tanggal_masehi_kira_kira": "umumnya sekitar Februari–Maret; mengikuti kalender lunar dan dapat berbeda menurut lokasi",
+      "asal_usul_legenda": "Versi populer di sejumlah penuturan lokal mengisahkan seorang tokoh dari luar komunitas yang dahulu menolong masyarakat Lisu; festival kemudian dipahami sebagai bentuk penghormatan atas jasanya. Rincian tokoh dan peristiwanya tidak seragam dalam sumber yang tersedia, sehingga kisah ini tidak dipastikan sebagai sejarah.",
+      "adat_dan_kegiatan": [
+        { "kegiatan": "Mengadakan pertunjukan berjalan atau menaiki susunan bilah pisau yang dipasang pada rangka tinggi.", "daerah": "Diantan, Tengchong, Yunnan; bentuk pertunjukan berbeda menurut lokasi" },
+        { "kegiatan": "Mengadakan pertunjukan melintasi atau menari di atas bara api.", "daerah": "Diantan, Tengchong, Yunnan" },
+        { "kegiatan": "Mengenakan pakaian perayaan dan berkumpul untuk menyaksikan pertunjukan tradisional.", "daerah": "komunitas penyelenggara di Tengchong dan Dehong" },
+        { "kegiatan": "Sebagian tempat menyertakan doa atau penghormatan ritual sebelum pertunjukan.", "daerah": "variasi lokal; tidak digeneralisasi untuk semua komunitas Lisu" }
+      ],
+      "makanan_khas": [
+        { "hanzi": "籼米粑", "pinyin": "xiān mǐ bā", "id": "penganan tumbuk dari beras indica", "daerah": "makanan tradisional Lisu; tidak terbukti khusus untuk 刀杆节" },
+        { "hanzi": "糯玉米粑", "pinyin": "nuò yù mǐ bā", "id": "penganan dari jagung ketan", "daerah": "makanan tradisional Lisu; tidak terbukti khusus untuk 刀杆节" },
+        { "hanzi": "水酒", "pinyin": "shuǐ jiǔ", "id": "minuman fermentasi tradisional berkadar alkohol rendah", "daerah": "komunitas Lisu; konsumsi dalam perayaan bervariasi" }
+      ],
+      "makna_filosofis": "Dalam pemaknaan komunitas, pertunjukan ini dapat melambangkan keberanian, ketangkasan, dan keteguhan menghadapi kesulitan. Penafsiran tersebut merupakan pembacaan budaya, bukan makna tunggal yang berlaku bagi semua kelompok.",
+      "variasi_daerah": "Sumber resmi mencatat tanggal 15 bulan pertama atau tanggal 8 bulan kedua di wilayah Nujiang, sementara Diantan, Tengchong, melaksanakan rangkaian pada tanggal 7–8 bulan kedua. Jumlah bilah, bentuk rangka, dan tata upacara juga bervariasi."
+    },
+    {
+      "id": "FT-027",
+      "kategori": "FT",
+      "hanzi": "舍巴节",
+      "hanzi_tradisional": null,
+      "pinyin": "shě bā jié",
+      "arti_harfiah": "Festival Sheba; nama tradisi perayaan Tujia",
+      "makna": "Perayaan tradisional masyarakat Tujia yang berakar pada penghormatan leluhur dan doa untuk kesejahteraan. Kegiatannya dapat mencakup ritual di tempat pemujaan, nyanyian, serta 摆手舞 (tarian Baishou).",
+      "asal_usul": "舍巴节 atau 舍巴日 berkembang dalam tradisi ritual dan sosial masyarakat Tujia. Praktik dan waktunya tidak seragam: beberapa sumber lokal menyebut pelaksanaan setelah awal musim semi menurut siklus ganzhi, sementara komunitas tertentu mengadakan kegiatan pada rentang awal hingga pertengahan bulan pertama lunar.",
+      "contoh": [
+        { "hanzi": "土家族人在舍巴节期间祭祀祖先。", "pinyin": "tǔ jiā zú rén zài shě bā jié qī jiān jì sì zǔ xiān.", "id": "Masyarakat Tujia melakukan penghormatan kepada leluhur selama Festival Sheba." },
+        { "hanzi": "大家跟着锣鼓声跳摆手舞。", "pinyin": "dà jiā gēn zhe luó gǔ shēng tiào bǎi shǒu wǔ.", "id": "Semua orang menari Baishou mengikuti irama gong dan genderang." },
+        { "hanzi": "各个村寨举行舍巴节的时间可能不同。", "pinyin": "gè ge cūn zhài jǔ xíng shě bā jié de shí jiān kě néng bù tóng.", "id": "Waktu penyelenggaraan Festival Sheba dapat berbeda antardesa." }
+      ],
+      "kata_kunci": [
+        { "hanzi": "摆手舞", "pinyin": "bǎi shǒu wǔ", "id": "tarian Baishou" },
+        { "hanzi": "梯玛", "pinyin": "tī mǎ", "id": "pemimpin ritual atau ahli upacara tradisional" },
+        { "hanzi": "祭祖", "pinyin": "jì zǔ", "id": "menghormati leluhur" }
+      ],
+      "tema": ["budaya_tradisi", "keluarga", "seni_pertunjukan"],
+      "tingkat": "menengah",
+      "catatan": "Jangan menyamakan semua jadwal 舍巴节: sumber Hunan menyebut hari 戊 kelima setelah 立春, sedangkan dokumentasi beberapa desa di Xiangxi menyebut rentang 正月初三至十五. Tanggal lunar tetap tidak ditetapkan karena dasar kalender dan jadwalnya bervariasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Hunan Provincial Department of Culture and Tourism, 民俗风情丨土家族“舍巴节”: https://whhlyt.hunan.gov.cn/whhlyt/wldhwhls/202208/t20220816_27583895.html; Chongqing Local Gazetteer Office, 渝东南土家族和苗族的节令: https://dfz.cq.gov.cn/zqlswh/msmf_417820/202311/t20231102_12510457.html; Youyang Tujia and Miao Autonomous County Government, 国家级非物质文化遗产——酉阳土家摆手舞: https://youyang.gov.cn/zjyy/yymp/jdjq/202310/t20231017_12438078.html; National Ethnic Affairs Commission, 土家族风俗习惯: https://www.neac.gov.cn/seac/ztzl/201806/1067449.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya sekitar Februari–Maret untuk pelaksanaan setelah 立春; beberapa komunitas mengadakan kegiatan pada Januari–Februari",
+      "asal_usul_legenda": "Versi tradisi ritual: sebagian upacara menggambarkan penghormatan kepada leluhur yang dibawa secara simbolis ke tempat perayaan. Kisah tentang leluhur dan asal-usul ritual berbeda antarkomunitas dan tidak diperlakukan sebagai catatan sejarah yang dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        { "kegiatan": "Mengadakan penghormatan leluhur dan doa ritual di 社场 atau tempat pemujaan setempat.", "daerah": "komunitas Tujia di Hunan dan wilayah sekitarnya; bentuk berbeda" },
+        { "kegiatan": "Mengadakan prosesi dengan gong, genderang, terompet tradisional, dan pemimpin ritual 梯玛.", "daerah": "sejumlah komunitas Tujia di Hunan barat" },
+        { "kegiatan": "Menari 摆手舞 dengan iringan nyanyian dan alat musik perkusi.", "daerah": "Xiangxi, Hunan; wilayah Youshui di Hubei–Hunan–Chongqing" },
+        { "kegiatan": "Di beberapa tempat menampilkan 毛古斯舞 sebagai bagian dari rangkaian budaya Tujia.", "daerah": "Longshan, Yongshun, Baojing, dan Guzhang, Hunan barat" }
+      ],
+      "makanan_khas": [
+        { "hanzi": "糍粑", "pinyin": "cí bā", "id": "kue beras ketan tumbuk", "daerah": "komunitas Tujia; hidangan dan pemakaian berbeda" },
+        { "hanzi": "腊肉", "pinyin": "là ròu", "id": "daging yang diawetkan atau diasap", "daerah": "Xiangxi dan wilayah Tujia setempat" },
+        { "hanzi": "合渣", "pinyin": "hé zhā", "id": "masakan kedelai dan sayuran yang dimasak bersama", "daerah": "wilayah Tujia di Hubei dan sekitarnya" }
+      ],
+      "makna_filosofis": "Perayaan ini memperkuat ingatan leluhur, hubungan antarkeluarga dan antardesa, serta pewarisan pengetahuan budaya melalui gerak, musik, dan cerita.",
+      "variasi_daerah": "Jadwal, skala, dan susunan ritual berbeda menurut desa dan kelompok kekerabatan. Bentuk 大摆手 dapat melibatkan beberapa desa dan berlangsung lebih lama, sedangkan 小摆手 lebih terbatas pada satu komunitas."
+    },
+    {
+      "id": "FT-028",
+      "kategori": "FT",
+      "hanzi": "牛王节",
+      "hanzi_tradisional": null,
+      "pinyin": "niú wáng jié",
+      "arti_harfiah": "Festival Raja Sapi",
+      "makna": "Hari penghormatan kepada sapi yang dirayakan oleh sebagian komunitas Gelao. Sapi diberi istirahat dan makanan terbaik sebagai ungkapan terima kasih atas perannya dalam kehidupan pertanian.",
+      "asal_usul": "牛王节 tumbuh dari hubungan masyarakat agraris dengan hewan pekerja. Praktik Gelao terdokumentasi antara lain pada tanggal pertama bulan kesepuluh lunar, tetapi bentuk penghormatan kepada sapi dan penamaan lokal dapat berbeda.",
+      "contoh": [
+        { "hanzi": "仡佬族的一些地方过牛王节。", "pinyin": "gē lǎo zú de yì xiē dì fang guò niú wáng jié.", "id": "Sebagian komunitas Gelao merayakan Festival Raja Sapi." },
+        { "hanzi": "牛王节那天，人们让牛休息。", "pinyin": "niú wáng jié nà tiān, rén men ràng niú xiū xi.", "id": "Pada Festival Raja Sapi, orang-orang membiarkan sapi beristirahat." },
+        { "hanzi": "有些人把糯米糍粑挂在牛角上。", "pinyin": "yǒu xiē rén bǎ nuò mǐ cí bā guà zài niú jiǎo shàng.", "id": "Sebagian orang menggantungkan kue ketan pada tanduk sapi." }
+      ],
+      "kata_kunci": [
+        { "hanzi": "牛王", "pinyin": "niú wáng", "id": "Raja Sapi" },
+        { "hanzi": "糍粑", "pinyin": "cí bā", "id": "kue beras ketan tumbuk" },
+        { "hanzi": "敬牛", "pinyin": "jìng niú", "id": "menghormati sapi" }
+      ],
+      "tema": ["budaya_tradisi", "pertanian", "kepercayaan"],
+      "tingkat": "pemula",
+      "catatan": "Sumber National Ethnic Affairs Commission menyebut sebagian wilayah Gelao merayakan 牛王节 pada 十月初一. Praktik tidak boleh digeneralisasi untuk semua orang Gelao atau semua wilayah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 仡佬族风俗习惯: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml; Beijing Municipal United Front Work Department, 仡佬族: https://www.bjtzb.gov.cn/wwwroot/sdtyzx/publish/article/7/7876.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十月初一",
+      "tanggal_masehi_kira_kira": "sekitar Oktober–November, mengikuti kalender lunar",
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul yang dapat dipastikan untuk seluruh komunitas. Penjelasan yang lebih aman adalah bahwa perayaan ini mencerminkan penghargaan masyarakat agraris terhadap sapi sebagai hewan yang membantu pekerjaan dan kehidupan rumah tangga.",
+      "adat_dan_kegiatan": [
+        { "kegiatan": "Membiarkan sapi tidak bekerja pada hari perayaan.", "daerah": "sebagian komunitas Gelao" },
+        { "kegiatan": "Memberi sapi pakan terbaik dan menyiapkan persembahan berupa ayam serta arak.", "daerah": "sebagian komunitas Gelao" },
+        { "kegiatan": "Menggantungkan dua kue ketan pada tanduk sapi, lalu membawa sapi ke dekat air agar melihat bayangannya.", "daerah": "sebagian komunitas Gelao; tata cara lokal bervariasi" },
+        { "kegiatan": "Menghias sapi dengan kain merah atau petasan di beberapa tempat.", "daerah": "variasi lokal, tidak berlaku universal" }
+      ],
+      "makanan_khas": [
+        { "hanzi": "糯米糍粑", "pinyin": "nuò mǐ cí bā", "id": "kue beras ketan tumbuk", "daerah": "komunitas Gelao; juga digunakan dalam ritual 牛王节" },
+        { "hanzi": "咂酒", "pinyin": "zā jiǔ", "id": "minuman fermentasi tradisional yang diminum melalui tabung", "daerah": "sebagian komunitas Gelao; tidak khusus untuk festival ini" },
+        { "hanzi": "鸡肉", "pinyin": "jī ròu", "id": "daging ayam untuk hidangan atau persembahan", "daerah": "sebagian komunitas Gelao" }
+      ],
+      "makna_filosofis": "Ritual ini menonjolkan rasa terima kasih kepada hewan yang menopang pekerjaan pertanian serta gagasan timbal balik antara manusia, hewan, dan alam.",
+      "variasi_daerah": "Tanggal 十月初一 tercatat pada sejumlah komunitas Gelao. Cara memberi makan, menghias, dan mempersembahkan makanan kepada sapi tidak selalu sama."
+    },
+    {
+      "id": "FT-029",
+      "kategori": "FT",
+      "hanzi": "开斋节",
+      "hanzi_tradisional": null,
+      "pinyin": "kāi zhāi jié",
+      "arti_harfiah": "Festival Berakhirnya Puasa",
+      "makna": "Hari raya umat Islam yang menandai berakhirnya puasa Ramadan. Di Tiongkok, komunitas Hui dan kelompok Muslim lain merayakannya melalui salat berjemaah, kunjungan keluarga, jamuan, dan sedekah; praktik berbeda menurut komunitas dan daerah.",
+      "asal_usul": "开斋节 adalah nama Mandarin untuk Idulfitri atau ʿĪd al-Fiṭr, hari raya Islam pada awal bulan Syawal dalam kalender Hijriah setelah Ramadan. Perayaannya mengikuti kalender Islam berbasis bulan, bukan kalender lunar Tiongkok.",
+      "contoh": [
+        { "hanzi": "开斋节标志着斋月的结束。", "pinyin": "kāi zhāi jié biāo zhì zhe zhāi yuè de jié shù.", "id": "Idulfitri menandai berakhirnya bulan Ramadan." },
+        { "hanzi": "许多回族家庭会在开斋节前打扫房子。", "pinyin": "xǔ duō huí zú jiā tíng huì zài kāi zhāi jié qián dǎ sǎo fáng zi.", "id": "Banyak keluarga Hui membersihkan rumah menjelang Idulfitri." },
+        { "hanzi": "节日当天，人们到清真寺参加会礼。", "pinyin": "jié rì dāng tiān, rén men dào qīng zhēn sì cān jiā huì lǐ.", "id": "Pada hari raya, orang-orang pergi ke masjid untuk mengikuti salat berjemaah." }
+      ],
+      "kata_kunci": [
+        { "hanzi": "斋月", "pinyin": "zhāi yuè", "id": "bulan Ramadan" },
+        { "hanzi": "会礼", "pinyin": "huì lǐ", "id": "salat hari raya berjemaah" },
+        { "hanzi": "油香", "pinyin": "yóu xiāng", "id": "penganan goreng tradisional Muslim Tiongkok" }
+      ],
+      "tema": ["agama", "keluarga", "makanan", "budaya_tradisi"],
+      "tingkat": "pemula",
+      "catatan": "Tanggal mengikuti kalender Hijriah, yaitu 1 Syawal, dan dapat berbeda satu hari menurut penetapan awal bulan serta metode pengamatan yang dipakai. Karena bukan kalender lunar Tiongkok, tanggal_lunar harus null. Uraian ini membahas praktik komunitas Muslim di Tiongkok, bukan menetapkan satu adat untuk semua Muslim.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Heilongjiang Minzu Affairs source, 回族的节日习俗: https://www.hljms.gov.cn/mss/c100519/201701/c06_31631.shtml; Shaanxi Local Gazetteer, 西安市志第七卷·社会人物: https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201711/P020240923626792713048.pdf#page=114; Songjiang United Front Work Department, 回族: https://tzb.sg.gov.cn/mzzj/mzjy/201904/t20190419_810848.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "bergeser setiap tahun; ditetapkan menurut 1 Syawal kalender Hijriah dan pengamatan bulan",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        { "kegiatan": "Melakukan mandi bersuci, mengenakan pakaian bersih, dan menghadiri salat Id berjemaah.", "daerah": "komunitas Muslim Hui di berbagai wilayah Tiongkok; praktik setempat bervariasi" },
+        { "kegiatan": "Membersihkan rumah dan menyiapkan makanan menjelang hari raya.", "daerah": "sebagian keluarga Hui, termasuk catatan di Tiongkok timur laut" },
+        { "kegiatan": "Berkunjung kepada kerabat, saling mengucapkan selamat, dan berbagi jamuan.", "daerah": "komunitas Hui; bentuk kunjungan berbeda menurut daerah" },
+        { "kegiatan": "Memberikan sedekah atau bantuan kepada orang yang membutuhkan.", "daerah": "praktik Muslim; pelaksanaan mengikuti ajaran dan kebiasaan komunitas" }
+      ],
+      "makanan_khas": [
+        { "hanzi": "油香", "pinyin": "yóu xiāng", "id": "roti atau penganan adonan goreng", "daerah": "komunitas Hui di sejumlah wilayah Tiongkok" },
+        { "hanzi": "馓子", "pinyin": "sǎn zi", "id": "adonan goreng berbentuk pilinan atau helaian", "daerah": "sebagian komunitas Hui; bentuk lokal bervariasi" },
+        { "hanzi": "花花", "pinyin": "huā hua", "id": "penganan goreng berpola atau berlapis", "daerah": "catatan tradisi Hui di Tiongkok timur laut; bukan hidangan universal" }
+      ],
+      "makna_filosofis": "Hari raya ini menekankan rasa syukur setelah menjalani puasa, penguatan solidaritas keluarga dan masyarakat, serta kepedulian kepada orang yang membutuhkan.",
+      "variasi_daerah": "Komunitas Hui tersebar luas dan memiliki tradisi kuliner serta sosial yang beragam. Penetapan tanggal juga dapat berbeda menurut metode penentuan awal Syawal; jangan menganggap satu tanggal Masehi berlaku tetap."
+    },
+    {
+      "id": "FT-030",
+      "kategori": "FT",
+      "hanzi": "卡雀哇节",
+      "hanzi_tradisional": null,
+      "pinyin": "kǎ què wā jié",
+      "arti_harfiah": "Festival Kaqewa; 卡雀哇 berarti perayaan tahun baru dalam bahasa Dulong",
+      "makna": "Perayaan tahun baru tradisional masyarakat Dulong di Gongshan, Yunnan. Rangkaian perayaan dapat meliputi undangan antarkeluarga, ritual kepada dewa gunung, nyanyian dan tarian, serta upacara bersama yang secara historis mencakup kurban sapi.",
+      "asal_usul": "卡雀哇 berasal dari tradisi tahun baru masyarakat Dulong. Sebelum tanggal perayaan ditetapkan, desa-desa memilih waktu sendiri pada musim dingin sekitar bulan lunar kedua belas hingga Januari. Pada 1991, pemerintah Kabupaten Otonom Dulong-Nu Gongshan menetapkan 10 Januari sebagai tanggal perayaan resmi berdasarkan kehendak masyarakat Dulong.",
+      "contoh": [
+        { "hanzi": "卡雀哇是独龙族的传统新年。", "pinyin": "kǎ què wā shì dú lóng zú de chuán tǒng xīn nián.", "id": "Kaqewa adalah tahun baru tradisional masyarakat Dulong." },
+        { "hanzi": "节日期间，亲友会一起唱歌跳舞。", "pinyin": "jié rì qī jiān, qīn yǒu huì yì qǐ chàng gē tiào wǔ.", "id": "Selama festival, kerabat dan teman bernyanyi serta menari bersama." },
+        { "hanzi": "当地政府把一月十日定为卡雀哇节。", "pinyin": "dāng dì zhèng fǔ bǎ yī yuè shí rì dìng wéi kǎ què wā jié.", "id": "Pemerintah setempat menetapkan tanggal 10 Januari sebagai Festival Kaqewa." }
+      ],
+      "kata_kunci": [
+        { "hanzi": "独龙族", "pinyin": "dú lóng zú", "id": "masyarakat Dulong" },
+        { "hanzi": "同心酒", "pinyin": "tóng xīn jiǔ", "id": "minuman persahabatan yang diminum bersama" },
+        { "hanzi": "剽牛祭天", "pinyin": "piāo niú jì tiān", "id": "ritual kurban sapi untuk langit" }
+      ],
+      "tema": ["budaya_tradisi", "kepercayaan", "keluarga", "seni_pertunjukan"],
+      "tingkat": "menengah",
+      "catatan": "卡雀哇 mengikuti tradisi kalender lokal Dulong yang dahulu tidak memiliki tanggal tetap. Pemerintah Gongshan menetapkan 10 Januari pada 1991 sebagai tanggal perayaan resmi. Sumber lain menyebut praktik desa tradisional pada rentang bulan lunar kedua belas hingga Januari; tanggal_lunar tetap null karena penetapan resminya memakai kalender Masehi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Ministry of Culture and Tourism of China, 独龙族“卡雀哇节”影像志制作工作圆满完成: https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/201507/t20150727_777530.html; National Ethnic Affairs Commission, 独龙族风俗习惯: https://www.neac.gov.cn/seac/ztzl/dlz/fsxg.shtml; Yunnan Provincial Ethnic and Religious Affairs Commission, 2025独龙族“卡雀哇节”系列活动开幕: https://mzzj.yn.gov.cn/html/2025/difangdongtai_1013/4060960.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "10 Januari menurut penetapan resmi Kabupaten Gongshan sejak 1991; praktik tradisional desa berlangsung pada musim dingin sekitar Desember–Januari",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        { "kegiatan": "Mengundang kerabat dan desa tetangga melalui pesan lisan atau tanda tradisional sebelum perayaan.", "daerah": "komunitas Dulong di Gongshan, Yunnan; praktik lama" },
+        { "kegiatan": "Membuat minuman fermentasi dan berbagi 同心酒 sebagai lambang persahabatan.", "daerah": "komunitas Dulong di Gongshan" },
+        { "kegiatan": "Melakukan ritual penghormatan kepada dewa gunung dan upacara keluarga.", "daerah": "komunitas Dulong; tata cara menurut desa" },
+        { "kegiatan": "Menyanyi, menari, dan berkumpul dalam jamuan bersama.", "daerah": "komunitas Dulong di Lembah Dulong" },
+        { "kegiatan": "Upacara tradisional tertentu mencakup 剽牛祭天; praktik kontemporer dan bentuk penyajiannya dapat berbeda.", "daerah": "sejumlah desa Dulong di Gongshan; tidak dianggap wajib di semua keluarga" }
+      ],
+      "makanan_khas": [
+        { "hanzi": "玉米饭", "pinyin": "yù mǐ fàn", "id": "nasi atau bubur jagung", "daerah": "makanan tradisional Dulong; bukan menu khusus yang seragam" },
+        { "hanzi": "烤土豆", "pinyin": "kǎo tǔ dòu", "id": "kentang panggang", "daerah": "makanan tradisional Dulong; konsumsi perayaan bervariasi" },
+        { "hanzi": "牛肉", "pinyin": "niú ròu", "id": "daging sapi dari jamuan atau pembagian daging setelah ritual", "daerah": "komunitas pelaksana upacara 剽牛; bukan hidangan universal" }
+      ],
+      "makna_filosofis": "Perayaan ini menguatkan hubungan antarkeluarga dan antardesa, penghormatan kepada alam, serta harapan akan keselamatan dan kecukupan pangan pada tahun mendatang.",
+      "variasi_daerah": "Tanggal tradisional dipilih oleh desa dan lamanya perayaan bergantung pada persediaan makanan; sumber etnografi menyebut sekitar dua hingga lima hari. Tanggal resmi 10 Januari ditetapkan untuk menyatukan perayaan, tetapi tidak menghapus seluruh variasi praktik lokal."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-030",
+  "catatan_batch": "Batch 06 memperluas cakupan festival etnis dan komunitas Muslim: Lisu, Tujia, Gelao, Hui, dan Dulong. Tanggal dibedakan menurut kalender lunar Tiongkok, siklus ganzhi, kalender Hijriah, dan penetapan Masehi lokal. Makanan yang dicantumkan sebagai makanan tradisional umum diberi catatan bila tidak terbukti khusus untuk festival."
+}
