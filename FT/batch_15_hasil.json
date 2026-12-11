@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-071",
+      "kategori": "FT",
+      "hanzi": "恩施土家女儿会",
+      "hanzi_tradisional": null,
+      "pinyin": "ēn shī tǔ jiā nǚ ér huì",
+      "arti_harfiah": "Festival Gadis masyarakat Tujia di Enshi.",
+      "makna": "Perayaan sosial dan pertemuan tahunan masyarakat Tujia di Enshi yang menggabungkan pasar tradisional, perjumpaan muda-mudi, dan nyanyian berbalasan. Tradisi lokalnya dikenal dengan赶场相亲, yaitu berkenalan atau mencari pasangan dalam suasana pasar.",
+      "asal_usul": "女儿会 berkembang di kawasan Shihuiyao dan Dashanding, Enshi, Hubei. Unsur yang membentuknya mencakup kebiasaan melewati masa pertengahan bulan, pergi ke pasar, dan bernyanyi. Seiring waktu, pertemuan lokal ini berkembang menjadi perayaan budaya masyarakat Tujia.",
+      "contoh": [
+        {
+          "hanzi": "女儿会是恩施土家族的传统节日。",
+          "pinyin": "nǚ ér huì shì ēn shī tǔ jiā zú de chuán tǒng jié rì",
+          "id": "Festival Nü'er Hui merupakan perayaan tradisional masyarakat Tujia di Enshi."
+        },
+        {
+          "hanzi": "年轻人在集市上见面、唱山歌。",
+          "pinyin": "nián qīng rén zài jí shì shàng jiàn miàn chàng shān gē",
+          "id": "Kaum muda bertemu dan menyanyikan lagu rakyat di pasar."
+        },
+        {
+          "hanzi": "赶场和对歌是女儿会的重要活动。",
+          "pinyin": "gǎn chǎng hé duì gē shì nǚ ér huì de zhòng yào huó dòng",
+          "id": "Pergi ke pasar dan berbalas lagu merupakan kegiatan penting dalam Nü'er Hui."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赶场相亲",
+          "pinyin": "gǎn chǎng xiāng qīn",
+          "id": "berkenalan atau mencari pasangan di pasar tradisional"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "berbalas nyanyian"
+        },
+        {
+          "hanzi": "山货",
+          "pinyin": "shān huò",
+          "id": "hasil hutan atau produk pegunungan yang dijual di pasar"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "cinta"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional berkaitan dengan perayaan pertengahan bulan ketujuh lunar di kawasan Enshi; sumber penelitian menyebut kegiatan berlangsung sekitar 七月十二. Karena tanggal yang tercatat adalah praktik lokal sekitar pertengahan bulan dan penyelenggaraan modern dapat memiliki jadwal acara sendiri, entri ini tidak menggeneralisasikan satu tanggal lunar tetap untuk semua komunitas.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 恩施土家女儿会研究: https://www.ihchina.cn/project_details/22900/; China ICH, 女儿会活动与演变: https://www.ihchina.cn/luntan_details/22900.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar bulan ketujuh lunar; kegiatan modern biasanya diumumkan oleh penyelenggara Enshi.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengenakan pakaian terbaik dan datang ke pasar untuk berkenalan serta berinteraksi.",
+          "daerah": "Shihuiyao dan Dashanding, Enshi, Hubei"
+        },
+        {
+          "kegiatan": "Perempuan muda memajang hasil pegunungan atau barang dagangan; pemuda mendekat melalui transaksi dan percakapan.",
+          "daerah": "Tradisi lokal Shihuiyao, Enshi"
+        },
+        {
+          "kegiatan": "Menyanyikan lagu rakyat secara berbalasan untuk menyampaikan perasaan atau membangun kedekatan.",
+          "daerah": "Komunitas Tujia di Enshi"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertunjukan budaya, kegiatan pertemuan, dan acara publik dalam bentuk modern.",
+          "daerah": "Kota Enshi dan lokasi acara resmi di Enshi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "合渣",
+          "pinyin": "hé zhā",
+          "id": "hidangan lokal berbahan kedelai dan sayuran",
+          "daerah": "Kuliner masyarakat Tujia di Enshi; bukan menu wajib 女儿会"
+        },
+        {
+          "hanzi": "土家油茶汤",
+          "pinyin": "tǔ jiā yóu chá tāng",
+          "id": "sup teh minyak khas Tujia",
+          "daerah": "Kuliner masyarakat Tujia di Enshi; penyajian berbeda menurut keluarga"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging yang diawetkan dan diasap",
+          "daerah": "Makanan rumah tangga Tujia di kawasan Enshi; bukan hidangan ritual khusus festival"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mempertemukan ruang ekonomi pasar dengan ruang sosial perkenalan. Nyanyian dan interaksi langsung menjadi sarana membangun hubungan, sementara bentuk modernnya juga menjadi ruang representasi budaya daerah.",
+      "variasi_daerah": "女儿会 awalnya berakar pada praktik lokal di kawasan pegunungan Enshi, kemudian meluas ke pusat kota dan menjadi festival budaya publik. Rangkaian acara modern tidak seluruhnya identik dengan kebiasaan perjodohan tradisional."
+    },
+    {
+      "id": "FT-072",
+      "kategori": "FT",
+      "hanzi": "蒙古族祭敖包",
+      "hanzi_tradisional": null,
+      "pinyin": "měng gǔ zú jì áo bāo",
+      "arti_harfiah": "Ritual persembahan di ovoo masyarakat Mongol.",
+      "makna": "Upacara komunal masyarakat Mongol untuk menghormati tempat suci berbentuk tumpukan batu atau tanah yang disebut 敖包. Kegiatan menggabungkan doa untuk keselamatan, kesuburan padang rumput, dan kesejahteraan manusia serta ternak, kemudian dapat dilanjutkan dengan olahraga dan pertemuan sosial.",
+      "asal_usul": "敖包 merupakan penanda ruang sakral yang biasanya berada di bukit atau tempat tinggi. Tradisi祭敖包 berkembang sebagai ritual masyarakat penggembala; bentuk upacara berubah setelah pengaruh Buddhisme Tibet masuk ke sejumlah wilayah Mongol, sementara penghormatan terhadap ovoo tetap berlangsung.",
+      "contoh": [
+        {
+          "hanzi": "祭敖包是蒙古族的传统习俗。",
+          "pinyin": "jì áo bāo shì měng gǔ zú de chuán tǒng xí sú",
+          "id": "Ritual Jiao Aobao merupakan tradisi masyarakat Mongol."
+        },
+        {
+          "hanzi": "人们绕着敖包顺时针走三圈。",
+          "pinyin": "rén men rào zhe áo bāo shùn shí zhēn zǒu sān quān",
+          "id": "Orang-orang berjalan mengelilingi ovoo tiga kali searah jarum jam."
+        },
+        {
+          "hanzi": "祭祀结束后，大家参加那达慕活动。",
+          "pinyin": "jì sì jié shù hòu dà jiā cān jiā nà dá mù huó dòng",
+          "id": "Setelah ritual selesai, orang-orang mengikuti kegiatan Nadam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "tumpukan batu atau tanah yang menjadi tempat sakral"
+        },
+        {
+          "hanzi": "哈达",
+          "pinyin": "hǎ dá",
+          "id": "selendang sutra atau kain penghormatan"
+        },
+        {
+          "hanzi": "那达慕",
+          "pinyin": "nà dá mù",
+          "id": "pertemuan olahraga dan hiburan tradisional Mongol"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "hewan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Xilingol, ritual umumnya dilaksanakan pada bulan kelima hingga ketujuh kalender lunar, tetapi tiap panji (旗) atau unit administratif lokal dapat memilih waktu sendiri. Karena bukan satu hari lunar yang berlaku seragam, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 祭敖包: https://www.ihchina.cn/Article/Index/detail?id=14997; China ICH, 草原民风集缀: https://www.ihchina.cn/project_details/11505.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya antara bulan kelima dan ketujuh lunar; tanggal aktual berbeda menurut komunitas.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan ritual pada pagi hari dan mengitari ovoo searah jarum jam sebanyak tiga kali.",
+          "daerah": "Liga Xilingol, Mongolia Dalam; praktik rinci berbeda menurut komunitas"
+        },
+        {
+          "kegiatan": "Memercikkan susu segar atau arak, menambahkan batu, serta menghias ovoo dengan willow, khata, dan bendera.",
+          "daerah": "Wilayah Mongol di Xilingol"
+        },
+        {
+          "kegiatan": "Memanjatkan doa untuk kesejahteraan manusia dan ternak serta kondisi alam yang baik.",
+          "daerah": "Komunitas penggembala Mongol di Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Melanjutkan acara dengan gulat, pacuan kuda, panahan, nyanyian, dan tari.",
+          "daerah": "Sejumlah wilayah Xilingol setelah ritual"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "奶食",
+          "pinyin": "nǎi shí",
+          "id": "makanan olahan susu yang disajikan sebagai sajian atau persembahan",
+          "daerah": "Komunitas penggembala Mongol di Mongolia Dalam"
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu",
+          "daerah": "Jamuan masyarakat Mongol di padang rumput Mongolia Dalam"
+        },
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang disantap dengan tangan",
+          "daerah": "Jamuan masyarakat penggembala Mongol di Mongolia Dalam"
+        }
+      ],
+      "makna_filosofis": "Ritual ini menghubungkan masyarakat dengan lanskap padang rumput dan siklus penggembalaan. Persembahan serta kegiatan bersama menegaskan rasa hormat kepada alam dan tanggung jawab komunal terhadap kesejahteraan ternak.",
+      "variasi_daerah": "Praktik祭敖包 tersebar di banyak komunitas Mongol. Rincian upacara, tanggal, dan bentuk hiburan berbeda menurut wilayah; uraian ini terutama merujuk pada dokumentasi Xilingol."
+    },
+    {
+      "id": "FT-073",
+      "kategori": "FT",
+      "hanzi": "达斡尔族沃其贝节",
+      "hanzi_tradisional": null,
+      "pinyin": "dá wò ěr zú wò qí bèi jié",
+      "arti_harfiah": "Festival Woqibe masyarakat Daur.",
+      "makna": "Perayaan masyarakat Daur di A'Xi'er, Tacheng, Xinjiang, yang berpusat pada ritual penghormatan kepada ovoo. Perayaan juga mencakup pertemuan komunitas, pertunjukan seni, olahraga tradisional, dan tarian bersama.",
+      "asal_usul": "沃其贝 dalam bahasa Daur berarti ritual祭敖包. Tradisi ini dibawa oleh sebagian prajurit Daur dari Heilongjiang yang ditempatkan di kawasan Tacheng pada 1763. Ritual untuk memohon cuaca baik dan hasil panen berkembang menjadi perayaan identitas komunitas Daur setempat.",
+      "contoh": [
+        {
+          "hanzi": "沃其贝节是塔城达斡尔族的重要节日。",
+          "pinyin": "wò qí bèi jié shì tǎ chéng dá wò ěr zú de zhòng yào jié rì",
+          "id": "Festival Woqibe merupakan perayaan penting masyarakat Daur di Tacheng."
+        },
+        {
+          "hanzi": "人们聚集在敖包前举行祭祀。",
+          "pinyin": "rén men jù jí zài áo bāo qián jǔ xíng jì sì",
+          "id": "Orang-orang berkumpul di depan ovoo untuk mengadakan ritual."
+        },
+        {
+          "hanzi": "祭祀以后，大家一起跳罕肯拜舞。",
+          "pinyin": "jì sì yǐ hòu dà jiā yì qǐ tiào hǎn kěn bài wǔ",
+          "id": "Setelah ritual, semua orang menari tarian Hankenbai bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "沃其贝",
+          "pinyin": "wò qí bèi",
+          "id": "sebutan Daur untuk ritual persembahan di ovoo"
+        },
+        {
+          "hanzi": "斡包",
+          "pinyin": "wò bāo",
+          "id": "varian sebutan lokal untuk ovoo"
+        },
+        {
+          "hanzi": "罕肯拜",
+          "pinyin": "hǎn kěn bài",
+          "id": "tarian lingkaran tradisional yang dilakukan bersama"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH mencatat hari lunar 六月初八 sebagai tanggal yang umum, sedangkan laman pemerintah Tacheng juga mencatat penyelenggaraan modern pada tanggal sipil 8 Juni. Karena kedua bentuk penanggalan tersebut tidak dapat diperlakukan sebagai tanggal yang sama setiap tahun, tanggal_lunar diisi null dan perbedaan ini dicatat secara eksplisit.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 祭敖包（达斡尔族沃其贝）: https://www.ihchina.cn/project_details/14998.html; Tacheng Municipal Government, 达斡尔族沃其贝节: https://www.xjtcsh.gov.cn/zjyhtc/mzfq/content_35046; Tacheng Municipal Government, 祭敖包（达斡尔族沃其贝）: https://www.xjtcsh.gov.cn/zjyhtc/mzfq/content_25804",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Biasanya sekitar awal musim panas; sumber pemerintah lokal menyebut 8 Juni untuk perayaan modern.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membersihkan rumah dan halaman, mengenakan pakaian tradisional, lalu berkumpul menuju lokasi ritual.",
+          "daerah": "A'Xi'er Daur Ethnic Township, Tacheng, Xinjiang"
+        },
+        {
+          "kegiatan": "Menata batu, memasang ranting willow dan kain warna-warni, serta menyiapkan persembahan di ovoo.",
+          "daerah": "Sanyanquan, A'Xi'er, Tacheng"
+        },
+        {
+          "kegiatan": "Melaksanakan doa dan penghormatan yang dipimpin pemimpin ritual komunitas.",
+          "daerah": "Komunitas Daur di A'Xi'er, Tacheng"
+        },
+        {
+          "kegiatan": "Mengadakan pertemuan masyarakat, pertunjukan budaya, olahraga tradisional, dan tarian Hankenbai.",
+          "daerah": "Tacheng, Xinjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "柳蒿芽",
+          "pinyin": "liǔ hāo yá",
+          "id": "pucuk Artemisia yang dimasak sebagai sayuran",
+          "daerah": "Makanan musiman keluarga Daur di Tacheng; disiapkan menjelang perayaan menurut catatan pemerintah lokal"
+        },
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang disantap bersama",
+          "daerah": "Jamuan tradisional komunitas Daur di Tacheng"
+        },
+        {
+          "hanzi": "奶制品",
+          "pinyin": "nǎi zhì pǐn",
+          "id": "produk olahan susu",
+          "daerah": "Jamuan komunitas Daur di Xinjiang; jenisnya berbeda menurut keluarga"
+        }
+      ],
+      "makna_filosofis": "Festival ini memelihara ingatan migrasi dan sejarah komunitas Daur di Tacheng, sekaligus memperkuat rasa saling membantu. Perjamuan dan tarian bersama menjadi ruang untuk memperbarui hubungan antarkeluarga dan antardesa.",
+      "variasi_daerah": "沃其贝 adalah tradisi khusus masyarakat Daur di Tacheng dan tidak sama dengan祭敖包 masyarakat Mongol di Xilingol, meskipun keduanya memiliki bentuk penghormatan terhadap ovoo."
+    },
+    {
+      "id": "FT-074",
+      "kategori": "FT",
+      "hanzi": "青海老爷山花儿会",
+      "hanzi_tradisional": null,
+      "pinyin": "qīng hǎi lǎo yé shān huā ér huì",
+      "arti_harfiah": "Pertemuan nyanyian Hua'er di Gunung Laoye, Qinghai.",
+      "makna": "Perayaan rakyat tahunan di Gunung Laoye, Kabupaten Datong, Qinghai, yang berpusat pada pertunjukan dan adu nyanyian 花儿 (Hua'er), genre lagu rakyat wilayah barat laut Tiongkok. Acara menggabungkan tradisi ziarah gunung dengan pertemuan penyanyi dari berbagai kelompok etnis.",
+      "asal_usul": "老爷山花儿会 tumbuh bersama kegiatan朝山会 di Gunung Laoye. Tradisi yang diperkirakan muncul sejak masa Ming berkembang dari kegiatan yang berorientasi pada penghormatan keagamaan menjadi pertemuan rakyat yang menekankan nyanyian, hiburan, dan interaksi sosial.",
+      "contoh": [
+        {
+          "hanzi": "老爷山花儿会每年在六月初六举行。",
+          "pinyin": "lǎo yé shān huā ér huì měi nián zài liù yuè chū liù jǔ xíng",
+          "id": "Pertemuan Hua'er Gunung Laoye diadakan setiap tahun pada hari keenam bulan keenam lunar."
+        },
+        {
+          "hanzi": "不同民族的歌手一起演唱花儿。",
+          "pinyin": "bù tóng mín zú de gē shǒu yì qǐ yǎn chàng huā ér",
+          "id": "Penyanyi dari berbagai kelompok etnis bersama-sama menyanyikan Hua'er."
+        },
+        {
+          "hanzi": "人们在山上对歌，也参加物资交流活动。",
+          "pinyin": "rén men zài shān shàng duì gē yě cān jiā wù zī jiāo liú huó dòng",
+          "id": "Orang-orang berbalas lagu di gunung dan mengikuti kegiatan pertukaran barang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花儿",
+          "pinyin": "huā ér",
+          "id": "genre nyanyian rakyat wilayah barat laut Tiongkok"
+        },
+        {
+          "hanzi": "河湟花儿",
+          "pinyin": "hé huáng huā ér",
+          "id": "gaya Hua'er dari kawasan lembah Huangshui dan Sungai Kuning"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "nyanyian berbalasan antara dua pihak"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan tetap adalah 农历六月初六 di Gunung Laoye, Kabupaten Datong. Tanggal Masehi berubah setiap tahun. Entri ini merujuk pada kegiatan di Gunung Laoye, bukan seluruh tradisi 花儿会 di Qinghai dan Gansu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 老爷山花儿会: https://www.ihchina.cn/project_details/12438.html; China ICH, 西北民间艺术瑰宝：花儿与花儿会: https://www.ihchina.cn/tenyear_new_detail/19836.html; Ministry of Culture and Tourism, 青海·“花儿”相伴 乐游大通: https://zhuanti.mct.gov.cn/xcss2024_shjlzzxc/qinghai/detail/6850.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Juli; tanggal Masehi berubah setiap tahun.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan kegiatan朝山会, yaitu pertemuan atau perjalanan ritual ke gunung yang menjadi latar festival.",
+          "daerah": "Gunung Laoye, Kabupaten Datong, Qinghai"
+        },
+        {
+          "kegiatan": "Menyelenggarakan nyanyian spontan dan berbalasan di kawasan pepohonan serta ruang terbuka gunung.",
+          "daerah": "Gunung Laoye, Datong"
+        },
+        {
+          "kegiatan": "Mengadakan kompetisi nyanyian dengan penyanyi yang tampil secara terorganisasi di panggung.",
+          "daerah": "Gunung Laoye, Datong; bentuk terorganisasi berkembang pada masa modern"
+        },
+        {
+          "kegiatan": "Menggelar pertemuan masyarakat dan pertukaran barang bersamaan dengan festival.",
+          "daerah": "Kabupaten Datong, Qinghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酿皮",
+          "pinyin": "niàng pí",
+          "id": "hidangan lembaran tepung dengan saus",
+          "daerah": "Kuliner lokal Qinghai yang dapat dijumpai di kawasan Datong; bukan sajian khusus festival"
+        },
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "daging domba rebus yang disantap dengan tangan",
+          "daerah": "Kuliner masyarakat Hui dan komunitas setempat di Qinghai"
+        },
+        {
+          "hanzi": "甜醅",
+          "pinyin": "tián pēi",
+          "id": "penganan fermentasi dari gandum atau jelai",
+          "daerah": "Kuliner tradisional Qinghai; bukan makanan wajib acara Hua'er"
+        }
+      ],
+      "makna_filosofis": "Nyanyian berbalasan menjadi sarana menyampaikan emosi, pengalaman, dan cerita kehidupan. Festival juga memperlihatkan ruang perjumpaan lintas etnis melalui bahasa dan seni pertunjukan yang digunakan bersama.",
+      "variasi_daerah": "老爷山花儿会 adalah satu pertemuan lokal dalam tradisi 花儿会 yang lebih luas. Penyanyi Han, Hui, Tu, dan Tibet dapat tampil bersama menggunakan bahasa Mandarin setempat; repertoar dan bentuk penyelenggaraan berubah menurut masa."
+    },
+    {
+      "id": "FT-075",
+      "kategori": "FT",
+      "hanzi": "甘肃莲花山花儿会",
+      "hanzi_tradisional": null,
+      "pinyin": "gān sù lián huā shān huā ér huì",
+      "arti_harfiah": "Pertemuan nyanyian Hua'er di Gunung Lianhua, Gansu.",
+      "makna": "Pertemuan nyanyian rakyat tahunan di sekitar Gunung Lianhua, Kabupaten Kangle, Gansu. Festival dikenal karena rangkaian perjalanan antarlokasi, sambutan melalui nyanyian, jamuan, dan kompetisi menyanyi yang melibatkan masyarakat dari berbagai daerah.",
+      "asal_usul": "莲花山花儿会 berkembang sebagai tradisi pertemuan rakyat di kawasan Lianhua Shan dan sekitarnya. Lagu Hua'er diwariskan secara lisan; pertemuan tahunan menjadi ruang untuk menyanyikan lagu, saling mengunjungi, dan mempertahankan gaya nyanyian lokal.",
+      "contoh": [
+        {
+          "hanzi": "莲花山花儿会是甘肃重要的民间歌会。",
+          "pinyin": "lián huā shān huā ér huì shì gān sù zhòng yào de mín jiān gē huì",
+          "id": "Pertemuan Hua'er Gunung Lianhua merupakan pertemuan nyanyian rakyat penting di Gansu."
+        },
+        {
+          "hanzi": "歌手们在山间对唱花儿。",
+          "pinyin": "gē shǒu men zài shān jiān duì chàng huā ér",
+          "id": "Para penyanyi berbalas nyanyian Hua'er di pegunungan."
+        },
+        {
+          "hanzi": "六月初一到初六，群众参加不同地点的活动。",
+          "pinyin": "liù yuè chū yī dào chū liù qún zhòng cān jiā bù tóng dì diǎn de huó dòng",
+          "id": "Dari hari pertama hingga keenam bulan keenam lunar, masyarakat mengikuti kegiatan di berbagai lokasi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "莲花山",
+          "pinyin": "lián huā shān",
+          "id": "Gunung Lianhua di Kabupaten Kangle, Gansu"
+        },
+        {
+          "hanzi": "拦路",
+          "pinyin": "lán lù",
+          "id": "tradisi menyambut rombongan dengan nyanyian di jalan"
+        },
+        {
+          "hanzi": "赛唱",
+          "pinyin": "sài chàng",
+          "id": "kompetisi atau adu nyanyian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian utama berlangsung pada 农历六月初一 hingga 初六 dan melibatkan beberapa lokasi; karena berupa rentang beberapa hari, bukan satu tanggal tunggal, tanggal_lunar diisi null. Waktu serta urutan kegiatan dapat berubah menurut penyelenggaraan lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Lin Xia Prefecture Government, 莲花山花儿会: https://www.linxia.gov.cn/lxz/lxly/lxwh/gjfwzwhyc/art/2022/art_a0ee5111af814789b966df3b1d48d4a8.html; China Ethnic Folk Literature and Arts Development Center, 莲花山花儿会: https://www.cefla.org.cn/detail/special?id=130; China ICH, 莲花山花儿会: https://www.ihchina.cn/project_details/12436/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Juni–Juli; mengikuti rentang 六月初一至初六 dalam kalender lunar.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Menyambut rombongan dengan 马莲绳拦路, yaitu permainan simbolis saling menghadang dan menyapa menggunakan tali tanaman sambil bernyanyi.",
+          "daerah": "Kawasan Lianhua Shan, Kabupaten Kangle, Gansu"
+        },
+        {
+          "kegiatan": "Mengadakan sesi敬酒 dan nyanyian berbalasan untuk menyambut penyanyi serta pengunjung dari daerah lain.",
+          "daerah": "Zuguchuan, kaki Gunung Lianhua, Kangle"
+        },
+        {
+          "kegiatan": "Mengadakan赛唱, kompetisi nyanyian yang berlangsung hingga malam atau dini hari.",
+          "daerah": "Tangfangtan dan lokasi pertemuan di sekitar Lianhua Shan"
+        },
+        {
+          "kegiatan": "Mengakhiri rangkaian dengan kunjungan ke lokasi pertemuan dan nyanyian perpisahan.",
+          "daerah": "Zisun Shan dan kawasan Lianhua Shan, Kangle"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "daging domba rebus yang disantap dengan tangan",
+          "daerah": "Jamuan masyarakat Hui dan komunitas setempat di Linxia, Gansu; bukan menu wajib festival"
+        },
+        {
+          "hanzi": "盖碗茶",
+          "pinyin": "gài wǎn chá",
+          "id": "teh yang disajikan dalam mangkuk bertutup",
+          "daerah": "Kebiasaan menjamu tamu di kawasan Linxia, Gansu"
+        },
+        {
+          "hanzi": "馓子",
+          "pinyin": "sǎn zi",
+          "id": "kue goreng berbentuk pilin atau anyaman",
+          "daerah": "Penganan yang dijumpai dalam jamuan dan pasar di Gansu; tidak eksklusif bagi festival"
+        }
+      ],
+      "makna_filosofis": "Nyanyian menjadi medium untuk menyambut tamu, menjalin persahabatan, menyampaikan pengalaman, dan memperkuat identitas budaya bersama. Perjalanan dari satu lokasi ke lokasi lain membentuk ruang sosial yang menghubungkan desa-desa di sekitar gunung.",
+      "variasi_daerah": "莲花山花儿会 berlangsung dalam rangkaian kegiatan di sejumlah lokasi dan melibatkan masyarakat dari tiga prefektur serta enam kabupaten di kawasan sekitarnya. Penjelasan tanggal dan rangkaian di sini mengacu pada dokumentasi Kabupaten Kangle, bukan semua 花儿会 di wilayah barat laut."
+    }
+  ]
+}
