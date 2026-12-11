@@ -347,13 +347,13 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Dilaksanakan pada hari pilihan di pertengahan hingga akhir bulan lunar kelima (阴历五月中下旬), bukan satu tanggal tetap. Kolom tanggal_lunar mencatat bulan lunar dan rentang pemilihan hari, tanpa mengarang tanggal tertentu. Sumber ICH mendokumentasikan komunitas Ewenki di Nehe, Heilongjiang; jangan digeneralisasi ke semua kelompok Ewenki.",
+      "catatan": "Sumber Warisan Budaya Takbenda Nasional mencatat tradisi 瑟宾节 dirayakan dengan memilih hari pada pertengahan hingga akhir bulan lunar kelima (阴历五月中下旬择日), bukan pada satu hari lunar yang tetap; karena itu tanggal_lunar null. Acuan tradisional yang terdokumentasi berada di 兴旺鄂温克民族乡, 讷河市, Heilongjiang. Secara terpisah, sumber pemerintah Heilongjiang mencatat bahwa pada 1993 ditetapkan 18 Juni sebagai tanggal perayaan bersama modern masyarakat Ewenki; tanggal sipil modern ini tidak boleh disamakan dengan praktik tradisional pemilihan hari lunar.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15282/ ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml",
+      "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15282.html ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml ; China Youth Network: https://feiyi.youth.cn/zt/2020dcfy/cxal/202010/t20201021_12539390.htm",
       "keyakinan": "yakin",
-      "tanggal_lunar": "五月（中下旬择日）",
-      "tanggal_masehi_kira_kira": "Hari pilihan pada pertengahan hingga akhir bulan lunar kelima; padanan Masehi berubah setiap tahun dan tanggal tepat ditentukan komunitas.",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal tradisional tidak tetap; perayaan bersama modern di komunitas Nehe, Heilongjiang, pernah ditetapkan pada 18 Juni. Tanggal acara dapat mengikuti penetapan lokal.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
