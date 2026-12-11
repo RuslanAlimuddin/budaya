@@ -245,8 +245,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "kepercayaan",
-        "seni_pertunjukan"
+        "musik_lagu",
+        "persahabatan"
       ],
       "tingkat": "menengah",
       "catatan": "Menurut sumber ICH, 浇花节 dimulai pada hari ketujuh setelah 清明节 dan berlangsung sekitar tiga hari. Karena tanggal ditentukan relatif terhadap istilah matahari Qingming, bukan hari tetap kalender lunar Tiongkok, tanggal_lunar wajib null. Perayaan terutama terdokumentasi di kalangan masyarakat De'ang di Prefektur Dehong, Yunnan. Rincian ritual dapat berbeda antardesa.",
@@ -348,7 +348,7 @@
       "tema": [
         "budaya_tradisi",
         "kerja",
-        "olahraga"
+        "usaha_ketekunan"
       ],
       "tingkat": "menengah",
       "catatan": "Sumber ICH membedakan keterangan umum bahwa festival kini berlangsung pada pertengahan hingga akhir Juni dengan pencatatan proyek perluasan di Qitai yang menyebut tanggal 20–25 Juni. Entri ini menggunakan jendela 20–25 Juni untuk konteks Qitai, bukan sebagai tanggal universal seluruh masyarakat Tatar. Perayaan juga tercatat di Urumqi, Tacheng, dan Ili, Xinjiang. Tanggalnya menggunakan kalender Masehi, bukan kalender lunar Tiongkok.",
@@ -449,8 +449,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "olahraga",
-        "seni_pertunjukan"
+        "usaha_ketekunan",
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "江孜达玛节 mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber ICH menyebut tanggal 藏历四月十日至二十八日 (hari ke-10 sampai ke-28 bulan keempat kalender Tibet). Karena kalender yang menjadi dasar berbeda, tanggal_lunar diisi null; periode lokal tetap dicatat di sini. Festival terutama berlangsung di Kabupaten Gyantse (江孜县), wilayah Xigazê, Daerah Otonom Tibet.",
