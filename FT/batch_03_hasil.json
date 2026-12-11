@@ -1,0 +1,475 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-011",
+      "kategori": "FT",
+      "hanzi": "泼水节",
+      "hanzi_tradisional": null,
+      "pinyin": "pō shuǐ jié",
+      "arti_harfiah": "Festival Menyiram Air",
+      "makna": "Tahun Baru masyarakat Dai yang dirayakan pada pertengahan April. Air digunakan dalam ritual keagamaan dan saling menyiram sebagai lambang pembersihan serta doa baik untuk tahun yang baru.",
+      "asal_usul": "泼水节 berkembang dalam tradisi Tahun Baru masyarakat Dai di Yunnan. Perayaan ini menggabungkan pergantian tahun menurut kalender Dai, praktik Buddhisme Theravada seperti memandikan rupang Buddha, serta adat lokal yang menjadikan air lambang penyucian dan pemberian berkah. Tidak tepat menyederhanakan seluruh asal-usulnya menjadi satu legenda.",
+      "contoh": [
+        {
+          "hanzi": "泼水节是傣族重要的传统节日。",
+          "pinyin": "pō shuǐ jié shì Dǎi zú zhòng yào de chuán tǒng jié rì.",
+          "id": "Festival Siram Air merupakan salah satu festival tradisional penting masyarakat Dai."
+        },
+        {
+          "hanzi": "人们在泼水节互相泼水，表达祝福。",
+          "pinyin": "rén men zài pō shuǐ jié hù xiāng pō shuǐ, biǎo dá zhù fú.",
+          "id": "Saat Festival Siram Air, orang-orang saling menyiramkan air untuk menyampaikan doa baik."
+        },
+        {
+          "hanzi": "西双版纳的泼水节常有龙舟比赛。",
+          "pinyin": "Xī shuāng bǎn nà de pō shuǐ jié cháng yǒu lóng zhōu bǐ sài.",
+          "id": "Festival Siram Air di Xishuangbanna sering disertai perlombaan perahu naga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "memandikan rupang Buddha"
+        },
+        {
+          "hanzi": "祝福",
+          "pinyin": "zhù fú",
+          "id": "menyampaikan doa baik"
+        },
+        {
+          "hanzi": "龙舟",
+          "pinyin": "lóng zhōu",
+          "id": "perahu naga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "lainnya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggalnya mengikuti kalender Dai, bukan kalender lunar Tiongkok; karena itu tanggal_lunar diisi null. Rentang Masehi sekitar pertengahan April. Bentuk acara dan tanggal resmi dapat berbeda antara Xishuangbanna dan Dehong. 泼水粑粑 adalah makanan khas yang terdokumentasi di komunitas Dai Dehong, bukan hidangan wajib semua daerah Dai.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 傣族风俗习惯 (kalender Dai, pertengahan April, tiga hari, ritual dan variasi Xishuangbanna): https://www.neac.gov.cn/seac/ztzl/daiz/fsxg.shtml; Ministry of Culture and Tourism of the PRC, 到云南体验“泼天的欢乐” (13–15 April, saling menyiram, lomba perahu naga dan lentera): https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/yn/202404/t20240423_952427.html; China Embassy in Antigua and Barbuda, Water-Splashing Festival of the Dai People (Tahun Baru kalender Dai dan makna air): https://ag.china-embassy.gov.cn/eng/zgyabjw/202302/t20230210_11023704.htm; Changning County Government, 傣家泼水粑粑 (makanan khas lokal yang dahulu dimakan saat festival): https://www.yncn.gov.cn/info/3770/8784640.htm; Yunnan Emergency Management Department, 泼水节“打水仗”，少不了这口美食 (bahan dan cara membuat 泼水粑粑): https://yjglt.yn.gov.cn/html/2026/youyizhongjiaoyunnandeshenghuo_0414/4032847.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "pertengahan April (umumnya 13–15 April di Xishuangbanna; jadwal lokal dapat berbeda)",
+      "asal_usul_legenda": "Versi populer: air yang digunakan untuk memandikan rupang Buddha kemudian menjadi lambang penyucian dan doa agar orang lain memperoleh keselamatan serta keberuntungan. Penjelasan ini menggambarkan makna ritual yang berkembang; asal-usul festival sendiri berkaitan dengan Tahun Baru Dai dan pertemuan berbagai tradisi keagamaan serta adat lokal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memandikan rupang Buddha dan mengikuti kegiatan keagamaan di vihara.",
+          "daerah": "komunitas Dai penganut Buddhisme Theravada di Yunnan"
+        },
+        {
+          "kegiatan": "Saling menyiramkan air sebagai ungkapan doa baik, kebahagiaan, dan kesehatan.",
+          "daerah": "Xishuangbanna dan Dehong, Yunnan"
+        },
+        {
+          "kegiatan": "Mengadakan perlombaan perahu naga di Sungai Lancang.",
+          "daerah": "Xishuangbanna, Yunnan"
+        },
+        {
+          "kegiatan": "Mengadakan pertunjukan tari dan kegiatan pasar rakyat selama rangkaian perayaan.",
+          "daerah": "berbagai komunitas Dai; bentuknya berbeda menurut daerah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "泼水粑粑",
+          "pinyin": "pō shuǐ bā bā",
+          "id": "kue ketan manis yang dibungkus daun pisang dan dikukus",
+          "daerah": "komunitas Dai di Wanding dan wilayah Dehong, Yunnan"
+        },
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak di dalam bambu; makanan lokal di sebagian wilayah Yunnan",
+          "daerah": "sebagian wilayah Yunnan; bukan hidangan wajib semua komunitas Dai"
+        }
+      ],
+      "makna_filosofis": "Air dimaknai sebagai sarana membersihkan kesialan dan menyampaikan harapan baik. Perayaan juga memperkuat hubungan keluarga, komunitas, dan identitas budaya Dai.",
+      "variasi_daerah": "Xishuangbanna menonjolkan ritual di vihara, lomba perahu naga, dan kegiatan budaya; Dehong memiliki bentuk perayaan serta makanan lokal seperti 泼水粑粑. Tanggal dan rangkaian kegiatan tidak selalu seragam."
+    },
+    {
+      "id": "FT-012",
+      "kategori": "FT",
+      "hanzi": "火把节",
+      "hanzi_tradisional": null,
+      "pinyin": "huǒ bǎ jié",
+      "arti_harfiah": "Festival Obor",
+      "makna": "Festival tradisional yang penting bagi masyarakat Yi dan sejumlah kelompok etnis lain di barat daya Tiongkok. Perayaannya melibatkan api, obor, nyanyian, tarian, dan kegiatan komunitas yang berhubungan dengan musim serta harapan panen.",
+      "asal_usul": "火把节 memiliki sejarah panjang dan beragam penjelasan. Catatan sejarah menghubungkannya dengan perayaan musim dan pengamatan bintang; penafsiran rakyat juga mengaitkannya dengan pemujaan api, pengusiran hama, penghormatan leluhur, dan harapan panen. Tradisi ini tidak memiliki satu asal-usul tunggal yang disepakati, dan tanggal maupun bentuknya berbeda menurut kelompok etnis serta daerah.",
+      "contoh": [
+        {
+          "hanzi": "彝族人民每年都会庆祝火把节。",
+          "pinyin": "Yí zú rén mín měi nián dōu huì qìng zhù huǒ bǎ jié.",
+          "id": "Masyarakat Yi merayakan Festival Obor setiap tahun."
+        },
+        {
+          "hanzi": "夜晚，村民举着火把绕着村庄行走。",
+          "pinyin": "yè wǎn, cūn mín jǔ zhe huǒ bǎ rào zhe cūn zhuāng xíng zǒu.",
+          "id": "Pada malam hari, warga desa membawa obor dan berjalan mengelilingi desa."
+        },
+        {
+          "hanzi": "火把节期间，人们还会唱歌、跳舞和赛马。",
+          "pinyin": "huǒ bǎ jié qī jiān, rén men hái huì chàng gē, tiào wǔ hé sài mǎ.",
+          "id": "Selama Festival Obor, orang-orang juga bernyanyi, menari, dan mengadakan pacuan kuda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "火把",
+          "pinyin": "huǒ bǎ",
+          "id": "obor"
+        },
+        {
+          "hanzi": "赛马",
+          "pinyin": "sài mǎ",
+          "id": "pacuan kuda"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "penghormatan kepada leluhur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tidak seragam untuk semua kelompok. Entri ini menggunakan tanggal yang umum bagi sebagian komunitas Yi di Yunnan dan Sichuan, sekitar hari ke-24 bulan keenam lunar; kelompok lain dapat merayakannya pada tanggal berbeda. Jangan menyamaratakan semua adat 火把节.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 彝族风俗习惯 (tanggal dan kegiatan 火把节 menurut wilayah): https://www.neac.gov.cn/seac/ztzl/201806/1066827.shtml; Chuxiong Municipal Government, 楚雄彝族火把节 (24–26 bulan keenam lunar, sejarah dan variasi penjelasan): https://www.cxs.gov.cn/info/2914/103919.htm; Shanghai Ethnic and Religious Affairs Bureau, 火把节 (variasi tanggal dan legenda antar-etnis): https://mzzj.sh.gov.cn/2021xwzx_rdyw/20230814/9c84d99afaf8481ea8170cf0a7698d5a.html; Yunnan Provincial United Front Work Department, 少数民族传统节日推动铸牢中华民族共同体意识 (hubungan api dengan kepercayaan alam dan perlindungan tanaman): https://ynswtzb.gov.cn/info/26516",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月二十四",
+      "tanggal_masehi_kira_kira": "Juli–Agustus (umumnya sekitar akhir Juli; berubah setiap tahun)",
+      "asal_usul_legenda": "Versi populer: api dan obor digunakan untuk mengusir hama dari ladang serta melindungi tanaman, sehingga tradisi ini dikaitkan dengan harapan panen yang baik. Cerita lain menghubungkannya dengan pemujaan api atau penghormatan leluhur. Kisah-kisah tersebut merupakan penjelasan tradisional yang bervariasi, bukan satu catatan sejarah yang memastikan asal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membawa obor dan berjalan berkeliling desa atau ladang pada malam hari.",
+          "daerah": "sebagian komunitas Yi di Yunnan dan Sichuan"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian, tarian, pacuan kuda, gulat, dan adu hewan dalam bentuk lokal.",
+          "daerah": "komunitas Yi di Yunnan, Sichuan, dan Guizhou; susunan acara berbeda"
+        },
+        {
+          "kegiatan": "Melakukan persembahan atau penghormatan kepada leluhur pada rangkaian perayaan.",
+          "daerah": "sebagian komunitas Yi; praktik keluarga dan desa bervariasi"
+        },
+        {
+          "kegiatan": "Menyalakan api unggun dan berkumpul bersama di ruang terbuka.",
+          "daerah": "sebagian komunitas Yi dan kelompok etnis lain yang merayakan festival ini"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "荞粑",
+          "pinyin": "qiáo bā",
+          "id": "kue atau roti pipih dari tepung soba",
+          "daerah": "sebagian komunitas Yi di Yunnan dan Sichuan"
+        },
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "potongan daging besar yang direbus atau dimasak sederhana",
+          "daerah": "komunitas Yi di Liangshan, Sichuan dan wilayah terkait"
+        }
+      ],
+      "makna_filosofis": "Api menjadi lambang kehidupan, perlindungan, dan hubungan manusia dengan alam. Perayaan juga menjadi ruang untuk memperkuat solidaritas komunitas dan menyampaikan harapan atas hasil pertanian yang baik.",
+      "variasi_daerah": "Komunitas Yi di Yunnan dan Sichuan umumnya mengaitkan perayaan dengan hari ke-24 atau 25 bulan keenam lunar, sedangkan kelompok Yi di Guizhou dan kelompok etnis lain memiliki tanggal serta adat tersendiri. Isi kegiatan dan makanan juga berbeda menurut wilayah."
+    },
+    {
+      "id": "FT-013",
+      "kategori": "FT",
+      "hanzi": "那达慕",
+      "hanzi_tradisional": null,
+      "pinyin": "nà dá mù",
+      "arti_harfiah": "Pertemuan atau perayaan hiburan",
+      "makna": "Perayaan tradisional masyarakat Mongol yang menampilkan olahraga, seni pertunjukan, dan pertemuan komunitas padang rumput. Di Mongolia Dalam, acara Naadam diselenggarakan di berbagai daerah dengan jadwal lokal yang dapat berbeda.",
+      "asal_usul": "那达慕 berakar pada kehidupan masyarakat Mongol di padang rumput dan tradisi berkumpul untuk perlombaan serta perayaan. Tiga perlombaan yang paling dikenal ialah gulat Mongol, pacuan kuda, dan panahan. Tradisi ini berkembang bersama kehidupan pastoral, pertemuan antarkomunitas, dan perayaan musim panas; tidak tepat menganggap semua festival Naadam di berbagai wilayah memiliki satu jadwal atau format yang identik.",
+      "conto例": [
+        {
+          "hanzi": "那达慕是蒙古族重要的传统盛会。",
+          "pinyin": "nà dá mù shì Měng gǔ zú zhòng yào de chuán tǒng shèng huì.",
+          "id": "Naadam merupakan perayaan tradisional penting masyarakat Mongol."
+        },
+        {
+          "hanzi": "运动员在那达慕上参加摔跤比赛。",
+          "pinyin": "yùn dòng yuán zài nà dá mù shàng cān jiā shuāi jiāo bǐ sài.",
+          "id": "Para atlet mengikuti pertandingan gulat dalam festival Naadam."
+        },
+        {
+          "hanzi": "游客可以欣赏赛马、射箭和民族歌舞。",
+          "pinyin": "yóu kè kě yǐ xīn shǎng sài mǎ, shè jiàn hé mín zú gē wǔ.",
+          "id": "Wisatawan dapat menyaksikan pacuan kuda, panahan, serta nyanyian dan tarian etnis."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "搏克",
+          "pinyin": "bó kè",
+          "id": "gulat tradisional Mongol"
+        },
+        {
+          "hanzi": "射箭",
+          "pinyin": "shè jiàn",
+          "id": "panahan"
+        },
+        {
+          "hanzi": "赛马",
+          "pinyin": "sài mǎ",
+          "id": "pacuan kuda"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "olahraga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "那达慕 di Mongolia Dalam Tiongkok tidak boleh disamakan begitu saja dengan festival nasional Mongolia yang tanggalnya tetap 11–13 Juli. Acara di Mongolia Dalam diselenggarakan oleh daerah masing-masing, terutama pada musim panas, sehingga tanggalnya bervariasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "UNESCO Intangible Cultural Heritage, Naadam, Mongolian traditional festival (tiga perlombaan utama dan hubungan dengan kehidupan nomaden): https://ich.unesco.org/en/RL/naadam-mongolian-traditional-festival-00395?lang=en; National Sports Administration of China, 内蒙古自治区第24届旅游那达慕大会开幕 (perlombaan, pertunjukan,奶茶 dan hidangan jamuan): https://www.sport.gov.cn/n20001280/n20745751/n20767635/c21070911/content.html; Tongliao Municipal Government, 风俗 (Naadam dan makanan masyarakat Mongol setempat): https://www.tongliao.gov.cn/zjtl/xstl/tlgk/msfq/202503/t20250304_926783.html; Beijing Haidian District Government, A Nadam Festival Takes Place at Haidian Park (asal tradisi dan pengakuan warisan budaya takbenda di Tiongkok): https://en.bjhd.gov.cn/livinginhaidian/events/202611/t20261103_4833310.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "musim panas, umumnya Juli–Agustus di berbagai daerah Mongolia Dalam; tanggal acara ditetapkan secara lokal",
+      "asal_usul_legenda": "Tidak ada satu legenda asal-usul yang perlu diperlakukan sebagai fakta. Penjelasan sejarah dan budaya menghubungkan Naadam dengan pertemuan masyarakat pastoral Mongol, tradisi olahraga berkuda dan memanah, serta perlombaan gulat yang tumbuh dari kehidupan padang rumput.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan pertandingan gulat tradisional Mongol (搏克).",
+          "daerah": "Mongolia Dalam dan komunitas Mongol lain"
+        },
+        {
+          "kegiatan": "Mengadakan pacuan kuda yang melibatkan penunggang dari berbagai kelompok umur sesuai aturan lokal.",
+          "daerah": "Mongolia Dalam; format perlombaan berbeda menurut penyelenggara"
+        },
+        {
+          "kegiatan": "Mengadakan pertandingan panahan tradisional.",
+          "daerah": "Mongolia Dalam dan komunitas Mongol lain"
+        },
+        {
+          "kegiatan": "Menampilkan nyanyian panjang, musik 马头琴, tarian, serta pakaian tradisional.",
+          "daerah": "berbagai daerah Mongolia Dalam"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu khas masyarakat Mongol, sering diberi garam",
+          "daerah": "komunitas Mongol di Mongolia Dalam"
+        },
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging domba rebus yang disantap dengan tangan atau pisau",
+          "daerah": "Mongolia Dalam dan wilayah pastoral Mongol"
+        },
+        {
+          "hanzi": "羊背子",
+          "pinyin": "yáng bèi zi",
+          "id": "sajian daging domba utuh atau bagian besar untuk jamuan",
+          "daerah": "sebagian jamuan tradisional Mongol di Mongolia Dalam"
+        }
+      ],
+      "makna_filosofis": "Naadam menegaskan keterampilan, keberanian, ketangkasan, dan kebersamaan masyarakat padang rumput. Tradisi ini juga menjadi sarana meneruskan olahraga, musik, dan identitas budaya Mongol kepada generasi berikutnya.",
+      "variasi_daerah": "Di Mongolia Dalam, festival diselenggarakan oleh liga, panji, dan kota pada tanggal yang berbeda. Tiga perlombaan utama tetap menjadi ciri Naadam, tetapi skala acara, pertunjukan, dan jamuan lokal bervariasi."
+    },
+    {
+      "id": "FT-014",
+      "kategori": "FT",
+      "hanzi": "三月三",
+      "hanzi_tradisional": null,
+      "pinyin": "sān yuè sān",
+      "arti_harfiah": "Tanggal tiga bulan ketiga",
+      "makna": "Perayaan pada hari ketiga bulan ketiga kalender lunar yang dikenal luas sebagai festival tradisional masyarakat Zhuang di Guangxi. Kegiatan yang menonjol meliputi pertemuan menyanyi, pertunjukan lagu rakyat, dan makanan beras ketan berwarna.",
+      "asal_usul": "三月三 memiliki bentuk dan sejarah yang beragam di antara kelompok etnis Tiongkok. Dalam tradisi Zhuang di Guangxi, perayaan ini berkembang menjadi festival lagu dan pertemuan masyarakat; kisah tentang penyanyi legendaris 刘三姐 (Liu Sanjie) sering dikaitkan dengan tradisi bernyanyi, tetapi tidak boleh dianggap sebagai satu-satunya asal sejarah festival. Kelompok etnis lain juga memiliki kegiatan 三月三 yang berbeda.",
+      "contoh": [
+        {
+          "hanzi": "壮族人民在三月三举行歌会。",
+          "pinyin": "Zhuàng zú rén mín zài sān yuè sān jǔ xíng gē huì.",
+          "id": "Masyarakat Zhuang mengadakan pertemuan nyanyian pada festival Sanyuesan."
+        },
+        {
+          "hanzi": "年轻人在歌圩上对唱山歌。",
+          "pinyin": "nián qīng rén zài gē xū shàng duì chàng shān gē.",
+          "id": "Kaum muda saling berbalas lagu rakyat di arena nyanyian."
+        },
+        {
+          "hanzi": "节日期间，许多家庭会做五色糯米饭。",
+          "pinyin": "jié rì qī jiān, xǔ duō jiā tíng huì zuò wǔ sè nuò mǐ fàn.",
+          "id": "Selama festival, banyak keluarga membuat nasi ketan lima warna."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "歌圩",
+          "pinyin": "gē xū",
+          "id": "arena atau pertemuan bernyanyi"
+        },
+        {
+          "hanzi": "山歌",
+          "pinyin": "shān gē",
+          "id": "lagu rakyat daerah"
+        },
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "三月三 dirayakan oleh beberapa kelompok etnis dengan adat berbeda. Entri ini berfokus pada tradisi Zhuang di Guangxi. Tanggalnya mengikuti kalender lunar Tiongkok, bukan tanggal Masehi tetap; jadwal libur resmi Guangxi dapat berubah dari tahun ke tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission of China, 壮族的“三月三” (adat Zhuang di Guangxi, nasi lima warna,歌圩 dan kisah rakyat): https://www.neac.gov.cn/seac/c102690/201901/1132143.shtml; National Ethnic Affairs Commission of China, 风俗习惯 (sejarah歌圩 dan penetapan festival lagu pada 1984): https://www.neac.gov.cn/seac/ztzl/zhz/fsxg.shtml; Guangxi Longlin County Government, 蒸腾五色糯米饭 备足山歌赛干粮 (bahan pewarna alami, makanan dan pertemuan lagu): https://www.longlin.gov.cn/index.php?c=show&id=72858; State Council of China, Folk festival holidays help attract tourists (hari ketiga bulan ketiga lunar dan libur Guangxi): https://english.www.gov.cn/news/202404/15/content_WS661c8ebbc6d0868f4e8e60ef.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Maret–April (berubah setiap tahun)",
+      "asal_usul_legenda": "Versi populer: kisah 刘三姐 menggambarkan seorang penyanyi berbakat yang menggunakan lagu untuk menyampaikan kritik dan perasaan masyarakat. Cerita ini memperkuat hubungan festival dengan tradisi bernyanyi, tetapi sumber etnografi juga menunjukkan bahwa 歌圩 memiliki akar sosial dan ritual yang lebih luas; legenda Liu Sanjie bukan satu-satunya asal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan 歌圩, yaitu pertemuan masyarakat untuk menyanyikan dan saling membalas lagu rakyat.",
+          "daerah": "komunitas Zhuang di Guangxi"
+        },
+        {
+          "kegiatan": "Menyanyikan 山歌 secara berbalasan, termasuk lagu perkenalan dan percintaan.",
+          "daerah": "berbagai komunitas Zhuang di Guangxi"
+        },
+        {
+          "kegiatan": "Mengenakan pakaian tradisional dan berkumpul dalam acara budaya masyarakat.",
+          "daerah": "berbagai wilayah Guangxi; bentuk acara lokal bervariasi"
+        },
+        {
+          "kegiatan": "Menyelenggarakan kegiatan adat seperti melempar bola bersulam atau permainan telur berwarna di sebagian komunitas.",
+          "daerah": "sebagian wilayah Zhuang; tidak berlaku di semua desa"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna yang diwarnai dengan bahan tumbuhan",
+          "daerah": "komunitas Zhuang di Guangxi, termasuk Longlin"
+        },
+        {
+          "hanzi": "彩蛋",
+          "pinyin": "cǎi dàn",
+          "id": "telur yang diberi warna sebagai bagian dari adat lokal",
+          "daerah": "sebagian komunitas Zhuang di Guangxi"
+        }
+      ],
+      "makna_filosofis": "Pertemuan bernyanyi menjadi sarana menjaga bahasa, ingatan kolektif, dan hubungan sosial. Makanan berwarna serta kegiatan bersama juga menampilkan keterikatan masyarakat dengan alam dan identitas lokal.",
+      "variasi_daerah": "Zhuang di Guangxi menonjolkan 歌圩 dan 五色糯米饭. Kelompok Dong, Buyi, Yao, Li, dan kelompok lain juga memiliki perayaan pada tanggal 三月三 dengan kegiatan berbeda, sehingga adat Zhuang tidak boleh digeneralisasi."
+    },
+    {
+      "id": "FT-015",
+      "kategori": "FT",
+      "hanzi": "雪顿节",
+      "hanzi_tradisional": null,
+      "pinyin": "xuě dùn jié",
+      "arti_harfiah": "Festival Hidangan Yogurt",
+      "makna": "Festival tradisional Tibet yang paling dikenal di Lhasa. Perayaannya menggabungkan kegiatan keagamaan, pembukaan lukisan Buddha berukuran besar, pertunjukan opera Tibet, piknik, dan menyantap yogurt.",
+      "asal_usul": "雪顿节 berakar pada tradisi Buddhisme Tibet sekitar abad ke-11. Dalam masa awalnya, festival berkaitan dengan berakhirnya masa tinggal dan latihan musim panas para biksu; masyarakat kemudian menyajikan yogurt kepada mereka. Sejak abad ke-17, pertunjukan opera Tibet semakin menjadi bagian perayaan, dan pada abad ke-18 kegiatan festival berkembang ke lingkungan Norbulingka. Perkembangannya bertahap, bukan berasal dari satu legenda tunggal.",
+      "contoh": [
+        {
+          "hanzi": "拉萨的雪顿节吸引了许多游客。",
+          "pinyin": "Lā sà de xuě dùn jié xī yǐn le xǔ duō yóu kè.",
+          "id": "Festival Shoton di Lhasa menarik banyak wisatawan."
+        },
+        {
+          "hanzi": "雪顿节期间，人们会观看藏戏。",
+          "pinyin": "xuě dùn jié qī jiān, rén men huì guān kàn Zàng xì.",
+          "id": "Selama Festival Shoton, orang-orang menonton opera Tibet."
+        },
+        {
+          "hanzi": "家人带着酸奶和食物去公园野餐。",
+          "pinyin": "jiā rén dài zhe suān nǎi hé shí wù qù gōng yuán yě cān.",
+          "id": "Keluarga membawa yogurt dan makanan untuk berpiknik di taman."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "展佛",
+          "pinyin": "zhǎn fó",
+          "id": "membentangkan atau memperlihatkan lukisan Buddha besar untuk penghormatan"
+        },
+        {
+          "hanzi": "藏戏",
+          "pinyin": "Zàng xì",
+          "id": "opera Tibet"
+        },
+        {
+          "hanzi": "酸奶",
+          "pinyin": "suān nǎi",
+          "id": "yogurt"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "雪顿节 mengikuti kalender Tibet; tanggalnya tidak boleh dipaksakan menjadi tanggal lunar Tiongkok yang sama. Tanggal Tibet yang digunakan dalam sumber lokal dapat dinyatakan berbeda menurut tahun dan lokasi; rentang Masehi umumnya sekitar Agustus. 酸奶 adalah unsur utama nama dan jamuan festival, sedangkan makanan piknik lain bukan hidangan wajib yang seragam.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Lhasa National High-tech Industrial Development Zone Government, 关于雪顿节 (asal-usul abad ke-11, masa tinggal musim panas biksu, yogurt dan展佛): https://lwxq.lasa.gov.cn/lwxqgwh/mfms/201911/6bb274ad52c64c99bc987d7faf107ba6.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal kalender Tibet, perkembangan opera Tibet dan tradisi yogurt): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; Xinhua via State Council Information Office, China's Xizang celebrates traditional Yogurt Festival (thangka, opera Tibet, piknik dan yogurt): https://english.scio.gov.cn/chinavoices/2025-08/25/content_118040814.html; Xinhua via State Council Information Office, Shoton Festival injects new vitality into Tibet's tourism (ritual展佛 dan kegiatan festival): https://english.scio.gov.cn/chinavoices/2023-08/23/content_106556784.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya sekitar Agustus; tanggal tepat mengikuti kalender Tibet dan pengumuman lokal",
+      "asal_usul_legenda": "Versi populer: setelah masa tinggal musim panas berakhir dan para biksu kembali keluar dari biara, masyarakat menyambut mereka dengan menyajikan yogurt. Tradisi jamuan ini menjadi penjelasan nama dan salah satu asal penting festival; perkembangan berikutnya menambahkan pertunjukan opera Tibet dan ritual展佛.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membentangkan lukisan Buddha besar (展佛) di lereng dekat Biara Drepung sebagai pembuka rangkaian utama.",
+          "daerah": "Lhasa, khususnya Biara Drepung"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertunjukan opera Tibet selama festival.",
+          "daerah": "Lhasa, terutama Norbulingka dan lokasi pertunjukan setempat"
+        },
+        {
+          "kegiatan": "Menyantap yogurt dan mengadakan piknik bersama keluarga atau komunitas.",
+          "daerah": "Lhasa dan wilayah sekitar"
+        },
+        {
+          "kegiatan": "Mengikuti kegiatan budaya dan pertunjukan seni yang berkembang dalam festival modern.",
+          "daerah": "Lhasa; program tahunan dapat berubah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸奶",
+          "pinyin": "suān nǎi",
+          "id": "yogurt, hidangan yang menjadi asal nama festival",
+          "daerah": "Lhasa dan komunitas Tibet yang mengikuti Shoton"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang dicampur dengan teh atau bahan lain; makanan pokok Tibet yang dapat dibawa saat piknik",
+          "daerah": "masyarakat Tibet; bukan hidangan khusus yang wajib ada pada Shoton"
+        }
+      ],
+      "makna_filosofis": "Jamuan yogurt menggambarkan hubungan timbal balik antara komunitas awam dan para biksu. Perayaan juga memperlihatkan bagaimana praktik keagamaan, seni pertunjukan, dan kebersamaan keluarga berkembang berdampingan.",
+      "variasi_daerah": "Shoton paling dikenal sebagai perayaan Lhasa. Program utamanya mencakup展佛, opera Tibet, dan jamuan yogurt, tetapi kegiatan serta skala perayaan di lokasi lain dapat berbeda."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "雪顿节",
+  "catatan_batch": "Batch produksi FT ketiga berisi lima festival yang belum tercakup pada Batch 01–02: 泼水节, 火把节, 那达慕, 三月三, dan 雪顿节. Penanggalan mengikuti sistem masing-masing: kalender Dai untuk 泼水节, variasi kalender lunar regional untuk 火把节, tanggal lokal musim panas untuk 那达慕, kalender lunar Tiongkok untuk 三月三, dan kalender Tibet untuk 雪顿节. Makanan dan adat diberi batas wilayah; tidak semua hidangan merupakan makanan wajib festival."
+}
