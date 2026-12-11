@@ -14,7 +14,7 @@
       "contoh": [
         {
           "hanzi": "春节前，家人一起打扫房子并贴春联。",
-          "pinyin": "chūn jié qián, jiā rén yì qǐ dǎ sǎo fáng zi bìng tiē chūn lián.",
+          "pinyin": "chūn jié qián, jiā rén yī qǐ dǎ sǎo fáng zi bìng tiē chūn lián.",
           "id": "Menjelang Tahun Baru Imlek, keluarga membersihkan rumah bersama dan memasang kuplet musim semi."
         },
         {
@@ -292,7 +292,7 @@
       "contoh": [
         {
           "hanzi": "中秋节晚上，家人常一起赏月。",
-          "pinyin": "zhōng qiū jié wǎn shàng, jiā rén cháng yì qǐ shǎng yuè.",
+          "pinyin": "zhōng qiū jié wǎn shàng, jiā rén cháng yī qǐ shǎng yuè.",
           "id": "Pada malam Festival Pertengahan Musim Gugur, keluarga sering menikmati pemandangan bulan bersama."
         },
         {
@@ -400,7 +400,7 @@
         },
         {
           "hanzi": "过去，一些女孩会在七夕祈求心灵手巧。",
-          "pinyin": "guò qù, yì xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.",
+          "pinyin": "guò qù, yī xiē nǚ hái huì zài qī xī qí qiú xīn líng shǒu qiǎo.",
           "id": "Pada masa lalu, sebagian perempuan berdoa saat Qixi agar memiliki kecerdasan dan keterampilan tangan."
         }
       ],
