@@ -200,3 +200,25 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File: `FT/batch_71_hasil.json`. Commit data awal: `c06398dab5158ca4bfd06b972e13b998fc38e1a1`; koreksi struktur dan bahasa: `c538ef92e9363405ca6294f43adf5ce7f213e340`.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: batch dibuat dan menunggu audit isi serta validasi teknis akhir. Catatan: aturan prompt meminta 2–5 makanan khas; bukti yang tersedia belum cukup untuk mengisi tanpa spekulasi. Isu ini perlu diputuskan sebagai kebijakan mutu/evidensi sebelum memaksa isian.
+
+
+## 2026-12-13 — Pembuatan Batch 72 (FT-356–FT-360)
+- Setelah persetujuan pengguna atas lima kandidat, dibuat `FT/batch_72_hasil.json`:
+  - FT-356 端午节（嘉兴端午习俗） — Jiaxing, Zhejiang.
+  - FT-357 端午节（大澳龙舟游涌） — Tai O, Hong Kong.
+  - FT-358 七夕节（天河乞巧习俗） — Tianhe dan kawasan Guangzhou, Guangdong.
+  - FT-359 中秋节（泽州中秋习俗） — Zezhou, Shanxi.
+  - FT-360 重阳节（上蔡重阳习俗） — Shangcai, Henan.
+- Kandidat disaring terhadap register relasi FT-001–340 dan batch 69–71. Tidak ditemukan nama identik untuk kelima entri; FT-358 tetap berkaitan secara tematik dengan tradisi Qixi yang telah ada, tetapi didokumentasikan sebagai bentuk lokal Tianhe yang memiliki ritual khusus.
+- Sumber utama kelima entri adalah 中国非物质文化遗产网:
+  - FT-356: https://www.ihchina.cn/project_details/14921.html
+  - FT-357: https://www.ihchina.cn/project_details/14924.html
+  - FT-358: https://www.ihchina.cn/project_details/14929/
+  - FT-359: https://www.ihchina.cn/project_details/14934.html dan https://www.ihchina.cn/project_details/10215
+  - FT-360: https://www.ihchina.cn/project_details/14941/
+- Tanggal utama: FT-356 五月初五; FT-357 五月初五 (rangkaian dimulai 五月初四); FT-358 七月初七; FT-359 八月十五 (rangkaian lokal 八月十三–十五); FT-360 九月初九.
+- Makanan hanya dicatat jika didukung sumber: FT-356=4, FT-359=3, FT-360=3. FT-357 dan FT-358 tetap kosong karena sumber utama yang diperiksa tidak mengaitkan hidangan tertentu secara jelas dengan ritual lokal tersebut. Tidak ada makanan yang ditebak. Isu ketidaksesuaian antara kewajiban prompt 2–5 makanan dan prinsip tidak mengarang makanan tetap dicatat sebagai kebijakan yang belum diputuskan.
+- Validasi teknis setelah unggah: JSON berhasil diparse; ID FT-356–360 berurutan dan unik; masing-masing memiliki 3 contoh, 3 kata kunci, serta 5 kegiatan dengan daerah; semua asal_usul_legenda diawali "Versi populer:"; jumlah suku kata pinyin cocok dengan jumlah karakter Hanzi untuk semua contoh dan kata kunci; tema berada dalam daftar resmi (1–3 tema); tanggal lunar mengikuti hari utama festival.
+- Commit pembuatan data: dd5133800368803526c2efe2130568fe77345ce6. Blob batch: 762f5457cbf6c7d0daf0ec1a7819e5cfabf1e5c9.
+- Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch main, atau repo mandarin_app.
+- Status: Batch 72 berhasil dibuat dan lolos validasi teknis dasar. Audit isi lanjutan hanya dilakukan bila ditemukan bukti baru atau isu faktual konkret.
