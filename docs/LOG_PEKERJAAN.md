@@ -271,3 +271,20 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan data: `8358767c76484c029e49dbface0383da6649d2fc`. Koreksi pinyin dan tema: `6c724c3e14e39e0d19d51b61f156b7f7e1cb3a83`. Blob batch terakhir: `ffbdebb48edfbb8c267dc729ede88f31cbd7506b`.
 - Tidak ada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
 - Status: Batch 75 telah dibuat dan lolos pemeriksaan teknis dasar. Pemeriksaan teknis tidak menggantikan verifikasi isi selektif terhadap klaim budaya.
+
+
+## 2026-12-13 — Pembuatan FT Batch 76 (FT-376–FT-380)
+- Setelah persetujuan pengguna, dibuat `FT/batch_76_hasil.json` dengan lima tradisi: 春节（六盘山区春官送福） (FT-376), 春节（娘子关跑马排春节习俗） (FT-377), 春节（怀仁旺火习俗） (FT-378), 元宵节（蔚县拜灯山习俗） (FT-379), dan 中元节（资源河灯节） (FT-380).
+- Sumber utama seluruh entri adalah dokumentasi resmi 中国非物质文化遗产网:
+  - FT-376: https://www.ihchina.cn/project_details/23861.html
+  - FT-377: https://www.ihchina.cn/art/detail/id/23859.html
+  - FT-378: https://www.ihchina.cn/project_details/14905.html
+  - FT-379: https://www.ihchina.cn/project_details/15072.html
+  - FT-380: https://www.ihchina.cn/Article/Index/detail?id=15278
+- Kandidat diperiksa terhadap register relasi FT-001–340 dan batch 69–75. Nama serta identitas lokalnya tidak menunjukkan duplikasi langsung; tradisi 春节 dan 元宵节 tetap diperlakukan sebagai praktik lokal tersendiri, bukan festival induk yang sama.
+- Penanggalan: FT-376 null karena sumber tidak menentukan hari lunar tunggal untuk pertunjukan 春官送福; FT-377 null karena rangkaian berlangsung dari 腊月二十三 hingga 二月初二; FT-378 null karena praktik tercatat sepanjang periode 春节 dan 元宵节 tanpa satu tanggal khusus; FT-379 正月十五; FT-380 七月十五.
+- Makanan khas dibiarkan kosong pada kelima entri. Sumber resmi tidak memberikan bukti yang cukup untuk menetapkan hidangan khusus pada tradisi lokal tersebut. FT-380 粽子灯 adalah bentuk lampion dari damar pinus, bukan makanan zongzi; tidak dikategorikan sebagai makanan khas.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID FT-376–FT-380 berurutan dan unik; setiap entri memiliki tiga contoh dan tiga kata kunci; empat hingga lima kegiatan dengan nama daerah; tema memakai 1–3 nilai yang diizinkan; jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, dan kata kunci; semua entri memiliki URL sumber.
+- Commit data: `5d387ea5a9c17c423e931afeae58a2cf8301bcc2`. Blob file: `0d4d31a593b7a791175d3703f7aa9752456c992c`.
+- Tidak ada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
+- Status: Batch 76 dibuat dan lolos validasi teknis dasar. Validasi teknis tidak menggantikan verifikasi isi independen menyeluruh.
