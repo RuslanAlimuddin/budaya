@@ -257,85 +257,85 @@
     {
       "id": "FT-254",
       "kategori": "FT",
-      "hanzi": "仡佬族祭山节",
+      "hanzi": "仡佬族祭婆王节",
       "hanzi_tradisional": null,
-      "pinyin": "gē lǎo zú jì shān jié",
-      "arti_harfiah": "Festival Penghormatan Gunung masyarakat Gelao",
-      "makna": "祭山节 adalah ritual desa masyarakat Gelao untuk menghormati dewa gunung dan memohon keselamatan, kesuburan lahan, serta hasil pertanian. Di banyak komunitas Gelao, ritual ini dilaksanakan pada tanggal tiga bulan ketiga lunar dan melibatkan warga desa, dengan peserta laki-laki menurut dokumentasi etnografi tertentu. Bentuk upacara berbeda antardaerah.",
-      "asal_usul": "Ritual berkembang dari hubungan masyarakat pegunungan dengan hutan, sumber air, lahan pertanian, dan keyakinan terhadap kekuatan pelindung alam. Penghormatan kepada gunung juga berkaitan dengan aturan komunal untuk menjaga kawasan hutan dan tempat yang dianggap sakral. Penjelasan keagamaan dicatat sebagai kepercayaan masyarakat, bukan klaim tentang kekuatan gaib.",
+      "pinyin": "gē lǎo zú jì pó wáng jié",
+      "arti_harfiah": "Ritual Penghormatan kepada Dewi Powa masyarakat Gelao",
+      "makna": "祭婆王节 adalah salah satu bentuk perayaan 三月三 yang tercatat pada komunitas Gelao tertentu. Warga desa mengadakan penghormatan kepada 婆王, kemudian keluarga juga melakukan kegiatan penghormatan leluhur. Nama dan rincian ritual perlu dipahami sebagai praktik lokal, bukan kebiasaan seragam seluruh masyarakat Gelao.",
+      "asal_usul": "Kepercayaan kepada 婆王 dan ritual pada hari ketiga bulan ketiga lunar tercatat dalam sumber etnografi tentang tradisi Gelao. Sumber yang tersedia menjelaskan praktik penghormatan dan persembahan, tetapi belum cukup untuk memastikan satu narasi asal-usul historis yang berlaku bagi semua komunitas.",
       "contoh": [
         {
-          "hanzi": "仡佬族有三月三祭山的习俗。",
-          "pinyin": "gē lǎo zú yǒu sān yuè sān jì shān de xí sú",
-          "id": "Masyarakat Gelao memiliki tradisi ritual gunung pada tanggal tiga bulan ketiga."
+          "hanzi": "仡佬族一些地方在三月三祭拜婆王。",
+          "pinyin": "gē lǎo zú yì xiē dì fāng zài sān yuè sān jì bài pó wáng",
+          "id": "Di sejumlah daerah masyarakat Gelao melakukan penghormatan kepada Powa pada tanggal tiga bulan ketiga."
         },
         {
-          "hanzi": "村民共同举行祭山仪式。",
-          "pinyin": "cūn mín gòng tóng jǔ xíng jì shān yí shì",
-          "id": "Warga desa bersama-sama mengadakan ritual penghormatan gunung."
+          "hanzi": "村民准备祭品，举行传统仪式。",
+          "pinyin": "cūn mín zhǔn bèi jì pǐn jǔ xíng chuán tǒng yí shì",
+          "id": "Warga desa menyiapkan persembahan dan mengadakan ritual tradisional."
         },
         {
-          "hanzi": "各地的仪式形式有所不同。",
-          "pinyin": "gè dì de yí shì xíng shì yǒu suǒ bù tóng",
-          "id": "Bentuk ritual berbeda-beda di setiap daerah."
+          "hanzi": "各地的节日习俗并不完全相同。",
+          "pinyin": "gè dì de jié rì xí sú bìng bù wán quán xiāng tóng",
+          "id": "Kebiasaan perayaan tidak sepenuhnya sama di setiap daerah."
         }
       ],
       "kata_kunci": [
         {
-          "hanzi": "祭山",
-          "pinyin": "jì shān",
-          "id": "Ritual penghormatan kepada gunung."
+          "hanzi": "婆王",
+          "pinyin": "pó wáng",
+          "id": "Powa, sosok yang dihormati dalam kepercayaan setempat."
         },
         {
-          "hanzi": "山神",
-          "pinyin": "shān shén",
-          "id": "Dewa atau roh pelindung gunung dalam kepercayaan rakyat."
+          "hanzi": "祭拜",
+          "pinyin": "jì bài",
+          "id": "Melakukan penghormatan atau persembahan ritual."
         },
         {
-          "hanzi": "寨规",
-          "pinyin": "zhài guī",
-          "id": "Aturan adat yang berlaku dalam komunitas desa."
+          "hanzi": "祭品",
+          "pinyin": "jì pǐn",
+          "id": "Barang atau makanan yang disiapkan sebagai persembahan."
         }
       ],
       "tema": [
-        "alam",
-        "moral",
-        "budaya_tradisi"
+        "keluarga",
+        "budaya_tradisi",
+        "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber NEAC menyebut banyak komunitas Gelao menjalankan 祭山 pada 三月初三, kecuali beberapa wilayah seperti Guanling dan Qinglong. Umumnya kegiatan melibatkan laki-laki dan dapat dilakukan secara komunal. Jangan menganggap seluruh komunitas memiliki ritual yang identik.",
+      "catatan": "Rujukan etnografi menyebut 祭婆王节 pada 三月初三 di antara tradisi Gelao tertentu. Sumber pemerintah tentang Gelao juga menjelaskan bahwa kebiasaan 三月三 dan bentuk ritual berbeda antardaerah; karena itu entri ini tidak boleh digeneralisasi sebagai festival seluruh Gelao. Jangan mencampurkannya dengan 婆王节/花婆节 masyarakat Mulao yang memiliki tradisi dan konteks kepercayaan tersendiri.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; 人民日报海外版《仡佬族风俗习惯》https://paper.people.com.cn/rmrbhwb/html/2017-10/28/content_1813163.htm ; 重庆市文化和旅游发展委员会《武陵山区民族文化资料》https://whlyw.cq.gov.cn/zwgk_221/fdzdgknr/ghxx/202111/W020250430367526682821.pdf",
+      "sumber_ref": "《体育科技》2016年第37卷第5期《传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例》表7（仡佬族传统节日表）https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B9%96%E5%8D%97%E7%9C%81%E4%BD%93%E8%82%B2%E8%88%9E%E8%B9%88%E6%8E%A8%E5%B9%BF%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E2%80%94%E2%80%94%E4%BB%A5%E9%95%BF%E6%A0%AA%E6%BD%AD%E4%B8%BA%E4%BE%8B&rid=197121 ; 中国民族文化资源库《仡佬族节日》https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html ; 国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "三月初三",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "由村寨成员商议并准备祭祀活动（warga desa bermusyawarah dan menyiapkan ritual）",
-        "在山林或村寨指定地点祭拜山神（melakukan penghormatan kepada dewa gunung di hutan atau tempat yang ditentukan desa）",
-        "部分地区由男性成员集体参加（di sejumlah daerah ritual diikuti bersama oleh anggota laki-laki）",
-        "按照地方习惯准备酒、肉和糍粑等供品（menyiapkan arak, daging, dan kue ci ba menurut kebiasaan lokal）"
+        "在农历三月初三举行地方性祭拜活动（mengadakan ritual penghormatan setempat pada tanggal tiga bulan ketiga lunar）",
+        "由村民准备酒、肉等祭祀用品（warga menyiapkan arak, daging, dan perlengkapan persembahan）",
+        "向婆王表达敬意并祈求平安（menyampaikan penghormatan kepada Powa dan memohon keselamatan）",
+        "部分地区结合清明前后的祭祖或扫墓活动（di sejumlah daerah kegiatan dapat berdekatan dengan penghormatan leluhur atau ziarah makam）"
       ],
       "makanan_khas": [
         {
+          "hanzi": "艾粑粑",
+          "pinyin": "ài bā bā",
+          "id": "Kue kukus atau olahan beras ketan dengan daun mugwort yang disebut dalam kebiasaan setempat."
+        },
+        {
+          "hanzi": "红鸡蛋",
+          "pinyin": "hóng jī dàn",
+          "id": "Telur ayam rebus berwarna merah yang tercantum dalam sebagian catatan tradisi."
+        },
+        {
           "hanzi": "糍粑",
           "pinyin": "cí bā",
-          "id": "Kue ketan tumbuk yang dapat digunakan sebagai persembahan."
-        },
-        {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Arak beras yang dapat disajikan dalam ritual."
-        },
-        {
-          "hanzi": "猪肉",
-          "pinyin": "zhū ròu",
-          "id": "Daging babi yang disebut dalam sejumlah persembahan lokal."
+          "id": "Kue ketan tumbuk yang digunakan dalam sejumlah persembahan dan jamuan Gelao."
         }
       ],
-      "makna_filosofis": "祭山节 mencerminkan rasa hormat terhadap alam dan kesadaran bahwa kehidupan desa bergantung pada gunung, hutan, serta sumber daya sekitarnya. Aturan adat yang membatasi gangguan terhadap kawasan sakral dapat pula berperan dalam menjaga lingkungan.",
-      "variasi_daerah": "Praktik tercatat di berbagai wilayah Gelao di Guizhou, tetapi Guanling dan Qinglong disebut sebagai pengecualian dalam sumber NEAC. Bentuk, peserta, dan persembahan berbeda menurut desa."
+      "makna_filosofis": "Ritual ini mencerminkan penghormatan terhadap sosok pelindung dalam kepercayaan lokal, serta pentingnya keselamatan keluarga dan kesinambungan hubungan antargenerasi. Makna keagamaan tersebut dijelaskan sebagai keyakinan komunitas, bukan fakta empiris.",
+      "variasi_daerah": "Catatan mengenai 祭婆王节 muncul dalam dokumentasi tradisi Gelao, tetapi detail persembahan dan rangkaian kegiatan tidak seragam. Sumber pemerintah mencatat variasi besar dalam perayaan dan ritual Gelao menurut wilayah."
     },
     {
       "id": "FT-255",
