@@ -374,7 +374,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-120_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-125_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -498,6 +498,9 @@
       "FT-120",
       "FT-121",
       "FT-122",
+      "FT-123",
+      "FT-124",
+      "FT-125",
       "FT-126",
       "FT-127",
       "FT-132",
@@ -1229,7 +1232,7 @@
       "additional_high_confidence_duplicates_confirmed": 0,
       "parent_or_local_variant_relations": 7,
       "similar_but_distinct_relations": 30,
-      "note": "Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 meninjau kembali hubungan festival kalender umum, tradisi api, tradisi agraris, dan festival komunitas. Hubungan baru SEM-037 mencatat kesamaan simbol api antara火把节 dan tradisi penghormatan api yang berbeda. Tidak ditemukan duplikasi identitas baru dalam kelompok yang diperiksa. Pemeriksaan FT-096–FT-100 menambahkan FT-096 dan FT-099 ke SEM-035; FT-098 dan FT-100 diperiksa tanpa relasi spesifik yang cukup kuat. Pemeriksaan FT-102–FT-106 menambahkan FT-106 藏族沐浴节 ke SEM-010 sebagai tradisi mandi yang berhubungan secara tematik tetapi berbeda identitas; FT-102–FT-105 tidak memiliki hubungan spesifik yang cukup kuat untuk dicatat. Pemeriksaan FT-109–FT-112 dan FT-116–FT-120 selesai. Tidak ditemukan dasar spesifik yang cukup kuat untuk menambahkan relasi semantik baru: tahun baru lokal Yao, kegiatan keagamaan-rakyat Tibet, perayaan dewi ibu Shui, genderang perunggu Shui, ritual招兵 She, tiang lentera Gelao, tahun baru Monpa, adu banteng Dong, dan penghormatan pohon Gelao tetap dipertahankan sebagai tradisi berbeda. Kemiripan kalender atau unsur umum seperti tahun baru, genderang, lentera, dan penghormatan alam tidak dijadikan dasar penggabungan."
+      "note": "Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 meninjau kembali hubungan festival kalender umum, tradisi api, tradisi agraris, dan festival komunitas. Hubungan baru SEM-037 mencatat kesamaan simbol api antara火把节 dan tradisi penghormatan api yang berbeda. Tidak ditemukan duplikasi identitas baru dalam kelompok yang diperiksa. Pemeriksaan FT-096–FT-100 menambahkan FT-096 dan FT-099 ke SEM-035; FT-098 dan FT-100 diperiksa tanpa relasi spesifik yang cukup kuat. Pemeriksaan FT-102–FT-106 menambahkan FT-106 藏族沐浴节 ke SEM-010 sebagai tradisi mandi yang berhubungan secara tematik tetapi berbeda identitas; FT-102–FT-105 tidak memiliki hubungan spesifik yang cukup kuat untuk dicatat. Pemeriksaan FT-109–FT-112 dan FT-116–FT-120 selesai. Tidak ditemukan dasar spesifik yang cukup kuat untuk menambahkan relasi semantik baru: tahun baru lokal Yao, kegiatan keagamaan-rakyat Tibet, perayaan dewi ibu Shui, genderang perunggu Shui, ritual招兵 She, tiang lentera Gelao, tahun baru Monpa, adu banteng Dong, dan penghormatan pohon Gelao tetap dipertahankan sebagai tradisi berbeda. Kemiripan kalender atau unsur umum seperti tahun baru, genderang, lentera, dan penghormatan alam tidak dijadikan dasar penggabungan. Pemeriksaan FT-123–FT-125 selesai. FT-123 纳西族祭天节 merupakan ritual penghormatan langit, alam, dan leluhur dalam tradisi Dongba; tidak disamakan dengan ritual bentang alam/pegunungan yang tercatat di SEM-035. FT-124 纳西族棒棒会 merupakan pasar tradisional Lijiang pada 正月十五; kemiripan dengan kegiatan pasar atau pekan kuil lain tidak cukup untuk relasi identitas/ritual spesifik. FT-125 彝族插花节 merupakan perayaan Yi di Chuxiong pada 二月初八 dengan azalea merah, penghormatan leluhur, doa agraris, dan legenda Miyi Luo yang tetap ditandai sebagai legenda; kemiripan unsur bunga dan pertunjukan dengan festival lain belum cukup untuk relasi semantik baru. Tidak ada duplikasi atau relasi baru yang ditambahkan."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
@@ -1241,8 +1244,8 @@
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu.",
       "Per 2026-12-12, 215 ID telah diperiksa satu per satu secara terarah; 125 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
     ],
-    "reviewed_id_count": 215,
-    "semantic_review_status": "targeted_review_extended_through_FT-120_with_gaps"
+    "reviewed_id_count": 218,
+    "semantic_review_status": "targeted_review_extended_through_FT-125_with_gaps"
   },
-  "coverage_note": "Pemeriksaan semantik terarah mencatat 215 dari 340 ID telah diperiksa satu per satu; 125 ID belum diperiksa. Relasi semantik tercatat: 37. Pemindaian nama awal bukan audit semantik menyeluruh."
+  "coverage_note": "Per 2026-12-13, 218 ID telah diperiksa satu per satu secara terarah; 122 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
 }
