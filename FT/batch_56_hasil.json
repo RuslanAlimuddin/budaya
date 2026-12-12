@@ -1,0 +1,426 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-276",
+      "kategori": "FT",
+      "hanzi": "畲族三月三",
+      "hanzi_tradisional": null,
+      "pinyin": "shē zú sān yuè sān",
+      "arti_harfiah": "Festival Tanggal Tiga Bulan Ketiga masyarakat She",
+      "makna": "畲族三月三 adalah perayaan penting masyarakat She, terutama terdokumentasi di Jingning, Zhejiang. Kegiatan utamanya mencakup penghormatan kepada leluhur, memasak nasi hitam 乌饭 dari beras yang direndam dengan sari daun 乌稔, pertemuan keluarga, nyanyian berbalas, serta pertunjukan dan permainan tradisional. Hari ini juga menjadi ruang menjaga bahasa, busana, dan identitas budaya She.",
+      "asal_usul": "Sumber warisan budaya takbenda mencatat legenda bahwa pada masa Dinasti Tang, kelompok leluhur She yang terdesak ke pegunungan memakan buah 乌稔 untuk bertahan hidup dan berhasil keluar dari kepungan pada tanggal tiga bulan ketiga. Kisah ini merupakan legenda asal-usul yang diwariskan, bukan fakta sejarah yang telah dibuktikan secara independen.",
+      "contoh": [
+        {
+          "hanzi": "畲族三月三是重要的传统节日。",
+          "pinyin": "shē zú sān yuè sān shì zhòng yào de chuán tǒng jié rì",
+          "id": "Festival tanggal tiga bulan ketiga masyarakat She adalah perayaan tradisional yang penting."
+        },
+        {
+          "hanzi": "人们用乌稔叶汁制作乌饭。",
+          "pinyin": "rén men yòng wū rěn yè zhī zhì zuò wū fàn",
+          "id": "Masyarakat menggunakan sari daun wuren untuk membuat nasi hitam."
+        },
+        {
+          "hanzi": "节日期间，大家聚在一起对歌。",
+          "pinyin": "jié rì qī jiān dà jiā jù zài yì qǐ duì gē",
+          "id": "Selama festival, orang-orang berkumpul untuk bernyanyi secara berbalasan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "畲族",
+          "pinyin": "shē zú",
+          "id": "Masyarakat She."
+        },
+        {
+          "hanzi": "乌饭",
+          "pinyin": "wū fàn",
+          "id": "Nasi hitam tradisional."
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "Nyanyian berbalasan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional adalah 农历三月初三. Legenda tentang buah 乌稔 dijelaskan sebagai cerita asal-usul. Rincian makanan, lagu, dan pertunjukan di sini terutama merujuk pada praktik di Jingning, Zhejiang; jangan digeneralisasi ke semua komunitas She.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《畲族三月三》https://www.ihchina.cn/project_details/15094/；中国非物质文化遗产网《“三月三”：多民族共享的节日》https://www.ihchina.cn/project_details/27185",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda populer mengisahkan leluhur She menggunakan buah 乌稔 sebagai pangan saat terdesak di pegunungan dan berhasil menerobos kepungan pada tanggal tiga bulan ketiga. Kisah ini adalah legenda komunitas, bukan catatan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        "举行祭祖仪式，缅怀祖先（mengadakan penghormatan kepada leluhur）",
+        "采摘乌稔叶，浸汁蒸制乌饭（memetik daun wuren, mengambil sarinya, lalu memasak nasi hitam）",
+        "举行篝火歌会，以畲语对歌（mengadakan pertemuan nyanyian di sekitar api unggun dengan bahasa She）",
+        "表演龙灯舞、狮子舞和火把舞（menampilkan tari lampion naga, barongsai, dan tari obor）",
+        "开展操石磉、问凳等传统体育活动（mengadakan permainan dan olahraga tradisional seperti mengangkat batu dan permainan bangku）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌饭",
+          "pinyin": "wū fàn",
+          "id": "Nasi hitam dari beras yang diberi sari daun 乌稔; hidangan yang sangat terkait dengan festival ini."
+        },
+        {
+          "hanzi": "山哈酒",
+          "pinyin": "shān hā jiǔ",
+          "id": "Minuman tradisional yang disebut dalam perayaan komunitas She; penyajiannya mengikuti kebiasaan setempat."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue beras ketan yang dikenal dalam kuliner masyarakat setempat; bukan hidangan wajib yang berlaku di semua daerah."
+        }
+      ],
+      "makna_filosofis": "Nasi hitam dan nyanyian bersama menghubungkan ingatan leluhur dengan kehidupan masa kini. Penggunaan bahasa She dalam nyanyian juga membantu mempertahankan warisan bahasa dan memperkuat rasa kebersamaan.",
+      "variasi_daerah": "Rincian utama bersumber dari Jingning She Autonomous County, Zhejiang. Komunitas She di provinsi lain dapat memiliki variasi lagu, makanan, dan bentuk perayaan."
+    },
+    {
+      "id": "FT-277",
+      "kategori": "FT",
+      "hanzi": "德昂族浇花节",
+      "hanzi_tradisional": null,
+      "pinyin": "dé áng zú jiāo huā jié",
+      "arti_harfiah": "Festival Menyiram Bunga masyarakat De'ang",
+      "makna": "德昂族浇花节 adalah perayaan tahunan masyarakat De'ang di Prefektur Dehong, Yunnan. Upacara utamanya melibatkan penyiraman atau pemandian patung Buddha dengan air yang dibawa dari sumur, diiringi doa, persembahan makanan, genderang kaki gajah, dan tari. Pada rangkaian tertentu, warga mengambil air dari sumber yang berbeda secara bertahap selama tiga hari.",
+      "asal_usul": "Festival ini tumbuh dari tradisi keagamaan dan kehidupan desa masyarakat De'ang. Air diperlakukan sebagai lambang penghormatan, penyucian, dan harapan agar musim mendatang membawa hujan serta hasil panen yang baik. Sumber pemerintah dan dokumentasi warisan budaya mencatatnya sebagai tradisi tahunan masyarakat De'ang di wilayah Dehong.",
+      "contoh": [
+        {
+          "hanzi": "浇花节是德昂族的传统节日。",
+          "pinyin": "jiāo huā jié shì dé áng zú de chuán tǒng jié rì",
+          "id": "Festival Menyiram Bunga adalah perayaan tradisional masyarakat De'ang."
+        },
+        {
+          "hanzi": "人们用清水浴佛，祈求平安。",
+          "pinyin": "rén men yòng qīng shuǐ yù fó qí qiú píng ān",
+          "id": "Masyarakat memandikan patung Buddha dengan air bersih dan memohon keselamatan."
+        },
+        {
+          "hanzi": "青年跟着象脚鼓的节奏跳舞。",
+          "pinyin": "qīng nián gēn zhe xiàng jiǎo gǔ de jié zòu tiào wǔ",
+          "id": "Para pemuda menari mengikuti irama genderang kaki gajah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "浇花节",
+          "pinyin": "jiāo huā jié",
+          "id": "Festival Menyiram Bunga."
+        },
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "Ritual memandikan patung Buddha."
+        },
+        {
+          "hanzi": "象脚鼓",
+          "pinyin": "xiàng jiǎo gǔ",
+          "id": "Genderang kaki gajah."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti hari ketujuh setelah 清明节, yaitu istilah matahari, bukan tanggal tetap kalender lunar. Karena itu tanggal_lunar diisi null. Festival berlangsung tiga hari; sumber menggambarkan urutan pengambilan air dari sumur, mata air pegunungan, lalu sungai. Praktik yang dicatat terutama berasal dari komunitas De'ang di Dehong, Yunnan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《德昂族浇花节》https://www.ihchina.cn/project_details/15100；国家民族事务委员会《风俗习惯（德昂族）》https://www.neac.gov.cn/seac/ztzl/daz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Mulai pada hari ketujuh setelah 清明节, biasanya sekitar pertengahan April; tanggal berubah mengikuti istilah matahari.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "节日首日，村民携清水和鲜花到奘房（hari pertama, warga membawa air bersih dan bunga ke vihara desa）",
+        "长老主持仪式，众人向佛像浇水浴佛（tetua memimpin ritual dan warga menyiram patung Buddha）",
+        "青年敲象脚鼓、跳堆沙舞（pemuda memainkan genderang kaki gajah dan menarikan tarian Duisha）",
+        "依次到村边水井、山泉和河边取水（secara berurutan mengambil air dari sumur desa, mata air pegunungan, dan sungai）",
+        "举行供物、传烟和对歌活动（mengadakan persembahan, tradisi saling menawarkan tembakau, dan nyanyian berbalasan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dibawa sebagai makanan persembahan dan jamuan menurut dokumentasi festival."
+        },
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "Nasi yang dimasak dalam bambu, dikenal dalam kuliner regional Yunnan; bukan sajian wajib yang dipastikan untuk setiap desa."
+        },
+        {
+          "hanzi": "酸笋",
+          "pinyin": "suān sǔn",
+          "id": "Rebung fermentasi yang dikenal dalam kuliner setempat; dicantumkan sebagai makanan regional, bukan menu ritual khusus."
+        }
+      ],
+      "makna_filosofis": "Air menjadi lambang penghormatan dan pembaruan. Urutan pengambilan air dari sumber yang dekat hingga lebih jauh juga mengajarkan pentingnya usaha bersama dalam menjaga sumber kehidupan.",
+      "variasi_daerah": "Terdokumentasi terutama pada komunitas De'ang di Prefektur Otonom Dai dan Jingpo Dehong, Yunnan. Rincian urutan ritual dapat berbeda menurut desa dan kelompok setempat."
+    },
+    {
+      "id": "FT-278",
+      "kategori": "FT",
+      "hanzi": "塔塔尔族撒班节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǎ tǎ ěr zú sā bān jié",
+      "arti_harfiah": "Festival Bajak masyarakat Tatar",
+      "makna": "塔塔尔族撒班节, juga disebut 犁头节, adalah perayaan pertanian masyarakat Tatar di Xinjiang. Nama 撒班 berasal dari sebutan Tatar untuk mata bajak. Festival ini menghormati alat pertanian yang membantu perubahan cara bercocok tanam dan menjadi ruang berkumpul untuk menampilkan makanan, pakaian, olahraga, musik, tarian, kerajinan, serta kebudayaan Tatar.",
+      "asal_usul": "Menurut dokumentasi warisan budaya takbenda, masyarakat Tatar mengembangkan perayaan ini setelah beralih dari penggunaan alat gali sederhana menuju pembajakan dengan mata bajak. Perayaan untuk menghormati alat tersebut kemudian berkembang menjadi festival pertanian. Waktu pelaksanaan yang dahulu berkaitan dengan musim membajak berubah menjadi sekitar pertengahan hingga akhir Juni.",
+      "contoh": [
+        {
+          "hanzi": "撒班节是塔塔尔族的传统农事节日。",
+          "pinyin": "sā bān jié shì tǎ tǎ ěr zú de chuán tǒng nóng shì jié rì",
+          "id": "Festival Saban adalah perayaan pertanian tradisional masyarakat Tatar."
+        },
+        {
+          "hanzi": "人们在节日里展示传统文化。",
+          "pinyin": "rén men zài jié rì lǐ zhǎn shì chuán tǒng wén huà",
+          "id": "Masyarakat menampilkan budaya tradisional selama festival."
+        },
+        {
+          "hanzi": "大家一起参加体育比赛和歌舞活动。",
+          "pinyin": "dà jiā yì qǐ cān jiā tǐ yù bǐ sài hé gē wǔ huó dòng",
+          "id": "Semua orang mengikuti pertandingan olahraga serta kegiatan lagu dan tari bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "撒班节",
+          "pinyin": "sā bān jié",
+          "id": "Festival Saban."
+        },
+        {
+          "hanzi": "犁头",
+          "pinyin": "lí tóu",
+          "id": "Mata bajak."
+        },
+        {
+          "hanzi": "农事",
+          "pinyin": "nóng shì",
+          "id": "Kegiatan pertanian."
+        }
+      ],
+      "tema": [
+        "kerja",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi warisan budaya menyebut pelaksanaan sekitar 20–25 Juni. Festival ini bukan perayaan berdasarkan tanggal lunar Tiongkok; tanggal_lunar diisi null. Sumber juga menyebut penyebaran masyarakat Tatar lintas negara, sedangkan uraian kegiatan dalam entri ini dibatasi pada komunitas yang terdokumentasi di Xinjiang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《塔塔尔族撒班节》https://www.ihchina.cn/project_details/15103.html；中国非物质文化遗产网《塔塔尔族撒班节（奇台县）》https://www.ihchina.cn/project_details/15102.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 20–25 Juni menurut dokumentasi warisan budaya takbenda.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行庆祝农业生产和犁铧的仪式（mengadakan perayaan yang menghormati kegiatan pertanian dan mata bajak）",
+        "举办传统体育竞技活动（mengadakan pertandingan olahraga tradisional）",
+        "展示塔塔尔族传统服饰和手工艺（menampilkan pakaian tradisional dan kerajinan masyarakat Tatar）",
+        "举行民族音乐、舞蹈和歌唱活动（mengadakan kegiatan musik, tarian, dan nyanyian etnis）",
+        "分享节日食品，亲友共同聚会（berbagi makanan perayaan dan berkumpul bersama kerabat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "包尔萨克",
+          "pinyin": "bāo ěr sà kè",
+          "id": "Roti goreng tradisional yang dikenal dalam kuliner Tatar dan masyarakat Asia Tengah; bukan menu wajib yang dirinci sumber festival."
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "Teh susu yang dikenal dalam budaya pangan masyarakat di Xinjiang; dicantumkan sebagai hidangan regional."
+        },
+        {
+          "hanzi": "抓饭",
+          "pinyin": "zhuā fàn",
+          "id": "Nasi berbumbu dengan daging yang dikenal di Xinjiang; bukan sajian khusus yang dipastikan untuk semua perayaan Saban."
+        }
+      ],
+      "makna_filosofis": "Festival ini mengingatkan hubungan antara alat, keterampilan, dan keberlangsungan pertanian. Perayaan bersama juga menjadi ruang meneruskan identitas budaya melalui olahraga, musik, pakaian, dan makanan.",
+      "variasi_daerah": "Sumber warisan budaya mencatat tradisi ini pada komunitas Tatar di Xinjiang, termasuk Qitai, Tacheng, Urumqi, dan Ili. Tempat penyelenggaraan tidak tetap dan bentuk acara dapat berbeda antarkomunitas."
+    },
+    {
+      "id": "FT-279",
+      "kategori": "FT",
+      "hanzi": "苗族花山节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú huā shān jié",
+      "arti_harfiah": "Festival Gunung Bunga masyarakat Miao",
+      "makna": "苗族花山节, juga disebut 踩花山 atau 采花山, adalah perayaan penting masyarakat Miao. Entri ini secara khusus merujuk pada tradisi di Pingbian, Yunnan, tempat warga berkumpul di lapangan festival untuk mengikuti ritual tiang bunga, nyanyian, tarian Lusheng, panjat tiang, dan berbagai pertandingan tradisional. Festival juga menjadi ruang pertemuan sosial dan perkenalan ant kaum muda.",
+      "asal_usul": "Dokumentasi warisan budaya dan pemerintah Pingbian mengaitkan 花山节 dengan penghormatan leluhur serta ingatan atas kelompok yang tercerai karena perang dan perpindahan. Catatan sejarah dan legenda rakyat menjadi bagian dari penjelasan asal-usul; klaim legenda tidak diperlakukan sebagai fakta sejarah yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "花山节是苗族的重要传统节日。",
+          "pinyin": "huā shān jié shì miáo zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Huashan adalah perayaan tradisional penting masyarakat Miao."
+        },
+        {
+          "hanzi": "人们围着花杆举行祭祀仪式。",
+          "pinyin": "rén men wéi zhe huā gān jǔ xíng jì sì yí shì",
+          "id": "Masyarakat mengadakan ritual penghormatan mengelilingi tiang bunga."
+        },
+        {
+          "hanzi": "青年男女一边唱歌，一边跳芦笙舞。",
+          "pinyin": "qīng nián nán nǚ yì biān chàng gē yì biān tiào lú shēng wǔ",
+          "id": "Para pemuda dan pemudi bernyanyi sambil menarikan tarian Lusheng."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花山节",
+          "pinyin": "huā shān jié",
+          "id": "Festival Huashan."
+        },
+        {
+          "hanzi": "花杆",
+          "pinyin": "huā gān",
+          "id": "Tiang bunga."
+        },
+        {
+          "hanzi": "芦笙舞",
+          "pinyin": "lú shēng wǔ",
+          "id": "Tarian dengan alat musik Lusheng."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal di Pingbian adalah 农历正月初三至初七 menurut daftar warisan budaya nasional. Pemerintah kabupaten pernah mencatat variasi acara dan durasi tiga hingga empat hari; entri ini menggunakan rentang kalender nasional untuk tradisi Pingbian, bukan aturan bagi semua komunitas Miao. Asal-usul leluhur mengandung unsur legenda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《苗族花山节》https://www.ihchina.cn/project_details/15316/；屏边苗族自治县人民政府《屏边县苗族花山节》https://www.hhpb.gov.cn/info/4771/235731.htm；屏边苗族自治县人民政府《苗族花山节》https://www.hhpb.gov.cn/info/4771/236261.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初三至初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Narasi populer mengaitkan festival dengan penghormatan leluhur dan pengumpulan kembali kelompok yang tercerai akibat perang serta migrasi. Unsur cerita asal-usul ini dicatat sebagai tradisi lisan dan penjelasan budaya, bukan fakta sejarah yang seluruh rinciannya terverifikasi.",
+      "adat_dan_kegiatan": [
+        "立起花杆，作为节日的重要标志（mendirikan tiang bunga sebagai penanda utama festival）",
+        "举行祭杆仪式，向祖先表达敬意（mengadakan ritual di tiang bunga untuk menghormati leluhur）",
+        "举行对歌、跳芦笙舞等活动（mengadakan nyanyian berbalasan dan tarian Lusheng）",
+        "开展爬花杆、斗牛、打陀螺等竞技（mengadakan panjat tiang, adu kerbau, dan permainan gasing）",
+        "青年男女通过歌唱和舞蹈交往（kaum muda berinteraksi melalui nyanyian dan tarian）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dikenal dalam jamuan masyarakat Miao; sumber festival tidak menetapkannya sebagai hidangan wajib."
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "Ikan kuah asam yang dikenal dalam kuliner Guizhou dan kawasan Miao; bukan menu khusus Pingbian yang dipastikan."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue beras ketan yang dikenal di sejumlah komunitas Miao dan wilayah Yunnan; penyajiannya bersifat lokal."
+        }
+      ],
+      "makna_filosofis": "Tiang bunga menjadi pusat simbolik yang menghubungkan penghormatan kepada leluhur dengan kehidupan komunitas. Nyanyian, olahraga, dan pertemuan antarkeluarga memperkuat solidaritas serta kesinambungan tradisi.",
+      "variasi_daerah": "Uraian utama mengacu pada Pingbian Miao Autonomous County, Honghe, Yunnan. Festival Huashan juga dirayakan di wilayah Miao lain, tetapi tanggal, ritual, dan jenis perlombaannya tidak seragam."
+    },
+    {
+      "id": "FT-280",
+      "kategori": "FT",
+      "hanzi": "黎族三月三节",
+      "hanzi_tradisional": null,
+      "pinyin": "lí zú sān yuè sān jié",
+      "arti_harfiah": "Festival Tanggal Tiga Bulan Ketiga masyarakat Li",
+      "makna": "黎族三月三节 adalah perayaan tradisional masyarakat Li di Hainan untuk mengenang leluhur, menyambut musim semi, dan mengungkapkan harapan akan kebahagiaan serta cinta. Pada tanggal tiga bulan ketiga lunar, warga mengenakan pakaian tradisional, berkumpul untuk menghormati leluhur, bernyanyi, menari, memainkan alat musik, dan mengadakan kegiatan olahraga rakyat. Pertemuan kaum muda dan nyanyian cinta menjadi unsur penting dalam sejumlah komunitas.",
+      "asal_usul": "Dokumentasi warisan budaya mencatat dua legenda asal-usul yang berbeda, keduanya berkaitan dengan kisah leluhur dan cinta. Dalam satu versi, sepasang saudara yang selamat dari banjir besar menjadi leluhur komunitas; versi lain berkisah tentang pasangan muda yang dipisahkan oleh makhluk jahat. Keduanya harus dipahami sebagai legenda setempat, bukan catatan sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "黎族三月三节在农历三月初三举行。",
+          "pinyin": "lí zú sān yuè sān jié zài nóng lì sān yuè chū sān jǔ xíng",
+          "id": "Festival tanggal tiga bulan ketiga masyarakat Li diadakan pada tanggal tiga bulan ketiga kalender lunar."
+        },
+        {
+          "hanzi": "人们穿上盛装，聚在一起唱歌跳舞。",
+          "pinyin": "rén men chuān shàng shèng zhuāng jù zài yì qǐ chàng gē tiào wǔ",
+          "id": "Masyarakat mengenakan pakaian perayaan, berkumpul, bernyanyi, dan menari."
+        },
+        {
+          "hanzi": "年轻人通过山歌表达爱意。",
+          "pinyin": "nián qīng rén tōng guò shān gē biǎo dá ài yì",
+          "id": "Kaum muda mengungkapkan perasaan melalui lagu rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黎族",
+          "pinyin": "lí zú",
+          "id": "Masyarakat Li."
+        },
+        {
+          "hanzi": "三月三",
+          "pinyin": "sān yuè sān",
+          "id": "Tanggal tiga bulan ketiga lunar."
+        },
+        {
+          "hanzi": "山歌",
+          "pinyin": "shān gē",
+          "id": "Lagu rakyat pegunungan."
+        }
+      ],
+      "tema": [
+        "cinta",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional adalah 农历三月初三. Festival ini tersebar di komunitas Li di Hainan; lokasi yang secara khusus disebut sumber warisan budaya meliputi Wuzhishan, Changjiang, dan Dongfang. Dua kisah asal-usul adalah legenda berbeda, bukan satu kronologi sejarah yang dapat dipastikan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《黎族三月三节》https://www.ihchina.cn/project_details/14950.html；中国非物质文化遗产网《“三月三”：多民族共享的节日》https://www.ihchina.cn/project_details/27185",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber warisan budaya mencatat dua legenda: kisah saudara yang selamat dari banjir dan kisah pasangan muda yang dipisahkan oleh makhluk jahat. Kedua versi merupakan legenda yang menjelaskan makna leluhur dan cinta dalam tradisi setempat.",
+      "adat_dan_kegiatan": [
+        "身穿民族盛装，携带米酒和竹筒香饭赴会（mengenakan busana tradisional dan membawa arak beras serta nasi bambu ke pertemuan）",
+        "举行祭祖仪式，表达对祖先的敬意（mengadakan penghormatan kepada leluhur）",
+        "青年男女聚会对歌，以歌会友（kaum muda berkumpul dan berbalas lagu untuk menjalin pertemanan）",
+        "举行民族歌舞和民间体育竞技（mengadakan pertunjukan lagu, tari, dan olahraga rakyat）",
+        "演奏传统打击乐器，欢庆节日（memainkan alat musik perkusi tradisional untuk merayakan festival）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "竹筒香饭",
+          "pinyin": "zhú tǒng xiāng fàn",
+          "id": "Nasi berbumbu yang dimasak dalam bambu dan dibawa dalam perayaan menurut dokumentasi tradisi Li."
+        },
+        {
+          "hanzi": "山兰酒",
+          "pinyin": "shān lán jiǔ",
+          "id": "Arak fermentasi dari beras pegunungan yang dikenal dalam budaya Li; penyajian dapat berbeda menurut komunitas."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dibawa dalam pertemuan festival; bukan satu-satunya minuman yang digunakan semua daerah."
+        }
+      ],
+      "makna_filosofis": "Pertemuan tahunan menjadi ruang untuk mengingat leluhur, merayakan kehidupan, dan menyampaikan harapan akan hubungan yang bahagia. Nyanyian dan tarian juga menjaga ikatan sosial antarkomunitas.",
+      "variasi_daerah": "Terdokumentasi di komunitas Li di Hainan, terutama Wuzhishan, Changjiang, dan Dongfang. Bentuk kegiatan dapat berkembang dan berbeda menurut wilayah; unsur wisata dan festival modern tidak selalu sama dengan ritual lama."
+    }
+  ]
+}
