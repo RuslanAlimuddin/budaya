@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-156",
+      "kategori": "FT",
+      "hanzi": "洛阳牡丹文化节",
+      "hanzi_tradisional": null,
+      "pinyin": "luò yáng mǔ dān wén huà jié",
+      "arti_harfiah": "Festival Budaya Peony Luoyang",
+      "makna": "Festival musim semi di Luoyang, Henan, yang berpusat pada mekarnya peony dan menggabungkan pameran bunga, kegiatan budaya, pariwisata, pertunjukan, serta promosi kerajinan dan produk lokal.",
+      "asal_usul": "Festival modern berakar pada 洛阳牡丹花会 yang mulai diselenggarakan pemerintah kota pada 1983. Pada 2008, Luoyang Peony Flower Fair masuk daftar warisan budaya takbenda nasional; kemudian berkembang menjadi 中国洛阳牡丹文化节 dengan skala dan program yang lebih luas.",
+      "contoh": [
+        {
+          "hanzi": "洛阳牡丹文化节每年春天举行。",
+          "pinyin": "luò yáng mǔ dān wén huà jié měi nián chūn tiān jǔ xíng",
+          "id": "Festival Budaya Peony Luoyang diadakan setiap musim semi."
+        },
+        {
+          "hanzi": "游客喜欢欣赏各种牡丹花。",
+          "pinyin": "yóu kè xǐ huan xīn shǎng gè zhǒng mǔ dān huā",
+          "id": "Wisatawan senang menikmati berbagai jenis bunga peony."
+        },
+        {
+          "hanzi": "节日期间还举办文化活动。",
+          "pinyin": "jié rì qī jiān hái jǔ bàn wén huà huó dòng",
+          "id": "Selama festival juga diselenggarakan kegiatan budaya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "牡丹",
+          "pinyin": "mǔ dān",
+          "id": "Bunga peony yang menjadi ikon Luoyang."
+        },
+        {
+          "hanzi": "赏花",
+          "pinyin": "shǎng huā",
+          "id": "Kegiatan menikmati dan mengamati bunga."
+        },
+        {
+          "hanzi": "花会",
+          "pinyin": "huā huì",
+          "id": "Pameran atau pertemuan perayaan yang berpusat pada bunga."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada musim semi, mengikuti masa mekarnya peony dan kalender penyelenggara; tidak memiliki satu tanggal-hari lunar tradisional yang tetap. Edisi modern menentukan rentang tanggal Gregorian masing-masing tahun. Contohnya, edisi 2025 berlangsung 1–15 April, sedangkan masa terbaik untuk melihat bunga dapat lebih panjang. Karena tanggal berubah dan ditetapkan menurut penyelenggaraan modern, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "洛阳市人民政府, 洛阳市牡丹产业发展规划（2017—2025年）: https://www.ly.gov.cn/2018/01-22/73881.html ; 中国文化和旅游部, 第42届中国洛阳牡丹文化节开幕: https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202504/t20250403_959195.html ; 中国文化和旅游部, 第三十届中国洛阳牡丹文化节: https://www.mct.gov.cn/preview/special/3578/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya musim semi, terutama sekitar April; tanggal resmi dan masa puncak bunga berubah menurut tahun dan kondisi mekarnya peony.",
+      "asal_usul_legenda": "Peony memiliki banyak kisah dan simbolisme dalam sastra serta seni Tiongkok. Kisah-kisah populer tentang peony dicatat sebagai tradisi budaya, bukan sebagai penjelasan botani atau fakta sejarah yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung berjalan di taman dan kebun untuk mengamati beragam varietas peony yang sedang mekar.",
+          "daerah": "Taman peony di Luoyang, Henan"
+        },
+        {
+          "kegiatan": "Pameran bunga dan kompetisi atau demonstrasi hortikultura memperkenalkan teknik budidaya peony.",
+          "daerah": "Lokasi pameran dan kebun peony di Luoyang"
+        },
+        {
+          "kegiatan": "Program budaya, pertunjukan, pameran warisan budaya takbenda, dan kegiatan busana tradisional diselenggarakan selama edisi festival.",
+          "daerah": "Kawasan kota Luoyang, Henan"
+        },
+        {
+          "kegiatan": "Pelaku usaha memasarkan produk lokal, kerajinan, makanan, dan cendera mata bertema peony.",
+          "daerah": "Pusat kegiatan festival dan kawasan wisata Luoyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "洛阳水席",
+          "pinyin": "luò yáng shuǐ xí",
+          "id": "Rangkaian hidangan khas Luoyang yang disajikan berurutan dengan banyak masakan berkuah; bukan makanan wajib festival.",
+          "daerah": "Luoyang, Henan"
+        },
+        {
+          "hanzi": "牡丹燕菜",
+          "pinyin": "mǔ dān yàn cài",
+          "id": "Hidangan khas Luoyang yang ditata menyerupai bunga peony; nama dan tampilannya menghubungkan kuliner dengan ikon kota.",
+          "daerah": "Luoyang, Henan"
+        },
+        {
+          "hanzi": "胡辣汤",
+          "pinyin": "hú là tāng",
+          "id": "Sup kental berbumbu yang populer di Henan; merupakan kuliner daerah, bukan sajian ritual festival.",
+          "daerah": "Luoyang dan berbagai kota di Henan"
+        }
+      ],
+      "makna_filosofis": "Festival menjadikan bunga peony sebagai lambang keindahan musim semi sekaligus penghubung antara warisan hortikultura, identitas kota, seni, dan ekonomi pariwisata.",
+      "variasi_daerah": "Entri ini khusus festival peony di Luoyang, Henan. Pameran peony di Heze, Shandong, dan kota lain memiliki penyelenggara, varietas, serta sejarah lokal tersendiri."
+    },
+    {
+      "id": "FT-157",
+      "kategori": "FT",
+      "hanzi": "潍坊国际风筝会",
+      "hanzi_tradisional": null,
+      "pinyin": "wéi fāng guó jì fēng zhēng huì",
+      "arti_harfiah": "Pertemuan Layang-Layang Internasional Weifang",
+      "makna": "Festival budaya dan olahraga layang-layang di Weifang, Shandong. Acara mempertemukan pembuat dan penerbang layang-layang dari berbagai negara melalui pameran, demonstrasi penerbangan, kompetisi, serta kegiatan pertukaran budaya.",
+      "asal_usul": "Pemerintah Weifang memutuskan menyelenggarakan pertemuan internasional pada 1983, dan edisi pertama dibuka pada 1 April 1984. Tradisi menerbangkan layang-layang di Weifang sendiri jauh lebih tua; catatan lokal menyebut kebiasaan musim semi telah berkembang sejak masa Ming. Pada 1989, International Kite Federation didirikan di Weifang.",
+      "contoh": [
+        {
+          "hanzi": "潍坊国际风筝会吸引许多游客。",
+          "pinyin": "wéi fāng guó jì fēng zhēng huì xī yǐn xǔ duō yóu kè",
+          "id": "Pertemuan Layang-Layang Internasional Weifang menarik banyak wisatawan."
+        },
+        {
+          "hanzi": "人们在春天放风筝。",
+          "pinyin": "rén men zài chūn tiān fàng fēng zhēng",
+          "id": "Orang-orang menerbangkan layang-layang pada musim semi."
+        },
+        {
+          "hanzi": "不同国家的选手参加比赛。",
+          "pinyin": "bù tóng guó jiā de xuǎn shǒu cān jiā bǐ sài",
+          "id": "Peserta dari berbagai negara mengikuti kompetisi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "风筝",
+          "pinyin": "fēng zhēng",
+          "id": "Layang-layang yang diterbangkan dengan tali."
+        },
+        {
+          "hanzi": "放飞",
+          "pinyin": "fàng fēi",
+          "id": "Kegiatan menerbangkan atau melepas layang-layang ke udara."
+        },
+        {
+          "hanzi": "风筝制作技艺",
+          "pinyin": "fēng zhēng zhì zuò jì yì",
+          "id": "Keterampilan tradisional membuat layang-layang."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pertemuan modern umumnya diselenggarakan pada musim semi, sering kali sekitar April, tetapi tanggal dan durasinya ditetapkan oleh panitia tiap edisi. Kebiasaan lokal menerbangkan layang-layang juga berkaitan dengan musim Qingming, tetapi festival internasional modern tidak ditentukan oleh satu tanggal lunar tertentu. Karena itu tanggal_lunar diisi null; jangan menyamakan jadwal festival dengan tanggal Qingming.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中华人民共和国文化和旅游部, 山东潍坊：风筝产业一飞冲天: https://www.mct.gov.cn/whzx/qgwhxxlb/sd/202009/t20200914_875076.htm ; 潍坊国际风筝会40年“十件大事”评出: https://iapp.wfcmw.cn/share/YS02MzUtMzAyNjM5MDE.html ; 山东地情档案, 潍坊市志（1840—1990）风筝: https://shandong-chorography.org/database/b7/section/1/article/1595/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya pada musim semi sekitar April; tanggal pembukaan, kompetisi, dan penutupan ditentukan panitia setiap tahun.",
+      "asal_usul_legenda": "Layang-layang memiliki berbagai kisah asal-usul dalam tradisi Tiongkok. Entri ini berfokus pada sejarah festival dan praktik penerbangan layang-layang di Weifang, bukan menetapkan satu legenda asal sebagai fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peserta menerbangkan layang-layang tradisional dan modern dalam demonstrasi terbuka.",
+          "daerah": "Lapangan dan lokasi penerbangan festival di Weifang, Shandong"
+        },
+        {
+          "kegiatan": "Pembuat layang-layang memamerkan bentuk, bahan, warna, dan teknik perakitan khas Weifang.",
+          "daerah": "Pameran budaya layang-layang di Weifang"
+        },
+        {
+          "kegiatan": "Tim dari berbagai negara mengikuti kompetisi dan pertukaran teknik penerbangan.",
+          "daerah": "Lokasi kompetisi resmi Weifang"
+        },
+        {
+          "kegiatan": "Kegiatan pendukung memperkenalkan kerajinan, pariwisata, olahraga, dan budaya lokal.",
+          "daerah": "Kawasan kota Weifang, Shandong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潍县萝卜",
+          "pinyin": "wéi xiàn luó bo",
+          "id": "Lobak Weixian yang terkenal sebagai hasil pertanian lokal dan sering dimakan segar.",
+          "daerah": "Weifang, Shandong"
+        },
+        {
+          "hanzi": "朝天锅",
+          "pinyin": "cháo tiān guō",
+          "id": "Hidangan khas Weifang berupa irisan daging dan bahan lain yang disantap bersama kulit panekuk.",
+          "daerah": "Weifang, Shandong"
+        },
+        {
+          "hanzi": "肉火烧",
+          "pinyin": "ròu huǒ shāo",
+          "id": "Roti panggang berisi daging yang populer sebagai jajanan setempat.",
+          "daerah": "Weifang, Shandong"
+        }
+      ],
+      "makna_filosofis": "Layang-layang menjadi lambang kreativitas, keterampilan tangan, dan hubungan manusia dengan angin serta ruang terbuka. Festival modern mengembangkan tradisi lokal menjadi sarana persahabatan dan pertukaran lintas negara.",
+      "variasi_daerah": "Entri ini merujuk pada festival internasional di Weifang, Shandong. Festival layang-layang di Nantong, Beijing, dan daerah lain memiliki gaya kerajinan serta sejarah yang berbeda."
+    },
+    {
+      "id": "FT-158",
+      "kategori": "FT",
+      "hanzi": "哈尔滨冰雪节",
+      "hanzi_tradisional": null,
+      "pinyin": "hā ěr bīn bīng xuě jié",
+      "arti_harfiah": "Festival Es dan Salju Harbin",
+      "makna": "Rangkaian perayaan musim dingin di Harbin, Heilongjiang, yang menampilkan seni pahatan es dan salju, taman lampu es, olahraga musim dingin, pertunjukan, serta kegiatan pariwisata. Festival mengembangkan hubungan panjang masyarakat Harbin dengan Sungai Songhua dan iklim musim dingin.",
+      "asal_usul": "Budaya es Harbin berkembang dari kegiatan musim dingin warga. Pada 1963, kota ini menyelenggarakan festival taman lampu es di Zhaolin Park. Pada 1985, edisi pertama Harbin Ice and Snow Festival dibuka, dan pada 1999 Harbin Ice and Snow World mulai menjadi bagian penting dari atraksi musim dingin kota.",
+      "contoh": [
+        {
+          "hanzi": "哈尔滨冰雪节在冬天举行。",
+          "pinyin": "hā ěr bīn bīng xuě jié zài dōng tiān jǔ xíng",
+          "id": "Festival Es dan Salju Harbin diadakan pada musim dingin."
+        },
+        {
+          "hanzi": "艺术家用冰雪制作雕塑。",
+          "pinyin": "yì shù jiā yòng bīng xuě zhì zuò diāo sù",
+          "id": "Seniman membuat patung dari es dan salju."
+        },
+        {
+          "hanzi": "游客可以参加冰雪运动。",
+          "pinyin": "yóu kè kě yǐ cān jiā bīng xuě yùn dòng",
+          "id": "Wisatawan dapat mengikuti olahraga es dan salju."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "冰雕",
+          "pinyin": "bīng diāo",
+          "id": "Seni memahat es menjadi patung."
+        },
+        {
+          "hanzi": "雪雕",
+          "pinyin": "xuě diāo",
+          "id": "Seni membentuk salju menjadi karya pahatan."
+        },
+        {
+          "hanzi": "冰灯",
+          "pinyin": "bīng dēng",
+          "id": "Lampu atau lentera yang dibuat dari es."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada musim dingin, biasanya dari akhir Desember atau Januari hingga Februari, dengan jadwal berbeda menurut lokasi dan edisi. Musim kegiatan ditentukan oleh kondisi cuaca dan kalender acara, bukan satu tanggal lunar tradisional. Karena itu tanggal_lunar diisi null. Tanggal pembukaan taman atau atraksi tertentu tidak boleh dianggap sebagai tanggal tunggal seluruh festival.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅, 哈尔滨一代代人接力，把江冰雕成了一张世界名片: https://wlt.hlj.gov.cn/wlt/c114169/202609/c00_31973004.shtml ; 黑龙江省文化和旅游厅, 让“冰天雪地”的热土创造“金山银山”的幸福: https://wlt.hlj.gov.cn/wlt/c114169/202502/c00_31814440.shtml ; 晋城市人民政府, “冰城”缘何成“热点”？: https://www.jcgov.gov.cn/dtxx/jrtt/202401/t20240107_1915595.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Musim dingin, umumnya dari akhir Desember atau Januari hingga Februari; jadwal tiap taman dan atraksi dapat berbeda.",
+      "asal_usul_legenda": "Festival ini tidak bergantung pada satu legenda pendiri. Makna budayanya tumbuh dari kebiasaan musim dingin warga Harbin, kegiatan di sungai yang membeku, serta perkembangan seni lampu es dan pahatan es.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Seniman memahat balok es menjadi bangunan, patung, dan instalasi bercahaya.",
+          "daerah": "Harbin Ice and Snow World, Harbin, Heilongjiang"
+        },
+        {
+          "kegiatan": "Pengunjung melihat lampu es dan karya seni di taman kota.",
+          "daerah": "Zhaolin Park, Harbin"
+        },
+        {
+          "kegiatan": "Warga dan wisatawan mengikuti kegiatan olahraga seperti seluncur es dan aktivitas salju.",
+          "daerah": "Sungai Songhua dan fasilitas olahraga musim dingin di Harbin"
+        },
+        {
+          "kegiatan": "Pameran, pertunjukan, dan kegiatan pariwisata musim dingin diselenggarakan di berbagai lokasi kota.",
+          "daerah": "Harbin, Heilongjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "红肠",
+          "pinyin": "hóng cháng",
+          "id": "Sosis gaya Harbin yang dipengaruhi tradisi kuliner Eropa Timur.",
+          "daerah": "Harbin, Heilongjiang"
+        },
+        {
+          "hanzi": "锅包肉",
+          "pinyin": "guō bāo ròu",
+          "id": "Daging babi goreng berlapis saus asam-manis yang dikenal dalam kuliner Heilongjiang.",
+          "daerah": "Harbin dan Heilongjiang"
+        },
+        {
+          "hanzi": "马迭尔冰棍",
+          "pinyin": "mǎ dié ěr bīng gùn",
+          "id": "Es krim batang tradisional yang terkenal di Harbin dan tetap populer pada musim dingin.",
+          "daerah": "Harbin, Heilongjiang"
+        }
+      ],
+      "makna_filosofis": "Festival mengubah kondisi alam yang keras menjadi ruang kreativitas dan pertemuan publik. Karya es dan salju yang sementara juga mengingatkan pada hubungan seni dengan musim, kerja kolektif, dan perubahan alam.",
+      "variasi_daerah": "Entri ini khusus festival es dan salju Harbin. Festival es di Changchun, Shenyang, dan kota-kota timur laut lain memiliki penyelenggaraan dan ciri lokal masing-masing."
+    },
+    {
+      "id": "FT-159",
+      "kategori": "FT",
+      "hanzi": "莫愁湖海棠花会",
+      "hanzi_tradisional": null,
+      "pinyin": "mò chóu hú hǎi táng huā huì",
+      "arti_harfiah": "Festival Bunga Begonia Danau Mochou",
+      "makna": "Perayaan musim semi di Mochou Lake Park, Nanjing, Jiangsu, yang berpusat pada mekarnya bunga begonia (海棠). Kegiatan mencakup menikmati taman, pertunjukan seni, kegiatan budaya, pameran, dan program rekreasi keluarga.",
+      "asal_usul": "Festival bunga begonia di Mochou Lake berkembang sebagai acara taman musim semi modern dan telah berlangsung lebih dari empat dekade. Pemerintah Distrik Jianye pada 2023 menyebut penyelenggaraan ke-40, dengan pameran puluhan varietas begonia, kegiatan seni, pertunjukan warisan budaya takbenda, dan program edukasi.",
+      "contoh": [
+        {
+          "hanzi": "莫愁湖海棠花会在春天举行。",
+          "pinyin": "mò chóu hú hǎi táng huā huì zài chūn tiān jǔ xíng",
+          "id": "Festival Bunga Begonia Danau Mochou diadakan pada musim semi."
+        },
+        {
+          "hanzi": "游客在湖边欣赏海棠花。",
+          "pinyin": "yóu kè zài hú biān xīn shǎng hǎi táng huā",
+          "id": "Wisatawan menikmati bunga begonia di tepi danau."
+        },
+        {
+          "hanzi": "花会期间还有文化表演。",
+          "pinyin": "huā huì qī jiān hái yǒu wén huà biǎo yǎn",
+          "id": "Selama festival bunga juga ada pertunjukan budaya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "莫愁湖",
+          "pinyin": "mò chóu hú",
+          "id": "Danau dan taman bersejarah di Nanjing, Jiangsu."
+        },
+        {
+          "hanzi": "海棠",
+          "pinyin": "hǎi táng",
+          "id": "Kelompok tanaman berbunga yang dikenal sebagai begonia atau crabapple."
+        },
+        {
+          "hanzi": "赏花",
+          "pinyin": "shǎng huā",
+          "id": "Kegiatan menikmati bunga yang sedang mekar."
+        }
+      ],
+      "tema": [
+        "alam",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada musim semi ketika begonia bermekaran; tanggal penyelenggaraan ditentukan berdasarkan masa berbunga dan kalender taman, bukan satu hari tetap kalender lunar. Edisi ke-40 diselenggarakan pada 2023 dan edisi ke-43 dijadwalkan mulai 20 Maret 2026. Karena tanggal berubah dari tahun ke tahun, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "南京市人民政府, 建邺区打造莫愁湖公园“海棠花会”游园品牌: https://www.nanjing.gov.cn/gqdt/202304/t20230414_3888516.html ; 南京市建邺区人民政府, 第四十三届莫愁湖海棠花会本周五启幕: https://www.njjy.gov.cn/jyyw/202603/t20260319_5808780.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Musim semi, umumnya sekitar Maret hingga April; tanggal pembukaan mengikuti perkiraan masa mekar dan pengumuman penyelenggara.",
+      "asal_usul_legenda": "Nama Danau Mochou memiliki cerita rakyat yang beragam dalam tradisi Nanjing. Cerita tentang Mochou dicatat sebagai legenda lokal; entri festival ini berfokus pada kegiatan taman dan perayaan bunga.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung berjalan di sekitar danau untuk menikmati pohon begonia dan pemandangan taman musim semi.",
+          "daerah": "Mochou Lake Park, Jianye, Nanjing, Jiangsu"
+        },
+        {
+          "kegiatan": "Penyelenggara menampilkan berbagai varietas begonia dan kegiatan pengenalan tanaman.",
+          "daerah": "Area taman Mochou Lake, Nanjing"
+        },
+        {
+          "kegiatan": "Seniman dan kelompok budaya mengadakan pertunjukan serta demonstrasi keterampilan warisan budaya takbenda.",
+          "daerah": "Panggung dan ruang kegiatan Mochou Lake Park"
+        },
+        {
+          "kegiatan": "Program edukasi dan kegiatan keluarga memperkenalkan tanaman, puisi, serta kisah budaya setempat.",
+          "daerah": "Mochou Lake Park dan kawasan Jianye, Nanjing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "盐水鸭",
+          "pinyin": "yán shuǐ yā",
+          "id": "Bebek asin khas Nanjing yang populer sebagai kuliner kota; bukan makanan wajib festival.",
+          "daerah": "Nanjing, Jiangsu"
+        },
+        {
+          "hanzi": "鸭血粉丝汤",
+          "pinyin": "yā xuè fěn sī tāng",
+          "id": "Sup bihun khas Nanjing dengan bahan utama darah bebek dan jeroan.",
+          "daerah": "Nanjing, Jiangsu"
+        },
+        {
+          "hanzi": "桂花糖芋苗",
+          "pinyin": "guì huā táng yù miáo",
+          "id": "Hidangan manis talas dengan aroma bunga osmanthus yang dikenal di Nanjing.",
+          "daerah": "Nanjing, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Festival menghubungkan siklus mekarnya bunga dengan ruang publik, apresiasi terhadap alam, dan ingatan budaya kota. Kegiatan lintas generasi menjadikan taman sebagai tempat belajar dan rekreasi bersama.",
+      "variasi_daerah": "Entri ini merujuk khusus pada festival begonia di Mochou Lake Park, Nanjing. Festival bunga di Xuanwu Lake atau taman lain di Jiangsu mempunyai jenis tanaman dan program berbeda."
+    },
+    {
+      "id": "FT-160",
+      "kategori": "FT",
+      "hanzi": "白云观庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "bái yún guàn miào huì",
+      "arti_harfiah": "Pasar dan Perayaan Kuil Baiyun",
+      "makna": "Perayaan Tahun Baru Imlek di Baiyun Temple, Beijing, yang memadukan ziarah Tao, doa, kegiatan pasar, makanan, mainan, dan pertunjukan kelompok seni rakyat. Tradisi terkenalnya meliputi会神仙, 顺星, 打金钱眼, dan摸石猴.",
+      "asal_usul": "Baiyun Temple memiliki sejarah panjang sebagai pusat Taoisme Quanzhen di Beijing. Kegiatan庙会 pada masa Ming dan Qing menjadi bagian dari kebiasaan Tahun Baru masyarakat kota. Perayaan lama sempat terhenti pada awal masa Republik Rakyat Tiongkok; kegiatan春节民俗庙会 kemudian dipulihkan pada 1987, termasuk tradisi menunggang keledai kecil.",
+      "contoh": [
+        {
+          "hanzi": "白云观庙会在春节期间举行。",
+          "pinyin": "bái yún guàn miào huì zài chūn jié qī jiān jǔ xíng",
+          "id": "Perayaan Kuil Baiyun diadakan selama Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "人们到白云观祈福。",
+          "pinyin": "rén men dào bái yún guàn qí fú",
+          "id": "Orang-orang datang ke Kuil Baiyun untuk memohon berkah."
+        },
+        {
+          "hanzi": "庙会上有民间艺术表演。",
+          "pinyin": "miào huì shàng yǒu mín jiān yì shù biǎo yǎn",
+          "id": "Di pasar perayaan kuil terdapat pertunjukan seni rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白云观",
+          "pinyin": "bái yún guàn",
+          "id": "Kuil Tao Baiyun, salah satu pusat penting tradisi Quanzhen di Beijing."
+        },
+        {
+          "hanzi": "顺星",
+          "pinyin": "shùn xīng",
+          "id": "Ritual populer yang berkaitan dengan penghormatan atau doa kepada bintang pelindung."
+        },
+        {
+          "hanzi": "摸石猴",
+          "pinyin": "mō shí hóu",
+          "id": "Kebiasaan menyentuh patung monyet batu dalam tradisi pengunjung kuil."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "waktu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Periode庙会 tradisional dibuka dari正月初一 hingga正月十九, yaitu tanggal 1 sampai 19 bulan pertama kalender lunar. Periode ini merupakan rentang kegiatan, bukan satu tanggal-hari tunggal; karena itu tanggal_lunar diisi null. Jadwal operasional kontemporer dapat berubah dan perlu dibedakan dari pola tradisional.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "北京文旅全球合作伙伴资源对接, 白云观庙会: https://productcatalogue.traveltrade.visitbeijing.com.cn/product/info/943ffbb ; 首都之窗／北京文旅, 白云观庙会: https://s.visitbeijing.com.cn/attraction/118087 ; 道教文化中心資料庫, 北京白云观: https://zh.daoinfo.org/index.php?title=%E5%8C%97%E4%BA%AC%E7%99%BD%E9%9B%B2%E8%A7%80&variant=zh-hans",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Secara tradisional berlangsung dari hari pertama hingga hari kesembilan belas bulan pertama lunar; tanggal Gregorian berubah setiap tahun. Jadwal modern dapat berbeda.",
+      "asal_usul_legenda": "Kisah populer menyebut Qiu Chuji hadir pada malam menjelang tanggal 19 bulan pertama untuk menolong orang yang berjodoh dengannya. Kisah ini merupakan keyakinan dan legenda Tao setempat, bukan peristiwa yang dinyatakan terbukti secara empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung datang untuk berdoa, membakar dupa, dan mengikuti kegiatan keagamaan menurut tradisi kuil.",
+          "daerah": "Baiyun Temple, Xicheng, Beijing"
+        },
+        {
+          "kegiatan": "Pengunjung mengikuti kebiasaan populer seperti顺星, 打金钱眼, dan摸石猴.",
+          "daerah": "Aula dan halaman Baiyun Temple, Beijing"
+        },
+        {
+          "kegiatan": "Kelompok seni rakyat menampilkan barongsai, egrang, perahu darat, dan pertunjukan musik genderang.",
+          "daerah": "Halaman kuil dan area sekitar Baiyun Temple"
+        },
+        {
+          "kegiatan": "Pedagang menjual makanan ringan, mainan anak, perlengkapan perayaan, dan barang kebutuhan sehari-hari.",
+          "daerah": "Pasar sekitar Baiyun Temple, Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "驴打滚",
+          "pinyin": "lǘ dǎ gǔn",
+          "id": "Kue ketan gulung berlapis tepung kedelai yang dikenal sebagai jajanan Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "艾窝窝",
+          "pinyin": "ài wō wo",
+          "id": "Kue ketan berbentuk bulat dengan isian manis yang populer di Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "豆汁儿",
+          "pinyin": "dòu zhīr",
+          "id": "Minuman fermentasi kacang hijau khas Beijing; rasanya asam dan merupakan kuliner lokal, bukan sajian ritual wajib.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Perayaan memperlihatkan hubungan antara kalender Tahun Baru, keyakinan rakyat, ruang keagamaan, pasar, dan hiburan kota. Tradisi pasar kuil menjadi ruang pertemuan sosial sekaligus pewarisan kebiasaan lokal.",
+      "variasi_daerah": "Entri ini khusus Baiyun Temple di Xicheng, Beijing. Jangan disamakan dengan庙会 di Dongyue Temple, Miaofengshan, Yajishan, atau kuil Baiyun lain di luar Beijing."
+    }
+  ]
+}
