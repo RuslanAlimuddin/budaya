@@ -1,0 +1,512 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-326",
+      "kategori": "FT",
+      "hanzi": "澳门土地信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "ào mén tǔ dì xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Dewa Tanah di Makau",
+      "makna": "Tradisi penghormatan kepada 土地公 atau 福德正神 melalui altar lingkungan, persembahan harian, dan perayaan 土地诞.",
+      "asal_usul": "Kepercayaan ini dibawa pendatang dari Delta Sungai Mutiara dan Fujian sejak pertengahan Dinasti Ming, lalu berakar pada altar jalan, rumah, dan kuil 福德祠.",
+      "contoh": [
+        {
+          "hanzi": "澳门土地信俗历史悠久。",
+          "pinyin": "ào mén tǔ dì xìn sú lì shǐ yōu jiǔ",
+          "id": "Tradisi Dewa Tanah di Makau memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "居民在土地坛前上香。",
+          "pinyin": "jū mín zài tǔ dì tán qián shàng xiāng",
+          "id": "Warga menyalakan dupa di altar Dewa Tanah."
+        },
+        {
+          "hanzi": "土地诞时街坊一起庆祝。",
+          "pinyin": "tǔ dì dàn shí jiē fāng yì qǐ qìng zhù",
+          "id": "Saat perayaan Dewa Tanah, tetangga merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "土地公",
+          "pinyin": "tǔ dì gōng",
+          "id": "Dewa Tanah."
+        },
+        {
+          "hanzi": "福德祠",
+          "pinyin": "fú dé cí",
+          "id": "Kuil Dewa Tanah."
+        },
+        {
+          "hanzi": "土地诞",
+          "pinyin": "tǔ dì dàn",
+          "id": "Hari perayaan Dewa Tanah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "sekitar Februari–Maret",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网 澳门土地信俗 https://www.ihchina.cn/project_details/23891.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Hari 土地诞 di Makau diperingati pada tanggal 2 bulan kedua lunar; rincian kegiatan berbeda antar-kuil.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "日常在土地神坛添香拜祭（warga menambah dupa dan bersembahyang di altar）",
+          "daerah": "澳门街巷、家宅及土地神坛"
+        },
+        {
+          "kegiatan": "农历二月初二举行土地诞贺诞仪式（upacara perayaan Dewa Tanah）",
+          "daerah": "澳门雀仔园福德祠等土地庙"
+        },
+        {
+          "kegiatan": "体育堂口轮流舞狮并奉红包贺诞（perkumpulan warga menampilkan barongsai dan memberi angpao）",
+          "daerah": "澳门土地庙及福德祠"
+        },
+        {
+          "kegiatan": "安排神功戏演出（opera ritual untuk menghormati dewa dan menghibur warga）",
+          "daerah": "澳门土地诞活动场地"
+        },
+        {
+          "kegiatan": "向长者及街坊会员派发礼品（membagikan bingkisan kepada lansia dan warga）",
+          "daerah": "澳门社区"
+        },
+        {
+          "kegiatan": "举办敬老宴（jamuan penghormatan bagi lansia）",
+          "daerah": "澳门社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "杏仁饼",
+          "pinyin": "xìng rén bǐng",
+          "id": "Kue almond khas Makau; bukan persembahan wajib."
+        },
+        {
+          "hanzi": "猪扒包",
+          "pinyin": "zhū pá bāo",
+          "id": "Roti isi babi populer di Makau; bukan sajian khusus."
+        },
+        {
+          "hanzi": "水蟹粥",
+          "pinyin": "shuǐ xiè zhōu",
+          "id": "Bubur kepiting; kuliner regional."
+        }
+      ],
+      "makna_filosofis": "Kisah pejabat Zhou bernama 张福德 sebagai asal 福德神 adalah legenda rakyat, bukan biografi terverifikasi.",
+      "variasi_daerah": "Penghormatan ini mengungkapkan rasa syukur atas tempat tinggal, harapan keselamatan, dan solidaritas komunitas."
+    },
+    {
+      "id": "FT-327",
+      "kategori": "FT",
+      "hanzi": "澳门哪吒信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "ào mén nǎ zhā xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Nezha di Makau",
+      "makna": "Tradisi penghormatan 哪吒太子 yang berpusat pada Kuil Nezha Kuno Keishan dan Kuil Nezha dekat Reruntuhan St. Paul; memadukan ritual, doa keselamatan, prosesi, dan pertunjukan.",
+      "asal_usul": "Kuil Keishan telah berusia lebih dari tiga abad menurut catatan warisan budaya. Tradisi berkembang sebagai doa perlindungan dari wabah dan diwariskan melalui dua kuil utama.",
+      "contoh": [
+        {
+          "hanzi": "澳门哪吒信俗已有悠久历史。",
+          "pinyin": "ào mén nǎ zhā xìn sú yǐ yǒu yōu jiǔ lì shǐ",
+          "id": "Tradisi Nezha di Makau memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "信众在庙里上香祈福。",
+          "pinyin": "xìn zhòng zài miào lǐ shàng xiāng qí fú",
+          "id": "Penganut menyalakan dupa dan berdoa di kuil."
+        },
+        {
+          "hanzi": "哪吒诞时举行巡游。",
+          "pinyin": "nǎ zhā dàn shí jǔ xíng xún yóu",
+          "id": "Saat perayaan Nezha, diadakan prosesi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "哪吒太子",
+          "pinyin": "nǎ zhā tài zǐ",
+          "id": "Pangeran Nezha."
+        },
+        {
+          "hanzi": "建醮",
+          "pinyin": "jiàn jiào",
+          "id": "Ritual Tao untuk doa keselamatan."
+        },
+        {
+          "hanzi": "飘色",
+          "pinyin": "piāo sè",
+          "id": "Seni pawai figur yang tampak melayang."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "sekitar Juni–Juli",
+      "catatan_bunyi": "哪吒 dibaca nǎ zhā dalam Mandarin baku.",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网 澳门哪吒信俗 https://www.ihchina.cn/project_details/15180.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月十八（大三巴哪吒庙部分活动自五月十六日起）",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Hari utama tanggal 18 bulan kelima lunar; Kuil 大三巴 memulai ritual tanggal 16 dan pawai 飘色 berlangsung tanggal 17.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "农历五月十八日举行开印仪式（ritual pembukaan cap simbolis）",
+          "daerah": "柿山哪吒古庙"
+        },
+        {
+          "kegiatan": "举行建醮祈福活动（ritual Tao memohon keselamatan）",
+          "daerah": "柿山哪吒古庙及大三巴哪吒庙"
+        },
+        {
+          "kegiatan": "八人抬神像在澳门市区巡游（delapan orang mengusung arca dalam prosesi）",
+          "daerah": "澳门中心城区"
+        },
+        {
+          "kegiatan": "男童扮哪吒随队巡游（anak laki-laki berkostum Nezha ikut prosesi）",
+          "daerah": "澳门中心城区"
+        },
+        {
+          "kegiatan": "农历五月十七日举行飘色巡游（pawai piaose tanggal 17 bulan kelima lunar）",
+          "daerah": "澳门历史城区"
+        },
+        {
+          "kegiatan": "庙前演出神功戏（opera ritual di depan kuil）",
+          "daerah": "大三巴哪吒庙"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "猪扒包",
+          "pinyin": "zhū pá bāo",
+          "id": "Roti isi babi populer; bukan persembahan wajib."
+        },
+        {
+          "hanzi": "葡式蛋挞",
+          "pinyin": "pú shì dàn tà",
+          "id": "Egg tart Portugis; kuliner regional."
+        },
+        {
+          "hanzi": "杏仁饼",
+          "pinyin": "xìng rén bǐng",
+          "id": "Kue almond Makau; bukan makanan ritual khusus."
+        }
+      ],
+      "makna_filosofis": "Kisah anak misterius yang dipercaya sebagai Nezha dan meninggalkan jejak di batu merupakan legenda asal-usul kuil, bukan peristiwa sejarah terverifikasi.",
+      "variasi_daerah": "Tradisi mencerminkan harapan keselamatan dari wabah dan nilai keberanian serta bakti yang dilekatkan pada Nezha."
+    },
+    {
+      "id": "FT-328",
+      "kategori": "FT",
+      "hanzi": "黄大仙信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "huáng dà xiān xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Huang Daxian",
+      "makna": "Tradisi penghormatan kepada 黄初平 atau 赤松黄大仙. Di Hong Kong berpusat pada Kuil Wong Tai Sin, memadukan ritual Tao, doa, kebajikan, dan pelayanan sosial.",
+      "asal_usul": "Tradisi berakar di Jinhua, Zhejiang, menyebar ke Guangdong dan tiba di Hong Kong sekitar 1901–1915. Kuil Sik Sik Yuen Wong Tai Sin didirikan pada 1921.",
+      "contoh": [
+        {
+          "hanzi": "黄大仙信俗源于浙江金华。",
+          "pinyin": "huáng dà xiān xìn sú yuán yú zhè jiāng jīn huá",
+          "id": "Tradisi Huang Daxian berasal dari Jinhua, Zhejiang."
+        },
+        {
+          "hanzi": "信众在祠内祈福。",
+          "pinyin": "xìn zhòng zài cí nèi qí fú",
+          "id": "Penganut berdoa di kuil."
+        },
+        {
+          "hanzi": "普济劝善是重要理念。",
+          "pinyin": "pǔ jì quàn shàn shì zhòng yào lǐ niàn",
+          "id": "Menolong sesama dan mendorong kebaikan adalah prinsip penting."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黄初平",
+          "pinyin": "huáng chū píng",
+          "id": "Tokoh yang dihormati sebagai Huang Daxian."
+        },
+        {
+          "hanzi": "啬色园",
+          "pinyin": "sè sè yuán",
+          "id": "Sik Sik Yuen, organisasi kuil di Hong Kong."
+        },
+        {
+          "hanzi": "普济劝善",
+          "pinyin": "pǔ jì quàn shàn",
+          "id": "Menolong sesama dan mendorong kebaikan."
+        }
+      ],
+      "tema": [
+        "moral",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "sekitar September–Oktober",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网 黄大仙信俗 https://www.ihchina.cn/project_details/15179.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月廿三（黄大仙宝诞）",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Tanggal 23 bulan kedelapan lunar adalah hari penghormatan Huang Daxian. 头炷香 dilakukan pada awal tahun lunar; 还神 menjelang akhir tahun.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "农历八月廿三庆祝黄大仙宝诞（merayakan hari penghormatan Huang Daxian）",
+          "daerah": "香港啬色园黄大仙祠"
+        },
+        {
+          "kegiatan": "岁初举行头炷香活动（menyalakan dupa pertama tahun lunar）",
+          "daerah": "香港啬色园黄大仙祠"
+        },
+        {
+          "kegiatan": "岁末举行还神仪式（ritual syukur menjelang akhir tahun）",
+          "daerah": "香港黄大仙祠及信众家庭"
+        },
+        {
+          "kegiatan": "举行大献供和祈福法会（persembahan besar dan upacara doa）",
+          "daerah": "香港啬色园黄大仙祠"
+        },
+        {
+          "kegiatan": "举办庙会及宗教文化活动（pekan kuil dan kegiatan budaya agama）",
+          "daerah": "香港啬色园"
+        },
+        {
+          "kegiatan": "开展赠医施药、教育及安老慈善服务（bantuan kesehatan, pendidikan, dan lansia）",
+          "daerah": "啬色园及香港社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "香港蛋挞",
+          "pinyin": "xiāng gǎng dàn tà",
+          "id": "Egg tart Hong Kong; bukan persembahan wajib."
+        },
+        {
+          "hanzi": "菠萝包",
+          "pinyin": "bō luó bāo",
+          "id": "Roti manis Hong Kong; bukan sajian ritual."
+        },
+        {
+          "hanzi": "云吞面",
+          "pinyin": "yún tūn miàn",
+          "id": "Mi wonton; kuliner regional."
+        }
+      ],
+      "makna_filosofis": "Kisah kesaktian Huang Chuping bersumber dari tradisi Tao dan 《神仙传》; bukan fakta medis atau sejarah yang dibuktikan ilmiah.",
+      "variasi_daerah": "Prinsip 普济劝善 menekankan bantuan kepada sesama dan perilaku baik; doa pribadi terhubung dengan pelayanan sosial."
+    },
+    {
+      "id": "FT-329",
+      "kategori": "FT",
+      "hanzi": "屯堡抬亭子",
+      "hanzi_tradisional": null,
+      "pinyin": "tún bǎo tái tíng zi",
+      "arti_harfiah": "Tradisi mengusung tandu dalam komunitas Tunpu",
+      "makna": "Tradisi prosesi di Xixiu, Anshun, juga disebut 抬汪公 atau 迎菩萨. Warga mengusung representasi 汪公 berkeliling desa untuk memohon keselamatan dan menyambut musim semi.",
+      "asal_usul": "Kepercayaan kepada 汪公 berkaitan dengan tokoh 汪华 masa Sui–Tang. Tradisi dibawa ke Guizhou oleh komunitas migran pada masa Ming dan berkembang sebagai tradisi desa Tunpu.",
+      "contoh": [
+        {
+          "hanzi": "屯堡抬亭子是当地传统活动。",
+          "pinyin": "tún bǎo tái tíng zi shì dāng dì chuán tǒng huó dòng",
+          "id": "Tuanbao Taotingzi adalah kegiatan tradisional setempat."
+        },
+        {
+          "hanzi": "村民恭请汪公入轿。",
+          "pinyin": "cūn mín gōng qǐng wāng gōng rù jiào",
+          "id": "Warga menempatkan Wang Gong ke tandu dengan hormat."
+        },
+        {
+          "hanzi": "队伍绕村祈求平安。",
+          "pinyin": "duì wǔ rào cūn qí qiú píng ān",
+          "id": "Rombongan berkeliling desa memohon keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "屯堡",
+          "pinyin": "tún bǎo",
+          "id": "Komunitas Tunpu di Guizhou."
+        },
+        {
+          "hanzi": "汪公",
+          "pinyin": "wāng gōng",
+          "id": "Tokoh yang dihormati dalam prosesi."
+        },
+        {
+          "hanzi": "迎春",
+          "pinyin": "yíng chūn",
+          "id": "Menyambut musim semi atau tahun baru."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "sekitar Januari–Februari",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网 屯堡抬亭子 https://www.ihchina.cn/project_details/15173.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月（传统记载涉及正月十八汪公诞辰；各村安排可不同）",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Kegiatan berlangsung pada bulan pertama lunar. Catatan sejarah menyebut tanggal 18 sebagai hari kelahiran Wang Gong; jadwal prosesi dapat berbeda antar-desa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月在汪公庙举行公祭仪式（upacara bersama bulan pertama lunar）",
+          "daerah": "贵州省安顺市西秀区狗场屯、鸡场屯、鲍屯"
+        },
+        {
+          "kegiatan": "恭请汪公入轿（menempatkan representasi Wang Gong ke tandu）",
+          "daerah": "屯堡村寨汪公庙"
+        },
+        {
+          "kegiatan": "抬轿绕村祈福（mengusung tandu keliling desa untuk memohon keselamatan）",
+          "daerah": "安顺屯堡村寨"
+        },
+        {
+          "kegiatan": "地戏队、秧歌队和彩车随行（kelompok opera tanah, tari Yangge, dan kendaraan hias mengikuti）",
+          "daerah": "屯堡迎春队伍"
+        },
+        {
+          "kegiatan": "村寨遍插彩旗并搭建彩门（desa dihiasi bendera dan gerbang dekoratif）",
+          "daerah": "举办抬亭子的屯堡村寨"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "安顺裹卷",
+          "pinyin": "ān shùn guǒ juǎn",
+          "id": "Gulungan berisi sayuran khas Anshun; bukan sajian ritual wajib."
+        },
+        {
+          "hanzi": "荞凉粉",
+          "pinyin": "qiáo liáng fěn",
+          "id": "Hidangan dingin soba Guizhou; kuliner regional."
+        },
+        {
+          "hanzi": "油炸粑",
+          "pinyin": "yóu zhá bā",
+          "id": "Penganan goreng Guizhou; bukan persembahan khusus."
+        }
+      ],
+      "makna_filosofis": "Penghormatan kepada 汪公 berakar pada ingatan sejarah tentang 汪华 dan berkembang menjadi pemujaan lokal; status pelindung merupakan kepercayaan masyarakat.",
+      "variasi_daerah": "Prosesi mempertahankan ingatan asal-usul komunitas dan memperkuat solidaritas antardesa dalam budaya Tunpu."
+    },
+    {
+      "id": "FT-330",
+      "kategori": "FT",
+      "hanzi": "巴音居日合乌拉祭",
+      "hanzi_tradisional": null,
+      "pinyin": "bā yīn jū rì hé wū lā jì",
+      "arti_harfiah": "Ritual Gunung Bayin Jurih Ula",
+      "makna": "Ritual penghormatan kepada gunung dan dewa gunung di Panji Kanan Horqin, Liga Hinggan, Mongolia Dalam. Nama 巴音居日合乌拉 dimaknai Gunung Jantung yang Makmur.",
+      "asal_usul": "Gunung menjadi tempat pemujaan sejak Dinasti Qing. Dahulu ritual dipimpin kediaman penguasa panji pada tanggal 27 bulan keempat lunar; kini diselenggarakan asosiasi budaya ritual warga.",
+      "contoh": [
+        {
+          "hanzi": "巴音居日合乌拉祭体现自然崇拜。",
+          "pinyin": "bā yīn jū rì hé wū lā jì tǐ xiàn zì rán chóng bài",
+          "id": "Ritual Bayin Jurih Ula mencerminkan pemujaan alam."
+        },
+        {
+          "hanzi": "祭祀者徒步登上山顶。",
+          "pinyin": "jì sì zhě tú bù dēng shàng shān dǐng",
+          "id": "Peserta ritual berjalan kaki mendaki puncak gunung."
+        },
+        {
+          "hanzi": "人们向敖包献上供品。",
+          "pinyin": "rén men xiàng áo bāo xiàn shàng gòng pǐn",
+          "id": "Masyarakat mempersembahkan sajian kepada ovoo."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "Tumpukan batu atau struktur suci dalam tradisi Mongol."
+        },
+        {
+          "hanzi": "山神",
+          "pinyin": "shān shén",
+          "id": "Dewa atau roh pelindung gunung."
+        },
+        {
+          "hanzi": "奶食",
+          "pinyin": "nǎi shí",
+          "id": "Makanan olahan susu dalam budaya pastoral."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "sekitar Mei–Juni",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网 巴音居日合乌拉祭 https://www.ihchina.cn/project_details/23887.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月二十七（历史记载的祭日）",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Tanggal ritual historis adalah 27 bulan keempat lunar. Pelaksanaan sekarang dikelola asosiasi masyarakat dan dapat menyesuaikan penyelenggaraan; keyakinan pada dewa gunung bukan klaim empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "祭祀前准备供品和器具（menyiapkan persembahan dan perlengkapan ritual）",
+          "daerah": "科尔沁右翼前旗"
+        },
+        {
+          "kegiatan": "清晨徒步将山神像请至主敖包（membawa representasi dewa gunung menuju ovoo utama）",
+          "daerah": "巴音居日合乌拉山顶"
+        },
+        {
+          "kegiatan": "主祭人宣读祭祀意义和程序（pemimpin membacakan makna dan urutan ritual）",
+          "daerah": "主敖包"
+        },
+        {
+          "kegiatan": "献上全羊、奶食等供品（mempersembahkan domba dan makanan olahan susu）",
+          "daerah": "巴音居日合乌拉主敖包"
+        },
+        {
+          "kegiatan": "吟唱赞词并诵读祭祀经文（melantunkan pujian dan teks ritual）",
+          "daerah": "巴音居日合乌拉山顶"
+        },
+        {
+          "kegiatan": "顺太阳方向绕敖包群三圈并祈福（mengelilingi kelompok ovoo tiga kali searah matahari dan berdoa）",
+          "daerah": "山顶49座敖包"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "Daging domba atau kambing rebus; kuliner pastoral, bukan menu wajib untuk pengunjung."
+        },
+        {
+          "hanzi": "奶豆腐",
+          "pinyin": "nǎi dòu fu",
+          "id": "Olahan susu tradisional; kuliner regional."
+        },
+        {
+          "hanzi": "炒米",
+          "pinyin": "chǎo mǐ",
+          "id": "Biji-bijian panggang khas Mongolia; kuliner regional."
+        }
+      ],
+      "makna_filosofis": "旺楚克扎拉布 dijelaskan sebagai sebutan bagi gunung suci yang diagungkan. Makna dan daya pelindungnya merupakan keyakinan setempat.",
+      "variasi_daerah": "Ritual mengekspresikan penghormatan alam dan hubungan masyarakat pastoral dengan lingkungan serta kebersamaan lintas kelompok etnis."
+    }
+  ]
+}
