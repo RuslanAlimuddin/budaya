@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "title": "Audit duplikasi dan hubungan tradisi FT-001–FT-340",
+  "repository": "RuslanAlimuddin/budaya",
+  "branch": "audit-bagian3-v1.6-penanggalan-festival",
+  "scope": {
+    "first_id": "FT-001",
+    "last_id": "FT-340",
+    "batches_reviewed": 68,
+    "purpose": "Mencatat indikasi pengulangan identitas festival agar menjadi dasar deduplikasi kandidat baru. File batch historis tidak dihapus atau diubah."
+  },
+  "method": [
+    "Membandingkan nama Mandarin, komunitas, wilayah, makna, asal-usul, kegiatan, dan sumber_ref.",
+    "Nama berbeda tidak otomatis dianggap tradisi berbeda; nama alternatif dan transliterasi diperiksa.",
+    "Kemiripan tema atau waktu saja tidak cukup untuk menyatakan duplikasi.",
+    "Keputusan penggabungan inventaris tidak berarti menghapus catatan historis atau informasi lokal."
+  ],
+  "findings": [
+    {
+      "pair_id": "DUP-001",
+      "ids": [
+        "FT-024",
+        "FT-219"
+      ],
+      "names": [
+        "羌年",
+        "羌年"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya menggambarkan perayaan Tahun Baru masyarakat Qiang di Sichuan, dengan fungsi syukur panen, penghormatan leluhur dan alam, serta doa keselamatan. Identitas festival sama meskipun uraian dan sumber pendukung tidak seluruhnya identik.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan kedua catatan batch sebagai riwayat."
+    },
+    {
+      "pair_id": "DUP-002",
+      "ids": [
+        "FT-058",
+        "FT-220"
+      ],
+      "names": [
+        "畲族三月三",
+        "畲族三月三"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya merujuk perayaan masyarakat She pada hari ketiga bulan lunar ketiga, termasuk penghormatan leluhur, 乌饭, nyanyian dan kegiatan budaya. Referensi China ICH saling beririsan.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; simpan rincian lokal sebagai variasi atau cakupan wilayah."
+    },
+    {
+      "pair_id": "DUP-003",
+      "ids": [
+        "FT-066",
+        "FT-218"
+      ],
+      "names": [
+        "彝族年",
+        "彝族年"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya membahas Tahun Baru Yi di Liangshan, Sichuan, dikenal sebagai 库史, dengan penghormatan leluhur, jamuan dan kegiatan komunitas. Referensi China ICH sama atau sangat beririsan.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan perbedaan rincian sebagai catatan sumber."
+    },
+    {
+      "pair_id": "DUP-004",
+      "ids": [
+        "FT-037",
+        "FT-271"
+      ],
+      "names": [
+        "特懋克节",
+        "特懋克节"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya adalah festival masyarakat Jino di Xishuangbanna yang berkaitan dengan perkakas besi, genderang besar, pergantian tahun dan persiapan pertanian. Referensi China ICH menunjuk festival yang sama.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan tambahan rincian sumber terbaru."
+    },
+    {
+      "pair_id": "DUP-005",
+      "ids": [
+        "FT-203",
+        "FT-272"
+      ],
+      "names": [
+        "泮村灯会",
+        "泮村灯会"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya membahas arak-arakan lampion di Desa Pan, Shuikou, Kaiping, Guangdong, dengan cakupan desa dan tradisi yang sama. Referensi pemerintah Kaiping dan China ICH beririsan.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan rincian jadwal dan variasi penyelenggaraan."
+    },
+    {
+      "pair_id": "DUP-006",
+      "ids": [
+        "FT-206",
+        "FT-273"
+      ],
+      "names": [
+        "三门祭冬",
+        "三门祭冬"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya merupakan ritual 冬至 masyarakat Sanmen, Zhejiang, meliputi penghormatan langit dan leluhur serta jamuan komunitas. Nama, wilayah, waktu dan inti ritual sama.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan rincian ritual lokal."
+    },
+    {
+      "pair_id": "DUP-007",
+      "ids": [
+        "FT-101",
+        "FT-274"
+      ],
+      "names": [
+        "佤族木鼓节",
+        "佤族木鼓节"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya merujuk tradisi/festival genderang kayu masyarakat Wa, terkait kalender adat bulan 格瑞 dan fungsi ritual serta sosial 木鼓. Referensi kalender rakyat China ICH sama.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; catat variasi antarkomunitas Wa, jangan menyamaratakan jadwal semua desa."
+    },
+    {
+      "pair_id": "DUP-008",
+      "ids": [
+        "FT-069",
+        "FT-275"
+      ],
+      "names": [
+        "鄂温克族米阔鲁节",
+        "米阔勒节"
+      ],
+      "classification": "duplicate_alias_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Ejaan 米阔鲁 dan 米阔勒 merupakan variasi penulisan nama tradisi Ewenki yang sama. Kedua entri mengacu pada komunitas peternak di kawasan Sungai Morgele, perayaan pada bulan kelima, serta kegiatan penandaan dan pengelolaan ternak.",
+      "recommendation": "Satu identitas festival dengan 米阔鲁节 dan 米阔勒节 dicatat sebagai varian nama. Jangan membuat entri baru untuk salah satu ejaan."
+    },
+    {
+      "pair_id": "DUP-009",
+      "ids": [
+        "FT-162",
+        "FT-311"
+      ],
+      "names": [
+        "泰伯庙会",
+        "泰伯庙会"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya membahas perayaan Kuil Taibo di Meicun, Wuxi, Jiangsu, berpusat pada penghormatan kepada 泰伯 dan perpaduan upacara dengan pasar rakyat. Referensi utama China ICH sama.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan detail kegiatan dan sejarah yang saling melengkapi."
+    },
+    {
+      "pair_id": "DUP-010",
+      "ids": [
+        "FT-174",
+        "FT-335"
+      ],
+      "names": [
+        "张山寨七七会",
+        "张山寨七七会"
+      ],
+      "classification": "duplicate_high_confidence",
+      "confidence": "tinggi",
+      "rationale": "Keduanya membahas perayaan di Zhangshanzhai, Jinyun, Zhejiang, yang menghormati 陈十四娘娘 dan berpusat pada Kuil Xianshan. Referensi China ICH sama.",
+      "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan perbedaan rincian prosesi dan pengelolaan bergilir."
+    },
+    {
+      "pair_id": "REL-001",
+      "ids": [
+        "FT-023",
+        "FT-216"
+      ],
+      "names": [
+        "侗年",
+        "侗年"
+      ],
+      "classification": "same_festival_local_scope",
+      "confidence": "menengah-tinggi",
+      "rationale": "Keduanya mengacu pada Tahun Baru masyarakat Dong. FT-023 memberi gambaran lintas wilayah dan variasi komunitas, sedangkan FT-216 menyoroti praktik yang didokumentasikan di Rongjiang, Guizhou.",
+      "recommendation": "Hubungkan sebagai satu identitas festival dengan catatan cakupan lokal Rongjiang. Jangan membuang rincian lokal FT-216."
+    }
+  ],
+  "excluded_or_historical_notes": [
+    {
+      "ids": [
+        "FT-069",
+        "FT-115"
+      ],
+      "note": "Riwayat proyek menyebut FT-115 pernah diganti setelah ditemukan berulang dengan FT-069. FT-115 kemudian menjadi 鄂温克族火神节. Karena itu FT-115 bukan pasangan duplikasi aktif yang perlu ditindaklanjuti."
+    }
+  ],
+  "safeguards": [
+    "Tidak ada batch historis yang dihapus atau diubah melalui audit ini.",
+    "Tidak ada keputusan penggabungan atau penghapusan isi batch lama.",
+    "Untuk kandidat baru, pemeriksaan wajib mencakup nama alternatif, komunitas, wilayah, inti ritual, dan sumber.",
+    "Tradisi regional yang memiliki identitas mandiri tidak boleh ditolak hanya karena berbagi unsur budaya dengan festival lain.",
+    "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
+  ],
+  "next_steps": [
+    "Gunakan daftar temuan sebagai daftar larangan duplikasi dan peta relasi ketika menambang kandidat FT-341 dan seterusnya.",
+    "Lanjutkan pemindaian seluruh inventaris untuk mencari pengulangan lain yang belum masuk daftar ini.",
+    "Susun daftar induk identitas festival setelah pemeriksaan menyeluruh selesai."
+  ]
+}
