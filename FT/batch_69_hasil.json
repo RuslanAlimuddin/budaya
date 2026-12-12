@@ -1,0 +1,444 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-341",
+      "kategori": "FT",
+      "hanzi": "祭祀兄弟公出海仪式",
+      "hanzi_tradisional": "祭祀兄弟公出海儀式",
+      "pinyin": "jì sì xiōng dì gōng chū hǎi yí shì",
+      "arti_harfiah": "Ritual penghormatan kepada Saudara Gong sebelum dan selama pelayaran.",
+      "makna": "Tradisi kepercayaan nelayan Hainan yang menghormati 兄弟公 sebagai pelindung dalam kegiatan melaut. Ritual ini menyertai perjalanan dari persiapan keberangkatan hingga kegiatan penangkapan ikan di perairan jauh, dan juga menjadi sarana menjaga ikatan komunitas nelayan.",
+      "asal_usul": "Versi populer: sumber warisan budaya mencatat dua cerita asal yang beredar, yaitu kisah para nelayan yang bersaudara angkat untuk melawan perompak dan kisah para pedagang yang membentuk ikatan persaudaraan ketika berdagang di laut. Kedua cerita menjelaskan latar kepercayaan kepada 兄弟公, tetapi tidak boleh dianggap sebagai satu rekonstruksi sejarah yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "琼海潭门的渔民出海前会举行祭祀兄弟公出海仪式。",
+          "pinyin": "qióng hǎi tán mén de yú mín chū hǎi qián huì jǔ xíng jì sì xiōng dì gōng chū hǎi yí shì",
+          "id": "Nelayan Tanmen di Qionghai mengadakan ritual penghormatan kepada Saudara Gong sebelum berlayar."
+        },
+        {
+          "hanzi": "船长在出发前到兄弟公庙祭拜。",
+          "pinyin": "chuán zhǎng zài chū fā qián dào xiōng dì gōng miào jì bài",
+          "id": "Kapten kapal bersembahyang di kuil Saudara Gong sebelum berangkat."
+        },
+        {
+          "hanzi": "船队抵达南沙海域后仍会举行船祭。",
+          "pinyin": "chuán duì dǐ dá nán shā hǎi yù hòu réng huì jǔ xíng chuán jì",
+          "id": "Setelah armada tiba di perairan Kepulauan Nansha, mereka tetap mengadakan ritual di kapal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "兄弟公",
+          "pinyin": "xiōng dì gōng",
+          "id": "Sebutan bagi kelompok figur pelindung laut yang dihormati nelayan Hainan."
+        },
+        {
+          "hanzi": "潭门港",
+          "pinyin": "tán mén gǎng",
+          "id": "Pelabuhan Tanmen di Qionghai, salah satu pusat tradisi nelayan laut jauh."
+        },
+        {
+          "hanzi": "更路簿",
+          "pinyin": "gēng lù bù",
+          "id": "Catatan tradisional mengenai rute dan pengalaman pelayaran di Laut Tiongkok Selatan."
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Ritual yang berkaitan langsung dengan keberangkatan dan kegiatan penangkapan ikan mengikuti jadwal pelayaran, sehingga tidak memiliki satu tanggal lunar yang berlaku untuk semua pelaksanaan. Sumber resmi menyebut 中元节 sebagai salah satu masa penting untuk persembahyangan tahunan; praktik pelayaran, ritual kuil, kapal, dan pulau tetap berlangsung menurut konteks masing-masing.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《祭祀兄弟公出海仪式》 https://www.ihchina.cn/project_details/23618/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: sebagian cerita menyebut sekelompok nelayan membentuk persaudaraan untuk menghadapi perompak, sedangkan cerita lain menghubungkannya dengan persaudaraan para pedagang laut. Kedua versi merupakan tradisi lisan tentang asal kepercayaan kepada 兄弟公, bukan fakta sejarah yang telah dibuktikan secara terpisah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在出海前到兄弟公庙举行庙祭",
+          "daerah": "海南省琼海市潭门镇及海南东部沿海渔村"
+        },
+        {
+          "kegiatan": "船长在开船前于船上举行船祭",
+          "daerah": "琼海潭门渔船及远洋作业船队"
+        },
+        {
+          "kegiatan": "抵达西沙、南沙等生产海域后举行海上祭拜",
+          "daerah": "西沙群岛、南沙群岛相关作业海域"
+        },
+        {
+          "kegiatan": "遇到海上险情时祈求兄弟公护佑",
+          "daerah": "海南渔民远洋航行及作业海域"
+        },
+        {
+          "kegiatan": "中元节举行年度祭祀，并保留逢暗喝粥、舞鲤鱼灯等民俗",
+          "daerah": "海南东部沿海渔村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menonjolkan solidaritas, keberanian, dan kepedulian terhadap keselamatan bersama dalam kehidupan pelaut. Kepercayaan kepada pelindung laut juga menjadi wadah pewarisan pengalaman maritim dan identitas komunitas nelayan.",
+      "variasi_daerah": "Tradisi berpusat kuat di Tanmen, Qionghai, tetapi kuil dan kelompok penganutnya tersebar di berbagai desa nelayan pesisir timur Hainan serta komunitas perantauan Qionghai. Bentuk ritual berbeda menurut tahap perjalanan: persembahyangan di kuil, ritual di kapal, dan penghormatan di pulau atau wilayah penangkapan ikan."
+    },
+    {
+      "id": "FT-342",
+      "kategori": "FT",
+      "hanzi": "龙神赛会",
+      "hanzi_tradisional": "龍神賽會",
+      "pinyin": "lóng shén sài huì",
+      "arti_harfiah": "Perayaan dan arak-arakan para Dewa Naga.",
+      "makna": "Perayaan rakyat di Xincheng, Lintan, Gansu, yang menghormati delapan belas figur pelindung yang disebut 龙神. Pusat acaranya adalah prosesi tandu arca, perlombaan membawa tandu, arak-arakan jalanan, dan kegiatan doa bersama yang berlangsung selama tiga hari pada masa Festival Perahu Naga.",
+      "asal_usul": "Versi populer: tradisi ini berakar pada sejarah militer awal Dinasti Ming, ketika pasukan dari wilayah Jianghuai ditempatkan di kawasan Taozhou. Masyarakat kemudian mendirikan tempat penghormatan bagi delapan belas tokoh yang dikenang sebagai pahlawan pendiri dan anggota keluarga kekaisaran, lalu secara turun-temurun menghormati mereka sebagai pelindung setempat yang disebut 龙神. Kisah ini menggabungkan ingatan sejarah pemukiman militer dengan perkembangan kepercayaan rakyat.",
+      "contoh": [
+        {
+          "hanzi": "临潭新城每年端午都会举行龙神赛会。",
+          "pinyin": "lín tán xīn chéng měi nián duān wǔ dōu huì jǔ xíng lóng shén sài huì",
+          "id": "Xincheng di Lintan mengadakan Perayaan Dewa Naga setiap Festival Perahu Naga."
+        },
+        {
+          "hanzi": "龙神赛会吸引周边县市的群众前来观看。",
+          "pinyin": "lóng shén sài huì xī yǐn zhōu biān xiàn shì de qún zhòng qián lái guān kàn",
+          "id": "Perayaan Dewa Naga menarik warga dari kabupaten dan kota sekitar untuk menyaksikannya."
+        },
+        {
+          "hanzi": "各村抬着龙神彩轿参加巡游。",
+          "pinyin": "gè cūn tái zhe lóng shén cǎi jiào cān jiā xún yóu",
+          "id": "Setiap desa mengusung tandu hias Dewa Naga untuk mengikuti arak-arakan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙神",
+          "pinyin": "lóng shén",
+          "id": "Sebutan bagi figur pelindung yang dihormati dalam tradisi Lintan."
+        },
+        {
+          "hanzi": "跑佛爷",
+          "pinyin": "pǎo fó yé",
+          "id": "Sebutan lokal untuk perlombaan mengusung tandu dalam perayaan."
+        },
+        {
+          "hanzi": "彩轿",
+          "pinyin": "cǎi jiào",
+          "id": "Tandu hias yang digunakan untuk mengusung arca atau figur penghormatan."
+        },
+        {
+          "hanzi": "洮州",
+          "pinyin": "táo zhōu",
+          "id": "Nama historis kawasan yang mencakup wilayah Lintan dan sekitarnya."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung selama tiga hari, dari 五月初五 hingga 五月初七. Tanggal 五月初五 merupakan hari pembukaan sekaligus hari pertama yang bertepatan dengan 端午节; dua hari berikutnya melanjutkan rangkaian kegiatan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "临潭县人民政府《六百年龙韵传洮州——临潭龙神赛会》 https://www.lintan.gov.cn/info/1055/38238.htm；临潭县人民政府《六百年洮州龙韵，不赛龙舟赛龙神》 https://www.lintan.gov.cn/info/1055/38372.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Versi populer: pada masa awal Dinasti Ming, para prajurit dari Jianghuai menetap di Taozhou setelah ekspedisi militer. Masyarakat mendirikan tempat penghormatan bagi delapan belas tokoh yang dikenang karena jasa mereka, dan lambat laun menganggap mereka sebagai pelindung wilayah. Tradisi penghormatan itu berkembang menjadi perayaan rakyat yang memohon hasil panen baik, cuaca mendukung, dan kedamaian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行龙神木雕行神彩轿巡游，并由各乡镇队伍抬轿参加",
+          "daerah": "甘肃省甘南藏族自治州临潭县新城镇"
+        },
+        {
+          "kegiatan": "端午正日举行跑佛爷，队伍竞相将神轿抬至隍庙",
+          "daerah": "临潭县新城镇"
+        },
+        {
+          "kegiatan": "举行踩街巡游，群众身着盛装随行",
+          "daerah": "临潭县新城镇及周边乡镇"
+        },
+        {
+          "kegiatan": "开展为期三天的祭祀、巡游和民俗庆典",
+          "daerah": "临潭县及康乐、卓尼、岷县等周边地区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perayaan ini merawat ingatan kolektif tentang sejarah pemukiman dan penghormatan kepada tokoh yang dianggap berjasa melindungi masyarakat. Partisipasi lintas komunitas Han, Tibet, dan Tu juga memperlihatkan bagaimana tradisi lokal dapat menjadi ruang perjumpaan antarkelompok.",
+      "variasi_daerah": "Pusat perayaan berada di Xincheng, Lintan. Rombongan dari berbagai desa dan wilayah sekitar membawa tandu figur pelindung masing-masing; urutan prosesi dan bentuk partisipasi dapat berbeda menurut komunitas asal."
+    },
+    {
+      "id": "FT-343",
+      "kategori": "FT",
+      "hanzi": "炼火",
+      "hanzi_tradisional": "煉火",
+      "pinyin": "liàn huǒ",
+      "arti_harfiah": "Melakukan ritual atau pertunjukan di atas api.",
+      "makna": "Tradisi masyarakat di sejumlah desa bagian barat daya Kabupaten Pan'an, Zhejiang, yang menampilkan gerakan melintasi dan menari di atas hamparan bara api. Kegiatan ini memadukan kepercayaan rakyat, musik tabuh, gerak ritual, dan pertunjukan komunal, dengan harapan menolak bencana serta memohon keselamatan dan kemakmuran.",
+      "asal_usul": "Versi populer: tradisi炼火 berhubungan dengan penghormatan kuno terhadap api dan kemudian, di sejumlah desa, menyatu dengan penghormatan kepada Hu Gong Dadi, tokoh yang dikenang masyarakat setempat karena sifatnya yang bersih dan peduli rakyat. Catatan lokal menyebut tradisi ini diwariskan antargenerasi di Desa Shenze; kisah mengenai asal yang sangat tua tetap merupakan penjelasan tradisi, bukan tanggal pendirian yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "磐安一些村庄会在重阳前后举行炼火。",
+          "pinyin": "pán ān yì xiē cūn zhuāng huì zài chóng yáng qián hòu jǔ xíng liàn huǒ",
+          "id": "Sejumlah desa di Pan'an mengadakan ritual Lianhuo sekitar Festival Chongyang."
+        },
+        {
+          "hanzi": "炼火表演开始前，队员要先完成开水火门仪式。",
+          "pinyin": "liàn huǒ biǎo yǎn kāi shǐ qián duì yuán yào xiān wán chéng kāi shuǐ huǒ mén yí shì",
+          "id": "Sebelum pertunjukan Lianhuo dimulai, para peserta harus menyelesaikan ritual membuka jalur api."
+        },
+        {
+          "hanzi": "村民聚在广场观看炼火队踏过炭火。",
+          "pinyin": "cūn mín jù zài guǎng chǎng guān kàn liàn huǒ duì tà guò tàn huǒ",
+          "id": "Warga berkumpul di lapangan untuk menyaksikan kelompok Lianhuo melangkah di atas bara."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "踩火",
+          "pinyin": "cǎi huǒ",
+          "id": "Bagian pertunjukan berupa gerakan melangkah atau menari di atas bara."
+        },
+        {
+          "hanzi": "开水火门",
+          "pinyin": "kāi shuǐ huǒ mén",
+          "id": "Rangkaian ritual pembukaan sebelum peserta memasuki area bara."
+        },
+        {
+          "hanzi": "谢火",
+          "pinyin": "xiè huǒ",
+          "id": "Ritual penutup untuk menyampaikan penghormatan dan doa setelah pertunjukan."
+        },
+        {
+          "hanzi": "胡公大帝",
+          "pinyin": "hú gōng dà dì",
+          "id": "Figur yang dihormati dalam kepercayaan rakyat setempat dan dikaitkan dengan sebagian pelaksanaan Lianhuo."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku bagi semua desa. Sebagian komunitas melaksanakan炼火 sekitar 重阳节, sedangkan komunitas lain memilih waktu sekitar hari peringatan Hu Gong; sumber juga mencatat bahwa sebelum 1949 beberapa pelaksanaan berlangsung pada 八月十三 atau 八月十五. Karena jadwal bergantung pada desa dan tradisi penghormatan setempat, tanggal_lunar dibiarkan null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《炼火》 https://www.ihchina.cn/project_details/23623/；磐安新闻网《磐安炼火》 https://panews.zjol.com.cn/panews/system/2007/08/24/000325623.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar September–November, bergantung pada 重阳节 atau hari peringatan Hu Gong",
+      "asal_usul_legenda": "Versi populer:炼火 berakar pada penghormatan terhadap api yang kemudian dipadukan dengan kepercayaan kepada Hu Gong Dadi di sejumlah wilayah Pan'an. Dalam tradisi setempat, api dipandang sebagai lambang kekuatan yang dapat mengusir unsur buruk; makna ini merupakan bagian dari kepercayaan rakyat, bukan penjelasan ilmiah mengenai keselamatan peserta.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "组建村落炼火队并准备露天场地、木炭和仪式工具",
+          "daerah": "浙江省金华市磐安县深泽、双峰、仁川、盘峰等乡镇"
+        },
+        {
+          "kegiatan": "举行烧火仪式，将木炭烧成适合表演的炭火",
+          "daerah": "磐安县相关村落"
+        },
+        {
+          "kegiatan": "在鼓乐和引导下举行开水火门仪式",
+          "daerah": "磐安县深泽村及其他传承村落"
+        },
+        {
+          "kegiatan": "炼火者赤足穿越炭火并按仪式路线踏舞",
+          "daerah": "磐安县深泽、大皿、东坑、大岭头、大路、方山等村"
+        },
+        {
+          "kegiatan": "表演结束后举行谢火仪式，祈求平安和丰收",
+          "daerah": "磐安县相关村落"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini mengekspresikan harapan masyarakat akan keselamatan, hasil pertanian yang baik, dan kehidupan yang tenteram. Persiapan serta pelaksanaan bersama juga memperkuat keberanian, kedisiplinan, dan hubungan antarwarga.",
+      "variasi_daerah": "Pelaksanaan tersebar di desa-desa bagian barat daya Pan'an, termasuk Shenze, Shuangfeng, Renchuan, dan Panfeng. Sebagian desa mengaitkannya dengan Festival Chongyang, sedangkan yang lain dengan hari peringatan Hu Gong; urutan ritual dan bentuk pertunjukan tidak sepenuhnya seragam."
+    },
+    {
+      "id": "FT-344",
+      "kategori": "FT",
+      "hanzi": "壮族会鼓习俗",
+      "hanzi_tradisional": "壯族會鼓習俗",
+      "pinyin": "zhuàng zú huì gǔ xí sú",
+      "arti_harfiah": "Tradisi berkumpul dan memainkan genderang masyarakat Zhuang.",
+      "makna": "Tradisi masyarakat Zhuang di lembah Sungai Hongshui, dengan pusat persebaran di Kabupaten Mashan, Guangxi. Tradisi ini mencakup pembuatan, pengambilan, pembukaan, pemukulan, dan penyimpanan kembali genderang komunal; permainan drum dilakukan untuk memeriahkan perayaan, mengungkapkan harapan baik, serta menjadi ajang hiburan dan kompetisi antarkelompok.",
+      "asal_usul": "Versi populer: tradisi ini berkembang dalam masyarakat agraris penanam padi dan telah terbentuk sejak masa Song. Cerita rakyat setempat menyebut genderang sebagai pengganti suara katak untuk menyampaikan kabar hujan kepada Dewa Petir, sementara cerita lain mengatakan bunyi genderang meniru guntur untuk mengusir roh jahat. Kisah-kisah tersebut menjelaskan makna simbolis genderang dalam kepercayaan masyarakat, bukan fakta sejarah yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "马山县的壮族会鼓习俗与稻作文化关系密切。",
+          "pinyin": "mǎ shān xiàn de zhuàng zú huì gǔ xí sú yǔ dào zuò wén huà guān xì mì qiè",
+          "id": "Tradisi genderang Zhuang di Kabupaten Mashan berkaitan erat dengan budaya pertanian padi."
+        },
+        {
+          "hanzi": "春节期间，村里的鼓手轮流擂鼓。",
+          "pinyin": "chūn jié qī jiān cūn lǐ de gǔ shǒu lún liú léi gǔ",
+          "id": "Selama Tahun Baru Imlek, para pemain drum desa bergiliran menabuh genderang."
+        },
+        {
+          "hanzi": "丰收庆典上，锣鼓声吸引了许多村民。",
+          "pinyin": "fēng shōu qìng diǎn shàng luó gǔ shēng xī yǐn le xǔ duō cūn mín",
+          "id": "Bunyi gong dan genderang pada perayaan panen menarik banyak warga desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "会鼓",
+          "pinyin": "huì gǔ",
+          "id": "Genderang komunal yang menjadi pusat tradisi masyarakat Zhuang ini."
+        },
+        {
+          "hanzi": "擂鼓",
+          "pinyin": "léi gǔ",
+          "id": "Menabuh genderang dengan kuat dan berulang dalam pertunjukan atau upacara."
+        },
+        {
+          "hanzi": "开鼓",
+          "pinyin": "kāi gǔ",
+          "id": "Ritual pembukaan penggunaan genderang pada awal masa perayaan."
+        },
+        {
+          "hanzi": "卸鼓",
+          "pinyin": "xiè gǔ",
+          "id": "Tahap melepas atau menyimpan kembali bagian genderang setelah rangkaian pemakaian."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini terutama berlangsung dalam periode Tahun Baru Imlek, bukan pada satu tanggal lunar tunggal. Rangkaian tradisional dimulai pada 腊月廿三 dengan persiapan genderang, berlanjut dari 正月初一 hingga 正月十五 dengan permainan genderang di desa-desa, lalu ditutup pada 正月十六 dengan melepas dan menyimpan kulit genderang.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《壮族会鼓习俗》 https://www.ihchina.cn/Article/Index/detail?id=23624",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Januari–Februari",
+      "asal_usul_legenda": "Versi populer: salah satu cerita menyebut genderang menggantikan suara katak untuk menyampaikan kabar hujan kepada Dewa Petir, sedangkan cerita lain mengaitkan bunyinya dengan guntur yang mengusir roh jahat. Cerita ini mencerminkan hubungan masyarakat agraris dengan hujan, pertanian, dan kepercayaan terhadap kekuatan alam.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "腊月二十三由家中男丁集中请鼓并重新固定鼓面",
+          "daerah": "广西壮族自治区南宁市马山县及红水河流域壮族村屯"
+        },
+        {
+          "kegiatan": "除夕以温水擦拭会鼓，为新年使用作准备",
+          "daerah": "马山县传承会鼓的村屯"
+        },
+        {
+          "kegiatan": "正月初一至十五由鼓手在村口擂鼓，村民轮流击鼓",
+          "daerah": "马山县各村屯"
+        },
+        {
+          "kegiatan": "寨老祭拜土地和雷神，随后举行鼓乐活动并有舞龙舞狮助庆",
+          "daerah": "马山县壮族村屯"
+        },
+        {
+          "kegiatan": "正月十六卸下鼓面并妥善存放，鼓身可用于盛放谷物",
+          "daerah": "马山县传承会鼓的村屯"
+        },
+        {
+          "kegiatan": "在婚嫁、添丁、丰收庆典和乔迁活动中演奏会鼓",
+          "daerah": "马山县及红水河流域壮族社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "会鼓把农业生活、节庆礼仪和村落协作联系在一起，体现人们对风调雨顺、家庭兴旺和社区安宁的愿望。制作与使用鼓的集体过程也强化了民族记忆和文化认同。",
+      "variasi_daerah": "核心分布区为广西南宁市马山县，并延伸至红水河流域的壮族村屯。不同村屯在鼓的制作、请鼓和开鼓仪式上可能有细节差异；春节期间的基本时间框架则见于官方非遗项目资料。"
+    },
+    {
+      "id": "FT-345",
+      "kategori": "FT",
+      "hanzi": "大安校水柜习俗",
+      "hanzi_tradisional": "大安校水櫃習俗",
+      "pinyin": "dà ān jiào shuǐ guì xí sú",
+      "arti_harfiah": "Tradisi pemeriksaan dan uji coba perangkat pompa air Daan.",
+      "makna": "Tradisi masyarakat Kota Daan, Kabupaten Pingnan, Guangxi, yang berpusat pada pemeriksaan dan perawatan perangkat pemadam kebakaran tradisional, arak-arakan regu pemadam, serta latihan dan perlombaan pemadaman. Kegiatan ini tumbuh dari organisasi sukarela warga setelah kebakaran besar pada abad ke-19 dan menjadi sarana pendidikan keselamatan serta kerja sama komunitas.",
+      "asal_usul": "Versi populer: setelah kebakaran besar melanda Daan pada 1836, para pedagang dan warga membentuk organisasi pemadam sukarela, mengumpulkan dana untuk membeli peralatan, dan membentuk pos pemadam menurut wilayah jalan. Pada 1916, latihan pemadaman besar diselenggarakan pada tanggal lunar 八月二十; tanggal tersebut kemudian menjadi hari tahunan untuk memeriksa perangkat dan mengadakan latihan bersama.",
+      "contoh": [
+        {
+          "hanzi": "平南县大安镇每年农历八月二十举行大安校水柜习俗。",
+          "pinyin": "píng nán xiàn dà ān zhèn měi nián nóng lì bā yuè èr shí jǔ xíng dà ān jiào shuǐ guì xí sú",
+          "id": "Kota Daan di Kabupaten Pingnan mengadakan tradisi pemeriksaan perangkat pemadam setiap tanggal dua puluh bulan delapan lunar."
+        },
+        {
+          "hanzi": "消防队员在活动前检查水柜和其他器械。",
+          "pinyin": "xiāo fáng duì yuán zài huó dòng qián jiǎn chá shuǐ guì hé qí tā qì xiè",
+          "id": "Petugas pemadam memeriksa pompa air dan peralatan lain sebelum kegiatan dimulai."
+        },
+        {
+          "hanzi": "巡游结束后，各队伍在广场进行消防演练。",
+          "pinyin": "xún yóu jié shù hòu gè duì wǔ zài guǎng chǎng jìn xíng xiāo fáng yǎn liàn",
+          "id": "Setelah arak-arakan selesai, setiap regu melakukan latihan pemadaman di lapangan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "校水柜",
+          "pinyin": "jiào shuǐ guì",
+          "id": "Memeriksa, merawat, dan menguji perangkat pemadam tradisional yang disebut 水柜."
+        },
+        {
+          "hanzi": "水柜",
+          "pinyin": "shuǐ guì",
+          "id": "Perangkat pemadam kebakaran tradisional yang menyimpan dan memompa air."
+        },
+        {
+          "hanzi": "粤东会馆",
+          "pinyin": "yuè dōng huì guǎn",
+          "id": "Balai perkumpulan pedagang dari wilayah timur Guangdong yang berperan dalam pembentukan organisasi pemadam warga."
+        },
+        {
+          "hanzi": "消防所",
+          "pinyin": "xiāo fáng suǒ",
+          "id": "Pos pemadam kebakaran komunitas yang dibentuk menurut wilayah jalan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional kegiatan ini adalah 八月二十, yaitu tanggal dua puluh bulan kedelapan kalender lunar. Tanggal tersebut dikaitkan dengan latihan pemadaman besar pada 1916 dan menjadi tanggal tahunan yang disepakati masyarakat Daan; bukan tanggal Masehi tetap.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《大安校水柜习俗》 https://www.ihchina.cn/project_details/23625/；人民网广西频道《大安校水柜习俗入选国家级非遗》 https://gx.people.com.cn/n2/2021/0618/c229260-34782437.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月二十",
+      "tanggal_masehi_kira_kira": "sekitar September–Oktober",
+      "asal_usul_legenda": "Versi populer: setelah kebakaran besar pada 1836, warga Daan menyadari perlunya perlengkapan dan organisasi pemadam yang dikelola bersama. Pedagang serta penduduk membentuk kelompok sukarela dan mendirikan pos pemadam menurut jalan; latihan besar pada 1916 kemudian menjadi dasar penetapan tanggal kegiatan tahunan. Riwayat ini merupakan catatan sejarah lokal, bukan legenda supernatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "按街区组织消防所和义务消防队，维护传统灭火器械",
+          "daerah": "广西壮族自治区贵港市平南县大安镇"
+        },
+        {
+          "kegiatan": "每年农历八月二十检修水柜、水枪等消防器械",
+          "daerah": "大安镇各街道及民间消防所"
+        },
+        {
+          "kegiatan": "消防队员穿戴消防服、举旗并推动水柜巡游全镇街道",
+          "daerah": "大安镇主要街巷"
+        },
+        {
+          "kegiatan": "在演练场举行消防比武和射水灭火训练",
+          "daerah": "大安镇集中演练场"
+        },
+        {
+          "kegiatan": "舞狮、八音和武术队伍参加庆祝与巡游活动",
+          "daerah": "大安镇各街道及活动会场"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menempatkan keselamatan bersama sebagai tanggung jawab seluruh warga, bukan hanya urusan individu. Latihan dan perawatan peralatan secara berkala juga mewariskan pengetahuan praktis, semangat gotong royong, dan kepedulian terhadap kampung halaman.",
+      "variasi_daerah": "Tradisi ini berpusat secara khusus di Kota Daan, Kabupaten Pingnan, Guangxi, dan tidak dikenal sebagai perayaan umum di seluruh Guangxi. Setiap pos pemadam berbasis jalan memiliki regu dan perlengkapan sendiri, tetapi seluruhnya berkumpul dalam kegiatan tahunan tingkat kota."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "大安校水柜习俗",
+  "catatan_batch": "Lima entri disusun dari sumber resmi dan pemerintah daerah. Kolom makanan_khas dibiarkan kosong karena sumber yang diperiksa tidak mengaitkan hidangan tertentu secara cukup kuat dengan tradisi masing-masing."
+}
