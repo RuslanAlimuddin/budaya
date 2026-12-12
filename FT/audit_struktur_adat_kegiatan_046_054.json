@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "title": "Audit struktur adat_dan_kegiatan batch 46–54",
+  "repository": "RuslanAlimuddin/budaya",
+  "branch": "audit-bagian3-v1.6-penanggalan-festival",
+  "audit_date": "2026-12-13",
+  "status": "confirmed_structural_inconsistency",
+  "scope": {
+    "first_id": "FT-226",
+    "last_id": "FT-270",
+    "batches_reviewed": 9,
+    "entries_reviewed": 45,
+    "activity_items_reviewed": 172
+  },
+  "findings": {
+    "field": "adat_dan_kegiatan",
+    "observed_structure": "Array of strings; each observed item mixes Mandarin activity text with Indonesian translation in parentheses.",
+    "observed_counts": {
+      "entries_with_array_field": 45,
+      "entries_with_expected_object_items": 0,
+      "entries_with_string_items": 45,
+      "activity_items_total": 172,
+      "string_items": 172,
+      "items_with_indonesian_parenthetical_translation": 172
+    },
+    "expected_structure": {
+      "type": "array",
+      "item_type": "object",
+      "required_keys": [
+        "kegiatan",
+        "daerah"
+      ],
+      "language_rule": "kegiatan uses Mandarin only; do not append Indonesian translation in parentheses."
+    },
+    "comparison_reference": {
+      "path": "FT/batch_55_hasil.json",
+      "entry_id": "FT-271",
+      "observed_example": {
+        "kegiatan": "祭大鼓：举行敬鼓仪式，体现木鼓在社区生活中的重要地位。",
+        "daerah": "基诺族社区；云南省西双版纳州"
+      },
+      "note": "Batch 55 demonstrates the expected object structure; it is used as a structural comparison, not as a claim that every content field in batch 55 is factually verified."
+    }
+  },
+  "batches": [
+    {
+      "batch": 46,
+      "path": "FT/batch_46_hasil.json",
+      "sha": "44bd2943deb5ad2b3653f4bd61d8514e85eb6ff7",
+      "ids": [
+        "FT-226",
+        "FT-227",
+        "FT-228",
+        "FT-229",
+        "FT-230"
+      ],
+      "entries": 5,
+      "activity_items": 15
+    },
+    {
+      "batch": 47,
+      "path": "FT/batch_47_hasil.json",
+      "sha": "b627ba6f35591d751af7b677419844740fb8a839",
+      "ids": [
+        "FT-231",
+        "FT-232",
+        "FT-233",
+        "FT-234",
+        "FT-235"
+      ],
+      "entries": 5,
+      "activity_items": 16
+    },
+    {
+      "batch": 48,
+      "path": "FT/batch_48_hasil.json",
+      "sha": "41132c281a63b9650716a56d1ba8af03ddf59de4",
+      "ids": [
+        "FT-236",
+        "FT-237",
+        "FT-238",
+        "FT-239",
+        "FT-240"
+      ],
+      "entries": 5,
+      "activity_items": 18
+    },
+    {
+      "batch": 49,
+      "path": "FT/batch_49_hasil.json",
+      "sha": "86421b5950a6f257d0e88d4686a55f38d5c85521",
+      "ids": [
+        "FT-241",
+        "FT-242",
+        "FT-243",
+        "FT-244",
+        "FT-245"
+      ],
+      "entries": 5,
+      "activity_items": 21
+    },
+    {
+      "batch": 50,
+      "path": "FT/batch_50_hasil.json",
+      "sha": "1367ccf3642aeb5d4ae28f67bc4cf1fff2aac487",
+      "ids": [
+        "FT-246",
+        "FT-247",
+        "FT-248",
+        "FT-249",
+        "FT-250"
+      ],
+      "entries": 5,
+      "activity_items": 20
+    },
+    {
+      "batch": 51,
+      "path": "FT/batch_51_hasil.json",
+      "sha": "a318ecf07d6d7187317debcb699d8141a4be94f6",
+      "ids": [
+        "FT-251",
+        "FT-252",
+        "FT-253",
+        "FT-254",
+        "FT-255"
+      ],
+      "entries": 5,
+      "activity_items": 21
+    },
+    {
+      "batch": 52,
+      "path": "FT/batch_52_hasil.json",
+      "sha": "fa61bdf6a907b19e910faeda1ee3499aa1c30d15",
+      "ids": [
+        "FT-256",
+        "FT-257",
+        "FT-258",
+        "FT-259",
+        "FT-260"
+      ],
+      "entries": 5,
+      "activity_items": 17
+    },
+    {
+      "batch": 53,
+      "path": "FT/batch_53_hasil.json",
+      "sha": "22aaceba514016cee6eeb7d2f12015fa4eb16c42",
+      "ids": [
+        "FT-261",
+        "FT-262",
+        "FT-263",
+        "FT-264",
+        "FT-265"
+      ],
+      "entries": 5,
+      "activity_items": 22
+    },
+    {
+      "batch": 54,
+      "path": "FT/batch_54_hasil.json",
+      "sha": "ffcf8c8d844a2e722363be2c218bba51837f7a1d",
+      "ids": [
+        "FT-266",
+        "FT-267",
+        "FT-268",
+        "FT-269",
+        "FT-270"
+      ],
+      "entries": 5,
+      "activity_items": 22
+    }
+  ],
+  "impact": "Aplikasi atau proses yang mengharapkan item objek {kegiatan, daerah} tidak dapat membaca item string ini secara konsisten. Terjemahan Indonesia tercampur ke dalam teks kegiatan Mandarin.",
+  "recommended_handling": [
+    "Jangan mengubah batch historis secara langsung dalam tahap audit ini.",
+    "Bila data perlu dinormalisasi, lakukan pada salinan turunan atau tahap migrasi terpisah.",
+    "Jangan sekadar menghapus semua teks dalam tanda kurung tanpa pemeriksaan; pertahankan informasi yang bermakna dan jangan mengarang nilai daerah.",
+    "Validasi setiap item hasil migrasi terhadap skema {kegiatan, daerah}, serta pastikan kegiatan Mandarin tidak memuat terjemahan Indonesia dalam tanda kurung."
+  ],
+  "safeguards": {
+    "historical_batches_modified": false,
+    "main_branch_modified": false,
+    "factual_source_verification": "This audit verifies structure and language mixing only; it does not independently re-verify the historical or ritual accuracy of the activities."
+  }
+}
