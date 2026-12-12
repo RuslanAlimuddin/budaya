@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-266",
+      "kategori": "FT",
+      "hanzi": "扎崇节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhā chóng jié",
+      "arti_harfiah": "Festival Pasar Perdagangan Zha",
+      "makna": "Perayaan perdagangan tradisional di Kabupaten Aba, Sichuan. 扎 merujuk pada tembikar, sedangkan 崇 berarti pasar. Secara historis, pertemuan ini menjadi ajang perdagangan yang mempertemukan masyarakat dari kawasan Sichuan, Gansu, dan Qinghai. Penyelenggaraan modern juga mencakup pameran budaya dan produk lokal.",
+      "asal_usul": "Dokumentasi pemerintah Kabupaten Aba menyebut festival ini berawal sebagai pertemuan dagang dengan perdagangan tembikar sebagai salah satu kegiatan utama. Pemerintah daerah memulihkan penyelenggaraannya pada 1985 dan menetapkan tanggal 15–17 Juni untuk perayaan modern; tanggal tersebut tidak otomatis mencerminkan waktu tradisi pada masa awal.",
+      "contoh": [
+        {
+          "hanzi": "扎崇节是阿坝县的传统贸易节日。",
+          "pinyin": "zhā chóng jié shì ā bà xiàn de chuán tǒng mào yì jié rì",
+          "id": "Festival Zha Chong adalah perayaan perdagangan tradisional di Kabupaten Aba."
+        },
+        {
+          "hanzi": "人们在节日期间交换商品。",
+          "pinyin": "rén men zài jié rì qī jiān jiāo huàn shāng pǐn",
+          "id": "Orang-orang bertukar barang selama festival."
+        },
+        {
+          "hanzi": "现在的活动也包括文化展示。",
+          "pinyin": "xiàn zài de huó dòng yě bāo kuò wén huà zhǎn shì",
+          "id": "Kegiatan masa kini juga mencakup pameran budaya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "扎崇节",
+          "pinyin": "zhā chóng jié",
+          "id": "Festival perdagangan Zha Chong."
+        },
+        {
+          "hanzi": "陶器",
+          "pinyin": "táo qì",
+          "id": "Barang tembikar."
+        },
+        {
+          "hanzi": "集市",
+          "pinyin": "jí shì",
+          "id": "Pasar atau tempat pertemuan dagang."
+        }
+      ],
+      "tema": [
+        "kerja",
+        "usaha_ketekunan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah daerah menyebut festival dipulihkan pada 1985 dan tanggal modernnya ditetapkan pada 15–17 Juni. Jangan menganggap semua pameran wisata kontemporer sebagai bagian dari bentuk perdagangan awal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "阿坝县人民政府《阿坝县扎崇文化旅游季启动》https://abazhou.gov.cn/abazhou/c101955/202306/ed656d0b39df456bae09e1749603e859.shtml；地方资料 https://www.keyun100.com/zhengfu_aba/",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "15–17 Juni (tanggal penyelenggaraan modern yang ditetapkan pemerintah daerah)",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行以贸易和商品交换为核心的集市（mengadakan pasar yang berpusat pada perdagangan dan pertukaran barang）",
+        "展示陶器、手工艺品和地方产品（memamerkan tembikar, kerajinan, dan produk lokal）",
+        "举办民族歌舞和非遗文化展示（menyelenggarakan pertunjukan seni etnis dan pameran warisan budaya takbenda）",
+        "开展地方农牧产品展销活动（mengadakan pameran dan penjualan produk pertanian serta peternakan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "Tepung jelai panggang yang umum dalam makanan masyarakat Tibet; bukan hidangan wajib festival."
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "Teh mentega yang dikenal dalam budaya pangan Tibet; dapat disajikan kepada tamu."
+        },
+        {
+          "hanzi": "牦牛肉",
+          "pinyin": "máo niú ròu",
+          "id": "Daging yak sebagai bahan pangan regional; bukan sajian khusus yang dipastikan."
+        }
+      ],
+      "makna_filosofis": "Festival ini memperlihatkan peran pasar sebagai ruang pertemuan lintas wilayah. Pertukaran barang berjalan bersama pertukaran pengetahuan, kesenian, dan hubungan sosial.",
+      "variasi_daerah": "Berpusat di Kabupaten Aba, Prefektur Otonom Tibet dan Qiang Aba, Sichuan. Sumber modern menekankan perdagangan tembikar dan pameran budaya; skala kegiatan dapat berubah dari tahun ke tahun."
+    },
+    {
+      "id": "FT-267",
+      "kategori": "FT",
+      "hanzi": "若木纽节",
+      "hanzi_tradisional": null,
+      "pinyin": "ruò mù niǔ jié",
+      "arti_harfiah": "Festival Ruomuniu",
+      "makna": "Tradisi pertemuan masyarakat Tibet Jiarong di kawasan Aba, Sichuan. Istilah 若木纽 dijelaskan dalam sumber lokal sebagai kegiatan melihat bunga atau pertemuan bersama untuk merayakan hasil panen. Di sejumlah wilayah terdapat pertemuan musim bunga pada bulan kelima lunar dan pertemuan syukuran panen pada bulan kesembilan atau kesepuluh lunar.",
+      "asal_usul": "Tradisi ini tumbuh dari kehidupan desa dan penghormatan masyarakat Jiarong terhadap dewa gunung. Pertemuan dilakukan di sekitar gunung suci atau padang rumput sebagai ungkapan penghormatan dan permohonan perlindungan bagi hasil panen serta ternak. Sumber pemerintah daerah mencatat pertemuan adat antardesa, bukan festival dengan satu tanggal seragam.",
+      "contoh": [
+        {
+          "hanzi": "若木纽节是嘉绒藏区的传统节日。",
+          "pinyin": "ruò mù niǔ jié shì jiā róng zàng qū de chuán tǒng jié rì",
+          "id": "Festival Ruomuniu adalah perayaan tradisional di kawasan Tibet Jiarong."
+        },
+        {
+          "hanzi": "人们在山上举行聚会。",
+          "pinyin": "rén men zài shān shàng jǔ xíng jù huì",
+          "id": "Orang-orang mengadakan pertemuan di gunung."
+        },
+        {
+          "hanzi": "大家一起唱歌跳舞，庆祝丰收。",
+          "pinyin": "dà jiā yì qǐ chàng gē tiào wǔ qìng zhù fēng shōu",
+          "id": "Semua orang bernyanyi dan menari bersama untuk merayakan panen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "若木纽节",
+          "pinyin": "ruò mù niǔ jié",
+          "id": "Festival Ruomuniu."
+        },
+        {
+          "hanzi": "嘉绒藏族",
+          "pinyin": "jiā róng zàng zú",
+          "id": "Masyarakat Tibet Jiarong."
+        },
+        {
+          "hanzi": "煨桑",
+          "pinyin": "wēi sāng",
+          "id": "Ritual membakar persembahan aromatik."
+        }
+      ],
+      "tema": [
+        "alam",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber lokal mencatat variasi: 仁古若木纽 pada bulan kelima lunar dan 党日若木纽 pada bulan kesembilan atau kesepuluh. Tanggal dan lama pertemuan ditentukan secara lokal. Jangan menyamakan nama ini dengan setiap festival bunga di kawasan Tibet.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "阿坝州地方志办公室《历史上米亚罗地区的民族传统盛会》https://dfzb.abazhou.gov.cn/abzdfsbgs/c104048/202209/2a4799bd287b43f3bef5c7d05bf39a07.shtml；《土司文化》https://dfzb.abazhou.gov.cn/abzdfsbgs/c104048/201704/a04dafb9a62347b889e6f6cf7d9f9495.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "Sebagian komunitas: bulan kelima untuk 仁古若木纽; bulan kesembilan atau kesepuluh untuk 党日若木纽",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行煨桑仪式，敬奉山神（mengadakan ritual membakar persembahan untuk menghormati dewa gunung）",
+        "在草坝或神山附近搭帐篷聚会（mendirikan tenda dan berkumpul di padang rumput atau sekitar gunung suci）",
+        "举行赛马、射箭等传统竞技（mengadakan pacuan kuda, panahan, dan kompetisi tradisional）",
+        "跳锅庄、唱民歌并举行篝火活动（menari Guozhuang, menyanyikan lagu rakyat, dan mengadakan api unggun）",
+        "分享食物和饮品，庆祝丰收（berbagi makanan dan minuman untuk merayakan panen）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "Tepung jelai panggang yang disebut dalam kebiasaan makan masyarakat Jiarong."
+        },
+        {
+          "hanzi": "咂酒",
+          "pinyin": "zā jiǔ",
+          "id": "Minuman fermentasi tradisional yang dicatat dalam pertemuan lokal; bukan untuk semua daerah."
+        },
+        {
+          "hanzi": "牛肉",
+          "pinyin": "niú ròu",
+          "id": "Daging sapi atau yak yang disediakan dalam sejumlah pertemuan; penyajian berbeda menurut komunitas."
+        }
+      ],
+      "makna_filosofis": "Pertemuan ini menghubungkan rasa syukur atas alam dan hasil panen dengan solidaritas antardesa. Penghormatan terhadap gunung, jamuan bersama, dan kegiatan seni menjadi sarana menjaga hubungan sosial.",
+      "variasi_daerah": "Terdokumentasi di kawasan Jiarong, khususnya sekitar Miyaluo di Kabupaten Li, Aba. Ada variasi kegiatan musim bunga dan syukuran panen; tanggal ditentukan menurut kesibukan pertanian dan kesepakatan desa."
+    },
+    {
+      "id": "FT-268",
+      "kategori": "FT",
+      "hanzi": "新山傈僳族约德节",
+      "hanzi_tradisional": null,
+      "pinyin": "xīn shān lì sù zú yuē dé jié",
+      "arti_harfiah": "Festival Janji Temu Lisu Xinshan",
+      "makna": "Perayaan masyarakat Lisu di Desa Xinshan, Kabupaten Miyi, Sichuan. Kata 约德 dijelaskan sebagai janji atau pertemuan. Festival ini dikenal sebagai kesempatan sosial bagi pemuda-pemudi untuk berkenalan melalui tarian, musik, dan nyanyian berbalas. Tradisi ini bersifat lokal dan tidak mewakili semua kelompok Lisu di Tiongkok.",
+      "asal_usul": "Catatan budaya daerah menyebut tradisi ini berkembang setelah leluhur masyarakat Lisu Xinshan berpindah dari Yongsheng, Yunnan, ke Miyi lebih dari 150 tahun lalu. Perayaan menjadi ruang pertemuan kaum muda dan pelaksanaan doa bersama bagi keluarga serta anggota komunitas.",
+      "contoh": [
+        {
+          "hanzi": "约德节是新山傈僳族的传统节日。",
+          "pinyin": "yuē dé jié shì xīn shān lì sù zú de chuán tǒng jié rì",
+          "id": "Festival Yuede adalah perayaan tradisional masyarakat Lisu Xinshan."
+        },
+        {
+          "hanzi": "年轻人通过山歌互相认识。",
+          "pinyin": "nián qīng rén tōng guò shān gē hù xiāng rèn shi",
+          "id": "Kaum muda saling mengenal melalui nyanyian rakyat pegunungan."
+        },
+        {
+          "hanzi": "夜晚大家围着篝火跳舞。",
+          "pinyin": "yè wǎn dà jiā wéi zhe gōu huǒ tiào wǔ",
+          "id": "Pada malam hari semua orang menari mengelilingi api unggun."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "约德节",
+          "pinyin": "yuē dé jié",
+          "id": "Festival Yuede."
+        },
+        {
+          "hanzi": "葫芦笙",
+          "pinyin": "hú lú shēng",
+          "id": "Alat musik tiup tradisional Lisu."
+        },
+        {
+          "hanzi": "对唱山歌",
+          "pinyin": "duì chàng shān gē",
+          "id": "Bernyanyi rakyat secara berbalasan."
+        }
+      ],
+      "tema": [
+        "cinta",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber lokal menyebut perayaan berlangsung pada tanggal 12–18 bulan ketiga lunar. Perkenalan pemuda-pemudi merupakan salah satu ciri yang terdokumentasi, bukan kewajiban bagi semua peserta. Rincian yang tersedia berasal dari dokumentasi warisan budaya lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "新山傈僳族约德节（地方非遗项目资料）https://micselect.com/cn/heritages/xinshanlisuzuyuedejie",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "三月十二至十八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "青年男女跳锅庄舞（pemuda dan pemudi menari Guozhuang）",
+        "吹奏葫芦笙并举行山歌对唱（memainkan hulusheng dan bernyanyi berbalasan）",
+        "围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun）",
+        "举行祈福仪式，为长辈和族人祝愿（mengadakan doa bagi para tetua dan anggota komunitas）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "荞麦饭",
+          "pinyin": "qiáo mài fàn",
+          "id": "Makanan pokok berbahan soba yang dikenal di kawasan pegunungan; bukan hidangan festival yang dipastikan."
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "Daging yang diawetkan atau diasap, dikenal dalam kuliner daerah."
+        },
+        {
+          "hanzi": "玉米",
+          "pinyin": "yù mǐ",
+          "id": "Jagung sebagai bahan pangan lokal; bukan sajian khusus festival yang dipastikan."
+        }
+      ],
+      "makna_filosofis": "Festival ini menyediakan ruang bagi generasi muda untuk membangun hubungan sosial melalui musik dan tari, sekaligus memperkuat ikatan antarkeluarga. Doa bagi tetua dan anggota komunitas memperlihatkan perhatian pada kesejahteraan bersama.",
+      "variasi_daerah": "Khususnya tercatat di komunitas Lisu Desa Xinshan, Kabupaten Miyi, Panzhihua, Sichuan. Jangan digeneralisasi sebagai kebiasaan semua komunitas Lisu."
+    },
+    {
+      "id": "FT-269",
+      "kategori": "FT",
+      "hanzi": "合江开秧门习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "hé jiāng kāi yāng mén xí sú",
+      "arti_harfiah": "Tradisi Membuka Musim Tanam Bibit Padi di Hejiang",
+      "makna": "Tradisi agraris yang menandai dimulainya pemindahan atau penanaman bibit padi ke sawah. Di Kabupaten Hejiang, Luzhou, Sichuan, kegiatan ini menjadi penanda pembukaan musim tanam dan disertai seruan pembuka, nyanyian bernada tinggi, serta doa agar cuaca mendukung dan panen berhasil. Tradisi ini juga dihidupkan kembali dalam kegiatan pertanian modern.",
+      "asal_usul": "Tradisi ini berakar pada kalender kerja pertanian padi di kawasan Hejiang. Upacara pembukaan musim tanam menandai dimulainya pekerjaan bersama di sawah. Dokumentasi pemerintah menyebutnya telah masuk daftar warisan budaya takbenda tingkat provinsi Sichuan; penyelenggaraan modern menggabungkan ritual agraris dengan demonstrasi teknologi pertanian.",
+      "contoh": [
+        {
+          "hanzi": "开秧门标志着水稻移栽开始。",
+          "pinyin": "kāi yāng mén biāo zhì zhe shuǐ dào yí zāi kāi shǐ",
+          "id": "Kaiyangmen menandai dimulainya pemindahan bibit padi."
+        },
+        {
+          "hanzi": "村民一边唱歌一边挑秧苗。",
+          "pinyin": "cūn mín yì biān chàng gē yì biān tiāo yāng miáo",
+          "id": "Warga desa menyanyikan lagu sambil membawa bibit padi."
+        },
+        {
+          "hanzi": "大家祈盼风调雨顺，五谷丰登。",
+          "pinyin": "dà jiā qí pàn fēng tiáo yǔ shùn wǔ gǔ fēng dēng",
+          "id": "Semua orang berharap cuaca mendukung dan panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "开秧门",
+          "pinyin": "kāi yāng mén",
+          "id": "Pembukaan musim pemindahan bibit padi."
+        },
+        {
+          "hanzi": "秧苗",
+          "pinyin": "yāng miáo",
+          "id": "Bibit padi."
+        },
+        {
+          "hanzi": "插秧",
+          "pinyin": "chā yāng",
+          "id": "Menanam bibit padi di sawah."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "usaha_ketekunan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan di Hejiang berlangsung pada awal musim tanam, tetapi tanggalnya mengikuti kondisi pertanian dan tidak ditetapkan sebagai satu tanggal lunar. Acara modern mencakup lomba tanam dan demonstrasi mesin; unsur tersebut bukan otomatis bagian dari adat lama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "四川文明网《泸州合江“开秧门”习俗》https://www.scwmw.cn/zbsc/lz/202603/t20260318_1390876.htm；四川省非遗名录 https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行开秧门仪式，宣布开始移栽水稻（mengadakan upacara Kaiyangmen untuk menandai dimulainya pemindahan bibit padi）",
+        "村民挑运秧苗并进行人工插秧（warga membawa bibit dan menanam padi secara manual）",
+        "唱高腔山歌并喊出开秧门号子（menyanyikan lagu pegunungan dan seruan kerja pembuka musim tanam）",
+        "祈求风调雨顺、五谷丰登（memohon cuaca baik dan panen melimpah）",
+        "现代活动中安排农事竞赛和农机展示（acara modern mengadakan lomba pertanian dan demonstrasi mesin）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "id": "Nasi sebagai makanan pokok masyarakat pertanian setempat."
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "Daging awetan khas Sichuan; bukan makanan ritual yang dipastikan."
+        },
+        {
+          "hanzi": "豆花",
+          "pinyin": "dòu huā",
+          "id": "Hidangan tahu lembut yang dikenal di Sichuan; bukan sajian wajib upacara."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menegaskan hubungan antara kerja kolektif, penghormatan terhadap siklus alam, dan harapan akan ketahanan pangan. Pembukaan musim tanam menjadi momentum menyatukan tenaga serta optimisme masyarakat desa.",
+      "variasi_daerah": "Tercatat di Kabupaten Hejiang, Kota Luzhou, Sichuan. Waktu pelaksanaan mengikuti kalender tanam lokal; bentuk kontemporer memadukan upacara dengan demonstrasi pertanian modern."
+    },
+    {
+      "id": "FT-270",
+      "kategori": "FT",
+      "hanzi": "川兴大蜡会",
+      "hanzi_tradisional": null,
+      "pinyin": "chuān xīng dà là huì",
+      "arti_harfiah": "Perayaan Lilin Besar Chuanxing",
+      "makna": "Pertemuan kuil dan perayaan rakyat yang secara historis berlangsung di kawasan Chuanxing, Xichang, Sichuan. Catatan lokal menggambarkan warga mengarak sebuah lilin besar berhias naga dan phoenix menuju Kuil Dongshan pada tanggal delapan bulan pertama lunar. Prosesi diiringi lampion naga-singa dan kelompok musik, lalu menarik pengunjung dari kota dan desa sekitar.",
+      "asal_usul": "Informasi yang tersedia berasal dari catatan etnografi dan sejarah lokal tentang adat wilayah Anning River Valley. Sumber menggambarkan bentuk perayaan pada masa lalu, tetapi tidak memberikan bukti cukup untuk menetapkan tanggal pendirian atau kesinambungan penyelenggaraan hingga masa kini. Entri ini mendeskripsikan praktik yang tercatat secara historis.",
+      "contoh": [
+        {
+          "hanzi": "川兴大蜡会曾在正月初八举行。",
+          "pinyin": "chuān xīng dà là huì céng zài zhēng yuè chū bā jǔ xíng",
+          "id": "Perayaan Lilin Besar Chuanxing pernah diadakan pada tanggal delapan bulan pertama lunar."
+        },
+        {
+          "hanzi": "人们抬着大蜡前往东山寺。",
+          "pinyin": "rén men tái zhe dà là qián wǎng dōng shān sì",
+          "id": "Orang-orang mengarak lilin besar menuju Kuil Dongshan."
+        },
+        {
+          "hanzi": "庙会吸引了许多城乡居民。",
+          "pinyin": "miào huì xī yǐn le xǔ duō chéng xiāng jū mín",
+          "id": "Perayaan kuil itu menarik banyak penduduk kota dan desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "川兴大蜡会",
+          "pinyin": "chuān xīng dà là huì",
+          "id": "Perayaan Lilin Besar Chuanxing."
+        },
+        {
+          "hanzi": "大蜡",
+          "pinyin": "dà là",
+          "id": "Lilin besar yang diarak dalam prosesi."
+        },
+        {
+          "hanzi": "庙会",
+          "pinyin": "miào huì",
+          "id": "Perayaan rakyat yang berkaitan dengan kuil."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Catatan sejarah lokal menyebut tanggal 正月初八 dan prosesi menuju 东山寺. Karena sumber yang ditemukan bersifat dokumentasi historis, jangan menyatakan bahwa perayaan masih berlangsung rutin pada masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "《四川省志·民俗志》相关章节（PDF）https://www.scdfz.org.cn/upload/main/contentmanage/article/file/201701161613102946.pdf",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "正月初八（menurut catatan historis lokal）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "制作并装饰大型蜡烛，饰以龙凤图案（membuat dan menghias lilin besar dengan motif naga dan phoenix）",
+        "由民众抬着大蜡前往东山寺（warga mengarak lilin besar menuju Kuil Dongshan）",
+        "由龙灯、狮灯及锣鼓乐队随行（prosesi diiringi lampion naga, lampion singa, gong, dan genderang）",
+        "居民前往寺庙参加庙会和民间集市（warga mendatangi kuil untuk mengikuti perayaan dan pasar rakyat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米糕",
+          "pinyin": "mǐ gāo",
+          "id": "Kue beras yang dikenal dalam tradisi perayaan Sichuan; tidak dipastikan sebagai sajian khusus acara ini."
+        },
+        {
+          "hanzi": "面食",
+          "pinyin": "miàn shí",
+          "id": "Makanan berbahan tepung yang umum dijual di pasar rakyat."
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "id": "Teh sebagai minuman jamuan dan konsumsi pengunjung; bukan sajian ritual khusus."
+        }
+      ],
+      "makna_filosofis": "Arak-arakan lilin besar dan kunjungan ke kuil menjadi ruang berkumpul masyarakat. Perayaan ini memperkuat hubungan sosial, mendukung kegiatan pasar, dan memperlihatkan ekspresi kepercayaan serta seni rakyat setempat.",
+      "variasi_daerah": "Tercatat secara historis di kawasan Chuanxing, Xichang, Sichuan. Sumber etnografi menyebut prosesi menuju Kuil Dongshan; belum cukup bukti untuk memastikan bentuk pelaksanaan kontemporer."
+    }
+  ]
+}
