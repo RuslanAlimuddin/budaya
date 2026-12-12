@@ -38,12 +38,12 @@ Enam belas kategori yang menjadi cakupan proyek:
 | 10 | FL | 哲学 | Filsafat Tiongkok |
 | 11 | SM | 吉祥文化 | Simbol dan kepercayaan keberuntungan |
 | 12 | FT | 节日 | Festival dan tradisi |
-| 13 | SF | 书法 | Kaligrafi |
-| 14 | LM | 励志语录 | Kutipan motivasi |
-| 15 | TG | 传统游戏 | Permainan tradisional |
-| 16 | YX | 演讲/修辞 | Pidato dan retorika |
+| 13 | — | 书法 | Kaligrafi |
+| 14 | — | 励志语录 | Kutipan motivasi |
+| 15 | — | 传统游戏 | Permainan tradisional |
+| 16 | — | 演讲/修辞 | Pidato dan retorika |
 
-Kode untuk kategori 13–16 di atas adalah label kerja sementara sampai nama folder dan kode resminya ditetapkan dalam struktur repository. Jangan membuat folder atau mengganti kode secara sepihak bila repository sudah menetapkan nomenklatur berbeda.
+Kode/folder untuk kategori 13–16 belum dikonfirmasi. Jangan menetapkan kode atau membuat folder secara sepihak; putuskan nomenklatur setelah audit struktur dan prompt Bagian 4.
 
 ## 3. Prinsip kerja yang tidak boleh dilanggar
 
