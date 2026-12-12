@@ -1,0 +1,512 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-331",
+      "kategori": "FT",
+      "hanzi": "小白龙信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo bái lóng xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Xiaobailong atau Naga Putih Kecil.",
+      "makna": "Tradisi rakyat di Lüxiang, Jinshan, Shanghai, yang memohon cuaca baik, panen melimpah, kehidupan tenteram, dan kesejahteraan melalui penghormatan kepada Xiaobailong.",
+      "asal_usul": "Tradisi berkembang dari legenda setempat tentang naga putih yang dipercaya melindungi kegiatan pertanian dan kehidupan warga. Catatan lokal dalam gazetteer era Qianlong menyebut kisah kemunculan naga putih di kawasan Jinshan; unsur pertarungan dengan siluman ular merupakan legenda, bukan fakta sejarah.",
+      "contoh": [
+        {
+          "hanzi": "小白龙信俗流传于上海金山。",
+          "pinyin": "xiǎo bái lóng xìn sú liú chuán yú shàng hǎi jīn shān",
+          "id": "Tradisi Xiaobailong diwariskan di Jinshan, Shanghai."
+        },
+        {
+          "hanzi": "村民制作白龙糕。",
+          "pinyin": "cūn mín zhì zuò bái lóng gāo",
+          "id": "Warga desa membuat kue Naga Putih."
+        },
+        {
+          "hanzi": "人们举行迎请和巡游仪式。",
+          "pinyin": "rén men jǔ xíng yíng qǐng hé xún yóu yí shì",
+          "id": "Masyarakat mengadakan ritual penyambutan dan prosesi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白龙糕",
+          "pinyin": "bái lóng gāo",
+          "id": "Kue Naga Putih yang dibuat sebagai persembahan."
+        },
+        {
+          "hanzi": "白龙洞",
+          "pinyin": "bái lóng dòng",
+          "id": "Gua Naga Putih dalam tradisi setempat."
+        },
+        {
+          "hanzi": "祈求丰年",
+          "pinyin": "qí qiú fēng nián",
+          "id": "Memohon tahun panen yang melimpah."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan tahunan utama berlangsung pada hari ketiga bulan ketiga kalender lunar. Rangkaian kontemporer yang terdokumentasi berpusat di Lüxiang, termasuk area Xupu Temple dan lingkungan desa setempat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（小白龙信俗）》 https://www.ihchina.cn/project_details/23889",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "sekitar Maret–April",
+      "asal_usul_legenda": "Legenda menyebut Xiaobailong turun ke Gua Bailong pada tanggal tiga bulan ketiga, mengalahkan siluman ular hitam, lalu melindungi pertanian dan penduduk. Cerita ini dicatat sebagai legenda rakyat Jinshan, bukan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作白龙糕等祭品（membuat kue Naga Putih dan persembahan lain）",
+          "daerah": "上海市金山区吕巷镇"
+        },
+        {
+          "kegiatan": "前往秦望山白龙洞举行迎请仪式（mengadakan ritual penyambutan di Gua Bailong）",
+          "daerah": "上海市金山区吕巷镇秦望山"
+        },
+        {
+          "kegiatan": "在胥浦庙举行祭祀并宣读祭文（bersembahyang dan membacakan teks ritual）",
+          "daerah": "上海市金山区吕巷胥浦庙"
+        },
+        {
+          "kegiatan": "抬着小白龙神像巡游街巷（mengarak representasi Xiaobailong di jalan-jalan）",
+          "daerah": "吕巷老街及周边社区"
+        },
+        {
+          "kegiatan": "到古桥取水并巡看农田（mengambil air di jembatan lama dan mengunjungi lahan pertanian）",
+          "daerah": "吕巷镇相关村落"
+        },
+        {
+          "kegiatan": "舞小白龙并制作龙形剪纸（menampilkan tari Naga Putih dan membuat guntingan kertas naga）",
+          "daerah": "吕巷镇各村及节庆场所"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "白龙糕",
+          "pinyin": "bái lóng gāo",
+          "id": "Kue yang secara khusus dibuat sebagai persembahan dan makanan dalam tradisi ini."
+        },
+        {
+          "hanzi": "金山米糕",
+          "pinyin": "jīn shān mǐ gāo",
+          "id": "Kue beras regional Jinshan; bukan persembahan wajib yang terpisah dari 白龙糕."
+        },
+        {
+          "hanzi": "上海梨膏糖",
+          "pinyin": "shàng hǎi lí gāo táng",
+          "id": "Penganan khas Shanghai; dicantumkan sebagai kuliner regional, bukan makanan ritual."
+        }
+      ],
+      "makna_filosofis": "Tradisi mengungkapkan harapan akan keselamatan, panen yang baik, solidaritas warga, serta nilai yang dilekatkan masyarakat pada Xiaobailong: menolak kejahatan, menjunjung keadilan, dan bekerja bersama.",
+      "variasi_daerah": "Tradisi terutama berada di Lüxiang, Jinshan. Bentuk kegiatan berbeda menurut komunitas dan lokasi, dengan Xupu Temple, Lüxiang Old Street, Ganjing Community, dan kawasan Fruit Park sebagai titik yang disebut dalam dokumentasi."
+    },
+    {
+      "id": "FT-332",
+      "kategori": "FT",
+      "hanzi": "六十棵榆树祭",
+      "hanzi_tradisional": null,
+      "pinyin": "liù shí kē yú shù jì",
+      "arti_harfiah": "Ritual Enam Puluh Pohon Elm.",
+      "makna": "Tradisi masyarakat di Yushugou, Etuokeqian Banner, Ordos, untuk menghormati pohon elm dan mengekspresikan penghargaan terhadap kehidupan serta keharmonisan manusia dengan alam.",
+      "asal_usul": "Tradisi ini diwariskan di kawasan Bayan Xirigacha, Chengchuan Town, dan menurut dokumentasi warisan budaya telah berlangsung lebih dari 200 tahun. Catatan resmi menyebut pembangunan kuil kecil khusus ritual pada 1932.",
+      "contoh": [
+        {
+          "hanzi": "六十棵榆树祭在鄂尔多斯举行。",
+          "pinyin": "liù shí kē yú shù jì zài è ěr duō sī jǔ xíng",
+          "id": "Ritual Enam Puluh Pohon Elm diselenggarakan di Ordos."
+        },
+        {
+          "hanzi": "人们向古榆树献上哈达。",
+          "pinyin": "rén men xiàng gǔ yú shù xiàn shàng hā dá",
+          "id": "Masyarakat mempersembahkan khata kepada pohon elm tua."
+        },
+        {
+          "hanzi": "祭祀表达敬畏自然的心意。",
+          "pinyin": "jì sì biǎo dá jìng wèi zì rán de xīn yì",
+          "id": "Ritual tersebut mengungkapkan rasa hormat terhadap alam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "古榆树",
+          "pinyin": "gǔ yú shù",
+          "id": "Pohon elm tua."
+        },
+        {
+          "hanzi": "榆树壕",
+          "pinyin": "yú shù háo",
+          "id": "Kawasan hutan elm yang menjadi lokasi ritual."
+        },
+        {
+          "hanzi": "敬畏生命",
+          "pinyin": "jìng wèi shēng mìng",
+          "id": "Menghormati dan menyegani kehidupan."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal ritual yang tercatat adalah hari ketiga bulan kelima kalender lunar. Dokumentasi menyebut Yushugou di Bayan Xirigacha, Chengchuan Town. Rincian praktik historis tidak boleh otomatis dianggap berlaku seragam pada setiap penyelenggaraan masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（六十棵榆树祭）》 https://www.ihchina.cn/project_details/23888.html；鄂尔多斯文化资源大数据《六十棵榆树祭》 https://www.ordoswh.cn/project/Info/index/id-261",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初三",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Salah satu legenda menyebut pasangan lansia menanam buah elm setelah mengungsi akibat perang dan kekeringan; pohon itu dipercaya tumbuh menjadi pohon keramat dan menyebarkan keturunannya. Ada pula cerita pedagang yang mengaitkan pepohonan dengan perlindungan saat singgah. Keduanya adalah cerita asal-usul lokal, bukan fakta yang dibuktikan secara historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在古榆树上系彩绸（mengikat pita warna-warni pada pohon elm tua）",
+          "daerah": "内蒙古鄂尔多斯市鄂托克前旗榆树壕"
+        },
+        {
+          "kegiatan": "向最古老的榆树叩拜（memberi penghormatan kepada pohon elm tertua）",
+          "daerah": "榆树壕六十棵榆树庙周边"
+        },
+        {
+          "kegiatan": "诵经祝赞、熏香燃柏（melantunkan doa dan membakar dupa serta ranting cemara）",
+          "daerah": "榆树壕祭祀场所"
+        },
+        {
+          "kegiatan": "绕树洒酒并献上供品（mengelilingi pohon dan mempersembahkan minuman serta sesaji）",
+          "daerah": "榆树壕古榆树群"
+        },
+        {
+          "kegiatan": "献羊及分享奶食、饼子（mempersembahkan domba dan berbagi produk susu serta roti）",
+          "daerah": "鄂托克前旗当地祭祀活动"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "羊背子",
+          "pinyin": "yáng bèi zi",
+          "id": "Sajian daging domba yang disebut sebagai bagian dari persembahan komunitas pada dokumentasi ritual."
+        },
+        {
+          "hanzi": "奶食品",
+          "pinyin": "nǎi shí pǐn",
+          "id": "Produk susu yang dibawa sebagai persembahan; jenisnya dapat berbeda."
+        },
+        {
+          "hanzi": "蒙古饼",
+          "pinyin": "měng gǔ bǐng",
+          "id": "Roti/penganan gaya Mongolia; sumber menyebut饼子 sebagai bekal atau persembahan."
+        }
+      ],
+      "makna_filosofis": "Penghormatan kepada pepohonan mencerminkan pengakuan atas daya hidup alam, rasa syukur terhadap lingkungan yang memberi perlindungan, dan gagasan hidup berdampingan dengan alam.",
+      "variasi_daerah": "Ritual khusus ini berpusat di Yushugou, Etuokeqian Banner, Ordos. Praktik祭树 tradisional Mongolia di daerah lain memiliki bentuk, sasaran, dan tata cara berbeda; tidak boleh disamakan begitu saja."
+    },
+    {
+      "id": "FT-333",
+      "kategori": "FT",
+      "hanzi": "女子太阳山祭祀",
+      "hanzi_tradisional": null,
+      "pinyin": "nǚ zǐ tài yáng shān jì sì",
+      "arti_harfiah": "Ritual Perempuan di Gunung Matahari.",
+      "makna": "Tradisi kepercayaan masyarakat Zhuang di Shangguo Village, Xisa Town, Xichou County, Yunnan, yang memusatkan ritual penghormatan matahari pada perempuan dan sekaligus menjadi penanda kedewasaan perempuan muda.",
+      "asal_usul": "Tradisi berkaitan dengan kepercayaan lama masyarakat Zhuang terhadap matahari dan legenda setempat. Dokumentasi resmi mencatat ritual tahunan, nyanyian kuno, persembahan, dan peran perempuan dalam keseluruhan rangkaian.",
+      "contoh": [
+        {
+          "hanzi": "女子太阳山祭祀流行于西畴县。",
+          "pinyin": "nǚ zǐ tài yáng shān jì sì liú xíng yú xī chóu xiàn",
+          "id": "Ritual Perempuan di Gunung Matahari berkembang di Kabupaten Xichou."
+        },
+        {
+          "hanzi": "妇女登上太阳山唱古歌。",
+          "pinyin": "fù nǚ dēng shàng tài yáng shān chàng gǔ gē",
+          "id": "Para perempuan naik ke Gunung Matahari dan menyanyikan lagu kuno."
+        },
+        {
+          "hanzi": "男人为参加仪式的女人准备晚餐。",
+          "pinyin": "nán rén wèi cān jiā yí shì de nǚ rén zhǔn bèi wǎn cān",
+          "id": "Para laki-laki menyiapkan makan malam bagi perempuan yang mengikuti ritual."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "太阳古歌",
+          "pinyin": "tài yáng gǔ gē",
+          "id": "Lagu kuno tentang matahari yang dinyanyikan dalam ritual."
+        },
+        {
+          "hanzi": "博丙",
+          "pinyin": "bó bǐng",
+          "id": "Pemimpin atau pemandu ritual dalam tradisi setempat."
+        },
+        {
+          "hanzi": "金黄糯米饭",
+          "pinyin": "jīn huáng nuò mǐ fàn",
+          "id": "Nasi ketan kuning keemasan yang disiapkan sebagai persembahan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual utama berlangsung pada hari pertama bulan kedua kalender lunar. Sumber resmi menyebut peserta perempuan berusia minimal 16 tahun; sebagian sumber pemerintah daerah kontemporer menyebut batas usia 18 tahun. Karena terdapat perbedaan dokumentasi, materi ini tidak menetapkan satu batas usia universal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（女子太阳山祭祀）》 https://www.ihchina.cn/Article/Index/detail?id=15174；西畴县人民政府《西畴县城乡绿化美化建设规划（2022-2031年）》 https://www.xczw.gov.cn/xcxrmzf/ynxczwghxx/pc/content/content_1856166871545753600.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初一",
+      "tanggal_masehi_kira_kira": "sekitar Februari–Maret",
+      "asal_usul_legenda": "Legenda lokal menceritakan matahari terakhir yang bersembunyi setelah manusia menembak jatuh matahari-matahari lain; seorang perempuan bernama 乜星 mencari matahari bersama putrinya. Cerita ini menjelaskan makna ritual menurut tradisi lisan, bukan catatan astronomi atau sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "男性准备朵烹染色的金黄色糯米饭（laki-laki menyiapkan ketan kuning yang diwarnai tanaman lokal）",
+          "daerah": "云南省文山州西畴县上果村"
+        },
+        {
+          "kegiatan": "女性沐浴、更衣并穿上传统盛装（perempuan mandi, berganti pakaian, dan mengenakan busana tradisional）",
+          "daerah": "上果村及村旁河流"
+        },
+        {
+          "kegiatan": "由博丙主持祭祀并献上红公鸡（pemimpin ritual memimpin upacara dan mempersembahkan ayam jantan merah）",
+          "daerah": "上果村神树祭台"
+        },
+        {
+          "kegiatan": "登上波唐温太阳山摆设供品（naik ke Gunung Matahari dan menata persembahan）",
+          "daerah": "西畴县西洒镇上果村太阳山"
+        },
+        {
+          "kegiatan": "唱诵《祭太阳古歌》并分享供品（menyanyikan lagu kuno pemujaan matahari dan berbagi persembahan）",
+          "daerah": "上果村太阳山祭祀场地"
+        },
+        {
+          "kegiatan": "傍晚在河滩共进晚餐（makan malam bersama di tepi sungai pada sore hari）",
+          "daerah": "上果村河滩"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "金黄糯米饭",
+          "pinyin": "jīn huáng nuò mǐ fàn",
+          "id": "Ketan kuning yang secara khusus disiapkan sebagai persembahan ritual."
+        },
+        {
+          "hanzi": "红公鸡",
+          "pinyin": "hóng gōng jī",
+          "id": "Ayam jantan merah yang disebut sebagai persembahan; bukan hidangan umum untuk semua peserta."
+        },
+        {
+          "hanzi": "壮家晚餐",
+          "pinyin": "zhuàng jiā wǎn cān",
+          "id": "Makan malam komunitas Zhuang di tepi sungai; menu rinci tidak ditetapkan oleh sumber."
+        }
+      ],
+      "makna_filosofis": "Ritual menghubungkan penghormatan terhadap matahari dengan peran sosial perempuan, peralihan menuju kedewasaan, pewarisan nyanyian kuno, dan kebersamaan antargenerasi.",
+      "variasi_daerah": "Ritual yang dimaksud secara khusus berasal dari Shangguo Village, Xisa Town, Xichou County. Jangan digeneralisasi sebagai kebiasaan semua komunitas Zhuang di Yunnan atau Guangxi."
+    },
+    {
+      "id": "FT-334",
+      "kategori": "FT",
+      "hanzi": "迎城隍",
+      "hanzi_tradisional": null,
+      "pinyin": "yíng chéng huáng",
+      "arti_harfiah": "Menyambut Dewa Pelindung Kota.",
+      "makna": "Tradisi ritual rakyat di Xi'an dan wilayah sekitarnya untuk menyambut, mengarak, atau mengantar 城隍神, sosok pelindung kota dalam kepercayaan tradisional Tiongkok. Di Xi'an, dewa yang dihormati di sejumlah pusat ritual dikaitkan dengan Jixin.",
+      "asal_usul": "Kepercayaan 城隍 berkembang dari penghormatan terhadap pelindung kota dan parit pertahanan. Dokumentasi warisan budaya menghubungkan tradisi Xi'an dengan Jixin, tokoh yang menurut catatan sejarah membantu Liu Bang dalam konflik Chu-Han; pengangkatannya sebagai 城隍神 merupakan perkembangan kepercayaan keagamaan.",
+      "contoh": [
+        {
+          "hanzi": "迎城隍是西安的民间信俗。",
+          "pinyin": "yíng chéng huáng shì xī ān de mín jiān xìn sú",
+          "id": "Penyambutan Dewa Pelindung Kota merupakan tradisi kepercayaan rakyat di Xi'an."
+        },
+        {
+          "hanzi": "村民举行祭祀和巡游。",
+          "pinyin": "cūn mín jǔ xíng jì sì hé xún yóu",
+          "id": "Warga desa mengadakan ritual dan prosesi."
+        },
+        {
+          "hanzi": "城隍信仰寄托平安的愿望。",
+          "pinyin": "chéng huáng xìn yǎng jì tuō píng ān de yuàn wàng",
+          "id": "Kepercayaan kepada Dewa Pelindung Kota menjadi tempat menyampaikan harapan akan keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "城隍神",
+          "pinyin": "chéng huáng shén",
+          "id": "Dewa pelindung kota dalam kepercayaan tradisional."
+        },
+        {
+          "hanzi": "纪信",
+          "pinyin": "jì xìn",
+          "id": "Tokoh sejarah yang dihormati sebagai 城隍 di sejumlah tradisi Xi'an."
+        },
+        {
+          "hanzi": "道乐吟经",
+          "pinyin": "dào yuè yín jīng",
+          "id": "Musik Tao dan pelantunan kitab atau doa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 迎城隍 di Xi'an. Sumber resmi menyebut ritual penyambutan dan pengantaran di wilayah Xi'an pada bulan pertama, kedua, dan kesepuluh lunar; jadwal tiap pusat ritual berbeda. Catatan lokal lain menyebut tanggal khusus untuk kuil atau desa tertentu, sehingga tanggal_lunar dibiarkan null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（迎城隍）》 https://www.ihchina.cn/Article/Index/detail?id=15176；西安市人民政府《西安市非物质文化遗产项目名录》 https://www.xa.gov.cn/gk/wtly/ssml/6261100af8fd1c0bdc90f772.html；陕西省非物质文化遗产网《非遗智库》 https://www.sxfycc.com/home/Index/library_detail.html?id=203",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "berubah menurut kuil dan kalender kegiatan setempat",
+      "asal_usul_legenda": "Kisah Jixin menyamar sebagai Liu Bang untuk menyelamatkan pemimpin tersebut dan kemudian dihormati sebagai dewa pelindung merupakan narasi sejarah dan kepercayaan yang berkembang dalam tradisi lokal. Status Jixin sebagai 城隍神 adalah keyakinan keagamaan, bukan fakta sejarah tentang deifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行祭祀和迎送城隍神仪式（mengadakan ritual untuk menyambut dan mengantar dewa kota）",
+          "daerah": "西安市及周边村镇"
+        },
+        {
+          "kegiatan": "在庙会期间举行酬神赛戏（menampilkan pertunjukan sebagai bagian dari perayaan kuil）",
+          "daerah": "西安都城隍庙及相关庙会场所"
+        },
+        {
+          "kegiatan": "演奏道乐并吟诵经文（memainkan musik Tao dan melantunkan kitab atau doa）",
+          "daerah": "西安城隍信俗活动场所"
+        },
+        {
+          "kegiatan": "举行锣鼓、社火和高跷表演（menampilkan genderang, pertunjukan rakyat, dan egrang）",
+          "daerah": "王曲城隍庙会及户县相关村社"
+        },
+        {
+          "kegiatan": "举行新春祈福、送春联等民俗活动（berdoa pada awal tahun dan membagikan kuplet musim semi）",
+          "daerah": "西安都城隍庙会"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "牛羊肉泡馍",
+          "pinyin": "niú yáng ròu pào mó",
+          "id": "Hidangan khas Xi'an; tidak dinyatakan sebagai sajian wajib ritual."
+        },
+        {
+          "hanzi": "肉夹馍",
+          "pinyin": "ròu jiā mó",
+          "id": "Roti isi daging khas Shaanxi; kuliner regional."
+        },
+        {
+          "hanzi": "凉皮",
+          "pinyin": "liáng pí",
+          "id": "Mi/lembaran tepung dingin khas Shaanxi; kuliner regional, bukan persembahan khusus."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan harapan masyarakat atas keamanan kota, ketertiban, dan kesejahteraan bersama; kegiatan bersama juga memperkuat ikatan antardesa dan komunitas.",
+      "variasi_daerah": "Tradisi nasional 城隍 memiliki variasi luas. Di Xi'an, proyek warisan budaya menggabungkan tradisi di Xi'an City God Temple, Wangqu City God Temple, dan praktik penyambutan di wilayah Huyi; dewa dan jadwal ritual lokal tidak selalu identik."
+    },
+    {
+      "id": "FT-335",
+      "kategori": "FT",
+      "hanzi": "张山寨七七会",
+      "hanzi_tradisional": null,
+      "pinyin": "zhāng shān zhài qī qī huì",
+      "arti_harfiah": "Perayaan Qiqihui di Benteng Zhangshan.",
+      "makna": "Perayaan kepercayaan rakyat pada malam Festival Qixi di Zhangshanzhai, Zhaoxu Village, Huyuan Town, Jinyun County, Zhejiang, yang menghormati 陈十四娘娘 dan melibatkan prosesi, doa, pertunjukan, serta pengelolaan bergilir oleh desa.",
+      "asal_usul": "Tradisi ini bermula pada awal era Wanli Dinasti Ming. Kuil Xianshan di Zhangshanzhai menghormati Chen Shisiniangniang, tokoh dewi lokal yang dihormati di kawasan selatan Zhejiang dan Fujian. Hubungan tanggal Qixi dengan hari kelahiran dewi disampaikan sebagai kepercayaan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "张山寨七七会在七夕举行。",
+          "pinyin": "zhāng shān zhài qī qī huì zài qī xī jǔ xíng",
+          "id": "Perayaan Zhangshanzhai Qiqihui diadakan pada Festival Qixi."
+        },
+        {
+          "hanzi": "村民迎轿巡游祈福。",
+          "pinyin": "cūn mín yíng jiào xún yóu qí fú",
+          "id": "Warga menyambut tandu, berarak, dan berdoa memohon berkah."
+        },
+        {
+          "hanzi": "各村轮流主持会期活动。",
+          "pinyin": "gè cūn lún liú zhǔ chí huì qī huó dòng",
+          "id": "Desa-desa bergiliran mengelola kegiatan perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "陈十四娘娘",
+          "pinyin": "chén shí sì niáng niang",
+          "id": "Dewi lokal yang dihormati dalam tradisi ini."
+        },
+        {
+          "hanzi": "案坛",
+          "pinyin": "àn tán",
+          "id": "Meja atau altar ritual yang disiapkan untuk upacara."
+        },
+        {
+          "hanzi": "迎轿",
+          "pinyin": "yíng jiào",
+          "id": "Ritual menyambut tandu yang membawa representasi dewi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung pada hari ketujuh bulan ketujuh kalender lunar, yaitu Qixi. Sumber menyebut tradisi dimulai pada awal era Wanli; penanggalan masehi berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《庙会（张山寨七七会）》 https://www.ihchina.cn/project_details/15131/；丽水新闻《七夕习俗》 https://www.lsnews.com.cn/news/geo/e/wl-fy-001.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": "sekitar Juli–Agustus",
+      "asal_usul_legenda": "Kepercayaan setempat menyebut hari ketujuh bulan ketujuh sebagai hari kelahiran Chen Shisiniangniang. Ini merupakan penjelasan tradisional yang mendasari perayaan, bukan tanggal lahir yang dapat diverifikasi melalui dokumen sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设立案坛并布置祭祀场地（mendirikan altar dan menata tempat ritual）",
+          "daerah": "浙江省丽水市缙云县胡源乡招序村张山寨"
+        },
+        {
+          "kegiatan": "上寨迎轿并举行巡游祈福（menyambut tandu di benteng dan mengadakan prosesi doa）",
+          "daerah": "张山寨及周边村落"
+        },
+        {
+          "kegiatan": "举行酬神献戏和民间表演（menampilkan pertunjukan untuk menghormati dewi）",
+          "daerah": "张山寨献山庙及会案场地"
+        },
+        {
+          "kegiatan": "山寨守夜并举行会案表演（berjaga semalam dan mengadakan pertunjukan ritual）",
+          "daerah": "张山寨"
+        },
+        {
+          "kegiatan": "祭拜归位并交接案旗（menyelesaikan penghormatan dan menyerahkan bendera pengelolaan）",
+          "daerah": "张山寨及轮值村"
+        },
+        {
+          "kegiatan": "由轮值村负责组织会期（desa yang mendapat giliran mengelola rangkaian perayaan）",
+          "daerah": "胡源乡相关村庄"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "缙云烧饼",
+          "pinyin": "jìn yún shāo bǐng",
+          "id": "Penganan panggang khas Jinyun; kuliner regional, bukan sajian ritual yang diwajibkan."
+        },
+        {
+          "hanzi": "缙云土面",
+          "pinyin": "jìn yún tǔ miàn",
+          "id": "Mi tradisional Jinyun; dicantumkan sebagai kuliner daerah."
+        },
+        {
+          "hanzi": "麻糍",
+          "pinyin": "má cí",
+          "id": "Penganan ketan yang dikenal di Zhejiang; tidak ada bukti bahwa makanan ini wajib dalam perayaan."
+        }
+      ],
+      "makna_filosofis": "Perayaan menonjolkan gotong royong antardesa, kesinambungan tradisi, penghormatan kepada figur perempuan dalam kepercayaan lokal, serta ruang pertemuan lintas komunitas.",
+      "variasi_daerah": "Perayaan khusus ini berpusat di Zhangshanzhai, Huyuan Town, Jinyun County. Pengelolaan bergilir dan bentuk pertunjukan dapat berbeda antardesa; jangan digeneralisasi sebagai seluruh tradisi Qixi di Zhejiang."
+    }
+  ]
+}
