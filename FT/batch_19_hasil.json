@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-091",
+      "kategori": "FT",
+      "hanzi": "诺茹孜节",
+      "hanzi_tradisional": null,
+      "pinyin": "nuò rú zī jié",
+      "arti_harfiah": "Festival Tahun Baru Nauryz.",
+      "makna": "Perayaan tahun baru musim semi masyarakat Kazakh di wilayah Tacheng, Xinjiang. Perayaan ini menandai datangnya musim semi dan awal tahun baru menurut tradisi setempat, dengan kegiatan saling mengunjungi, menyampaikan doa baik, menyanyikan lagu, serta menyiapkan hidangan khusus 诺茹孜饭.",
+      "asal_usul": "Tradisi ini telah ada sebelum masyarakat Kazakh setempat memeluk Islam dan berkaitan dengan pergantian musim. Dalam penanggalan tradisional yang dijelaskan sumber ICH, bulan pertama tahun baru bertepatan dengan Maret, dan hari ekuinoks musim semi menjadi penanda awal tahun.",
+      "contoh": [
+        {
+          "hanzi": "诺茹孜节是哈萨克族的传统节日。",
+          "pinyin": "nuò rú zī jié shì hā sà kè zú de chuán tǒng jié rì",
+          "id": "Festival Nauryz merupakan perayaan tradisional masyarakat Kazakh."
+        },
+        {
+          "hanzi": "人们在春分前后迎接新年。",
+          "pinyin": "rén men zài chūn fēn qián hòu yíng jiē xīn nián",
+          "id": "Orang-orang menyambut tahun baru di sekitar ekuinoks musim semi."
+        },
+        {
+          "hanzi": "家家户户准备诺茹孜饭。",
+          "pinyin": "jiā jiā hù hù zhǔn bèi nuò rú zī fàn",
+          "id": "Setiap keluarga menyiapkan hidangan Nauryz."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春分",
+          "pinyin": "chūn fēn",
+          "id": "ekuinoks musim semi"
+        },
+        {
+          "hanzi": "诺茹孜饭",
+          "pinyin": "nuò rú zī fàn",
+          "id": "hidangan khas yang disiapkan untuk perayaan"
+        },
+        {
+          "hanzi": "巴塔",
+          "pinyin": "bā tǎ",
+          "id": "doa atau ucapan berkat yang disampaikan tetua"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber China ICH menyebut tanggal 21 atau 22 Maret, saat ekuinoks musim semi, sebagai awal tahun baru. Karena dasar penetapannya adalah kalender matahari dan bukan tanggal lunar Tiongkok, tanggal_lunar diisi null. Tanggal astronomis dapat bergeser antara 21 dan 22 Maret.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 诺茹孜节: https://www.ihchina.cn/project_details/15283.html; National Ethnic Affairs Commission, 第三批国家级非物质文化遗产名录（少数民族部分）: https://www.neac.gov.cn/seac/c100845/201401/1096449.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 21–22 Maret, bertepatan dengan ekuinoks musim semi.",
+      "asal_usul_legenda": "Sumber ICH menjelaskan tradisi ini sebagai perayaan tahun baru yang telah terbentuk sebelum Islam dianut masyarakat Kazakh setempat. Tidak perlu menambahkan legenda tokoh tertentu yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membersihkan rumah dan menyiapkan hidangan khusus untuk menyambut tahun baru.",
+          "daerah": "Komunitas Kazakh di Tacheng, Xinjiang"
+        },
+        {
+          "kegiatan": "Warga saling mengunjungi dan menyampaikan ucapan selamat serta doa baik kepada kerabat dan tetangga.",
+          "daerah": "Wilayah Tacheng, Xinjiang"
+        },
+        {
+          "kegiatan": "Tetua menyampaikan 巴塔, yaitu doa atau ucapan berkat bagi keluarga dan masyarakat.",
+          "daerah": "Permukiman Kazakh di Tacheng"
+        },
+        {
+          "kegiatan": "Perayaan dapat disertai nyanyian, pertunjukan musik, pacuan kuda, atau gulat dalam acara komunitas.",
+          "daerah": "Kawasan komunitas Kazakh di Tacheng; bentuk acara bergantung penyelenggara"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "诺茹孜饭",
+          "pinyin": "nuò rú zī fàn",
+          "id": "hidangan tahun baru yang dibuat dari campuran bahan pangan seperti biji-bijian, daging, dan produk susu",
+          "daerah": "Keluarga Kazakh di wilayah Tacheng, Xinjiang"
+        },
+        {
+          "hanzi": "奶疙瘩",
+          "pinyin": "nǎi gē da",
+          "id": "produk susu kering atau padat yang dibuat dari susu fermentasi",
+          "daerah": "Pangan tradisional masyarakat Kazakh di Xinjiang; bukan satu-satunya bahan wajib 诺茹孜饭"
+        },
+        {
+          "hanzi": "包尔萨克",
+          "pinyin": "bāo ěr sà kè",
+          "id": "roti goreng tradisional masyarakat Kazakh",
+          "daerah": "Jamuan keluarga dan kunjungan hari raya di komunitas Kazakh Xinjiang"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menandai pembaruan kehidupan setelah musim dingin. Kunjungan antarkeluarga, doa tetua, dan makan bersama memperkuat hubungan sosial serta harapan akan tahun yang baik.",
+      "variasi_daerah": "Uraian ini merujuk pada tradisi Kazakh di Tacheng, Xinjiang. Nauryz juga dirayakan oleh masyarakat lain di Asia Tengah, tetapi nama, hidangan, dan rangkaian acaranya dapat berbeda. Jangan menyamakan seluruh variasi regional."
+    },
+    {
+      "id": "FT-092",
+      "kategori": "FT",
+      "hanzi": "祭寨神林",
+      "hanzi_tradisional": null,
+      "pinyin": "jì zhài shén lín",
+      "arti_harfiah": "Ritual menghormati hutan keramat pelindung desa.",
+      "makna": "Ritual tahunan masyarakat Hani di Yunnan yang dilakukan menjelang dimulainya kerja pertanian musim semi. Warga menghormati hutan keramat pelindung desa dan memohon cuaca baik, hasil panen melimpah, serta keselamatan manusia dan ternak. Di sejumlah desa Yuanyang, ritual ini menjadi bagian utama perayaan komunitas yang dikenal sebagai 昂玛突节.",
+      "asal_usul": "Tradisi ini tumbuh dari sistem kepercayaan dan tata kelola desa Hani yang menghubungkan hutan keramat, sumber air, lahan pertanian, dan keselamatan komunitas. Upacara juga menandai persiapan kolektif menjelang musim tanam.",
+      "contoh": [
+        {
+          "hanzi": "哈尼族在春耕前祭寨神林。",
+          "pinyin": "hā ní zú zài chūn gēng qián jì zhài shén lín",
+          "id": "Masyarakat Hani melakukan ritual menghormati hutan keramat sebelum mulai bertani pada musim semi."
+        },
+        {
+          "hanzi": "村民祈求风调雨顺和五谷丰登。",
+          "pinyin": "cūn mín qí qiú fēng tiáo yǔ shùn hé wǔ gǔ fēng dēng",
+          "id": "Warga desa berdoa agar cuaca mendukung dan hasil panen melimpah."
+        },
+        {
+          "hanzi": "节日期间，大家一起吃长街宴。",
+          "pinyin": "jié rì qī jiān, dà jiā yì qǐ chī cháng jiē yàn",
+          "id": "Selama perayaan, semua orang makan bersama dalam jamuan jalan panjang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "寨神林",
+          "pinyin": "zhài shén lín",
+          "id": "hutan keramat yang dihormati sebagai pelindung desa"
+        },
+        {
+          "hanzi": "昂玛突",
+          "pinyin": "áng mǎ tū",
+          "id": "nama perayaan desa Hani yang berkaitan dengan ritual ini"
+        },
+        {
+          "hanzi": "长街宴",
+          "pinyin": "cháng jiē yàn",
+          "id": "jamuan bersama yang disusun memanjang di jalan desa"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber China ICH menyebut ritual berlangsung sebelum awal musim tanam, umumnya pada pertengahan bulan pertama menurut kalender setempat, tetapi waktu tiap desa berbeda. Pemerintah Kabupaten Yuanyang juga mencatat sebagian komunitas melaksanakannya pada bulan lunar kedua belas atau kedua. Karena tidak ada satu tanggal lunar yang berlaku bagi semua desa, tanggal_lunar diisi null. Di Habo, Yuanyang, satu praktik lokal dimulai pada hari 辰 pertama di bulan lunar kedua belas dan berlangsung tiga hari.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 祭寨神林: https://www.ihchina.cn/project_details/15291/; Yuanyang County Government, 昂玛突节在即，元阳将扶持10个祭寨神林传承点开展民俗活动: https://www.hhyy.gov.cn/info/1151/198551.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Januari–Februari, sebelum dimulainya kerja pertanian musim semi; waktu tepat berbeda antardesa.",
+      "asal_usul_legenda": "Sumber resmi menjelaskan ritual sebagai bagian dari sistem kepercayaan, pengetahuan musim, dan pertanian masyarakat Hani. Tidak ditemukan satu legenda tokoh tertentu yang perlu diperlakukan sebagai asal-usul historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membersihkan desa dan menyiapkan persembahan menjelang ritual utama.",
+          "daerah": "Desa-desa Hani di Kabupaten Yuanyang, Honghe, Yunnan"
+        },
+        {
+          "kegiatan": "Tetua desa dan pemimpin ritual memimpin persembahan kepada hutan keramat serta roh pelindung desa.",
+          "daerah": "Hutan keramat desa Hani di Yuanyang"
+        },
+        {
+          "kegiatan": "Dalam praktik Habo, daging hasil persembahan dibagi secara merata kepada keluarga desa dan sebagian dicampurkan dengan benih.",
+          "daerah": "Desa Habo, Yuanyang, Yunnan; praktik lokal yang terdokumentasi"
+        },
+        {
+          "kegiatan": "Pada hari berikutnya, warga mengadakan jamuan jalan panjang, menyanyikan lagu kuno, menari, dan para tetua menyampaikan sejarah serta pengetahuan pertanian.",
+          "daerah": "Desa Habo dan komunitas Hani di Yuanyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā ba",
+          "id": "kue atau penganan dari beras ketan yang ditumbuk",
+          "daerah": "Persiapan perayaan desa Hani di Yuanyang"
+        },
+        {
+          "hanzi": "三色鸭蛋",
+          "pinyin": "sān sè yā dàn",
+          "id": "telur bebek yang diwarnai dalam tiga warna untuk kebutuhan perayaan setempat",
+          "daerah": "Praktik hari pertama ritual di Habo, Yuanyang"
+        },
+        {
+          "hanzi": "长街宴菜肴",
+          "pinyin": "cháng jiē yàn cài yáo",
+          "id": "berbagai hidangan yang disajikan dalam jamuan komunal panjang",
+          "daerah": "Desa-desa Hani di Yuanyang; menu berbeda menurut desa dan keluarga"
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan pandangan bahwa hutan, air, lahan, manusia, dan ternak saling bergantung. Jamuan, pembagian hasil persembahan, serta pengajaran tetua juga memperkuat solidaritas dan pewarisan pengetahuan pertanian.",
+      "variasi_daerah": "Ritual tersebar di desa-desa Hani dan tanggalnya berbeda. Rincian tiga hari, pembagian daging, dan jamuan panjang di atas secara khusus merujuk pada praktik Habo di Yuanyang; tidak boleh dianggap seragam untuk seluruh masyarakat Hani."
+    },
+    {
+      "id": "FT-093",
+      "kategori": "FT",
+      "hanzi": "仡佬毛龙节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo máo lóng jié",
+      "arti_harfiah": "Festival Naga Berbulu masyarakat Gelao.",
+      "makna": "Tradisi pertunjukan dan ritual masyarakat Gelao di Shiqian, Guizhou, yang berpusat pada naga rakyat yang dibuat dari rangka bambu dan kertas berwarna. Pertunjukan terutama berlangsung pada masa perayaan Tahun Baru Imlek dan Festival Lentera. Tradisi ini juga melibatkan komunitas Dong, Miao, Tujia, dan Han di wilayah setempat.",
+      "asal_usul": "Warisan budaya takbenda nasional mencatat dugaan bahwa tradisi 毛龙 mungkin berhubungan dengan penghormatan kuno masyarakat Gelao terhadap 竹王 dan simbol kesuburan. Hubungan tersebut merupakan hipotesis asal-usul, bukan kesimpulan sejarah yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "仡佬毛龙节主要在元宵节期间举行。",
+          "pinyin": "gē lǎo máo lóng jié zhǔ yào zài yuán xiāo jié qī jiān jǔ xíng",
+          "id": "Festival Naga Berbulu Gelao terutama berlangsung pada masa Festival Lentera."
+        },
+        {
+          "hanzi": "人们用竹篾和彩纸制作毛龙。",
+          "pinyin": "rén men yòng zhú miè hé cǎi zhǐ zhì zuò máo lóng",
+          "id": "Orang-orang membuat naga berbulu menggunakan bilah bambu dan kertas warna."
+        },
+        {
+          "hanzi": "舞龙队表演各种传统技法。",
+          "pinyin": "wǔ lóng duì biǎo yǎn gè zhǒng chuán tǒng jì fǎ",
+          "id": "Kelompok penari naga menampilkan berbagai teknik tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "毛龙",
+          "pinyin": "máo lóng",
+          "id": "naga rakyat yang menjadi pusat pertunjukan"
+        },
+        {
+          "hanzi": "竹篾",
+          "pinyin": "zhú miè",
+          "id": "bilah tipis bambu untuk membuat rangka"
+        },
+        {
+          "hanzi": "请水",
+          "pinyin": "qǐng shuǐ",
+          "id": "ritual meminta atau mengambil air dalam rangkaian upacara naga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber China ICH menyebut 毛龙 terutama aktif selama 元宵节, tetapi tidak menetapkan satu tanggal-hari yang seragam untuk semua desa dan kelompok penampil. Karena itu tanggal_lunar diisi null; jangan otomatis menganggap seluruh rangkaian hanya berlangsung pada 正月十五.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 仡佬毛龙节: https://www.ihchina.cn/project_details/14969.html; Ministry of Culture and Tourism, “中国节日影像志”子课题“毛龙节”结项评审会在京举办: https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/202404/t20240426_952522.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Masa Tahun Baru Imlek hingga Festival Lentera, umumnya Januari–Februari; jadwal pertunjukan berbeda menurut desa.",
+      "asal_usul_legenda": "Sumber ICH menyebut kemungkinan hubungan dengan penghormatan 竹王 dan simbol kesuburan. Karena sumber menyatakannya sebagai dugaan akademis, penjelasan ini tidak ditulis sebagai legenda atau fakta asal-usul yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Perajin memilih bilah bambu dan kertas warna untuk membuat rangka serta tubuh 毛龙.",
+          "daerah": "Desa-desa Gelao di Longjing dan Tangshan, Kabupaten Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Pelaku melakukan rangkaian ritual seperti 开光, 请水, dan 烧龙 sebelum atau sesudah pertunjukan sesuai tradisi setempat.",
+          "daerah": "Komunitas penyelenggara 毛龙 di Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Kelompok penari menampilkan teknik seperti 二龙抢宝, 单龙戏珠, dan 懒龙翻身.",
+          "daerah": "Longjing, Tangshan, serta desa-desa sekitar Shiqian"
+        },
+        {
+          "kegiatan": "Warga dari kelompok Gelao, Dong, Miao, Tujia, dan Han ikut menyaksikan atau berpartisipasi dalam perayaan regional.",
+          "daerah": "Kabupaten Shiqian, Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米豆腐",
+          "pinyin": "mǐ dòu fu",
+          "id": "penganan lokal berbahan beras yang diolah menjadi tekstur lembut",
+          "daerah": "Kuliner kawasan Shiqian, Guizhou; bukan sajian ritual wajib 毛龙"
+        },
+        {
+          "hanzi": "社饭",
+          "pinyin": "shè fàn",
+          "id": "nasi tradisional yang dicampur bahan sayuran liar dan bahan lokal",
+          "daerah": "Kuliner tradisional Shiqian dan kawasan sekitarnya; dikaitkan dengan musim perayaan awal tahun"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan yang ditumbuk hingga lengket",
+          "daerah": "Makanan perayaan dan jamuan keluarga di Guizhou timur"
+        }
+      ],
+      "makna_filosofis": "Naga menjadi lambang kekuatan, perlindungan, dan harapan baik dalam tradisi setempat. Pembuatan bersama dan pertunjukan lintas komunitas memperlihatkan kerja kolektif serta kesinambungan seni rakyat.",
+      "variasi_daerah": "Tradisi ini berpusat pada Shiqian dan tidak boleh digeneralisasi sebagai praktik seluruh masyarakat Gelao di Guizhou atau wilayah lain. Teknik, bentuk naga, dan urutan ritual dapat berbeda antardesa."
+    },
+    {
+      "id": "FT-094",
+      "kategori": "FT",
+      "hanzi": "侗族月也",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú yuè yě",
+      "arti_harfiah": "Tradisi kunjungan bersama masyarakat Dong.",
+      "makna": "Tradisi pergaulan dan kunjungan antardesa masyarakat Dong di kawasan Liping, Congjiang, Rongjiang, dan Sanjiang. Satu desa berkunjung secara berkelompok ke desa sahabat, disambut dengan nyanyian, permainan lagu tanya-jawab, pertunjukan, jamuan, dan kegiatan sosial. Istilah 侗语 月也 berarti kunjungan bersama untuk bertamu.",
+      "asal_usul": "月也 berkembang sebagai tata cara menjalin hubungan persahabatan dan kerja sama antardesa pada masa senggang setelah panen atau sekitar Tahun Baru. Kegiatan ini menjadi sarana memperlihatkan seni, adat, dan keramahan desa tuan rumah maupun tamu.",
+      "contoh": [
+        {
+          "hanzi": "月也是侗族集体做客的传统。",
+          "pinyin": "yuè yě shì dòng zú jí tǐ zuò kè de chuán tǒng",
+          "id": "Yueye merupakan tradisi bertamu secara berkelompok masyarakat Dong."
+        },
+        {
+          "hanzi": "客人到村口时，主人唱歌迎接。",
+          "pinyin": "kè rén dào cūn kǒu shí, zhǔ rén chàng gē yíng jiē",
+          "id": "Ketika tamu tiba di pintu masuk desa, tuan rumah menyambut dengan nyanyian."
+        },
+        {
+          "hanzi": "两村青年通过对歌结交朋友。",
+          "pinyin": "liǎng cūn qīng nián tōng guò duì gē jié jiāo péng yǒu",
+          "id": "Kaum muda dari dua desa menjalin persahabatan melalui nyanyian berbalas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拦路歌",
+          "pinyin": "lán lù gē",
+          "id": "nyanyian berbalas yang menjadi bagian dari penyambutan tamu"
+        },
+        {
+          "hanzi": "侗戏",
+          "pinyin": "dòng xì",
+          "id": "opera tradisional masyarakat Dong"
+        },
+        {
+          "hanzi": "芦笙",
+          "pinyin": "lú shēng",
+          "id": "alat musik tiup tradisional yang digunakan dalam pertunjukan"
+        }
+      ],
+      "tema": [
+        "persahabatan",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "China ICH menyebut 月也 umumnya berlangsung pada bulan lunar pertama dan kedelapan, tetapi waktunya mengikuti masa senggang dan kesepakatan desa. Durasi juga bergantung pada isi kunjungan dan dapat berlangsung tiga sampai lima hari. Karena tidak ada satu tanggal-hari baku, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 月也: https://www.ihchina.cn/project_details/15297/; National Ethnic Affairs Commission, 第三批国家级非物质文化遗产名录（少数民族部分）: https://www.neac.gov.cn/seac/c100845/201401/1096449.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar bulan pertama dan kedelapan kalender lunar, tetapi hari dan lama kegiatan disepakati antardesa.",
+      "asal_usul_legenda": "Sumber ICH menggambarkan 月也 sebagai tradisi sosial untuk mempererat persahabatan dan pertukaran budaya antardesa. Tidak ditemukan satu legenda asal-usul khusus yang perlu dinyatakan sebagai fakta.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Satu desa mengirim rombongan yang dipimpin tokoh desa untuk berkunjung ke desa sahabat.",
+          "daerah": "Liping, Congjiang, dan Rongjiang, Guizhou; juga Sanjiang, Guangxi"
+        },
+        {
+          "kegiatan": "Saat rombongan mendekat, warga desa tuan rumah menyambut dengan nyanyian dan membuat permainan 拦路歌 berupa tanya-jawab berbalas.",
+          "daerah": "Desa-desa Dong di Liping dan wilayah sekitarnya"
+        },
+        {
+          "kegiatan": "Tuan rumah menyelenggarakan pertunjukan opera Dong, nyanyian besar, tarian, permainan naga-singa, dan perlombaan 芦笙.",
+          "daerah": "Desa tuan rumah dalam tradisi 月也 di Guizhou dan Guangxi"
+        },
+        {
+          "kegiatan": "Kedua desa berbagi jamuan dan kegiatan sosial selama beberapa hari; desa tuan rumah kemudian mengantar tamu pulang dan dapat melakukan kunjungan balasan pada tahun berikutnya.",
+          "daerah": "Komunitas Dong di Liping, Congjiang, Rongjiang, dan Sanjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi asam yang dikenal dalam kuliner Dong",
+          "daerah": "Komunitas Dong di Guizhou tenggara dan Guangxi utara; sajian jamuan dapat berbeda menurut desa"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang disajikan dalam jamuan dan kunjungan",
+          "daerah": "Jamuan rumah tangga masyarakat Dong di Liping dan wilayah sekitarnya"
+        },
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "minuman atau sup teh gurih yang dibuat dengan bahan goreng dan teh",
+          "daerah": "Jamuan dan keramahan masyarakat Dong di Guizhou dan Guangxi"
+        }
+      ],
+      "makna_filosofis": "月也 menempatkan persahabatan, keramahan, dan pertukaran budaya sebagai inti hubungan antardesa. Nyanyian berbalas juga menunjukkan bahwa bahasa dan seni dapat menjadi sarana membangun kedekatan.",
+      "variasi_daerah": "Praktik 月也 tersebar di beberapa wilayah Dong. Nama lokal, lagu, jenis pertunjukan, dan makanan berbeda menurut komunitas. Tanggal kunjungan ditentukan bersama dan tidak seragam."
+    },
+    {
+      "id": "FT-095",
+      "kategori": "FT",
+      "hanzi": "成吉思汗祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "chéng jí sī hán jì diǎn",
+      "arti_harfiah": "Rangkaian upacara penghormatan kepada Jenghis Khan.",
+      "makna": "Tradisi ritual masyarakat Mongol yang berpusat pada Mausoleum Jenghis Khan di Ordos, Mongolia Dalam. Rangkaian upacara menghormati langit abadi, leluhur, dan tokoh sejarah, dengan bentuk persembahan, api, susu, arak, hewan kurban, serta nyanyian ritual. Kegiatan ini terdiri atas upacara harian dan sejumlah upacara khusus sepanjang tahun, bukan satu festival tahunan dengan satu tanggal tetap.",
+      "asal_usul": "Tradisi pemujaan dan penghormatan di Mausoleum Jenghis Khan berkembang setelah wafatnya Jenghis Khan pada 1227. Sumber ICH menjelaskan bahwa benda-benda peninggalan dan simbol penghormatan disimpan dalam kompleks 八白室, yang menjadi pusat upacara tradisional Mongol.",
+      "contoh": [
+        {
+          "hanzi": "成吉思汗祭典在鄂尔多斯举行。",
+          "pinyin": "chéng jí sī hán jì diǎn zài è ěr duō sī jǔ xíng",
+          "id": "Upacara penghormatan kepada Jenghis Khan dilaksanakan di Ordos."
+        },
+        {
+          "hanzi": "祭祀表达对祖先和长生天的敬意。",
+          "pinyin": "jì sì biǎo dá duì zǔ xiān hé cháng shēng tiān de jìng yì",
+          "id": "Ritual menyatakan penghormatan kepada leluhur dan Langit Abadi."
+        },
+        {
+          "hanzi": "仪式中有献奶、献酒和唱诵。",
+          "pinyin": "yí shì zhōng yǒu xiàn nǎi, xiàn jiǔ hé chàng sòng",
+          "id": "Dalam upacara terdapat persembahan susu, persembahan arak, dan nyanyian ritual."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "八白室",
+          "pinyin": "bā bái shì",
+          "id": "delapan ruang atau kemah putih yang menjadi pusat penghormatan tradisional"
+        },
+        {
+          "hanzi": "长生天",
+          "pinyin": "cháng shēng tiān",
+          "id": "Langit Abadi dalam kepercayaan tradisional Mongol"
+        },
+        {
+          "hanzi": "祭词",
+          "pinyin": "jì cí",
+          "id": "teks atau nyanyian yang dibacakan dalam upacara ritual"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menyebut ritual penghormatan harian dan lebih dari enam puluh upacara khusus dalam setahun. Karena bukan satu perayaan tahunan yang memiliki tanggal tetap, tanggal_lunar diisi null. Waktu upacara tertentu mengikuti kalender ritual dan tata cara kompleks mausoleum.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 成吉思汗祭典: https://www.ihchina.cn/project_details/14981/; Ordos Cultural Resources, 成吉思汗祭典: https://www.ordoswh.cn/project/Info/index/id-7",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Dilaksanakan sepanjang tahun; upacara khusus berlangsung pada tanggal ritual yang ditentukan menurut tata cara mausoleum.",
+      "asal_usul_legenda": "Sumber ICH menyatakan bahwa setelah Jenghis Khan wafat pada 1227, tradisi pemakaman rahasia dan penghormatan leluhur berkembang dalam masyarakat Mongol. Kisah tentang delapan kemah putih dicatat sebagai bagian dari sejarah tradisi ritual; rincian kepercayaan tidak diperlakukan sebagai fakta arkeologis yang telah terverifikasi seluruhnya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Penjaga dan pelaksana ritual memelihara tempat penghormatan serta menjalankan upacara harian di kompleks mausoleum.",
+          "daerah": "Mausoleum Jenghis Khan, Ejin Horo Banner, Ordos, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Persembahan susu, arak, makanan, api, dan hewan kurban dilakukan dalam rangkaian upacara tertentu.",
+          "daerah": "Kompleks 八白室 di Ordos, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Pelaksana membacakan atau menyanyikan teks ritual untuk menghormati langit, leluhur, dan tokoh yang diperingati.",
+          "daerah": "Mausoleum Jenghis Khan, Ordos"
+        },
+        {
+          "kegiatan": "Upacara khusus diselenggarakan berulang kali sepanjang tahun menurut kalender ritual dan tata cara tradisi mausoleum.",
+          "daerah": "Kompleks Mausoleum Jenghis Khan, Ejin Horo Banner"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "奶食",
+          "pinyin": "nǎi shí",
+          "id": "berbagai produk susu yang digunakan dalam persembahan dan jamuan Mongol",
+          "daerah": "Persembahan dan jamuan ritual di kompleks Mausoleum Jenghis Khan, Ordos"
+        },
+        {
+          "hanzi": "马奶酒",
+          "pinyin": "mǎ nǎi jiǔ",
+          "id": "minuman fermentasi susu kuda yang dikenal dalam tradisi Mongol",
+          "daerah": "Tradisi jamuan Mongol di Ordos; penggunaannya bergantung pada jenis upacara"
+        },
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang dimakan dengan tangan dan dikenal dalam jamuan Mongol",
+          "daerah": "Jamuan tradisional masyarakat Mongol di Ordos; bukan hidangan wajib setiap ritual"
+        }
+      ],
+      "makna_filosofis": "Upacara ini menegaskan penghormatan terhadap leluhur, ingatan sejarah, dan kesinambungan identitas budaya Mongol. Persembahan dan nyanyian ritual juga memperlihatkan hubungan antara manusia, alam, dan keyakinan tradisional.",
+      "variasi_daerah": "Uraian ini secara khusus merujuk pada sistem ritual Mausoleum Jenghis Khan di Ordos. Upacara dan praktik penghormatan Jenghis Khan di komunitas Mongol lain dapat memiliki tata cara berbeda; jangan menyamakan semuanya dengan ritual di kompleks ini."
+    }
+  ]
+}
