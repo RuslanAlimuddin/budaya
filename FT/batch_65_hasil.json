@@ -1,0 +1,522 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-321",
+      "kategori": "FT",
+      "hanzi": "东镇沂山祭仪",
+      "hanzi_tradisional": null,
+      "pinyin": "dōng zhèn yí shān jì yí",
+      "arti_harfiah": "Ritual persembahan di Gunung Yishan, Gunung Suci Timur",
+      "makna": "Upacara penghormatan kepada Gunung Yishan di Kabupaten Linqu, Shandong. Tradisi ini berkembang dari ritual resmi kerajaan untuk menghormati gunung suci menjadi perayaan rakyat yang memadukan upacara persembahan dan pertunjukan budaya.",
+      "asal_usul": "Yishan dikenal sebagai 东镇, salah satu gunung penting dalam sistem penghormatan terhadap lima gunung镇. Catatan warisan budaya menghubungkan ritualnya dengan praktik kerajaan sejak masa awal kekaisaran; bentuk upacara rakyat modern dipulihkan sejak 1979.",
+      "contoh": [
+        {
+          "hanzi": "东镇沂山祭仪在山东举行。",
+          "pinyin": "dōng zhèn yí shān jì yí zài shān dōng jǔ xíng",
+          "id": "Ritual Dongzhen Yishan diselenggarakan di Shandong."
+        },
+        {
+          "hanzi": "人们向山神表达敬意。",
+          "pinyin": "rén men xiàng shān shén biǎo dá jìng yì",
+          "id": "Masyarakat menyampaikan penghormatan kepada dewa gunung."
+        },
+        {
+          "hanzi": "祭典包括传统乐舞。",
+          "pinyin": "jì diǎn bāo kuò chuán tǒng yuè wǔ",
+          "id": "Upacara mencakup musik dan tarian tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "沂山",
+          "pinyin": "yí shān",
+          "id": "Gunung Yishan di Kabupaten Linqu, Shandong."
+        },
+        {
+          "hanzi": "祭典",
+          "pinyin": "jì diǎn",
+          "id": "Upacara persembahan atau ritual penghormatan."
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "Teks doa atau pidato yang dibacakan dalam upacara."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menyebut tanggal upacara rakyat yang dipulihkan pada 8 bulan keempat kalender lunar. Tahapan sejarah sebelum masa modern memiliki waktu pelaksanaan berbeda; jangan menyamaratakan seluruh periode sebagai satu tanggal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（东镇沂山祭仪）》https://www.ihchina.cn/art/detail/id/15165.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八（现行恢复举行的祀山大典）",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei, bergantung kalender lunar",
+      "asal_usul_legenda": "Narasi mengenai Huangdi, Shun, dan Yu yang dikaitkan dengan penghormatan Yishan berasal dari tradisi klasik dan catatan historis yang dikutip sumber; unsur kosmologis dan pemujaan gunung dipahami sebagai warisan kepercayaan, bukan fakta yang seluruhnya dapat diverifikasi secara arkeologis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行民间文艺表演（pertunjukan rakyat seperti lampion naga, egrang, perahu darat, dan barongsai）",
+          "daerah": "沂山景区东大门"
+        },
+        {
+          "kegiatan": "主祭在玉皇阁燃香并宣布祀典开始（pemimpin upacara menyalakan dupa dan membuka ritual）",
+          "daerah": "玉皇阁"
+        },
+        {
+          "kegiatan": "乡民献供、祭酒（warga setempat mempersembahkan sajian dan arak ritual）",
+          "daerah": "沂山祭祀现场"
+        },
+        {
+          "kegiatan": "主祭宣读祭文并行三叩礼（pemimpin membacakan teks persembahan dan melakukan penghormatan tiga kali）",
+          "daerah": "沂山祭祀现场"
+        },
+        {
+          "kegiatan": "举行乐舞告祭（pertunjukan musik dan tari sebagai bagian penutup persembahan）",
+          "daerah": "沂山祭祀现场"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "临朐全羊",
+          "pinyin": "lín qú quán yáng",
+          "id": "Hidangan daging domba khas Linqu; kuliner daerah, bukan persembahan wajib.",
+          "daerah": "山东省潍坊市临朐县"
+        },
+        {
+          "hanzi": "煎饼",
+          "pinyin": "jiān bing",
+          "id": "Panekuk tipis berbahan biji-bijian yang umum di Shandong; bukan makanan ritual khusus.",
+          "daerah": "山东省"
+        },
+        {
+          "hanzi": "山楂糕",
+          "pinyin": "shān zhā gāo",
+          "id": "Penganan dari buah hawthorn yang dikenal di wilayah Shandong; hubungan dengan ritual bersifat regional.",
+          "daerah": "山东省"
+        }
+      ],
+      "makna_filosofis": "Ritual ini merefleksikan rasa hormat terhadap alam, rasa syukur atas sumber air dan kehidupan, serta kesinambungan hubungan manusia dengan lingkungan dan sejarah komunitas.",
+      "variasi_daerah": "Tradisi berpusat di Gunung Yishan, Linqu. Bentuk ritual kerajaan pada masa lampau berbeda dari upacara rakyat yang dipulihkan pada era modern."
+    },
+    {
+      "id": "FT-322",
+      "kategori": "FT",
+      "hanzi": "嫘祖信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "léi zǔ xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Leizu",
+      "makna": "Tradisi penghormatan kepada 嫘祖 di Kabupaten Yuan'an, Hubei, yang dipandang dalam tradisi sebagai pelopor pemeliharaan ulat sutra dan pengolahan sutra. Ritual ini berkaitan erat dengan budaya serikultur dan peran perempuan dalam komunitas.",
+      "asal_usul": "Tradisi berpusat pada Kuil Leizu di Yuan'an. Catatan warisan budaya mengutip kisah klasik yang menghubungkan Leizu dengan Xiling dan pengajaran pemeliharaan ulat sutra. Sumber juga mencatat persembahan awal musim semi, perayaan besar pada tanggal 15 bulan ketiga lunar, dan ritual penutup pada musim gugur.",
+      "contoh": [
+        {
+          "hanzi": "嫘祖信俗与养蚕文化有关。",
+          "pinyin": "léi zǔ xìn sú yǔ yǎng cán wén huà yǒu guān",
+          "id": "Tradisi Leizu berkaitan dengan budaya pemeliharaan ulat sutra."
+        },
+        {
+          "hanzi": "人们在春天举行初祭。",
+          "pinyin": "rén men zài chūn tiān jǔ xíng chū jì",
+          "id": "Masyarakat mengadakan ritual awal pada musim semi."
+        },
+        {
+          "hanzi": "祭仪体现对蚕神的敬意。",
+          "pinyin": "jì yí tǐ xiàn duì cán shén de jìng yì",
+          "id": "Ritual tersebut mencerminkan penghormatan kepada dewi ulat sutra."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "嫘祖",
+          "pinyin": "léi zǔ",
+          "id": "Tokoh leluhur yang dihormati dalam tradisi serikultur."
+        },
+        {
+          "hanzi": "养蚕",
+          "pinyin": "yǎng cán",
+          "id": "Memelihara ulat sutra."
+        },
+        {
+          "hanzi": "蚕丝",
+          "pinyin": "cán sī",
+          "id": "Serat sutra yang dihasilkan ulat sutra."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal 15 bulan ketiga lunar disebut sebagai hari perayaan besar menurut tradisi setempat. Ritual awal musim semi dan ritual penutup musim gugur tidak memiliki satu tanggal tetap yang disebutkan dalam sumber resmi. Hubungan Leizu dengan asal-usul serikultur adalah tradisi klasik dan kepercayaan budaya.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（嫘祖信俗）》https://www.ihchina.cn/project_details/15157.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五（传统大祭日；另有春季初祭和秋季末祭）",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei untuk perayaan besar; berubah mengikuti kalender lunar",
+      "asal_usul_legenda": "Kisah bahwa Leizu adalah istri Huangdi dan mengajarkan masyarakat memelihara ulat sutra tercatat dalam tradisi literatur klasik. Hal tersebut disajikan sebagai narasi asal-usul budaya, bukan biografi sejarah yang seluruh rinciannya terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "春季桑树抽芽时举行初祭（ritual pembuka ketika pohon murbei mulai bertunas）",
+          "daerah": "湖北省宜昌市远安县"
+        },
+        {
+          "kegiatan": "农历三月十五举行大祭（upacara besar pada tanggal 15 bulan ketiga lunar）",
+          "daerah": "荷花镇嫘祖庙"
+        },
+        {
+          "kegiatan": "以帛作为主要祭品（kain sutra atau kain tekstil menjadi persembahan utama）",
+          "daerah": "嫘祖庙"
+        },
+        {
+          "kegiatan": "蚕妇担任主祭和从祭（perempuan yang berkaitan dengan pemeliharaan ulat sutra berperan dalam ritual）",
+          "daerah": "远安县嫘祖庙"
+        },
+        {
+          "kegiatan": "秋季举行末祭并送蚕神（ritual penutup musim gugur untuk mengantar dewi ulat sutra secara simbolis）",
+          "daerah": "远安县"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "宜昌萝卜饺子",
+          "pinyin": "yí chāng luó bo jiǎo zi",
+          "id": "Gorengan berisi lobak yang dikenal di Yichang; kuliner regional, bukan persembahan khusus Leizu.",
+          "daerah": "湖北省宜昌市"
+        },
+        {
+          "hanzi": "凉虾",
+          "pinyin": "liáng xiā",
+          "id": "Minuman pencuci mulut khas Hubei berbahan tepung beras; bukan makanan ritual wajib.",
+          "daerah": "湖北省"
+        },
+        {
+          "hanzi": "三峡苕酥",
+          "pinyin": "sān xiá sháo sū",
+          "id": "Penganan renyah berbahan ubi jalar dari kawasan Tiga Ngarai; hanya keterkaitan kuliner regional.",
+          "daerah": "湖北省宜昌市及三峡地区"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menghargai kerja pemeliharaan ulat sutra, keterampilan tekstil, peran perempuan, dan hubungan antara siklus alam dengan mata pencaharian masyarakat.",
+      "variasi_daerah": "Berpusat di Yuan'an, terutama Kuil Leizu di Kota Lianhua dan kawasan Goujiaya. Sumber menyebut kedua lokasi sebagai pusat ritual; skala dan pelaksanaan setempat dapat berbeda."
+    },
+    {
+      "id": "FT-323",
+      "kategori": "FT",
+      "hanzi": "清水祖师信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "qīng shuǐ zǔ shī xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Guru Leluhur Qingshui",
+      "makna": "Tradisi penghormatan kepada 清水祖师 yang berawal dari Kuil Qingshuiyan di Kabupaten Anxi, Fujian. Sosok ini dihormati sebagai biksu pelindung setempat dan memiliki hubungan kuat dengan komunitas Anxi serta budaya teh.",
+      "asal_usul": "清水祖师 dikenal dengan nama Dharma 普足 dan nama awam 陈荣祖 (juga disebut 陈昭应), yang hidup pada 1047–1101 menurut catatan warisan budaya. Setelah wafat, masyarakat Anxi menghormatinya sebagai pelindung lokal. Tradisi kemudian menyebar ke berbagai wilayah Tiongkok dan komunitas Tionghoa di Asia Tenggara.",
+      "contoh": [
+        {
+          "hanzi": "清水祖师信俗源于安溪。",
+          "pinyin": "qīng shuǐ zǔ shī xìn sú yuán yú ān xī",
+          "id": "Tradisi kepercayaan Qingshui Zushi berasal dari Anxi."
+        },
+        {
+          "hanzi": "春节期间举行迎春绕境。",
+          "pinyin": "chūn jié qī jiān jǔ xíng yíng chūn rào jìng",
+          "id": "Selama Tahun Baru Imlek diadakan prosesi keliling wilayah untuk menyambut musim semi."
+        },
+        {
+          "hanzi": "信众向祖师献茶。",
+          "pinyin": "xìn zhòng xiàng zǔ shī xiàn chá",
+          "id": "Para penganut mempersembahkan teh kepada Guru Leluhur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "清水岩",
+          "pinyin": "qīng shuǐ yán",
+          "id": "Kuil dan kawasan asal tradisi di Anxi."
+        },
+        {
+          "hanzi": "绕境",
+          "pinyin": "rào jìng",
+          "id": "Prosesi mengelilingi wilayah atau komunitas."
+        },
+        {
+          "hanzi": "献茶",
+          "pinyin": "xiàn chá",
+          "id": "Mempersembahkan teh dalam suatu penghormatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menyebut kegiatan utama 迎春绕境 berlangsung selama tiga hari pada setiap Tahun Baru Imlek. Tanggal kalender lunar spesifik dan urutan tanggal harian tidak dijelaskan secara rinci; jangan menganggapnya selalu jatuh pada satu hari yang sama di seluruh komunitas.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（清水祖师信俗）》https://www.ihchina.cn/art/detail/id/15156.html；泉州市民族与宗教事务局《2024年清水祖师祖庭文化交流活动在安溪举办》https://mzzj.quanzhou.gov.cn/xxgk/dtxx/xqsdt/202411/t20241126_3110025.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "春节期间（三日迎春绕境；具体起止日依当地安排）",
+      "tanggal_masehi_kira_kira": "sekitar Januari–Februari",
+      "asal_usul_legenda": "Catatan tradisi lokal mengisahkan doa memohon hujan yang dikabulkan dan beras yang muncul dari celah batu di Qingshuiyan. Kisah tersebut merupakan cerita keagamaan yang diwariskan, bukan klaim ilmiah yang telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "春节举行迎春绕境三日（prosesi keliling wilayah selama tiga hari pada Tahun Baru Imlek）",
+          "daerah": "福建省泉州市安溪县"
+        },
+        {
+          "kegiatan": "举行献花仪式（mempersembahkan bunga sebagai penghormatan）",
+          "daerah": "安溪清水岩及相关巡境路线"
+        },
+        {
+          "kegiatan": "举行献茶仪式（mempersembahkan teh kepada Qingshui Zushi）",
+          "daerah": "安溪清水岩"
+        },
+        {
+          "kegiatan": "迎请清水祖师下山（mengundang patung atau representasi Guru Leluhur turun dari kuil untuk prosesi）",
+          "daerah": "安溪清水岩"
+        },
+        {
+          "kegiatan": "前往三忠庙请三忠火（mengadakan kunjungan ritual ke Kuil Sanzhong untuk meminta api suci menurut tradisi）",
+          "daerah": "安溪县三忠庙"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "安溪铁观音",
+          "pinyin": "ān xī tiě guān yīn",
+          "id": "Teh oolong Tieguanyin khas Anxi; teh memiliki hubungan budaya dengan tradisi penghormatan, tetapi bukan berarti semua upacara mewajibkan jenis ini.",
+          "daerah": "福建省泉州市安溪县"
+        },
+        {
+          "hanzi": "湖头米粉",
+          "pinyin": "hú tóu mǐ fěn",
+          "id": "Bihun beras khas kawasan Hutou, Anxi; kuliner lokal, bukan persembahan wajib.",
+          "daerah": "福建省安溪县湖头镇"
+        },
+        {
+          "hanzi": "官桥豆干",
+          "pinyin": "guān qiáo dòu gān",
+          "id": "Olahan tahu kering khas kawasan Guanqiao; hubungan dengan festival bersifat regional.",
+          "daerah": "福建省安溪县官桥镇"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menggambarkan rasa syukur, harapan akan perlindungan, penghormatan kepada tokoh spiritual, serta keterikatan komunitas dengan lingkungan dan mata pencaharian teh.",
+      "variasi_daerah": "Berpusat di Anxi, Fujian, tetapi tradisi Qingshui Zushi juga menyebar ke Fujian, Guangdong, Zhejiang, Hong Kong, Makau, Taiwan, serta komunitas Tionghoa di Asia Tenggara. Bentuk prosesi dapat berbeda menurut kuil dan komunitas."
+    },
+    {
+      "id": "FT-324",
+      "kategori": "FT",
+      "hanzi": "延平郡王信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "yán píng jùn wáng xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Pangeran Yanping",
+      "makna": "Tradisi penghormatan kepada Zheng Chenggong (郑成功), yang diberi gelar 延平郡王 oleh Kaisar Yongli dari Dinasti Ming Selatan. Tradisi ini berpusat antara lain di Xiamen dan Nan'an, serta menjadi bagian dari ingatan sejarah dan hubungan budaya masyarakat Minnan dan Taiwan.",
+      "asal_usul": "Setelah Zheng Chenggong wafat pada 1662, kuil keluarga Zheng dan kuil-kuil lain yang menghormatinya berkembang. Penghormatan masyarakat secara bertahap membentuk tradisi kepercayaan kepada Yanping Junwang. Kuil Yanping Junwang di Hongshan, Xiamen, didirikan pada akhir abad ke-19 menurut catatan warisan budaya.",
+      "contoh": [
+        {
+          "hanzi": "延平郡王信俗纪念郑成功。",
+          "pinyin": "yán píng jùn wáng xìn sú jì niàn zhèng chéng gōng",
+          "id": "Tradisi Yanping Junwang mengenang Zheng Chenggong."
+        },
+        {
+          "hanzi": "祭典上有人诵读祭文。",
+          "pinyin": "jì diǎn shàng yǒu rén sòng dú jì wén",
+          "id": "Dalam upacara ada orang yang membacakan teks persembahan."
+        },
+        {
+          "hanzi": "两地民众共同参加文化活动。",
+          "pinyin": "liǎng dì mín zhòng gòng tóng cān jiā wén huà huó dòng",
+          "id": "Masyarakat dari dua wilayah bersama-sama mengikuti kegiatan budaya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "郑成功",
+          "pinyin": "zhèng chéng gōng",
+          "id": "Tokoh sejarah yang dihormati dalam tradisi ini."
+        },
+        {
+          "hanzi": "延平郡王祠",
+          "pinyin": "yán píng jùn wáng cí",
+          "id": "Kuil penghormatan kepada Yanping Junwang."
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "Teks yang dibacakan dalam upacara penghormatan."
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi mencatat bentuk kegiatan seperti pembacaan teks persembahan, pementasan opera, dan perayaan hari penghormatan, tetapi tidak menetapkan satu tanggal lunar universal bagi semua kuil. Festival Budaya Zheng Chenggong diselenggarakan secara berkala di Xiamen, Nan'an, dan Taiwan; jadwalnya dapat berbeda dari ritual kuil lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（延平郡王信俗）》https://www.ihchina.cn/project_details/23890.html；福建省文化和旅游厅《福建省第四批省级非物质文化遗产名录项目名单》https://wlt.fujian.gov.cn/zwgk/sjfb/fycx/fwzwhycdbxxmml/202003/t20200319_5219576.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tidak memiliki satu tanggal masehi tetap; kegiatan mengikuti jadwal kuil dan festival lokal",
+      "asal_usul_legenda": "Zheng Chenggong adalah tokoh sejarah abad ke-17. Penghormatan yang mengangkatnya menjadi figur sakral merupakan perkembangan kepercayaan masyarakat setelah wafatnya; status spiritual tersebut dijelaskan sebagai keyakinan, bukan fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "诵读祭文（membacakan teks penghormatan atau persembahan）",
+          "daerah": "厦门延平郡王祠及相关祭祀场所"
+        },
+        {
+          "kegiatan": "搭棚唱戏（mendirikan panggung sementara dan mementaskan opera tradisional）",
+          "daerah": "厦门、泉州南安石井等地"
+        },
+        {
+          "kegiatan": "举行祝寿酬神仪式（mengadakan ritual peringatan dan penghormatan kepada figur yang disakralkan）",
+          "daerah": "各地延平郡王祠"
+        },
+        {
+          "kegiatan": "举办郑成功颂典和文艺踩街（mengadakan upacara penghormatan dan pawai seni budaya）",
+          "daerah": "厦门市思明区"
+        },
+        {
+          "kegiatan": "举行阵头表演（menampilkan kelompok seni prosesi tradisional Minnan）",
+          "daerah": "厦门及闽台相关社区"
+        },
+        {
+          "kegiatan": "举办郑成功文化节及学术交流（mengadakan festival budaya dan diskusi sejarah atau akademik）",
+          "daerah": "厦门、南安及台湾"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "沙茶面",
+          "pinyin": "shā chá miàn",
+          "id": "Mi kuah dengan saus shacha khas Xiamen; kuliner kota, bukan sajian ritual wajib.",
+          "daerah": "福建省厦门市"
+        },
+        {
+          "hanzi": "土笋冻",
+          "pinyin": "tǔ sǔn dòng",
+          "id": "Hidangan jeli laut khas pesisir Fujian selatan; hubungan dengan festival bersifat regional.",
+          "daerah": "福建省厦门市及闽南地区"
+        },
+        {
+          "hanzi": "花生汤",
+          "pinyin": "huā shēng tāng",
+          "id": "Sup manis kacang tanah yang dikenal di Xiamen; bukan persembahan khusus Yanping Junwang.",
+          "daerah": "福建省厦门市"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan ingatan kolektif, penghormatan terhadap tokoh sejarah, identitas komunitas Minnan, dan hubungan budaya lintas Selat Taiwan.",
+      "variasi_daerah": "Pusat penting berada di Xiamen dan Nan'an, Fujian, dengan hubungan kuat ke Taiwan serta komunitas Zheng di luar negeri. Isi festival, pawai, dan ritual kuil bervariasi menurut tempat."
+    },
+    {
+      "id": "FT-325",
+      "kategori": "FT",
+      "hanzi": "康定转山会",
+      "hanzi_tradisional": null,
+      "pinyin": "kāng dìng zhuǎn shān huì",
+      "arti_harfiah": "Perayaan mengelilingi gunung di Kangding",
+      "makna": "Perayaan tradisional di Kangding, Sichuan, yang berpusat pada kegiatan mengelilingi Gunung Paoma untuk berdoa dan memberi penghormatan dalam tradisi Buddha. Perayaan ini kemudian berkembang menjadi ruang pertemuan budaya, kegiatan rakyat, dan perdagangan masyarakat setempat.",
+      "asal_usul": "Tradisi ini berkaitan dengan peringatan hari lahir Buddha menurut kalender lunar pada 8 bulan keempat. Gunung Paoma sebelumnya dikenal dengan nama Tibet 拉姆则, yang bermakna gunung dewi. Catatan warisan budaya juga menyebut tradisi penghormatan kepada dewa gunung dan pacuan kuda pada masa Dinasti Qing.",
+      "contoh": [
+        {
+          "hanzi": "康定转山会在四月初八举行。",
+          "pinyin": "kāng dìng zhuǎn shān huì zài sì yuè chū bā jǔ xíng",
+          "id": "Perayaan mengelilingi gunung di Kangding diadakan pada tanggal 8 bulan keempat lunar."
+        },
+        {
+          "hanzi": "信众沿着山路转山。",
+          "pinyin": "xìn zhòng yán zhe shān lù zhuǎn shān",
+          "id": "Para penganut mengelilingi gunung mengikuti jalur pegunungan."
+        },
+        {
+          "hanzi": "节日期间还有赛马活动。",
+          "pinyin": "jié rì qī jiān hái yǒu sài mǎ huó dòng",
+          "id": "Selama perayaan juga ada kegiatan pacuan kuda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "转山",
+          "pinyin": "zhuǎn shān",
+          "id": "Berjalan mengelilingi gunung sebagai praktik penghormatan atau ziarah."
+        },
+        {
+          "hanzi": "经幡",
+          "pinyin": "jīng fān",
+          "id": "Bendera doa yang digunakan dalam tradisi Buddha Tibet."
+        },
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "Ritual memandikan rupang Buddha."
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "budaya_tradisi",
+        "agama"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menyebut 8 bulan keempat kalender lunar sebagai hari utama. Tradisi ini menggabungkan unsur keagamaan, kegiatan rakyat, pacuan kuda, pertunjukan budaya, dan perdagangan. Makna pahala dari perbuatan baik merupakan keyakinan umat, bukan klaim empiris.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（康定转山会）》https://www.ihchina.cn/project_details/15172.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei",
+      "asal_usul_legenda": "Kepercayaan bahwa pada tanggal tersebut sembilan naga memandikan Buddha merupakan narasi religius yang menjelaskan sebutan 浴佛节. Nama lama 拉姆则 dan kisah dewi gunung berasal dari tradisi budaya Tibet setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "携带经幡、转经筒等敬佛物品转山（membawa bendera doa dan roda doa ketika mengelilingi gunung）",
+          "daerah": "康定跑马山"
+        },
+        {
+          "kegiatan": "口诵佛号并按路线转山（melafalkan nama Buddha sambil mengikuti rute ziarah mengelilingi gunung）",
+          "daerah": "康定城及跑马山"
+        },
+        {
+          "kegiatan": "举行浴佛和晒佛等佛事活动（mengadakan ritual memandikan Buddha dan kegiatan menampilkan rupang atau gambar suci）",
+          "daerah": "跑马山"
+        },
+        {
+          "kegiatan": "举行赛马和踏青活动（mengadakan pacuan kuda dan rekreasi musim semi）",
+          "daerah": "跑马山"
+        },
+        {
+          "kegiatan": "举办民间文艺表演（menampilkan kesenian rakyat setempat）",
+          "daerah": "康定城区及跑马山"
+        },
+        {
+          "kegiatan": "开展商贸集市活动（mengadakan kegiatan pasar dan perdagangan selama festival）",
+          "daerah": "康定城区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "Teh mentega yang dikenal dalam kuliner Tibet; makanan regional, bukan persembahan wajib festival.",
+          "daerah": "四川省甘孜藏族自治州康定市及藏区"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "Pangan tradisional berbahan tepung jelai panggang; keterkaitan dengan festival bersifat regional.",
+          "daerah": "四川省甘孜藏族自治州及藏区"
+        },
+        {
+          "hanzi": "藏包子",
+          "pinyin": "zàng bāo zi",
+          "id": "Roti kukus isi gaya Tibet yang dikenal di wilayah setempat; bukan sajian ritual khusus.",
+          "daerah": "四川省甘孜藏族自治州"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menyatukan penghormatan religius, doa untuk keselamatan, hubungan masyarakat dengan gunung, serta interaksi antarkelompok melalui seni dan perdagangan.",
+      "variasi_daerah": "Berpusat di Kangding dan Gunung Paoma. Tradisi keagamaan mengelilingi gunung berkaitan dengan kalender Buddha, sedangkan kegiatan pacuan kuda, pertunjukan, dan pasar berkembang sebagai bagian dari perayaan masyarakat setempat."
+    }
+  ]
+}
