@@ -61,28 +61,37 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "坐巧，准备祭祀场所和节日用品（menyiapkan tempat ritual dan perlengkapan festival）",
-        "迎巧，迎请巧娘娘到供奉地点（menyambut Qiao Niangniang）",
-        "祭巧、拜巧，举行敬拜仪式（mengadakan ritual penghormatan）",
-        "娱巧，唱巧歌、跳巧舞（menyanyikan lagu dan menarikan tarian Qiqiao）",
-        "卜巧，通过传统方式祈愿（memohon harapan melalui praktik tradisional）",
-        "送巧，举行送别仪式（mengadakan upacara mengantar Qiao）"
+        {
+          "kegiatan": "坐巧，准备祭祀场所和节日用品（menyiapkan tempat ritual dan perlengkapan festival）",
+          "daerah": "西和县，甘肃省"
+        },
+        {
+          "kegiatan": "迎巧，迎请巧娘娘到供奉地点（menyambut Qiao Niangniang）",
+          "daerah": "西和县，甘肃省"
+        },
+        {
+          "kegiatan": "祭巧、拜巧，举行敬拜仪式（mengadakan ritual penghormatan）",
+          "daerah": "西和县，甘肃省"
+        },
+        {
+          "kegiatan": "娱巧，唱巧歌、跳巧舞（menyanyikan lagu dan menarikan tarian Qiqiao）",
+          "daerah": "西和县，甘肃省"
+        },
+        {
+          "kegiatan": "卜巧，通过传统方式祈愿（memohon harapan melalui praktik tradisional）",
+          "daerah": "西和县，甘肃省"
+        },
+        {
+          "kegiatan": "送巧，举行送别仪式（mengadakan upacara mengantar Qiao）",
+          "daerah": "西和县，甘肃省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "巧果",
           "pinyin": "qiǎo guǒ",
-          "id": "Kudapan tradisi Qixi/Qiqiao; bentuknya berbeda menurut daerah."
-        },
-        {
-          "hanzi": "面食",
-          "pinyin": "miàn shí",
-          "id": "Aneka makanan tepung untuk jamuan; bukan hidangan ritual wajib."
-        },
-        {
-          "hanzi": "甜酒",
-          "pinyin": "tián jiǔ",
-          "id": "Minuman fermentasi manis untuk jamuan setempat; tidak wajib di semua komunitas."
+          "id": "Kudapan yang dikenal dalam sebagian tradisi Qixi atau Qiqiao; tidak dapat dipastikan sebagai sajian khusus atau wajib dalam perayaan Xihe.",
+          "daerah": "Sebagian komunitas pelaksana tradisi 乞巧；bukan ketentuan khusus 西和县"
         }
       ],
       "makna_filosofis": "Ritual memohon kecakapan mencerminkan aspirasi perempuan terhadap keterampilan dan kehidupan yang baik. Nyanyian dan pertemuan bersama memperkuat solidaritas perempuan muda.",
@@ -147,28 +156,24 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "青年男女聚集参加节日活动（kaum muda berkumpul mengikuti festival）",
-        "通过山歌对唱交流感情（menyampaikan perasaan lewat nyanyian berbalasan）",
-        "借节日机会结识朋友（menggunakan festival untuk berkenalan）",
-        "举行地方歌唱和社交活动（mengadakan kegiatan nyanyian dan pergaulan lokal）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "油茶",
-          "pinyin": "yóu chá",
-          "id": "Sajian teh gurih di sejumlah komunitas Yao; bukan menu wajib Shuawang."
+          "kegiatan": "青年男女聚集参加节日活动（kaum muda berkumpul mengikuti festival）",
+          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
         },
         {
-          "hanzi": "糍粑",
-          "pinyin": "cí bā",
-          "id": "Kue ketan dalam jamuan masyarakat Yao; penyajian berbeda menurut daerah."
+          "kegiatan": "通过山歌对唱交流感情（menyampaikan perasaan lewat nyanyian berbalasan）",
+          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
         },
         {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Arak beras untuk jamuan tradisional; bukan menu wajib yang dirinci sumber."
+          "kegiatan": "借节日机会结识朋友（menggunakan festival untuk berkenalan）",
+          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
+        },
+        {
+          "kegiatan": "举行地方歌唱和社交活动（mengadakan kegiatan nyanyian dan pergaulan lokal）",
+          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Nyanyian berbalasan memperlihatkan pentingnya komunikasi, pergaulan, dan pilihan pasangan. Pertemuan berkala membantu menjaga hubungan antarkelompok dan meneruskan lagu rakyat.",
       "variasi_daerah": "Sumber nasional menyebut praktik komunitas Yao tanpa menetapkan satu lokasi atau tata acara seragam."
     },
@@ -231,27 +236,45 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "全家团聚，共同准备节日食品（keluarga berkumpul menyiapkan makanan）",
-        "祭拜祖先，并为祖坟除草扫墓（menghormati leluhur dan membersihkan makam keluarga）",
-        "制作松糕、打糕和新米饭（membuat songpyeon, kue ketan tumbuk, dan nasi beras baru）",
-        "品尝新米酒，庆祝秋收（menikmati arak beras baru dan merayakan panen）",
-        "举行农乐舞、赏月和传统游戏（mengadakan tarian nongak, menikmati bulan, dan permainan tradisional）"
+        {
+          "kegiatan": "全家团聚，共同准备节日食品（keluarga berkumpul menyiapkan makanan）",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+        },
+        {
+          "kegiatan": "祭拜祖先，并为祖坟除草扫墓（menghormati leluhur dan membersihkan makam keluarga）",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+        },
+        {
+          "kegiatan": "制作松糕、打糕和新米饭（membuat songpyeon, kue ketan tumbuk, dan nasi beras baru）",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+        },
+        {
+          "kegiatan": "品尝新米酒，庆祝秋收（menikmati arak beras baru dan merayakan panen）",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+        },
+        {
+          "kegiatan": "举行农乐舞、赏月和传统游戏（mengadakan tarian nongak, menikmati bulan, dan permainan tradisional）",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "松糕",
           "pinyin": "sōng gāo",
-          "id": "Kue beras ketan khas Chuseok."
+          "id": "Kue beras ketan khas Chuseok.",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
         },
         {
           "hanzi": "打糕",
           "pinyin": "dǎ gāo",
-          "id": "Kue ketan yang ditumbuk hingga kenyal."
+          "id": "Kue ketan yang ditumbuk hingga kenyal.",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
         },
         {
           "hanzi": "新米饭",
           "pinyin": "xīn mǐ fàn",
-          "id": "Nasi dari beras hasil panen baru."
+          "id": "Nasi dari beras hasil panen baru.",
+          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
         }
       ],
       "makna_filosofis": "Perayaan menghubungkan syukur atas panen dengan ingatan leluhur dan keutuhan keluarga. Hidangan dari hasil panen baru melambangkan berbagi berkah.",
@@ -264,8 +287,8 @@
       "hanzi_tradisional": null,
       "pinyin": "yán biān cháo xiǎn zú lǎo nián jié",
       "arti_harfiah": "Hari Lansia masyarakat Korea di Yanbian",
-      "makna": "Hari penghormatan kepada warga lanjut usia yang ditetapkan Prefektur Otonom Korea Yanbian pada 15 Agustus setiap tahun sejak 1982. Keluarga dan komunitas menyampaikan penghormatan kepada orang tua, mengunjungi lansia, menyiapkan jamuan, dan mengadakan kegiatan sosial. Ini adalah penetapan lokal modern yang berakar pada nilai penghormatan kepada orang tua, bukan festival kuno seluruh masyarakat Korea.",
-      "asal_usul": "Pada 1982, pemerintah Yanbian menetapkan 15 Agustus sebagai 老人节 dengan merujuk pada kebiasaan masyarakat setempat menghormati dan merawat orang tua. Penetapan ini memperkuat tradisi sosial yang telah ada dan mendorong kegiatan di tingkat keluarga serta komunitas.",
+      "makna": "Hari penghormatan kepada warga lanjut usia yang diperingati setiap 15 Agustus kalender Masehi di Prefektur Otonom Korea Yanbian. Perkembangan perayaannya berkaitan dengan pembentukan asosiasi lansia di Dongshengyong pada 1982; penetapan 15 Agustus sebagai 老人节 untuk tingkat prefektur dilakukan pada 1984. Keluarga dan komunitas menyampaikan penghormatan kepada orang tua, mengunjungi lansia, menyiapkan jamuan, dan mengadakan kegiatan sosial. Ini adalah penetapan lokal modern, bukan festival kuno seluruh masyarakat Korea.",
+      "asal_usul": "Pada 1982, asosiasi lansia dibentuk di Dongshengyong dan kegiatan perayaan lokal mulai berkembang. Pada 1984, pemerintah Prefektur Otonom Korea Yanbian menetapkan 15 Agustus sebagai 老人节 untuk wilayah prefektur. Kedua tahun tersebut merujuk pada peristiwa berbeda dan tidak boleh disatukan sebagai satu tanggal penetapan.",
       "contoh": [
         {
           "hanzi": "延边老年节定在八月十五日。",
@@ -306,35 +329,50 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya 15 Agustus kalender Masehi, bukan tanggal lunar. Ditetapkan pemerintah Yanbian pada 1982; bukan festival kuno atau hari libur nasional seluruh Tiongkok.",
+      "catatan": "Tanggalnya 15 Agustus kalender Masehi, bukan tanggal lunar. Tahun 1982 berkaitan dengan pembentukan asosiasi lansia di Dongshengyong dan perkembangan awal perayaan lokal; penetapan 老人节 untuk tingkat Prefektur Yanbian dilakukan pada 1984. Bukan festival kuno atau hari libur nasional seluruh Tiongkok.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "吉林省民族事务委员会《延边老年节》https://mw.jl.gov.cn/xwzx/wjdt/202508/t20250814_9303673.html；吉林省人力资源和社会保障厅《延边州社保协会“8.15”老年节走访慰问离退休老人》https://jlsi.jl.gov.cn/tpxw/201008/t20100825_7152002.html；吉林省政府《龙井朝鲜族老人节》https://www.jl.gov.cn/szfzt/xwfb/xwfbh/2019/2016sejesschy_158680/wzzb/201908/t20190809_6528986.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "15 Agustus setiap tahun sejak penetapan lokal pada 1982.",
+      "tanggal_masehi_kira_kira": "15 Agustus setiap tahun; penetapan untuk tingkat Prefektur Yanbian dilakukan pada 1984.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "向家中长辈问候并表达敬意（menyampaikan salam dan penghormatan kepada orang tua）",
-        "走访社区中的高龄老人（mengunjungi para lansia di lingkungan komunitas）",
-        "由年轻人准备饭菜并照顾老人（kaum muda menyiapkan makanan dan melayani lansia）",
-        "举办文艺演出和社区联欢活动（mengadakan pertunjukan seni dan pertemuan komunitas）"
+        {
+          "kegiatan": "向家中长辈问候并表达敬意（menyampaikan salam dan penghormatan kepada orang tua）",
+          "daerah": "延边朝鲜族自治州，吉林省"
+        },
+        {
+          "kegiatan": "走访社区中的高龄老人（mengunjungi para lansia di lingkungan komunitas）",
+          "daerah": "延边朝鲜族自治州，吉林省"
+        },
+        {
+          "kegiatan": "由年轻人准备饭菜并照顾老人（kaum muda menyiapkan makanan dan melayani lansia）",
+          "daerah": "延边朝鲜族自治州，吉林省"
+        },
+        {
+          "kegiatan": "举办文艺演出和社区联欢活动（mengadakan pertunjukan seni dan pertemuan komunitas）",
+          "daerah": "延边朝鲜族自治州，吉林省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "打糕",
           "pinyin": "dǎ gāo",
-          "id": "Kue ketan tumbuk dalam jamuan Korea Yanbian; bukan makanan wajib hari lansia."
+          "id": "Kue ketan tumbuk dalam jamuan Korea Yanbian; bukan makanan wajib hari lansia.",
+          "daerah": "延边朝鲜族自治州，吉林省"
         },
         {
           "hanzi": "米肠",
           "pinyin": "mǐ cháng",
-          "id": "Sosis beras khas kuliner Korea di Yanbian; dapat disajikan dalam jamuan."
+          "id": "Sosis beras khas kuliner Korea di Yanbian; dapat disajikan dalam jamuan.",
+          "daerah": "延边朝鲜族自治州，吉林省"
         },
         {
           "hanzi": "参鸡汤",
           "pinyin": "shēn jī tāng",
-          "id": "Sup ayam ginseng yang dikenal dalam kuliner Korea; bukan menu wajib."
+          "id": "Sup ayam ginseng yang dikenal dalam kuliner Korea; bukan menu wajib.",
+          "daerah": "延边朝鲜族自治州，吉林省"
         }
       ],
       "makna_filosofis": "Hari ini menegaskan penghormatan kepada orang tua sebagai tanggung jawab antargenerasi dan mengubah bakti keluarga menjadi kepedulian sosial.",
@@ -399,27 +437,45 @@
       "tanggal_masehi_kira_kira": "Umumnya awal Mei di Raohe, mengikuti pembukaan sungai dan kondisi es.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行祭江仪式，感谢江河的馈赠（menghormati sungai dan berterima kasih atas hasil alamnya）",
-        "举行醒网仪式，准备新一季捕鱼（menyiapkan jaring untuk musim tangkap baru）",
-        "祈求风调雨顺、渔业丰收和百姓安康（memohon cuaca baik, hasil perikanan, dan keselamatan warga）",
-        "展示赫哲族渔猎文化和传统技艺（menampilkan budaya perikanan-perburuan dan keterampilan Hezhe）",
-        "开展民俗体验和特色饮食展示（mengadakan pengalaman budaya dan pameran makanan khas）"
+        {
+          "kegiatan": "举行祭江仪式，感谢江河的馈赠（menghormati sungai dan berterima kasih atas hasil alamnya）",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
+        },
+        {
+          "kegiatan": "举行醒网仪式，准备新一季捕鱼（menyiapkan jaring untuk musim tangkap baru）",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
+        },
+        {
+          "kegiatan": "祈求风调雨顺、渔业丰收和百姓安康（memohon cuaca baik, hasil perikanan, dan keselamatan warga）",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
+        },
+        {
+          "kegiatan": "展示赫哲族渔猎文化和传统技艺（menampilkan budaya perikanan-perburuan dan keterampilan Hezhe）",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
+        },
+        {
+          "kegiatan": "开展民俗体验和特色饮食展示（mengadakan pengalaman budaya dan pameran makanan khas）",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "鱼肉粥",
           "pinyin": "yú ròu zhōu",
-          "id": "Bubur ikan dalam tradisi pangan nelayan; bukan hidangan wajib ritual."
+          "id": "Bubur ikan dalam tradisi pangan nelayan; bukan hidangan wajib ritual.",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
         },
         {
           "hanzi": "烤鱼",
           "pinyin": "kǎo yú",
-          "id": "Ikan panggang yang dikenal dalam kuliner masyarakat Hezhe."
+          "id": "Ikan panggang yang dikenal dalam kuliner masyarakat Hezhe.",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
         },
         {
           "hanzi": "鱼松",
           "pinyin": "yú sōng",
-          "id": "Olahan ikan kering berserat yang dikenal dalam tradisi pangan Hezhe."
+          "id": "Olahan ikan kering berserat yang dikenal dalam tradisi pangan Hezhe.",
+          "daerah": "四排赫哲族乡，饶河县，黑龙江省"
         }
       ],
       "makna_filosofis": "Ritual pembukaan sungai mengungkapkan rasa hormat terhadap alam dan kesadaran bahwa kehidupan bergantung pada keseimbangan sungai. Persiapan jaring bersama menegaskan kerja kolektif.",
