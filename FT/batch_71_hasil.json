@@ -1,0 +1,433 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-351",
+      "kategori": "FT",
+      "hanzi": "瑶族祝著节",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú zhù zhuó jié",
+      "arti_harfiah": "Festival Zhuzhuo masyarakat Yao.",
+      "makna": "Perayaan masyarakat Yao di kawasan aliran Sungai Hongshui untuk menghormati leluhur pencipta 密洛陀, memohon berkah, merayakan hasil pertanian, dan mempererat hubungan antarkampung. Tradisi ini menggabungkan ritual leluhur, tabuhan genderang perunggu, nyanyian, tarian, serta permainan rakyat.",
+      "asal_usul": "Sumber Warisan Budaya Takbenda Tiongkok mencatat festival ini telah memiliki sejarah lebih dari seribu tahun dan terbentuk dari penghormatan leluhur serta alam. Catatan sejarah seperti 《桂海虞衡志》《岭外代答》《宋史》 dan 《白山司志》 disebut memuat kegiatan terkait festival. Wilayah inti berada di Bama, Dahua, dan Du'an, Guangxi; perayaan paling menonjol tercatat di desa-desa Yao kawasan Dongshan, Bama.",
+      "contoh": [
+        {
+          "hanzi": "瑶族祝著节是红水河流域的重要传统节日。",
+          "pinyin": "yáo zú zhù zhuó jié shì hóng shuǐ hé liú yù de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Zhuzhuo masyarakat Yao merupakan perayaan tradisional penting di kawasan Sungai Hongshui."
+        },
+        {
+          "hanzi": "人们在节日期间祭拜始祖密洛陀。",
+          "pinyin": "rén men zài jié rì qī jiān jì bài shǐ zǔ mì luò tuó",
+          "id": "Masyarakat menghormati leluhur pencipta Miluotuo selama festival."
+        },
+        {
+          "hanzi": "年轻人敲铜鼓、唱歌并参加射弩活动。",
+          "pinyin": "nián qīng rén qiāo tóng gǔ chàng gē bìng cān jiā shè nǔ huó dòng",
+          "id": "Kaum muda menabuh genderang perunggu, bernyanyi, dan mengikuti kegiatan memanah dengan busur silang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "密洛陀",
+          "pinyin": "mì luò tuó",
+          "id": "Leluhur pencipta dalam tradisi dan epos lisan masyarakat Yao di kawasan Hongshui."
+        },
+        {
+          "hanzi": "卜机",
+          "pinyin": "bǔ jī",
+          "id": "Tetua atau pemimpin ritual yang memimpin upacara Zhuzhuo."
+        },
+        {
+          "hanzi": "细话歌",
+          "pinyin": "xì huà gē",
+          "id": "Bentuk nyanyian lisan tradisional yang dilantunkan dalam perayaan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama ditetapkan pada hari ke-29 bulan kelima lunar, sehingga tanggal_lunar adalah 五月廿九. Perayaan berlangsung sekitar tiga hari. Upacara publik utama di kawasan yang didokumentasikan berlangsung di Gunung Fanling, Dongshan, Kabupaten Bama; desa lain dapat memiliki rincian pelaksanaan berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《瑶族祝著节》 https://www.ihchina.cn/project_details/23609.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月廿九",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: epos 《密洛陀》 menceritakan 密洛陀 memberikan genderang perunggu dan seekor kucing kepada putra ketiganya. Dengan menabuh genderang untuk mengusir burung dan binatang serta memanfaatkan kucing untuk menangkap tikus ladang, sang putra memperoleh panen baik, lalu mengadakan perayaan untuk berterima kasih kepada ibunya. Kisah ini menjelaskan makna bakti dan syukur dalam festival sebagai tradisi lisan, bukan laporan sejarah yang dapat diverifikasi seluruh rinciannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "男女老少穿着民族盛装，背铜鼓并携带供品，到山上举行祭天地和纪念密洛陀的公祭",
+          "daerah": "广西河池市巴马瑶族自治县东山乡番岭山一带"
+        },
+        {
+          "kegiatan": "由当地德高望重的长者卜机主持祭祀仪式",
+          "daerah": "巴马县㟖山、长洞、江团、卡桥等瑶族村寨"
+        },
+        {
+          "kegiatan": "敲击铜鼓并诵唱《密洛陀》，讲述创世与迁徙故事",
+          "daerah": "红水河流域瑶族村寨，巴马番岭山活动尤具代表性"
+        },
+        {
+          "kegiatan": "举行打陀螺、射弩等传统体育活动",
+          "daerah": "巴马瑶族祝著节会场"
+        },
+        {
+          "kegiatan": "演唱细话歌、跳舞并与周边民族群众交流",
+          "daerah": "巴马、大化、都安等瑶族自治县及周边村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival ini menegaskan bakti kepada leluhur, rasa syukur atas alam dan hasil kerja, serta kewajiban mengingat jasa generasi terdahulu. Keterlibatan komunitas lintas desa dan etnis juga memperkuat ingatan kolektif serta identitas masyarakat Yao.",
+      "variasi_daerah": "Tradisi tersebar di Bama, Dahua, Du'an, Donglan, Fengshan, Mashan, Long'an, dan Pingguo. Upacara di desa-desa kawasan Gunung Fanling, Dongshan, Bama, dikenal paling menonjol; jangan menganggap seluruh desa memiliki susunan ritual yang persis sama."
+    },
+    {
+      "id": "FT-352",
+      "kategori": "FT",
+      "hanzi": "壮族侬峒节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhuàng zú nóng dòng jié",
+      "arti_harfiah": "Festival Nongdong masyarakat Zhuang.",
+      "makna": "Perayaan masyarakat Zhuang yang diselenggarakan berdasarkan satuan komunitas 峒, yakni ruang permukiman dan pertanian-irigasi setempat. Kegiatannya mencakup ritual memohon hasil panen, pertemuan antarkampung, nyanyian berbalas, perdagangan, olahraga tradisional, dan hiburan rakyat.",
+      "asal_usul": "Tradisi ini tumbuh dari kehidupan agraris masyarakat Zhuang dan pola kerja sama antarpermukiman. Sumber Warisan Budaya Takbenda Tiongkok menjelaskan bahwa kegiatan berlangsung secara kolektif menurut satuan 峒 dan mewarisi budaya persawahan yang kuat. Pelaksanaan tradisional juga mengatur giliran waktu antarkampung agar warga dapat menghadiri perayaan di beberapa komunitas.",
+      "contoh": [
+        {
+          "hanzi": "壮族侬峒节以村峒为单位举行。",
+          "pinyin": "zhuàng zú nóng dòng jié yǐ cūn dòng wéi dān wèi jǔ xíng",
+          "id": "Festival Nongdong masyarakat Zhuang diselenggarakan berdasarkan satuan komunitas desa atau dong."
+        },
+        {
+          "hanzi": "春季侬峒节常常祈求风调雨顺。",
+          "pinyin": "chūn jì nóng dòng jié cháng cháng qí qiú fēng tiáo yǔ shùn",
+          "id": "Nongdong musim semi sering disertai doa agar cuaca mendukung dan hujan turun tepat."
+        },
+        {
+          "hanzi": "青年男女在坡地对唱山歌。",
+          "pinyin": "qīng nián nán nǚ zài pō dì duì chàng shān gē",
+          "id": "Pemuda dan pemudi saling berbalas nyanyian gunung di lereng."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "峒",
+          "pinyin": "dòng",
+          "id": "Satuan ruang permukiman dan kawasan pertanian-irigasi yang menjadi dasar penyelenggaraan festival."
+        },
+        {
+          "hanzi": "头峒",
+          "pinyin": "tóu dòng",
+          "id": "Nongdong awal yang umumnya diselenggarakan pada bulan pertama lunar untuk memohon hasil pertanian yang baik."
+        },
+        {
+          "hanzi": "尾峒",
+          "pinyin": "wěi dòng",
+          "id": "Nongdong akhir yang umumnya berlangsung pada masa tanam padi dan menjadi ruang pertemuan kaum muda."
+        }
+      ],
+      "tema": [
+        "kerja",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal lunar tunggal. Festival umumnya berlangsung pada musim semi, paling sering antara bulan pertama hingga keempat lunar; sebagian kecil diadakan pada musim gugur. Hari pelaksanaan ditentukan menurut kesepakatan komunitas 峒 masing-masing. Pada bulan pertama, 头峒 berkaitan dengan awal musim tanam dan doa panen; pada bulan ketiga atau keempat, 尾峒 berkaitan dengan masa tanam padi dan pertemuan kaum muda. Wilayah terdokumentasi meliputi Longzhou, Daxin, Tiandeng, Jiangzhou di Chongzuo, Guangxi, serta Funing, Yunnan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《壮族侬峒节》 https://www.ihchina.cn/project_details/23610.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "umumnya sekitar Februari–Mei; sebagian perayaan berlangsung pada musim gugur",
+      "asal_usul_legenda": "Sumber resmi yang ditelaah menjelaskan sejarah sosial dan fungsi agraris 侬峒节, tetapi tidak mencatat satu legenda asal-usul khusus yang dapat dipastikan. Karena itu, entri ini tidak menambahkan cerita supernatural atau kisah pendiri yang tidak didukung dokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行求务仪式，向神灵祈求风调雨顺和农业丰收",
+          "daerah": "广西崇左市龙州、大新等地的头峒活动"
+        },
+        {
+          "kegiatan": "由布匠、乜相等仪式专家主持祭祀程序",
+          "daerah": "壮族侬峒节举办的各个峒"
+        },
+        {
+          "kegiatan": "青年男女在坡地对唱山歌、结识朋友",
+          "daerah": "广西龙州、大新等地的尾峒活动"
+        },
+        {
+          "kegiatan": "亲戚朋友聚会，并开展商品贸易",
+          "daerah": "广西崇左市龙州、 大新、天等、江州等县区"
+        },
+        {
+          "kegiatan": "举办舞龙舞狮、抢花炮、抛绣球和打陀螺等活动",
+          "daerah": "各地侬峒节会场，具体项目依社区安排而异"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penyelenggaraan berbasis komunitas mencerminkan gotong royong dalam kehidupan pertanian dan pengelolaan ruang desa. Pertemuan, nyanyian, serta perdagangan memperkuat hubungan sosial sekaligus meneruskan pengetahuan dan budaya lisan masyarakat Zhuang.",
+      "variasi_daerah": "Tradisi terutama tersebar di Longzhou, Daxin, Tiandeng, dan Jiangzhou di Guangxi, serta Funing di Yunnan. Bentuk 头峒 pada awal tahun lunar berorientasi pada doa pertanian dan melibatkan seluruh warga; 尾峒 pada masa tanam padi lebih menonjolkan pertemuan dan nyanyian kaum muda. Jadwal disusun bergiliran oleh masing-masing komunitas."
+    },
+    {
+      "id": "FT-353",
+      "kategori": "FT",
+      "hanzi": "元宵节（瑷珲上元节）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ài huī shàng yuán jié",
+      "arti_harfiah": "Festival Lentera (Perayaan Shangyuan Aihui).",
+      "makna": "Perayaan Festival Lentera khas Aihui, Heihe, Heilongjiang, yang memadukan tradisi masyarakat Han, Manchu, Daur, Evenki, dan Oroqen. Ciri khasnya antara lain pengangkatan pejabat lentera simbolis, arak-arakan Yangge, teka-teki, prosesi barisan, serta tradisi berguling di atas es yang secara simbolis dimaknai sebagai membuang penyakit.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok mencatat 瑷珲上元节 berkembang sejak masa Kaisar Kangxi pada Dinasti Qing dan diwariskan di Kota Aihui. Suasana perayaannya juga direkam dalam puisi 《艾河元夕竹枝词》 karya Yang Xiheng, seorang pejabat sekretariat kekaisaran pada masa Qing. Tradisi ini tumbuh dari pertemuan kebiasaan berbagai kelompok etnis yang hidup di tepi Sungai Heilongjiang.",
+      "conto例": [
+        {
+          "hanzi": "瑷珲上元节融合了多个民族的节庆文化。",
+          "pinyin": "ài huī shàng yuán jié róng hé le duō gè mín zú de jié qìng wén huà",
+          "id": "Perayaan Shangyuan Aihui memadukan budaya festival dari berbagai kelompok etnis."
+        },
+        {
+          "hanzi": "正月十五晚上，秧歌队在街巷中表演。",
+          "pinyin": "zhēng yuè shí wǔ wǎn shàng yāng gē duì zài jiē xiàng zhōng biǎo yǎn",
+          "id": "Pada malam tanggal lima belas bulan pertama lunar, kelompok Yangge tampil di jalan dan gang."
+        },
+        {
+          "hanzi": "滚冰卖病寓意把疾病留在过去的一年。",
+          "pinyin": "gǔn bīng mài bìng yù yì bǎ jí bìng liú zài guò qù de yì nián",
+          "id": "Tradisi berguling di atas es dan 'menjual penyakit' melambangkan meninggalkan penyakit pada tahun sebelumnya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "立灯官",
+          "pinyin": "lì dēng guān",
+          "id": "Tradisi mengangkat pejabat lentera simbolis yang memimpin urusan perayaan."
+        },
+        {
+          "hanzi": "闹秧歌",
+          "pinyin": "nào yāng gē",
+          "id": "Pertunjukan tari dan arak-arakan rakyat Yangge selama perayaan."
+        },
+        {
+          "hanzi": "滚冰卖病",
+          "pinyin": "gǔn bīng mài bìng",
+          "id": "Tradisi meluncur atau berguling di tepian es sambil menyerukan 'menjual penyakit' sebagai simbol membuang kesialan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal inti 元宵节 adalah hari ke-15 bulan pertama lunar, sehingga tanggal_lunar ditulis 正月十五. Kegiatan Yangge dalam tradisi Aihui mulai berlangsung sejak hari ketiga tahun baru lunar dan mencapai puncak pada malam Festival Lentera. Praktik berguling di atas es dilakukan di tepi Sungai Heilongjiang; makna 'menjual penyakit' merupakan simbol kepercayaan rakyat, bukan klaim medis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（瑷珲上元节）》 https://www.ihchina.cn/project_details/23872.html；中国非物质文化遗产网《字里识遗丨这些关于传统节日、节气的非遗项目小知识，你了解吗？》 https://www.ihchina.cn/project_details/31285.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: dalam penjelasan tradisional setempat, pada masa kantor pemerintahan menghentikan kegiatan sekitar Tahun Baru, warga mengangkat 灯官 sebagai pemimpin simbolis selama perayaan. Prosesi ini berkembang menjadi arak-arakan dengan panji, tandu, pengawal, dan lampion berbentuk hewan serta wadah hasil panen. Sumber resmi menyajikannya sebagai penjelasan adat; tidak ada dasar untuk memperlakukannya sebagai penggantian pemerintahan yang sesungguhnya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行立灯官和布阵容仪式，由灯官乘轿出场，队伍前有大旗和红色招牌",
+          "daerah": "黑龙江省黑河市爱辉区瑷珲镇"
+        },
+        {
+          "kegiatan": "从正月初三开始闹秧歌，上元节晚饭后达到高潮",
+          "daerah": "瑷珲镇街巷及当地官府、商户周边"
+        },
+        {
+          "kegiatan": "举行抹花谜等民间谜语活动",
+          "daerah": "瑷珲上元节活动场所"
+        },
+        {
+          "kegiatan": "灯官队伍中展示猫灯、虎灯和五谷瓶等灯彩",
+          "daerah": "瑷珲镇传统灯官巡游队伍"
+        },
+        {
+          "kegiatan": "在黑龙江岸边举行滚冰卖病活动",
+          "daerah": "黑龙江省爱辉区瑷珲镇江岸"
+        },
+        {
+          "kegiatan": "开展迎神赛社等传统民俗活动",
+          "daerah": "瑷珲及历史上瑷珲城所辖区域"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "节庆通过灯官、灯彩和秧歌表达对新年顺遂、五谷丰登的期盼；滚冰卖病则以象征性仪式表达辞旧迎新、祈愿健康的愿望。多民族共同参与体现了边疆社区长期交往形成的文化包容性。",
+      "variasi_daerah": "Tradisi khusus ini berpusat di Aihui, Heihe, Heilongjiang, dan tidak boleh digeneralisasi sebagai bentuk Festival Lentera di seluruh Tiongkok. Unsur multietnisnya mencerminkan sejarah interaksi Han, Manchu, Daur, Evenki, dan Oroqen di kawasan tersebut."
+    },
+    {
+      "id": "FT-354",
+      "kategori": "FT",
+      "hanzi": "端午节（西塞神舟会）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié xī sài shén zhōu huì",
+      "arti_harfiah": "Festival Duanwu (Perayaan Kapal Sakral Xisai).",
+      "makna": "Tradisi Duanwu masyarakat Desa Daoshifu, Distrik Xisaishan, Huangshi, Hubei. Warga membuat kapal ritual 神舟, mengadakan pertunjukan opera Chu, ritual pemberkatan, arak-arakan dari rumah ke rumah, dan akhirnya melepas kapal ke Sungai Yangtze. Kapal tersebut secara simbolis membawa pergi wabah, penyakit, dan bencana serta menjadi sarana doa keselamatan komunitas.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut perayaan ini memiliki sejarah lebih dari seribu tahun dan diselenggarakan secara swadaya oleh masyarakat. Tradisi ini berpusat pada ritual pengusiran penyakit dan permohonan keselamatan. Hubungannya dengan kisah peringatan Qu Yuan semakin ditekankan setelah legenda Qu Yuan dikaitkan dengan Festival Duanwu; sumber membedakan lapisan makna tersebut dari fungsi ritual pengusiran wabah yang lebih menonjol dalam 神舟会.",
+      "contoh": [
+        {
+          "hanzi": "西塞神舟会是黄石端午节的重要民俗活动。",
+          "pinyin": "xī sài shén zhōu huì shì huáng shí duān wǔ jié de zhòng yào mín sú huó dòng",
+          "id": "Perayaan Kapal Sakral Xisai merupakan kegiatan tradisi rakyat penting dalam Festival Duanwu di Huangshi."
+        },
+        {
+          "hanzi": "村民从农历四月初八开始扎制神舟。",
+          "pinyin": "cūn mín cóng nóng lì sì yuè chū bā kāi shǐ zā zhì shén zhōu",
+          "id": "Warga mulai merakit kapal sakral sejak tanggal delapan bulan keempat lunar."
+        },
+        {
+          "hanzi": "五月十八日，人们把神舟送入长江。",
+          "pinyin": "wǔ yuè shí bā rì rén men bǎ shén zhōu sòng rù cháng jiāng",
+          "id": "Pada tanggal delapan belas bulan kelima lunar, masyarakat melepas kapal sakral ke Sungai Yangtze."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "神舟",
+          "pinyin": "shén zhōu",
+          "id": "Kapal ritual yang dibuat untuk membawa pergi unsur buruk secara simbolis."
+        },
+        {
+          "hanzi": "开光",
+          "pinyin": "kāi guāng",
+          "id": "Ritual pemberkatan atau penyucian simbolis sebelum benda ritual digunakan."
+        },
+        {
+          "hanzi": "打醮",
+          "pinyin": "dǎ jiào",
+          "id": "Rangkaian upacara Taois yang melibatkan doa dan persembahan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pembuatan kapal dimulai pada tanggal delapan bulan keempat lunar. Kapal diberkati pada tengah malam tanggal lima bulan kelima; masa perayaan utama berlangsung sekitar tanggal 15–18 bulan kelima. Tanggal inti pelepasan kapal ke Sungai Yangtze adalah 五月十八. Seluruh rangkaian yang didokumentasikan berlangsung sekitar 40 hari; tanggal lunar di sini merujuk pada hari puncak, bukan seluruh durasi kegiatan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（西塞神舟会）》 https://www.ihchina.cn/project_details/14913；中国非物质文化遗产网《玉粽袭香千舸竞 艾叶黄酒可驱邪——概说端午习俗》 https://www.ihchina.cn/Article/Index/detail?id=9967",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月十八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: masyarakat memaknai kapal ritual sebagai sarana mengantar pergi wabah, penyakit, dan unsur buruk dari lingkungan mereka. Sumber resmi menghubungkan perkembangan perayaan dengan tradisi pengusiran wabah dan doa keselamatan; kisah Qu Yuan kemudian menjadi lapisan makna tambahan dalam perayaan Duanwu setempat. Penjelasan ini merupakan makna ritual dan tradisi rakyat, bukan peristiwa literal yang dapat dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行开工仪式并扎制装饰精美的神舟",
+          "daerah": "湖北省黄石市西塞山区道士袱村，自农历四月初八开始"
+        },
+        {
+          "kegiatan": "由道士在农历五月初五子时主持神舟开光仪式",
+          "daerah": "道士袱村神舟会相关场所"
+        },
+        {
+          "kegiatan": "连续演出楚剧大戏，四乡民众前来许愿祈福",
+          "daerah": "道士袱村神舟会会场，农历五月十五至十八前后"
+        },
+        {
+          "kegiatan": "五月十六举行神舟巡游，居民在门前悬挂菖蒲艾叶并设香案祭拜",
+          "daerah": "道士袱村及巡游经过的村民住宅"
+        },
+        {
+          "kegiatan": "五月十七夜为神舟点燃长明灯并通宵打醮守夜",
+          "daerah": "道士袱村神舟会会场"
+        },
+        {
+          "kegiatan": "五月十八由青壮年抬送神舟入长江，沿江船只鸣炮送行",
+          "daerah": "湖北省黄石市长江沿岸及神舟入江处"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Prosesi kapal menyatakan harapan kolektif agar penyakit dan bencana menjauh, sementara doa bersama memperkuat rasa tanggung jawab serta solidaritas warga. Tradisi ini juga melestarikan keterampilan pembuatan kapal ritual, seni pertunjukan, dan praktik keagamaan lokal.",
+      "variasi_daerah": "Tradisi ini secara khusus berpusat di Desa Daoshifu, Distrik Xisaishan, Huangshi, Hubei. Jangan menyamakan 神舟会 dengan perlombaan perahu naga biasa: kapal ritual dibuat untuk prosesi dan pelepasan, bukan untuk kompetisi mendayung."
+    },
+    {
+      "id": "FT-355",
+      "kategori": "FT",
+      "hanzi": "端午节（五大连池药泉会）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié wǔ dà lián chí yào quán huì",
+      "arti_harfiah": "Festival Duanwu (Perayaan Mata Air Obat Wudalianchi).",
+      "makna": "Perayaan Duanwu multietnis di kawasan mata air Wudalianchi, Heilongjiang, yang juga dikenal sebagai 圣水节 atau Festival Air Suci. Masyarakat Daur, Oroqen, Mongolia, Manchu, dan Han berkumpul untuk melakukan ritual penghormatan ovoo, mengambil air tengah malam, kegiatan di alam terbuka, pertunjukan rakyat, dan doa keselamatan.",
+      "asal_usul": "Menurut dokumentasi Warisan Budaya Takbenda Tiongkok, lebih dari dua ratus tahun lalu seorang pemburu Daur menemukan mata air di kaki Gunung Yaoquan yang dipercaya masyarakat memiliki khasiat bagi kesehatan. Nama tempat 药泉 kemudian berkembang dari mata air tersebut. Sejak itu, masyarakat berbagai kelompok etnis berkumpul di sekitar mata air pada masa Festival Duanwu untuk berdoa dan melakukan kegiatan bersama.",
+      "contoh": [
+        {
+          "hanzi": "五大连池药泉会又称圣水节。",
+          "pinyin": "wǔ dà lián chí yào quán huì yòu chēng shèng shuǐ jié",
+          "id": "Perayaan Mata Air Obat Wudalianchi juga disebut Festival Air Suci."
+        },
+        {
+          "hanzi": "人们在五月初四清晨祭敖包。",
+          "pinyin": "rén men zài wǔ yuè chū sì qīng chén jì áo bāo",
+          "id": "Masyarakat melakukan penghormatan kepada ovoo pada pagi hari tanggal empat bulan kelima lunar."
+        },
+        {
+          "hanzi": "午夜时分，大家到泉边取子夜水。",
+          "pinyin": "wǔ yè shí fēn dà jiā dào quán biān qǔ zǐ yè shuǐ",
+          "id": "Pada tengah malam, masyarakat mengambil air tengah malam di tepi mata air."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "药泉",
+          "pinyin": "yào quán",
+          "id": "Mata air mineral yang menjadi pusat perayaan di kawasan Wudalianchi."
+        },
+        {
+          "hanzi": "圣水节",
+          "pinyin": "shèng shuǐ jié",
+          "id": "Nama lain Perayaan Mata Air Obat Wudalianchi, secara harfiah Festival Air Suci."
+        },
+        {
+          "hanzi": "子夜水",
+          "pinyin": "zǐ yè shuǐ",
+          "id": "Air yang diambil pada tengah malam menjelang atau saat hari Duanwu."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung di sekitar Festival Duanwu. Kegiatan yang tercatat dimulai pada tanggal empat bulan kelima lunar: pagi hari祭敖包, malam api unggun, dan pengambilan 子夜水 pada tengah malam menuju tanggal lima. Kegiatan berlanjut pada tanggal lima dan enam bulan kelima. Karena festival ini merupakan tradisi lokal yang terikat pada Duanwu, tanggal inti ditulis 五月初五; rentang kegiatan lokal dijelaskan terpisah.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（五大连池药泉会）》 https://www.ihchina.cn/project_details/14920.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: mata air di kaki Gunung Yaoquan dipercaya memiliki khasiat untuk memulihkan kesehatan setelah ditemukan oleh pemburu Daur. Kepercayaan terhadap air tersebut menjadi salah satu dasar masyarakat berkumpul untuk mengambil air dan berdoa pada masa Duanwu. Sumber resmi mencatat kisah penemuan mata air ini sebagai asal tradisi; klaim khasiatnya dijelaskan sebagai kepercayaan masyarakat, bukan penilaian medis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "清晨举行祭敖包仪式",
+          "daerah": "五大连池药泉山，农历五月初四"
+        },
+        {
+          "kegiatan": "傍晚在药泉边点燃篝火，载歌载舞",
+          "daerah": "五大连池南北药泉周边，农历五月初四"
+        },
+        {
+          "kegiatan": "在初四子夜至初五凌晨到泉边抢取子夜水",
+          "daerah": "五大连池药泉及药泉河沿岸"
+        },
+        {
+          "kegiatan": "踏青、折柳采蒿、以露水洗脸，并举行抹黑祈福活动",
+          "daerah": "五大连池地区，农历五月初五清晨"
+        },
+        {
+          "kegiatan": "举行射猎饮泉象征仪式和泉湖灯会",
+          "daerah": "药泉湖及五大连池镇周边，农历五月初五"
+        },
+        {
+          "kegiatan": "举行洗眼明目、钟灵庙会、黑龙庙会和弃石祛病等活动",
+          "daerah": "二龙眼泉、钟灵寺及三池子南岸，农历五月初六"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perayaan ini mengekspresikan harapan akan kesehatan dan keselamatan melalui hubungan simbolis dengan air, gunung, dan alam. Pertemuan berbagai kelompok etnis juga memperlihatkan tradisi hidup berdampingan dan berbagi ruang budaya di wilayah perbatasan Heilongjiang.",
+      "variasi_daerah": "Tradisi berpusat di Wudalianchi, khususnya Nanquan, Beiquan, Gunung Yaoquan, dan Sungai Yaoquan. Unsur ritual dan pertunjukan berlangsung di titik-titik berbeda dalam kawasan tersebut; tradisi ini tidak mewakili semua perayaan Duanwu atau semua komunitas Daur, Oroqen, Mongolia, Manchu, dan Han."
+    }
+  ]
+}
