@@ -374,7 +374,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-100_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-106_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -477,6 +477,11 @@
       "FT-099",
       "FT-100",
       "FT-101",
+      "FT-102",
+      "FT-103",
+      "FT-104",
+      "FT-105",
+      "FT-106",
       "FT-107",
       "FT-108",
       "FT-113",
@@ -720,16 +725,18 @@
         "relation_id": "SEM-010",
         "ids": [
           "FT-251",
-          "FT-113"
+          "FT-113",
+          "FT-106"
         ],
         "names": [
           "瑶族洗泥节",
-          "水族洗澡节"
+          "水族洗澡节",
+          "藏族沐浴节"
         ],
         "classification": "similar_wording_distinct_rituals",
         "confidence": "tinggi",
-        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks.",
-        "recommendation": "Pertahankan sebagai tradisi berbeda. Jangan menyamakan hanya berdasarkan unsur kata 洗."
+        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks. FT-106 藏族沐浴节 juga menggunakan praktik mandi bersama sebagai inti perayaan, tetapi berbeda dari FT-113 yang berlangsung di mata air panas Yangchang pada 六月初六 dan dari FT-251 yang berakar pada berakhirnya kerja musim tanam masyarakat 勾蓝瑶. FT-106 berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, berkaitan dengan kemunculan bintang tertentu dan tradisi 嘎玛日吉. Kesamaan aktivitas membersihkan/mandi hanya menjadi relasi tematik; komunitas, kalender, lokasi, dan makna ritual tidak sama.",
+        "recommendation": "Pertahankan FT-251, FT-113, dan FT-106 sebagai tradisi lokal yang berbeda. Hubungkan hanya melalui tema mandi atau pembersihan tubuh; jangan menyatukan identitas festival, kalender, komunitas, atau penjelasan khasiat air."
       },
       {
         "relation_id": "SEM-011",
@@ -1213,7 +1220,7 @@
       "additional_high_confidence_duplicates_confirmed": 0,
       "parent_or_local_variant_relations": 7,
       "similar_but_distinct_relations": 30,
-      "note": "Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 meninjau kembali hubungan festival kalender umum, tradisi api, tradisi agraris, dan festival komunitas. Hubungan baru SEM-037 mencatat kesamaan simbol api antara火把节 dan tradisi penghormatan api yang berbeda. Tidak ditemukan duplikasi identitas baru dalam kelompok yang diperiksa. Pemeriksaan FT-096–FT-100 menambahkan FT-096 dan FT-099 ke SEM-035; FT-098 dan FT-100 diperiksa tanpa relasi spesifik yang cukup kuat."
+      "note": "Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 meninjau kembali hubungan festival kalender umum, tradisi api, tradisi agraris, dan festival komunitas. Hubungan baru SEM-037 mencatat kesamaan simbol api antara火把节 dan tradisi penghormatan api yang berbeda. Tidak ditemukan duplikasi identitas baru dalam kelompok yang diperiksa. Pemeriksaan FT-096–FT-100 menambahkan FT-096 dan FT-099 ke SEM-035; FT-098 dan FT-100 diperiksa tanpa relasi spesifik yang cukup kuat. Pemeriksaan FT-102–FT-106 menambahkan FT-106 藏族沐浴节 ke SEM-010 sebagai tradisi mandi yang berhubungan secara tematik tetapi berbeda identitas; FT-102–FT-105 tidak memiliki hubungan spesifik yang cukup kuat untuk dicatat."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
@@ -1223,10 +1230,10 @@
       "Hubungan tematik seperti panen baru, hutan keramat, penghormatan gunung, dan pertemuan nyanyian menunjukkan kesamaan fungsi budaya, bukan bukti bahwa tradisi tersebut memiliki asal-usul atau identitas yang sama.",
       "Batch 61–68, yaitu FT-301–FT-340, telah diperiksa secara terarah pada identitas, lokasi, objek penghormatan, tanggal, dan rangkaian kegiatan. Pemeriksaan ini tidak menggantikan verifikasi sumber primer untuk setiap detail historis.",
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu.",
-      "Per 2026-12-12, 201 ID telah diperiksa satu per satu secara terarah; 139 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
+      "Per 2026-12-12, 206 ID telah diperiksa satu per satu secara terarah; 134 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
     ],
-    "reviewed_id_count": 201,
-    "semantic_review_status": "targeted_review_extended_through_FT-100_with_gaps"
+    "reviewed_id_count": 206,
+    "semantic_review_status": "targeted_review_extended_through_FT-106_with_gaps"
   },
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 197 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-081–FT-089, FT-091, dan FT-093–FT-095. FT-090 dan FT-092 telah diperiksa sebelumnya; masih ada ID berlubang yang belum diperiksa. Ini bukan sertifikasi audit menyeluruh."
+  "coverage_note": "Pemeriksaan semantik terarah mencatat 206 dari 340 ID telah diperiksa satu per satu; 134 ID belum diperiksa. Relasi semantik tercatat: 37. Pemindaian nama awal bukan audit semantik menyeluruh."
 }
