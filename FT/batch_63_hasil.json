@@ -329,23 +329,6 @@
       "arti_harfiah": "Ritual penghormatan kepada Dewa Pasang",
       "makna": "Tradisi kepercayaan di Haining, Zhejiang, yang menghormati 潮神 atau dewa yang dikaitkan dengan gelombang pasang Sungai Qiantang. Praktiknya memiliki bentuk upacara resmi dan persembahan rakyat di kuil, tanggul, atau rumah.",
       "asal_usul": "Kepercayaan kepada 潮神 berkembang seiring kehidupan masyarakat di sekitar Sungai Qiantang dan kebutuhan menghadapi pasang serta kerusakan tanggul. Salah satu tokoh yang paling dikenal sebagai 潮神 ialah 伍子胥. Catatan tertulis mengenai persembahan di Haining telah ditemukan dalam karya 程珌 dari masa Song Selatan.",
-      "conto例": [
-        {
-          "hanzi": "海宁有祭祀潮神的传统。",
-          "pinyin": "hǎi níng yǒu jì sì cháo shén de chuán tǒng",
-          "id": "Haining memiliki tradisi menghormati Dewa Pasang."
-        },
-        {
-          "hanzi": "人们在海神庙举行祭典。",
-          "pinyin": "rén men zài hǎi shén miào jǔ xíng jì diǎn",
-          "id": "Masyarakat mengadakan upacara di Kuil Dewa Laut."
-        },
-        {
-          "hanzi": "渔民和船工也会举行民间祭祀。",
-          "pinyin": "yú mín hé chuán gōng yě huì jǔ xíng mín jiān jì sì",
-          "id": "Nelayan dan pekerja perahu juga mengadakan persembahan rakyat."
-        }
-      ],
       "kata_kunci": [
         {
           "hanzi": "潮神",
@@ -424,7 +407,24 @@
         }
       ],
       "makna_filosofis": "Ritual merekam hubungan erat masyarakat pesisir dengan kekuatan alam yang sulit dikendalikan. Tradisi ini juga menjadi ungkapan harapan atas keselamatan warga, perahu, nelayan, dan tanggul.",
-      "variasi_daerah": "Tradisi terdokumentasi di Haining, khususnya Yanguan. Bentuk resmi, persembahan rumah, persembahan di tanggul, dan persembahan komunitas nelayan memiliki tata cara dan konteks berbeda."
+      "variasi_daerah": "Tradisi terdokumentasi di Haining, khususnya Yanguan. Bentuk resmi, persembahan rumah, persembahan di tanggul, dan persembahan komunitas nelayan memiliki tata cara dan konteks berbeda.",
+      "contoh": [
+        {
+          "hanzi": "海宁有祭祀潮神的传统。",
+          "pinyin": "hǎi níng yǒu jì sì cháo shén de chuán tǒng",
+          "id": "Haining memiliki tradisi menghormati Dewa Pasang."
+        },
+        {
+          "hanzi": "人们在海神庙举行祭典。",
+          "pinyin": "rén men zài hǎi shén miào jǔ xíng jì diǎn",
+          "id": "Masyarakat mengadakan upacara di Kuil Dewa Laut."
+        },
+        {
+          "hanzi": "渔民和船工也会举行民间祭祀。",
+          "pinyin": "yú mín hé chuán gōng yě huì jǔ xíng mín jiān jì sì",
+          "id": "Nelayan dan pekerja perahu juga mengadakan persembahan rakyat."
+        }
+      ]
     },
     {
       "id": "FT-315",
