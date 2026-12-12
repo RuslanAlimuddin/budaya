@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-141",
+      "kategori": "FT",
+      "hanzi": "黄帝陵祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "huáng dì líng jì diǎn",
+      "arti_harfiah": "Upacara Penghormatan di Makam Huangdi.",
+      "makna": "Tradisi penghormatan kepada Huangdi di kompleks makamnya, Huangling, Shaanxi. Bentuknya mencakup公祭 (upacara resmi) dan民祭 (penghormatan masyarakat), dengan musik, pembacaan teks, dan persembahan.",
+      "asal_usul": "Penghormatan kepada Huangdi tercatat dalam sumber sejarah kuno dan berkembang menjadi tata ritual resmi serta praktik masyarakat. Proyek ini masuk daftar warisan budaya takbenda nasional pada 2006.",
+      "contoh": [
+        {
+          "hanzi": "黄帝陵祭典通常在清明节举行。",
+          "pinyin": "huáng dì líng jì diǎn tōng cháng zài qīng míng jié jǔ xíng",
+          "id": "Upacara di Makam Huangdi biasanya dilaksanakan saat Qingming."
+        },
+        {
+          "hanzi": "人们通过祭典缅怀黄帝。",
+          "pinyin": "rén men tōng guò jì diǎn miǎn huái huáng dì",
+          "id": "Masyarakat mengenang Huangdi melalui upacara."
+        },
+        {
+          "hanzi": "公祭仪式包括敬献花篮和恭读祭文。",
+          "pinyin": "gōng jì yí shì bāo kuò jìng xiàn huā lán hé gōng dú jì wén",
+          "id": "Upacara resmi mencakup persembahan bunga dan pembacaan teks ritual."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "公祭",
+          "pinyin": "gōng jì",
+          "id": "upacara penghormatan resmi"
+        },
+        {
+          "hanzi": "民祭",
+          "pinyin": "mín jì",
+          "id": "penghormatan yang dilakukan masyarakat"
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "teks yang dibacakan dalam upacara"
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara resmi tahunan di Huangling dilaksanakan sekitar Qingming, yaitu istilah matahari (节气), bukan tanggal tetap kalender lunar. Karena itu tanggal_lunar wajib null. 民祭 juga dapat berlangsung sekitar Qingming atau Chongyang, sesuai kebiasaan kelompok pelaksana.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 黄帝陵祭典: https://www.ihchina.cn/project_details/14975.html ; 陕西省人民政府, 黄帝陵保护条例: https://www.shaanxi.gov.cn/zfxxgk/zcwjk/dfxfg/202507/W020250724597985609207.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar Qingming, umumnya awal April; tanggal Gregorian mengikuti istilah matahari dan berubah setiap tahun.",
+      "asal_usul_legenda": "Huangdi dipandang sebagai figur leluhur dalam narasi budaya. Kisah mitologis tentang asal-usul peradaban perlu dibedakan dari bukti sejarah yang dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peserta berdiri tertib dan pemimpin upacara mengambil tempat di paviliun persembahan.",
+          "daerah": "Makam Huangdi, Huangling, Yan'an, Shaanxi"
+        },
+        {
+          "kegiatan": "Musik ritual dimainkan dan karangan bunga dipersembahkan.",
+          "daerah": "Kompleks makam Huangdi, Huangling"
+        },
+        {
+          "kegiatan": "Teks penghormatan dibacakan, kemudian peserta melakukan penghormatan bersama.",
+          "daerah": "Kompleks makam Huangdi, Huangling"
+        },
+        {
+          "kegiatan": "Masyarakat mengadakan民祭 pada periode Qingming atau Chongyang sesuai kebiasaan kelompoknya.",
+          "daerah": "Kabupaten Huangling dan komunitas peserta"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "油糕",
+          "pinyin": "yóu gāo",
+          "id": "kue goreng dari tepung yang dikenal di Shaanxi utara; bukan persembahan wajib.",
+          "daerah": "Shaanxi utara"
+        },
+        {
+          "hanzi": "黄馍馍",
+          "pinyin": "huáng mó mo",
+          "id": "roti kukus millet yang dikenal di kawasan Shaanbei.",
+          "daerah": "Shaanbei, Shaanxi"
+        },
+        {
+          "hanzi": "羊肉泡馍",
+          "pinyin": "yáng ròu pào mó",
+          "id": "hidangan roti pipih dengan kuah daging kambing khas Shaanxi.",
+          "daerah": "Shaanxi"
+        }
+      ],
+      "makna_filosofis": "Ritual ini membangun ingatan bersama tentang leluhur budaya dan penghormatan lintas generasi. Makna identitas kebangsaan merupakan tafsir sosial modern yang menyertai tradisi.",
+      "variasi_daerah": "Entri ini merujuk pada makam di Huangling, Shaanxi. Upacara Huangdi di Xinzheng, Henan, dan Jinyun, Zhejiang memiliki lokasi serta tata penyelenggaraan tersendiri."
+    },
+    {
+      "id": "FT-142",
+      "kategori": "FT",
+      "hanzi": "炎帝陵祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "yán dì líng jì diǎn",
+      "arti_harfiah": "Upacara Penghormatan di Makam Yandi.",
+      "makna": "Tradisi ritual di kompleks makam Yandi Shennong, Yanling, Hunan. Tata penghormatan mencakup persembahan, pembacaan teks, musik, dan bentuk ritual lokal yang dikenal sebagai文祭、物祭、炎祭、乐祭 dan龙祭.",
+      "asal_usul": "Penghormatan kepada Yandi telah lama berkembang dalam tradisi masyarakat. Catatan warisan budaya takbenda menyebut pemujaan Yandi telah menjadi kebiasaan sejak masa Han; upacara di Yanling terdaftar sebagai warisan budaya takbenda nasional pada 2006.",
+      "contoh": [
+        {
+          "hanzi": "炎帝陵位于湖南省炎陵县。",
+          "pinyin": "yán dì líng wèi yú hú nán shěng yán líng xiàn",
+          "id": "Makam Yandi terletak di Kabupaten Yanling, Provinsi Hunan."
+        },
+        {
+          "hanzi": "祭典包括多种传统仪式。",
+          "pinyin": "jì diǎn bāo kuò duō zhǒng chuán tǒng yí shì",
+          "id": "Upacara mencakup berbagai ritual tradisional."
+        },
+        {
+          "hanzi": "人们在祭典中表达敬意。",
+          "pinyin": "rén men zài jì diǎn zhōng biǎo dá jìng yì",
+          "id": "Masyarakat menyampaikan penghormatan dalam upacara."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "炎帝",
+          "pinyin": "yán dì",
+          "id": "Kaisar Yan, tokoh leluhur dalam mitologi dan tradisi sejarah"
+        },
+        {
+          "hanzi": "神农氏",
+          "pinyin": "shén nóng shì",
+          "id": "Shennong, figur budaya yang dikaitkan dengan pertanian dan tanaman"
+        },
+        {
+          "hanzi": "告祭",
+          "pinyin": "gào jì",
+          "id": "ritual penyampaian laporan atau penghormatan"
+        }
+      ],
+      "tema": [
+        "alam",
+        "kesehatan",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara ini tidak memiliki satu tanggal lunar tahunan yang konsisten untuk semua bentuk pelaksanaannya. Ritual resmi dan kegiatan masyarakat dapat dijadwalkan oleh penyelenggara; hari pelaksanaan dipilih secara lokal/kelembagaan, sehingga tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 炎帝陵祭典: https://www.ihchina.cn/Article/Index/detail?id=14978 ; 湖南省文化和旅游厅, 关于祭祀炎帝陵典礼日期的答复: https://whhlyt.hunan.gov.cn/whhlyt/rdjy/202201/t20220105_21417729.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tidak ada satu tanggal Gregorian tetap; jadwal upacara resmi ditentukan penyelenggara dan dapat berubah.",
+      "asal_usul_legenda": "Legenda populer menyebut Yandi Shennong mencoba tanaman untuk mengenali khasiatnya dan membantu masyarakat. Kisah tersebut merupakan tradisi mitologis, bukan laporan medis yang terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peserta melakukan penghormatan dan persembahan di kompleks makam.",
+          "daerah": "Makam Yandi, Yanling, Zhuzhou, Hunan"
+        },
+        {
+          "kegiatan": "Ritual文祭 menggunakan pembacaan teks penghormatan.",
+          "daerah": "Kompleks makam Yandi, Yanling"
+        },
+        {
+          "kegiatan": "Musik dan pertunjukan ritual menjadi bagian tata upacara setempat.",
+          "daerah": "Kompleks makam Yandi, Yanling"
+        },
+        {
+          "kegiatan": "Kegiatan peringatan publik diselenggarakan menurut keputusan pemerintah atau pengelola pada tahun terkait.",
+          "daerah": "Kabupaten Yanling, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "炎陵黄桃",
+          "pinyin": "yán líng huáng táo",
+          "id": "persik kuning khas Yanling; hasil pertanian daerah, bukan persembahan wajib.",
+          "daerah": "Yanling, Hunan"
+        },
+        {
+          "hanzi": "酃县白鹅",
+          "pinyin": "líng xiàn bái é",
+          "id": "angsa putih yang dikenal sebagai produk lokal kawasan Lingxian/Yanling.",
+          "daerah": "Yanling, Hunan"
+        },
+        {
+          "hanzi": "剁椒鱼头",
+          "pinyin": "duò jiāo yú tóu",
+          "id": "hidangan kepala ikan dengan cabai cincang populer di Hunan.",
+          "daerah": "Hunan"
+        }
+      ],
+      "makna_filosofis": "Upacara menghubungkan ingatan leluhur budaya dengan pertanian, pengobatan tradisional, dan rasa terima kasih kepada alam. Narasi asal-usul pertanian dan pengobatan tetap dikenali sebagai warisan mitologis.",
+      "variasi_daerah": "Entri ini membahas kompleks makam Yandi di Yanling, Hunan. Upacara penghormatan Yandi di lokasi lain tidak otomatis mengikuti tanggal atau tata ritual yang sama."
+    },
+    {
+      "id": "FT-143",
+      "kategori": "FT",
+      "hanzi": "东岳庙庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "dōng yuè miào miào huì",
+      "arti_harfiah": "Pasar dan Perayaan Kuil Dongyue.",
+      "makna": "Perayaan rakyat di Kuil Dongyue, Beijing, berkaitan dengan penghormatan kepada Dongyue Dadi. Tradisi menggabungkan ritual kepercayaan, kegiatan amal, pasar, pertunjukan, dan aktivitas perkumpulan masyarakat.",
+      "asal_usul": "Kuil Dongyue Beijing dibangun pada masa Yuan. Perayaan berkembang dari kegiatan keagamaan di sekitar kuil; bentuk awal muncul pada masa Yuan, terbentuk pada masa Ming, dan ramai pada masa Qing.",
+      "contoh": [
+        {
+          "hanzi": "东岳庙庙会是北京的传统民俗活动。",
+          "pinyin": "dōng yuè miào miào huì shì běi jīng de chuán tǒng mín sú huó dòng",
+          "id": "Perayaan Kuil Dongyue merupakan tradisi rakyat Beijing."
+        },
+        {
+          "hanzi": "庙会期间有民俗展览和文化活动。",
+          "pinyin": "miào huì qī jiān yǒu mín sú zhǎn lǎn hé wén huà huó dòng",
+          "id": "Selama perayaan terdapat pameran adat dan kegiatan budaya."
+        },
+        {
+          "hanzi": "过去人们到东岳庙祈福。",
+          "pinyin": "guò qù rén men dào dōng yuè miào qí fú",
+          "id": "Dahulu masyarakat datang ke Kuil Dongyue untuk memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "东岳大帝",
+          "pinyin": "dōng yuè dà dì",
+          "id": "figur yang dihormati dalam kepercayaan Tao dan rakyat"
+        },
+        {
+          "hanzi": "香会",
+          "pinyin": "xiāng huì",
+          "id": "perkumpulan yang mengorganisasi ziarah dan kegiatan amal"
+        },
+        {
+          "hanzi": "庙市",
+          "pinyin": "miào shì",
+          "id": "pasar yang berlangsung di sekitar kuil"
+        }
+      ],
+      "tema": [
+        "uang",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Secara historis, masa perayaan mencakup Tahun Baru Imlek dan tanggal 15–28 bulan ketiga lunar, dengan puncak penghormatan Dongyue Dadi pada tanggal 28. Saat ini kegiatan budaya kuil terutama diselenggarakan pada Tahun Baru Imlek. Karena entri mencakup beberapa periode historis dan praktik modern, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（东岳庙庙会）: https://www.ihchina.cn/project_details/15121.html ; 北京市民族宗教事务委员会: https://mzzjw.beijing.gov.cn/bjmz/bjdzj/zjzhjs/dj/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Periode modern terutama Tahun Baru Imlek; periode historis juga mencakup tanggal 15–28 bulan ketiga lunar.",
+      "asal_usul_legenda": "Kepercayaan populer mengaitkan Dongyue Dadi dengan pengaturan kehidupan dan kematian. Ini menggambarkan keyakinan masyarakat, bukan pernyataan faktual tentang kehidupan setelah kematian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung memasuki kompleks kuil untuk melihat bangunan dan mengikuti kegiatan budaya.",
+          "daerah": "Kuil Dongyue, Distrik Chaoyang, Beijing"
+        },
+        {
+          "kegiatan": "Dalam tradisi lama, perkumpulan香会 mengadakan kegiatan amal dan membantu pelayanan kuil.",
+          "daerah": "Kuil Dongyue, Beijing"
+        },
+        {
+          "kegiatan": "Pasar kuil menjual barang kebutuhan perayaan, kerajinan, dan makanan lokal.",
+          "daerah": "Area sekitar Kuil Dongyue, Beijing"
+        },
+        {
+          "kegiatan": "Program modern dapat mencakup pameran, ceramah, dan pengenalan budaya kuil.",
+          "daerah": "Kuil Dongyue, Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京烤鸭",
+          "pinyin": "běi jīng kǎo yā",
+          "id": "bebek panggang khas Beijing; bukan makanan wajib festival.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "驴打滚",
+          "pinyin": "lǘ dǎ gǔn",
+          "id": "kue ketan berlapis tepung kedelai yang dikenal di Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "豆汁儿",
+          "pinyin": "dòu zhīr",
+          "id": "minuman fermentasi kacang hijau khas Beijing.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Perayaan kuil memperlihatkan hubungan antara kepercayaan rakyat, ekonomi pasar, kegiatan amal, dan ruang berkumpul masyarakat kota. Bentuk modernnya menjadi sarana pendidikan budaya.",
+      "variasi_daerah": "Entri ini merujuk pada Kuil Dongyue di Chaoyang, Beijing, bukan perayaan Dongyue di kota lain."
+    },
+    {
+      "id": "FT-144",
+      "kategori": "FT",
+      "hanzi": "妙峰山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "miào fēng shān miào huì",
+      "arti_harfiah": "Perayaan Kuil Miaofengshan.",
+      "makna": "Perayaan di Gunung Miaofeng, Mentougou, Beijing, berpusat pada ziarah ke kuil Niangniang dan penghormatan kepada Bixia Yuanjun. Ciri pentingnya ialah perkumpulan香会, seni rakyat, serta penyediaan bubur dan teh bagi peziarah.",
+      "asal_usul": "Perayaan bermula pada pertengahan hingga akhir masa Ming dan mencapai puncak pada masa Qing. Setelah sempat terhenti pada abad ke-20, perayaan dipulihkan pada 1993 dan terdaftar sebagai warisan budaya takbenda nasional pada 2008.",
+      "contoh": [
+        {
+          "hanzi": "妙峰山庙会有春香和秋香两次活动。",
+          "pinyin": "miào fēng shān miào huì yǒu chūn xiāng hé qiū xiāng liǎng cì huó dòng",
+          "id": "Perayaan Miaofengshan memiliki dua periode, ziarah musim semi dan gugur."
+        },
+        {
+          "hanzi": "香会表演包括高跷和中幡。",
+          "pinyin": "xiāng huì biǎo yǎn bāo kuò gāo qiāo hé zhōng fān",
+          "id": "Pertunjukan perkumpulan ziarah mencakup egrang dan tiang bendera."
+        },
+        {
+          "hanzi": "文会为香客提供茶水和粥。",
+          "pinyin": "wén huì wèi xiāng kè tí gōng chá shuǐ hé zhōu",
+          "id": "Kelompok sipil menyediakan teh dan bubur bagi peziarah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春香",
+          "pinyin": "chūn xiāng",
+          "id": "periode ziarah musim semi"
+        },
+        {
+          "hanzi": "秋香",
+          "pinyin": "qiū xiāng",
+          "id": "periode ziarah musim gugur"
+        },
+        {
+          "hanzi": "中幡",
+          "pinyin": "zhōng fān",
+          "id": "pertunjukan mengendalikan tiang panjang berhias bendera"
+        }
+      ],
+      "tema": [
+        "persahabatan",
+        "usaha_ketekunan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung dalam dua rentang lunar: 春香 tanggal 1–15 bulan keempat, dan 秋香 tanggal 25 bulan ketujuh hingga tanggal 1 bulan kedelapan. Karena terdapat dua periode, tanggal_lunar diisi null. Tradisi ini khusus di Miaofengshan, Mentougou, Beijing.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "北京市人民政府, 妙峰山庙会: https://www.beijing.gov.cn/renwen/bjgk/mtggk/mtgfy/202304/t20230411_3003207.html ; 中国非物质文化遗产网: https://www.ihchina.cn/art/detail/id/15119.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "春香: bulan keempat lunar tanggal 1–15; 秋香: bulan ketujuh tanggal 25 hingga bulan kedelapan tanggal 1.",
+      "asal_usul_legenda": "Perayaan berpusat pada penghormatan kepada Bixia Yuanjun menurut kepercayaan rakyat setempat. Uraian ini menjelaskan praktik peserta, bukan klaim empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah mendaki jalur ziarah menuju kuil di puncak gunung.",
+          "daerah": "Miaofengshan, Mentougou, Beijing"
+        },
+        {
+          "kegiatan": "Kelompok文会 mendirikan棚茶 dan棚粥 untuk membagikan teh serta bubur.",
+          "daerah": "Jalur ziarah dan area kuil Miaofengshan"
+        },
+        {
+          "kegiatan": "Kelompok武会 menampilkan五虎棍, egrang, yangge, dan中幡.",
+          "daerah": "Kompleks kuil dan area perayaan Miaofengshan"
+        },
+        {
+          "kegiatan": "Pengurus香会 meneruskan aturan, keterampilan, dan tata pertemuan antargenerasi.",
+          "daerah": "Komunitas香会 di Mentougou dan Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京豆汁儿",
+          "pinyin": "běi jīng dòu zhīr",
+          "id": "minuman fermentasi kacang hijau khas Beijing; bukan sajian wajib kuil.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "艾窝窝",
+          "pinyin": "ài wō wo",
+          "id": "kue ketan berisi manisan yang dikenal dalam kuliner Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "驴打滚",
+          "pinyin": "lǘ dǎ gǔn",
+          "id": "jajanan ketan berlapis tepung kedelai khas Beijing.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Tradisi menonjolkan gotong royong melalui penyediaan makanan dan minuman bagi peziarah, sekaligus menjaga seni pertunjukan, organisasi warga, dan pewarisan keterampilan.",
+      "variasi_daerah": "Entri ini khusus Miaofengshan di Mentougou, Beijing. Jangan menyamakan jadwal dan kelompok seni di sini dengan Yajishan."
+    },
+    {
+      "id": "FT-145",
+      "kategori": "FT",
+      "hanzi": "丫髻山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "yā jì shān miào huì",
+      "arti_harfiah": "Perayaan Kuil Gunung Yaji.",
+      "makna": "Perayaan rakyat di Gunung Yaji, Pinggu, Beijing, berpusat pada penghormatan kepada Bixia Yuanjun dan tradisi mendaki gunung untuk berdoa. Kegiatannya meliputi ziarah, persembahan, pertunjukan seni rakyat, dan pasar kuil.",
+      "asal_usul": "Perayaan berkembang sejak masa Jiajing pada Dinasti Ming dan telah berlangsung hampir lima abad. Catatan sejarah menyebut tanggal ziarah utama tanggal 18 bulan keempat lunar; pada masa Qing, rentang perayaan diperluas.",
+      "contoh": [
+        {
+          "hanzi": "丫髻山庙会有五百多年的历史。",
+          "pinyin": "yā jì shān miào huì yǒu wǔ bǎi duō nián de lì shǐ",
+          "id": "Perayaan Kuil Gunung Yaji memiliki sejarah lebih dari lima ratus tahun."
+        },
+        {
+          "hanzi": "人们在庙会期间登山祈福。",
+          "pinyin": "rén men zài miào huì qī jiān dēng shān qí fú",
+          "id": "Masyarakat mendaki gunung untuk memohon berkah selama perayaan."
+        },
+        {
+          "hanzi": "传统花会带来民俗表演。",
+          "pinyin": "chuán tǒng huā huì dài lái mín sú biǎo yǎn",
+          "id": "Kelompok seni rakyat menghadirkan pertunjukan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "碧霞元君",
+          "pinyin": "bì xiá yuán jūn",
+          "id": "figur dewi dalam tradisi Tao dan kepercayaan rakyat"
+        },
+        {
+          "hanzi": "朝山",
+          "pinyin": "cháo shān",
+          "id": "ziarah dengan mendaki gunung menuju tempat suci"
+        },
+        {
+          "hanzi": "花会",
+          "pinyin": "huā huì",
+          "id": "kelompok pertunjukan seni rakyat"
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "anak",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Periode berbeda menurut zaman: sumber sejarah menyebut tanggal 18 bulan keempat lunar sebagai hari utama pada masa Ming; pada masa Qing, perayaan diperluas menjadi tanggal 1–18 atau 1–20 bulan keempat. Praktik kontemporer dapat memiliki jadwal berbeda. Karena rentang dan perubahan historis, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 丫髻山庙会: https://www.ihchina.cn/project_details/23879.html ; 北京市人民政府, 平谷非遗: https://www.beijing.gov.cn/renwen/bjgk/pggk/pgfy/202206/t20220621_2748015.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan keempat lunar; tanggal utama historis 18; periode kemudian umumnya tanggal 1–18 atau 1–20, bergantung zaman dan penyelenggaraan.",
+      "asal_usul_legenda": "Kepercayaan populer mengaitkan Bixia Yuanjun dengan perlindungan dan keselamatan. Ini menggambarkan keyakinan peserta, bukan klaim empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah mendaki jalur gunung untuk mengunjungi kuil dan melakukan penghormatan.",
+          "daerah": "Gunung Yaji, Liudian, Pinggu, Beijing"
+        },
+        {
+          "kegiatan": "Kelompok花会 menampilkan tari, musik, dan pertunjukan rakyat.",
+          "daerah": "Area kuil dan lapangan perayaan Gunung Yaji"
+        },
+        {
+          "kegiatan": "Peserta mengikuti kegiatan祈福 dan persembahan menurut tata setempat.",
+          "daerah": "Kompleks kuil Gunung Yaji"
+        },
+        {
+          "kegiatan": "Pasar kuil menyediakan makanan, hasil pertanian, dan kerajinan bagi pengunjung.",
+          "daerah": "Kawasan kaki Gunung Yaji, Pinggu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "平谷大桃",
+          "pinyin": "píng gǔ dà táo",
+          "id": "persik besar khas Pinggu yang terkenal sebagai hasil pertanian daerah.",
+          "daerah": "Pinggu, Beijing"
+        },
+        {
+          "hanzi": "平谷核桃",
+          "pinyin": "píng gǔ hé táo",
+          "id": "kenari yang dihasilkan di kawasan Pinggu.",
+          "daerah": "Pinggu, Beijing"
+        },
+        {
+          "hanzi": "豆腐脑",
+          "pinyin": "dòu fu nǎo",
+          "id": "hidangan tahu lembut dengan kuah atau saus yang dikenal di Beijing utara.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Perayaan menjadi ruang pertemuan lintas generasi dan wilayah, memperkuat identitas lokal melalui ziarah, seni pertunjukan, perdagangan, dan kerja sukarela.",
+      "variasi_daerah": "Entri ini merujuk pada Gunung Yaji di Liudian, Pinggu, Beijing. Walau sama-sama di Beijing dan sama-sama庙会, tradisi ini berbeda dari Miaofengshan dalam lokasi, sejarah, tanggal, dan kelompok seni."
+    }
+  ]
+}
