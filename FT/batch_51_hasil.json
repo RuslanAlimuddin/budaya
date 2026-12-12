@@ -1,0 +1,425 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-251",
+      "kategori": "FT",
+      "hanzi": "瑶族洗泥节",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú xǐ ní jié",
+      "arti_harfiah": "Festival Membersihkan Lumpur masyarakat Yao",
+      "makna": "洗泥节 adalah perayaan agraris masyarakat 平地瑶, terutama komunitas 勾蓝瑶 di Jiangyong, Hunan. Perayaan berlangsung setelah pekerjaan musim semi selesai, sebagai waktu beristirahat, berkumpul kembali dengan keluarga, menerima kerabat, dan merayakan berakhirnya masa kerja di ladang. Kegiatan khasnya meliputi ritual penghormatan, 洗泥摸鱼, jamuan, dan pertunjukan budaya.",
+      "asal_usul": "Menurut penjelasan sejarah lokal, dahulu sebagian warga tinggal di pondok ladang selama masa sibuk bertani karena sawah jauh dari desa. Setelah musim tanam selesai, mereka membersihkan lumpur dari kaki dan pulang berkumpul dengan keluarga. Kebiasaan itu berkembang menjadi perayaan desa; kisah asal ini merupakan penjelasan tradisi lokal, bukan bukti bahwa semua komunitas Yao menjalankan festival yang sama.",
+      "contoh": [
+        {
+          "hanzi": "洗泥节在春耕结束后举行。",
+          "pinyin": "xǐ ní jié zài chūn gēng jié shù hòu jǔ xíng",
+          "id": "Festival Xini diadakan setelah pekerjaan musim tanam semi selesai."
+        },
+        {
+          "hanzi": "村民在池塘里摸鱼。",
+          "pinyin": "cūn mín zài chí táng lǐ mō yú",
+          "id": "Warga desa menangkap ikan dengan meraba-raba di kolam."
+        },
+        {
+          "hanzi": "亲友聚在一起吃饭。",
+          "pinyin": "qīn yǒu jù zài yì qǐ chī fàn",
+          "id": "Kerabat dan teman berkumpul untuk makan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "洗泥",
+          "pinyin": "xǐ ní",
+          "id": "Membersihkan lumpur."
+        },
+        {
+          "hanzi": "摸鱼",
+          "pinyin": "mō yú",
+          "id": "Menangkap ikan dengan meraba di air."
+        },
+        {
+          "hanzi": "勾蓝瑶",
+          "pinyin": "gōu lán yáo",
+          "id": "Komunitas Yao Goulanyao di Jiangyong, Hunan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dirayakan terutama oleh komunitas 勾蓝瑶 pada tanggal 13 bulan kelima lunar setelah musim tanam semi. Kegiatan modern dapat mencakup pertunjukan dan atraksi wisata; jangan menganggap seluruh acara kontemporer sebagai ritual lama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "湖南省人民政府《洗泥节》https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685345.html ; 湖南省人民政府《瑶寨欢腾“洗泥节”》https://www.hunan.gov.cn/hnszf/hnyw/jdt2/202606/t20260629_34014851.html ; 湖南省文化和旅游厅《永州市江永勾蓝瑶寨欢迎“新瑶民”共度佳节》https://whhlyt.hunan.gov.cn/whhlyt/news/tpxw/201909/t20190910_5481342.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "五月十三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "春耕结束后择日或按传统日期举行节庆（mengadakan perayaan setelah pekerjaan musim tanam semi selesai）",
+        "举行拜门楼、祭谷神等传统礼仪（melakukan penghormatan di gerbang desa dan ritual kepada dewa padi）",
+        "在浅水池塘中洗泥、摸鱼（membersihkan lumpur dan menangkap ikan di kolam dangkal）",
+        "摆设洗泥宴，邀请亲友团聚（mengadakan jamuan Xini dan mengundang kerabat）",
+        "安排瑶歌、长鼓舞等文化活动（menampilkan nyanyian Yao dan tarian genderang panjang）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "苦瓜酿",
+          "pinyin": "kǔ guā niàng",
+          "id": "Pare isi yang disebut sebagai hidangan jamuan setempat."
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang lazim dalam jamuan masyarakat Yao."
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "id": "Ikan hasil kegiatan摸鱼 atau hidangan jamuan; bukan sajian wajib semua desa."
+        }
+      ],
+      "makna_filosofis": "Festival ini menandai peralihan dari kerja pertanian yang intensif menuju masa istirahat dan pertemuan keluarga. Kegiatan menangkap ikan menjadi permainan kolektif sekaligus simbol harapan akan hasil panen yang baik.",
+      "variasi_daerah": "Tradisi paling dikenal di 勾蓝瑶寨, 兰溪瑶族乡, 江永县, Hunan. Catatan pemerintah menyebut tradisi tersebar pada sejumlah desa 平地瑶 di perbatasan Hunan-Guangxi-Guangdong, tetapi pelaksanaan yang masih terpelihara paling jelas di Goulanyao."
+    },
+    {
+      "id": "FT-252",
+      "kategori": "FT",
+      "hanzi": "仡佬族敬雀节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú jìng què jié",
+      "arti_harfiah": "Festival Penghormatan Burung masyarakat Gelao",
+      "makna": "敬雀节, juga disebut 敬鹰节, adalah perayaan tradisional komunitas Gelao di Desa Yaoshang, Pingshan, Shiqian, Guizhou. Ritual berpusat pada penghormatan kepada elang atau burung keramat dan leluhur, serta harapan agar burung tidak merusak tanaman dan hasil pertanian tetap baik. Perayaan memiliki ritual keluarga kecil dan upacara besar yang diselenggarakan secara berkala.",
+      "asal_usul": "Tradisi lokal mengisahkan seekor elang membawa tanaman obat ketika desa mengalami wabah, lalu masyarakat mengadakan penghormatan tahunan sebagai ungkapan terima kasih. Cerita tersebut merupakan legenda asal-usul yang hidup dalam komunitas, bukan catatan medis atau bukti sejarah terverifikasi. Tradisi ini tercatat sebagai warisan budaya takbenda tingkat provinsi Guizhou.",
+      "contoh": [
+        {
+          "hanzi": "仡佬族敬雀节在农历二月初一举行。",
+          "pinyin": "gē lǎo zú jìng què jié zài nóng lì èr yuè chū yī jǔ xíng",
+          "id": "Festival Jingque masyarakat Gelao diadakan pada hari pertama bulan kedua lunar."
+        },
+        {
+          "hanzi": "人们向神鹰和祖先敬香。",
+          "pinyin": "rén men xiàng shén yīng hé zǔ xiān jìng xiāng",
+          "id": "Orang-orang mempersembahkan dupa kepada elang keramat dan leluhur."
+        },
+        {
+          "hanzi": "村民把糍粑放在田边供鸟食用。",
+          "pinyin": "cūn mín bǎ cí bā fàng zài tián biān gòng niǎo shí yòng",
+          "id": "Warga meletakkan kue ci ba di tepi ladang sebagai makanan burung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敬雀节",
+          "pinyin": "jìng què jié",
+          "id": "Festival penghormatan burung."
+        },
+        {
+          "hanzi": "敬鹰",
+          "pinyin": "jìng yīng",
+          "id": "Menghormati elang."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Penganan ketan tumbuk yang digunakan sebagai persembahan atau makanan."
+        }
+      ],
+      "tema": [
+        "hewan",
+        "alam",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Lokasi tradisi yang terdokumentasi adalah 尧上村, 坪山乡, 石阡县. Tanggal ritual tradisional disebut 农历二月初一. Siklus dua belas tahunan untuk祭祀 besar (tahun ayam) dan ritual kecil tahunan harus dibedakan. Cerita elang penyelamat merupakan legenda lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "贵州广播电视台《大美非遗丨仡佬族敬雀节：流传千年的古老节日》https://www.gzstv.com/a/d31ba7edba28446588dd45cf5513ee4e ; 铜仁市人民政府《2024年石阡仡佬“敬雀节”迎春活动将于本周末开幕》https://www.tongren.gov.cn/2024/0308/314703.shtml ; 国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月初一",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "家中长者带领家人向神鹰和祖先敬香祈愿（anggota keluarga dipimpin tetua untuk memberi dupa dan menyampaikan harapan kepada elang keramat serta leluhur）",
+        "准备酒、肉、豆腐等祭品（menyiapkan arak, daging, tahu, dan persembahan lain）",
+        "把糍粑放在树枝或田边供鸟取食（meletakkan kue ci ba di ranting atau tepi ladang agar dimakan burung）",
+        "鸡年举行村寨或同姓家族的大祭（pada tahun Ayam mengadakan upacara besar tingkat desa atau kelompok marga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang disiapkan sebagai persembahan."
+        },
+        {
+          "hanzi": "豆腐",
+          "pinyin": "dòu fu",
+          "id": "Tahu yang termasuk bahan persembahan menurut catatan lokal."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat disajikan dalam ritual."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mengekspresikan rasa terima kasih kepada alam dan penghormatan terhadap kehidupan burung. Pantangan menyakiti burung mencerminkan etika ekologis komunitas, meskipun keyakinan mengenai burung keramat tetap ditempatkan sebagai kepercayaan budaya.",
+      "variasi_daerah": "Tradisi ini secara khusus bertahan di 尧上仡佬族村寨, 石阡县, Guizhou. Sumber lokal menyebut ritual keluarga setiap tahun dan upacara besar pada siklus tahun Ayam; bentuk festival wisata masa kini dapat menambahkan pertunjukan baru."
+    },
+    {
+      "id": "FT-253",
+      "kategori": "FT",
+      "hanzi": "布依族祭老人房",
+      "hanzi_tradisional": null,
+      "pinyin": "bù yī zú jì lǎo rén fáng",
+      "arti_harfiah": "Ritual Penghormatan Rumah Leluhur masyarakat Bouyei",
+      "makna": "祭老人房 adalah ritual leluhur komunitas Bouyei di sejumlah desa di Luoping, Yunnan. 老人房 merupakan bangunan tradisional yang berfungsi sebagai tempat pemujaan leluhur dan ruang ritual bersama. Pada hari yang ditentukan menurut siklus kalender tradisional, para lelaki desa berkumpul untuk memberikan persembahan dan menghormati leluhur.",
+      "asal_usul": "Ritual ini terkait dengan struktur sosial desa dan kepercayaan leluhur masyarakat Bouyei. Bangunan 老人房 dipelihara sebagai tempat sakral dan menjadi pusat upacara komunal. Dokumentasi warisan budaya di Laze Village, Lubuge, menyebut hari ritual dipilih pada hari 卯 pertama di bulan kedua lunar; rincian ini tidak otomatis berlaku bagi semua desa Bouyei.",
+      "contoh": [
+        {
+          "hanzi": "老人房是布依族祭祖的场所。",
+          "pinyin": "lǎo rén fáng shì bù yī zú jì zǔ de chǎng suǒ",
+          "id": "Rumah Laoren adalah tempat masyarakat Bouyei melakukan penghormatan leluhur."
+        },
+        {
+          "hanzi": "村里的男人一起参加祭祀。",
+          "pinyin": "cūn lǐ de nán rén yì qǐ cān jiā jì sì",
+          "id": "Para lelaki desa bersama-sama mengikuti ritual."
+        },
+        {
+          "hanzi": "祭祀活动由村寨共同准备。",
+          "pinyin": "jì sì huó dòng yóu cūn zhài gòng tóng zhǔn bèi",
+          "id": "Kegiatan ritual dipersiapkan bersama oleh warga desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "老人房",
+          "pinyin": "lǎo rén fáng",
+          "id": "Bangunan ritual leluhur masyarakat Bouyei."
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "Menghormati atau melakukan persembahan kepada leluhur."
+        },
+        {
+          "hanzi": "卯日",
+          "pinyin": "mǎo rì",
+          "id": "Hari Mao dalam siklus dua belas cabang bumi."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi spesifik Laze Village menyebut hari 卯 pertama pada bulan kedua lunar. Sumber umum NEAC juga mencatat ritual 二月二 di sebagian wilayah Bouyei Yunnan, tetapi jangan menyamakan semua kalender desa atau menganggap tradisi ini masih dijalankan seragam di seluruh kelompok Bouyei.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "云南非物质文化遗产保护网《鲁布革乡腊者村布依族传统文化保护区》https://www.ynich.cn/item/75.html ; 国家民族事务委员会《风俗习惯：布依族》https://www.neac.gov.cn/seac/ztzl/byz/fsxg.shtml ; 国家语言资源监测与研究民族语言中心《布依族习俗》https://nmlr.muc.edu.cn/info/1120/1351.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月首个卯日",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "全村共同维护老人房等祭祖建筑（warga desa bersama-sama memelihara bangunan ritual leluhur）",
+        "由村中男性成员参加祭老人房仪式（anggota lelaki desa mengikuti ritual penghormatan Rumah Laoren）",
+        "按村寨规约准备祭品和仪式用品（menyiapkan persembahan dan perlengkapan menurut aturan desa）",
+        "祭祀结束后按当地习惯处理供品（mengelola persembahan setelah ritual menurut kebiasaan setempat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang lazim dalam ritual dan jamuan Bouyei."
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "Daging ayam yang disebut dalam sebagian persembahan leluhur."
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "Daging babi yang dapat disiapkan sebagai persembahan di sejumlah desa."
+        }
+      ],
+      "makna_filosofis": "Ritual ini menegaskan penghormatan terhadap leluhur dan tanggung jawab bersama dalam menjaga ruang sakral desa. Ia juga menunjukkan bahwa bangunan tradisional dapat berfungsi sebagai pusat ingatan dan tata kehidupan komunitas.",
+      "variasi_daerah": "Rincian tentang 老人房 paling jelas terdokumentasi di 腊者村, 鲁布革乡, 罗平县, Yunnan. Ritual desa lain dapat memiliki nama, hari, dan susunan persembahan yang berbeda."
+    },
+    {
+      "id": "FT-254",
+      "kategori": "FT",
+      "hanzi": "仡佬族祭山节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú jì shān jié",
+      "arti_harfiah": "Festival Penghormatan Gunung masyarakat Gelao",
+      "makna": "祭山节 adalah ritual desa masyarakat Gelao untuk menghormati dewa gunung dan memohon keselamatan, kesuburan lahan, serta hasil pertanian. Di banyak komunitas Gelao, ritual ini dilaksanakan pada tanggal tiga bulan ketiga lunar dan melibatkan warga desa, dengan peserta laki-laki menurut dokumentasi etnografi tertentu. Bentuk upacara berbeda antardaerah.",
+      "asal_usul": "Ritual berkembang dari hubungan masyarakat pegunungan dengan hutan, sumber air, lahan pertanian, dan keyakinan terhadap kekuatan pelindung alam. Penghormatan kepada gunung juga berkaitan dengan aturan komunal untuk menjaga kawasan hutan dan tempat yang dianggap sakral. Penjelasan keagamaan dicatat sebagai kepercayaan masyarakat, bukan klaim tentang kekuatan gaib.",
+      "contoh": [
+        {
+          "hanzi": "仡佬族有三月三祭山的习俗。",
+          "pinyin": "gē lǎo zú yǒu sān yuè sān jì shān de xí sú",
+          "id": "Masyarakat Gelao memiliki tradisi ritual gunung pada tanggal tiga bulan ketiga."
+        },
+        {
+          "hanzi": "村民共同举行祭山仪式。",
+          "pinyin": "cūn mín gòng tóng jǔ xíng jì shān yí shì",
+          "id": "Warga desa bersama-sama mengadakan ritual penghormatan gunung."
+        },
+        {
+          "hanzi": "各地的仪式形式有所不同。",
+          "pinyin": "gè dì de yí shì xíng shì yǒu suǒ bù tóng",
+          "id": "Bentuk ritual berbeda-beda di setiap daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祭山",
+          "pinyin": "jì shān",
+          "id": "Ritual penghormatan kepada gunung."
+        },
+        {
+          "hanzi": "山神",
+          "pinyin": "shān shén",
+          "id": "Dewa atau roh pelindung gunung dalam kepercayaan rakyat."
+        },
+        {
+          "hanzi": "寨规",
+          "pinyin": "zhài guī",
+          "id": "Aturan adat yang berlaku dalam komunitas desa."
+        }
+      ],
+      "tema": [
+        "alam",
+        "moral",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber NEAC menyebut banyak komunitas Gelao menjalankan 祭山 pada 三月初三, kecuali beberapa wilayah seperti Guanling dan Qinglong. Umumnya kegiatan melibatkan laki-laki dan dapat dilakukan secara komunal. Jangan menganggap seluruh komunitas memiliki ritual yang identik.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; 人民日报海外版《仡佬族风俗习惯》https://paper.people.com.cn/rmrbhwb/html/2017-10/28/content_1813163.htm ; 重庆市文化和旅游发展委员会《武陵山区民族文化资料》https://whlyw.cq.gov.cn/zwgk_221/fdzdgknr/ghxx/202111/W020250430367526682821.pdf",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "由村寨成员商议并准备祭祀活动（warga desa bermusyawarah dan menyiapkan ritual）",
+        "在山林或村寨指定地点祭拜山神（melakukan penghormatan kepada dewa gunung di hutan atau tempat yang ditentukan desa）",
+        "部分地区由男性成员集体参加（di sejumlah daerah ritual diikuti bersama oleh anggota laki-laki）",
+        "按照地方习惯准备酒、肉和糍粑等供品（menyiapkan arak, daging, dan kue ci ba menurut kebiasaan lokal）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang dapat digunakan sebagai persembahan."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat disajikan dalam ritual."
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "Daging babi yang disebut dalam sejumlah persembahan lokal."
+        }
+      ],
+      "makna_filosofis": "祭山节 mencerminkan rasa hormat terhadap alam dan kesadaran bahwa kehidupan desa bergantung pada gunung, hutan, serta sumber daya sekitarnya. Aturan adat yang membatasi gangguan terhadap kawasan sakral dapat pula berperan dalam menjaga lingkungan.",
+      "variasi_daerah": "Praktik tercatat di berbagai wilayah Gelao di Guizhou, tetapi Guanling dan Qinglong disebut sebagai pengecualian dalam sumber NEAC. Bentuk, peserta, dan persembahan berbeda menurut desa."
+    },
+    {
+      "id": "FT-255",
+      "kategori": "FT",
+      "hanzi": "瑶族牛节",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú niú jié",
+      "arti_harfiah": "Hari Sapi masyarakat Yao",
+      "makna": "牛节 adalah hari penghormatan kepada sapi dalam sebagian komunitas Yao, terutama tradisi yang dirayakan pada tanggal delapan bulan keempat lunar. Hari ini berkaitan dengan peran sapi dalam pekerjaan pertanian. Warga beristirahat dari pekerjaan tertentu, memberi perhatian khusus kepada sapi, dan mengungkapkan rasa terima kasih atas tenaga hewan tersebut.",
+      "asal_usul": "Asal-usul menurut cerita rakyat setempat dikaitkan dengan 牛王 yang membawa kemampuan membajak kepada masyarakat Yao. Kisah tersebut adalah legenda budaya, bukan penjelasan sejarah pertanian yang dapat diverifikasi. Perayaan memperlihatkan pentingnya sapi sebagai tenaga kerja dalam sistem pertanian tradisional.",
+      "contoh": [
+        {
+          "hanzi": "瑶族牛节在农历四月初八举行。",
+          "pinyin": "yáo zú niú jié zài nóng lì sì yuè chū bā jǔ xíng",
+          "id": "Hari Sapi masyarakat Yao diadakan pada hari kedelapan bulan keempat lunar."
+        },
+        {
+          "hanzi": "这一天人们特别照顾耕牛。",
+          "pinyin": "zhè yì tiān rén men tè bié zhào gù gēng niú",
+          "id": "Pada hari ini orang-orang memberi perhatian khusus kepada sapi pekerja."
+        },
+        {
+          "hanzi": "大家希望牛健康，庄稼丰收。",
+          "pinyin": "dà jiā xī wàng niú jiàn kāng zhuāng jià fēng shōu",
+          "id": "Semua orang berharap sapi sehat dan tanaman menghasilkan panen baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "牛节",
+          "pinyin": "niú jié",
+          "id": "Hari atau perayaan sapi."
+        },
+        {
+          "hanzi": "耕牛",
+          "pinyin": "gēng niú",
+          "id": "Sapi yang digunakan untuk membajak atau bekerja di ladang."
+        },
+        {
+          "hanzi": "牛王",
+          "pinyin": "niú wáng",
+          "id": "Raja Sapi dalam kepercayaan atau legenda rakyat."
+        }
+      ],
+      "tema": [
+        "hewan",
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Catatan sumber menyebut tanggal 农历四月初八 untuk sebagian komunitas Yao. Jangan menyamakannya begitu saja dengan 牛王节 atau 牧童节 milik komunitas etnis lain, meskipun tanggal dan tema penghormatan sapi dapat berdekatan. Cerita 牛王 merupakan legenda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "永州市江华瑶族自治县人民政府《瑶文化》https://www.jh.gov.cn/jh/yzwh/202302/21bd39fb4e404c90832c6063e41a7289.shtml ; 永州市人民政府《瑶文化》https://www.yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "给耕牛准备较好的饲料（menyiapkan pakan yang lebih baik untuk sapi pekerja）",
+        "让耕牛休息，减少或停止农事劳作（membiarkan sapi beristirahat dari pekerjaan pertanian）",
+        "为牛清洗身体并表达祝愿（membersihkan tubuh sapi dan menyampaikan harapan baik）",
+        "举行家庭或村寨聚会，感谢耕牛的劳动（mengadakan pertemuan keluarga atau desa untuk menghargai kerja sapi）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dapat disajikan dalam jamuan hari raya."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang lazim dalam perayaan lokal."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat disajikan kepada kerabat dan tamu."
+        }
+      ],
+      "makna_filosofis": "牛节 mengingatkan masyarakat bahwa hasil pertanian tidak hanya bergantung pada manusia, tetapi juga pada hewan pekerja. Memberi sapi waktu istirahat menjadi ungkapan rasa terima kasih dan kepedulian terhadap makhluk hidup.",
+      "variasi_daerah": "Catatan tentang 牛节 berasal dari tradisi Yao di wilayah Yongzhou, Hunan. Rincian legenda dan praktik dapat berbeda antarkomunitas Yao; jangan menggeneralisasi tanggal atau ritual ke seluruh kelompok Yao."
+    }
+  ]
+}
