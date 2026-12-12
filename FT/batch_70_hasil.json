@@ -46,11 +46,9 @@
         }
       ],
       "tema": [
-        "budaya_tradisi",
         "hewan",
-        "musik_lagu",
-        "keluarga",
-        "pertanian"
+        "budaya_tradisi",
+        "cerita_rakyat"
       ],
       "tingkat": "menengah",
       "catatan": "Tanggal 26 bulan keempat lunar digunakan untuk ritual penghormatan kepada 菜娘神. Perayaan 羊马节 kemudian berlangsung pada hari-hari berikutnya yang bertepatan dengan cabang bumi 午 dan 未; karena tanggal pelaksanaan utama berubah mengikuti siklus hari tersebut, tanggal_lunar tidak dipaksakan menjadi satu hari tunggal. Nama lain festival ini adalah 苗家五月年.",
@@ -141,10 +139,9 @@
         }
       ],
       "tema": [
-        "budaya_tradisi",
         "alam",
-        "agama_kepercayaan",
-        "musik_lagu"
+        "budaya_tradisi",
+        "perjalanan"
       ],
       "tingkat": "menengah",
       "catatan": "Tanggal tradisional ritual adalah 27 bulan keempat lunar. Tanggal ini tercatat pada sumber resmi pemerintah daerah dan situs Warisan Budaya Takbenda Tiongkok. Tanggal Gregorian berubah setiap tahun.",
@@ -240,9 +237,8 @@
         }
       ],
       "tema": [
-        "budaya_tradisi",
-        "pertanian",
         "alam",
+        "budaya_tradisi",
         "musik_lagu"
       ],
       "tingkat": "menengah",
@@ -335,9 +331,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "pertanian",
-        "keluarga",
-        "seni_pertunjukan"
+        "nasihat_hidup",
+        "keluarga"
       ],
       "tingkat": "menengah",
       "catatan": "Ritual mengikuti jieqi 立春, sehingga tanggal Gregorian berubah setiap tahun dan tidak memiliki satu tanggal lunar tetap. Rangkaian kegiatan berlangsung menjelang dan pada hari Lichun; tanggal_lunar dibiarkan null. Pusat kegiatan utama berada di kompleks bekas kantor kabupaten Neixiang.",
@@ -428,10 +423,9 @@
         }
       ],
       "tema": [
+        "alam",
         "budaya_tradisi",
-        "nelayan",
-        "agama_kepercayaan",
-        "seni_pertunjukan"
+        "perjalanan"
       ],
       "tingkat": "menengah",
       "catatan": "Rangkaian kegiatan dimulai sejak bulan keempat kalender lunar dan mencapai puncak pada hari jieqi 大暑. Karena tanggal puncak mengikuti kalender matahari, bukan tanggal lunar tetap, tanggal_lunar dibiarkan null. Sumber resmi menyebut kegiatan berlangsung sekitar tiga bulan dan melibatkan sejumlah desa di kawasan Jiazhi.",
