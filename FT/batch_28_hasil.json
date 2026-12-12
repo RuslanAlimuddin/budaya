@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-136",
+      "kategori": "FT",
+      "hanzi": "都江堰放水节",
+      "hanzi_tradisional": null,
+      "pinyin": "dū jiāng yàn fàng shuǐ jié",
+      "arti_harfiah": "Festival Pembukaan Aliran Air Dujiangyan.",
+      "makna": "Tradisi tahunan di Dujiangyan, Sichuan, yang menandai selesainya pemeliharaan tahunan sistem irigasi dan dimulainya musim kerja pertanian. Upacara mengenang jasa Li Bing serta pembukaan aliran air di bendung ikan (鱼嘴) menjadi bagian utama perayaan.",
+      "asal_usul": "Tradisi ini berkembang di sekitar sistem irigasi Dujiangyan yang dibangun pada masa Negara Qin. Sumber warisan budaya takbenda Tiongkok menghubungkan perayaan Qingming dengan selesainya pekerjaan pemeliharaan saluran dan penghormatan kepada Li Bing, pejabat yang memimpin pembangunan sistem tersebut.",
+      "contoh": [
+        {
+          "hanzi": "都江堰放水节在清明节举行。",
+          "pinyin": "dū jiāng yàn fàng shuǐ jié zài qīng míng jié jǔ xíng",
+          "id": "Festival Pembukaan Aliran Air Dujiangyan diadakan saat Qingming."
+        },
+        {
+          "hanzi": "人们举行仪式纪念李冰。",
+          "pinyin": "rén men jǔ xíng yí shì jì niàn lǐ bīng",
+          "id": "Masyarakat mengadakan upacara untuk mengenang Li Bing."
+        },
+        {
+          "hanzi": "放水仪式标志着春耕开始。",
+          "pinyin": "fàng shuǐ yí shì biāo zhì zhe chūn gēng kāi shǐ",
+          "id": "Upacara pembukaan aliran air menandai dimulainya pengolahan lahan musim semi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "放水",
+          "pinyin": "fàng shuǐ",
+          "id": "membuka atau mengalirkan air"
+        },
+        {
+          "hanzi": "鱼嘴",
+          "pinyin": "yú zuǐ",
+          "id": "bangunan pemisah aliran berbentuk mulut ikan di Dujiangyan"
+        },
+        {
+          "hanzi": "岁修",
+          "pinyin": "suì xiū",
+          "id": "pemeliharaan tahunan fasilitas irigasi"
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini mengikuti istilah matahari 清明 (Qingming), bukan tanggal-hari tetap dalam kalender lunar. Karena itu tanggal_lunar diisi null. Qingming umumnya jatuh sekitar 4–6 April dalam kalender Gregorian; tanggal tepat berubah menurut tahun. Lokasi tradisi yang didokumentasikan adalah Dujiangyan, Chengdu, Sichuan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 都江堰放水节: https://www.ihchina.cn/project_details/14973/ ; 成都都江堰风景名胜管理局, 都江堰放水节: https://micselect.com/cn/heritages/doujiangyanfangshuijie",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 4–6 April; ditentukan oleh istilah matahari 清明, bukan tanggal lunar tetap.",
+      "asal_usul_legenda": "Kisah tradisional setempat menghormati Li Bing sebagai tokoh yang menata aliran Minjiang dan membangun sistem irigasi. Penjelasan sejarah tentang pembangunan proyek dibedakan dari unsur penghormatan rakyat yang berkembang kemudian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pejabat dan masyarakat mengadakan persembahan serta penghormatan di kawasan 二王庙 (Kuil Dua Raja).",
+          "daerah": "Kawasan Dujiangyan, Chengdu, Sichuan"
+        },
+        {
+          "kegiatan": "Upacara pembukaan air dilakukan di bagian 鱼嘴 setelah pekerjaan pemeliharaan saluran.",
+          "daerah": "Kepala sistem irigasi Dujiangyan, Sichuan"
+        },
+        {
+          "kegiatan": "Warga berdoa agar aliran air dan hasil pertanian tahun itu berjalan baik.",
+          "daerah": "Komunitas sekitar Dujiangyan"
+        },
+        {
+          "kegiatan": "Kegiatan rakyat dan pertemuan budaya menyertai perayaan utama; bentuknya dapat berubah menurut penyelenggara dan tahun.",
+          "daerah": "Kota Dujiangyan, Sichuan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "钟水饺",
+          "pinyin": "zhōng shuǐ jiǎo",
+          "id": "pangsit rebus khas Chengdu; makanan regional, bukan hidangan wajib ritual.",
+          "daerah": "Chengdu, Sichuan"
+        },
+        {
+          "hanzi": "担担面",
+          "pinyin": "dàn dàn miàn",
+          "id": "mi khas Sichuan dengan saus gurih pedas; contoh kuliner regional.",
+          "daerah": "Chengdu, Sichuan"
+        },
+        {
+          "hanzi": "龙抄手",
+          "pinyin": "lóng chāo shǒu",
+          "id": "pangsit kuah khas Chengdu; bukan ketentuan khusus festival.",
+          "daerah": "Chengdu, Sichuan"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menghubungkan pemeliharaan infrastruktur air, penghormatan kepada pendahulu, dan ketergantungan masyarakat pertanian pada pengelolaan alam secara kolektif.",
+      "variasi_daerah": "Kegiatan yang dibahas secara khusus adalah tradisi Dujiangyan di Sichuan. Jangan menganggap upacara pembukaan air ini sebagai adat Qingming yang berlaku di seluruh Tiongkok."
+    },
+    {
+      "id": "FT-137",
+      "kategori": "FT",
+      "hanzi": "祭孔大典",
+      "hanzi_tradisional": null,
+      "pinyin": "jì kǒng dà diǎn",
+      "arti_harfiah": "Upacara Agung Penghormatan kepada Konfusius.",
+      "makna": "Rangkaian upacara ritual dan seni di Kuil Konfusius, Qufu, Shandong, untuk mengenang dan menghormati Kongzi (孔子, Konfusius). Pelaksanaannya memadukan tata upacara, musik ritual, nyanyian, dan tarian persembahan; bentuk dan skala penyelenggaraan modern dapat berbeda dari tata upacara dinasti terdahulu.",
+      "asal_usul": "Catatan warisan budaya takbenda menyebut bahwa penghormatan resmi kepada Konfusius di Qufu bermula setelah wafatnya pada abad ke-5 SM. Upacara berkembang dan berubah sepanjang dinasti, dengan tata musik, perlengkapan, dan aturan yang pada masa tertentu ditetapkan oleh pemerintah kekaisaran.",
+      "contoh": [
+        {
+          "hanzi": "曲阜每年举行祭孔大典。",
+          "pinyin": "qū fù měi nián jǔ xíng jì kǒng dà diǎn",
+          "id": "Qufu mengadakan Upacara Agung Penghormatan kepada Konfusius setiap tahun."
+        },
+        {
+          "hanzi": "祭典包括礼仪、音乐和舞蹈。",
+          "pinyin": "jì diǎn bāo kuò lǐ yí yīn yuè hé wǔ dǎo",
+          "id": "Upacara itu mencakup tata ritual, musik, dan tarian."
+        },
+        {
+          "hanzi": "人们借此纪念孔子的思想。",
+          "pinyin": "rén men jiè cǐ jì niàn kǒng zǐ de sī xiǎng",
+          "id": "Masyarakat menggunakan kesempatan ini untuk mengenang pemikiran Konfusius."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "释奠礼",
+          "pinyin": "shì diàn lǐ",
+          "id": "upacara persembahan resmi dalam tradisi penghormatan kepada guru atau tokoh"
+        },
+        {
+          "hanzi": "大成殿",
+          "pinyin": "dà chéng diàn",
+          "id": "Balairung Dacheng di kompleks Kuil Konfusius"
+        },
+        {
+          "hanzi": "八佾舞",
+          "pinyin": "bā yì wǔ",
+          "id": "tarian ritual delapan baris yang dikenal dalam tradisi upacara klasik"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "moral",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi utama yang dimaksud adalah upacara di Qufu, Shandong. Tanggal tradisional yang dicatat untuk hari kelahiran Konfusius adalah tanggal 27 bulan kedelapan lunar (阴历八月二十七). Kegiatan publik modern dapat berlangsung lebih lama dan tidak selalu terbatas pada satu hari ritual.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 祭孔大典: https://www.ihchina.cn/project_details/14982.html ; 中国非物质文化遗产网, 中国非物质文化遗产的特性: https://www.ihchina.cn/luntan_details/8414.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月二十七",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun karena mengikuti tanggal 27 bulan kedelapan kalender lunar.",
+      "asal_usul_legenda": "Upacara ini berakar pada penghormatan historis terhadap Kongzi sebagai guru dan pemikir. Kisah dan penilaian tentang pengaruhnya dalam sejarah pendidikan merupakan tradisi intelektual yang berkembang lintas zaman, bukan satu legenda pendirian festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pemimpin upacara dan peserta mengikuti tata persembahan serta pembacaan teks penghormatan.",
+          "daerah": "Kuil Konfusius, Qufu, Shandong"
+        },
+        {
+          "kegiatan": "Musik ritual dimainkan sebagai bagian dari tata upacara.",
+          "daerah": "Kompleks Kuil Konfusius, Qufu"
+        },
+        {
+          "kegiatan": "Tarian ritual dipentaskan oleh kelompok penari yang mengikuti susunan upacara.",
+          "daerah": "Kompleks Kuil Konfusius, Qufu"
+        },
+        {
+          "kegiatan": "Kegiatan pendidikan dan budaya dapat menyertai peringatan untuk memperkenalkan pemikiran Konfusius.",
+          "daerah": "Qufu, Shandong; program pendamping berbeda menurut tahun"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "孔府菜",
+          "pinyin": "kǒng fǔ cài",
+          "id": "tradisi masakan keluarga Kong di Qufu; bukan menu wajib upacara.",
+          "daerah": "Qufu, Shandong"
+        },
+        {
+          "hanzi": "煎饼",
+          "pinyin": "jiān bing",
+          "id": "panekuk tipis khas Shandong yang dikenal luas di wilayah tersebut.",
+          "daerah": "Shandong"
+        },
+        {
+          "hanzi": "孔府糕点",
+          "pinyin": "kǒng fǔ gāo diǎn",
+          "id": "kue-kue tradisional yang dikaitkan dengan tradisi kuliner keluarga Kong.",
+          "daerah": "Qufu, Shandong"
+        }
+      ],
+      "makna_filosofis": "Upacara ini menampilkan penghormatan terhadap pendidikan, guru, pembelajaran, dan warisan pemikiran klasik. Penafsiran atas ajaran Konfusius berbeda antarzaman dan aliran, sehingga ritual tidak boleh dianggap mewakili satu tafsir tunggal.",
+      "variasi_daerah": "Entri ini merujuk pada upacara di Qufu, tempat asal dan pusat penghormatan Konfusius. Upacara释奠 di kuil-kuil Konfusius lain, termasuk tradisi di Quzhou, memiliki sejarah dan susunan lokal tersendiri."
+    },
+    {
+      "id": "FT-138",
+      "kategori": "FT",
+      "hanzi": "妈祖祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "mā zǔ jì diǎn",
+      "arti_harfiah": "Upacara Ritual Penghormatan kepada Mazu.",
+      "makna": "Upacara tahunan di Kuil Leluhur Mazu, Pulau Meizhou, Putian, Fujian, untuk memperingati hari kelahiran Mazu, tokoh yang dihormati dalam tradisi kepercayaan maritim Tiongkok. Rangkaian ritual mencakup tabuhan genderang, penyambutan arwah yang dihormati, persembahan, pembacaan doa, dan penghormatan berjenjang.",
+      "asal_usul": "Tradisi pemujaan Mazu berkembang di pesisir Fujian dan berhubungan dengan kisah Lin Mo, perempuan dari Meizhou yang dalam tradisi setempat dikenang karena menolong orang di laut. Setelah wafatnya, masyarakat mendirikan tempat pemujaan dan penghormatan terhadapnya meluas ke komunitas pelaut serta jaringan diaspora.",
+      "contoh": [
+        {
+          "hanzi": "妈祖祭典在湄洲岛举行。",
+          "pinyin": "mā zǔ jì diǎn zài méi zhōu dǎo jǔ xíng",
+          "id": "Upacara Mazu diadakan di Pulau Meizhou."
+        },
+        {
+          "hanzi": "信众向妈祖献上鲜花。",
+          "pinyin": "xìn zhòng xiàng mā zǔ xiàn shàng xiān huā",
+          "id": "Para penganut mempersembahkan bunga kepada Mazu."
+        },
+        {
+          "hanzi": "人们祈求航海平安。",
+          "pinyin": "rén men qí qiú háng hǎi píng ān",
+          "id": "Masyarakat memohon keselamatan dalam pelayaran."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "湄洲岛",
+          "pinyin": "méi zhōu dǎo",
+          "id": "Pulau Meizhou di Putian, Fujian"
+        },
+        {
+          "hanzi": "三献礼",
+          "pinyin": "sān xiàn lǐ",
+          "id": "tiga tahap persembahan dalam tata ritual"
+        },
+        {
+          "hanzi": "天后",
+          "pinyin": "tiān hòu",
+          "id": "gelar kehormatan Mazu yang berarti Permaisuri Langit"
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara utama di Kuil Leluhur Mazu, Meizhou, Putian, dilaksanakan pada hari kelahiran Mazu, tanggal 23 bulan ketiga lunar (农历三月二十三). Ritual ini merupakan tradisi kepercayaan; penjelasan ditulis secara deskriptif, bukan sebagai klaim bahwa keyakinan tersebut terbukti secara empiris.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 妈祖祭典: https://www.ihchina.cn/project_details/14984.html ; 湄洲妈祖祖庙, 了解国家级非遗文化——妈祖祭典: https://www.mazuorigin.com/zh-cn/origin/mazu-sacrificial-rite",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十三",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun karena mengikuti tanggal 23 bulan ketiga kalender lunar.",
+      "asal_usul_legenda": "Menurut tradisi kepercayaan Mazu, Lin Mo dikenang karena menolong pelaut dan orang yang menghadapi bahaya di laut. Rincian kisah hidupnya berasal dari tradisi hagiografi dan kepercayaan setempat; tidak seluruh unsur naratif dapat diverifikasi sebagai catatan sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Genderang dan bunyi penghormatan membuka rangkaian upacara.",
+          "daerah": "Kuil Leluhur Mazu, Pulau Meizhou, Putian, Fujian"
+        },
+        {
+          "kegiatan": "Petugas ritual dan peserta menempati posisi sesuai urutan tata upacara.",
+          "daerah": "Lapangan kuil leluhur di Meizhou"
+        },
+        {
+          "kegiatan": "Persembahan, pembacaan doa, dan tiga tahap penghormatan dilakukan menurut tata ritual.",
+          "daerah": "Kuil Leluhur Mazu, Meizhou"
+        },
+        {
+          "kegiatan": "Peziarah dari berbagai wilayah datang berkunjung; kegiatan rombongan dan prosesi dapat berbeda menurut komunitas.",
+          "daerah": "Meizhou dan jaringan kuil Mazu di Putian, Fujian"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "莆田卤面",
+          "pinyin": "pú tián lǔ miàn",
+          "id": "mi kuah kental khas Putian; makanan daerah, bukan persembahan wajib.",
+          "daerah": "Putian, Fujian"
+        },
+        {
+          "hanzi": "兴化米粉",
+          "pinyin": "xīng huà mǐ fěn",
+          "id": "bihun beras khas kawasan Xinghua/Putian.",
+          "daerah": "Putian, Fujian"
+        },
+        {
+          "hanzi": "红团",
+          "pinyin": "hóng tuán",
+          "id": "kue berwarna merah yang dikenal dalam perayaan dan jamuan masyarakat Putian.",
+          "daerah": "Putian, Fujian"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan komunitas pesisir dengan laut, rasa syukur, solidaritas pelaut, dan harapan akan keselamatan perjalanan. Makna religiusnya harus dipahami sebagai bagian dari kepercayaan penganut Mazu.",
+      "variasi_daerah": "Entri ini berfokus pada upacara utama di Meizhou. Kuil-kuil Mazu di daerah lain dapat memiliki tanggal peringatan, prosesi, dan susunan persembahan yang berbeda."
+    },
+    {
+      "id": "FT-139",
+      "kategori": "FT",
+      "hanzi": "太昊伏羲祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "tài hào fú xī jì diǎn",
+      "arti_harfiah": "Upacara Penghormatan kepada Taihao Fuxi.",
+      "makna": "Ritual tahunan di Kuil Fuxi, Tianshui, Gansu, untuk mengenang Fuxi, tokoh leluhur dalam tradisi mitologi dan sejarah budaya Tiongkok. Upacara menggabungkan tata persembahan, penghormatan kepada leluhur budaya, dan kegiatan budaya yang berkaitan dengan tradisi lokal.",
+      "asal_usul": "Catatan warisan budaya takbenda menyebut bahwa upacara di Kuil Fuxi, Tianshui, telah berlangsung sejak masa Ming, dengan dokumentasi awal pada 1483. Tata dan skala ritual berubah pada masa Ming, Qing, Republik, dan periode modern; bentuk modern tidak boleh dianggap identik dengan praktik pada setiap zaman.",
+      "contoh": [
+        {
+          "hanzi": "天水每年举行伏羲祭典。",
+          "pinyin": "tiān shuǐ měi nián jǔ xíng fú xī jì diǎn",
+          "id": "Tianshui mengadakan upacara penghormatan kepada Fuxi setiap tahun."
+        },
+        {
+          "hanzi": "人们在伏羲庙表达敬意。",
+          "pinyin": "rén men zài fú xī miào biǎo dá jìng yì",
+          "id": "Masyarakat menyampaikan penghormatan di Kuil Fuxi."
+        },
+        {
+          "hanzi": "祭典体现了当地的历史文化。",
+          "pinyin": "jì diǎn tǐ xiàn le dāng dì de lì shǐ wén huà",
+          "id": "Upacara itu mencerminkan sejarah dan budaya setempat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "伏羲庙",
+          "pinyin": "fú xī miào",
+          "id": "Kuil Fuxi di Tianshui"
+        },
+        {
+          "hanzi": "太昊",
+          "pinyin": "tài hào",
+          "id": "gelar kehormatan yang digunakan untuk Fuxi dalam tradisi"
+        },
+        {
+          "hanzi": "上元会",
+          "pinyin": "shàng yuán huì",
+          "id": "perkumpulan masyarakat yang pernah mengelola ritual pada periode Republik"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "politik_sejarah",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Entri ini secara khusus merujuk pada upacara di Kuil Fuxi, Tianshui, Gansu. Bentuk modern dilaksanakan pada tanggal 15–17 bulan pertama lunar (正月十五至正月十七) menurut catatan warisan budaya takbenda; jadwal kegiatan pendamping dapat berubah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 太昊伏羲祭典: https://www.ihchina.cn/project_details/14992.html ; 国家级非遗项目资料, 太昊伏羲祭典: https://www.micselect.com/cn/heritages/taihaofuxijidian-gansushengtianshuishi",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五至正月十七",
+      "tanggal_masehi_kira_kira": "Tiga hari pada tanggal 15–17 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Fuxi merupakan tokoh leluhur dalam mitologi dan narasi asal-usul peradaban Tiongkok. Kisah tentang penemuan bagua, perikanan, dan aturan perkawinan adalah tradisi mitologis; jangan menyajikannya sebagai fakta arkeologis yang telah dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Upacara penghormatan diselenggarakan di kompleks Kuil Fuxi.",
+          "daerah": "Kuil Fuxi, Tianshui, Gansu"
+        },
+        {
+          "kegiatan": "Persembahan dan pembacaan teks ritual mengikuti susunan upacara setempat.",
+          "daerah": "Kuil Fuxi, Tianshui"
+        },
+        {
+          "kegiatan": "Kegiatan budaya pendamping dapat memperkenalkan kisah dan simbol Fuxi kepada pengunjung.",
+          "daerah": "Tianshui, Gansu"
+        },
+        {
+          "kegiatan": "Peringatan modern berlangsung beberapa hari dan menggabungkan kegiatan ritual serta kegiatan publik.",
+          "daerah": "Kawasan Kuil Fuxi, Tianshui"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "呱呱",
+          "pinyin": "guā guā",
+          "id": "makanan berbahan tepung khas Tianshui yang disajikan dengan bumbu.",
+          "daerah": "Tianshui, Gansu"
+        },
+        {
+          "hanzi": "天水面皮",
+          "pinyin": "tiān shuǐ miàn pí",
+          "id": "lembaran tepung gandum atau beras yang disajikan dengan saus khas lokal.",
+          "daerah": "Tianshui, Gansu"
+        },
+        {
+          "hanzi": "浆水面",
+          "pinyin": "jiāng shuǐ miàn",
+          "id": "mi dengan kuah fermentasi sayuran yang dikenal di Gansu.",
+          "daerah": "Tianshui dan wilayah Gansu"
+        }
+      ],
+      "makna_filosofis": "Upacara ini memperlihatkan cara masyarakat merawat ingatan kolektif tentang tokoh leluhur budaya dan menghubungkan identitas daerah dengan narasi besar peradaban Tiongkok.",
+      "variasi_daerah": "Tianshui di Gansu dan Huaiyang di Henan sama-sama memiliki tradisi penghormatan Fuxi, tetapi lokasi, sejarah, kalender, dan tata perayaannya tidak identik. Tanggal di entri ini hanya untuk upacara Tianshui."
+    },
+    {
+      "id": "FT-140",
+      "kategori": "FT",
+      "hanzi": "女娲祭典",
+      "hanzi_tradisional": null,
+      "pinyin": "nǚ wā jì diǎn",
+      "arti_harfiah": "Upacara Penghormatan kepada Nüwa.",
+      "makna": "Tradisi ritual dan pertemuan masyarakat di kompleks 娲皇宫, Shexian, Hebei, untuk menghormati Nüwa, tokoh perempuan leluhur dalam mitologi Tiongkok. Kegiatan mencakup persembahan, penghormatan masyarakat, kunjungan peziarah, dan rangkaian庙会 (pasar atau pertemuan kuil) pada periode peringatan.",
+      "asal_usul": "Menurut catatan warisan budaya takbenda, tradisi penghormatan di kompleks Wahuanggong memiliki sejarah lebih dari seribu tahun. Tradisi setempat menghubungkan tanggal 18 bulan ketiga lunar dengan hari kelahiran Nüwa; pertemuan kuil berkembang dalam rentang tanggal 1–18 bulan tersebut.",
+      "contoh": [
+        {
+          "hanzi": "女娲祭典在河北涉县举行。",
+          "pinyin": "nǚ wā jì diǎn zài hé běi shè xiàn jǔ xíng",
+          "id": "Upacara Nüwa diadakan di Shexian, Hebei."
+        },
+        {
+          "hanzi": "人们到娲皇宫朝拜女娲。",
+          "pinyin": "rén men dào wā huáng gōng cháo bài nǚ wā",
+          "id": "Masyarakat datang ke Wahuanggong untuk memberi penghormatan kepada Nüwa."
+        },
+        {
+          "hanzi": "庙会期间有许多民俗活动。",
+          "pinyin": "miào huì qī jiān yǒu xǔ duō mín sú huó dòng",
+          "id": "Selama pertemuan kuil berlangsung, terdapat banyak kegiatan adat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "娲皇宫",
+          "pinyin": "wā huáng gōng",
+          "id": "kompleks kuil Nüwa di Shexian, Hebei"
+        },
+        {
+          "hanzi": "庙会",
+          "pinyin": "miào huì",
+          "id": "pertemuan atau pasar rakyat yang berlangsung di sekitar kuil"
+        },
+        {
+          "hanzi": "补天",
+          "pinyin": "bǔ tiān",
+          "id": "menambal langit; motif utama dalam mitologi Nüwa"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi di Wahuanggong, Shexian, berlangsung dalam periode tanggal 1–18 bulan ketiga lunar. Dalam kepercayaan setempat, tanggal 18 dipandang sebagai hari kelahiran Nüwa. Karena festival dan kunjungan berlangsung selama satu rentang, tanggal_lunar diisi null; rentang lunar dan keyakinan tanggal puncaknya dijelaskan di sini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 女娲祭典: https://www.ihchina.cn/art/detail/id/14994.html ; 河北省涉县女娲祭典资料: https://micselect.com/cn/heritages/nvwajidian-hebeishengshexian",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Berlangsung pada tanggal 1–18 bulan ketiga kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dalam mitologi Tiongkok, Nüwa dikaitkan dengan penciptaan manusia dan kisah memperbaiki langit (炼石补天). Kisah tersebut adalah narasi mitologis dan kepercayaan budaya, bukan laporan sejarah empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Masyarakat melakukan penghormatan dan persembahan di kompleks Wahuanggong.",
+          "daerah": "Gunung Gushan, sekitar 10 km dari pusat Shexian, Handan, Hebei"
+        },
+        {
+          "kegiatan": "Peziarah datang selama periode pertemuan kuil, terutama menjelang tanggal 18 bulan ketiga lunar.",
+          "daerah": "Wahuanggong, Shexian, Hebei"
+        },
+        {
+          "kegiatan": "Rangkaian民祭 dan公祭 diselenggarakan sebagai bentuk penghormatan masyarakat dan upacara resmi.",
+          "daerah": "Kompleks Wahuanggong, Shexian"
+        },
+        {
+          "kegiatan": "Kegiatan庙会 dan aktivitas budaya rakyat menyertai periode peringatan.",
+          "daerah": "Shexian, Hebei"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "涉县核桃",
+          "pinyin": "shè xiàn hé táo",
+          "id": "kenari dari Shexian yang dikenal sebagai hasil pertanian lokal.",
+          "daerah": "Shexian, Hebei"
+        },
+        {
+          "hanzi": "花椒",
+          "pinyin": "huā jiāo",
+          "id": "lada Sichuan yang juga digunakan dalam masakan kawasan Hebei; bukan makanan ritual khusus.",
+          "daerah": "Hebei dan wilayah Tiongkok utara"
+        },
+        {
+          "hanzi": "小米粥",
+          "pinyin": "xiǎo mǐ zhōu",
+          "id": "bubur millet yang lazim dalam kuliner rumah tangga Tiongkok utara.",
+          "daerah": "Shexian dan wilayah Hebei"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mempertahankan ingatan mitologis tentang asal-usul manusia, pemulihan tatanan alam, dan penghormatan terhadap figur perempuan leluhur. Makna tersebut merupakan bagian dari warisan cerita dan kepercayaan masyarakat.",
+      "variasi_daerah": "Entri ini khusus membahas tradisi Wahuanggong di Shexian, Hebei. Pemujaan Nüwa dan kisahnya muncul dalam berbagai tradisi daerah; tanggal, lokasi, serta rangkaian ritual di tempat lain tidak otomatis sama."
+    }
+  ]
+}
