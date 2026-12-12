@@ -56,24 +56,24 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15123/ ; https://www.ihchina.cn/art/detail/id/26231.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "春社 berlangsung pada tanggal 15 bulan pertama lunar. 秋社 berada pada bulan kesepuluh lunar; sumber berbeda antara tanggal 15 dan 16.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "茶农穿着盛装祭拜茶神。",
+          "kegiatan": "春社时茶农穿着盛装到茶场祭拜茶神。",
           "daerah": "Yushan, Pan'an, Zhejiang"
         },
         {
-          "kegiatan": "春社举行社戏、挂灯笼和迎龙灯。",
+          "kegiatan": "茶场举行社戏、挂灯笼和迎龙灯等活动。",
           "daerah": "Yushan, Pan'an, Zhejiang"
         },
         {
-          "kegiatan": "秋社期间茶农与商人到古茶场交易。",
+          "kegiatan": "秋社期间茶农与商人携带茶叶和货物到古茶场赶集。",
           "daerah": "Yushan, Pan'an, Zhejiang"
         },
         {
-          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 赶茶场.",
+          "kegiatan": "民间艺人表演三十六行、叠罗汉和抬八仙等节目。",
           "daerah": "Yushan, Pan'an, Zhejiang"
         }
       ],
@@ -149,7 +149,7 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian berlangsung bulan pertama lunar. Rapat persiapan 正月初十, penghormatan leluhur dan prosesi utama 正月十四; Festival Lentera umum 正月十五. Karena rangkaian multi-hari, tanggal_lunar null.",
+      "catatan": "Rangkaian berlangsung pada bulan pertama lunar. Rapat persiapan 正月初十; penghormatan leluhur dan prosesi utama 正月十四; 元宵节 jatuh 正月十五. Tanggal_lunar null karena inti prosesi lokal dan puncak kalender umum tidak sama.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15086 ; https://www.ihchina.cn/project_details/9680",
@@ -159,19 +159,19 @@
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Prosesi Qiantong berlangsung selama masa Festival Lentera.",
+          "kegiatan": "正月初十，各房房长在童氏总宗祠商议行会事宜。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "Warga desa mengadakan penghormatan leluhur.",
+          "kegiatan": "正月十四凌晨，族人在宗祠、塔山庙和秧田头摆放祭品祭祖。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "Panggung genderang dan tandu panggung berarak.",
+          "kegiatan": "正月十四下午，鼓亭、抬阁、彩船、龙舞和狮舞队伍巡游前童各村。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 前童元宵行会.",
+          "kegiatan": "巡游队伍迎出濠公神像，并按传统路线前往相关庙宇拜岁。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         }
       ],
@@ -247,7 +247,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Berlangsung 正月十三至正月廿六 dan mencapai puncak 正月十五. Karena periode panjang, tanggal_lunar null.",
+      "catatan": "Berlangsung 正月十三至正月廿六 dan mencapai puncak 元宵节, 正月十五. Tanggal_lunar null karena merupakan rangkaian beberapa hari.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/art/detail/id/15073.html ; https://www.ihchina.cn/art/detail/id/10125.html",
@@ -257,19 +257,19 @@
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Panzihui Liulin adalah adat Festival Lentera penting.",
+          "kegiatan": "各街巷轮流布置彩盘并张灯结彩。",
           "daerah": "Liulin dan Mucun, Shanxi"
         },
         {
-          "kegiatan": "Jalan dan gang dipenuhi lampion.",
+          "kegiatan": "居民共同出资制作和维护木制盘子。",
           "daerah": "Liulin dan Mucun, Shanxi"
         },
         {
-          "kegiatan": "Masyarakat menampilkan Yangge dan pertunjukan rakyat.",
+          "kegiatan": "节日期间举行秧歌、弹唱、社火和斗活龙等表演。",
           "daerah": "Liulin dan Mucun, Shanxi"
         },
         {
-          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 柳林盘子会.",
+          "kegiatan": "人们观灯、参加转九曲等活动，共庆元宵。",
           "daerah": "Liulin dan Mucun, Shanxi"
         }
       ],
@@ -345,7 +345,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian dimulai 正月初一 dan berakhir 元宵节 正月十五; tanggal_lunar null karena berupa periode.",
+      "catatan": "Rangkaian dimulai 正月初一 dan berakhir pada 元宵节, 正月十五, saat dilakukan 谢灯. Tanggal_lunar null karena merupakan periode.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15109.html ; https://www.shicheng.gov.cn/scxzf/c114481/201810/ef2218011bc3411b82659c73c7151a1c.shtml",
@@ -355,19 +355,19 @@
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Festival Lampion Shicheng memiliki ciri khas Hakka.",
+          "kegiatan": "乡村艺人用彩纸和竹篾制作各式灯彩。",
           "daerah": "Shicheng, Gannan, Jiangxi"
         },
         {
-          "kegiatan": "Masyarakat mulai menari lampion sejak hari pertama lunar.",
+          "kegiatan": "舞灯队伍从正月初一开始走村串户表演。",
           "daerah": "Shicheng, Gannan, Jiangxi"
         },
         {
-          "kegiatan": "Berbagai lampion berarak di desa.",
+          "kegiatan": "龙灯、狮灯、马灯、茶篮灯和鲤鱼灯等轮番亮相。",
           "daerah": "Shicheng, Gannan, Jiangxi"
         },
         {
-          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 石城灯会.",
+          "kegiatan": "石城民间打击乐和赣南采茶戏曲调为舞灯伴奏。",
           "daerah": "Shicheng, Gannan, Jiangxi"
         }
       ],
@@ -448,25 +448,25 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15110.html ; https://www.yantai.gov.cn/module/download/downfile.jsp?classid=0&filename=a8662f55cd764bceaf27d7d1dfd72c65.pdf",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_lunar": "正月十三至正月十四",
+      "tanggal_masehi_kira_kira": "Sore hari tanggal 13 dan 14 bulan pertama lunar; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Festival Lampion Nelayan adalah perayaan tradisional nelayan pesisir Yantai.",
-          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+          "kegiatan": "渔民抬着祭品、举着彩旗，从村中前往海边庙宇。",
+          "daerah": "Desa pesisir Yantai, Shandong"
         },
         {
-          "kegiatan": "Nelayan memohon keselamatan kepada Dewa Laut.",
-          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+          "kegiatan": "人们先到龙王庙或海神娘娘庙送灯祭神。",
+          "daerah": "Desa pesisir Yantai, Shandong"
         },
         {
-          "kegiatan": "Setelah ritual laut, masyarakat melepas lampion di pantai.",
-          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+          "kegiatan": "随后渔民到船上举行祭船和祭海仪式。",
+          "daerah": "Desa pesisir Yantai, Shandong"
         },
         {
-          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 渔灯节.",
-          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+          "kegiatan": "仪式最后在海边放灯，寄托出海平安的愿望。",
+          "daerah": "Desa pesisir Yantai, Shandong"
         }
       ],
       "makanan_khas": [
