@@ -1004,7 +1004,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 239,
+    "reviewed_id_count": 244,
     "semantic_review_status": "targeted_semantic_review_extended_through_FT-145_with_gaps",
     "reviewed_ids": [
       "FT-001",
@@ -1162,6 +1162,11 @@
       "FT-153",
       "FT-154",
       "FT-155",
+      "FT-156",
+      "FT-157",
+      "FT-158",
+      "FT-159",
+      "FT-160",
       "FT-163",
       "FT-167",
       "FT-168",
@@ -1257,6 +1262,6 @@
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
   "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-156; periksa reviewed_ids terlebih dahulu dan jangan menganggap ID yang terlewat telah ditinjau.",
-  "semantic_review_status": "targeted_review_extended_through_FT-155_with_gaps"
+  "next_step": "Lanjutkan pemeriksaan individual dari FT-156? Periksa reviewed_ids; ID berikutnya yang belum ditinjau setelah FT-160 adalah FT-161.",
+  "semantic_review_status": "targeted_review_extended_through_FT-160_with_gaps"
 }
