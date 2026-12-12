@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-296",
+      "kategori": "FT",
+      "hanzi": "中秋博饼",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng qiū bó bǐng",
+      "arti_harfiah": "Permainan mengundi kue bulan pada Festival Pertengahan Musim Gugur",
+      "makna": "Permainan tradisional yang populer di Xiamen dan wilayah Minnan. Peserta bergiliran melempar enam dadu ke dalam mangkuk untuk memperoleh peringkat simbolis seperti 状元、榜眼、探花、进士、举人 dan 秀才, lalu menerima hadiah kue bulan sesuai hasil. Biasanya dilakukan bersama keluarga atau kelompok masyarakat saat Festival Pertengahan Musim Gugur.",
+      "asal_usul": "Berasal dari lingkungan masyarakat Xiamen dan menyebar ke Longhai, Anhai, serta Kinmen. Catatan lokal masa Qing menunjukkan permainan sejenis telah dikenal di wilayah Minnan. Cerita bahwa permainan diciptakan pasukan Zheng Chenggong adalah versi populer yang tidak dapat dipastikan sebagai satu-satunya asal-usul historis.",
+      "contoh": [
+        {
+          "hanzi": "中秋节晚上，大家一起博饼。",
+          "pinyin": "zhōng qiū jié wǎn shàng dà jiā yì qǐ bó bǐng",
+          "id": "Pada malam Festival Pertengahan Musim Gugur, semua orang bermain bo-bing bersama."
+        },
+        {
+          "hanzi": "参加者轮流投掷六个骰子。",
+          "pinyin": "cān jiā zhě lún liú tóu zhì liù gè shǎi zi",
+          "id": "Para peserta bergiliran melempar enam dadu."
+        },
+        {
+          "hanzi": "不同的点数组成不同的奖等。",
+          "pinyin": "bù tóng de diǎn shù zǔ chéng bù tóng de jiǎng děng",
+          "id": "Kombinasi angka yang berbeda menentukan tingkat hadiah yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "博饼",
+          "pinyin": "bó bǐng",
+          "id": "Permainan mengundi kue bulan dengan dadu."
+        },
+        {
+          "hanzi": "骰子",
+          "pinyin": "shǎi zi",
+          "id": "Dadu."
+        },
+        {
+          "hanzi": "状元",
+          "pinyin": "zhuàng yuán",
+          "id": "Peringkat tertinggi ujian kekaisaran; juga kategori hadiah tertinggi."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dilakukan pada periode Festival Pertengahan Musim Gugur, terutama malam 八月十五. Dikenal di Xiamen dan sejumlah komunitas Minnan, bukan kebiasaan wajib seluruh masyarakat Tiongkok. Sistem hadiah dan jumlah kue dapat bervariasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《中秋节（中秋博饼）》https://www.ihchina.cn/project_details/14932；福建省文化和旅游厅/福建民俗博物馆《福建的特色中秋会饼是什么？》https://wlt.fujian.gov.cn/hdjl/wdxd/202305/t20230512_6168248.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah bahwa Zheng Chenggong menciptakan 博饼 untuk menghibur pasukan merupakan versi populer. Catatan resmi menyebut permainan telah berkembang di Xiamen dan wilayah Minnan, tetapi asal-usul paling awal belum dapat dipastikan.",
+      "adat_dan_kegiatan": [
+        "以家庭或社团为单位组织博饼活动（keluarga atau kelompok masyarakat menyelenggarakan permainan）",
+        "参加者轮流将六个骰子掷入碗中（peserta bergiliran melempar enam dadu ke mangkuk）",
+        "按照骰子组合确定状元、榜眼等等级（kombinasi dadu menentukan peringkat hadiah）",
+        "按等级领取不同数量或规格的月饼（peserta menerima kue bulan sesuai peringkat; rincian mengikuti aturan kelompok）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "Kue bulan, hadiah utama yang terkait langsung dengan permainan."
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "id": "Teh yang lazim disajikan dalam pertemuan keluarga; bukan ketentuan wajib."
+        },
+        {
+          "hanzi": "柚子",
+          "pinyin": "yòu zi",
+          "id": "Pomelo yang umum dikonsumsi pada musim festival; bukan hadiah inti 博饼."
+        }
+      ],
+      "makna_filosofis": "Permainan menggabungkan keberuntungan, kegembiraan, dan kebersamaan. Pembagian hadiah menjadi sarana mempererat hubungan keluarga dan komunitas.",
+      "variasi_daerah": "Berakar di Xiamen, Fujian, dan meluas di wilayah Minnan seperti Longhai dan Anhai serta Kinmen. Aturan permainan, hadiah, dan penyelenggaraan dapat berbeda."
+    },
+    {
+      "id": "FT-297",
+      "kategori": "FT",
+      "hanzi": "佛山秋色",
+      "hanzi_tradisional": null,
+      "pinyin": "fó shān qiū sè",
+      "arti_harfiah": "Pemandangan Musim Gugur Foshan",
+      "makna": "Kegiatan budaya rakyat berskala besar di Foshan, Guangdong, berkaitan dengan perayaan panen dan musim Pertengahan Musim Gugur. Kegiatan utamanya berupa arak-arakan malam dengan pameran kerajinan rakyat, instalasi artistik, serta pertunjukan seni. 秋色 di sini merupakan nama tradisi perayaan lokal.",
+      "asal_usul": "Dokumentasi budaya setempat menyebut tradisi berkembang dari permainan anak-anak dan perayaan panen, lalu menyerap berbagai bentuk pertunjukan dan kerajinan masyarakat. Nama 秋色 mulai digunakan pada masa Ming. Kisah asal-usul yang mengaitkan bentuk awalnya dengan masa Jin dicatat sebagai tradisi lokal, bukan kepastian sejarah.",
+      "contoh": [
+        {
+          "hanzi": "佛山秋色是当地的传统民俗活动。",
+          "pinyin": "fó shān qiū sè shì dāng dì de chuán tǒng mín sú huó dòng",
+          "id": "Foshan Qiuse adalah kegiatan adat tradisional setempat."
+        },
+        {
+          "hanzi": "节日期间举行大型巡游。",
+          "pinyin": "jié rì qī jiān jǔ xíng dà xíng xún yóu",
+          "id": "Arak-arakan besar diadakan selama perayaan."
+        },
+        {
+          "hanzi": "民间工艺和表演都很丰富。",
+          "pinyin": "mín jiān gōng yì hé biǎo yǎn dōu hěn fēng fù",
+          "id": "Kerajinan rakyat dan pertunjukannya sangat beragam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "秋色",
+          "pinyin": "qiū sè",
+          "id": "Nama tradisi perayaan musim gugur Foshan."
+        },
+        {
+          "hanzi": "巡游",
+          "pinyin": "xún yóu",
+          "id": "Arak-arakan atau parade."
+        },
+        {
+          "hanzi": "丰收",
+          "pinyin": "fēng shōu",
+          "id": "Panen melimpah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dilaksanakan pada malam-malam terang di sekitar Festival Pertengahan Musim Gugur; tanggal kegiatan dapat ditetapkan panitia setempat dan tidak selalu tepat pada satu hari lunar. Karena itu tanggal lunar tunggal tidak ditetapkan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "粤港澳文旅资讯网（广东省文化馆来源）《中秋节（佛山秋色）》https://www.prdculture.org.cn/ygawlzxw/fwzwhych/202512/e0250d276b5b49ae8b85020fefac6c9a.shtml；佛山市文化馆《佛山市市级以上非物质文化遗产名录项目》https://sswhg.cn/help/show/which/749.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi lokal menyebut asal tradisi berhubungan dengan permainan anak-anak dan perayaan panen pada masa Jin. Ini diperlakukan sebagai cerita asal-usul yang diwariskan, bukan kepastian sejarah.",
+      "adat_dan_kegiatan": [
+        "在中秋前后的月明之夜举行巡游（mengadakan parade pada malam terang sekitar Festival Pertengahan Musim Gugur）",
+        "展示民间工艺、美术装置和手工制作（memamerkan kerajinan rakyat dan karya seni）",
+        "组织民间故事、人物造型和文艺表演（menampilkan kisah rakyat, tokoh, dan pertunjukan seni）",
+        "以庆祝丰收为主题开展群众文化活动（mengadakan kegiatan budaya bertema syukur atas panen）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "Kue bulan yang berkaitan dengan musim festival; bukan menu wajib parade."
+        },
+        {
+          "hanzi": "柚子",
+          "pinyin": "yòu zi",
+          "id": "Pomelo yang umum dikonsumsi pada musim Festival Pertengahan Musim Gugur."
+        },
+        {
+          "hanzi": "米糕",
+          "pinyin": "mǐ gāo",
+          "id": "Kue beras yang dikenal dalam kuliner Guangdong; tidak dinyatakan sebagai hidangan wajib."
+        }
+      ],
+      "makna_filosofis": "Tradisi mengekspresikan rasa syukur atas panen sekaligus memperlihatkan kreativitas kerajinan dan seni masyarakat Foshan. Parade menjadi ruang partisipasi bersama dan pewarisan keterampilan lokal.",
+      "variasi_daerah": "Khusus wilayah Foshan, Guangdong. Bentuk parade, tema dekorasi, dan pertunjukan berkembang mengikuti masa dan penyelenggara."
+    },
+    {
+      "id": "FT-298",
+      "kategori": "FT",
+      "hanzi": "皇城村重阳习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "huáng chéng cūn chóng yáng xí sú",
+      "arti_harfiah": "Adat Chongyang Desa Huangcheng",
+      "makna": "Tradisi Chongyang yang berpusat di Desa Huangcheng, Kabupaten Yangcheng, Shanxi. Tradisi ini menekankan penghormatan kepada leluhur dan lansia, disertai mendaki tempat tinggi, menikmati bunga krisan, minum arak krisan, serta membaca atau melantunkan puisi. Kegiatan keluarga juga mencakup kunjungan dan perhatian kepada para lansia.",
+      "asal_usul": "Dokumentasi warisan budaya nasional menyebut kebiasaan Chongyang di Huangcheng telah terbentuk sejak tahun Zhengde ke-10 Dinasti Ming (1515). Tradisi diwariskan sebagai kegiatan sosial yang menempatkan penghormatan kepada orang tua dan leluhur sebagai inti perayaan.",
+      "contoh": [
+        {
+          "hanzi": "皇城村重阳习俗重视敬老。",
+          "pinyin": "huáng chéng cūn chóng yáng xí sú zhòng shì jìng lǎo",
+          "id": "Adat Chongyang Desa Huangcheng mengutamakan penghormatan kepada lansia."
+        },
+        {
+          "hanzi": "人们在九月初九登高赏菊。",
+          "pinyin": "rén men zài jiǔ yuè chū jiǔ dēng gāo shǎng jú",
+          "id": "Masyarakat mendaki dan menikmati bunga krisan pada tanggal sembilan bulan kesembilan."
+        },
+        {
+          "hanzi": "晚辈向长辈表达关心和祝福。",
+          "pinyin": "wǎn bèi xiàng zhǎng bèi biǎo dá guān xīn hé zhù fú",
+          "id": "Generasi muda menyampaikan perhatian dan doa kepada orang yang lebih tua."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "重阳节",
+          "pinyin": "chóng yáng jié",
+          "id": "Festival Chongyang."
+        },
+        {
+          "hanzi": "敬老",
+          "pinyin": "jìng lǎo",
+          "id": "Menghormati orang lanjut usia."
+        },
+        {
+          "hanzi": "赏菊",
+          "pinyin": "shǎng jú",
+          "id": "Menikmati bunga krisan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "moral",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggalnya 农历九月初九. Tradisi khusus ini berpusat di Desa Huangcheng dan wilayah sekitar Yangcheng; kegiatan penghormatan lansia di daerah sekitar tidak berarti tata cara seragam seluruh Shanxi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《重阳节（皇城村重阳习俗）》https://www.ihchina.cn/art/detail/id/14940.html；中国非物质文化遗产网《节庆丨重阳节话习俗》https://www.ihchina.cn/news_1_details/25957.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月初九",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "祭祖并向长辈表达敬意（menghormati leluhur dan menyampaikan penghormatan kepada orang tua）",
+        "登高望远、赏菊饮酒（mendaki tempat tinggi, menikmati bunga krisan, dan minum arak krisan）",
+        "吟诗唱词，开展民间文体活动（membaca puisi dan mengadakan kegiatan seni serta olahraga rakyat）",
+        "家庭成员看望老人、祝福长寿（anggota keluarga mengunjungi lansia dan mendoakan umur panjang）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "菊花酒",
+          "pinyin": "jú huā jiǔ",
+          "id": "Arak krisan yang disebut dalam tradisi setempat."
+        },
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "Kue Chongyang yang berkaitan dengan perayaan."
+        },
+        {
+          "hanzi": "菊花",
+          "pinyin": "jú huā",
+          "id": "Bunga krisan yang dinikmati sebagai unsur perayaan; bukan makanan."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menegaskan penghormatan lintas generasi. Kunjungan keluarga dan penghormatan leluhur mengubah perayaan musiman menjadi pengingat tanggung jawab sosial.",
+      "variasi_daerah": "Berpusat di Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi. Bentuk kegiatan juga ditemukan di sejumlah wilayah sekitar, tetapi intensitas dan bentuknya tidak seragam."
+    },
+    {
+      "id": "FT-299",
+      "kategori": "FT",
+      "hanzi": "上蔡重阳习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "shàng cài chóng yáng xí sú",
+      "arti_harfiah": "Adat Chongyang Kabupaten Shangcai",
+      "makna": "Rangkaian adat Chongyang di Kabupaten Shangcai, Henan. Tradisi yang didokumentasikan mencakup membuat arak krisan menjelang festival, mengenakan kantong wewangian berisi zhuyu, pantangan makan daging pada hari perayaan, mendaki pada pagi hari, lalu menikmati arak krisan dan kue Chongyang. Keluarga juga memiliki bentuk penghormatan khusus kepada anggota keluarga lanjut usia.",
+      "asal_usul": "Adat tumbuh dari perayaan Chongyang setempat dan cerita rakyat tentang menghindari bencana dengan mendaki tempat tinggi serta memakai zhuyu. Dokumentasi warisan budaya mencatat bentuk-bentuk adat yang masih dipertahankan di Shangcai. Kisah Huan Jing adalah legenda, bukan fakta sejarah tentang asal-usul seluruh tradisi setempat.",
+      "contoh": [
+        {
+          "hanzi": "上蔡重阳习俗保留了登高传统。",
+          "pinyin": "shàng cài chóng yáng xí sú bǎo liú le dēng gāo chuán tǒng",
+          "id": "Adat Chongyang Shangcai mempertahankan tradisi mendaki tempat tinggi."
+        },
+        {
+          "hanzi": "节日前，人们采菊酿酒。",
+          "pinyin": "jié rì qián rén men cǎi jú niàng jiǔ",
+          "id": "Sebelum festival, masyarakat memetik krisan untuk membuat arak."
+        },
+        {
+          "hanzi": "孩子们给老人敬菊花酒。",
+          "pinyin": "hái zi men gěi lǎo rén jìng jú huā jiǔ",
+          "id": "Anak-anak menyuguhkan arak krisan kepada para lansia."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "上蔡",
+          "pinyin": "shàng cài",
+          "id": "Kabupaten Shangcai di Henan."
+        },
+        {
+          "hanzi": "茱萸",
+          "pinyin": "zhū yú",
+          "id": "Zhuyu, tanaman yang secara tradisional dikenakan atau digunakan dalam kantong wewangian."
+        },
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "Kue Chongyang."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggalnya 农历九月初九. Pantangan makan daging dan rincian penghormatan keluarga merupakan praktik yang dicatat pada adat Shangcai; bukan aturan semua komunitas yang merayakan Chongyang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《重阳节（上蔡重阳习俗）》https://www.ihchina.cn/project_details/14941.html；中国非物质文化遗产网《节庆丨重阳节话习俗》https://www.ihchina.cn/news_1_details/25957.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月初九",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda Huan Jing dalam《续齐谐记》mengisahkan pendakian dan penggunaan zhuyu untuk menghindari bencana. Ini cerita rakyat yang terkait Chongyang, bukan bukti bahwa seluruh adat Shangcai bermula dari satu peristiwa sejarah.",
+      "adat_dan_kegiatan": [
+        "节前采摘菊花并酿酒，留作次年使用（memetik krisan dan membuat arak sebelum festival untuk disimpan hingga tahun berikutnya）",
+        "缝制并佩戴茱萸绛囊（menjahit dan mengenakan kantong wewangian berisi zhuyu）",
+        "重阳当天部分家庭忌荤食素（sebagian keluarga menghindari daging dan makan vegetarian pada hari festival）",
+        "清晨登高，中午饮菊花酒、吃重阳糕（mendaki pada pagi hari, lalu minum arak krisan dan makan kue Chongyang）",
+        "晚辈向高龄长辈敬酒或赠送枣山（generasi muda menghormati lansia dengan arak atau hadiah 枣山 menurut adat keluarga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "菊花酒",
+          "pinyin": "jú huā jiǔ",
+          "id": "Arak krisan yang dibuat menjelang Chongyang."
+        },
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "Kue yang dimakan pada perayaan Chongyang."
+        },
+        {
+          "hanzi": "枣山",
+          "pinyin": "zǎo shān",
+          "id": "Susunan atau sajian berbentuk gunung dari kurma merah dalam adat penghormatan keluarga."
+        }
+      ],
+      "makna_filosofis": "Adat menggabungkan harapan keselamatan dan kesehatan dengan penghormatan kepada orang tua. Simbol zhuyu serta kegiatan mendaki mencerminkan kepercayaan tradisional, sementara jamuan kepada lansia menegaskan bakti keluarga.",
+      "variasi_daerah": "Khusus Kabupaten Shangcai, Zhumadian, Henan. Sumber warisan budaya menyebut kebiasaan keluarga dan kegiatan setempat; tidak semua praktik dilakukan oleh setiap rumah tangga."
+    },
+    {
+      "id": "FT-300",
+      "kategori": "FT",
+      "hanzi": "查干萨日",
+      "hanzi_tradisional": null,
+      "pinyin": "chá gān sà rì",
+      "arti_harfiah": "Bulan Putih atau Tahun Baru Putih",
+      "makna": "Perayaan Tahun Baru tradisional Mongol yang berarti 'Bulan Putih' atau 'Tahun Baru Putih'. Entri ini merujuk khusus pada komunitas Mongol di Kabupaten Otonom Mongol Qian Gorlos, Jilin. Perayaannya mengikuti periode Tahun Baru Imlek dan mencakup malam tahun baru, penyambutan hari pertama, kegiatan hari kelima belas, serta penutupan rangkaian pada tanggal dua bulan kedua lunar. Unsur khas yang dicatat antara lain ritual api dan hidangan daging pada malam tahun baru.",
+      "asal_usul": "Dokumentasi warisan budaya menjelaskan bahwa komunitas Mongol mulai menggunakan perhitungan kalender Tiongkok sejak masa Yuan, sehingga bulan pertama Mongol bertepatan dengan periode Tahun Baru Imlek. Tradisi khas Qian Gorlos berkembang setelah kelompok Guo'erluosi berpindah ke kawasan pertemuan Sungai Nen dan Songhua, lalu diwariskan masyarakat setempat.",
+      "contoh": [
+        {
+          "hanzi": "查干萨日是蒙古族的传统新年。",
+          "pinyin": "chá gān sà rì shì měng gǔ zú de chuán tǒng xīn nián",
+          "id": "Tsagaan Sar adalah Tahun Baru tradisional masyarakat Mongol."
+        },
+        {
+          "hanzi": "人们在除夕举行祭火仪式。",
+          "pinyin": "rén men zài chú xī jǔ xíng jì huǒ yí shì",
+          "id": "Masyarakat mengadakan ritual api pada malam tahun baru."
+        },
+        {
+          "hanzi": "节日期间，亲友互相拜年。",
+          "pinyin": "jié rì qī jiān qīn yǒu hù xiāng bài nián",
+          "id": "Selama perayaan, kerabat dan teman saling berkunjung untuk mengucapkan selamat tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "查干萨日",
+          "pinyin": "chá gān sà rì",
+          "id": "Nama Mongol untuk perayaan Tahun Baru Putih."
+        },
+        {
+          "hanzi": "白色",
+          "pinyin": "bái sè",
+          "id": "Warna putih, simbol kemurnian dan keberuntungan dalam penjelasan tradisi ini."
+        },
+        {
+          "hanzi": "祭火",
+          "pinyin": "jì huǒ",
+          "id": "Ritual penghormatan atau persembahan kepada api."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Mengikuti kalender lunar Tiongkok di Qian Gorlos: rangkaian dimulai pada periode 正月, dengan 除夕 dan 正月初一 sebagai inti pergantian tahun, berlanjut hingga 正月十五 dan secara tradisional berakhir pada 二月初二. Tanggal tunggal 正月初一 menandai hari Tahun Baru, bukan keseluruhan rangkaian.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《春节（查干萨日）》https://www.ihchina.cn/project_details/14906.html；中国非物质文化遗产网《细说春节传统习俗》https://www.ihchina.cn/project_details/10144.html；吉林省人民政府《吉林省人民政府关于公布第二批省级非物质文化遗产名录的通知》https://xxgk.jl.gov.cn/szf/gkml/201812/t20181205_5349714.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初一",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "庆小年，准备迎接新年（merayakan hari-hari menjelang tahun baru dan menyiapkan pergantian tahun）",
+        "除夕举行祭火仪式（mengadakan ritual api pada malam tahun baru）",
+        "除夕食用手把肉等传统食物（menyantap hidangan tradisional seperti daging 手把肉 pada malam tahun baru）",
+        "正月初一迎新年，亲友互相拜年（menyambut tahun baru pada hari pertama dan saling berkunjung）",
+        "正月十五举行节庆活动，至二月初二结束传统节期（mengadakan kegiatan pada hari kelima belas dan mengakhiri rangkaian pada tanggal dua bulan kedua lunar）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "Daging rebus yang dimakan dengan tangan, disebut sebagai hidangan khas malam tahun baru setempat."
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "Teh susu yang dikenal dalam jamuan masyarakat Mongol; bukan hidangan wajib festival."
+        },
+        {
+          "hanzi": "奶食品",
+          "pinyin": "nǎi shí pǐn",
+          "id": "Olahan susu dalam kuliner Mongol; makanan terkait budaya setempat, bukan menu wajib."
+        }
+      ],
+      "makna_filosofis": "Warna putih dipahami sebagai lambang kemurnian dan keberuntungan. Perayaan memperkuat ikatan keluarga melalui ritual api, jamuan, dan kunjungan Tahun Baru, sekaligus memperlihatkan perpaduan kalender Mongol dan Tiongkok.",
+      "variasi_daerah": "Entri ini khusus membahas 查干萨日 masyarakat Mongol Qian Gorlos, Songyuan, Jilin. Tradisi Tahun Baru Mongol di wilayah lain dapat menggunakan kalender, istilah, dan rangkaian adat berbeda."
+    }
+  ]
+}
