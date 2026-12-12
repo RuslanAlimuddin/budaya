@@ -188,3 +188,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File batch aktif terverifikasi dengan blob SHA `f3ca4ae663655d36d65b30890ad11f859151b4e4`.
 - Tidak ada batch lama, prompt resmi, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
 - Status: Batch 70 selesai disusun dan lolos pemeriksaan teknis dasar; pemeriksaan isi selektif tetap dapat dilakukan bila ditemukan bukti baru.
+
+- Pemeriksaan terhadap daftar tema khusus Bagian 3 menemukan bahwa draf awal memuat beberapa label tema di luar 28 nilai yang diizinkan. Seluruh tema FT-346–FT-350 diselaraskan ke daftar resmi (1–3 tema per entri) sebelum dinyatakan selesai. Koreksi skema tema: `7a90c0b18ede52dc3e8e909e2426a590cf12d4a4`.
