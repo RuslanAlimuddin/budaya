@@ -1,0 +1,479 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-346",
+      "kategori": "FT",
+      "hanzi": "秀山苗族羊马节",
+      "hanzi_tradisional": null,
+      "pinyin": "xiù shān miáo zú yáng mǎ jié",
+      "arti_harfiah": "Festival Domba dan Kuda masyarakat Miao di Xiushan.",
+      "makna": "Perayaan masyarakat Miao di Xiushan, Chongqing, yang berpusat pada ungkapan terima kasih kepada sayuran, domba, dan kuda yang menurut kisah leluhur membantu menyelamatkan kelompok mereka ketika menghadapi bahaya dalam perjalanan migrasi. Tradisi ini memadukan ritual keluarga dan desa, nyanyian kuno, tarian, pertunjukan rakyat, perdagangan, serta jamuan bersama.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok mencatat tradisi ini diwariskan oleh komunitas Miao di kawasan pegunungan Chuanhe Gai, Kabupaten Otonom Tujia-Miao Xiushan, terutama lima marga Wu, Long, Liao, Shi, dan Ma. Cerita asal yang dinyanyikan dalam 《羊马古歌》 menghubungkan leluhur mereka dengan migrasi dari Nanchang dan peristiwa penyelamatan dari serangan bandit. Catatan tersebut merupakan sejarah lisan yang menjadi dasar makna syukur festival, bukan bukti independen untuk setiap rincian peristiwa.",
+      "contoh": [
+        {
+          "hanzi": "秀山苗族羊马节是当地重要的传统节日。",
+          "pinyin": "xiù shān miáo zú yáng mǎ jié shì dāng dì zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Domba dan Kuda Miao Xiushan merupakan perayaan tradisional penting di daerah setempat."
+        },
+        {
+          "hanzi": "节日期间，人们祭祀羊马神和菜娘神。",
+          "pinyin": "jié rì qī jiān rén men jì sì yáng mǎ shén hé cài niáng shén",
+          "id": "Selama festival, masyarakat mengadakan ritual penghormatan kepada dewa domba-kuda dan Dewi Sayuran."
+        },
+        {
+          "hanzi": "大家一起唱羊马古歌，跳羊马舞。",
+          "pinyin": "dà jiā yì qǐ chàng yáng mǎ gǔ gē tiào yáng mǎ wǔ",
+          "id": "Semua orang bersama-sama menyanyikan lagu kuno Domba dan Kuda serta menarikan Tari Domba dan Kuda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "羊马古歌",
+          "pinyin": "yáng mǎ gǔ gē",
+          "id": "Lagu tradisional yang menuturkan kisah leluhur dan menjadi bagian penting dari pewarisan ingatan festival."
+        },
+        {
+          "hanzi": "报菜娘神",
+          "pinyin": "bào cài niáng shén",
+          "id": "Ritual menyampaikan rasa terima kasih kepada figur Dewi Sayuran."
+        },
+        {
+          "hanzi": "刨汤宴",
+          "pinyin": "páo tāng yàn",
+          "id": "Jamuan bersama yang diselenggarakan sebagai bagian dari rangkaian festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "musik_lagu",
+        "keluarga",
+        "pertanian"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal 26 bulan keempat lunar digunakan untuk ritual penghormatan kepada 菜娘神. Perayaan 羊马节 kemudian berlangsung pada hari-hari berikutnya yang bertepatan dengan cabang bumi 午 dan 未; karena tanggal pelaksanaan utama berubah mengikuti siklus hari tersebut, tanggal_lunar tidak dipaksakan menjadi satu hari tunggal. Nama lain festival ini adalah 苗家五月年.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《秀山苗族羊马节》 https://www.ihchina.cn/project_details/23611/；重庆市非物质文化遗产保护中心《秀山苗族羊马节》 https://www.cqnews.net/1/detail/1354135154076020736/web/content_1354135154076020736.html；秀山县统一战线《秀山县举办第四届苗族羊马节活动》 https://www.cqtzb.gov.cn/web/article/1415778190332547072/web/content_1415778190332547072.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juli, bergantung pada kalender lunar dan hari bercabang 午/未",
+      "asal_usul_legenda": "Versi populer: 《羊马古歌》 mengisahkan bahwa leluhur masyarakat Miao Xiushan menghadapi ancaman bandit ketika bermigrasi. Sayuran membantu menenangkan bayi yang menangis, sedangkan domba dan kuda yang terkejut menimbulkan suara serta debu sehingga para penyerang mengira rombongan itu mendapat bala bantuan. Kisah ini menjadi narasi syukur yang diwariskan melalui nyanyian; rincian dramatisnya diperlakukan sebagai tradisi lisan, bukan fakta sejarah yang seluruhnya telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "农历四月二十六日在菜园门祭祀菜娘神，随后采摘蔬果再次祭祀",
+          "daerah": "重庆市秀山县石堤镇等苗族村寨"
+        },
+        {
+          "kegiatan": "在羊马场入口搭彩门，迎接族人、亲友和来客",
+          "daerah": "重庆市秀山县石堤镇保安村等地"
+        },
+        {
+          "kegiatan": "搭设祭台并举行报羊马神仪式，羊马在附近山坡敞养",
+          "daerah": "重庆市秀山县苗族聚居村寨"
+        },
+        {
+          "kegiatan": "老人讲述迁徙故事，民众唱诵《羊马古歌》",
+          "daerah": "重庆市秀山县川河盖山脉一带"
+        },
+        {
+          "kegiatan": "苗老司带领民众跳羊马舞、蔬果舞，并表演民间歌舞和小戏",
+          "daerah": "重庆市秀山县石堤镇、里仁镇、龙池镇、涌洞乡等地"
+        },
+        {
+          "kegiatan": "举行刨汤长桌宴，至未日将来客送出彩门",
+          "daerah": "重庆市秀山县羊马节举办村寨"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "刨汤宴",
+          "pinyin": "páo tāng yàn",
+          "id": "Jamuan bersama yang secara eksplisit disebut sebagai bagian dari rangkaian 羊马节."
+        }
+      ],
+      "makna_filosofis": "Festival ini menonjolkan rasa syukur kepada unsur alam dan hewan yang dianggap berjasa dalam ingatan leluhur. Praktik berbagi jamuan, menyambut kerabat, serta menuturkan lagu dan kisah migrasi juga memperkuat ikatan antarkeluarga dan identitas komunitas.",
+      "variasi_daerah": "Tradisi tersebar di kawasan Chuanhe Gai, khususnya Shidi, Liren, Longchi, dan Yongdong. Sistem ritual Desa Bao'an di Shidi disebut paling representatif. Lima marga Miao Wu, Long, Liao, Shi, dan Ma menjadi kelompok pewaris utama; rincian pelaksanaan dapat berbeda antardesa."
+    },
+    {
+      "id": "FT-347",
+      "kategori": "FT",
+      "hanzi": "巴音居日合乌拉祭",
+      "hanzi_tradisional": null,
+      "pinyin": "bā yīn jū rì hé wū lā jì",
+      "arti_harfiah": "Ritual penghormatan Gunung Bayin Jurihe.",
+      "makna": "Ritual penghormatan gunung masyarakat Mongolia di Horqin Youyi Qian Banner, Xing'an League, Mongolia Dalam. Pusatnya adalah penghormatan kepada dewa gunung 旺楚克扎拉布 dan kelompok 49 ovoo di puncak gunung. Upacara memadukan persembahan, doa, nyanyian pujian, penambahan batu pada ovoo, serta kegiatan komunitas.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok menyebut 巴音居日合乌拉 berarti 'gunung jantung yang makmur'. Gunung ini mulai menjadi tempat penghormatan masyarakat Horqin Youyi Qian Banner sejak masa Qing. Dahulu upacara tahunan dipimpin oleh kediaman penguasa panji; kini penyelenggaraannya dikelola asosiasi budaya ritual setempat yang dibentuk secara sukarela oleh warga. Kelompok 49 ovoo di puncak dikaitkan dengan 49 panji Mongolia Selatan pada masa Qing.",
+      "contoh": [
+        {
+          "hanzi": "巴音居日合乌拉祭体现了蒙古族的山岳崇拜。",
+          "pinyin": "bā yīn jū rì hé wū lā jì tǐ xiàn le měng gǔ zú de shān yuè chóng bài",
+          "id": "Ritual Bayin Jurihe memperlihatkan penghormatan masyarakat Mongolia terhadap gunung."
+        },
+        {
+          "hanzi": "祭祀者向山神献上供品。",
+          "pinyin": "jì sì zhě xiàng shān shén xiàn shàng gòng pǐn",
+          "id": "Para peserta ritual mempersembahkan sesaji kepada dewa gunung."
+        },
+        {
+          "hanzi": "人们绕敖包三圈并祈求平安。",
+          "pinyin": "rén men rào áo bāo sān quān bìng qí qiú píng ān",
+          "id": "Masyarakat mengelilingi ovoo tiga kali dan memohon keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敖包",
+          "pinyin": "áo bāo",
+          "id": "Tumpukan batu atau bangunan ritual yang menjadi tempat penghormatan dalam tradisi Mongolia."
+        },
+        {
+          "hanzi": "山神",
+          "pinyin": "shān shén",
+          "id": "Dewa gunung yang menjadi objek utama penghormatan dalam ritual ini."
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "Teks doa atau bacaan ritual yang disampaikan dalam upacara."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "agama_kepercayaan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional ritual adalah 27 bulan keempat lunar. Tanggal ini tercatat pada sumber resmi pemerintah daerah dan situs Warisan Budaya Takbenda Tiongkok. Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（巴音居日合乌拉祭）》 https://www.ihchina.cn/project_details/23887.html；兴安盟行政公署《巴音居日合乌拉祭》 https://www.xam.gov.cn/xam/2024-04/15/article_2024041501130279506.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月廿七",
+      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
+      "asal_usul_legenda": "Sumber resmi yang ditelaah menjelaskan sejarah penghormatan gunung, nama dewa gunung, dan makna 49 ovoo, tetapi tidak mencatat satu legenda asal-usul khusus yang dapat dipastikan. Karena itu, entri ini tidak menambahkan cerita supernatural yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "祭祀者徒步登山，将山神像从山神庙迎至山顶主敖包",
+          "daerah": "内蒙古自治区兴安盟科尔沁右翼前旗巴音居日合乌拉"
+        },
+        {
+          "kegiatan": "向山神献上全羊、奶食品等供品，并跪拜、诵读祭文",
+          "daerah": "巴音居日合乌拉山顶祭祀平台"
+        },
+        {
+          "kegiatan": "吟唱《巴音居日合乌拉赞》",
+          "daerah": "巴音居日合乌拉山顶"
+        },
+        {
+          "kegiatan": "沿太阳方向绕49座敖包三圈，敬献供品、添石祈福",
+          "daerah": "巴音居日合乌拉山顶"
+        },
+        {
+          "kegiatan": "将山神迎回山神庙，由各努图克代表依次祭拜，之后举行家庭祭祀",
+          "daerah": "科尔沁右翼前旗各努图克及周边牧区"
+        },
+        {
+          "kegiatan": "祭祀活动后举办那达慕，并开展传统服饰和民歌比赛",
+          "daerah": "乌兰毛都苏木等邻近地区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "全羊",
+          "pinyin": "quán yáng",
+          "id": "Persembahan berupa satu ekor domba utuh yang disebut dalam uraian resmi ritual."
+        },
+        {
+          "hanzi": "奶食品",
+          "pinyin": "nǎi shí pǐn",
+          "id": "Produk pangan berbahan susu yang digunakan sebagai persembahan."
+        }
+      ],
+      "makna_filosofis": "Ritual ini mengekspresikan rasa hormat kepada gunung dan alam serta harapan akan kemakmuran dan keselamatan. Kegiatan bersama lintas komunitas juga menunjukkan bagaimana tradisi kepercayaan dapat menjadi ruang pemeliharaan identitas dan hubungan sosial.",
+      "variasi_daerah": "Ritual berpusat di Gunung Bayin Jurihe, Horqin Youyi Qian Banner. Sumber menyebut keterlibatan masyarakat dari 11 wilayah nutuk serta partisipasi warga Mongolia dan Han di sekitarnya. Jangan menggeneralisasi susunan 49 ovoo atau tanggal ritual ini kepada semua upacara ovoo di Mongolia Dalam."
+    },
+    {
+      "id": "FT-348",
+      "kategori": "FT",
+      "hanzi": "梅源芒种开犁节",
+      "hanzi_tradisional": null,
+      "pinyin": "méi yuán máng zhòng kāi lí jié",
+      "arti_harfiah": "Festival Membuka Bajak pada Mangzhong di Meiyuan.",
+      "makna": "Tradisi agraris masyarakat pegunungan Meiyuan di Yunhe, Zhejiang, untuk memulai pengolahan lahan musim panas pada periode Mangzhong. Festival ini berpusat pada penghormatan kepada dewa ladang, penghargaan kepada kerbau, dan pembukaan bajak, serta melibatkan arak-arakan antardesa, pertunjukan opera rakyat, nyanyian gunung, dan jamuan komunitas.",
+      "asal_usul": "Tradisi ini tumbuh dari sejarah pembukaan lahan bertingkat dan kehidupan pertanian di kawasan pegunungan Meiyuan. Sumber resmi mencatat bahwa praktik迎神 dan 祭神田 telah diwariskan setidaknya sejak masa Hongzhi pada Dinasti Ming, lebih dari lima abad lalu, meskipun tanggal awal terbentuknya festival tidak dapat dipastikan. Tradisi diwariskan bersama oleh komunitas She dan Han; sempat melemah setelah berdirinya Republik Rakyat Tiongkok dan kemudian dihidupkan kembali setelah masa reformasi.",
+      "contoh": [
+        {
+          "hanzi": "梅源芒种开犁节在芒种时节举行。",
+          "pinyin": "méi yuán máng zhòng kāi lí jié zài máng zhòng shí jié jǔ xíng",
+          "id": "Festival Membuka Bajak Meiyuan diselenggarakan pada periode Mangzhong."
+        },
+        {
+          "hanzi": "村民举行祭神田和犒牛仪式。",
+          "pinyin": "cūn mín jǔ xíng jì shén tián hé kào niú yí shì",
+          "id": "Penduduk desa mengadakan ritual penghormatan kepada dewa ladang dan memberi penghargaan kepada kerbau."
+        },
+        {
+          "hanzi": "十八个村的队伍一起巡游祈福。",
+          "pinyin": "shí bā gè cūn de duì wǔ yì qǐ xún yóu qí fú",
+          "id": "Rombongan dari delapan belas desa berarak bersama untuk memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "芒种",
+          "pinyin": "máng zhòng",
+          "id": "Salah satu dari 24 jieqi, menandai periode penting dalam kalender pertanian."
+        },
+        {
+          "hanzi": "祭神田",
+          "pinyin": "jì shén tián",
+          "id": "Ritual penghormatan kepada dewa ladang sebelum kegiatan pembajakan dimulai."
+        },
+        {
+          "hanzi": "犒牛",
+          "pinyin": "kào niú",
+          "id": "Ritual memberi penghormatan atau jamuan kepada kerbau yang membantu pekerjaan pertanian."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "pertanian",
+        "alam",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada periode jieqi 芒种, bukan pada tanggal lunar yang tetap. Hari pembukaan bajak mengikuti Mangzhong dalam kalender matahari; tanggal Gregorian biasanya jatuh pada awal Juni dan berubah sedikit dari tahun ke tahun. Karena itu tanggal_lunar dibiarkan null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《农历二十四节气（梅源芒种开犁节）》 https://www.ihchina.cn/project_details/23869；中国非物质文化遗产网《梅源芒种开犁节》 https://www.ihchina.cn/solarname_details/24761.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 5–6 Juni, pada periode jieqi 芒种",
+      "asal_usul_legenda": "Sumber resmi menjelaskan asal-usul festival melalui sejarah pembukaan lahan dan tradisi pertanian setempat, tetapi tidak memberikan satu legenda supernatural khusus sebagai asal festival. Karena itu, sejarah agraris tersebut ditempatkan pada kolom asal_usul dan tidak diubah menjadi legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各村设置主事村并筹备迎神事务，择吉日迎请赐福之神",
+          "daerah": "浙江省丽水市云和县崇头镇梅源山区"
+        },
+        {
+          "kegiatan": "迎神队伍从吴山村出发，在十八个村落之间巡游祈福",
+          "daerah": "云和县梅源山区梅竹村、下垟村等十八个村"
+        },
+        {
+          "kegiatan": "芒种当天在梯田设香案祭神田、犒牛并举行开犁仪式",
+          "daerah": "浙江省云和县下垟村梯田"
+        },
+        {
+          "kegiatan": "山民演唱沙铺山歌和畲族山歌",
+          "daerah": "云和县梅源山区"
+        },
+        {
+          "kegiatan": "演出花鼓戏等酬神戏",
+          "daerah": "浙江省云和县下垟村"
+        },
+        {
+          "kegiatan": "村民共吃仙娘饭并叙乡情",
+          "daerah": "浙江省云和县下垟村"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "仙娘饭",
+          "pinyin": "xiān niáng fàn",
+          "id": "Hidangan bersama yang secara eksplisit disebut sebagai bagian penutup festival."
+        }
+      ],
+      "makna_filosofis": "Festival ini memperlihatkan penghormatan masyarakat kepada tanah, kerbau, lingkungan, dan perubahan musim. Kerja bersama antardesa serta jamuan setelah ritual menguatkan solidaritas komunitas dan rasa syukur atas sumber penghidupan pertanian.",
+      "variasi_daerah": "Tradisi berpusat pada 18 desa di kawasan pegunungan Meiyuan, terutama sekitar Meizhu dan Xiayang di Chongtou. Mekanisme 12 desa主事村 bergilir mengatur persiapan. Rincian kegiatan dan urutan dapat mengikuti pembagian tugas desa pada tahun penyelenggaraan."
+    },
+    {
+      "id": "FT-349",
+      "kategori": "FT",
+      "hanzi": "内乡打春牛习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "nèi xiāng dǎ chūn niú xí sú",
+      "arti_harfiah": "Adat Memukul Sapi Musim Semi di Neixiang.",
+      "makna": "Adat menyambut 立春 di Kabupaten Neixiang, Nanyang, Henan, dengan rangkaian ritual祭春、迎春、打春、闹春 dan送春. Patung sapi dari kertas dipukul sebagai lambang dimulainya kegiatan pertanian dan ajakan untuk bekerja pada musim semi. Perayaan juga melibatkan arak-arakan, pertunjukan rakyat, serta kebiasaan keluarga.",
+      "asal_usul": "Tradisi ini telah lama berlangsung di Neixiang dan pada awalnya merupakan kegiatan yang melibatkan pejabat serta masyarakat. Catatan 《内乡通考》 tahun kedelapan Tongzhi pada Dinasti Qing menyebut kegiatan迎春 di kantor kabupaten. Setelah perubahan sistem pada masa Republik, kegiatan tersebut berangsur menjadi adat rakyat yang diselenggarakan oleh masyarakat. Kini kawasan kantor kabupaten Neixiang menjadi ruang budaya utama, sementara pengetahuan ritual diwariskan melalui praktik sosial dan hubungan guru-murid.",
+      "contoh": [
+        {
+          "hanzi": "内乡打春牛习俗在立春前后举行。",
+          "pinyin": "nèi xiāng dǎ chūn niú xí sú zài lì chūn qián hòu jǔ xíng",
+          "id": "Adat Memukul Sapi Musim Semi Neixiang dilaksanakan sekitar awal musim semi."
+        },
+        {
+          "hanzi": "人们鞭打纸牛，祈求五谷丰登。",
+          "pinyin": "rén men biān dǎ zhǐ niú qí qiú wǔ gǔ fēng dēng",
+          "id": "Masyarakat memukul sapi kertas untuk memohon hasil panen yang melimpah."
+        },
+        {
+          "hanzi": "立春当天，街上有舞龙和舞狮表演。",
+          "pinyin": "lì chūn dāng tiān jiē shàng yǒu wǔ lóng hé wǔ shī biǎo yǎn",
+          "id": "Pada hari Lichun, terdapat pertunjukan tari naga dan barongsai di jalan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "打春牛",
+          "pinyin": "dǎ chūn niú",
+          "id": "Ritual memukul patung sapi sebagai simbol dimulainya musim pertanian."
+        },
+        {
+          "hanzi": "芒神",
+          "pinyin": "máng shén",
+          "id": "Figur yang menyertai sapi musim semi dalam tradisi penyambutan Lichun."
+        },
+        {
+          "hanzi": "咬春",
+          "pinyin": "yǎo chūn",
+          "id": "Kebiasaan menyantap makanan tertentu untuk menyambut datangnya musim semi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "pertanian",
+        "keluarga",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual mengikuti jieqi 立春, sehingga tanggal Gregorian berubah setiap tahun dan tidak memiliki satu tanggal lunar tetap. Rangkaian kegiatan berlangsung menjelang dan pada hari Lichun; tanggal_lunar dibiarkan null. Pusat kegiatan utama berada di kompleks bekas kantor kabupaten Neixiang.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《农历二十四节气（内乡打春牛习俗）》 https://www.ihchina.cn/project_details/23870.html；中国非物质文化遗产网《内乡打春牛习俗》 https://www.ihchina.cn/solarname_details/24762.html；内乡县人民政府《解读“内乡打春牛”习俗》 https://www.neixiang.gov.cn/xmnx/cygj/2026-01-28/41192.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 3–5 Februari, pada jieqi 立春",
+      "asal_usul_legenda": "Sumber resmi menyebut adanya berbagai cerita, pepatah, dan nyanyian yang berkembang di sekitar adat ini, tetapi tidak menetapkan satu legenda asal-usul khusus sebagai dasar historis festival. Karena itu, entri ini memisahkan sejarah dokumenter kegiatan迎春 dari cerita rakyat yang beredar dan tidak mengarang satu kisah tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "立春前一日组织迎春队伍前往先农坛祭拜春牛和芒神",
+          "daerah": "河南省南阳市内乡县"
+        },
+        {
+          "kegiatan": "祭拜后在附近田地象征性耕作，以祈求丰年",
+          "daerah": "内乡县先农坛附近"
+        },
+        {
+          "kegiatan": "立春日民众聚集县衙，由仪式参与者鞭打纸扎春牛",
+          "daerah": "河南省南阳市内乡县衙"
+        },
+        {
+          "kegiatan": "春牛被打破后，民众拾取牛腹中散落的五谷和干果，寓意丰收",
+          "daerah": "内乡县衙广场"
+        },
+        {
+          "kegiatan": "举行舞龙、舞狮、旱船、高跷等社火表演",
+          "daerah": "内乡县衙周边街区"
+        },
+        {
+          "kegiatan": "长辈为孩子佩戴春鸡，家庭吃春饼，并互赠春牛和福字剪纸",
+          "daerah": "内乡县城居民家庭及社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "春饼",
+          "pinyin": "chūn bǐng",
+          "id": "Penganan yang disantap keluarga dalam kebiasaan 咬春 setelah rangkaian闹春."
+        }
+      ],
+      "makna_filosofis": "Memukul sapi musim semi menyampaikan pesan tentang pentingnya memulai kerja pertanian pada waktunya dan berharap memperoleh panen baik. Perayaan bersama juga memperkuat ruang pertemuan masyarakat, sedangkan penggunaan simbol musim dan hasil bumi memperlihatkan pengetahuan tradisional tentang perubahan alam.",
+      "variasi_daerah": "Pusat tradisi berada di Neixiang, terutama kompleks kantor kabupaten dan kawasan先农坛. Sumber menyebut praktik terkait juga dikenal di kota dan beberapa wilayah sekitar, tetapi bentuk rangkaian lengkap yang dicatat dalam entri ini merujuk pada Neixiang; jangan digeneralisasi ke seluruh adat 打春牛 di Tiongkok."
+    },
+    {
+      "id": "FT-350",
+      "kategori": "FT",
+      "hanzi": "送大暑船",
+      "hanzi_tradisional": null,
+      "pinyin": "sòng dà shǔ chuán",
+      "arti_harfiah": "Mengantar Kapal Dàshǔ.",
+      "makna": "Tradisi masyarakat nelayan di kawasan Jiazhi, Distrik Jiaojiang, Taizhou, Zhejiang, yang menyelenggarakan ritual mengantar kapal pada periode 大暑. Kapal ritual dibangun dan dihias, kemudian diadakan rangkaian迎圣、请酒 dan送船. Puncak kegiatan berlangsung pada hari 大暑 ketika kapal dibakar atau dilepas sebagai lambang pengusiran wabah dan permohonan keselamatan.",
+      "asal_usul": "Tradisi ini tumbuh di lingkungan komunitas nelayan Jiazhi yang berpusat pada penghormatan kepada 五圣. Catatan sejarah lokal yang dirujuk dalam dokumentasi kebudayaan menyebut keberadaan Kuil Wusheng di Dongmenling, Haimen, pada masa Qing serta kegiatan mengantar kapal yang telah diwariskan sejak masa itu. Ritual berkembang menjadi perayaan komunitas yang memadukan kepercayaan pesisir, seni pertunjukan rakyat, dan partisipasi desa-desa sekitar.",
+      "contoh": [
+        {
+          "hanzi": "送大暑船是椒江沿海地区的传统民俗。",
+          "pinyin": "sòng dà shǔ chuán shì jiāo jiāng yán hǎi dì qū de chuán tǒng mín sú",
+          "id": "Mengantar Kapal Dàshǔ merupakan tradisi masyarakat pesisir Jiaojiang."
+        },
+        {
+          "hanzi": "渔民在大暑期间举行迎圣和送船仪式。",
+          "pinyin": "yú mín zài dà shǔ qī jiān jǔ xíng yíng shèng hé sòng chuán yí shì",
+          "id": "Nelayan mengadakan ritual menyambut para santo dan mengantar kapal selama periode Dàshǔ."
+        },
+        {
+          "hanzi": "人们通过送船表达祈求平安的愿望。",
+          "pinyin": "rén men tōng guò sòng chuán biǎo dá qí qiú píng ān de yuàn wàng",
+          "id": "Masyarakat mengungkapkan harapan akan keselamatan melalui ritual mengantar kapal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "大暑",
+          "pinyin": "dà shǔ",
+          "id": "Salah satu dari 24 jieqi yang menandai periode terpanas pada musim panas."
+        },
+        {
+          "hanzi": "五圣",
+          "pinyin": "wǔ shèng",
+          "id": "Lima figur yang dihormati dalam kepercayaan rakyat setempat dan menjadi pusat rangkaian ritual."
+        },
+        {
+          "hanzi": "迎圣",
+          "pinyin": "yíng shèng",
+          "id": "Ritual menyambut figur suci sebelum rangkaian pengantaran kapal."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "nelayan",
+        "agama_kepercayaan",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian kegiatan dimulai sejak bulan keempat kalender lunar dan mencapai puncak pada hari jieqi 大暑. Karena tanggal puncak mengikuti kalender matahari, bukan tanggal lunar tetap, tanggal_lunar dibiarkan null. Sumber resmi menyebut kegiatan berlangsung sekitar tiga bulan dan melibatkan sejumlah desa di kawasan Jiazhi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《农历二十四节气（送大暑船）》 https://www.ihchina.cn/project_details/23868.html；浙江省非物质文化遗产网《送大暑船》 https://micselect.com/cn/heritages/songdashuchuan",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 22–24 Juli, pada jieqi 大暑",
+      "asal_usul_legenda": "Sumber resmi yang ditelaah menjelaskan penghormatan kepada 五圣 dan tujuan ritual memohon keselamatan serta mengusir bencana, tetapi tidak menyajikan satu cerita legenda asal-usul yang terperinci. Entri ini tidak menambahkan kisah supernatural yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "从农历四月开始筹备并建造大暑船",
+          "daerah": "浙江省台州市椒江区葭沚街道渔村"
+        },
+        {
+          "kegiatan": "围绕五圣庙及相关庙宇举行迎圣仪式",
+          "daerah": "椒江区葭沚街道及星光村、星明村、五洲村等村落"
+        },
+        {
+          "kegiatan": "举行请酒等社区仪俗并组织民间文艺活动",
+          "daerah": "椒江区葭沚街道渔村"
+        },
+        {
+          "kegiatan": "大暑日将大暑船送至滩涂或江边，举行祭祀和送船仪式",
+          "daerah": "浙江省台州市椒江区葭沚一带"
+        },
+        {
+          "kegiatan": "按传统仪俗焚烧或送出大暑船，以表达祛灾、祈求平安的愿望",
+          "daerah": "椒江区葭沚街道沿江及沿海区域"
+        },
+        {
+          "kegiatan": "结合舞龙、腰鼓、抬阁等民间艺术表演举行庆典",
+          "daerah": "椒江区葭沚街道及周边村落"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini mencerminkan cara komunitas pesisir mengekspresikan kecemasan terhadap wabah dan bahaya melalui ritual kolektif. Pembuatan kapal, persembahan, dan partisipasi antardesa juga menjaga kerja sama sosial serta kesinambungan seni rakyat setempat.",
+      "variasi_daerah": "Tradisi berpusat di desa-desa nelayan sekitar Jiazhi, Jiaojiang, dengan lima kuil yang berkaitan dengan 五圣 sebagai simpul kegiatan. Dokumentasi menyebut partisipasi warga dari sejumlah desa dan pengunjung dari wilayah Taizhou serta daerah pesisir Zhejiang lainnya. Bentuk kegiatan lokal dapat berkembang, tetapi tidak boleh digeneralisasi sebagai adat semua nelayan Zhejiang."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-350",
+  "catatan_batch": "Batch 70 disusun mandiri berdasarkan sumber resmi warisan budaya takbenda dan pemerintah daerah. Lima entri diperiksa terhadap inventaris FT-001–345 untuk menghindari duplikasi nama/identitas. Tanggal solar-term dan tanggal tradisi yang berubah mengikuti siklus hari tidak dipaksakan menjadi tanggal lunar tetap."
+}
