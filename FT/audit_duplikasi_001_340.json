@@ -199,8 +199,145 @@
     "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
   ],
   "next_steps": [
-    "Gunakan daftar temuan sebagai daftar larangan duplikasi dan peta relasi ketika menambang kandidat FT-341 dan seterusnya.",
-    "Lanjutkan pemindaian seluruh inventaris untuk mencari pengulangan lain yang belum masuk daftar ini.",
-    "Susun daftar induk identitas festival setelah pemeriksaan menyeluruh selesai."
+    "Lakukan pemeriksaan semantik pada kandidat nama yang berbeda tetapi mungkin menunjuk tradisi sama.",
+    "Tinjau relasi festival induk dan tradisi lokal tanpa menghapus kekhasan praktik daerah.",
+    "Gunakan temuan dan relasi dalam file ini sebagai daftar pembanding sebelum menerima kandidat FT-341 dan seterusnya."
+  ],
+  "inventory_scan": {
+    "status": "initial_full_batch_name_scan_completed",
+    "batches_scanned": 68,
+    "entries_scanned": 340,
+    "exact_name_groups_found": 10,
+    "exact_name_groups": [
+      {
+        "hanzi": "侗年",
+        "ids": [
+          "FT-023",
+          "FT-216"
+        ]
+      },
+      {
+        "hanzi": "羌年",
+        "ids": [
+          "FT-024",
+          "FT-219"
+        ]
+      },
+      {
+        "hanzi": "畲族三月三",
+        "ids": [
+          "FT-058",
+          "FT-220"
+        ]
+      },
+      {
+        "hanzi": "彝族年",
+        "ids": [
+          "FT-066",
+          "FT-218"
+        ]
+      },
+      {
+        "hanzi": "佤族木鼓节",
+        "ids": [
+          "FT-101",
+          "FT-274"
+        ]
+      },
+      {
+        "hanzi": "泰伯庙会",
+        "ids": [
+          "FT-162",
+          "FT-311"
+        ]
+      },
+      {
+        "hanzi": "张山寨七七会",
+        "ids": [
+          "FT-174",
+          "FT-335"
+        ]
+      },
+      {
+        "hanzi": "泮村灯会",
+        "ids": [
+          "FT-203",
+          "FT-272"
+        ]
+      },
+      {
+        "hanzi": "三门祭冬",
+        "ids": [
+          "FT-206",
+          "FT-273"
+        ]
+      },
+      {
+        "hanzi": "特懋克节",
+        "ids": [
+          "FT-037",
+          "FT-271"
+        ]
+      }
+    ],
+    "note": "米阔鲁节 dan 米阔勒节 tidak sama secara literal, tetapi sudah dicatat sebagai satu identitas dengan variasi nama pada DUP-008. Pemindaian nama literal tidak cukup untuk mendeteksi variasi ejaan atau duplikasi semantik."
+  },
+  "related_but_not_automatically_duplicate": [
+    {
+      "ids": [
+        "FT-001",
+        "FT-303",
+        "FT-304",
+        "FT-305"
+      ],
+      "parent_name": "春节",
+      "classification": "parent_festival_and_local_customs",
+      "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri.",
+      "recommendation": "Pertahankan sebagai tradisi lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis."
+    },
+    {
+      "ids": [
+        "FT-006",
+        "FT-312"
+      ],
+      "parent_name": "元宵节",
+      "classification": "parent_festival_and_local_custom",
+      "rationale": "FT-312 adalah praktik 黄河阵 di Zhulu Ke, Liaoxi, yang berlangsung dalam konteks 元宵节. Perlu diperlakukan sebagai adat lokal yang terhubung dengan festival induk.",
+      "recommendation": "Hubungkan ke 元宵节 dan pertahankan detail lokal jika dokumentasinya menunjukkan tradisi tersendiri."
+    },
+    {
+      "ids": [
+        "FT-007",
+        "FT-298",
+        "FT-299"
+      ],
+      "parent_name": "重阳节",
+      "classification": "parent_festival_and_local_customs",
+      "rationale": "FT-298 dan FT-299 mencatat adat lokal perayaan 重阳 di lokasi berbeda. Kesamaan hari raya induk tidak membuktikan kedua tradisi lokal itu duplikat satu sama lain.",
+      "recommendation": "Pertahankan sebagai praktik lokal dan tautkan ke festival induk 重阳节."
+    },
+    {
+      "ids": [
+        "FT-009",
+        "FT-206",
+        "FT-273"
+      ],
+      "parent_name": "冬至",
+      "classification": "solar_term_and_local_ritual",
+      "rationale": "FT-206 dan FT-273 merupakan satu tradisi lokal 三门祭冬 yang dilakukan saat 冬至. FT-009 冬至 adalah penanda musim/istilah matahari dan perayaan umum, bukan entri yang otomatis menggantikan ritual lokal Sanmen.",
+      "recommendation": "Konsolidasikan FT-206 dan FT-273 sebagai satu identitas lokal; tautkan ke 冬至 sebagai konteks kalender."
+    },
+    {
+      "ids": [
+        "FT-014",
+        "FT-058",
+        "FT-220",
+        "FT-090"
+      ],
+      "parent_name": "三月三",
+      "classification": "shared_calendar_date_distinct_communities",
+      "rationale": "FT-014 mencatat 三月三 secara umum, sedangkan FT-058/FT-220 mencatat perayaan masyarakat She dan FT-090 mencatat tradisi masyarakat Li. Kesamaan tanggal tidak cukup untuk menyatukan tradisi lintas komunitas.",
+      "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
+    }
   ]
 }
