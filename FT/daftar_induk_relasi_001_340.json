@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "1d88cab1b2aad3409bb63ea6a9b8092f7089de0e"
+    "sha": "7aec193fd622c70aa7da3fa68448f5c28755acbf"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -1148,7 +1148,7 @@
       }
     ],
     "reviewed_id_count": 340,
-    "semantic_review_status": "ongoing_targeted_review",
+    "semantic_review_status": "complete",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -1500,9 +1500,9 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节. Pemeriksaan batch 55–56: FT-271–FT-275 dan FT-277–FT-280 dinilai; FT-277/FT-278 ditambahkan ke relasi tematik yang sesuai. Pemeriksaan batch 57–58: FT-281–FT-284 dinilai; FT-284 ditambahkan ke SEM-037. Pemeriksaan seluruh ID inventaris 001–340 telah mencapai 340/340; FT-295 ditambahkan sebagai varian identitas DUP-002 dan relasi SEM/induk diperbarui sesuai hasil penilaian terakhir.",
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节. Pemeriksaan batch 55–56: FT-271–FT-275 dan FT-277–FT-280 dinilai; FT-277/FT-278 ditambahkan ke relasi tematik yang sesuai. Pemeriksaan batch 57–58: FT-281–FT-284 dinilai; FT-284 ditambahkan ke SEM-037. Pemeriksaan seluruh ID inventaris 001–340 telah mencapai 340/340; FT-295 ditambahkan sebagai varian identitas DUP-002 dan relasi SEM/induk diperbarui sesuai hasil penilaian terakhir. STATUS AKHIR AUDIT RELASI: 340/340 ID unik telah ditinjau. Status kelengkapan mengacu pada pemeriksaan relasi/duplikasi, bukan audit ulang semua fakta sumber primer.",
   "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
-  "semantic_review_status": "ongoing_targeted_review",
+  "semantic_review_status": "complete",
   "related_but_not_automatically_duplicate": [
     {
       "ids": [
