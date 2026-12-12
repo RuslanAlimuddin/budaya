@@ -199,9 +199,9 @@
     "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
   ],
   "next_steps": [
-    "Lakukan pemeriksaan semantik pada kandidat nama yang berbeda tetapi mungkin menunjuk tradisi sama.",
-    "Tinjau relasi festival induk dan tradisi lokal tanpa menghapus kekhasan praktik daerah.",
-    "Gunakan temuan dan relasi dalam file ini sebagai daftar pembanding sebelum menerima kandidat FT-341 dan seterusnya."
+    "Gunakan exact-name groups, duplicate findings, dan semantic relations sebagai daftar pembanding kandidat.",
+    "Lanjutkan audit pada kelompok nama tradisi yang mirip tetapi tidak masuk sampel tahap ini.",
+    "Setelah penyisiran tambahan, susun daftar induk festival dengan identitas utama, alias, varian lokal, dan relasi kalender."
   ],
   "inventory_scan": {
     "status": "initial_full_batch_name_scan_completed",
@@ -339,5 +339,217 @@
       "rationale": "FT-014 mencatat 三月三 secara umum, sedangkan FT-058/FT-220 mencatat perayaan masyarakat She dan FT-090 mencatat tradisi masyarakat Li. Kesamaan tanggal tidak cukup untuk menyatukan tradisi lintas komunitas.",
       "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
     }
-  ]
+  ],
+  "semantic_review": {
+    "status": "targeted_semantic_review_completed_for_selected_similar_name_or_theme_groups",
+    "reviewed_ids": [
+      "FT-005",
+      "FT-014",
+      "FT-022",
+      "FT-040",
+      "FT-041",
+      "FT-064",
+      "FT-065",
+      "FT-076",
+      "FT-090",
+      "FT-107",
+      "FT-108",
+      "FT-113",
+      "FT-121",
+      "FT-122",
+      "FT-221",
+      "FT-223",
+      "FT-241",
+      "FT-243",
+      "FT-251",
+      "FT-252",
+      "FT-254",
+      "FT-256",
+      "FT-258",
+      "FT-259",
+      "FT-276"
+    ],
+    "cases": [
+      {
+        "relation_id": "SEM-001",
+        "ids": [
+          "FT-005",
+          "FT-276"
+        ],
+        "names": [
+          "七夕",
+          "西和乞巧节"
+        ],
+        "classification": "parent_festival_and_regional_variant",
+        "confidence": "high",
+        "rationale": "FT-276 secara eksplisit mencatat rangkaian 乞巧 khas Xihe, Gansu, yang berlangsung sampai malam 七月初七 dan berhubungan dengan tradisi Qixi. Ini merupakan bentuk regional yang sangat terperinci, bukan festival yang sepenuhnya terpisah dari konteks 七夕.",
+        "recommendation": "Pertahankan FT-276 sebagai dokumentasi tradisi lokal Xihe dan tautkan ke FT-005 sebagai festival induk. Jangan menghapus salah satu."
+      },
+      {
+        "relation_id": "SEM-002",
+        "ids": [
+          "FT-223",
+          "FT-256"
+        ],
+        "names": [
+          "春社日",
+          "仡佬族春社节"
+        ],
+        "classification": "general_observance_and_ethnic_local_form",
+        "confidence": "menengah-tinggi",
+        "rationale": "Keduanya berkaitan dengan ritual 春社 dan penghormatan kepada 社神/社王 untuk kesuburan tanah. FT-256 merekam praktik komunitas Gelao dengan tanggal dan makanan persembahan lokal, sedangkan FT-223 menjelaskan kerangka tradisi umum.",
+        "recommendation": "Hubungkan FT-256 sebagai bentuk lokal Gelao dari tradisi 春社; pertahankan rincian etnis dan lokalnya."
+      },
+      {
+        "relation_id": "SEM-003",
+        "ids": [
+          "FT-064",
+          "FT-065"
+        ],
+        "names": [
+          "苗族花山节",
+          "苗族跳花节"
+        ],
+        "classification": "similar_ritual_theme_distinct_local_festivals",
+        "confidence": "menengah-tinggi",
+        "rationale": "Keduanya melibatkan tiang/pohon bunga, nyanyian, tarian, dan pertemuan masyarakat Miao, tetapi sumber ICH menunjuk lokasi berbeda—Pingbian, Yunnan, dan Wayaocun, Anshun, Guizhou—dengan nama, tanggal, dan tata ritual tersendiri. Kesamaan istilah 花 dan unsur bunga tidak membuktikan satu identitas festival.",
+        "recommendation": "Jangan gabungkan. Pertahankan sebagai tradisi lokal berbeda; catat hubungan tematik saja."
+      },
+      {
+        "relation_id": "SEM-004",
+        "ids": [
+          "FT-108",
+          "FT-252"
+        ],
+        "names": [
+          "瑶族敬鸟节",
+          "仡佬族敬雀节"
+        ],
+        "classification": "similar_bird_veneration_distinct_communities",
+        "confidence": "tinggi",
+        "rationale": "Keduanya berhubungan dengan penghormatan burung dan perlindungan tanaman, tetapi FT-108 adalah tradisi Yao sedangkan FT-252 adalah tradisi Gelao di Yaoshang, Shiqian. Komunitas, lokasi, cerita, dan dokumentasi berbeda.",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda. Jangan menyatukan hanya karena sama-sama menghormati burung."
+      },
+      {
+        "relation_id": "SEM-005",
+        "ids": [
+          "FT-121",
+          "FT-122"
+        ],
+        "names": [
+          "佤族新火节",
+          "佤族播种节"
+        ],
+        "classification": "same_community_distinct_rituals",
+        "confidence": "tinggi",
+        "rationale": "Keduanya merupakan tradisi Wa tetapi memiliki fungsi dan waktu berbeda. 新火节 menandai pembaruan api dan tahun baru; 播种节 menandai awal musim tanam serta ritual jiwa padi.",
+        "recommendation": "Pertahankan keduanya sebagai festival/ritual terpisah."
+      },
+      {
+        "relation_id": "SEM-006",
+        "ids": [
+          "FT-040",
+          "FT-241"
+        ],
+        "names": [
+          "毛南族分龙节",
+          "畲族分龙节"
+        ],
+        "classification": "shared_name_and_rain_ritual_distinct_communities",
+        "confidence": "tinggi",
+        "rationale": "Keduanya menggunakan nama 分龙节 dan berhubungan dengan permohonan hujan, tetapi FT-040 adalah tradisi Maonan di Huanjiang, Guangxi, sedangkan FT-241 adalah tradisi She di wilayah Fujian. Waktu dan tata penentuan hari juga berbeda.",
+        "recommendation": "Pertahankan sebagai tradisi etnis dan wilayah yang berbeda; tambahkan relasi nama serupa, bukan deduplikasi."
+      },
+      {
+        "relation_id": "SEM-007",
+        "ids": [
+          "FT-022",
+          "FT-243"
+        ],
+        "names": [
+          "水族端节",
+          "水族额节"
+        ],
+        "classification": "same_ethnic_group_distinct_calendar_festivals",
+        "confidence": "tinggi",
+        "rationale": "Keduanya merupakan tradisi Shui dan sama-sama memiliki fungsi tahun baru atau syukuran panen, tetapi FT-243 secara eksplisit dibedakan dari 端节 oleh sumber dan catatan lokal. 额节 mengikuti hari 酉 atau 亥 dalam bulan pertama kalender Shui di kawasan Libo, sedangkan 端节 memiliki siklus dan praktik komunitas tersendiri.",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda; jangan menggabungkan berdasarkan fungsi umum tahun baru/panen."
+      },
+      {
+        "relation_id": "SEM-008",
+        "ids": [
+          "FT-041",
+          "FT-107"
+        ],
+        "names": [
+          "仡佬族吃新节",
+          "侗族扶罗尝新节"
+        ],
+        "classification": "shared_new_harvest_ritual_distinct_communities",
+        "confidence": "tinggi",
+        "rationale": "Keduanya menyambut hasil panen baru, tetapi FT-041 merupakan tradisi Gelao yang waktunya mengikuti kematangan tanaman di berbagai komunitas, sedangkan FT-107 merupakan tradisi Dong khusus Fuluo, Xinhuang, dengan penentuan hari Mao pertama bulan keenam lunar.",
+        "recommendation": "Pertahankan sebagai tradisi berbeda; kesamaan fungsi panen baru bukan bukti duplikasi."
+      },
+      {
+        "relation_id": "SEM-009",
+        "ids": [
+          "FT-258",
+          "FT-259"
+        ],
+        "names": [
+          "仡佬族保苗节",
+          "仡佬族六月初六敬秧苗土地"
+        ],
+        "classification": "related_agricultural_rites_distinct_calendar_and_focus",
+        "confidence": "menengah",
+        "rationale": "Keduanya adalah ritual perlindungan tanaman Gelao, tetapi sumber membedakan tanggal 六月初八 dan 六月初六, serta menyebut objek penghormatan 保苗神 dan 秧苗土地. Bukti yang tersedia belum menyatakan keduanya satu ritual.",
+        "recommendation": "Pertahankan sementara sebagai dua catatan lokal. Tandai hubungan tema agraris; jangan gabungkan tanpa sumber primer yang menyatakan identitasnya sama."
+      },
+      {
+        "relation_id": "SEM-010",
+        "ids": [
+          "FT-251",
+          "FT-113"
+        ],
+        "names": [
+          "瑶族洗泥节",
+          "水族洗澡节"
+        ],
+        "classification": "similar_wording_distinct_rituals",
+        "confidence": "tinggi",
+        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks.",
+        "recommendation": "Pertahankan sebagai tradisi berbeda. Jangan menyamakan hanya berdasarkan unsur kata 洗."
+      },
+      {
+        "relation_id": "SEM-011",
+        "ids": [
+          "FT-014",
+          "FT-058",
+          "FT-090",
+          "FT-254"
+        ],
+        "names": [
+          "三月三",
+          "畲族三月三",
+          "黎族三月三节",
+          "仡佬族祭婆王节"
+        ],
+        "classification": "shared_calendar_date_distinct_communities_and_rituals",
+        "confidence": "tinggi",
+        "rationale": "Hari ketiga bulan ketiga lunar menjadi tanggal berbagai tradisi. FT-058 adalah perayaan She, FT-090 tradisi Li, FT-254 ritual lokal Gelao untuk 婆王, dan FT-014 menjelaskan tradisi 三月三 secara umum. Kesamaan tanggal tidak membuktikan satu festival.",
+        "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas."
+      }
+    ],
+    "conclusion": {
+      "additional_high_confidence_duplicates_confirmed": 0,
+      "parent_or_local_variant_relations": 2,
+      "similar_but_distinct_relations": 9,
+      "note": "Dalam kelompok yang diperiksa pada tahap ini, tidak ditemukan pasangan baru yang cukup bukti untuk dinyatakan sebagai duplikasi identitas tambahan. Ditemukan dua hubungan festival induk/varian lokal dan sembilan kelompok kemiripan yang harus tetap dipisahkan."
+    },
+    "limitations": [
+      "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
+      "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
+      "Kelompok yang belum diperiksa mendalam tetap harus dibandingkan saat kandidat baru ditemukan."
+    ]
+  }
 }
