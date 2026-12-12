@@ -397,100 +397,100 @@
     {
       "id": "FT-115",
       "kategori": "FT",
-      "hanzi": "鄂温克族米阔勒节",
+      "hanzi": "鄂温克族火神节",
       "hanzi_tradisional": null,
-      "pinyin": "è wēn kè zú mǐ kuò lè jié",
-      "arti_harfiah": "Festival Mikule masyarakat Ewenki.",
-      "makna": "Perayaan pastoral masyarakat Ewenki di lembah Sungai Morgele untuk menandai keberhasilan penggembalaan dan pertambahan ternak selama setahun. Periode ini juga menjadi waktu kerja bersama bagi keluarga penggembala, termasuk penandaan ternak dan kegiatan pengelolaan kawanan.",
-      "asal_usul": "Komisi Urusan Etnis Nasional mencatat bahwa 米阔勒 merupakan perayaan masyarakat Ewenki di lembah Sungai Morgele. Setiap bulan Mei, para penggembala merayakannya untuk menghitung pertambahan ternak dan menyelesaikan pekerjaan musim semi seperti penandaan, pemotongan ekor, atau pengebirian ternak sesuai kebutuhan peternakan.",
+      "pinyin": "è wēn kè zú huǒ shén jié",
+      "arti_harfiah": "Festival Dewa Api masyarakat Ewenki.",
+      "makna": "Perayaan komunitas Ewenki di kawasan Solun, Hulunbuir, yang berpusat pada penghormatan kepada dewa api. Tradisi ini mengungkapkan penghargaan terhadap api sebagai sumber kehidupan dan perlindungan rumah tangga.",
+      "asal_usul": "Catatan budaya yang diterbitkan melalui China Civilization Network menyebut 火神节 sebagai perayaan masyarakat Ewenki di kawasan Solun, Hulunbuir, pada hari ke-23 bulan kedua belas kalender lunar. Keluarga mempersembahkan bagian daging domba kepada api dan memberi penghormatan bersama.",
       "contoh": [
         {
-          "hanzi": "米阔勒节是鄂温克族的牧业节日。",
-          "pinyin": "mǐ kuò lè jié shì è wēn kè zú de mù yè jié rì",
-          "id": "Festival Mikule merupakan perayaan peternakan masyarakat Ewenki."
+          "hanzi": "火神节是鄂温克族的传统节日。",
+          "pinyin": "huǒ shén jié shì è wēn kè zú de chuán tǒng jié rì",
+          "id": "Festival Dewa Api merupakan perayaan tradisional masyarakat Ewenki."
         },
         {
-          "hanzi": "牧民在五月庆祝牲畜增多。",
-          "pinyin": "mù mín zài wǔ yuè qìng zhù shēng chù zēng duō",
-          "id": "Para penggembala merayakan pertambahan ternak pada bulan Mei."
+          "hanzi": "人们在火堆前祭拜火神。",
+          "pinyin": "rén men zài huǒ duī qián jì bài huǒ shén",
+          "id": "Orang-orang memberi penghormatan kepada dewa api di depan perapian."
         },
         {
-          "hanzi": "大家准备食物，招待参加劳动的人。",
-          "pinyin": "dà jiā zhǔn bèi shí wù zhāo dài cān jiā láo dòng de rén",
-          "id": "Semua orang menyiapkan makanan untuk menjamu mereka yang ikut bekerja."
+          "hanzi": "全家人一起祈求平安。",
+          "pinyin": "quán jiā rén yì qǐ qí qiú píng ān",
+          "id": "Seluruh keluarga bersama-sama memohon keselamatan."
         }
       ],
       "kata_kunci": [
         {
-          "hanzi": "牧业",
-          "pinyin": "mù yè",
-          "id": "peternakan dan penggembalaan"
+          "hanzi": "火神",
+          "pinyin": "huǒ shén",
+          "id": "dewa api"
         },
         {
-          "hanzi": "牲畜",
-          "pinyin": "shēng chù",
-          "id": "ternak"
+          "hanzi": "祭火",
+          "pinyin": "jì huǒ",
+          "id": "ritual penghormatan kepada api"
         },
         {
-          "hanzi": "烙印",
-          "pinyin": "lào yìn",
-          "id": "penandaan ternak dengan cap"
+          "hanzi": "羊胸肉",
+          "pinyin": "yáng xiōng ròu",
+          "id": "daging bagian dada domba"
         }
       ],
       "tema": [
-        "hewan",
-        "kerja",
-        "budaya_tradisi"
+        "keluarga",
+        "budaya_tradisi",
+        "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber Komisi Urusan Etnis Nasional menyebut perayaan berlangsung setiap bulan Mei, tanpa menetapkan tanggal lunar atau satu hari Gregorian tertentu. Karena waktu kegiatan mengikuti kalender kerja penggembalaan setempat, tanggal_lunar diisi null. Tradisi ini secara khusus berasal dari masyarakat Ewenki di lembah Sungai Morgele.",
+      "catatan": "Tanggal yang dicatat adalah 农历十二月二十三日, hari ke-23 bulan kedua belas kalender lunar. Cakupan sumber secara khusus menyebut komunitas Ewenki di kawasan Solun, Hulunbuir; jangan digeneralisasi sebagai praktik semua kelompok Ewenki.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 鄂温克族风俗习惯: https://www.neac.gov.cn/seac/ztzl/ewkz/fsxg.shtml",
+      "sumber_ref": "China Civilization Network, 鄂温克族: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_ewkz/201108/t20110825_95170.html; China.com.cn / Dazhongwang, 鄂温克族火神节: https://jingxuan.dzwww.com/2011/dqmjzgh/cfzz/nmgewk/emzjr/201112/t20111227_6839789.htm",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Bulan Mei setiap tahun; sumber tidak menetapkan hari tertentu.",
-      "asal_usul_legenda": "Sumber resmi menjelaskan fungsi sosial dan pastoral festival, bukan legenda pendiriannya. Karena itu asal-usul dijelaskan melalui siklus penggembalaan dan penghitungan pertambahan ternak, tanpa menambahkan cerita rakyat yang belum terverifikasi.",
+      "tanggal_lunar": "十二月二十三日",
+      "tanggal_masehi_kira_kira": "Hari ke-23 bulan kedua belas kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi legenda yang dicatat dalam sumber menceritakan seorang pemburu yang memperoleh pengetahuan tentang dewa api setelah memasuki gua ular dan kemudian mendengar percakapan api di rumah keluarga kaya dan miskin. Kisah tersebut menjelaskan kepercayaan pada perlindungan api, tetapi diperlakukan sebagai legenda lisan, bukan fakta sejarah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Keluarga penggembala menghitung pertambahan ternak selama satu tahun.",
-          "daerah": "Lembah Sungai Morgele, Hulunbuir, Mongolia Dalam"
+          "kegiatan": "Keluarga menyiapkan daging domba, terutama bagian dada dan kepala, untuk persembahan kepada api.",
+          "daerah": "Komunitas Ewenki di kawasan Solun, Hulunbuir, Mongolia Dalam"
         },
         {
-          "kegiatan": "Penggembala melakukan penandaan ternak dan pekerjaan pengelolaan kawanan.",
-          "daerah": "Padang rumput masyarakat Ewenki di lembah Morgele"
+          "kegiatan": "Daging dipanggang di atas api sebagai bagian dari persembahan tradisional.",
+          "daerah": "Kawasan Solun, Hulunbuir"
         },
         {
-          "kegiatan": "Pada sebagian kelompok ternak, dilakukan pemotongan ekor atau pengebirian sesuai praktik peternakan setempat.",
-          "daerah": "Kawasan penggembalaan Ewenki di Hulunbuir"
+          "kegiatan": "Anggota keluarga memberi penghormatan atau membungkuk di hadapan perapian.",
+          "daerah": "Rumah tangga Ewenki di kawasan Solun"
         },
         {
-          "kegiatan": "Keluarga menyiapkan jamuan dan menjamu orang-orang yang ikut membantu pekerjaan peternakan.",
-          "daerah": "Permukiman penggembala Ewenki di lembah Morgele"
+          "kegiatan": "Setelah persembahan selesai, keluarga menyantap hidangan panggang bersama.",
+          "daerah": "Komunitas Ewenki di Hulunbuir"
         }
       ],
       "makanan_khas": [
         {
-          "hanzi": "手把肉",
-          "pinyin": "shǒu bǎ ròu",
-          "id": "daging rebus yang dimakan dengan tangan dan dikenal dalam jamuan masyarakat penggembala di Mongolia Dalam.",
-          "daerah": "Hulunbuir, Mongolia Dalam"
+          "hanzi": "烤羊胸肉",
+          "pinyin": "kǎo yáng xiōng ròu",
+          "id": "daging dada domba panggang yang disebut sebagai bagian persembahan dalam catatan festival.",
+          "daerah": "Kawasan Solun, Hulunbuir, Mongolia Dalam"
+        },
+        {
+          "hanzi": "烤羊头",
+          "pinyin": "kǎo yáng tóu",
+          "id": "kepala domba panggang yang disiapkan untuk persembahan dan jamuan keluarga.",
+          "daerah": "Komunitas Ewenki di Solun, Hulunbuir"
         },
         {
           "hanzi": "奶茶",
           "pinyin": "nǎi chá",
-          "id": "teh susu asin yang umum disajikan dalam rumah tangga penggembala.",
+          "id": "teh susu yang dikenal dalam jamuan rumah tangga penggembala Ewenki; bukan sajian ritual khusus yang dipastikan oleh sumber festival.",
           "daerah": "Komunitas Ewenki di Hulunbuir"
-        },
-        {
-          "hanzi": "奶制品",
-          "pinyin": "nǎi zhì pǐn",
-          "id": "produk susu seperti keju atau dadih yang menjadi bagian pangan pastoral; jenisnya berbeda menurut keluarga.",
-          "daerah": "Padang rumput Hulunbuir, Mongolia Dalam"
         }
       ],
-      "makna_filosofis": "Mikule menegaskan hubungan erat antara manusia, hewan ternak, dan siklus padang rumput. Perayaan atas pertambahan ternak sekaligus mengakui kerja kolektif keluarga penggembala dan pentingnya merawat sumber penghidupan.",
-      "variasi_daerah": "Sumber secara spesifik mengaitkan 米阔勒 dengan Ewenki di lembah Morgele. Jangan menyamakan tradisi ini dengan festival pastoral kelompok etnis lain atau menganggap semua komunitas Ewenki merayakannya dengan rangkaian identik."
+      "makna_filosofis": "Penghormatan kepada api menegaskan peran api sebagai sumber kehangatan, pengolahan makanan, dan kesinambungan kehidupan rumah tangga. Perapian juga dipandang sebagai ruang sakral yang mengikat keselamatan keluarga.",
+      "variasi_daerah": "Sumber yang digunakan merujuk pada masyarakat Ewenki di kawasan Solun, Hulunbuir. Praktik penghormatan api dapat ditemukan dalam konteks Ewenki yang lebih luas, tetapi tanggal dan rangkaian festival tidak boleh dianggap seragam."
     }
   ]
 }
