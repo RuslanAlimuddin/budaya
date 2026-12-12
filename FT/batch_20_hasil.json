@@ -1,0 +1,499 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-096",
+      "kategori": "FT",
+      "hanzi": "普米族转山会",
+      "hanzi_tradisional": null,
+      "pinyin": "pǔ mǐ zú zhuǎn shān huì",
+      "arti_harfiah": "Festival mendaki atau mengitari gunung masyarakat Pumi.",
+      "makna": "Perayaan tradisional masyarakat Pumi di wilayah Lanping dan Ninglang, Yunnan. Kegiatan berpusat pada penghormatan terhadap dewa gunung; di Ninglang, masyarakat mendaki Gunung Shizi untuk bersembahyang kepada dewi Gamu, lalu melakukan kegiatan sosial dan olahraga.",
+      "asal_usul": "Tradisi ini tumbuh dari kepercayaan Pumi terhadap roh penjaga gunung dan hubungan masyarakat dengan lingkungan pegunungan. Praktiknya tidak seragam antara Lanping dan Ninglang.",
+      "contoh": [
+        {
+          "hanzi": "普米族有自己的传统节日。",
+          "pinyin": "pǔ mǐ zú yǒu zì jǐ de chuán tǒng jié rì",
+          "id": "Masyarakat Pumi memiliki festival tradisional sendiri."
+        },
+        {
+          "hanzi": "人们到山上祭拜山神。",
+          "pinyin": "rén men dào shān shàng jì bài shān shén",
+          "id": "Orang-orang pergi ke gunung untuk memberi penghormatan kepada dewa gunung."
+        },
+        {
+          "hanzi": "节日活动因地区而有所不同。",
+          "pinyin": "jié rì huó dòng yīn dì qū ér yǒu suǒ bù tóng",
+          "id": "Kegiatan festival berbeda menurut wilayah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "转山会",
+          "pinyin": "zhuǎn shān huì",
+          "id": "festival ziarah atau perayaan mendaki gunung"
+        },
+        {
+          "hanzi": "干木女神",
+          "pinyin": "gān mù nǚ shén",
+          "id": "Dewi Gamu yang dihormati dalam tradisi Pumi Ninglang"
+        },
+        {
+          "hanzi": "猪膘肉",
+          "pinyin": "zhū biāo ròu",
+          "id": "daging babi awetan khas Pumi"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber pemerintah ICH dalam kalender adat 2019 mencatat perayaan Pumi di Lanping dan Ninglang pada tanggal 15 bulan ketujuh lunar. Sumber Komisi Urusan Etnis Nasional menjelaskan variasi adat dan pangan Pumi; rincian kegiatan dapat berbeda menurut wilayah. Tanggal lunar mengikuti pencatatan sumber tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历: https://www.ihchina.cn/news_1_details/18325.html; National Ethnic Affairs Commission, 普米族风俗习惯: https://www.neac.gov.cn/seac/ztzl/pmz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan ketujuh kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Di Ninglang, tradisi setempat mengaitkan perayaan ini dengan penghormatan kepada dewi Gamu di Gunung Shizi. Penjelasan legenda rinci bervariasi dan tidak digeneralisasi untuk seluruh Pumi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Di Ninglang, warga mendaki Gunung Shizi dan memberi penghormatan kepada Dewi Gamu.",
+          "daerah": "宁蒗县，云南省"
+        },
+        {
+          "kegiatan": "Di Lanping, keluarga dapat mengundang ahli ritual untuk membaca doa dan menyiapkan persembahan leluhur.",
+          "daerah": "兰坪县，云南省"
+        },
+        {
+          "kegiatan": "Setelah ritual, sebagian komunitas mengadakan panahan, gulat, dan mendaki.",
+          "daerah": "宁蒗县，云南省"
+        },
+        {
+          "kegiatan": "Pertemuan juga menjadi kesempatan warga berinteraksi dan kaum muda berkenalan.",
+          "daerah": "宁蒗、兰坪，云南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung biji-bijian panggang yang diseduh air atau teh; pangan tradisional Pumi, bukan hidangan wajib ritual.",
+          "daerah": "Komunitas Pumi di Yunnan"
+        },
+        {
+          "hanzi": "猪膘肉",
+          "pinyin": "zhū biāo ròu",
+          "id": "daging babi awetan berbentuk utuh yang diasinkan; pangan tradisional Pumi.",
+          "daerah": "Lanping dan Ninglang, Yunnan"
+        },
+        {
+          "hanzi": "烤粑粑",
+          "pinyin": "kǎo bā ba",
+          "id": "kue pipih panggang dari tepung serealia.",
+          "daerah": "Komunitas Pumi di Yunnan"
+        }
+      ],
+      "makna_filosofis": "Perayaan mengekspresikan penghormatan kepada gunung dan leluhur, sekaligus memperkuat hubungan sosial. Makna serta susunan ritual harus dibaca menurut komunitas lokal, bukan dianggap identik di semua daerah Pumi.",
+      "variasi_daerah": "Di Lanping, sumber menyebut pembacaan doa di rumah dan persembahan leluhur; di Ninglang, pusat kegiatan adalah Gunung Shizi dan penghormatan kepada Dewi Gamu. Jangan menyatukan kedua praktik sebagai satu urutan baku."
+    },
+    {
+      "id": "FT-097",
+      "kategori": "FT",
+      "hanzi": "羌族夬儒节",
+      "hanzi_tradisional": null,
+      "pinyin": "qiāng zú guài rú jié",
+      "arti_harfiah": "Festival Guairu masyarakat Qiang; 夬儒 merupakan transliterasi istilah Qiang.",
+      "makna": "Perayaan musim semi masyarakat Qiang di wilayah Puxi, Li County, Sichuan, yang berpusat pada penghormatan kepada dewa alam dan doa untuk keselamatan serta hasil panen. Tradisi lokal ini menjadi penanda dimulainya kegiatan musim semi.",
+      "asal_usul": "夬儒 merupakan istilah yang ditransliterasikan dari bahasa Qiang dan secara lokal dijelaskan sebagai 祭山会, yaitu perayaan penghormatan gunung. Praktik yang terdokumentasi kuat berpusat di Puxi Township, terutama Desa Xiuxi.",
+      "contoh": [
+        {
+          "hanzi": "夬儒节是羌族的传统节日。",
+          "pinyin": "guài rú jié shì qiāng zú de chuán tǒng jié rì",
+          "id": "Festival Guairu adalah perayaan tradisional masyarakat Qiang."
+        },
+        {
+          "hanzi": "人们举行祭山仪式，祈求丰收。",
+          "pinyin": "rén men jǔ xíng jì shān yí shì，qí qiú fēng shōu",
+          "id": "Orang-orang mengadakan ritual penghormatan gunung dan memohon panen yang baik."
+        },
+        {
+          "hanzi": "节日里还有羊皮鼓舞和歌舞表演。",
+          "pinyin": "jié rì lǐ hái yǒu yáng pí gǔ wǔ hé gē wǔ biǎo yǎn",
+          "id": "Festival ini juga menampilkan tarian genderang kulit domba dan pertunjukan nyanyian serta tari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "夬儒",
+          "pinyin": "guài rú",
+          "id": "nama festival dalam transliterasi bahasa Qiang"
+        },
+        {
+          "hanzi": "释比",
+          "pinyin": "shì bǐ",
+          "id": "tokoh ahli ritual dan tradisi keagamaan Qiang"
+        },
+        {
+          "hanzi": "羊皮鼓舞",
+          "pinyin": "yáng pí gǔ wǔ",
+          "id": "tarian dengan genderang berkulit domba"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah Prefektur Aba dan Pemerintah Li County menyebut festival ini berlangsung setiap tanggal 2 bulan 2 lunar di Puxi, Li County. Jangan menggeneralisasi tanggal dan bentuk 夬儒节 ke seluruh masyarakat Qiang; ini tradisi lokal yang terdokumentasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Prefektur Aba, 2026年夬儒节: https://abazhou.gov.cn/abazhou/c109487/202603/30cdd6b63716460a950ae842c2620019.shtml; Pemerintah Li County: https://www.ablixian.gov.cn/lxrmzf/c100050/202302/6da82bc42949495289f289948620608e.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": "Hari kedua bulan kedua kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber pemerintah menjelaskan 夬儒 sebagai tradisi penghormatan kepada dewa alam dan permohonan keselamatan. Tidak ditambahkan kisah asal-usul tertentu yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga berkumpul dengan pakaian tradisional untuk melakukan ritual penghormatan kepada alam dan gunung.",
+          "daerah": "蒲溪乡休溪村，理县，四川省"
+        },
+        {
+          "kegiatan": "Ritual dipimpin oleh 释比, tokoh yang menguasai tradisi ritual Qiang.",
+          "daerah": "蒲溪乡，理县，四川省"
+        },
+        {
+          "kegiatan": "Setelah ritual, masyarakat menampilkan tarian genderang kulit domba dan 沙朗舞.",
+          "daerah": "蒲溪乡，理县，四川省"
+        },
+        {
+          "kegiatan": "Pameran kerajinan seperti sulaman Qiang, gunting kertas, dan pembuatan genderang dapat menyertai acara publik kontemporer.",
+          "daerah": "休溪村，理县，四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "羌式火锅",
+          "pinyin": "qiāng shì huǒ guō",
+          "id": "hotpot gaya Qiang yang disebut dalam laporan acara lokal.",
+          "daerah": "休溪村，理县，四川省"
+        },
+        {
+          "hanzi": "清炖牛羊肉",
+          "pinyin": "qīng dùn niú yáng ròu",
+          "id": "daging sapi atau kambing/domba yang direbus perlahan.",
+          "daerah": "休溪村，理县，四川省"
+        },
+        {
+          "hanzi": "咂酒",
+          "pinyin": "zā jiǔ",
+          "id": "minuman fermentasi tradisional yang dikenal dalam budaya Qiang; tidak selalu disajikan di setiap penyelenggaraan.",
+          "daerah": "Wilayah komunitas Qiang di Sichuan"
+        }
+      ],
+      "makna_filosofis": "Festival mengekspresikan rasa hormat terhadap alam dan harapan akan cuaca baik, panen, serta keselamatan komunitas. Perayaan juga menjadi ruang pewarisan seni pertunjukan Qiang.",
+      "variasi_daerah": "Entri ini khusus merujuk pada 夬儒节 di Puxi Township, Li County. Jangan mencampurkannya dengan semua bentuk 祭山会 atau 转山会 yang dijalankan komunitas Qiang lain dengan tanggal dan tata cara berbeda."
+    },
+    {
+      "id": "FT-098",
+      "kategori": "FT",
+      "hanzi": "藏族雅敦节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú yǎ dùn jié",
+      "arti_harfiah": "Festival Yadun masyarakat Tibet.",
+      "makna": "Perayaan musim panas masyarakat Tibet di Ruoergai, Sichuan. Warga mendirikan tenda di padang rumput, berkumpul, bernyanyi, menari, serta mengadakan olahraga tradisional seperti pacuan kuda dan gulat.",
+      "asal_usul": "Pemerintah Kabupaten Ruoergai mencatat 雅敦节 sebagai salah satu perayaan tradisional daerah tersebut. Tradisi ini berkaitan dengan musim panas dan kehidupan pastoral serta pertanian setempat.",
+      "contoh": [
+        {
+          "hanzi": "雅敦节是若尔盖的夏季节日。",
+          "pinyin": "yǎ dùn jié shì ruò ěr gài de xià jì jié rì",
+          "id": "Festival Yadun adalah perayaan musim panas di Ruoergai."
+        },
+        {
+          "hanzi": "人们在草原上搭起帐篷。",
+          "pinyin": "rén men zài cǎo yuán shàng dā qǐ zhàng péng",
+          "id": "Orang-orang mendirikan tenda di padang rumput."
+        },
+        {
+          "hanzi": "节日期间举行赛马和摔跤活动。",
+          "pinyin": "jié rì qī jiān jǔ xíng sài mǎ hé shuāi jiāo huó dòng",
+          "id": "Selama festival diadakan pacuan kuda dan gulat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "雅敦节",
+          "pinyin": "yǎ dùn jié",
+          "id": "festival musim panas lokal di Ruoergai"
+        },
+        {
+          "hanzi": "赛马",
+          "pinyin": "sài mǎ",
+          "id": "pacuan kuda"
+        },
+        {
+          "hanzi": "摔跤",
+          "pinyin": "shuāi jiāo",
+          "id": "gulat"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Pemerintah Kabupaten Ruoergai membedakan penanggalan agraris dan pastoral berdasarkan kalender Tibet. Karena bukan tanggal kalender lunar Tiongkok yang baku, tanggal_lunar diisi null. Durasi yang dilaporkan sekitar 5–7 hari; rincian lokal dapat bervariasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Kabupaten Ruoergai, 节庆: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/30b076cbab974afeb7075bdfe3380dbc.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Musim panas; di wilayah pertanian disebut berlangsung pada bulan kelima kalender Tibet, sedangkan komunitas pastoral pada pertengahan bulan keenam kalender Tibet.",
+      "asal_usul_legenda": "Sumber pemerintah daerah mendeskripsikan 雅敦节 sebagai perayaan musim panas dan tidak memberikan satu legenda pendiri tertentu. Entri ini tidak mengarang kisah asal-usul.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mendirikan tenda di padang rumput untuk berkumpul dan menikmati musim panas.",
+          "daerah": "牧区，若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Komunitas mengadakan pertemuan, bernyanyi, dan menari.",
+          "daerah": "农区及牧区，若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Kegiatan olahraga dapat mencakup pacuan kuda, gulat, lari, dan lomba ketangkasan.",
+          "daerah": "若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Warga menikmati pemandangan alam dan makan bersama selama pertemuan musim panas.",
+          "daerah": "若尔盖县，四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang menjadi pangan pokok masyarakat Tibet; tidak diklaim sebagai menu wajib festival.",
+          "daerah": "Komunitas Tibet di Ruoergai"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh yang dicampur mentega yak dan garam.",
+          "daerah": "Komunitas Tibet di Ruoergai"
+        },
+        {
+          "hanzi": "牦牛肉",
+          "pinyin": "máo niú ròu",
+          "id": "daging yak yang umum dalam pangan pastoral dataran tinggi.",
+          "daerah": "Wilayah pastoral Ruoergai"
+        }
+      ],
+      "makna_filosofis": "Perayaan menegaskan hubungan sosial masyarakat dengan padang rumput dan musim panas. Olahraga serta kesenian memberi ruang perjumpaan antarkeluarga dan desa.",
+      "variasi_daerah": "Pemerintah Ruoergai membedakan waktu kegiatan di wilayah pertanian dan pastoral: bulan kelima kalender Tibet untuk agraris dan pertengahan bulan keenam untuk pastoral. Jangan mengubahnya menjadi satu tanggal lunar Tiongkok."
+    },
+    {
+      "id": "FT-099",
+      "kategori": "FT",
+      "hanzi": "藏族桑祭插箭节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú sāng jì chā jiàn jié",
+      "arti_harfiah": "Festival persembahan asap dan penancapan panah masyarakat Tibet.",
+      "makna": "Ritual festival masyarakat Tibet di Ruoergai, Sichuan, untuk memberi persembahan kepada dewa gunung dan memohon perlindungan. Warga berkumpul di tempat suci di puncak bukit, membakar persembahan dari ranting cemara, menancapkan panah berwarna, dan menyebarkan kertas doa angin.",
+      "asal_usul": "Pemerintah Kabupaten Ruoergai mencatat 拉则 atau 插箭节 sebagai festival lokal yang berkembang dari ritual persembahan kepada gunung. Tradisi ini memiliki variasi menurut desa, garis keturunan, dan komunitas agraris atau pastoral.",
+      "contoh": [
+        {
+          "hanzi": "桑祭插箭节是当地的传统民俗活动。",
+          "pinyin": "sāng jì chā jiàn jié shì dāng dì de chuán tǒng mín sú huó dòng",
+          "id": "Festival persembahan asap dan penancapan panah adalah tradisi lokal."
+        },
+        {
+          "hanzi": "人们在山顶祭拜山神。",
+          "pinyin": "rén men zài shān dǐng jì bài shān shén",
+          "id": "Orang-orang memberi penghormatan kepada dewa gunung di puncak."
+        },
+        {
+          "hanzi": "彩箭象征着祈福和守护。",
+          "pinyin": "cǎi jiàn xiàng zhēng zhe qí fú hé shǒu hù",
+          "id": "Panah berwarna melambangkan doa dan perlindungan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拉则",
+          "pinyin": "lā zé",
+          "id": "tempat atau susunan panah persembahan di puncak gunung"
+        },
+        {
+          "hanzi": "煨桑",
+          "pinyin": "wēi sāng",
+          "id": "ritual membakar persembahan harum, sering menggunakan ranting cemara"
+        },
+        {
+          "hanzi": "龙达",
+          "pinyin": "lóng dá",
+          "id": "kertas doa atau gambar keberuntungan yang ditebarkan angin"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "kehendak_hati"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang dicatat sumber adalah kalender Tibet, bukan kalender lunar Tiongkok. Oleh karena itu tanggal_lunar harus null. Pemerintah Ruoergai menyebut tanggal berbeda untuk komunitas agraris dan pastoral serta menegaskan bahwa desa/kelompok memiliki tempat ritual masing-masing.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Kabupaten Ruoergai, 节庆: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/30b076cbab974afeb7075bdfe3380dbc.shtml; Pemerintah Kabupaten Ruoergai, 藏族风俗习惯: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/891934a1108f41d8bdbebb46f5596ab6.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Kalender Tibet: komunitas agraris memilih tanggal 6 bulan keempat atau tanggal 4 bulan kelima; komunitas pastoral memilih tanggal 15 bulan keenam.",
+      "asal_usul_legenda": "Pemerintah daerah mencatat kisah lokal yang mengaitkan ritual 拉则 dengan tradisi penghormatan kepada Gesar. Kisah tersebut disajikan sebagai penjelasan tradisi Ruoergai, bukan sejarah yang berlaku bagi semua komunitas Tibet.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga berkuda menuju tempat persembahan di puncak bukit dan menyiapkan panah berwarna.",
+          "daerah": "农区及牧区，若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Ranting cemara dibakar sebagai 煨桑 untuk mempersembahkan asap kepada dewa gunung.",
+          "daerah": "各村寨，若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Panah baru ditancapkan pada susunan 拉则 dan kertas 龙达 disebarkan.",
+          "daerah": "各村寨，若尔盖县，四川省"
+        },
+        {
+          "kegiatan": "Sebagian komunitas melanjutkan kegiatan dengan pacuan kuda, menembak, dan gulat.",
+          "daerah": "若尔盖县，四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang umum dikonsumsi masyarakat Tibet; bukan persembahan wajib yang dinyatakan sumber.",
+          "daerah": "Komunitas Tibet di Ruoergai"
+        },
+        {
+          "hanzi": "酥油",
+          "pinyin": "sū yóu",
+          "id": "mentega yak yang menjadi bahan pangan dan persembahan di sejumlah komunitas Tibet.",
+          "daerah": "若尔盖县，四川省"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niú nǎi",
+          "id": "susu yang disebut sebagai salah satu persembahan di tempat ritual.",
+          "daerah": "若尔盖县，四川省"
+        }
+      ],
+      "makna_filosofis": "Ritual mencerminkan hubungan spiritual masyarakat dengan gunung dan harapan akan keselamatan komunitas. Penjelasan harus tetap deskriptif terhadap keyakinan lokal, bukan menyatakan klaim keagamaan sebagai fakta empiris.",
+      "variasi_daerah": "Di Ruoergai, komunitas agraris memilih tanggal 6 bulan keempat atau 4 bulan kelima kalender Tibet, sedangkan komunitas pastoral memilih tanggal 15 bulan keenam. Setiap desa dan kelompok kekerabatan dapat memiliki tempat ritual sendiri."
+    },
+    {
+      "id": "FT-100",
+      "kategori": "FT",
+      "hanzi": "毛南族肥套",
+      "hanzi_tradisional": null,
+      "pinyin": "máo nán zú féi tào",
+      "arti_harfiah": "Tradisi Feitao masyarakat Maonan; 肥套 adalah sebutan bagi rangkaian ritual membayar nazar dan persembahan.",
+      "makna": "Rangkaian tradisi ritual masyarakat Maonan di Huanjiang, Guangxi, yang mencakup upacara membayar nazar dan persembahan. Praktik ini menggabungkan nyanyian, tarian, drama ritual, musik, cerita lisan, dan pembuatan topeng. Tradisi ini bukan festival bertanggal tunggal.",
+      "asal_usul": "Sumber China ICH menyebut tradisi ini telah berkembang sejak masa Ming dan Qing. Pada awalnya ia berupa ritual Nuo untuk mempersembahkan penghormatan kepada alam dan segala sesuatu; kemudian berkembang dengan unsur sastra lisan dan seni pertunjukan Maonan.",
+      "contoh": [
+        {
+          "hanzi": "毛南族肥套融合了多种民间艺术。",
+          "pinyin": "máo nán zú féi tào róng hé le duō zhǒng mín jiān yì shù",
+          "id": "Feitao Maonan memadukan berbagai bentuk seni rakyat."
+        },
+        {
+          "hanzi": "仪式中有傩歌、傩舞和傩戏。",
+          "pinyin": "yí shì zhōng yǒu nuó gē、nuó wǔ hé nuó xì",
+          "id": "Dalam ritual terdapat nyanyian, tarian, dan drama Nuo."
+        },
+        {
+          "hanzi": "肥套是环江毛南族的重要文化遗产。",
+          "pinyin": "féi tào shì huán jiāng máo nán zú de zhòng yào wén huà yí chǎn",
+          "id": "Feitao merupakan warisan budaya penting masyarakat Maonan di Huanjiang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "肥套",
+          "pinyin": "féi tào",
+          "id": "rangkaian ritual membayar nazar masyarakat Maonan"
+        },
+        {
+          "hanzi": "傩戏",
+          "pinyin": "nuó xì",
+          "id": "drama ritual Nuo"
+        },
+        {
+          "hanzi": "傩面具",
+          "pinyin": "nuó miàn jù",
+          "id": "topeng yang digunakan dalam tradisi ritual Nuo"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "musik_lagu"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "China ICH mendeskripsikan 肥套 sebagai istilah umum bagi kegiatan membayar nazar dan ritual Maonan, bukan festival dengan tanggal tetap. Tidak ada dasar untuk menetapkan satu tanggal lunar. Entri ini dipertahankan sebagai tradisi ritual-festival dalam kategori FT, dengan catatan bahwa bentuk dan waktunya bergantung pada upacara lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 毛南族肥套: https://www.ihchina.cn/Article/Index/detail?id=14958; China ICH, 调演活动简介: https://www.ihchina.cn/project_details/10778.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tidak ada satu tanggal tahunan baku yang dapat dipastikan dari sumber resmi yang diperiksa; waktu pelaksanaan mengikuti konteks upacara dan nazar setempat.",
+      "asal_usul_legenda": "Sumber resmi menjelaskan asal-usul historis sebagai ritual Nuo dan tidak menyajikan satu legenda pendiri tunggal. Karena itu, tidak ditambahkan tokoh atau kisah legenda yang tidak terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Ritual membayar nazar dan persembahan dilakukan dalam konteks komunitas Maonan.",
+          "daerah": "环江毛南族自治县，广西壮族自治区"
+        },
+        {
+          "kegiatan": "Pertunjukan dapat mencakup nyanyian ritual 傩歌 dan tarian 傩舞.",
+          "daerah": "环江毛南族自治县，广西壮族自治区"
+        },
+        {
+          "kegiatan": "Drama ritual 傩戏 dan musik 傩乐 menjadi bagian dari bentuk pertunjukan.",
+          "daerah": "环江毛南族自治县，广西壮族自治区"
+        },
+        {
+          "kegiatan": "Cerita lisan dan pembuatan topeng ritual juga termasuk unsur tradisi.",
+          "daerah": "环江毛南族自治县，广西壮族自治区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna yang dikenal dalam budaya pangan Guangxi; tidak dinyatakan sebagai hidangan wajib 肥套.",
+          "daerah": "Guangxi; bukan menu ritual yang dipastikan"
+        },
+        {
+          "hanzi": "环江香猪",
+          "pinyin": "huán jiāng xiāng zhū",
+          "id": "babi lokal Huanjiang yang dikenal sebagai produk pangan daerah; bukan persembahan wajib yang disebut sumber ICH.",
+          "daerah": "环江毛南族自治县，广西壮族自治区"
+        },
+        {
+          "hanzi": "糯米酒",
+          "pinyin": "nuò mǐ jiǔ",
+          "id": "minuman fermentasi beras ketan yang dikenal di wilayah Guangxi; penyajiannya bergantung komunitas.",
+          "daerah": "Guangxi; bukan menu ritual yang dipastikan"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memadukan ungkapan syukur, pembayaran nazar, harapan akan kesejahteraan, dan seni pertunjukan. Nilai budayanya tampak pada transmisi pengetahuan ritual dan seni antargenerasi.",
+      "variasi_daerah": "Entri ini merujuk pada tradisi Maonan di Huanjiang, Guangxi. Ragam ritual dan bentuk pertunjukan dapat berbeda menurut keluarga, pelaku ritual, dan konteks upacara; tidak ada satu susunan acara atau tanggal tahunan universal."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-100",
+  "catatan_batch": "Batch 20 — FT-096 sampai FT-100. Tanggal lunar dibedakan secara ketat dari kalender Tibet dan tanggal lokal; sumber resmi serta wilayah praktik dicantumkan."
+}
