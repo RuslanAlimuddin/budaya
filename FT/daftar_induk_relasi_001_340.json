@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "4fe12ed830f86d9dde175ebe92fec61390144a55"
+    "sha": "694b00d073c86dab69379106c65c24222d7781c3"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -933,8 +933,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 221,
-    "semantic_review_status": "targeted_semantic_review_extended_through_FT-130_with_gaps"
+    "reviewed_id_count": 224,
+    "semantic_review_status": "targeted_semantic_review_extended_through_FT-135_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -944,6 +944,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 221 dari 340 ID telah diperiksa satu per satu secara terarah; 119 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-131 dan periksa ulang status ID pada audit utama sebelum membaca batch terkait."
+  "coverage_note": "Per 2026-12-13, 224 dari 340 ID telah diperiksa satu per satu secara terarah; 116 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan individual dari FT-136 dan periksa ulang status ID pada audit utama sebelum membaca batch terkait."
 }
