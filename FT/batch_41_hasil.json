@@ -349,12 +349,12 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Jadwal berpusat pada Tahun Baru Imlek dan Festival Lentera. Pengumuman pemerintah Bazhou tahun 2026 menyebut lampion mulai dinyalakan 正月初二 dan kelompok 花会 tampil 正月十二至十五; jadwal tahunan dapat berubah.",
+      "catatan": "Jadwal berpusat pada Tahun Baru Imlek dan Festival Lentera. Pengumuman pemerintah Bazhou tahun 2026 menyebut lampion mulai dinyalakan 正月初二 dan kelompok 花会 tampil 正月十二至十五; karena periode perayaan dan jadwal pertunjukan dapat berubah, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 灯会（胜芳灯会）: https://www.ihchina.cn/art/detail/id/15105.html ; 霸州市人民政府, 2026: https://bazhou.genzi.win/index.do?id=%7BDCC17F8A-FFFF-FFFF-9763-5D0500000574%7D&templet=content_new",
       "keyakinan": "yakin",
-      "tanggal_lunar": "null",
+      "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Periode Tahun Baru Imlek hingga Festival Lentera; pada 2026 lampion mulai hari kedua bulan pertama lunar dan 花会 berlangsung hari ke-12 sampai ke-15.",
       "asal_usul_legenda": "Asal-usul umum dikaitkan dengan kebiasaan menyambut musim semi dan menghidupkan pasar kota tua. Tidak ada satu legenda pendirian tunggal yang cukup kuat untuk dinyatakan sebagai fakta.",
       "adat_dan_kegiatan": [
