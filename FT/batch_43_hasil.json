@@ -1,0 +1,492 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-211",
+      "kategori": "FT",
+      "hanzi": "下元节",
+      "hanzi_tradisional": null,
+      "pinyin": "xià yuán jié",
+      "arti_harfiah": "Festival Yuan Bawah",
+      "makna": "Salah satu dari 三元节, rangkaian tiga perayaan dalam tradisi Taoisme dan masyarakat Tiongkok. 下元节 dikaitkan dengan 水官, pejabat ilahi yang dalam kepercayaan Taois berwenang mengurai kesulitan. Pada hari ini sebagian komunitas mengadakan doa, penghormatan leluhur, dan permohonan keselamatan.",
+      "asal_usul": "Perayaan berkembang dari sistem kepercayaan 三官 dalam Taoisme: 天官 pada 上元, 地官 pada 中元, dan 水官 pada 下元. Seiring waktu, ritual keagamaan berpadu dengan kebiasaan keluarga untuk menghormati leluhur serta memohon kesejahteraan.",
+      "contoh": [
+        {
+          "hanzi": "下元节是农历十月十五。",
+          "pinyin": "xià yuán jié shì nóng lì shí yuè shí wǔ",
+          "id": "Festival Xiayuan jatuh pada hari kelima belas bulan kesepuluh kalender lunar."
+        },
+        {
+          "hanzi": "有些道观举行祈福仪式。",
+          "pinyin": "yǒu xiē dào guàn jǔ xíng qí fú yí shì",
+          "id": "Sebagian kuil Taois mengadakan upacara doa memohon berkah."
+        },
+        {
+          "hanzi": "一些家庭在这一天祭祖。",
+          "pinyin": "yì xiē jiā tíng zài zhè yì tiān jì zǔ",
+          "id": "Sebagian keluarga menghormati leluhur pada hari ini."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三元节",
+          "pinyin": "sān yuán jié",
+          "id": "Sebutan bagi rangkaian 上元节, 中元节, dan 下元节."
+        },
+        {
+          "hanzi": "水官",
+          "pinyin": "shuǐ guān",
+          "id": "Figur ilahi yang dalam kepercayaan Taois dikaitkan dengan air dan pembebasan kesulitan."
+        },
+        {
+          "hanzi": "解厄",
+          "pinyin": "jiě è",
+          "id": "Mengurai kesulitan atau memohon pembebasan dari kesusahan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal baku adalah 农历十月十五. Tanggal Gregorian berubah setiap tahun. Tradisi yang masih berlangsung tidak seragam: sumber warisan budaya mencatat praktik di sejumlah kuil Beijing, Suzhou, Changzhou, Guang'an, serta kebiasaan keluarga di Tianjin, Zoucheng, Ningyuan, dan Fuling. Karena itu, kegiatan tiap daerah tidak boleh digeneralisasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 下元节: https://www.ihchina.cn/project_details/9756/ ; 中国非物质文化遗产网, 传统节日与节俗文化: https://www.ihchina.cn/luntan_details/8549.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan kesepuluh kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dalam kepercayaan Taois, 水官 pada hari 下元 turun untuk mengurai kesulitan manusia. Kisah dan fungsi ilahi ini merupakan bagian dari sistem kepercayaan, bukan peristiwa yang dapat diverifikasi sebagai fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Sebagian kuil Taois mengadakan 修斋设醮, yaitu ritual puasa, doa, dan persembahan untuk memohon keselamatan.",
+          "daerah": "Sejumlah kuil Taois di Beijing dan Suzhou"
+        },
+        {
+          "kegiatan": "Keluarga menyiapkan hidangan dan melakukan penghormatan kepada leluhur.",
+          "daerah": "Tianjin, Zoucheng di Shandong, dan Fuling di Chongqing"
+        },
+        {
+          "kegiatan": "Di kawasan pertanian dan perairan, warga memohon kelancaran air, hasil panen, serta keselamatan kegiatan perikanan.",
+          "daerah": "Changzhou, Jiangsu"
+        },
+        {
+          "kegiatan": "Kuil dan komunitas setempat menyelenggarakan 下元会 serta pembacaan doa.",
+          "daerah": "Guang'an, Sichuan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "斋供",
+          "pinyin": "zhāi gòng",
+          "id": "Hidangan vegetarian yang disiapkan sebagai persembahan dalam sebagian ritual Taois; jenisnya mengikuti kebiasaan kuil.",
+          "daerah": "Kuil Taois di berbagai daerah, termasuk Beijing dan Suzhou"
+        },
+        {
+          "hanzi": "米糕",
+          "pinyin": "mǐ gāo",
+          "id": "Kue kukus berbahan beras yang dapat dijumpai dalam jamuan dan persembahan lokal; bukan makanan wajib nasional untuk 下元节.",
+          "daerah": "Berbagai komunitas di Tiongkok selatan"
+        },
+        {
+          "hanzi": "时令菜肴",
+          "pinyin": "shí lìng cài yáo",
+          "id": "Hidangan rumahan dari bahan musiman yang disiapkan keluarga untuk jamuan atau penghormatan leluhur.",
+          "daerah": "Keluarga di Tianjin, Shandong, Hunan, dan Chongqing"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menggabungkan permohonan keselamatan, rasa syukur, dan penghormatan kepada leluhur. Makna sosialnya tampak dalam kebiasaan keluarga berkumpul dan mempertahankan ingatan tentang orang yang telah meninggal.",
+      "variasi_daerah": "Praktik 下元节 sangat beragam dan di banyak tempat telah memudar. Suzhou memiliki kebiasaan membawa pulang lampion bertuliskan 三官大帝, sedangkan sebagian komunitas Changzhou menekankan doa terkait air dan pertanian. Tidak semua daerah masih menyelenggarakan ritual."
+    },
+    {
+      "id": "FT-212",
+      "kategori": "FT",
+      "hanzi": "云丘山中和节",
+      "hanzi_tradisional": null,
+      "pinyin": "yún qiū shān zhōng hé jié",
+      "arti_harfiah": "Festival Zhonghe Gunung Yunqiu",
+      "makna": "Perayaan tradisional di Gunung Yunqiu, Kabupaten Xiangning, Shanxi, yang berpusat pada penghormatan kepada dewa tanah dan permohonan panen. Rangkaian kegiatannya mencakup pendakian ziarah ke puncak, pertunjukan rakyat, pasar desa, dan ritual memohon kesejahteraan.",
+      "asal_usul": "中和节 merupakan perayaan tradisional yang berakar pada ritual pertanian dan penghormatan kepada kekuatan pelindung tanah. Di Yunqiu Shan, kebiasaan 朝顶 atau mendaki ke puncak dipandang sebagai kelanjutan tradisi persembahan setelah memperoleh hasil panen. Festival ini terdaftar sebagai warisan budaya takbenda nasional Tiongkok pada 2011.",
+      "contoh": [
+        {
+          "hanzi": "云丘山中和节以二月十五为正日。",
+          "pinyin": "yún qiū shān zhōng hé jié yǐ èr yuè shí wǔ wéi zhèng rì",
+          "id": "Festival Zhonghe Gunung Yunqiu menetapkan hari kelima belas bulan kedua sebagai hari utamanya."
+        },
+        {
+          "hanzi": "乡民登山祈求五谷丰登。",
+          "pinyin": "xiāng mín dēng shān qí qiú wǔ gǔ fēng dēng",
+          "id": "Warga desa mendaki gunung dan memohon hasil panen berlimpah."
+        },
+        {
+          "hanzi": "节日期间有锣鼓和秧歌表演。",
+          "pinyin": "jié rì qī jiān yǒu luó gǔ hé yāng ge biǎo yǎn",
+          "id": "Selama festival ada pertunjukan genderang dan tari Yangge."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "朝顶",
+          "pinyin": "cháo dǐng",
+          "id": "Ziarah dengan mendaki menuju puncak gunung atau tempat suci."
+        },
+        {
+          "hanzi": "五谷丰登",
+          "pinyin": "wǔ gǔ fēng dēng",
+          "id": "Ungkapan harapan agar hasil lima jenis tanaman pangan melimpah."
+        },
+        {
+          "hanzi": "驾楼",
+          "pinyin": "jià lóu",
+          "id": "Bangunan atau tandu hias yang dibawa dalam prosesi rakyat setempat."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama 云丘山中和节 adalah 农历二月十五. Tanggal Gregorian berubah setiap tahun. Perayaan berpusat di Gunung Yunqiu, Kabupaten Xiangning, Shanxi, dan tradisinya juga tersebar di sejumlah wilayah晋南 seperti Jishan, Xinjiang, Hejin, Wanrong, Xiangfen, dan Quwo.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 中和节（云丘山中和节）: https://www.ihchina.cn/project_details/15280/ ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan kedua kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Penjelasan warisan budaya menghubungkan tradisi朝顶 dengan persembahan masyarakat agraris setelah panen, serta narasi tentang penghormatan kepada 后稷. Hubungan tersebut merupakan penjelasan tradisi dan sejarah budaya, bukan bukti bahwa seluruh rangkaian festival telah berlangsung tanpa perubahan sejak zaman Xia.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga desa berkumpul dalam会儿 atau pertemuan komunitas yang diselenggarakan oleh masing-masing desa.",
+          "daerah": "Desa-desa sekitar Gunung Yunqiu, Xiangning, Shanxi"
+        },
+        {
+          "kegiatan": "Peziarah mendaki 玉皇顶 dan 祖师顶 sebagai bagian dari 朝顶.",
+          "daerah": "Gunung Yunqiu, Xiangning, Shanxi"
+        },
+        {
+          "kegiatan": "Rombongan membawa bendera merah, memainkan genderang pinggang, menyanyikan Yangge, dan mengarak tandu hias menuju kuil dewa tanah.",
+          "daerah": "Jalur ziarah dan kuil tanah di sekitar Yunqiu Shan"
+        },
+        {
+          "kegiatan": "Sebagian peserta menjalankan kebiasaan摸娃娃 sebagai simbol permohonan keturunan; praktik ini merupakan kepercayaan rakyat setempat.",
+          "daerah": "Area kuil dan tempat pertemuan festival di Yunqiu Shan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "麻花",
+          "pinyin": "má huā",
+          "id": "Kue goreng berbentuk pilin yang dikenal sebagai makanan festival setempat.",
+          "daerah": "Xiangning dan wilayah晋南, Shanxi"
+        },
+        {
+          "hanzi": "杏仁饼",
+          "pinyin": "xìng rén bǐng",
+          "id": "Kue berbahan atau beraroma almond yang disebut sebagai makanan perayaan.",
+          "daerah": "Komunitas sekitar Yunqiu Shan, Shanxi"
+        },
+        {
+          "hanzi": "干馍片",
+          "pinyin": "gān mó piàn",
+          "id": "Irisan roti pipih kering yang menjadi bekal atau kudapan selama kegiatan festival.",
+          "daerah": "Xiangning, Shanxi"
+        }
+      ],
+      "makna_filosofis": "Festival ini mengungkapkan harapan akan keseimbangan hidup, kesuburan tanah, dan panen yang baik. Ziarah bersama serta pertemuan antardesa juga memperkuat hubungan sosial dan identitas kawasan晋南.",
+      "variasi_daerah": "云丘山中和节 merupakan bentuk khusus 中和节 yang berpusat di Yunqiu Shan. Desa-desa sekitar dapat memiliki会儿, urutan ziarah, dan pertunjukan berbeda; jangan menganggap seluruh tradisi 中和节 di Tiongkok memiliki prosesi yang sama."
+    },
+    {
+      "id": "FT-213",
+      "kategori": "FT",
+      "hanzi": "土族鸡蛋会节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǔ zú jī dàn huì jié",
+      "arti_harfiah": "Festival Pertemuan Telur Suku Tu",
+      "makna": "Perayaan tradisional masyarakat Tu di wilayah Huzhu dan Datong, Qinghai. Warga membawa telur rebus ke tempat ibadah, mengikuti persembahan dan doa yang dipimpin pemuka agama, serta saling mengetukkan telur sebagai permainan dan tanda kebersamaan. Ritualnya berkaitan dengan permohonan keselamatan, panen, dan kesejahteraan ternak.",
+      "asal_usul": "Festival ini tumbuh dalam kehidupan masyarakat Tu yang memadukan kebiasaan desa, keyakinan setempat, dan praktik keagamaan. Telur menjadi benda utama karena mudah dibawa, dibagikan, dan dimainkan bersama. Rangkaian ritual dan permainan diwariskan melalui komunitas setempat, dengan waktu pelaksanaan yang berbeda menurut wilayah.",
+      "contoh": [
+        {
+          "hanzi": "土族鸡蛋会节在青海举行。",
+          "pinyin": "tǔ zú jī dàn huì jié zài qīng hǎi jǔ xíng",
+          "id": "Festival Pertemuan Telur suku Tu diselenggarakan di Qinghai."
+        },
+        {
+          "hanzi": "人们带着熟鸡蛋参加活动。",
+          "pinyin": "rén men dài zhe shú jī dàn cān jiā huó dòng",
+          "id": "Masyarakat membawa telur rebus untuk mengikuti kegiatan."
+        },
+        {
+          "hanzi": "大家互相碰鸡蛋，分享节日的快乐。",
+          "pinyin": "dà jiā hù xiāng pèng jī dàn fēn xiǎng jié rì de kuài lè",
+          "id": "Semua orang saling mengetukkan telur dan berbagi kegembiraan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "土族",
+          "pinyin": "tǔ zú",
+          "id": "Kelompok etnis Tu yang terutama tinggal di Qinghai dan Gansu."
+        },
+        {
+          "hanzi": "酬神舞",
+          "pinyin": "chóu shén wǔ",
+          "id": "Tarian ritual sebagai bentuk penghormatan atau ungkapan terima kasih kepada dewa."
+        },
+        {
+          "hanzi": "熟鸡蛋",
+          "pinyin": "shú jī dàn",
+          "id": "Telur yang telah direbus dan menjadi benda utama dalam permainan festival."
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal pelaksanaan tidak seragam: sumber mencatat hari ketiga, kedelapan, atau kedelapan belas bulan ketiga lunar menurut komunitas di Huzhu dan Datong. Karena tidak ada satu tanggal baku untuk seluruh tradisi, tanggal_lunar diisi null. Jadwal dan praktik harus ditautkan ke desa penyelenggara, bukan digeneralisasi ke semua masyarakat Tu.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 2019年民俗年历（鸡蛋会节）: https://www.ihchina.cn/project_details/18325 ; 青海省民族宗教事务委员会, 土族传统节庆资料: https://mzw.qinghai.gov.cn/ (portal lembaga; jadwal lokal perlu konfirmasi lebih lanjut)",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya berada pada bulan ketiga kalender lunar, dengan tanggal 3, 8, atau 18 menurut daerah; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber yang tersedia menjelaskan praktik persembahan dan permainan telur, tetapi tidak menetapkan satu legenda asal-usul yang dapat dipastikan. Karena itu, asal-usul festival dijelaskan melalui konteks komunitas dan praktik yang terdokumentasi, bukan cerita yang belum terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membawa telur rebus sebagai bekal dan bagian dari permainan festival.",
+          "daerah": "Komunitas Tu di Huzhu, Qinghai"
+        },
+        {
+          "kegiatan": "Di tempat ibadah, peserta mengikuti persembahan dan pembacaan doa yang dipimpin pemuka agama.",
+          "daerah": "Kuil atau tempat ibadah komunitas Tu di Huzhu dan Datong, Qinghai"
+        },
+        {
+          "kegiatan": "Kelompok penari menjalankan 酬神舞 sebagai bagian dari ritual memohon keselamatan dan hasil panen.",
+          "daerah": "Tempat penyelenggaraan festival di Huzhu dan Datong"
+        },
+        {
+          "kegiatan": "Peserta saling mengetukkan telur rebus dan memakannya bersama sebagai permainan sosial.",
+          "daerah": "Lapangan pertemuan desa-desa Tu yang menyelenggarakan 鸡蛋会"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "熟鸡蛋",
+          "pinyin": "shú jī dàn",
+          "id": "Telur rebus yang dibawa peserta, dimakan, dan digunakan dalam permainan saling mengetukkan telur.",
+          "daerah": "Huzhu dan Datong, Qinghai"
+        },
+        {
+          "hanzi": "青稞饼",
+          "pinyin": "qīng kē bǐng",
+          "id": "Roti pipih berbahan barley dataran tinggi yang umum dalam kuliner masyarakat Qinghai-Tibet.",
+          "daerah": "Qinghai timur, termasuk komunitas Tu"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "Minuman teh dengan mentega yak yang dikenal di kawasan Qinghai; penyajiannya bergantung pada keluarga dan komunitas.",
+          "daerah": "Qinghai dan kawasan dataran tinggi sekitarnya"
+        }
+      ],
+      "makna_filosofis": "Telur yang dibawa dan dibagikan menjadi sarana permainan, jamuan, serta perjumpaan. Festival memperlihatkan bagaimana benda sehari-hari dapat memperoleh makna sosial melalui ritual dan kebiasaan bersama.",
+      "variasi_daerah": "Tradisi 鸡蛋会 tercatat pada komunitas Tu di Huzhu dan Datong, tetapi tanggal dan tata upacaranya berbeda. Jangan menganggap semua desa Tu merayakannya pada hari yang sama atau dengan rangkaian identik."
+    },
+    {
+      "id": "FT-214",
+      "kategori": "FT",
+      "hanzi": "河东劝耕节",
+      "hanzi_tradisional": null,
+      "pinyin": "hé dōng quàn gēng jié",
+      "arti_harfiah": "Hari Dorongan Bertani Hedong",
+      "makna": "Kebiasaan musiman yang terdokumentasi di kawasan Hedong, Shanxi, pada hari kedua bulan kedua lunar. Dalam catatan tradisi setempat, pejabat daerah turun ke sawah dan memegang bajak sebagai teladan untuk menghargai pertanian dan mendorong dimulainya pekerjaan ladang musim semi.",
+      "asal_usul": "Tradisi ini berhubungan dengan pandangan masyarakat agraris bahwa keberhasilan pertanian memerlukan perhatian pemimpin dan kerja bersama. Praktik pejabat yang turun langsung ke ladang menjadi simbol dukungan terhadap produksi pangan. Sumber yang tersedia mencatatnya sebagai adat historis kawasan Hedong; keberlangsungannya sebagai festival tahunan modern tidak dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "河东劝耕节与春耕有关。",
+          "pinyin": "hé dōng quàn gēng jié yǔ chūn gēng yǒu guān",
+          "id": "Hari Dorongan Bertani Hedong berkaitan dengan pekerjaan pertanian musim semi."
+        },
+        {
+          "hanzi": "古代官员亲自扶犁下田。",
+          "pinyin": "gǔ dài guān yuán qīn zì fú lí xià tián",
+          "id": "Pada masa lalu, pejabat turun langsung ke sawah sambil memegang bajak."
+        },
+        {
+          "hanzi": "这个习俗体现了重视农业的观念。",
+          "pinyin": "zhè ge xí sú tǐ xiàn le zhòng shì nóng yè de guān niàn",
+          "id": "Kebiasaan ini mencerminkan pandangan yang menghargai pertanian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "劝耕",
+          "pinyin": "quàn gēng",
+          "id": "Mendorong dan mengajak masyarakat untuk mengolah lahan pertanian."
+        },
+        {
+          "hanzi": "扶犁",
+          "pinyin": "fú lí",
+          "id": "Memegang atau mengendalikan bajak saat membajak tanah."
+        },
+        {
+          "hanzi": "春耕",
+          "pinyin": "chūn gēng",
+          "id": "Kegiatan mengolah dan menanami lahan pada musim semi."
+        }
+      ],
+      "tema": [
+        "kerja",
+        "alam",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Catatan tradisi Hedong menempatkan 劝耕节 pada 农历二月初二. Tanggal Gregorian berubah setiap tahun. Sumber menyebut praktik historis pejabat daerah membajak sawah sebagai teladan, tetapi tidak membuktikan bahwa festival ini masih diselenggarakan secara rutin di seluruh kawasan Hedong saat ini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 河东传统节俗述略（劝耕节）: https://www.ihchina.cn/Article/Index/detail?id=21332 ; 中国非物质文化遗产网, 中和节（云丘山中和节）: https://www.ihchina.cn/project_details/15280/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": "Hari kedua bulan kedua kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tidak ditemukan legenda khusus yang dapat dipastikan sebagai asal-usul 劝耕节. Penjelasan yang terdokumentasi berpusat pada tindakan pejabat membajak sawah untuk memberi teladan dan menunjukkan perhatian pada pertanian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Dalam catatan tradisi lama, pejabat prefektur atau kabupaten turun ke ladang dan memegang bajak untuk memulai kegiatan membajak.",
+          "daerah": "Kawasan Hedong historis, terutama wilayah selatan Shanxi"
+        },
+        {
+          "kegiatan": "Tindakan membajak dipertunjukkan sebagai teladan bagi warga agar memperhatikan musim tanam.",
+          "daerah": "Lahan pertanian komunitas di Hedong, Shanxi"
+        },
+        {
+          "kegiatan": "Masyarakat mengaitkan hari tersebut dengan dimulainya kerja pertanian musim semi dan harapan panen yang baik.",
+          "daerah": "Wilayah pedesaan Hedong, Shanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "枣糕",
+          "pinyin": "zǎo gāo",
+          "id": "Kue kukus berbahan tepung dan kurma merah yang dikenal dalam kuliner Shanxi; bukan makanan wajib劝耕节.",
+          "daerah": "Shanxi"
+        },
+        {
+          "hanzi": "花馍",
+          "pinyin": "huā mó",
+          "id": "Roti kukus berbentuk hiasan yang digunakan dalam sejumlah perayaan dan ritual keluarga di Shanxi.",
+          "daerah": "Jinnan, Shanxi"
+        },
+        {
+          "hanzi": "羊肉泡馍",
+          "pinyin": "yáng ròu pào mó",
+          "id": "Hidangan roti pipih yang disajikan bersama kuah daging kambing di wilayah barat laut Tiongkok; dicatat sebagai kuliner regional, bukan hidangan khusus festival.",
+          "daerah": "Shanxi dan wilayah barat laut Tiongkok"
+        }
+      ],
+      "makna_filosofis": "劝耕节 menempatkan pertanian sebagai fondasi kesejahteraan masyarakat. Keteladanan pemimpin yang turun ke sawah menggambarkan gagasan bahwa kebijakan dan kerja nyata perlu berjalan bersama.",
+      "variasi_daerah": "Entri ini khusus pada catatan tradisi Hedong di Shanxi. Ia tidak boleh disamakan dengan seluruh kebiasaan 二月二 atau 龙抬头 di wilayah lain. Bentuk historisnya diketahui dari tulisan tentang tradisi daerah, bukan dari jadwal festival kontemporer yang terverifikasi."
+    },
+    {
+      "id": "FT-215",
+      "kategori": "FT",
+      "hanzi": "小年祭灶节",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo nián jì zào jié",
+      "arti_harfiah": "Festival Xiaonian untuk Menghormati Dewa Dapur",
+      "makna": "Rangkaian adat menjelang Tahun Baru Imlek yang berpusat pada penghormatan kepada 灶神, dewa dapur yang dipercaya menjaga urusan rumah tangga. Keluarga menyiapkan persembahan manis, mengadakan 送灶 atau mengantar dewa dapur, membersihkan rumah, dan mulai menyiapkan kebutuhan tahun baru.",
+      "asal_usul": "Penghormatan kepada 灶神 telah lama menjadi bagian dari kepercayaan rumah tangga Tiongkok. Dalam cerita rakyat, dewa dapur naik ke langit menjelang tahun baru untuk melaporkan perilaku keluarga kepada 玉皇大帝. Persembahan manis berkembang sebagai simbol harapan agar laporan yang disampaikan membawa kebaikan.",
+      "contoh": [
+        {
+          "hanzi": "小年是春节前的重要节日。",
+          "pinyin": "xiǎo nián shì chūn jié qián de zhòng yào jié rì",
+          "id": "Xiaonian merupakan perayaan penting sebelum Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "人们准备糖瓜祭灶神。",
+          "pinyin": "rén men zhǔn bèi táng guā jì zào shén",
+          "id": "Masyarakat menyiapkan permen malt untuk menghormati dewa dapur."
+        },
+        {
+          "hanzi": "各地过小年的日期不完全相同。",
+          "pinyin": "gè dì guò xiǎo nián de rì qī bù wán quán xiāng tóng",
+          "id": "Tanggal perayaan Xiaonian tidak sepenuhnya sama di setiap daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灶神",
+          "pinyin": "zào shén",
+          "id": "Dewa dapur dalam kepercayaan rakyat Tiongkok."
+        },
+        {
+          "hanzi": "送灶",
+          "pinyin": "sòng zào",
+          "id": "Ritual mengantar atau mengirim dewa dapur menjelang Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "糖瓜",
+          "pinyin": "táng guā",
+          "id": "Permen malt lengket yang secara tradisional dipersembahkan saat ritual penghormatan dewa dapur."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal Xiaonian berbeda menurut komunitas. Banyak wilayah di Tiongkok utara melaksanakannya pada 腊月二十三, sedangkan sejumlah wilayah selatan pada 腊月二十四; tradisi masyarakat perairan juga pernah mencatat 腊月二十五. Karena tidak ada satu tanggal lunar yang berlaku untuk seluruh Tiongkok, tanggal_lunar diisi null. Perbedaan daerah tidak selalu dapat diringkas hanya sebagai utara versus selatan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, “小年”不小: https://www.ihchina.cn/news_1_details/9700.html ; 中国非物质文化遗产网, 留住年俗: https://www.ihchina.cn/art/detail/id/10274.html ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya pada hari ke-23 atau ke-24 bulan kedua belas lunar; sebagian tradisi perairan mencatat hari ke-25. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Menurut cerita rakyat, 灶神 naik ke langit pada hari祭灶 untuk melaporkan perilaku keluarga kepada 玉皇大帝. Persembahan manis dimaksudkan agar laporan dewa dapur bernada baik. Cerita ini merupakan kepercayaan populer, bukan fakta sejarah yang dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga menyiapkan persembahan seperti 糖瓜, buah, air, dan bahan pakan simbolis untuk perjalanan dewa dapur.",
+          "daerah": "Wilayah utara Tiongkok, termasuk Beijing dan kawasan Hedong, Shanxi"
+        },
+        {
+          "kegiatan": "Rumah tangga melakukan 送灶 atau 辞灶, membakar atau mengganti gambar dewa dapur sebagai simbol keberangkatannya.",
+          "daerah": "Beijing, Shanxi, dan sejumlah komunitas di Tiongkok utara"
+        },
+        {
+          "kegiatan": "Warga membersihkan rumah, memotong kertas hias, dan mulai menyiapkan bahan makanan serta kebutuhan Tahun Baru.",
+          "daerah": "Berbagai daerah; rincian dan waktu pelaksanaan berbeda menurut keluarga dan wilayah"
+        },
+        {
+          "kegiatan": "Sebagian keluarga melaksanakan persembahan祭灶 pada malam tanggal 24 atau 25 bulan kedua belas lunar sesuai kebiasaan setempat.",
+          "daerah": "Sejumlah wilayah selatan dan komunitas perairan Tiongkok"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糖瓜",
+          "pinyin": "táng guā",
+          "id": "Permen malt berbentuk bulat atau lonjong yang lengket dan menjadi persembahan khas祭灶 di banyak daerah utara.",
+          "daerah": "Beijing, Hebei, Shanxi, dan wilayah utara Tiongkok"
+        },
+        {
+          "hanzi": "灶糖",
+          "pinyin": "zào táng",
+          "id": "Permen atau gula malt untuk persembahan dewa dapur; bentuknya berbeda menurut daerah.",
+          "daerah": "Tiongkok utara dan beberapa wilayah lainnya"
+        },
+        {
+          "hanzi": "祭灶果",
+          "pinyin": "jì zào guǒ",
+          "id": "Aneka kudapan manis yang disiapkan untuk ritual dewa dapur, termasuk tradisi lokal Ningbo.",
+          "daerah": "Ningbo, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "祭灶 menghubungkan ruang dapur dengan gagasan tanggung jawab keluarga, evaluasi perilaku, dan harapan akan kehidupan yang lebih baik. Persiapan bersama menjelang tahun baru juga memperkuat kerja keluarga dan rasa pembaruan.",
+      "variasi_daerah": "Tanggal dan makanan 小年 berbeda-beda. Beijing dan sebagian besar wilayah utara menonjolkan 糖瓜 pada 腊月二十三; Ningbo memiliki persembahan 祭灶果 dan 糯米团; di sejumlah wilayah selatan, ritual dilakukan pada 腊月二十四. Jangan menetapkan satu pola sebagai kebiasaan nasional yang seragam."
+    }
+  ]
+}
