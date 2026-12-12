@@ -115,3 +115,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-307, FT-308, dan FT-309 tidak diubah.
 - File yang diubah: `FT/batch_62_hasil.json` dan `docs/LOG_PEKERJAAN.md`. Tidak ada perubahan pada prompt, batch lain, `main`, atau `mandarin_app`.
 - Commit koreksi data: `5d43d1bddff164e73b077357e9b6cbf44ad7ccc7`; commit perapian catatan FT-306: `fb9040647625dbdacdc7a25761dd85e27aae2458`.
+
+
+## 2026-12-13 — Koreksi Batch 63 (FT-311–FT-315)
+- Atas persetujuan pengguna, diterapkan dua koreksi pada `FT/batch_63_hasil.json`.
+- FT-312: `tanggal_lunar` diubah menjadi `null` karena tradisi 跑黄河 berlangsung selama tiga hari (正月十四至十六), bukan satu tanggal tunggal. Perkiraan Masehi diperjelas menjadi sekitar Februari–Maret.
+- FT-313: `tanggal_lunar` diubah menjadi `二月十三`, yaitu hari utama/正诞 波罗诞; catatan tetap menjelaskan rangkaian pekan kuil berlangsung tanggal 11–13 bulan kedua.
+- FT-311, FT-314, dan FT-315 tidak diubah. Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
+- Commit koreksi data: `b9b8067f8189362d6241042c884468f7c62a9cfe`.
