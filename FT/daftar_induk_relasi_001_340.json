@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "255b172943c5b6fb848949945337c965fd6a968e"
+    "sha": "04f30ce0cf0a3cf94189cf2e2e4c5cdd6bd8381a"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -780,7 +780,9 @@
           "FT-325",
           "FT-330",
           "FT-332",
-          "FT-087"
+          "FT-087",
+          "FT-096",
+          "FT-099"
         ],
         "names": [
           "梅里神山祭祀",
@@ -788,11 +790,13 @@
           "康定转山会",
           "巴音居日合乌拉祭",
           "六十棵榆树祭",
-          "热贡六月会"
+          "热贡六月会",
+          "普米族转山会",
+          "藏族桑祭插箭节"
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
-        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon. Pertahankan FT-087 sebagai festival tersendiri; hubungan tematik tempat suci tidak menyamakan identitas atau objek pemujaannya dengan tradisi lain."
+        "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet."
       },
       {
         "id": "SEM-036",
@@ -927,8 +931,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 197,
-    "semantic_review_status": "targeted_review_extended_through_FT-095_with_gaps"
+    "reviewed_id_count": 201,
+    "semantic_review_status": "targeted_semantic_review_extended_through_FT-100_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -938,6 +942,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 197 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-081–FT-089, FT-091, dan FT-093–FT-095. FT-090 dan FT-092 telah diperiksa sebelumnya; masih ada ID berlubang yang belum diperiksa. Ini bukan sertifikasi audit menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, terutama hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 201 dari 340 ID tercatat telah diperiksa satu per satu. FT-096, FT-098, FT-099, FT-100 baru diperiksa; FT-097 sebelumnya telah diperiksa. Masih ada 139 ID belum diperiksa. Ini bukan sertifikasi audit menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, dimulai dari FT-102; prioritaskan hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
 }
