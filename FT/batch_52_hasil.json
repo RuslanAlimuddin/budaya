@@ -1,0 +1,418 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-256",
+      "kategori": "FT",
+      "hanzi": "仡佬族春社节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú chūn shè jié",
+      "arti_harfiah": "Perayaan Musim Semi dan Penghormatan Dewa Tanah masyarakat Gelao",
+      "makna": "春社节 adalah ritual komunal pada awal musim semi yang tercatat dalam daftar tradisi Gelao. Pada sebagian komunitas, warga menyiapkan kue tradisional dan melakukan persembahan kepada 社王, sosok pelindung tanah dan hasil pertanian dalam kepercayaan setempat. Pelaksanaannya bersifat lokal dan tidak seragam di semua desa Gelao.",
+      "asal_usul": "春社 berakar pada tradisi agraris Tiongkok untuk memohon kesuburan tanah dan hasil panen. Komunitas Gelao mengembangkan bentuk setempat yang menggabungkan persembahan kepada 社王, makanan bersama, dan hubungan sosial desa. Sumber yang tersedia tidak cukup untuk menetapkan satu kisah asal-usul khusus bagi semua komunitas Gelao.",
+      "contoh": [
+        {
+          "hanzi": "仡佬族一些地方过春社节。",
+          "pinyin": "gē lǎo zú yì xiē dì fāng guò chūn shè jié",
+          "id": "Di sejumlah daerah masyarakat Gelao merayakan Festival Musim Semi."
+        },
+        {
+          "hanzi": "村民准备糍粑祭祀社王。",
+          "pinyin": "cūn mín zhǔn bèi cí bā jì sì shè wáng",
+          "id": "Warga desa menyiapkan kue ci ba untuk menghormati Dewa Tanah."
+        },
+        {
+          "hanzi": "祭祀以后，大家一起吃饭。",
+          "pinyin": "jì sì yǐ hòu dà jiā yì qǐ chī fàn",
+          "id": "Setelah ritual, semua orang makan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春社节",
+          "pinyin": "chūn shè jié",
+          "id": "Perayaan ritual musim semi."
+        },
+        {
+          "hanzi": "社王",
+          "pinyin": "shè wáng",
+          "id": "Sosok pelindung tanah dalam kepercayaan rakyat."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk."
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Daftar tradisi Gelao mencatat 春社节 pada 二月初二 dengan pembuatan 枞树粑 dan persembahan kepada 社王. Sumber lain menyebut kegiatan musim semi dan ritual leluhur, tetapi tidak semua rinciannya dapat dipastikan berlaku untuk seluruh kelompok Gelao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "《体育科技》2016年第37卷第5期《传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例》表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例 ; 中国民族文化资源库《仡佬族节日》https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "准备枞树粑或其他地方糕点（menyiapkan kue congshu ba atau penganan lokal lainnya）",
+        "向社王举行祭祀和祈愿（memberikan persembahan dan menyampaikan harapan kepada Dewa Tanah）",
+        "村民共同准备节庆用品（warga desa bersama-sama menyiapkan perlengkapan perayaan）",
+        "祭祀后共享食物并维系邻里关系（berbagi makanan setelah ritual dan mempererat hubungan antarwarga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "枞树粑",
+          "pinyin": "cōng shù bā",
+          "id": "Kue tradisional yang disebut dalam daftar kegiatan musim semi."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang umum dalam tradisi Gelao."
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dapat hadir dalam jamuan lokal."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menegaskan keterikatan masyarakat agraris dengan tanah, musim tanam, dan solidaritas desa. Persembahan kepada 社王 mencerminkan harapan akan kesuburan dan keselamatan, sebagaimana dipahami dalam kepercayaan tradisional.",
+      "variasi_daerah": "Praktik 春社 berbeda antardesa dan juga ditemukan pada kelompok etnis lain. Entri ini merujuk pada bentuk yang dicatat dalam daftar tradisi Gelao; jangan menganggap semua komunitas Gelao menjalankan rangkaian yang sama."
+    },
+    {
+      "id": "FT-257",
+      "kategori": "FT",
+      "hanzi": "仡佬族祭三界公",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú jì sān jiè gōng",
+      "arti_harfiah": "Ritual Penghormatan kepada Dewa Tiga Alam masyarakat Gelao",
+      "makna": "祭三界公 adalah ritual agraris yang tercatat dalam kalender tradisi Gelao pada tanggal dua bulan keenam lunar. Kegiatan dikaitkan dengan perlindungan lahan pertanian dan upaya mengusir hama. Informasi yang tersedia ringkas sehingga rincian upacara tidak boleh direka atau digeneralisasi.",
+      "asal_usul": "Ritual ini muncul dalam daftar tradisi Gelao sebagai kegiatan pertanian musiman. Sebutan 三界公 merujuk pada sosok yang dihormati dalam kepercayaan setempat. Sumber yang ditemukan belum menjelaskan secara memadai asal-usul historis maupun identitas teologis sosok tersebut.",
+      "contoh": [
+        {
+          "hanzi": "六月初二有些地方祭三界公。",
+          "pinyin": "liù yuè chū èr yǒu xiē dì fāng jì sān jiè gōng",
+          "id": "Pada tanggal dua bulan keenam, sejumlah daerah melakukan ritual kepada Sanjie Gong."
+        },
+        {
+          "hanzi": "人们祈求田地平安。",
+          "pinyin": "rén men qí qiú tián dì píng ān",
+          "id": "Orang-orang memohon agar lahan pertanian tetap aman."
+        },
+        {
+          "hanzi": "不同村寨的仪式有所不同。",
+          "pinyin": "bù tóng cūn zhài de yí shì yǒu suǒ bù tóng",
+          "id": "Ritual di setiap desa dapat berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三界公",
+          "pinyin": "sān jiè gōng",
+          "id": "Sosok yang dihormati dalam ritual lokal."
+        },
+        {
+          "hanzi": "田地",
+          "pinyin": "tián dì",
+          "id": "Lahan atau tanah pertanian."
+        },
+        {
+          "hanzi": "驱虫",
+          "pinyin": "qū chóng",
+          "id": "Mengusir atau mengendalikan hama serangga."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Satu daftar tradisi Gelao mencatat tanggal 六月初二 dan kegiatan 驱虫. Sumber yang ditemukan belum memberikan uraian terperinci tentang bentuk persembahan atau urutan ritual; informasi tersebut sengaja tidak ditambahkan tanpa bukti.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "《体育科技》2016年第37卷第5期《传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例》表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例 ; 国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初二",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "按当地传统在六月初二举行祭祀（mengadakan ritual menurut tradisi lokal pada tanggal dua bulan keenam）",
+        "向三界公表达敬意并祈求农田平安（menghormati Sanjie Gong dan memohon keselamatan lahan pertanian）",
+        "结合农事需要进行驱虫或防护活动（melakukan pengendalian hama atau kegiatan perlindungan tanaman sesuai kebutuhan pertanian）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang dapat disiapkan dalam kegiatan ritual setempat."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat menjadi bagian persembahan lokal."
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "Daging ayam yang lazim dalam persembahan sejumlah tradisi desa; tidak dipastikan wajib untuk ritual ini."
+        }
+      ],
+      "makna_filosofis": "Ritual ini memperlihatkan perhatian masyarakat terhadap perlindungan tanaman dan keberlangsungan pertanian. Harapan akan keselamatan lahan mencerminkan hubungan erat antara kepercayaan, pekerjaan, dan lingkungan.",
+      "variasi_daerah": "Rincian yang terdokumentasi masih terbatas pada daftar tradisi Gelao. Tidak ada dasar yang cukup untuk menyatakan ritual ini berlangsung di semua wilayah Gelao atau memiliki bentuk upacara yang seragam."
+    },
+    {
+      "id": "FT-258",
+      "kategori": "FT",
+      "hanzi": "仡佬族保苗节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú bǎo miáo jié",
+      "arti_harfiah": "Festival Perlindungan Bibit Tanaman masyarakat Gelao",
+      "makna": "保苗节 adalah perayaan agraris yang tercatat pada tanggal delapan bulan keenam lunar dalam sebagian tradisi Gelao. Ritual ditujukan untuk memohon perlindungan bagi bibit dan tanaman muda agar tumbuh baik. Dokumentasi yang tersedia menyebut persembahan kepada 保苗神, tetapi belum menjelaskan bentuk kegiatan secara rinci.",
+      "asal_usul": "Perayaan ini berkaitan dengan kebutuhan petani melindungi tanaman pada tahap awal pertumbuhan. Kepercayaan kepada sosok pelindung bibit merupakan bagian dari praktik ritual agraris setempat. Tidak ditemukan bukti yang cukup untuk menetapkan satu legenda asal-usul tertentu.",
+      "contoh": [
+        {
+          "hanzi": "保苗节在六月初八举行。",
+          "pinyin": "bǎo miáo jié zài liù yuè chū bā jǔ xíng",
+          "id": "Festival Perlindungan Bibit diadakan pada tanggal delapan bulan keenam."
+        },
+        {
+          "hanzi": "村民祈求禾苗茁壮成长。",
+          "pinyin": "cūn mín qí qiú hé miáo zhuó zhuàng chéng zhǎng",
+          "id": "Warga desa berharap tanaman muda tumbuh subur."
+        },
+        {
+          "hanzi": "农田管理离不开细心照料。",
+          "pinyin": "nóng tián guǎn lǐ lí bù kāi xì xīn zhào liào",
+          "id": "Pengelolaan lahan pertanian membutuhkan perawatan yang cermat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "保苗节",
+          "pinyin": "bǎo miáo jié",
+          "id": "Festival perlindungan bibit tanaman."
+        },
+        {
+          "hanzi": "禾苗",
+          "pinyin": "hé miáo",
+          "id": "Bibit atau tanaman padi muda."
+        },
+        {
+          "hanzi": "保苗神",
+          "pinyin": "bǎo miáo shén",
+          "id": "Sosok pelindung bibit dalam kepercayaan setempat."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Daftar tradisi Gelao mencatat 六月初八 sebagai tanggal 保苗节 dan menyebut persembahan kepada 保苗神. Sumber tersebut ringkas; rincian upacara dan jenis persembahan tidak dipastikan. Jangan menyamakan otomatis dengan ritual 六月初六敬秧苗土地 yang tercatat di wilayah lain.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "《体育科技》2016年第37卷第5期《传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例》表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例 ; 国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "在六月初八举行地方性保苗祭祀（mengadakan ritual perlindungan bibit setempat pada tanggal delapan bulan keenam）",
+        "向保苗神祈求庄稼健康生长（memohon kepada sosok pelindung bibit agar tanaman tumbuh sehat）",
+        "结合当地农事安排照看幼苗（merawat tanaman muda sesuai kebutuhan pertanian setempat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dapat disiapkan dalam jamuan desa."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang umum dalam kegiatan tradisi lokal."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat disajikan dalam ritual atau jamuan."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menonjolkan perhatian terhadap tanaman muda dan ketergantungan kehidupan desa pada keberhasilan pertanian. Ritual menjadi cara masyarakat menyampaikan harapan atas pertumbuhan tanaman dan ketahanan pangan.",
+      "variasi_daerah": "Tanggal dan bentuk kegiatan 保苗节 tidak dapat dianggap berlaku bagi seluruh masyarakat Gelao. Sumber yang tersedia mencatatnya sebagai salah satu tradisi lokal, sementara wilayah lain memiliki ritual agraris dengan nama dan tanggal berbeda."
+    },
+    {
+      "id": "FT-259",
+      "kategori": "FT",
+      "hanzi": "仡佬族六月初六敬秧苗土地",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú liù yuè chū liù jìng yāng miáo tǔ dì",
+      "arti_harfiah": "Ritual Penghormatan kepada Dewa Tanah dan Bibit pada Hari Keenam Bulan Keenam masyarakat Gelao",
+      "makna": "Di sejumlah wilayah Gelao sekitar Anshun, Puding, dan Zhenning, terdapat kebiasaan pada tanggal enam bulan keenam lunar untuk menyajikan ayam dan arak sebagai persembahan kepada 秧苗土地, sosok pelindung tanaman muda dan tanah pertanian dalam kepercayaan lokal. Catatan ini menunjukkan variasi regional dan tidak membuktikan adanya festival yang sama di semua komunitas Gelao.",
+      "asal_usul": "Ritual berhubungan dengan perlindungan sawah dan tanaman pada masa pertumbuhan. Persembahan kepada sosok pelindung tanah dan bibit mencerminkan harapan petani agar tanaman terhindar dari gangguan dan tumbuh baik. Sumber yang tersedia tidak menjelaskan asal-usul sejarah maupun mitologi secara rinci.",
+      "contoh": [
+        {
+          "hanzi": "六月初六有些地方祭拜秧苗土地。",
+          "pinyin": "liù yuè chū liù yǒu xiē dì fāng jì bài yāng miáo tǔ dì",
+          "id": "Pada tanggal enam bulan keenam, sejumlah daerah menghormati dewa tanah dan bibit."
+        },
+        {
+          "hanzi": "人们准备鸡和酒作为祭品。",
+          "pinyin": "rén men zhǔn bèi jī hé jiǔ zuò wéi jì pǐn",
+          "id": "Orang-orang menyiapkan ayam dan arak sebagai persembahan."
+        },
+        {
+          "hanzi": "农民希望庄稼顺利生长。",
+          "pinyin": "nóng mín xī wàng zhuāng jià shùn lì shēng zhǎng",
+          "id": "Petani berharap tanaman tumbuh dengan baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "秧苗土地",
+          "pinyin": "yāng miáo tǔ dì",
+          "id": "Sosok pelindung tanaman muda dan tanah dalam kepercayaan lokal."
+        },
+        {
+          "hanzi": "祭品",
+          "pinyin": "jì pǐn",
+          "id": "Persembahan dalam ritual."
+        },
+        {
+          "hanzi": "庄稼",
+          "pinyin": "zhuāng jià",
+          "id": "Tanaman pertanian atau hasil ladang."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "国家民族事务委员会 mencatat praktik ini di wilayah 安顺、普定、镇宁 pada 六月初六, dengan persembahan ayam dan arak kepada 秧苗土地. Ini harus dibedakan dari 保苗节 pada 六月初八 dalam daftar tradisi lain; keduanya mungkin memiliki fungsi agraris yang berdekatan tetapi sumber tidak menyatakan keduanya satu perayaan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "国家民族事务委员会《风俗习惯：仡佬族》https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; 人民日报海外版《仡佬族风俗习惯》https://paper.people.com.cn/rmrbhwb/html/2017-10/28/content_1813163.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "在六月初六准备地方祭祀（menyiapkan ritual setempat pada tanggal enam bulan keenam）",
+        "准备鸡和酒作为祭品（menyiapkan ayam dan arak sebagai persembahan）",
+        "向秧苗土地表达敬意并祈求庄稼平安（menghormati pelindung bibit dan memohon keselamatan tanaman）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "Daging ayam yang secara eksplisit disebut sebagai persembahan."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang disebut dalam catatan persembahan."
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan sebagai makanan yang mungkin hadir dalam jamuan lokal; bukan persembahan wajib yang dipastikan sumber."
+        }
+      ],
+      "makna_filosofis": "Ritual ini menggambarkan harapan petani agar tanaman muda terlindungi dan lahan menghasilkan panen yang baik. Ia juga memperlihatkan bagaimana kalender pertanian dan keyakinan lokal saling terkait.",
+      "variasi_daerah": "Catatan khusus berasal dari wilayah Anshun, Puding, dan Zhenning di Guizhou. Praktik tersebut tidak boleh digeneralisasi ke seluruh Gelao dan perlu dibedakan dari 保苗节 yang tercatat pada tanggal berbeda."
+    },
+    {
+      "id": "FT-260",
+      "kategori": "FT",
+      "hanzi": "仡佬年",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo nián",
+      "arti_harfiah": "Tahun Baru masyarakat Gelao",
+      "makna": "仡佬年 adalah sebutan untuk perayaan tahun baru tradisional masyarakat Gelao. Catatan etnografi menyebut bahwa dahulu sebagian komunitas mengenal perhitungan tahun dengan bulan kesepuluh sebagai awal tahun, sedangkan kemudian banyak komunitas mengikuti kalender lunar yang digunakan secara luas dan merayakan tahun baru pada pergantian tahun lunar. Praktik dan waktu perayaan berbeda menurut wilayah dan periode sejarah.",
+      "asal_usul": "Sumber sejarah yang dikutip dalam dokumentasi kebudayaan menyebut sebagian komunitas Gelao dahulu menjadikan masa setelah panen musim gugur sebagai awal tahun, berkaitan dengan sistem kalender lama. Seiring perubahan sejarah dan interaksi antarkelompok, perayaan tahun baru bergeser atau menyesuaikan kalender lunar yang lebih umum. Tidak tepat menganggap satu tanggal sebagai kalender tunggal seluruh Gelao sepanjang masa.",
+      "contoh": [
+        {
+          "hanzi": "仡佬族过年有自己的传统。",
+          "pinyin": "gē lǎo zú guò nián yǒu zì jǐ de chuán tǒng",
+          "id": "Masyarakat Gelao memiliki tradisi tahun baru sendiri."
+        },
+        {
+          "hanzi": "过年时家人团聚祭拜祖先。",
+          "pinyin": "guò nián shí jiā rén tuán jù jì bài zǔ xiān",
+          "id": "Saat tahun baru keluarga berkumpul dan menghormati leluhur."
+        },
+        {
+          "hanzi": "不同地区的过年习俗有所差异。",
+          "pinyin": "bù tóng dì qū de guò nián xí sú yǒu suǒ chā yì",
+          "id": "Kebiasaan tahun baru berbeda di berbagai daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "仡佬年",
+          "pinyin": "gē lǎo nián",
+          "id": "Tahun baru tradisional masyarakat Gelao."
+        },
+        {
+          "hanzi": "岁首",
+          "pinyin": "suì shǒu",
+          "id": "Awal tahun dalam sistem kalender."
+        },
+        {
+          "hanzi": "团圆饭",
+          "pinyin": "tuán yuán fàn",
+          "id": "Hidangan makan bersama keluarga."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "waktu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber historis menyebut sebagian komunitas Gelao dahulu memakai bulan kesepuluh sebagai awal tahun; kemudian kalender bergeser mengikuti praktik lunar yang lebih luas. Daftar festival lain mencatat kegiatan tahun baru dari akhir bulan kedua belas hingga pertengahan bulan pertama. Karena variasi ini, tanggal lunar tunggal tidak ditetapkan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "《参考消息》2002-02-13《仡佬族的节日》https://cn.govopendata.com/cankaoxiaoxi/2002/02/13/4/ ; 中国民族文化资源库《仡佬族节日》https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html ; 《体育科技》2016年第37卷第5期表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "腊月期间准备年货和打糍粑（menyiapkan kebutuhan tahun baru dan membuat kue ci ba pada bulan kedua belas lunar）",
+        "在年节期间祭拜天地和祖先（menghormati langit, bumi, dan leluhur selama perayaan tahun baru）",
+        "家人团聚共享年夜饭或团圆饭（keluarga berkumpul untuk makan malam tahun baru）",
+        "开展舞龙、舞狮、歌唱或传统游戏等活动（mengadakan tarian naga, barongsai, nyanyian, atau permainan tradisional sesuai daerah）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang disiapkan dalam tradisi tahun baru."
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "Bola ketan berisi atau tanpa isi yang dimakan pada sebagian perayaan."
+        },
+        {
+          "hanzi": "年夜饭",
+          "pinyin": "nián yè fàn",
+          "id": "Makan malam keluarga pada malam tahun baru."
+        }
+      ],
+      "makna_filosofis": "Tahun baru menjadi kesempatan memperbarui hubungan keluarga, menghormati leluhur, dan menandai siklus pertanian. Perubahan kalender dari waktu ke waktu juga menunjukkan kemampuan tradisi beradaptasi dengan lingkungan sejarah dan budaya.",
+      "variasi_daerah": "Waktu dan rangkaian 仡佬年 berbeda menurut komunitas dan periode. Ada sumber yang menyebut tradisi lama pada bulan kesepuluh, sementara praktik modern mengikuti kalender lunar dan kegiatan dapat berlangsung dari akhir tahun lunar hingga pertengahan bulan pertama."
+    }
+  ]
+}
