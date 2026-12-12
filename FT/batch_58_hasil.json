@@ -1,0 +1,424 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-286",
+      "kategori": "FT",
+      "hanzi": "西塞神舟会",
+      "hanzi_tradisional": null,
+      "pinyin": "xī sài shén zhōu huì",
+      "arti_harfiah": "Perayaan Perahu Suci Xisai",
+      "makna": "西塞神舟会 adalah tradisi perayaan Duanwu di Desa Daoshifu, Distrik Xisaishan, Huangshi, Hubei. Rangkaian utamanya meliputi pembuatan perahu suci, pertunjukan opera, ritual pemberkatan, arak-arakan, dan pelepasan perahu ke sungai. Tradisi ini merupakan bentuk lokal perayaan Duanwu yang berfokus pada doa keselamatan dan penghormatan kepada leluhur serta dewa pelindung setempat.",
+      "asal_usul": "Tradisi berkembang di kalangan warga Daoshifu sebagai kegiatan bersama untuk memohon keselamatan dan menghindari bencana. Catatan warisan budaya resmi mendokumentasikan rangkaian ritual dan penyelenggaraannya, tetapi tidak menetapkan satu tahun pendirian historis yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "西塞神舟会是黄石的端午传统。",
+          "pinyin": "xī sài shén zhōu huì shì huáng shí de duān wǔ chuán tǒng",
+          "id": "Perayaan Perahu Suci Xisai adalah tradisi Duanwu di Huangshi."
+        },
+        {
+          "hanzi": "村民一起制作神舟。",
+          "pinyin": "cūn mín yì qǐ zhì zuò shén zhōu",
+          "id": "Warga desa bersama-sama membuat perahu suci."
+        },
+        {
+          "hanzi": "仪式结束后神舟被送入江中。",
+          "pinyin": "yí shì jié shù hòu shén zhōu bèi sòng rù jiāng zhōng",
+          "id": "Setelah ritual selesai, perahu suci dihanyutkan ke sungai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "神舟",
+          "pinyin": "shén zhōu",
+          "id": "Perahu suci dalam ritual."
+        },
+        {
+          "hanzi": "巡游",
+          "pinyin": "xún yóu",
+          "id": "Arak-arakan atau prosesi keliling."
+        },
+        {
+          "hanzi": "开光",
+          "pinyin": "kāi guāng",
+          "id": "Ritual pemberkatan atau penyucian benda ritual."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "nasihat_hidup",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian dimulai pada 农历四月初八 dengan persiapan/pembuatan perahu; pada 五月初五子时 dilakukan upacara开光; perayaan utama berlangsung 五月十五至十八. Karena kegiatan berlangsung dalam beberapa tahap selama sekitar 40 hari, tanggal_hari tunggal tidak mewakili seluruh tradisi dan diisi null. Rincian ritual merujuk khusus pada Desa Daoshifu, Huangshi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《端午节（西塞神舟会）》https://www.ihchina.cn/project_details/20213.html；湖北省非物质文化遗产网《端午节（西塞神舟会）》https://wlt.hubei.gov.cn/hbsfwzwhycw/bhcc/fydt/hss/202005/t20200525_2295690.shtml；黄石市人民政府《西塞神舟会》https://www.huangshi.gov.cn/jchs/lyjd/201507/t20150728_285728.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "农历四月初八举行龙舟开工仪式并扎制神舟（memulai pekerjaan dan membuat perahu suci pada hari kedelapan bulan keempat lunar）",
+        "农历五月初五子时由道士主持神舟开光（pemimpin ritual memimpin pemberkatan perahu pada tengah malam tanggal lima bulan kelima lunar）",
+        "会期举行楚剧演出、祭祀和巡游（mengadakan opera Chu, ritual persembahan, dan arak-arakan）",
+        "五月十六前后挨家巡游，居民设香案迎接（melakukan prosesi dari rumah ke rumah; warga menyiapkan meja persembahan untuk menyambutnya）",
+        "五月十八举行送神舟下水仪式（mengadakan prosesi pelepasan perahu suci ke sungai pada tanggal delapan belas bulan kelima lunar）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue ketan bungkus daun yang lazim dikonsumsi pada musim Duanwu; bukan sajian wajib yang dirinci sumber Xisai."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang disebut dalam persembahan rumah tangga selama prosesi; dicatat sebagai unsur persembahan, bukan anjuran konsumsi."
+        },
+        {
+          "hanzi": "水果",
+          "pinyin": "shuǐ guǒ",
+          "id": "Buah-buahan yang menurut dokumentasi lokal dapat disajikan sebagai persembahan di rumah warga."
+        }
+      ],
+      "makna_filosofis": "Pembuatan dan pelepasan perahu secara kolektif mencerminkan harapan akan keselamatan komunitas, kerja bersama, dan hubungan warga dengan sungai serta kepercayaan lokal.",
+      "variasi_daerah": "Tradisi ini khususnya berlangsung di Desa Daoshifu, Distrik Xisaishan, Huangshi, Hubei. Jangan menyamakan urutan ritual 40 hari ini dengan seluruh perayaan Duanwu di Tiongkok."
+    },
+    {
+      "id": "FT-287",
+      "kategori": "FT",
+      "hanzi": "罗店划龙船习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "luó diàn huá lóng chuán xí sú",
+      "arti_harfiah": "Adat Mengayuh Perahu Naga Luodian",
+      "makna": "罗店划龙船习俗 adalah tradisi perahu naga khas Kota Kuno Luodian, Distrik Baoshan, Shanghai. Berbeda dari perlombaan cepat yang menjadi ciri banyak lomba perahu naga, tradisi Luodian menonjolkan perahu berhias dan pertunjukan di jalur air yang sempit. Kapal dibuat dengan bentuk dasar datar, kepala naga berukir, bendera, lampion, serta hiasan warna-warni.",
+      "asal_usul": "Catatan lokal menyebut kegiatan ini mulai berkembang sejak Dinasti Ming dan sangat populer pada masa Qing. Tradisi sempat terhenti akibat pergolakan pada akhir Qing hingga masa Republik, kemudian dipulihkan pada 1990-an melalui upaya masyarakat setempat.",
+      "contoh": [
+        {
+          "hanzi": "罗店划龙船习俗重视观赏。",
+          "pinyin": "luó diàn huá lóng chuán xí sú zhòng shì guān shǎng",
+          "id": "Tradisi perahu naga Luodian mengutamakan unsur tontonan."
+        },
+        {
+          "hanzi": "龙船的船头雕刻得很精美。",
+          "pinyin": "lóng chuán de chuán tóu diāo kè de hěn jīng měi",
+          "id": "Bagian depan perahu naga diukir dengan sangat indah."
+        },
+        {
+          "hanzi": "端午节期间河道上有彩船巡游。",
+          "pinyin": "duān wǔ jié qī jiān hé dào shàng yǒu cǎi chuán xún yóu",
+          "id": "Selama Duanwu, perahu-perahu berwarna-warni berarak di sungai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙船",
+          "pinyin": "lóng chuán",
+          "id": "Perahu naga."
+        },
+        {
+          "hanzi": "雕刻",
+          "pinyin": "diāo kè",
+          "id": "Mengukir."
+        },
+        {
+          "hanzi": "巡游",
+          "pinyin": "xún yóu",
+          "id": "Prosesi atau arak-arakan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan dimulai pada 端午正日 (农历五月初五) dan biasanya berlangsung lima sampai tujuh hari. Tradisi ini berpusat di Luodian, Baoshan, Shanghai. Ciri utamanya adalah pertunjukan perahu berhias, bukan semata-mata perlombaan kecepatan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《端午节（罗店划龙船习俗）》https://www.ihchina.cn/project_details/14917.html；上海市人民政府《宝山区》https://www.shanghai.gov.cn/baoshan/index.html；上海市文化和旅游局《上海如今有哪些“龙”文化相关非遗？》https://whlyj.sh.gov.cn/wbzx/20240222/856019eff33d4d478b7b17774b3e86a8.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行立竿、出龙和点睛等仪式（mengadakan ritual mendirikan tiang, mengeluarkan perahu naga, dan membuka mata naga）",
+        "举行接龙、送标和旺盆等地方仪式（mengadakan ritual lokal menerima naga, mengantar tanda, dan 旺盆）",
+        "装饰龙船，船体常见平底、昂首和翘尾（menghias perahu yang umumnya beralas datar, berkepala terangkat, dan berekor melengkung）",
+        "在当地狭窄河道中进行水上表演（melakukan pertunjukan perahu di jalur air lokal yang sempit）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue ketan bungkus daun yang lazim dikonsumsi pada Duanwu."
+        },
+        {
+          "hanzi": "黄鱼",
+          "pinyin": "huáng yú",
+          "id": "Ikan kuning, salah satu makanan dalam tradisi 五黄 yang disebut pada perayaan Duanwu di Jiangnan."
+        },
+        {
+          "hanzi": "咸鸭蛋",
+          "pinyin": "xián yā dàn",
+          "id": "Telur asin bebek; kuning telurnya termasuk unsur 五黄 dalam tradisi Duanwu setempat."
+        }
+      ],
+      "makna_filosofis": "Perahu yang dihias dan dipertunjukkan memperlihatkan keterampilan kerajinan masyarakat air Jiangnan. Prosesi bersama juga berfungsi sebagai doa simbolik untuk kesehatan dan keselamatan lingkungan.",
+      "variasi_daerah": "Khusus di Kota Luodian, Distrik Baoshan, Shanghai. Bentuk perahu dan penekanan pada keindahan pertunjukan berbeda dari lomba perahu naga di wilayah lain."
+    },
+    {
+      "id": "FT-288",
+      "kategori": "FT",
+      "hanzi": "安海嗦啰嗹习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "ān hǎi suō luō lián xí sú",
+      "arti_harfiah": "Adat Suoluolian Anhai",
+      "makna": "安海嗦啰嗹习俗 adalah tradisi pertunjukan dan doa masyarakat Anhai, Jinjiang, Fujian, pada perayaan Duanwu. Tradisi ini juga disebut 采莲. Rombongan menampilkan tokoh铺兵 (petugas pembuka jalan), pembawa panji, dan tokoh花婆 yang diperankan laki-laki, disertai gong, gerak tari, serta nyanyian khas. Adegan tersebut menghidupkan kembali prosesi 采莲 dan menyampaikan doa untuk kesehatan, kemakmuran, serta cuaca yang baik.",
+      "asal_usul": "Tradisi ini dikenal sebagai bagian penting dari perayaan Duanwu Anhai. Cerita setempat menghubungkannya dengan tradisi 采莲 yang dahulu tersebar di kawasan Quanzhou dan permukiman pesisir, tetapi menurut pemerintah Jinjiang, Anhai merupakan tempat yang masih mempertahankan bentuk pertunjukan tradisionalnya secara utuh.",
+      "contoh": [
+        {
+          "hanzi": "安海端午节有嗦啰嗹表演。",
+          "pinyin": "ān hǎi duān wǔ jié yǒu suō luō lián biǎo yǎn",
+          "id": "Pada perayaan Duanwu Anhai ada pertunjukan Suoluolian."
+        },
+        {
+          "hanzi": "表演队伍敲锣唱歌。",
+          "pinyin": "biǎo yǎn duì wǔ qiāo luó chàng gē",
+          "id": "Rombongan pertunjukan memukul gong dan bernyanyi."
+        },
+        {
+          "hanzi": "人们借这个习俗祈求平安。",
+          "pinyin": "rén men jiè zhè ge xí sú qí qiú píng ān",
+          "id": "Masyarakat menggunakan tradisi ini untuk memohon keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "嗦啰嗹",
+          "pinyin": "suō luō lián",
+          "id": "Nama nyanyian dan tradisi pertunjukan Anhai."
+        },
+        {
+          "hanzi": "采莲",
+          "pinyin": "cǎi lián",
+          "id": "Memetik teratai; sebutan lain tradisi ini."
+        },
+        {
+          "hanzi": "花婆",
+          "pinyin": "huā pó",
+          "id": "Tokoh 花婆 dalam rombongan, secara tradisional diperankan laki-laki."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dilaksanakan dalam rangka Duanwu, yaitu 农历五月初五. Bentuk pertunjukan yang didokumentasikan di sini adalah tradisi Anhai, Jinjiang, Quanzhou, Fujian; jangan digeneralisasi sebagai bentuk pertunjukan Duanwu seluruh Fujian.",
+      "catatan_bunyi": "嗦啰嗹 adalah nama bunyi/nyanyian tradisional; pinyin di sini mengikuti pembacaan Mandarin standar, bukan transkripsi dialek Minnan.",
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "晋江市人民政府《安海镇开展端午“嗦啰嗹”习俗原生态展示》https://www.jinjiang.gov.cn/xxgk/jjyw/202506/t20250602_3175675.htm；晋江市人民政府《安海镇开展端午“嗦啰嗹”习俗原生态展示活动》https://www.jinjiang.gov.cn/xxgk/jjyw/202406/t20240610_3045591.htm；晋江市人民政府《晋江市非物质文化遗产项目、保护单位、传承人名单一览表》https://www.jinjiang.gov.cn/xxgk/zdxxgk/ggwhty/whycbh/202502/t20250221_3142043.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Penuturan lokal menyebut tradisi 采莲 dahulu tersebar di kawasan Quanzhou dan pesisir. Hal ini dicatat sebagai asal-usul tradisi lisan, bukan sebagai kronologi sejarah yang telah diverifikasi secara rinci.",
+      "adat_dan_kegiatan": [
+        "铺兵踏着醉步并敲打铜锣开路（tokoh Pubing berjalan dengan langkah khas sambil memukul gong untuk membuka jalan）",
+        "旗手挥动幡旗并高喊吉祥语（pembawa panji mengibarkan bendera dan menyerukan ucapan keberuntungan）",
+        "男扮花婆，手提花篮、摇扇并表演科步（pemeran laki-laki berperan sebagai Huapo, membawa keranjang bunga, mengipasi diri, dan melakukan gerak tari ritual）",
+        "队伍伴随嗦啰嗹曲巡行并与群众互动（rombongan berarak diiringi lagu Suoluolian dan berinteraksi dengan masyarakat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue ketan bungkus daun yang lazim dimakan saat Duanwu; bukan hidangan khusus Suoluolian."
+        },
+        {
+          "hanzi": "面线糊",
+          "pinyin": "miàn xiàn hú",
+          "id": "Sup mi bihun halus khas kawasan Quanzhou; makanan regional, bukan hidangan wajib festival."
+        },
+        {
+          "hanzi": "土笋冻",
+          "pinyin": "tǔ sǔn dòng",
+          "id": "Gel khas pesisir Quanzhou yang dibuat dari cacing laut; makanan regional, bukan hidangan wajib festival."
+        }
+      ],
+      "makna_filosofis": "Nyanyian, gerak prosesi, dan ucapan keberuntungan menyampaikan harapan bersama untuk kesehatan, hasil panen yang baik, dan kedamaian. Keterlibatan warga juga membantu menjaga kesinambungan pertunjukan lokal.",
+      "variasi_daerah": "Khususnya dipertahankan di Kota Anhai, Jinjiang, Quanzhou, Fujian. Bentuk kostum, tokoh, dan nyanyiannya merupakan ciri lokal; tidak semua komunitas Minnan memiliki susunan pertunjukan yang sama."
+    },
+    {
+      "id": "FT-289",
+      "kategori": "FT",
+      "hanzi": "蒋村龙舟胜会",
+      "hanzi_tradisional": null,
+      "pinyin": "jiǎng cūn lóng zhōu shèng huì",
+      "arti_harfiah": "Perayaan Perahu Naga Jiangcun",
+      "makna": "蒋村龙舟胜会 adalah tradisi perahu naga masyarakat Jiangcun, Distrik Xihu, Hangzhou, Zhejiang. Kegiatan ini berlangsung pada Duanwu dan menonjolkan partisipasi warga, pertunjukan, serta ritual yang berkaitan dengan permohonan keselamatan dari banjir. Ratusan perahu dapat berkumpul di perairan Shentan Kouyang; setiap perahu mengikuti rute mengelilingi perairan sebelum melakukan putaran di bagian tengah.",
+      "asal_usul": "Catatan warisan budaya menyebut tradisi mengayuh perahu naga di Jiangcun telah berlangsung sejak Dinasti Ming. Asal-usul ritualnya dikaitkan dengan kehidupan masyarakat yang menghadapi ancaman banjir. Kisah bahwa nama 龙舟胜会 diberikan langsung oleh Kaisar Qianlong adalah cerita yang dituturkan, bukan fakta sejarah yang dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "蒋村龙舟胜会在端午节举行。",
+          "pinyin": "jiǎng cūn lóng zhōu shèng huì zài duān wǔ jié jǔ xíng",
+          "id": "Perayaan Perahu Naga Jiangcun diadakan saat Duanwu."
+        },
+        {
+          "hanzi": "村民在河边举行请龙王仪式。",
+          "pinyin": "cūn mín zài hé biān jǔ xíng qǐng lóng wáng yí shì",
+          "id": "Warga mengadakan ritual mengundang Raja Naga di tepi sungai."
+        },
+        {
+          "hanzi": "龙舟在水面上绕圈表演。",
+          "pinyin": "lóng zhōu zài shuǐ miàn shàng rào quān biǎo yǎn",
+          "id": "Perahu naga melakukan pertunjukan berputar di permukaan air."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙舟胜会",
+          "pinyin": "lóng zhōu shèng huì",
+          "id": "Perayaan perahu naga Jiangcun."
+        },
+        {
+          "hanzi": "请龙王",
+          "pinyin": "qǐng lóng wáng",
+          "id": "Ritual mengundang Raja Naga."
+        },
+        {
+          "hanzi": "龙舟酒",
+          "pinyin": "lóng zhōu jiǔ",
+          "id": "Jamuan bersama setelah kegiatan perahu naga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian lokal dimulai pada 农历四月二十四 dan berakhir pada 五月十三 (小端午); puncak pertunjukan berlangsung pada 五月初五. Karena tradisi memiliki rentang kegiatan dan puncak, tanggal_lunar diisi null. Keterangan ini khusus Jiangcun, Hangzhou.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《端午节（蒋村龙舟胜会）》https://www.ihchina.cn/project_details/14923/；中国非物质文化遗产网《端午节》https://www.ihchina.cn/duanwujie.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Cerita lokal menyebut Kaisar Qianlong memberi nama 龙舟胜会 setelah menyaksikan keramaian perahu naga di Jiangcun. Kisah ini diperlakukan sebagai legenda asal nama, bukan fakta sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        "农历四月二十四起举行请龙王、供龙王和谢龙王等仪式（mulai tanggal 24 bulan keempat lunar mengadakan ritual mengundang, menghormati, dan berterima kasih kepada Raja Naga）",
+        "村民准备龙舟并举行龙舟酒聚会（warga menyiapkan perahu dan mengadakan jamuan Longzhoujiu）",
+        "端午当天大量龙舟汇集在深潭口洋（pada hari Duanwu banyak perahu berkumpul di perairan Shentan Kouyang）",
+        "龙舟沿水域四周划行，最后在中央原地旋转（perahu mengitari perairan lalu berputar di tempat pada bagian tengah）",
+        "活动结束后村民按村聚餐（setelah kegiatan warga makan bersama menurut kelompok desa）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue ketan bungkus daun yang disebut sebagai makanan Duanwu setempat."
+        },
+        {
+          "hanzi": "黄鱼",
+          "pinyin": "huáng yú",
+          "id": "Ikan kuning yang termasuk salah satu unsur 五黄 dalam kebiasaan Duanwu Jiangnan."
+        },
+        {
+          "hanzi": "咸鸭蛋",
+          "pinyin": "xián yā dàn",
+          "id": "Telur asin bebek; kuning telurnya termasuk unsur 五黄."
+        }
+      ],
+      "makna_filosofis": "Kegiatan bersama mencerminkan solidaritas warga dan harapan akan keselamatan dari banjir. Perahu naga menjadi ruang untuk mengumpulkan tenaga komunitas dan merayakan kebersamaan.",
+      "variasi_daerah": "Khusus di Jiangcun, Distrik Xihu, Hangzhou, Zhejiang. Bentuk pertunjukan, rute perahu, dan rangkaian ritual tidak mewakili semua tradisi lomba perahu naga."
+    },
+    {
+      "id": "FT-290",
+      "kategori": "FT",
+      "hanzi": "闽西客家元宵节庆",
+      "hanzi_tradisional": null,
+      "pinyin": "mǐn xī kè jiā yuán xiāo jié qìng",
+      "arti_harfiah": "Perayaan Lentera masyarakat Hakka di Minxi",
+      "makna": "闽西客家元宵节庆 adalah rangkaian tradisi perayaan Yuanxiao masyarakat Hakka di wilayah barat Fujian. Bentuknya beragam menurut kota dan desa, antara lain 游大龙 (arak-arakan naga besar), 走古事 (prosesi panggung bergerak dengan pemeran berkostum), 花灯 (lampion hias), dan 烧炮 (ritual menyalakan petasan). Kegiatan ini menggabungkan seni rakyat, hiburan, doa keberuntungan, dan partisipasi warga.",
+      "asal_usul": "Tradisi berkembang di komunitas Hakka Minxi dan diwariskan melalui kelompok desa serta keluarga. Kegiatan seperti arak-arakan naga dan prosesi 走古事 telah diwariskan lintas generasi. Setiap kota dan desa membentuk gaya sendiri sesuai sejarah lokal dan kondisi geografis.",
+      "contoh": [
+        {
+          "hanzi": "闽西客家人在元宵节举行民俗活动。",
+          "pinyin": "mǐn xī kè jiā rén zài yuán xiāo jié jǔ xíng mín sú huó dòng",
+          "id": "Masyarakat Hakka Minxi mengadakan kegiatan rakyat pada Festival Yuanxiao."
+        },
+        {
+          "hanzi": "村民抬着大龙穿过村庄。",
+          "pinyin": "cūn mín tái zhe dà lóng chuān guò cūn zhuāng",
+          "id": "Warga mengangkat naga besar melewati desa."
+        },
+        {
+          "hanzi": "各个乡镇有不同的庆祝方式。",
+          "pinyin": "gè ge xiāng zhèn yǒu bù tóng de qìng zhù fāng shì",
+          "id": "Setiap kota kecil dan desa memiliki cara perayaan yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "游大龙",
+          "pinyin": "yóu dà lóng",
+          "id": "Arak-arakan naga besar."
+        },
+        {
+          "hanzi": "走古事",
+          "pinyin": "zǒu gǔ shì",
+          "id": "Prosesi tradisional dengan panggung bergerak dan pemeran berkostum."
+        },
+        {
+          "hanzi": "花灯",
+          "pinyin": "huā dēng",
+          "id": "Lampion hias."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berpusat pada 正月十五前后 (sekitar tanggal 15 bulan pertama lunar), tetapi tiap kota dan desa di Minxi memiliki jadwal serta bentuk kegiatan yang berbeda. Tanggal ini mengacu pada perayaan Yuanxiao, bukan satu jadwal tunggal untuk semua prosesi lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "福建省人民政府《闹元宵，闽西人有自己的“山村狂欢”》https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202501/t20250129_6710449.htm；福建省人民政府《闹元宵来闽西，赴一场客家民俗盛会》https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202502/t20250212_6713785.htm；中国非物质文化遗产网《元宵节（闽西客家元宵节庆）》https://www.ihchina.cn/project_details/15078.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "连城姑田举行游大龙，数百人擎龙穿村而过（di Gutian, Liancheng, ratusan orang mengarak naga besar melewati desa）",
+        "连城罗坊举行走古事，参与者抬着古事棚巡行（di Luofang, Liancheng, peserta mengarak panggung bergerak dalam tradisi Zou Gushi）",
+        "连城芷溪制作并巡游精美花灯（di Zhixi, Liancheng, warga membuat dan mengarak lampion hias）",
+        "连城新泉举行烧炮活动，表达吉祥祈愿（di Xinquan, Liancheng, petasan dinyalakan sebagai ungkapan doa keberuntungan）",
+        "永定抚市等地也有各自的花灯故事和地方表演（di Fushi, Yongding, terdapat tradisi lampion dan pertunjukan lokal tersendiri）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "Bola ketan manis yang lazim disantap pada Yuanxiao; bukan menu khusus semua tradisi Hakka Minxi."
+        },
+        {
+          "hanzi": "芋子包",
+          "pinyin": "yù zi bāo",
+          "id": "Penganan berbahan talas yang dikenal di kuliner Hakka Fujian barat; makanan regional, bukan sajian wajib festival."
+        },
+        {
+          "hanzi": "客家米酒",
+          "pinyin": "kè jiā mǐ jiǔ",
+          "id": "Arak beras tradisional masyarakat Hakka; disebut sebagai makanan/minuman regional, bukan kewajiban ritual."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menguatkan ikatan desa, kerja gotong royong, kreativitas seni, dan kesinambungan ingatan Hakka. Variasi lokal menunjukkan bahwa satu festival bersama dapat memiliki banyak ekspresi budaya.",
+      "variasi_daerah": "Tersebar di komunitas Hakka Minxi, termasuk Liancheng, Yongding, Changting, Wuping, dan Shanghang. 游大龙, 走古事, 花灯, serta 烧炮 memiliki lokasi dan bentuk khusus; tidak semua desa menjalankan semuanya."
+    }
+  ]
+}
