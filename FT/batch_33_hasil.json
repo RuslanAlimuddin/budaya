@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-161",
+      "kategori": "FT",
+      "hanzi": "蒲县朝山会",
+      "hanzi_tradisional": null,
+      "pinyin": "pú xiàn cháo shān huì",
+      "arti_harfiah": "Pertemuan Ziarah Gunung Puxian",
+      "makna": "Tradisi ziarah tahunan masyarakat Kabupaten Pu, Linfen, Shanxi, menuju Dongshen Mountain untuk memohon keselamatan dan berkah. Kegiatan kolektifnya melibatkan kelompok-kelompok desa, persembahan, arak-arakan, genderang, tari naga, dan pertunjukan rakyat.",
+      "asal_usul": "Tradisi ini berkaitan dengan pemujaan Dongyue dan kuil di Dongshen Mountain, yang juga dikenal sebagai Baishan. Catatan lokal dari masa Qing menyebut kegiatan ziarah pada tanggal 28 bulan ketiga lunar. Prasasti tahun 1504 menggambarkan kelompok masyarakat dari berbagai tempat berkumpul untuk beribadah. Kegiatan tersebut diteruskan melalui organisasi komunitas yang disebut社 atau会.",
+      "contoh": [
+        {
+          "hanzi": "蒲县朝山会每年举行。",
+          "pinyin": "pú xiàn cháo shān huì měi nián jǔ xíng",
+          "id": "Pertemuan Ziarah Gunung Puxian diadakan setiap tahun."
+        },
+        {
+          "hanzi": "村民结伴上山祈福。",
+          "pinyin": "cūn mín jié bàn shàng shān qí fú",
+          "id": "Warga desa pergi bersama ke gunung untuk memohon berkah."
+        },
+        {
+          "hanzi": "队伍沿途表演民间艺术。",
+          "pinyin": "duì wǔ yán tú biǎo yǎn mín jiān yì shù",
+          "id": "Rombongan menampilkan seni rakyat sepanjang perjalanan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "朝山",
+          "pinyin": "cháo shān",
+          "id": "Ziarah atau perjalanan ke gunung suci untuk beribadah."
+        },
+        {
+          "hanzi": "东神山",
+          "pinyin": "dōng shén shān",
+          "id": "Nama gunung yang menjadi tujuan ziarah di Kabupaten Pu."
+        },
+        {
+          "hanzi": "东岳大帝",
+          "pinyin": "dōng yuè dà dì",
+          "id": "Figur keagamaan yang dihormati dalam tradisi Dongyue."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama tradisional jatuh pada tanggal 28 bulan ketiga kalender lunar (三月二十八). Persiapan dan kegiatan kelompok desa dapat berlangsung beberapa hari sebelumnya. Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（蒲县朝山会）: https://www.ihchina.cn/project_details/15136/ ; 国家级非物质文化遗产代表性项目名录（第四批）: https://www.ihchina.cn/zhengce_details/11662.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十八",
+      "tanggal_masehi_kira_kira": "Tanggal 28 bulan ketiga lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi masyarakat mengaitkan kegiatan ziarah dengan penghormatan kepada Dongyue Dadi dan gunung yang dianggap sakral. Keyakinan tersebut dijelaskan sebagai praktik keagamaan lokal, bukan sebagai klaim yang harus diyakini semua orang.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Empat kelompok祭醮 dari wilayah timur, selatan, barat, dan utara menyiapkan persembahan serta kegiatan penghormatan sebelum ziarah utama.",
+          "daerah": "Kabupaten Pu, Linfen, Shanxi"
+        },
+        {
+          "kegiatan": "Rombongan membawa papan atau tandu simbolik Dongyue Dadi dengan iringan genderang menuju kuil di gunung.",
+          "daerah": "Dongshen Mountain atau Baishan, Kabupaten Pu"
+        },
+        {
+          "kegiatan": "Kelompok desa menampilkan tari naga, egrang, dan pertunjukan rakyat selama rangkaian ziarah.",
+          "daerah": "Jalur menuju Dongyue Temple di Dongshen Mountain"
+        },
+        {
+          "kegiatan": "Warga bergotong royong membiayai dan mengatur kegiatan melalui organisasi komunitas setempat.",
+          "daerah": "Desa-desa di Kabupaten Pu, Shanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "羊肉泡馍",
+          "pinyin": "yáng ròu pào mó",
+          "id": "Roti pipih yang disuwir dan disajikan dalam kuah daging kambing; dikenal di wilayah barat laut Tiongkok, bukan hidangan wajib ziarah Puxian.",
+          "daerah": "Shanxi dan wilayah barat laut Tiongkok"
+        },
+        {
+          "hanzi": "刀削面",
+          "pinyin": "dāo xiāo miàn",
+          "id": "Mi yang diserut langsung dari adonan ke dalam air mendidih dan populer di Shanxi.",
+          "daerah": "Shanxi"
+        },
+        {
+          "hanzi": "油糕",
+          "pinyin": "yóu gāo",
+          "id": "Kue goreng berbahan tepung atau millet yang dikenal dalam kuliner Shanxi; penyajiannya bergantung pada kebiasaan keluarga dan pasar lokal.",
+          "daerah": "Shanxi"
+        }
+      ],
+      "makna_filosofis": "Kegiatan ini memperlihatkan gotong royong antardesa, penghormatan terhadap alam, serta kesinambungan organisasi komunitas. Gunung menjadi ruang bersama bagi ritual, pertemuan sosial, dan ekspresi budaya.",
+      "variasi_daerah": "Khusus ziarah Dongshen Mountain di Kabupaten Pu, Shanxi. Jangan disamakan dengan 泰山东岳庙会 atau 东岳庙庙会 di Beijing."
+    },
+    {
+      "id": "FT-162",
+      "kategori": "FT",
+      "hanzi": "泰伯庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "tài bó miào huì",
+      "arti_harfiah": "Perayaan Kuil Taibo",
+      "makna": "Perayaan tahunan di Meicun, Wuxi, Jiangsu, untuk mengenang Taibo, tokoh leluhur yang dalam tradisi Wu dikenal karena menyerahkan hak waris dan berpindah ke wilayah Jiangnan. Perayaan memadukan upacara penghormatan, musik dan tari ritual, pasar rakyat, serta kegiatan budaya masyarakat.",
+      "asal_usul": "Tradisi berpusat pada Kuil Taibo di Meicun. Catatan warisan budaya menyebut kuil dibangun pada tahun 154 M di lokasi kediaman Taibo. Upacara penghormatan berkembang dan kemudian menyatu dengan pasar desa tradisional yang disebut节场, membentuk perayaan kuil yang menggabungkan ritual leluhur dan perdagangan.",
+      "contoh": [
+        {
+          "hanzi": "泰伯庙会在无锡梅村举行。",
+          "pinyin": "tài bó miào huì zài wú xī méi cūn jǔ xíng",
+          "id": "Perayaan Kuil Taibo diselenggarakan di Meicun, Wuxi."
+        },
+        {
+          "hanzi": "人们举行传统祭祀仪式。",
+          "pinyin": "rén men jǔ xíng chuán tǒng jì sì yí shì",
+          "id": "Masyarakat mengadakan upacara penghormatan tradisional."
+        },
+        {
+          "hanzi": "庙会也有热闹的集市。",
+          "pinyin": "miào huì yě yǒu rè nào de jí shì",
+          "id": "Perayaan kuil juga memiliki pasar yang ramai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "泰伯",
+          "pinyin": "tài bó",
+          "id": "Tokoh leluhur yang dihormati dalam sejarah dan tradisi masyarakat Wu."
+        },
+        {
+          "hanzi": "至德",
+          "pinyin": "zhì dé",
+          "id": "Kebajikan tertinggi; sebutan kehormatan yang dikaitkan dengan Taibo."
+        },
+        {
+          "hanzi": "祭祀",
+          "pinyin": "jì sì",
+          "id": "Upacara penghormatan kepada leluhur atau tokoh yang dihormati."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berkaitan dengan hari kelahiran Taibo, yaitu tanggal 9 bulan pertama lunar (正月初九). Tanggal Gregorian berubah setiap tahun. Jadwal acara dan pasar kontemporer dapat memiliki penyesuaian.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（泰伯庙会）: https://www.ihchina.cn/project_details/15137.html ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初九",
+      "tanggal_masehi_kira_kira": "Tanggal 9 bulan pertama lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kisah Taibo yang menyerahkan kedudukan kepada adiknya merupakan narasi klasik dalam tradisi sejarah Wu. Uraian festival mencatat bagaimana masyarakat menghormati nilai kerendahan hati dan kebajikan dalam kisah tersebut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Upacara penghormatan berlangsung dengan urutan genderang pembuka, musik penyambutan, persembahan dupa, tiga persembahan, pembacaan teks ritual, dan musik penutup.",
+          "daerah": "泰伯庙, Meicun, Wuxi, Jiangsu"
+        },
+        {
+          "kegiatan": "Keluarga dan kelompok masyarakat datang untuk memberi penghormatan kepada Taibo.",
+          "daerah": "Kuil Taibo dan kawasan Meicun"
+        },
+        {
+          "kegiatan": "Pasar tradisional menyediakan barang kebutuhan, hasil kerajinan, dan produk lokal.",
+          "daerah": "Meicun dan Hongshan, Wuxi"
+        },
+        {
+          "kegiatan": "Kegiatan seni dan budaya memperkenalkan sejarah Wu serta tradisi lokal kepada pengunjung.",
+          "daerah": "Kawasan budaya Meicun, Wuxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "无锡小笼包",
+          "pinyin": "wú xī xiǎo lóng bāo",
+          "id": "Pangsit kukus berisi daging dengan kuah yang dikenal sebagai kuliner khas Wuxi.",
+          "daerah": "Wuxi, Jiangsu"
+        },
+        {
+          "hanzi": "酱排骨",
+          "pinyin": "jiàng pái gǔ",
+          "id": "Iga babi yang dimasak dengan saus berbumbu manis-gurih khas Wuxi.",
+          "daerah": "Wuxi, Jiangsu"
+        },
+        {
+          "hanzi": "油面筋",
+          "pinyin": "yóu miàn jīn",
+          "id": "Gumpalan gluten gandum goreng yang sering diisi atau dimasak dalam hidangan Wuxi.",
+          "daerah": "Wuxi, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Perayaan menonjolkan nilai kebajikan, penghormatan kepada leluhur, dan identitas masyarakat Wu. Perpaduan upacara dan pasar menunjukkan bagaimana tradisi keluarga dan kegiatan ekonomi tumbuh berdampingan.",
+      "variasi_daerah": "Entri ini khusus 泰伯庙会 di Meicun, Wuxi. Jangan disamakan dengan perayaan leluhur atau kuil lain di wilayah Jiangnan."
+    },
+    {
+      "id": "FT-163",
+      "kategori": "FT",
+      "hanzi": "宝顶架香庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "bǎo dǐng jià xiāng miào huì",
+      "arti_harfiah": "Perayaan Kuil dengan Rombongan Dupa Baoding",
+      "makna": "Perayaan ziarah dan dupa di Baodingshan, Dazu, Chongqing, yang berpusat pada penghormatan kepada Guanyin. Rombongan peziarah dari berbagai daerah datang secara terorganisasi, membawa perlengkapan upacara, mengunjungi kuil dan situs pahatan batu, serta mengikuti kegiatan keagamaan dan pasar.",
+      "asal_usul": "Tradisi 香会 di Baodingshan berkaitan dengan kompleks pahatan batu Dazu dan berkembang sejak Dinasti Song Selatan, kemudian semakin ramai pada masa Yuan dan Ming. Kegiatan dikenal sebagai架香 karena kelompok peziarah berangkat bersama dengan susunan pembawa dupa, panji, payung, lampion, dan perlengkapan persembahan.",
+      "contoh": [
+        {
+          "hanzi": "宝顶架香庙会吸引许多香客。",
+          "pinyin": "bǎo dǐng jià xiāng miào huì xī yǐn xǔ duō xiāng kè",
+          "id": "Perayaan Dupa Baoding menarik banyak peziarah."
+        },
+        {
+          "hanzi": "香客向观音祈求平安。",
+          "pinyin": "xiāng kè xiàng guān yīn qí qiú píng ān",
+          "id": "Peziarah memohon keselamatan kepada Guanyin."
+        },
+        {
+          "hanzi": "队伍沿途参拜寺庙和石刻。",
+          "pinyin": "duì wǔ yán tú cān bài sì miào hé shí kè",
+          "id": "Rombongan bersembahyang di kuil dan pahatan batu sepanjang perjalanan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "架香",
+          "pinyin": "jià xiāng",
+          "id": "Rombongan ziarah yang membawa perlengkapan dupa dan persembahan secara terorganisasi."
+        },
+        {
+          "hanzi": "观音",
+          "pinyin": "guān yīn",
+          "id": "Bodhisattva welas asih yang menjadi pusat penghormatan dalam perayaan ini."
+        },
+        {
+          "hanzi": "大足石刻",
+          "pinyin": "dà zú shí kè",
+          "id": "Kompleks pahatan batu bersejarah di Dazu, Chongqing."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Masa tradisional perayaan berkaitan dengan hari kelahiran Guanyin pada tanggal 19 bulan kedua lunar (二月十九). Catatan warisan budaya menyebut masa kegiatan dahulu dapat berlangsung sekitar 40–50 hari di sekitar tanggal tersebut, sedangkan penyelenggaraan sekarang umumnya 3–7 hari. Tanggal Gregorian berubah setiap tahun dan durasi modern dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（宝顶架香庙会）: https://www.ihchina.cn/project_details/15141 ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月十九",
+      "tanggal_masehi_kira_kira": "Berpusat pada tanggal 19 bulan kedua lunar; kegiatan masa kini biasanya berlangsung 3–7 hari, dengan tanggal Gregorian yang berubah tiap tahun.",
+      "asal_usul_legenda": "Penghormatan kepada Guanyin merupakan praktik keagamaan umat Buddha. Entri ini menjelaskan sejarah dan bentuk ziarah secara deskriptif tanpa menilai klaim spiritual sebagai fakta empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Rombongan架香 berangkat dengan susunan pembawa panji, genderang, payung, lampion, dan perlengkapan persembahan.",
+          "daerah": "Rute ziarah menuju Baodingshan, Dazu, Chongqing"
+        },
+        {
+          "kegiatan": "Peziarah mengunjungi kuil, aula, dan ceruk pahatan batu untuk memberi penghormatan.",
+          "daerah": "Dazu Rock Carvings, Baodingshan dan kawasan kuil sekitarnya"
+        },
+        {
+          "kegiatan": "Kelompok ziarah dipimpin引香师 yang mengatur perjalanan dan tata urutan rombongan.",
+          "daerah": "Jalur ziarah dan kompleks Baodingshan"
+        },
+        {
+          "kegiatan": "Kegiatan keagamaan di kuil berjalan berdampingan dengan perdagangan, hiburan, dan pertemuan masyarakat.",
+          "daerah": "Kawasan Baodingshan, Dazu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "邮亭鲫鱼",
+          "pinyin": "yóu tíng jì yú",
+          "id": "Hidangan ikan crucian berbumbu pedas yang dikenal di Dazu.",
+          "daerah": "Dazu, Chongqing"
+        },
+        {
+          "hanzi": "酸辣粉",
+          "pinyin": "suān là fěn",
+          "id": "Mi pati dengan rasa asam dan pedas yang populer di Chongqing; bukan makanan ritual khusus.",
+          "daerah": "Chongqing"
+        },
+        {
+          "hanzi": "豆花饭",
+          "pinyin": "dòu huā fàn",
+          "id": "Nasi yang disajikan bersama tahu lembut dan saus; makanan rumahan populer di Chongqing.",
+          "daerah": "Dazu dan Chongqing"
+        }
+      ],
+      "makna_filosofis": "Rombongan ziarah menonjolkan disiplin kolektif, solidaritas, dan pertukaran antardaerah. Tradisi ini juga memperlihatkan hubungan antara situs keagamaan, seni pahat, dan kehidupan sosial masyarakat.",
+      "variasi_daerah": "Khusus架香庙会 di Baodingshan, Dazu. Tidak sama dengan丰都庙会 di wilayah Chongqing yang memiliki sejarah dan pusat ritual berbeda."
+    },
+    {
+      "id": "FT-164",
+      "kategori": "FT",
+      "hanzi": "丰都庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "fēng dū miào huì",
+      "arti_harfiah": "Perayaan Kuil Fengdu",
+      "makna": "Perayaan rakyat di Fengdu, Chongqing, yang tumbuh dari kegiatan ziarah ke kawasan Mingshan. Tradisi memadukan penghormatan keagamaan dan leluhur, pertunjukan seni rakyat, pameran kerajinan, perdagangan produk lokal, serta wisata budaya.",
+      "asal_usul": "Perayaan berkembang dari香会 di Mingshan dan menurut dokumentasi warisan budaya setempat telah ada sejak masa Jin Barat. Kompleks kuil di Mingshan bertambah sepanjang masa; pada akhir Dinasti Qing tercatat puluhan kuil. Perayaan mencapai masa ramai pada era Qing dan dipulihkan oleh kelompok masyarakat setempat pada 1988.",
+      "contoh": [
+        {
+          "hanzi": "丰都庙会在重庆丰都举行。",
+          "pinyin": "fēng dū miào huì zài chóng qìng fēng dū jǔ xíng",
+          "id": "Perayaan Kuil Fengdu diselenggarakan di Fengdu, Chongqing."
+        },
+        {
+          "hanzi": "庙会期间有民间艺术表演。",
+          "pinyin": "miào huì qī jiān yǒu mín jiān yì shù biǎo yǎn",
+          "id": "Selama perayaan kuil terdapat pertunjukan seni rakyat."
+        },
+        {
+          "hanzi": "人们也会购买地方特产。",
+          "pinyin": "rén men yě huì gòu mǎi dì fāng tè chǎn",
+          "id": "Orang-orang juga membeli produk khas daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "名山",
+          "pinyin": "míng shān",
+          "id": "Kawasan gunung dan kompleks kuil yang menjadi pusat perayaan Fengdu."
+        },
+        {
+          "hanzi": "香会",
+          "pinyin": "xiāng huì",
+          "id": "Pertemuan atau rombongan ziarah yang berkaitan dengan pembakaran dupa."
+        },
+        {
+          "hanzi": "民间信俗",
+          "pinyin": "mín jiān xìn sú",
+          "id": "Praktik kepercayaan dan kebiasaan keagamaan masyarakat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menjelaskan sejarah dan pola penyelenggaraan tahunan atau dua tahunan setelah pemulihan 1988, tetapi tidak menetapkan satu hari lunar tradisional yang berlaku tetap. Karena itu tanggal_lunar diisi null. Tanggal penyelenggaraan modern harus diperiksa pada pengumuman edisi terkait.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（丰都庙会）: https://www.ihchina.cn/project_details/15142.html ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Penyelenggaraan modern berlangsung secara tahunan atau dua tahunan menurut periode dan keputusan penyelenggara; tidak ada satu tanggal Gregorian atau lunar tetap yang dapat dipastikan dari sumber yang dirujuk.",
+      "asal_usul_legenda": "Fengdu memiliki cerita rakyat dan tradisi keagamaan yang berkaitan dengan dunia arwah serta dewa-dewa. Cerita tersebut merupakan bagian dari warisan naratif dan kepercayaan lokal, bukan uraian faktual tentang kehidupan setelah kematian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung dan kelompok ziarah mendatangi kuil-kuil di kawasan Mingshan untuk melakukan penghormatan keagamaan.",
+          "daerah": "Mingshan, Fengdu, Chongqing"
+        },
+        {
+          "kegiatan": "Kelompok seni menampilkan nyanyian, tari, musik, dan pertunjukan rakyat.",
+          "daerah": "Kawasan perayaan Fengdu"
+        },
+        {
+          "kegiatan": "Pengrajin memperlihatkan lukisan, kerajinan tangan, dan keterampilan tradisional.",
+          "daerah": "Area pameran budaya dan kerajinan di Fengdu"
+        },
+        {
+          "kegiatan": "Pedagang dari Fengdu dan wilayah sekitarnya menjual produk lokal serta hasil kerajinan.",
+          "daerah": "Pasar dan kawasan kegiatan Mingshan, Fengdu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "麻辣鸡块",
+          "pinyin": "má là jī kuài",
+          "id": "Potongan ayam berbumbu cabai dan lada Sichuan yang dikenal sebagai makanan khas Fengdu.",
+          "daerah": "Fengdu, Chongqing"
+        },
+        {
+          "hanzi": "仙家豆腐乳",
+          "pinyin": "xiān jiā dòu fu rǔ",
+          "id": "Produk fermentasi tahu yang dikenal dalam kuliner lokal Fengdu.",
+          "daerah": "Fengdu, Chongqing"
+        },
+        {
+          "hanzi": "长江鱼",
+          "pinyin": "cháng jiāng yú",
+          "id": "Hidangan ikan sungai yang dikaitkan dengan kawasan Sungai Yangtze; jenis ikan dan cara memasaknya beragam.",
+          "daerah": "Fengdu dan kawasan Sungai Yangtze"
+        }
+      ],
+      "makna_filosofis": "Perayaan menjadi ruang pertemuan keyakinan, penghormatan leluhur, kesenian, perdagangan, dan pariwisata. Tradisi ini memperlihatkan bagaimana kompleks keagamaan dapat membentuk identitas dan kehidupan sosial suatu daerah.",
+      "variasi_daerah": "Khusus perayaan Mingshan di Fengdu, Chongqing. Jangan disamakan dengan宝顶架香庙会 di Dazu; keduanya merupakan tradisi dan lokasi yang berbeda."
+    },
+    {
+      "id": "FT-165",
+      "kategori": "FT",
+      "hanzi": "千军台庄户幡会",
+      "hanzi_tradisional": null,
+      "pinyin": "qiān jūn tái zhuāng hù fān huì",
+      "arti_harfiah": "Perayaan Panji Warga Qianjuntai dan Zhuanghu",
+      "makna": "Tradisi Festival Lentera di dua desa, Qianjuntai dan Zhuanghu, Mentougou, Beijing, dengan prosesi membawa panji-panji ritual. Kegiatan berpusat pada penyambutan, penghormatan, dan pengantaran dewa menurut kepercayaan lokal, disertai musik, genderang, yangge, dan pertemuan antardesa.",
+      "asal_usul": "Tradisi ini berasal dari lingkungan kuil desa dan telah ada sejak Dinasti Ming, berkembang pada masa Qing, serta diwariskan selama beberapa abad. Persiapan dilakukan sejak bulan kelima lunar, termasuk merawat dan memperbaiki panji serta melatih kelompok musik. Kegiatan menjadi bagian dari tradisi 元宵节 di kawasan barat Beijing.",
+      "contoh": [
+        {
+          "hanzi": "千军台庄户幡会在元宵节举行。",
+          "pinyin": "qiān jūn tái zhuāng hù fān huì zài yuán xiāo jié jǔ xíng",
+          "id": "Perayaan Panji Qianjuntai dan Zhuanghu diadakan saat Festival Lentera."
+        },
+        {
+          "hanzi": "村民一起抬着彩幡巡游。",
+          "pinyin": "cūn mín yì qǐ tái zhe cǎi fān xún yóu",
+          "id": "Warga bersama-sama membawa panji berwarna dalam arak-arakan."
+        },
+        {
+          "hanzi": "锣鼓和秧歌表演十分热闹。",
+          "pinyin": "luó gǔ hé yāng ge biǎo yǎn shí fēn rè nào",
+          "id": "Pertunjukan gong, genderang, dan yangge berlangsung meriah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "幡会",
+          "pinyin": "fān huì",
+          "id": "Perayaan atau prosesi komunitas yang berpusat pada panji-panji ritual."
+        },
+        {
+          "hanzi": "走会",
+          "pinyin": "zǒu huì",
+          "id": "Prosesi kelompok perayaan yang berjalan mengunjungi desa atau lokasi lain."
+        },
+        {
+          "hanzi": "秧歌",
+          "pinyin": "yāng ge",
+          "id": "Tari rakyat dan pertunjukan kelompok yang populer di wilayah utara Tiongkok."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Prosesi utama berlangsung pada tanggal 15 dan 16 bulan pertama lunar (正月十五、正月十六). Pada malam tanggal 14, warga berkumpul di Longquan'an untuk kegiatan pendahuluan. Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（千军台庄户幡会）: https://www.ihchina.cn/project_details/15083.html ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五、正月十六",
+      "tanggal_masehi_kira_kira": "Tanggal 15 dan 16 bulan pertama lunar; persiapan dan kegiatan pendahuluan dimulai sebelumnya. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Prosesi mencerminkan kepercayaan warga kepada dewa pelindung dan harapan akan cuaca baik serta keselamatan. Makna religius ini dicatat sebagai keyakinan masyarakat setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga berkumpul di Longquan'an pada malam tanggal 14 bulan pertama lunar untuk memberi penghormatan kepada papan leluhur dan menyiapkan persembahan.",
+          "daerah": "龙泉庵, kawasan Qianjuntai dan Zhuanghu, Mentougou, Beijing"
+        },
+        {
+          "kegiatan": "Kelompok musik, genderang besar, dan tari yangge berkumpul sebelum panji-panji disusun menurut urutan ritual.",
+          "daerah": "Qianjuntai dan Zhuanghu, Mentougou"
+        },
+        {
+          "kegiatan": "Panji-panji seperti panji Lingguan, panji nama tempat, panji Raja Kuda, panji Dewa Tungku, dan panji Zhenwu dibawa dalam prosesi.",
+          "daerah": "Jalan desa Qianjuntai dan Zhuanghu"
+        },
+        {
+          "kegiatan": "Kedua desa saling mengunjungi: Zhuanghu datang ke Qianjuntai pada tanggal 15, kemudian Qianjuntai membalas kunjungan pada tanggal 16.",
+          "daerah": "Qianjuntai dan Zhuanghu, Mentougou, Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "炸糕",
+          "pinyin": "zhá gāo",
+          "id": "Kue goreng dari tepung millet atau beras ketan yang populer di Beijing dan wilayah utara.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "糖耳朵",
+          "pinyin": "táng ěr duo",
+          "id": "Jajanan manis berbentuk menyerupai telinga yang dikenal dalam kuliner Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "豆汁",
+          "pinyin": "dòu zhī",
+          "id": "Minuman fermentasi kacang hijau khas Beijing yang memiliki rasa asam; bukan sajian ritual wajib.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Pertukaran kunjungan antara dua desa memperkuat hubungan sosial, kerja bersama, dan rasa saling memiliki. Panji dan musik menjadi penanda identitas komunitas serta sarana meneruskan pengetahuan antargenerasi.",
+      "variasi_daerah": "Khusus prosesi panji Qianjuntai dan Zhuanghu di Mentougou, Beijing. Jangan disamakan dengan festival panji atau幡会 di desa lain."
+    }
+  ]
+}
