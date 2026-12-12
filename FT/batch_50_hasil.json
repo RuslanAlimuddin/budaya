@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-246",
+      "kategori": "FT",
+      "hanzi": "查干淖尔冬捕习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "chá gān nào ěr dōng bǔ xí sú",
+      "arti_harfiah": "Tradisi menangkap ikan musim dingin di Chagan Nur",
+      "makna": "查干淖尔冬捕习俗 adalah tradisi perikanan musim dingin di kawasan Danau Chagan, Jilin. Nelayan membuat lubang pada lapisan es, memasang jaring di bawah es, lalu menarik hasil tangkapan secara berkelompok. Tradisi ini mencakup tata kerja, pengetahuan perairan, dan ritual penghormatan danau sebelum penangkapan.",
+      "asal_usul": "Tradisi ini berkembang dari kehidupan masyarakat nelayan dan penggembala di kawasan danau. Praktik 祭湖、醒网 menjadi bagian dari rangkaian penghormatan terhadap danau dan persiapan alat tangkap. Kisah yang menghubungkan ritual dengan tokoh sejarah atau penaklukan masa lampau perlu diperlakukan sebagai narasi tradisi, bukan bukti tunggal asal-usul.",
+      "contoh": [
+        {
+          "hanzi": "冬捕是当地的传统习俗。",
+          "pinyin": "dōng bǔ shì dāng dì de chuán tǒng xí sú",
+          "id": "Penangkapan ikan musim dingin adalah tradisi setempat."
+        },
+        {
+          "hanzi": "渔民在冰面上凿开冰洞。",
+          "pinyin": "yú mín zài bīng miàn shàng záo kāi bīng dòng",
+          "id": "Nelayan membuat lubang pada permukaan es."
+        },
+        {
+          "hanzi": "大家一起拉网捕鱼。",
+          "pinyin": "dà jiā yì qǐ lā wǎng bǔ yú",
+          "id": "Semua orang menarik jaring bersama untuk menangkap ikan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "冬捕",
+          "pinyin": "dōng bǔ",
+          "id": "Penangkapan ikan pada musim dingin."
+        },
+        {
+          "hanzi": "祭湖",
+          "pinyin": "jì hú",
+          "id": "Ritual penghormatan atau persembahan kepada danau."
+        },
+        {
+          "hanzi": "醒网",
+          "pinyin": "xǐng wǎng",
+          "id": "Ritual simbolis menyiapkan atau membangunkan jaring."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi penangkapan ikan berlangsung pada musim dingin, tetapi tanggal festival wisata modern berubah menurut kalender penyelenggara dan kondisi es. Jangan menyamakan tradisi冬捕 dengan tanggal pembukaan festival tahunan. Klaim sejarah tertentu tentang asal ritual perlu ditandai sebagai legenda atau catatan tradisi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《查干淖尔冬捕习俗》https://www.ihchina.cn/news_1_details/26006.html ; 吉林省文化和旅游厅《吉林查干湖第23届冰雪渔猎文化旅游节开幕》https://whhlyt.jl.gov.cn/dfwhxx/202412/t20241230_9018444.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "祭湖、醒网，表达对湖泊的敬意（melakukan ritual penghormatan danau serta persiapan jaring）",
+        "在冰面凿洞并布设冰下渔网（membuat lubang es dan memasang jaring di bawah es）",
+        "由渔把头组织人员协作拉网（kepala kelompok nelayan mengatur kerja sama menarik jaring）",
+        "展示传统渔猎工具和技艺（memperlihatkan alat dan teknik penangkapan tradisional）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "id": "Ikan hasil tangkapan; jenisnya mengikuti kondisi danau."
+        },
+        {
+          "hanzi": "鱼汤",
+          "pinyin": "yú tāng",
+          "id": "Sup ikan yang dapat disajikan dalam jamuan setempat."
+        },
+        {
+          "hanzi": "炖鱼",
+          "pinyin": "dùn yú",
+          "id": "Ikan rebus atau semur ikan yang umum dalam kuliner kawasan danau."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menonjolkan kerja kolektif, pengetahuan lingkungan musim dingin, dan rasa hormat terhadap sumber daya air. Nilai tersebut tidak berarti ritual dapat menjamin hasil tangkapan atau keselamatan.",
+      "variasi_daerah": "Tradisi冬捕 berpusat di Chagan Lake dan kawasan perairan sekitarnya. Festival wisata modern menambahkan pertunjukan dan kegiatan pengunjung; unsur tersebut tidak semuanya merupakan bagian dari praktik tradisional."
+    },
+    {
+      "id": "FT-247",
+      "kategori": "FT",
+      "hanzi": "苗族芦笙节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú lú shēng jié",
+      "arti_harfiah": "Festival Lusheng masyarakat Miao",
+      "makna": "苗族芦笙节 adalah perayaan masyarakat Miao yang berpusat pada permainan alat musik tiup 芦笙 dan tarian kelompok. Kegiatan dapat mencakup pertunjukan musik, tarian melingkar, pertemuan antardesa, nyanyian, serta kegiatan sosial kaum muda. Nama, waktu, dan susunan acara berbeda menurut wilayah.",
+      "asal_usul": "Festival ini tumbuh dari tradisi musik, tari, dan pertemuan komunitas Miao. Di sejumlah daerah, acara diawali dengan penghormatan leluhur yang dipimpin tetua desa. Lusheng bukan hanya alat pertunjukan, tetapi juga sarana komunikasi budaya dan pengikat identitas komunitas.",
+      "contoh": [
+        {
+          "hanzi": "苗族芦笙节很热闹。",
+          "pinyin": "miáo zú lú shēng jié hěn rè nao",
+          "id": "Festival Lusheng Miao sangat meriah."
+        },
+        {
+          "hanzi": "年轻人围着芦笙跳舞。",
+          "pinyin": "nián qīng rén wéi zhe lú shēng tiào wǔ",
+          "id": "Kaum muda menari mengelilingi pemain Lusheng."
+        },
+        {
+          "hanzi": "各村的人来参加歌会。",
+          "pinyin": "gè cūn de rén lái cān jiā gē huì",
+          "id": "Orang-orang dari berbagai desa datang mengikuti pertemuan nyanyian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "芦笙",
+          "pinyin": "lú shēng",
+          "id": "Alat musik tiup tradisional yang digunakan masyarakat Miao."
+        },
+        {
+          "hanzi": "踩堂",
+          "pinyin": "cǎi táng",
+          "id": "Tarian kelompok di lapangan atau ruang pertemuan."
+        },
+        {
+          "hanzi": "游方",
+          "pinyin": "yóu fāng",
+          "id": "Tradisi pergaulan dan perkenalan kaum muda di sejumlah komunitas Miao."
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal nasional untuk seluruh festival Lusheng. Sumber daerah mencatat jadwal berbeda, misalnya pertemuan 舟溪 dan 谷陇. Entri ini membahas tradisi festival secara umum; jangan menganggap semua komunitas Miao menjalankan rangkaian acara yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "国家民族事务委员会《风俗习惯：苗族》https://www.neac.gov.cn/seac/ztzl/mz/fswh.shtml ; 人民日报海外版《节日文化：苗族的岁时节日》https://paper.people.com.cn/rmrbhwb/html/2017-02/18/content_1751261.htm ; 凯里文明网《2026年凯里舟溪甘囊香芦笙节拉开帷幕》https://gzkl.wenming.cn/wmdjr/202603/t20260305_3590666.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "由寨中长者主持祭祖或开场礼（tetua desa memimpin penghormatan leluhur atau upacara pembukaan）",
+        "演奏芦笙并进行集体舞蹈（memainkan Lusheng dan menari bersama）",
+        "举行芦笙比赛、歌唱或对歌活动（mengadakan perlombaan Lusheng, nyanyian, atau berbalas lagu）",
+        "部分地区安排赛马、斗牛等活动（sebagian daerah mengadakan pacuan kuda atau adu kerbau）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dapat disajikan dalam jamuan festival."
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "Ikan kuah asam yang dikenal di wilayah Guizhou; bukan hidangan wajib semua festival."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dapat hadir dalam jamuan lokal."
+        }
+      ],
+      "makna_filosofis": "Musik dan tarian menjadi ruang untuk mewariskan keterampilan, mempertemukan desa, serta memperkuat hubungan antargenerasi. Kegiatan sosial kaum muda merupakan salah satu fungsi di beberapa daerah, bukan tujuan tunggal semua perayaan.",
+      "variasi_daerah": "舟溪芦笙会 di Kaili dan 谷陇芦笙会 di Huangping memiliki jadwal dan rincian kegiatan berbeda. Ada pula pertemuan Lusheng lain yang dinamai menurut 坡会 setempat."
+    },
+    {
+      "id": "FT-248",
+      "kategori": "FT",
+      "hanzi": "苗族新禾节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú xīn hé jié",
+      "arti_harfiah": "Festival Padi Baru masyarakat Miao",
+      "makna": "苗族新禾节 adalah perayaan masyarakat Miao di wilayah Rongshui, Guangxi, yang menandai masa padi tumbuh atau mulai menghasilkan bulir baru. Keluarga dan warga desa berkumpul, menyantap hidangan, menyanyikan lagu Miao, menari dengan Lusheng, dan dalam sejumlah tempat mengadakan kegiatan hiburan. Hari pelaksanaannya mengikuti kebiasaan desa dan keadaan tanaman.",
+      "asal_usul": "Perayaan ini berakar pada siklus pertanian padi dan rasa syukur atas pertumbuhan tanaman. Karena waktu pematangan padi berbeda antardesa, festival tidak memiliki satu tanggal tetap. Sumber kontemporer menggambarkannya sebagai salah satu perayaan penting masyarakat Miao setempat.",
+      "contoh": [
+        {
+          "hanzi": "苗族新禾节庆祝稻谷生长。",
+          "pinyin": "miáo zú xīn hé jié qìng zhù dào gǔ shēng zhǎng",
+          "id": "Festival Xinhe Miao merayakan pertumbuhan padi."
+        },
+        {
+          "hanzi": "各村按照习俗选择日期。",
+          "pinyin": "gè cūn àn zhào xí sú xuǎn zé rì qī",
+          "id": "Setiap desa memilih tanggal menurut adatnya."
+        },
+        {
+          "hanzi": "村民聚在一起唱歌跳舞。",
+          "pinyin": "cūn mín jù zài yì qǐ chàng gē tiào wǔ",
+          "id": "Warga desa berkumpul untuk bernyanyi dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "新禾",
+          "pinyin": "xīn hé",
+          "id": "Padi atau bulir baru."
+        },
+        {
+          "hanzi": "尝新",
+          "pinyin": "cháng xīn",
+          "id": "Mencicipi hasil panen baru."
+        },
+        {
+          "hanzi": "芦笙舞",
+          "pinyin": "lú shēng wǔ",
+          "id": "Tarian yang diiringi alat musik Lusheng."
+        }
+      ],
+      "tema": [
+        "makanan",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama 新禾节 juga kadang dijelaskan sebagai 吃新节 dalam sumber mengenai komunitas Miao di Rongshui. Waktunya tidak seragam; jangan menetapkan satu tanggal lunar untuk semua desa. Bedakan konteks lokal Miao ini dari perayaan makan hasil baru milik kelompok etnis lain.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "人民网《苗族新禾节》https://travel.people.com.cn/n1/2019/0411/c41570-31025124.html ; 人民网广西频道《大苗山深处的别样“新禾节”》https://gx.people.com.cn/n2/2021/0723/c390645-34834849-3.html ; 新华网《我为脱贫攻坚“留影”一个记者在苗寨的蹲点笔记》https://www.xinhuanet.com/politics/2020-11/06/c_1126703666.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "按稻禾生长情况择日过节（menentukan hari perayaan berdasarkan pertumbuhan padi）",
+        "部分家庭到田间取谷穗并举行尝新仪式（sebagian keluarga mengambil bulir padi dan menjalankan ritual mencicipi hasil baru）",
+        "亲友聚餐并分享新米食品（kerabat makan bersama dan berbagi makanan dari beras baru）",
+        "举行芦笙舞、苗歌和村寨娱乐活动（mengadakan tarian Lusheng, nyanyian Miao, dan hiburan desa）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "Nasi dari beras baru."
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan yang dapat disajikan dalam jamuan."
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "Ikan fermentasi asam yang dikenal dalam kuliner Miao setempat; tidak selalu menjadi sajian festival."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menghubungkan kerja pertanian dengan rasa syukur, berbagi pangan, dan kebersamaan desa. Penentuan waktu berdasarkan keadaan tanaman menunjukkan pengetahuan lokal terhadap musim dan lingkungan.",
+      "variasi_daerah": "Dokumentasi paling jelas dalam sumber yang digunakan berasal dari Rongshui Miao Autonomous County, Guangxi. Setiap desa dapat memilih hari berbeda sesuai kebiasaan dan keadaan padi."
+    },
+    {
+      "id": "FT-249",
+      "kategori": "FT",
+      "hanzi": "傈僳族澡塘会",
+      "hanzi_tradisional": null,
+      "pinyin": "lì sù zú zǎo táng huì",
+      "arti_harfiah": "Pertemuan Pemandian Air Panas masyarakat Lisu",
+      "makna": "澡塘会, juga disebut 春浴节 atau 澡塘赛歌会, adalah pertemuan masyarakat Lisu di sekitar sumber air panas, terutama kawasan Denggeng di Nujiang, Yunnan. Warga datang untuk mandi, beristirahat, bernyanyi, berbalas puisi, dan bersosialisasi. Dalam perkembangannya, pertemuan ini juga menjadi perayaan budaya dan hiburan masyarakat.",
+      "asal_usul": "Asal-usulnya berkaitan dengan kebiasaan masyarakat setempat berkumpul di mata air panas pada masa tahun baru. Cerita rakyat menyebut masyarakat menemukan manfaat mata air tersebut, tetapi klaim penyembuhan tidak boleh dianggap sebagai fakta medis. Sumber pemerintah daerah dan lembaga etnis mencatat tradisi berkumpul, mandi, dan pertunjukan lagu.",
+      "contoh": [
+        {
+          "hanzi": "傈僳族在温泉边举行澡塘会。",
+          "pinyin": "lì sù zú zài wēn quán biān jǔ xíng zǎo táng huì",
+          "id": "Masyarakat Lisu mengadakan pertemuan Zaotang di dekat mata air panas."
+        },
+        {
+          "hanzi": "人们一边沐浴一边唱歌。",
+          "pinyin": "rén men yì biān mù yù yì biān chàng gē",
+          "id": "Orang-orang bernyanyi sambil mandi."
+        },
+        {
+          "hanzi": "年轻人参加赛歌和对诗。",
+          "pinyin": "nián qīng rén cān jiā sài gē hé duì shī",
+          "id": "Kaum muda mengikuti lomba nyanyi dan berbalas puisi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "澡塘会",
+          "pinyin": "zǎo táng huì",
+          "id": "Pertemuan atau perayaan di sekitar pemandian air panas."
+        },
+        {
+          "hanzi": "春浴",
+          "pinyin": "chūn yù",
+          "id": "Kebiasaan mandi bersama pada musim semi atau masa tahun baru."
+        },
+        {
+          "hanzi": "赛歌",
+          "pinyin": "sài gē",
+          "id": "Lomba atau pertemuan bernyanyi."
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "persahabatan",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu pelaksanaan berbeda menurut sumber dan komunitas; sebagian catatan menyebut masa Tahun Baru Lisu atau bulan pertama lunar. Tanggal tidak diisi sebagai satu tanggal baku. Mandi air panas adalah praktik budaya; jangan menyatakan bahwa kegiatan ini terbukti menyembuhkan penyakit.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "怒江州民族宗教事务委员会《风俗习惯：傈僳族》https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml ; 维西傈僳族自治县人民政府《傈僳族的风俗》https://www.weixi.gov.cn/mlwx/wxgs/201305/20130527_127661.html ; 西南大学西南民族教育与心理研究中心《傈僳族》https://epc.swu.edu.cn/info/1078/4021.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "携带年食和生活用品前往温泉（membawa makanan perayaan dan perlengkapan ke mata air panas）",
+        "在温泉附近搭棚或寻找休息处（mendirikan pondok atau mencari tempat beristirahat dekat sumber air panas）",
+        "集体沐浴并与亲友相聚（mandi bersama dan berkumpul dengan kerabat）",
+        "举行赛歌、对诗和歌舞活动（mengadakan lomba nyanyi, berbalas puisi, serta pertunjukan musik dan tari）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粑粑",
+          "pinyin": "bā ba",
+          "id": "Kue atau penganan tradisional yang dapat dibawa sebagai bekal."
+        },
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "Minuman fermentasi tradisional masyarakat Lisu."
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "Daging awetan yang dapat menjadi bekal atau hidangan lokal."
+        }
+      ],
+      "makna_filosofis": "澡塘会 menggabungkan perawatan diri, perjumpaan sosial, dan ekspresi seni. Pertemuan di ruang alam terbuka memperkuat hubungan antarkampung, tetapi manfaat medis mata air harus dinilai terpisah dari makna budayanya.",
+      "variasi_daerah": "Tradisi paling dikenal di kawasan Denggeng dan Machanghe, dekat Liuku di Nujiang. Jadwal, lama tinggal, dan bentuk kegiatan dapat berubah menurut lokasi serta kondisi masyarakat."
+    },
+    {
+      "id": "FT-250",
+      "kategori": "FT",
+      "hanzi": "傈僳族收获节",
+      "hanzi_tradisional": null,
+      "pinyin": "lì sù zú shōu huò jié",
+      "arti_harfiah": "Festival Panen masyarakat Lisu",
+      "makna": "傈僳族收获节 adalah perayaan panen yang dilakukan sebagian komunitas Lisu ketika padi baru dan jagung mulai dipanen, umumnya pada bulan kesembilan hingga kesepuluh kalender lunar menurut dokumentasi tertentu. Keluarga mencicipi hasil baru, membuat minuman, berkumpul di lapangan desa, menyalakan api unggun, bernyanyi, dan menari.",
+      "asal_usul": "Perayaan ini tumbuh dari siklus pertanian dan kebiasaan mencicipi hasil panen pertama. Kegiatan bersama menjadi cara mengungkapkan rasa syukur dan memperkuat hubungan sosial. Waktu panen bergantung pada wilayah, ketinggian, dan jenis tanaman sehingga tanggalnya tidak seragam.",
+      "contoh": [
+        {
+          "hanzi": "傈僳族收获节与新谷成熟有关。",
+          "pinyin": "lì sù zú shōu huò jié yǔ xīn gǔ chéng shú yǒu guān",
+          "id": "Festival Panen Lisu berkaitan dengan matangnya padi baru."
+        },
+        {
+          "hanzi": "人们煮酒品尝新粮。",
+          "pinyin": "rén men zhǔ jiǔ pǐn cháng xīn liáng",
+          "id": "Orang-orang membuat minuman dan mencicipi hasil pangan baru."
+        },
+        {
+          "hanzi": "村民围着篝火唱歌跳舞。",
+          "pinyin": "cūn mín wéi zhe gōu huǒ chàng gē tiào wǔ",
+          "id": "Warga desa bernyanyi dan menari mengelilingi api unggun."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "收获",
+          "pinyin": "shōu huò",
+          "id": "Panen atau hasil yang diperoleh."
+        },
+        {
+          "hanzi": "新谷",
+          "pinyin": "xīn gǔ",
+          "id": "Padi atau biji-bijian hasil panen baru."
+        },
+        {
+          "hanzi": "篝火",
+          "pinyin": "gōu huǒ",
+          "id": "Api unggun."
+        }
+      ],
+      "tema": [
+        "makanan",
+        "alam",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi yang digunakan menyebut bulan kesembilan hingga kesepuluh lunar saat padi dan jagung mulai dipanen. Karena kalender panen berbeda menurut wilayah, tanggal_lunar diisi null. Jangan menyamakan entri ini dengan festival panen kelompok etnis lain.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "国家语言资源监测与研究民族语言中心《傈僳族习俗》https://nmlr.muc.edu.cn/info/1120/1342.htm ; 云南旅游《傈僳族：阔时节与澡塘赛歌会》https://yn.weather.com.cn/ynly/mzfs/05/501788.shtml ; 西南大学西南民族教育与心理研究中心《傈僳族》https://epc.swu.edu.cn/info/1078/4021.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "在新谷和玉米开始成熟收获时择期（menentukan waktu ketika padi baru dan jagung mulai dipanen）",
+        "家家煮酒并品尝新粮（setiap keluarga membuat minuman tradisional dan mencicipi hasil panen baru）",
+        "村民在广场点燃篝火并聚会（warga menyalakan api unggun dan berkumpul di lapangan desa）",
+        "老人讲述历史，青年围圈歌舞（orang tua bercerita tentang sejarah, kaum muda bernyanyi dan menari melingkar）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新米",
+          "pinyin": "xīn mǐ",
+          "id": "Beras baru dari hasil panen."
+        },
+        {
+          "hanzi": "玉米",
+          "pinyin": "yù mǐ",
+          "id": "Jagung yang termasuk hasil panen."
+        },
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "Minuman fermentasi tradisional yang dapat disajikan dalam perayaan."
+        }
+      ],
+      "makna_filosofis": "Festival ini menegaskan hubungan antara kerja manusia dan siklus alam. Mencicipi hasil panen baru, berbagi makanan, dan berkumpul menunjukkan rasa syukur sekaligus solidaritas komunitas.",
+      "variasi_daerah": "Catatan etnografi menyebut perayaan di sejumlah komunitas Lisu dan tidak menetapkan satu tanggal universal. Bentuk kegiatan dapat berbeda menurut desa, tanaman utama, dan kebiasaan lokal."
+    }
+  ]
+}
