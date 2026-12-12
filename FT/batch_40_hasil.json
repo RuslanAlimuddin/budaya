@@ -48,7 +48,7 @@
       "tema": [
         "budaya_tradisi",
         "keluarga",
-        "seni"
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "Rangkaian berlangsung dari 腊月二十四 hingga 正月十八; naga tampil berkeliling terutama 正月初一至十五. Karena terdiri dari beberapa tahap, tanggal_lunar diisi null.",
@@ -145,8 +145,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "keluarga",
-        "seni"
+        "alam",
+        "keluarga"
       ],
       "tingkat": "menengah",
       "catatan": "Rangkaian berlangsung selama Tahun Baru lunar. Puncak 炸龙 pada 正月十五; 正月初九 ada 起水, 正月十二出龙, dan 正月十六烧龙.",
@@ -247,8 +247,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "keluarga",
-        "seni"
+        "musik_lagu",
+        "bahasa_permainan_kata"
       ],
       "tingkat": "menengah",
       "catatan": "Rangkaian berlangsung 正月初五至十七. Kegiatan meliputi ritual awal, kunjungan desa 正月初七 atau 初九, puncak tari naga dan 嘘花 正月十四至十五, serta 化龙 正月十七. Karena multi-hari, tanggal_lunar null.",
@@ -349,8 +349,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "keluarga",
-        "seni"
+        "alam",
+        "nasihat_hidup"
       ],
       "tingkat": "menengah",
       "catatan": "Persiapan dan kegiatan dimulai sejak 腊月 dan berakhir 正月十七. Tahapnya meliputi迎旗起灯, 转灯, 迎灯, 踩道, dan议事. Karena rangkaian panjang dan jadwal komunitas, tanggal_lunar null.",
@@ -452,7 +452,7 @@
       "tema": [
         "budaya_tradisi",
         "keluarga",
-        "seni"
+        "uang"
       ],
       "tingkat": "menengah",
       "catatan": "Tradisi berlangsung selama Tahun Baru dan Festival Lentera. Tahap pentingnya 上灯日, 正月十五 sebagai 游灯日, dan 正月十六 sebagai 燃灯日. Karena terdiri dari beberapa hari khusus, tanggal_lunar null.",
