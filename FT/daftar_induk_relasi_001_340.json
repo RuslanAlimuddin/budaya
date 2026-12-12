@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "f7cbd982e335bd1835db2a6d3e0921bd90810a51"
+    "sha": "02459e79fde4e5f86e8aa4662e21aa98c8330ce8"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -390,17 +390,19 @@
         "ids": [
           "FT-251",
           "FT-113",
-          "FT-106"
+          "FT-106",
+          "FT-262"
         ],
         "names": [
           "瑶族洗泥节",
           "水族洗澡节",
-          "藏族沐浴节"
+          "藏族沐浴节",
+          "朝鲜族流头节"
         ],
         "classification": "similar_wording_distinct_rituals",
         "confidence": "tinggi",
-        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks. FT-106 藏族沐浴节 juga menggunakan praktik mandi bersama sebagai inti perayaan, tetapi berbeda dari FT-113 yang berlangsung di mata air panas Yangchang pada 六月初六 dan dari FT-251 yang berakar pada berakhirnya kerja musim tanam masyarakat 勾蓝瑶. FT-106 berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, berkaitan dengan kemunculan bintang tertentu dan tradisi 嘎玛日吉. Kesamaan aktivitas membersihkan/mandi hanya menjadi relasi tematik; komunitas, kalender, lokasi, dan makna ritual tidak sama.",
-        "recommendation": "Pertahankan FT-251, FT-113, dan FT-106 sebagai tradisi lokal yang berbeda. Hubungkan hanya melalui tema mandi atau pembersihan tubuh; jangan menyatukan identitas festival, kalender, komunitas, atau penjelasan khasiat air."
+        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks. FT-106 藏族沐浴节 juga menggunakan praktik mandi bersama sebagai inti perayaan, tetapi berbeda dari FT-113 yang berlangsung di mata air panas Yangchang pada 六月初六 dan dari FT-251 yang berakar pada berakhirnya kerja musim tanam masyarakat 勾蓝瑶. FT-106 berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, berkaitan dengan kemunculan bintang tertentu dan tradisi 嘎玛日吉. Kesamaan aktivitas membersihkan/mandi hanya menjadi relasi tematik; komunitas, kalender, lokasi, dan makna ritual tidak sama. FT-262 朝鲜族流头节 juga mencatat mandi atau membasuh kepala di aliran air yang mengalir ke timur sebagai bagian penting dari perayaan tanggal 六月十五, disertai persembahan kepada dewa pertanian dan leluhur. Hubungan terbatas pada praktik mandi/penyucian; kalender, komunitas Korea Tiongkok, dan makna ritualnya berbeda dari tradisi Yao, Shui, dan Tibet.",
+        "recommendation": "Pertahankan FT-251, FT-113, dan FT-106 sebagai tradisi lokal yang berbeda. Hubungkan hanya melalui tema mandi atau pembersihan tubuh; jangan menyatukan identitas festival, kalender, komunitas, atau penjelasan khasiat air. Tambahkan FT-262 sebagai tradisi mandi/penyucian yang berbeda; jangan menyamakan perayaan 流头 dengan ritual mandi komunitas lain."
       },
       {
         "relation_id": "SEM-011",
@@ -843,7 +845,8 @@
           "FT-087",
           "FT-096",
           "FT-099",
-          "FT-186"
+          "FT-186",
+          "FT-265"
         ],
         "names": [
           "梅里神山祭祀",
@@ -854,12 +857,13 @@
           "热贡六月会",
           "普米族转山会",
           "藏族桑祭插箭节",
-          "九华山庙会"
+          "九华山庙会",
+          "多克多尔山祭祀"
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas. FT-096 普米族转山会 mencatat penghormatan kepada dewa gunung dan Dewi Gamu di Ninglang serta praktik lokal Lanping; FT-099 藏族桑祭插箭节 mencatat ritual 拉则/插箭 dan 煨桑 kepada dewa gunung di Ruoergai. Keduanya memperluas hubungan tematik bentang alam dan tempat suci, tetapi komunitas Pumi dan Tibet, objek penghormatan, kalender, serta tata ritual tetap berbeda. FT-186 九华山庙会 di Gunung Jiuhua, Anhui, juga berpusat pada ziarah ke gunung suci Buddha dan penghormatan kepada 地藏菩萨. Hubungan yang dicatat hanya tema gunung suci dan tempat ziarah; tradisi Buddhis Jiuhua, figur 地藏菩萨, rangkaian hari peringatan, dan organisasi biara tetap berbeda dari tradisi gunung lainnya.",
-        "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet. FT-186 九华山庙会 dipertahankan sebagai tradisi ziarah Buddhis Jiuhua yang mandiri; hubungkan hanya melalui tema gunung suci/tempat ziarah, bukan sebagai festival atau ritual yang sama."
+        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas. FT-096 普米族转山会 mencatat penghormatan kepada dewa gunung dan Dewi Gamu di Ninglang serta praktik lokal Lanping; FT-099 藏族桑祭插箭节 mencatat ritual 拉则/插箭 dan 煨桑 kepada dewa gunung di Ruoergai. Keduanya memperluas hubungan tematik bentang alam dan tempat suci, tetapi komunitas Pumi dan Tibet, objek penghormatan, kalender, serta tata ritual tetap berbeda. FT-186 九华山庙会 di Gunung Jiuhua, Anhui, juga berpusat pada ziarah ke gunung suci Buddha dan penghormatan kepada 地藏菩萨. Hubungan yang dicatat hanya tema gunung suci dan tempat ziarah; tradisi Buddhis Jiuhua, figur 地藏菩萨, rangkaian hari peringatan, dan organisasi biara tetap berbeda dari tradisi gunung lainnya. FT-265 多克多尔山祭祀 merupakan ritual penghormatan gunung masyarakat Mongol di Dorbod, Heilongjiang. Kesamaan terbatas pada pemujaan bentang alam/gunung yang disakralkan; tata ritual malam, aturan keheningan, jenis persembahan, komunitas, dan objek gunung tetap khas.",
+        "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet. FT-186 九华山庙会 dipertahankan sebagai tradisi ziarah Buddhis Jiuhua yang mandiri; hubungkan hanya melalui tema gunung suci/tempat ziarah, bukan sebagai festival atau ritual yang sama. FT-265 dipertahankan sebagai ritual gunung Mongol lokal dan hanya dihubungkan melalui tema penghormatan gunung/tempat suci."
       },
       {
         "relation_id": "SEM-036",
@@ -1135,7 +1139,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 312,
+    "reviewed_id_count": 322,
     "semantic_review_status": "ongoing_targeted_review",
     "reviewed_ids": [
       "FT-001",
@@ -1398,6 +1402,16 @@
       "FT-258",
       "FT-259",
       "FT-260",
+      "FT-261",
+      "FT-262",
+      "FT-263",
+      "FT-264",
+      "FT-265",
+      "FT-266",
+      "FT-267",
+      "FT-268",
+      "FT-269",
+      "FT-270",
       "FT-276",
       "FT-285",
       "FT-286",
@@ -1460,7 +1474,7 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik.",
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节.",
   "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
   "semantic_review_status": "ongoing_targeted_review",
   "related_but_not_automatically_duplicate": [
@@ -1475,12 +1489,13 @@
         "FT-172",
         "FT-215",
         "FT-230",
-        "FT-245"
+        "FT-245",
+        "FT-270"
       ],
       "parent_name": "春节",
       "classification": "parent_festival_and_local_customs",
-      "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-160 白云观庙会 merupakan pekan kuil lokal yang berlangsung dalam periode 春节, secara tradisional dari 正月初一 hingga 正月十九. Ia dihubungkan sebagai praktik lokal dalam payung kalender Tahun Baru Imlek, tetapi pusat ritual, organisasi kuil, dan adat khas Baiyun Temple tetap mandiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum. FT-172 汉阳归元庙会 merupakan tradisi ziarah lokal di Guiyuan Temple yang mencapai puncak kunjungan pada 正月初九, dalam periode 春节. Hubungan dicatat sebagai konteks kalender Tahun Baru, bukan identitas yang sama dengan pekan kuil lain. FT-215 小年祭灶节 berlangsung menjelang 春节, umumnya pada 腊月二十三或二十四 menurut kebiasaan daerah (sebagian komunitas mencatat tanggal lain). Hubungan yang dicatat adalah rangkaian kalender persiapan Tahun Baru; penghormatan kepada 灶神, 送灶, dan variasi regional Xiaonian tetap memiliki identitas ritual tersendiri. FT-230 送穷节 adalah kebiasaan rakyat pada hari-hari awal bulan pertama lunar, berdekatan dengan rangkaian perayaan Tahun Baru. Kegiatannya berupa pembersihan rumah dan simbol pengusiran kemiskinan; tanggalnya bervariasi menurut daerah. Hubungan ini bersifat konteks kalender/adat Tahun Baru, bukan identitas festival yang sama. FT-245 畲族打尘日 adalah kebiasaan membersihkan rumah menjelang Tahun Baru pada komunitas She tertentu; tanggal yang dilaporkan berada pada 腊月十五 atau 廿四, dan sebagian praktik Guangdong timur berfokus pada 谢神. Hubungannya hanya konteks persiapan Tahun Baru, bukan identitas dengan 小年 atau ritual 祭灶.",
-      "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, FT-170 厂甸庙会, dan FT-172 汉阳归元庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya. FT-215 小年祭灶节 dihubungkan sebagai adat menjelang 春节, bukan dianggap sebagai festival yang identik dengan 春节 atau diseragamkan tanggalnya. FT-230 送穷节 ditautkan sebagai adat rakyat dalam rangkaian Tahun Baru, tetapi tetap menjadi tradisi tersendiri dengan variasi tanggal dan praktik lokal. FT-245 畲族打尘日 ditautkan sebagai adat persiapan Tahun Baru pada komunitas She tertentu; pertahankan praktik regional dan tanggal yang bervariasi, jangan samakan dengan FT-215 小年祭灶节."
+      "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-160 白云观庙会 merupakan pekan kuil lokal yang berlangsung dalam periode 春节, secara tradisional dari 正月初一 hingga 正月十九. Ia dihubungkan sebagai praktik lokal dalam payung kalender Tahun Baru Imlek, tetapi pusat ritual, organisasi kuil, dan adat khas Baiyun Temple tetap mandiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum. FT-172 汉阳归元庙会 merupakan tradisi ziarah lokal di Guiyuan Temple yang mencapai puncak kunjungan pada 正月初九, dalam periode 春节. Hubungan dicatat sebagai konteks kalender Tahun Baru, bukan identitas yang sama dengan pekan kuil lain. FT-215 小年祭灶节 berlangsung menjelang 春节, umumnya pada 腊月二十三或二十四 menurut kebiasaan daerah (sebagian komunitas mencatat tanggal lain). Hubungan yang dicatat adalah rangkaian kalender persiapan Tahun Baru; penghormatan kepada 灶神, 送灶, dan variasi regional Xiaonian tetap memiliki identitas ritual tersendiri. FT-230 送穷节 adalah kebiasaan rakyat pada hari-hari awal bulan pertama lunar, berdekatan dengan rangkaian perayaan Tahun Baru. Kegiatannya berupa pembersihan rumah dan simbol pengusiran kemiskinan; tanggalnya bervariasi menurut daerah. Hubungan ini bersifat konteks kalender/adat Tahun Baru, bukan identitas festival yang sama. FT-245 畲族打尘日 adalah kebiasaan membersihkan rumah menjelang Tahun Baru pada komunitas She tertentu; tanggal yang dilaporkan berada pada 腊月十五 atau 廿四, dan sebagian praktik Guangdong timur berfokus pada 谢神. Hubungannya hanya konteks persiapan Tahun Baru, bukan identitas dengan 小年 atau ritual 祭灶. FT-270 川兴大蜡会 secara historis berlangsung pada 正月初八 dengan prosesi lilin besar menuju 东山寺, berada dalam periode Tahun Baru Imlek. Hubungan hanya konteks kalender 春节; prosesi lilin dan pasar kuil lokal tetap memiliki identitas tersendiri.",
+      "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, FT-170 厂甸庙会, dan FT-172 汉阳归元庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya. FT-215 小年祭灶节 dihubungkan sebagai adat menjelang 春节, bukan dianggap sebagai festival yang identik dengan 春节 atau diseragamkan tanggalnya. FT-230 送穷节 ditautkan sebagai adat rakyat dalam rangkaian Tahun Baru, tetapi tetap menjadi tradisi tersendiri dengan variasi tanggal dan praktik lokal. FT-245 畲族打尘日 ditautkan sebagai adat persiapan Tahun Baru pada komunitas She tertentu; pertahankan praktik regional dan tanggal yang bervariasi, jangan samakan dengan FT-215 小年祭灶节. FT-270 川兴大蜡会 ditautkan ke 春节 sebagai tradisi kuil lokal dalam periode Tahun Baru; jangan menyamakannya dengan festival umum atau pekan kuil lain."
     },
     {
       "ids": [
