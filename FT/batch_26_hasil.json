@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-126",
+      "kategori": "FT",
+      "hanzi": "傣族关门节",
+      "hanzi_tradisional": null,
+      "pinyin": "dǎi zú guān mén jié",
+      "arti_harfiah": "Festival Menutup Pintu masyarakat Dai.",
+      "makna": "Perayaan keagamaan masyarakat Dai yang menandai dimulainya masa tiga bulan 雨安居 (masa menetap dan beribadah selama musim hujan) bagi para biksu Theravada. Dalam masa ini, kegiatan keagamaan meningkat dan sejumlah kegiatan sosial tertentu ditangguhkan menurut adat setempat.",
+      "asal_usul": "Tradisi ini berakar pada praktik vassa atau masa menetap musim hujan dalam Buddhisme Theravada, yang memiliki sejarah lebih luas di Asia Selatan dan Asia Tenggara. Dalam komunitas Dai di Xishuangbanna dan wilayah lain Yunnan, hari pembukaannya dikenal sebagai关门节 atau毫瓦萨.",
+      "contoh": [
+        {
+          "hanzi": "关门节标志着雨季安居的开始。",
+          "pinyin": "guān mén jié biāo zhì zhe yǔ jì ān jū de kāi shǐ",
+          "id": "Festival Menutup Pintu menandai dimulainya masa menetap selama musim hujan."
+        },
+        {
+          "hanzi": "信众到佛寺听经和供奉食物。",
+          "pinyin": "xìn zhòng dào fó sì tīng jīng hé gòng fèng shí wù",
+          "id": "Umat datang ke vihara untuk mendengarkan sutra dan mempersembahkan makanan."
+        },
+        {
+          "hanzi": "这段时间，人们更加重视宗教活动。",
+          "pinyin": "zhè duàn shí jiān rén men gèng jiāng zhòng shì zōng jiào huó dòng",
+          "id": "Selama masa ini, masyarakat lebih memperhatikan kegiatan keagamaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "关门节",
+          "pinyin": "guān mén jié",
+          "id": "Festival Menutup Pintu"
+        },
+        {
+          "hanzi": "雨安居",
+          "pinyin": "yǔ ān jū",
+          "id": "masa menetap dan beribadah selama musim hujan"
+        },
+        {
+          "hanzi": "赕佛",
+          "pinyin": "dǎn fó",
+          "id": "mempersembahkan barang atau makanan kepada Buddha"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "waktu",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender Dai, bukan kalender lunar Tiongkok. Sumber mencatat傣历九月十五日; padanan Gregorian berubah setiap tahun. Karena kalender lokal menjadi dasar, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Civilization Network, 关门节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_dz/201108/t20110825_94875.html; Yunnan Library Digital Platform, 傣族关门节: https://ynscsp.cn/pd.jsp?fromColId=161&id=2925; People's Daily Overseas Edition, 傣族节日: https://paper.people.com.cn/rmrbhwb/html/2017-05/27/content_1777970.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "傣历九月十五日; dalam sumber populer dipadankan dengan sekitar pertengahan bulan keenam kalender lunar Tiongkok atau sekitar Juli, tetapi konversi harus mengikuti kalender Dai setempat.",
+      "asal_usul_legenda": "Sumber menghubungkan praktik ini dengan masa vassa dalam Buddhisme Theravada, bukan dengan legenda pendirian lokal tertentu. Entri tidak menambahkan legenda yang tidak terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Umat membawa makanan, lilin, bunga, dan perlengkapan persembahan ke vihara untuk赕佛.",
+          "daerah": "Komunitas Dai Theravada di Xishuangbanna, Yunnan"
+        },
+        {
+          "kegiatan": "Sebagian orang lanjut usia menjalani masa tinggal atau praktik ibadah di vihara sesuai kebiasaan komunitas.",
+          "daerah": "Sejumlah desa Dai di Xishuangbanna dan Dehong"
+        },
+        {
+          "kegiatan": "Umat secara berkala mengunjungi vihara untuk mendengarkan khotbah dan pembacaan kitab.",
+          "daerah": "Wilayah Dai yang mempertahankan tradisi关门节"
+        },
+        {
+          "kegiatan": "Dalam sejumlah komunitas, pernikahan dan pembangunan rumah baru ditunda selama masa tiga bulan; penerapannya tidak seragam.",
+          "daerah": "Sebagian komunitas Dai di Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "彩色糯米饭",
+          "pinyin": "cǎi sè nuò mǐ fàn",
+          "id": "nasi ketan berwarna yang disiapkan untuk jamuan atau persembahan pada sejumlah perayaan Dai; tidak dinyatakan wajib di semua tempat.",
+          "daerah": "Komunitas Dai di Yunnan"
+        },
+        {
+          "hanzi": "傣味糕点",
+          "pinyin": "dǎi wèi gāo diǎn",
+          "id": "kue tradisional Dai yang dapat disajikan kepada keluarga atau tamu.",
+          "daerah": "Xishuangbanna, Yunnan"
+        },
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak dalam bambu, dikenal dalam kuliner Dai regional dan bukan hidangan ritual wajib.",
+          "daerah": "Xishuangbanna dan Dehong, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Festival ini menandai disiplin spiritual, pembelajaran ajaran, dan perhatian komunitas terhadap kehidupan keagamaan selama musim hujan. Maknanya perlu dipahami sebagai praktik keagamaan komunitas, bukan aturan yang seragam bagi semua orang Dai.",
+      "variasi_daerah": "Tradisi ini juga dikenal pada sebagian masyarakat Blang, Deang, Achang, dan Wa yang menganut Buddhisme Theravada. Tanggal dan aturan sosial lokal dapat berbeda; nama serta praktik tidak boleh digeneralisasi ke seluruh kelompok etnis tersebut."
+    },
+    {
+      "id": "FT-127",
+      "kategori": "FT",
+      "hanzi": "傣族开门节",
+      "hanzi_tradisional": null,
+      "pinyin": "dǎi zú kāi mén jié",
+      "arti_harfiah": "Festival Membuka Pintu masyarakat Dai.",
+      "makna": "Perayaan yang menandai berakhirnya masa tiga bulan雨安居 dalam tradisi Buddhisme Theravada masyarakat Dai. Setelah periode pembatasan dan kegiatan keagamaan intensif berakhir, umat kembali menjalankan perjalanan, pernikahan, pembangunan rumah, serta kegiatan sosial yang sebelumnya ditunda menurut adat lokal.",
+      "asal_usul": "开门节 merupakan pasangan ritual关门节 dan berakar pada berakhirnya vassa, masa menetap para biksu selama musim hujan. Dalam tradisi Dai, perayaan ini dikenal dengan nama lokal yang ditransliterasikan sebagai奥瓦萨 atau bentuk serupa, dan menjadi waktu persembahan serta pertemuan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "开门节标志着雨季安居的结束。",
+          "pinyin": "kāi mén jié biāo zhì zhe yǔ jì ān jū de jié shù",
+          "id": "Festival Membuka Pintu menandai berakhirnya masa menetap selama musim hujan."
+        },
+        {
+          "hanzi": "人们带着鲜花和食物到佛寺。",
+          "pinyin": "rén men dài zhe xiān huā hé shí wù dào fó sì",
+          "id": "Orang-orang membawa bunga dan makanan ke vihara."
+        },
+        {
+          "hanzi": "节日以后，村民恢复日常交往。",
+          "pinyin": "jié rì yǐ hòu cūn mín huī fù rì cháng jiāo wǎng",
+          "id": "Setelah festival, warga kembali menjalankan pergaulan sehari-hari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "开门节",
+          "pinyin": "kāi mén jié",
+          "id": "Festival Membuka Pintu"
+        },
+        {
+          "hanzi": "奥瓦萨",
+          "pinyin": "ào wǎ sà",
+          "id": "nama lokal/transliterasi untuk masa keluar dari雨安居"
+        },
+        {
+          "hanzi": "供灯",
+          "pinyin": "gòng dēng",
+          "id": "menyalakan atau mempersembahkan lampu ritual"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "waktu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender Dai, bukan kalender lunar Tiongkok. Sumber mencatat傣历十二月十五日; tanggal Gregorian berubah setiap tahun. Terdapat variasi penulisan nama lokal dan perbedaan hitungan hari pada sejumlah sumber, sehingga tanggal lokal dipertahankan tanpa konversi pasti.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Civilization Network, 关门节（含开门节说明）: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_dz/201108/t20110825_94875.html; China Nationalities Museum, 傣族文化遗产: https://www.cnmuseum.com/cn/category/2509/0319-1.htm; Jingdong County Party History Research Office, 傣族节日: https://www.peds.gov.cn/jd/zx_nr.asp?id=7038",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "傣历十二月十五日; sumber lokal sering memadankannya dengan sekitar Oktober, tetapi tanggal Gregorian harus dikonversi dari kalender Dai pada tahun yang bersangkutan.",
+      "asal_usul_legenda": "Dasar historis-keagamaannya adalah berakhirnya masa vassa dalam Buddhisme Theravada. Tidak ditemukan legenda lokal tunggal yang dapat dipastikan sebagai asal-usul festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Umat membawa bunga, lilin, makanan, dan persembahan lain ke vihara untuk berdoa serta mendengarkan pembacaan kitab.",
+          "daerah": "Komunitas Dai Theravada di Xishuangbanna, Yunnan"
+        },
+        {
+          "kegiatan": "Vihara mengadakan kegiatan keagamaan untuk menandai berakhirnya masa雨安居.",
+          "daerah": "Desa-desa Dai di Yunnan"
+        },
+        {
+          "kegiatan": "Pada malam perayaan, sejumlah tempat mengadakan lampion, kembang api, tarian, atau arak-arakan lampu.",
+          "daerah": "Sejumlah komunitas Dai di Xishuangbanna dan Dehong"
+        },
+        {
+          "kegiatan": "Setelah masa pantangan berakhir, sebagian keluarga kembali mengadakan perjalanan, pernikahan, dan pembangunan rumah.",
+          "daerah": "Komunitas Dai yang menjalankan aturan tradisional雨安居"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan untuk jamuan keluarga dan persembahan; bentuk serta penyajiannya bergantung daerah.",
+          "daerah": "Xishuangbanna, Yunnan"
+        },
+        {
+          "hanzi": "米糕",
+          "pinyin": "mǐ gāo",
+          "id": "kue berbahan beras yang dikenal dalam jamuan tradisional Dai.",
+          "daerah": "Komunitas Dai di Yunnan"
+        },
+        {
+          "hanzi": "酸肉",
+          "pinyin": "suān ròu",
+          "id": "olahan daging fermentasi bercita rasa asam dalam kuliner Dai; bukan menu wajib festival.",
+          "daerah": "Sebagian wilayah Dai di Yunnan"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menandai peralihan dari masa disiplin dan pembatasan keagamaan menuju kehidupan sosial yang lebih terbuka. Kegiatan persembahan dan kunjungan vihara menegaskan hubungan antara kehidupan komunitas dan praktik spiritual.",
+      "variasi_daerah": "Tradisi开门节 dijalankan pula oleh sebagian komunitas Blang, Achang, dan Deang. Detail upacara, istilah lokal, serta padanan tanggal dapat berbeda menurut desa dan kalender setempat."
+    },
+    {
+      "id": "FT-128",
+      "kategori": "FT",
+      "hanzi": "蒙古族珠拉格节",
+      "hanzi_tradisional": null,
+      "pinyin": "měng gǔ zú zhū lā gé jié",
+      "arti_harfiah": "Festival Jūlagé masyarakat Mongol; dikenal pula sebagai Festival Susu Kuda.",
+      "makna": "Perayaan pastoral masyarakat Mongol yang berpusat pada susu kuda dan hasil peternakan. Dalam tradisi lokal di Hanggin Banner, Ordos, keluarga peternak berkumpul, menyajikan susu kuda, memberi penghormatan kepada langit dan alam, serta mengadakan perlombaan berkuda dan kegiatan sosial.",
+      "asal_usul": "珠拉格 atau珠拉格乃日 dikenal sebagai perayaan tradisional Mongol yang terdokumentasi di wilayah Hanggin Banner, Ordos. Tradisi ini berkaitan dengan siklus peternakan kuda, pengolahan susu, dan rasa syukur atas hasil ternak. Sumber warisan budaya setempat menyebut sejarah tradisi yang panjang, tetapi rincian asal-usulnya tidak seragam.",
+      "contoh": [
+        {
+          "hanzi": "珠拉格节是蒙古族的传统节日。",
+          "pinyin": "zhū lā gé jié shì měng gǔ zú de chuán tǒng jié rì",
+          "id": "Festival Jūlagé merupakan perayaan tradisional masyarakat Mongol."
+        },
+        {
+          "hanzi": "牧民准备马奶酒招待客人。",
+          "pinyin": "mù mín zhǔn bèi mǎ nǎi jiǔ zhāo dài kè rén",
+          "id": "Para penggembala menyiapkan susu kuda fermentasi untuk menjamu tamu."
+        },
+        {
+          "hanzi": "节日期间还会举行赛马活动。",
+          "pinyin": "jié rì qī jiān hái huì jǔ xíng sài mǎ huó dòng",
+          "id": "Selama festival juga diadakan perlombaan kuda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "珠拉格",
+          "pinyin": "zhū lā gé",
+          "id": "nama tradisi/festival susu kuda"
+        },
+        {
+          "hanzi": "马奶酒",
+          "pinyin": "mǎ nǎi jiǔ",
+          "id": "minuman susu kuda fermentasi"
+        },
+        {
+          "hanzi": "牧民",
+          "pinyin": "mù mín",
+          "id": "penggembala atau masyarakat pastoral"
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal di Hanggin Banner dicatat menurut kalender Ordos sebagai tanggal 15 bulan kedelapan, dipilih pada hari Macan; sumber menyebut padanan kira-kira tanggal 15 bulan kelima kalender lunar Tiongkok. Karena kalender lokal dan pemilihan hari menjadi dasar, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Ordos Cultural Resources Database, 珠拉格（马奶节）: https://ordoswh.cn/project/Info/index/id-22; China Intangible Cultural Heritage Network, 珠拉格乃日（马奶节）: https://www.ihchina.cn/news_1_details/18956.html; Lanzhou University Center for Northwest Ethnic Studies, 蒙古族: https://rcenw.lzu.edu.cn/c/201807/124.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Di Hanggin Banner, Ordos: sekitar tanggal 15 bulan kedelapan kalender Ordos, bertepatan kira-kira dengan tanggal 15 bulan kelima kalender lunar Tiongkok; tanggal aktual dipilih pada hari Macan dan dapat berubah.",
+      "asal_usul_legenda": "Sumber warisan budaya mencatat tradisi ini telah berlangsung selama berabad-abad dan berhubungan dengan pemujaan langit, padang rumput, serta ternak. Tidak ada satu legenda pendirian yang dapat diverifikasi dari sumber yang digunakan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga peternak membawa kuda betina dan anak kuda terbaik ke lokasi perayaan serta menyiapkan tali pengikat panjang.",
+          "daerah": "Hanggin Banner, Ordos, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Perempuan yang ditunjuk memerah susu kuda untuk persiapan jamuan dan minuman festival.",
+          "daerah": "Komunitas peternak Mongol di Hanggin Banner"
+        },
+        {
+          "kegiatan": "Susu kuda dipersembahkan atau dipercikkan dalam ritual penghormatan kepada langit dan ovoo menurut tradisi lokal.",
+          "daerah": "Hanggin Banner, Ordos"
+        },
+        {
+          "kegiatan": "Warga mengadakan perlombaan kuda, gulat, panahan, nyanyian pujian, dan jamuan bersama.",
+          "daerah": "Wilayah pastoral Hanggin Banner, Ordos"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "马奶酒",
+          "pinyin": "mǎ nǎi jiǔ",
+          "id": "minuman susu kuda fermentasi yang menjadi unsur utama perayaan.",
+          "daerah": "Hanggin Banner dan wilayah pastoral Ordos"
+        },
+        {
+          "hanzi": "手扒肉",
+          "pinyin": "shǒu bā ròu",
+          "id": "daging rebus yang dimakan dengan tangan, lazim dalam jamuan Mongol dan disebut sebagai hidangan tamu pada perayaan setempat.",
+          "daerah": "Ordos, Mongolia Dalam"
+        },
+        {
+          "hanzi": "奶食品",
+          "pinyin": "nǎi shí pǐn",
+          "id": "aneka pangan olahan susu seperti keju dan dadih kering yang disajikan dalam jamuan pastoral.",
+          "daerah": "Wilayah pastoral Mongol di Mongolia Dalam"
+        }
+      ],
+      "makna_filosofis": "Perayaan mengungkapkan rasa syukur atas susu, ternak, dan kelangsungan hidup di padang rumput. Berbagi minuman susu dan menyelenggarakan perlombaan memperkuat hubungan sosial antarkeluarga peternak.",
+      "variasi_daerah": "Bentuk yang terdokumentasi paling rinci berasal dari Hanggin Banner, Ordos. Sumber lain menyebut perayaan susu kuda di sebagian wilayah Xilingol dan Ordos pada waktu yang tidak tetap; tanggal dan rangkaian acaranya tidak boleh digeneralisasi ke semua masyarakat Mongol."
+    },
+    {
+      "id": "FT-129",
+      "kategori": "FT",
+      "hanzi": "藏族甘丹安曲节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú gān dān ān qǔ jié",
+      "arti_harfiah": "Festival Lampu Ganden; juga dikenal sebagai Festival Menyalakan Lampu.",
+      "makna": "Perayaan masyarakat Tibet yang memperingati wafatnya Tsongkhapa, tokoh penting dalam tradisi Gelug Buddhisme Tibet. Pada malam perayaan, rumah dan biara menyalakan lampu mentega sebagai tanda penghormatan dan peringatan.",
+      "asal_usul": "甘丹安曲节 atau燃灯节 jatuh pada tanggal 25 bulan kesepuluh kalender Tibet. Perayaan ini dikaitkan dengan wafatnya Tsongkhapa pada 1419 dan berkembang sebagai tradisi menyalakan lampu di biara serta rumah tangga, khususnya di wilayah yang mengikuti tradisi Gelug.",
+      "contoh": [
+        {
+          "hanzi": "甘丹安曲节也叫燃灯节。",
+          "pinyin": "gān dān ān qǔ jié yě jiào rán dēng jié",
+          "id": "Festival Ganden Anqu juga disebut Festival Menyalakan Lampu."
+        },
+        {
+          "hanzi": "人们在寺院和家中点燃酥油灯。",
+          "pinyin": "rén men zài sì yuàn hé jiā zhōng diǎn rán sū yóu dēng",
+          "id": "Orang-orang menyalakan lampu mentega di biara dan rumah."
+        },
+        {
+          "hanzi": "这个节日纪念宗喀巴大师。",
+          "pinyin": "zhè ge jié rì jì niàn zōng kǎ bā dà shī",
+          "id": "Festival ini memperingati Guru Tsongkhapa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "甘丹安曲",
+          "pinyin": "gān dān ān qǔ",
+          "id": "nama festival Ganden Anqu"
+        },
+        {
+          "hanzi": "酥油灯",
+          "pinyin": "sū yóu dēng",
+          "id": "lampu berbahan lemak susu/yak butter"
+        },
+        {
+          "hanzi": "宗喀巴",
+          "pinyin": "zōng kǎ bā",
+          "id": "Tsongkhapa, guru dan pendiri tradisi Gelug"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "waktu",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender Tibet, bukan kalender lunar Tiongkok:藏历十月二十五日. Oleh karena itu tanggal_lunar diisi null; padanan Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Tibetology Research Center, 〖西藏民俗文化〗藏族宗教节日: https://www.tibetology.ac.cn/2022-03/17/content_41908944.htm; Tibet Autonomous Region Foreign Affairs Office, 藏族传统节日: https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100933.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal 25 bulan kesepuluh kalender Tibet; tanggal Gregorian berubah setiap tahun dan perlu dikonversi menurut kalender Tibet tahun berjalan.",
+      "asal_usul_legenda": "Perayaan memperingati wafatnya Tsongkhapa, yang menurut tradisi Gelug meninggal pada tanggal 25 bulan kesepuluh kalender Tibet. Penjelasan ini merupakan latar sejarah-keagamaan, bukan legenda rakyat yang berdiri sendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Rumah tangga menyalakan lampu mentega di altar rumah dan bagian luar bangunan.",
+          "daerah": "Lhasa dan wilayah Tibet yang merayakan甘丹安曲节"
+        },
+        {
+          "kegiatan": "Biara mengadakan doa dan persembahan lampu untuk memperingati Tsongkhapa.",
+          "daerah": "Biara-biara tradisi Gelug di Daerah Otonom Tibet"
+        },
+        {
+          "kegiatan": "Umat melakukan penghormatan di biara dan tempat suci, termasuk mempersembahkan lampu serta dupa.",
+          "daerah": "Lhasa dan sejumlah wilayah Tibet"
+        },
+        {
+          "kegiatan": "Di sebagian daerah, anak-anak mengunjungi rumah warga dan menerima makanan atau uang sebelum hari perayaan.",
+          "daerah": "Sejumlah komunitas di wilayah Chamdo, Tibet"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yak yang umum disajikan kepada keluarga dan tamu di Tibet; bukan persembahan wajib festival.",
+          "daerah": "Lhasa dan wilayah Tibet"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang menjadi makanan pokok masyarakat Tibet.",
+          "daerah": "Wilayah Tibet"
+        },
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "minuman fermentasi jelai dataran tinggi yang dapat hadir dalam jamuan keluarga.",
+          "daerah": "Wilayah Tibet"
+        }
+      ],
+      "makna_filosofis": "Lampu yang dinyalakan melambangkan penghormatan, ingatan, dan harapan akan kebijaksanaan dalam tradisi Buddhisme Tibet. Makna tersebut dijelaskan sebagai keyakinan keagamaan penganut, bukan klaim universal.",
+      "variasi_daerah": "Perayaan paling kuat terkait dengan tradisi Gelug dan wilayah Lhasa, tetapi praktik rumah tangga dan biara berbeda menurut daerah. Di beberapa tempat terdapat kegiatan sosial tambahan yang tidak ditemukan di semua komunitas."
+    },
+    {
+      "id": "FT-130",
+      "kategori": "FT",
+      "hanzi": "藏族萨嘎达瓦节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú sà gá dá wǎ jié",
+      "arti_harfiah": "Festival Saga Dawa masyarakat Tibet.",
+      "makna": "Festival penting dalam tradisi Buddhisme Tibet yang berlangsung selama bulan keempat kalender Tibet, dengan puncak peringatan pada hari kelima belas. Hari tersebut dikaitkan dalam tradisi keagamaan dengan kelahiran, pencerahan, dan parinirwana Buddha Sakyamuni. Kegiatan mencakup ziarah, pradaksina atau berjalan mengelilingi tempat suci, doa, persembahan, dan amal.",
+      "asal_usul": "Nama萨嘎达瓦 merujuk pada bulan keempat kalender Tibet. Dalam tradisi Buddhis Tibet, tanggal 15 bulan tersebut diperingati sebagai hari tiga peristiwa penting dalam kehidupan Buddha Sakyamuni. Perayaan berkembang menjadi kegiatan keagamaan dan sosial yang melibatkan umat di berbagai wilayah Tibet.",
+      "contoh": [
+        {
+          "hanzi": "萨嘎达瓦节是藏族重要的传统节日。",
+          "pinyin": "sà gá dá wǎ jié shì zàng zú zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Saga Dawa merupakan perayaan tradisional penting masyarakat Tibet."
+        },
+        {
+          "hanzi": "许多信众在这一天转经朝佛。",
+          "pinyin": "xǔ duō xìn zhòng zài zhè yì tiān zhuǎn jīng cháo fó",
+          "id": "Banyak umat melakukan pradaksina dan ziarah pada hari ini."
+        },
+        {
+          "hanzi": "人们也通过布施帮助有需要的人。",
+          "pinyin": "rén men yě tōng guò bù shī bāng zhù yǒu xū yào de rén",
+          "id": "Orang-orang juga membantu mereka yang membutuhkan melalui kegiatan berdana."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "萨嘎达瓦",
+          "pinyin": "sà gá dá wǎ",
+          "id": "nama bulan dan festival dalam kalender Tibet"
+        },
+        {
+          "hanzi": "转经",
+          "pinyin": "zhuǎn jīng",
+          "id": "berjalan mengelilingi tempat suci atau memutar roda doa"
+        },
+        {
+          "hanzi": "布施",
+          "pinyin": "bù shī",
+          "id": "pemberian atau kegiatan berdana"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "nasihat_hidup",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender Tibet, bukan kalender lunar Tiongkok: puncak perayaan pada藏历四月十五日; di sejumlah wilayah kegiatan berlangsung sejak awal bulan hingga tanggal 15. Oleh karena itu tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Changdu Municipal Culture and Tourism Bureau, 昌都丰富多彩的民族节日——萨嘎达瓦节: https://lyfz.changdu.gov.cn/cdslyj4/c101239/202205/6a649da242424810842e1a905742f5b9.shtml; China Civilization Network, 萨噶达瓦节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_zz/201108/t20110824_94245.html; China Tibetology Research Center, 〖西藏民俗文化〗藏族宗教节日: https://www.tibetology.ac.cn/2022-03/17/content_41908944.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Puncak perayaan pada hari ke-15 bulan keempat kalender Tibet; tanggal Gregorian umumnya jatuh sekitar Mei atau Juni dan berubah setiap tahun.",
+      "asal_usul_legenda": "Peringatan didasarkan pada keyakinan Buddhis bahwa Buddha Sakyamuni lahir, mencapai pencerahan, dan memasuki parinirwana pada tanggal 15 bulan keempat menurut tradisi kalender Tibet. Sumber berbeda dalam rincian kronologi tradisional; entri mencatatnya sebagai kepercayaan keagamaan, bukan fakta sejarah yang dapat diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Umat melakukan转经 atau pradaksina di sekitar biara, stupa, dan jalur ziarah.",
+          "daerah": "Lhasa, khususnya kawasan Barkhor dan jalur ziarah setempat"
+        },
+        {
+          "kegiatan": "Biara mengadakan doa, pembacaan kitab, dan persembahan lampu mentega.",
+          "daerah": "Biara-biara di Changdu dan wilayah Tibet lainnya"
+        },
+        {
+          "kegiatan": "Sebagian umat menjalankan pantang membunuh, mengurangi konsumsi daging, dan memperbanyak perbuatan baik selama bulan perayaan.",
+          "daerah": "Komunitas Buddhis Tibet; praktik pribadi berbeda"
+        },
+        {
+          "kegiatan": "Warga memberikan makanan, uang, atau bantuan kepada orang yang membutuhkan di sepanjang jalur ziarah.",
+          "daerah": "Lhasa dan sejumlah pusat ziarah Tibet"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yang umum disajikan dalam kehidupan sehari-hari dan saat menjamu tamu; bukan makanan ritual wajib.",
+          "daerah": "Lhasa dan wilayah Tibet"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang, makanan pokok yang mudah dibawa saat ziarah.",
+          "daerah": "Wilayah Tibet"
+        },
+        {
+          "hanzi": "青稞饼",
+          "pinyin": "qīng kē bǐng",
+          "id": "roti atau kue pipih dari jelai dataran tinggi yang dapat menjadi bekal perjalanan.",
+          "daerah": "Wilayah Tibet"
+        }
+      ],
+      "makna_filosofis": "Festival menekankan penghormatan kepada Buddha, pengendalian diri, kemurahan hati, dan kepedulian kepada makhluk lain. Nilai-nilai ini merupakan ajaran dan praktik keagamaan yang dijalankan umat, dengan tingkat partisipasi yang beragam.",
+      "variasi_daerah": "Di Lhasa, pradaksina di Barkhor dan jalur sekitar tempat suci menjadi kegiatan yang menonjol. Di Changdu, sumber lokal menekankan kegiatan biara dan doa sepanjang paruh pertama bulan. Tanggal serta intensitas kegiatan dapat berbeda menurut tradisi kalender dan komunitas."
+    }
+  ]
+}
