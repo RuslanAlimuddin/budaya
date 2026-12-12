@@ -1,0 +1,484 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-356",
+      "kategori": "FT",
+      "hanzi": "端午节（嘉兴端午习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié jiā xīng duān wǔ xí sú",
+      "arti_harfiah": "Festival Duanwu (tradisi Duanwu Jiaxing).",
+      "makna": "Tradisi Duanwu di Jiaxing, Zhejiang, yang menggabungkan penghormatan kepada Wu Zixu, perlombaan perahu naga dan perahu cepat di Danau Nanhu, perlindungan simbolis dari penyakit, serta hidangan musiman khas kawasan Jiangnan.",
+      "asal_usul": "Sumber resmi Warisan Budaya Takbenda Tiongkok mengaitkan tradisi Jiaxing dengan penghormatan kepada Wu Zixu, tokoh negara Wu pada akhir Zaman Musim Semi dan Gugur. Praktik ini tercatat berkelanjutan dalam gazetteer lokal sejak Dinasti Ming. Catatan tersebut mendukung sejarah ritual, tetapi tidak berarti semua unsur festival bermula pada satu peristiwa tunggal.",
+      "contoh": [
+        {
+          "hanzi": "嘉兴端午习俗是当地重要的传统节日活动。",
+          "pinyin": "jiā xīng duān wǔ xí sú shì dāng dì zhòng yào de chuán tǒng jié rì huó dòng",
+          "id": "Tradisi Duanwu Jiaxing merupakan kegiatan festival tradisional penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们在南湖举行龙舟竞渡。",
+          "pinyin": "rén men zài nán hú jǔ xíng lóng zhōu jìng dù",
+          "id": "Masyarakat mengadakan perlombaan perahu naga di Danau Nanhu."
+        },
+        {
+          "hanzi": "端午节期间，家家户户制作粽子。",
+          "pinyin": "duān wǔ jié qī jiān jiā jiā hù hù zhì zuò zòng zi",
+          "id": "Selama Festival Duanwu, keluarga-keluarga membuat zongzi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "伍子胥",
+          "pinyin": "wǔ zǐ xū",
+          "id": "Tokoh negara Wu yang dihormati dalam ritual Duanwu Jiaxing."
+        },
+        {
+          "hanzi": "五黄",
+          "pinyin": "wǔ huáng",
+          "id": "Kelompok lima makanan berwarna kuning yang disantap pada tradisi lokal Jiaxing."
+        },
+        {
+          "hanzi": "五白",
+          "pinyin": "wǔ bái",
+          "id": "Kelompok lima hidangan berwarna putih yang dikenal dalam tradisi makan Jiaxing."
+        }
+      ],
+      "tema": [
+        "makanan",
+        "politik_sejarah",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Inti festival mengikuti Duanwu pada 五月初五. Rangkaian lokal yang dicatat sumber meliputi penghormatan Wu Zixu, perlombaan di Danau Nanhu, serta makanan 五黄 dan 五白. Tanggal tersebut merujuk pada hari festival, bukan berarti semua kegiatan hanya berlangsung satu hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（嘉兴端午习俗）》 https://www.ihchina.cn/project_details/14921.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: masyarakat Jiaxing memaknai perayaan Duanwu sebagai saat menyambut dan menghormati Wu Zixu, yang dikenal dalam tradisi lokal sebagai 伍君. Sumber resmi mencatat hubungan ritual ini dengan tokoh tersebut; uraian ini menjelaskan tradisi penghormatan, bukan menambahkan kisah supernatural yang tidak tercatat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行祭祀伍子胥的仪式",
+          "daerah": "浙江省嘉兴市"
+        },
+        {
+          "kegiatan": "在南湖举行龙舟竞渡和摇快船竞技",
+          "daerah": "浙江省嘉兴市南湖"
+        },
+        {
+          "kegiatan": "悬挂菖蒲、艾叶并佩戴香袋",
+          "daerah": "浙江省嘉兴市各地家庭"
+        },
+        {
+          "kegiatan": "制作粽子并准备煨蛋等节令食品",
+          "daerah": "浙江省嘉兴市"
+        },
+        {
+          "kegiatan": "食用五黄、五白等地方节令菜肴",
+          "daerah": "浙江省嘉兴市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue beras ketan berisi yang dibungkus daun, dikenal dalam perayaan Duanwu.",
+          "daerah": "浙江省嘉兴市"
+        },
+        {
+          "hanzi": "黄瓜",
+          "pinyin": "huáng guā",
+          "id": "Salah satu unsur 五黄 yang disebut sumber resmi.",
+          "daerah": "浙江省嘉兴市"
+        },
+        {
+          "hanzi": "咸鸭蛋",
+          "pinyin": "xián yā dàn",
+          "id": "Telur bebek asin yang termasuk 黄泥蛋 dalam kelompok 五黄.",
+          "daerah": "浙江省嘉兴市"
+        },
+        {
+          "hanzi": "白切肉",
+          "pinyin": "bái qiē ròu",
+          "id": "Salah satu hidangan kelompok 五白.",
+          "daerah": "浙江省嘉兴市"
+        }
+      ],
+      "makna_filosofis": "Ritual penghormatan, perlombaan, dan hidangan bersama menegaskan ingatan sejarah lokal sekaligus solidaritas komunitas.",
+      "variasi_daerah": "Tradisi ini merupakan bentuk lokal Jiaxing di kawasan Jiangnan dan Danau Taihu. Daftar 五黄 dan 五白 adalah kebiasaan makan lokal, bukan aturan makanan Duanwu yang berlaku di seluruh Tiongkok."
+    },
+    {
+      "id": "FT-357",
+      "kategori": "FT",
+      "hanzi": "端午节（大澳龙舟游涌）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié dà ào lóng zhōu yóu yǒng",
+      "arti_harfiah": "Festival Duanwu (Pawai Perahu Naga Tai O).",
+      "makna": "Ritual masyarakat nelayan Tai O, Hong Kong, yang menarik perahu membawa patung dewa menyusuri kanal dan perairan desa pada Duanwu. Prosesi memadukan penghormatan kepada dewa pelindung, doa keselamatan, dan perlombaan perahu naga.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi ini telah diwariskan lebih dari seratus tahun oleh masyarakat perikanan Tai O. Tiga perkumpulan perahu tradisional—扒艇行、鲜鱼行 dan 合心堂—menyelenggarakan kegiatan dengan dukungan hasil usaha perikanan. Pada 2008, ketiganya membentuk Hong Kong Tai O Traditional Dragon Boat Association untuk meneruskan tradisi.",
+      "contoh": [
+        {
+          "hanzi": "大澳龙舟游涌是端午节的传统仪式。",
+          "pinyin": "dà ào lóng zhōu yóu yǒng shì duān wǔ jié de chuán tǒng yí shì",
+          "id": "Pawai perahu naga Tai O merupakan ritual tradisional Festival Duanwu."
+        },
+        {
+          "hanzi": "龙舟拖着载有神像的小艇巡游水道。",
+          "pinyin": "lóng zhōu tuō zhe zài yǒu shén xiàng de xiǎo tǐng xún yóu shuǐ dào",
+          "id": "Perahu naga menarik perahu kecil yang membawa patung dewa berkeliling melalui jalur air."
+        },
+        {
+          "hanzi": "居民在棚屋前迎神焚香。",
+          "pinyin": "jū mín zài péng wū qián yíng shén fén xiāng",
+          "id": "Penduduk menyambut kedatangan dewa dan membakar dupa di depan rumah panggung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "游涌",
+          "pinyin": "yóu yǒng",
+          "id": "Prosesi perahu menyusuri kanal dan jalur air Tai O."
+        },
+        {
+          "hanzi": "神艇",
+          "pinyin": "shén tǐng",
+          "id": "Perahu ritual yang membawa patung dewa."
+        },
+        {
+          "hanzi": "扒艇行",
+          "pinyin": "bā tǐng háng",
+          "id": "Salah satu perkumpulan tradisional perahu yang menyelenggarakan festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian utama berlangsung pada 五月初四–初五. Pada tanggal empat, perkumpulan membawa perahu naga dan perahu dewa ke empat kuil Tai O untuk menjemput patung dewa. Pada tanggal lima dilaksanakan 游涌, perlombaan perahu, dan pengembalian patung ke kuil. Karena puncak prosesi berlangsung pada hari kelima, tanggal_lunar memakai 五月初五.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（大澳龙舟游涌）》 https://www.ihchina.cn/project_details/14924.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: warga Tai O memaknai prosesi membawa patung dewa menyusuri kanal sebagai doa untuk mengusir wabah dan memohon berkah. Sumber resmi menerangkan tujuan ritual tersebut, tetapi tidak memberikan satu legenda pendiri tertentu; karena itu entri ini tidak mengarang kisah asal-usul supernatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada 五月初四, perkumpulan perahu mendayung menuju empat kuil untuk menjemput patung dewa",
+          "daerah": "香港大澳"
+        },
+        {
+          "kegiatan": "Menarik perahu kecil yang membawa patung dewa menyusuri kanal pada 五月初五",
+          "daerah": "香港大澳各水道"
+        },
+        {
+          "kegiatan": "Warga rumah panggung menyambut prosesi dengan dupa dan penghormatan",
+          "daerah": "香港大澳棚屋区"
+        },
+        {
+          "kegiatan": "Mengadakan perlombaan tiga perahu naga setelah prosesi",
+          "daerah": "香港大澳水域"
+        },
+        {
+          "kegiatan": "Mengembalikan patung dewa ke kuil dan mengadakan jamuan bersama",
+          "daerah": "香港大澳各会馆及庙宇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Prosesi bersama memperkuat ikatan komunitas nelayan, identitas tempat, dan kesinambungan organisasi tradisional.",
+      "variasi_daerah": "Tradisi ini khas komunitas nelayan Tai O di Hong Kong. Jangan disamakan dengan perlombaan perahu naga umum di daerah lain; unsur pentingnya adalah perahu yang mengarak patung dewa melalui kanal."
+    },
+    {
+      "id": "FT-358",
+      "kategori": "FT",
+      "hanzi": "七夕节（天河乞巧习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "qī xī jié tiān hé qǐ qiǎo xí sú",
+      "arti_harfiah": "Festival Qixi (tradisi Qiqiao Tianhe).",
+      "makna": "Tradisi Qixi di Tianhe, Panyu, dan Huangpu, Guangzhou, yang dikenal sebagai 七姐诞 atau 拜七娘. Komunitas mengadakan ritual penghormatan kepada Niulang, Zhinü, dan enam saudari Zhinü, sementara perempuan memamerkan keterampilan kerajinan dan mengikuti kegiatan menusukkan benang.",
+      "asal_usul": "Tradisi ini merupakan kesinambungan adat 乞巧 di kawasan Lingnan. Sumber resmi mencatat bahwa pada akhir Dinasti Qing Guangzhou memiliki pasar khusus perlengkapan perempuan untuk Qiqiao. Kegiatan komunitas masa kini melestarikan ritual 拜七娘, pameran hasil kerajinan, pembuatan figur, dan pertunjukan kisah Niulang-Zhinü.",
+      "contoh": [
+        {
+          "hanzi": "天河乞巧习俗是岭南七夕文化的一部分。",
+          "pinyin": "tiān hé qǐ qiǎo xí sú shì lǐng nán qī xī wén huà de yí bù fen",
+          "id": "Tradisi Qiqiao Tianhe merupakan bagian dari budaya Qixi kawasan Lingnan."
+        },
+        {
+          "hanzi": "社区女性在七夕展示手工艺品。",
+          "pinyin": "shè qū nǚ xìng zài qī xī zhǎn shì shǒu gōng yì pǐn",
+          "id": "Perempuan komunitas memamerkan hasil kerajinan pada Festival Qixi."
+        },
+        {
+          "hanzi": "人们举行拜七娘仪式并穿针乞巧。",
+          "pinyin": "rén men jǔ xíng bài qī niáng yí shì bìng chuān zhēn qǐ qiǎo",
+          "id": "Masyarakat mengadakan ritual penghormatan kepada Qiniang dan menusukkan benang untuk memohon keterampilan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "七姐诞",
+          "pinyin": "qī jiě dàn",
+          "id": "Nama lokal perayaan Qixi yang juga disebut 七娘诞."
+        },
+        {
+          "hanzi": "拜七娘",
+          "pinyin": "bài qī niáng",
+          "id": "Ritual penghormatan kepada 七娘 dalam tradisi setempat."
+        },
+        {
+          "hanzi": "乞巧",
+          "pinyin": "qǐ qiǎo",
+          "id": "Memohon dan merayakan keterampilan, terutama keterampilan tangan perempuan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival mengikuti 七夕 pada hari ketujuh bulan ketujuh lunar, yaitu 七月初七. Kegiatan lokal yang didokumentasikan berlangsung pada hari tersebut. Jangan mencampur tanggal festival dengan kegiatan budaya kontemporer yang mungkin dijadwalkan pada akhir pekan atau tanggal sipil lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《七夕节（天河乞巧习俗）》 https://www.ihchina.cn/project_details/14929/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: tradisi ini berkaitan dengan kisah pertemuan Niulang dan Zhinü pada malam Qixi. Dalam praktik Tianhe, penghormatan tidak hanya ditujukan kepada dua tokoh tersebut, tetapi juga kepada enam saudari Zhinü. Kisah tersebut merupakan legenda rakyat yang menjadi konteks budaya perayaan, bukan laporan sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan 拜七娘 untuk menghormati Niulang, Zhinü, dan enam saudari Zhinü",
+          "daerah": "广州市天河区、番禺区、黄埔区"
+        },
+        {
+          "kegiatan": "Memamerkan kerajinan tangan dalam kegiatan 摆巧",
+          "daerah": "广州市天河区等地"
+        },
+        {
+          "kegiatan": "Membuat figur tokoh legenda, tokoh sejarah, tumbuhan, dan benda",
+          "daerah": "广州市天河区等地"
+        },
+        {
+          "kegiatan": "Melakukan 对影穿针 sebagai praktik keterampilan tradisional",
+          "daerah": "广州市天河区等地"
+        },
+        {
+          "kegiatan": "Mementaskan kisah Niulang dan Zhinü oleh kelompok teater komunitas",
+          "daerah": "广州市天河区等地"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menghargai keterampilan, kreativitas, dan kerja kolektif perempuan serta memperkuat hubungan antargenerasi dalam komunitas.",
+      "variasi_daerah": "Bentuk tradisi tercatat di Tianhe, Panyu, dan Huangpu, Guangzhou. Nama dan tata kegiatan dapat berbeda antarkomunitas; jangan menganggap bentuk Tianhe identik dengan seluruh perayaan Qixi di Tiongkok."
+    },
+    {
+      "id": "FT-359",
+      "kategori": "FT",
+      "hanzi": "中秋节（泽州中秋习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng qiū jié zé zhōu zhōng qiū xí sú",
+      "arti_harfiah": "Festival Pertengahan Musim Gugur (tradisi Zhongqiu Zezhou).",
+      "makna": "Tradisi Zhongqiu di Kabupaten Zezhou, Shanxi, yang berpusat pada Gunung Jueshan. Ritual utamanya adalah menghormati dan menyembah Dewi Bulan yang disebut 月婆婆, disertai kunjungan kepada nenek dari pihak ibu, pembacaan puisi, menikmati bulan, dan pekan kuil.",
+      "asal_usul": "Dokumentasi resmi mencatat kebiasaan menikmati bulan di Jueshan sejak masa Dinasti Selatan dan Utara; pada masa Song dan Jin, ritual penghormatan bulan telah berkembang. Tradisi setempat dikenal dengan ungkapan 过八月十五 dan menghubungkan ritual bulan dengan kunjungan keluarga serta kegiatan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "泽州中秋习俗以祭月和拜月为主要仪式。",
+          "pinyin": "zé zhōu zhōng qiū xí sú yǐ jì yuè hé bài yuè wéi zhǔ yào yí shì",
+          "id": "Tradisi Zhongqiu Zezhou menjadikan persembahan dan penghormatan bulan sebagai ritual utama."
+        },
+        {
+          "hanzi": "当地人把月亮称为月婆婆。",
+          "pinyin": "dāng dì rén bǎ yuè liang chēng wéi yuè pó pó",
+          "id": "Penduduk setempat menyebut Dewi Bulan sebagai Yue Popo."
+        },
+        {
+          "hanzi": "节日期间，人们看望外祖母并一起赏月。",
+          "pinyin": "jié rì qī jiān rén men kàn wàng wài zǔ mǔ bìng yì qǐ shǎng yuè",
+          "id": "Selama festival, masyarakat mengunjungi nenek dari pihak ibu dan menikmati bulan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "月婆婆",
+          "pinyin": "yuè pó pó",
+          "id": "Sebutan lokal bagi sosok Dewi Bulan yang dihormati."
+        },
+        {
+          "hanzi": "珏山吐月",
+          "pinyin": "jué shān tǔ yuè",
+          "id": "Pemandangan bulan terbit di Gunung Jueshan yang terkenal."
+        },
+        {
+          "hanzi": "祭月",
+          "pinyin": "jì yuè",
+          "id": "Ritual persembahan atau penghormatan kepada bulan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival mengikuti tanggal Zhongqiu nasional, 八月十五. Di Zezhou, rangkaian kegiatan lokal berlangsung tiga hari: 八月十三 untuk menyiapkan bahan, 八月十四 untuk membuat mooncake, dan 八月十五 untuk kunjungan keluarga, pekan kuil, serta ritual bulan malam hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《中秋节（泽州中秋习俗）》 https://www.ihchina.cn/project_details/14934.html；中国非物质文化遗产网《海上生明月，天涯共此时——各地中秋习俗》 https://www.ihchina.cn/project_details/10215",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: masyarakat setempat menghormati 月婆婆 sebagai personifikasi bulan dan memanjatkan harapan melalui ritual persembahan saat bulan purnama. Sumber resmi mendokumentasikan bentuk kepercayaan dan praktik tersebut, tetapi tidak mengaitkannya dengan satu kisah asal-usul tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan祭月 dan 拜月 ketika bulan terbit",
+          "daerah": "山西省晋城市泽州县珏山"
+        },
+        {
+          "kegiatan": "Mengunjungi nenek dari pihak ibu dan mengantarkan mooncake",
+          "daerah": "山西省泽州县各地家庭"
+        },
+        {
+          "kegiatan": "Menikmati bulan dan membacakan puisi tentang bulan",
+          "daerah": "山西省泽州县珏山及周边"
+        },
+        {
+          "kegiatan": "Mengadakan pekan kuil selama rangkaian festival",
+          "daerah": "山西省泽州县"
+        },
+        {
+          "kegiatan": "Menyiapkan makanan dan buah persembahan pada hari-hari menjelang tanggal 15",
+          "daerah": "山西省泽州县"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "Kue bulan yang dipersembahkan dan dibagikan saat Zhongqiu.",
+          "daerah": "山西省泽州县"
+        },
+        {
+          "hanzi": "柿子",
+          "pinyin": "shì zi",
+          "id": "Buah yang disebut sebagai salah satu persembahan buah dalam ritual lokal.",
+          "daerah": "山西省泽州县"
+        },
+        {
+          "hanzi": "毛豆",
+          "pinyin": "máo dòu",
+          "id": "Kedelai muda yang termasuk buah/bahan persembahan dalam dokumentasi lokal.",
+          "daerah": "山西省泽州县"
+        }
+      ],
+      "makna_filosofis": "Ritual bulan dan kunjungan kepada keluarga menekankan rasa syukur, reuni, penghormatan keluarga, serta keterikatan masyarakat pada lanskap Jueshan.",
+      "variasi_daerah": "Tradisi ini berpusat di Jueshan, Zezhou, lalu berpengaruh ke wilayah Shanxi, barat laut Henan, dan selatan Hebei. Ritual 月婆婆 serta kunjungan kepada nenek dari pihak ibu merupakan ciri lokal, bukan kebiasaan universal seluruh Tiongkok."
+    },
+    {
+      "id": "FT-360",
+      "kategori": "FT",
+      "hanzi": "重阳节（上蔡重阳习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "chóng yáng jié shàng cài chóng yáng xí sú",
+      "arti_harfiah": "Festival Chongyang (tradisi Chongyang Shangcai).",
+      "makna": "Tradisi Chongyang di Kabupaten Shangcai, Henan, yang mencakup membuat arak krisan, mengenakan kantong merah berisi zhuyu, mendaki tempat tinggi, menyantap kue Chongyang, serta menghormati orang tua melalui jamuan dan pemberian khusus.",
+      "asal_usul": "Sumber resmi mencatat tradisi Chongyang Shangcai sebagai praktik rakyat yang masih diwariskan. Kisah Huan Jing dalam 《续齐谐记》 karya Wu Jun dari Dinasti Selatan Liang menghubungkan tanggal sembilan bulan kesembilan dengan mengenakan zhuyu dan mendaki tempat tinggi. Sumber menyebut lokasi pendakian dalam kisah itu sebagai kawasan Lugang di pusat Kabupaten Shangcai; kisah tersebut dicatat sebagai legenda, bukan bukti sejarah asal festival.",
+      "contoh": [
+        {
+          "hanzi": "上蔡重阳习俗保留了许多传统仪式。",
+          "pinyin": "shàng cài chóng yáng xí sú bǎo liú le xǔ duō chuán tǒng yí shì",
+          "id": "Tradisi Chongyang Shangcai mempertahankan banyak ritual tradisional."
+        },
+        {
+          "hanzi": "人们在重阳节前采菊酿酒。",
+          "pinyin": "rén men zài chóng yáng jié qián cǎi jú niàng jiǔ",
+          "id": "Masyarakat memetik krisan dan membuat arak sebelum Festival Chongyang."
+        },
+        {
+          "hanzi": "老人登高后与家人共饮菊花酒。",
+          "pinyin": "lǎo rén dēng gāo hòu yǔ jiā rén gòng yǐn jú huā jiǔ",
+          "id": "Para lansia menikmati arak krisan bersama keluarga setelah mendaki tempat tinggi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "茱萸",
+          "pinyin": "zhū yú",
+          "id": "Tumbuhan aromatik yang digunakan dalam kantong merah tradisional Chongyang."
+        },
+        {
+          "hanzi": "茱萸绛囊",
+          "pinyin": "zhū yú jiàng náng",
+          "id": "Kantong kain merah berisi zhuyu yang dikenakan pada malam sebelum festival."
+        },
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "Kue tradisional yang disantap pada Festival Chongyang."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival Chongyang jatuh pada hari kesembilan bulan kesembilan lunar, yaitu 九月初九. Sumber Shangcai mencatat kegiatan sebelum festival, malam sebelumnya, serta pagi dan siang hari festival.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《重阳节（上蔡重阳习俗）》 https://www.ihchina.cn/project_details/14941/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月初九",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: kisah Huan Jing dalam 《续齐谐记》 menyebut ia mendaki tempat tinggi dan mengenakan zhuyu pada tanggal sembilan bulan kesembilan untuk menghindari bencana. Tradisi Shangcai mengaitkan tempat pendakian dalam cerita dengan Lugang di wilayah kabupaten tersebut. Kisah ini adalah legenda yang dicatat dalam literatur, bukan laporan sejarah yang membuktikan asal tunggal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Memetik krisan dan membuat arak untuk disimpan hingga tahun berikutnya",
+          "daerah": "河南省上蔡县各村"
+        },
+        {
+          "kegiatan": "Menjahit dan mengenakan kantong merah berisi zhuyu pada malam sebelum festival",
+          "daerah": "河南省上蔡县各家庭"
+        },
+        {
+          "kegiatan": "Mendaki tempat tinggi pada pagi hari festival",
+          "daerah": "河南省上蔡县"
+        },
+        {
+          "kegiatan": "Menyantap arak krisan dan kue Chongyang pada siang hari",
+          "daerah": "河南省上蔡县"
+        },
+        {
+          "kegiatan": "Menghormati lansia berusia 79 tahun dengan arak krisan dan memberi 枣山 kepada lansia berusia 63 tahun",
+          "daerah": "河南省上蔡县各家庭"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "菊花酒",
+          "pinyin": "jú huā jiǔ",
+          "id": "Arak krisan yang dibuat sebelum festival dan diminum saat Chongyang.",
+          "daerah": "河南省上蔡县"
+        },
+        {
+          "hanzi": "重阳糕",
+          "pinyin": "chóng yáng gāo",
+          "id": "Kue Chongyang yang disantap pada hari festival.",
+          "daerah": "河南省上蔡县"
+        },
+        {
+          "hanzi": "枣山",
+          "pinyin": "zǎo shān",
+          "id": "Olahan berbentuk gunung dari kurma merah yang diberikan kepada lansia dalam tradisi lokal.",
+          "daerah": "河南省上蔡县"
+        }
+      ],
+      "makna_filosofis": "Ritual mendaki, memakai zhuyu, dan berbagi makanan mengungkapkan harapan keselamatan serta penghormatan kepada orang tua. Praktik pemberian kepada lansia memperkuat nilai bakti keluarga dan kepedulian antargenerasi.",
+      "variasi_daerah": "Entri ini mendokumentasikan praktik khusus Kabupaten Shangcai, Henan. Tradisi pemberian 枣山 untuk usia tertentu dan pembuatan kantong zhuyu merupakan rincian lokal; jangan digeneralisasi ke semua komunitas yang merayakan Chongyang."
+    }
+  ]
+}
