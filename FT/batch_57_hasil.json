@@ -60,28 +60,24 @@
       "tanggal_masehi_kira_kira": "Jadwal berubah setiap tahun; edisi 2026 berlangsung 13–15 Mei.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行左脚舞展演和群众集体跳舞（mengadakan pertunjukan dan tarian massal Zuojiao）",
-        "举办民族歌舞、彝绣和传统体育展示（menampilkan nyanyian-tarian etnis, sulam Yi, dan olahraga tradisional）",
-        "设置乡村集市和地方产品展销（mengadakan pasar rakyat dan pameran produk lokal）",
-        "开展篝火晚会及社区联欢（mengadakan malam api unggun dan pertemuan komunitas）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "坨坨肉",
-          "pinyin": "tuó tuó ròu",
-          "id": "Daging potong besar yang dikenal dalam jamuan masyarakat Yi; bukan hidangan wajib acara."
+          "kegiatan": "举行左脚舞展演和群众集体跳舞（mengadakan pertunjukan dan tarian massal Zuojiao）",
+          "daerah": "牟定县，楚雄彝族自治州，云南省"
         },
         {
-          "hanzi": "荞粑",
-          "pinyin": "qiáo bā",
-          "id": "Kue soba yang dikenal dalam kuliner kawasan Yi di Yunnan."
+          "kegiatan": "举办民族歌舞、彝绣和传统体育展示（menampilkan nyanyian-tarian etnis, sulam Yi, dan olahraga tradisional）",
+          "daerah": "牟定县，楚雄彝族自治州，云南省"
         },
         {
-          "hanzi": "酸菜",
-          "pinyin": "suān cài",
-          "id": "Sayuran fermentasi asam sebagai makanan pendamping regional."
+          "kegiatan": "设置乡村集市和地方产品展销（mengadakan pasar rakyat dan pameran produk lokal）",
+          "daerah": "牟定县，楚雄彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "开展篝火晚会及社区联欢（mengadakan malam api unggun dan pertemuan komunitas）",
+          "daerah": "牟定县，楚雄彝族自治州，云南省"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Pertemuan ini memperkuat hubungan antardesa dan memperlihatkan bagaimana tarian bersama dapat menjadi ruang berbagi identitas budaya. Bentuk modernnya juga menunjukkan perubahan tradisi lokal menjadi ruang publik lintas komunitas.",
       "variasi_daerah": "Berpusat di Kabupaten Mouding, Chuxiong, Yunnan. Kegiatan dan jadwal tiap tahun dapat berubah; jangan disamakan dengan festival lain yang juga memakai nama 三月会."
     },
@@ -143,27 +139,39 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Tradisi lokal mengaitkan festival dengan penghormatan kepada Nong Zhigao. Narasi tersebut dicatat sebagai kisah asal-usul setempat, bukan fakta sejarah tunggal yang telah diverifikasi secara independen.",
       "adat_dan_kegiatan": [
-        "选择田坝或宽阔平地作为会场（memilih sawah atau tanah lapang sebagai tempat pertemuan）",
-        "邀请周边村寨前来赶会（mengundang desa-desa sekitar untuk menghadiri pertemuan）",
-        "演出壮戏，白天常演武戏、夜间演文戏（menampilkan opera Zhuang; siang dapat menampilkan lakon perang dan malam lakon sipil）",
-        "举行山歌对唱、打陀螺和拔河（mengadakan nyanyian berbalasan, gasing, dan tarik tambang）",
-        "设置商品集市并举办长街宴（mengadakan pasar dan jamuan panjang di jalan）"
+        {
+          "kegiatan": "选择田坝或宽阔平地作为会场（memilih sawah atau tanah lapang sebagai tempat pertemuan）",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
+        },
+        {
+          "kegiatan": "邀请周边村寨前来赶会（mengundang desa-desa sekitar untuk menghadiri pertemuan）",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
+        },
+        {
+          "kegiatan": "演出壮戏，白天常演武戏、夜间演文戏（menampilkan opera Zhuang; siang dapat menampilkan lakon perang dan malam lakon sipil）",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
+        },
+        {
+          "kegiatan": "举行山歌对唱、打陀螺和拔河（mengadakan nyanyian berbalasan, gasing, dan tarik tambang）",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
+        },
+        {
+          "kegiatan": "设置商品集市并举办长街宴（mengadakan pasar dan jamuan panjang di jalan）",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "红鸡蛋",
           "pinyin": "hóng jī dàn",
-          "id": "Telur merah yang menurut sumber warisan budaya Funing disiapkan untuk menjamu tamu."
+          "id": "Telur merah yang menurut sumber warisan budaya Funing disiapkan untuk menjamu tamu.",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
         },
         {
           "hanzi": "花糯饭",
           "pinyin": "huā nuò fàn",
-          "id": "Nasi ketan berwarna yang disebut sebagai sajian jamuan festival di Funing."
-        },
-        {
-          "hanzi": "糍粑",
-          "pinyin": "cí bā",
-          "id": "Kue ketan tumbuk yang dikenal di sejumlah komunitas Zhuang; bukan menu wajib yang berlaku di semua desa."
+          "id": "Nasi ketan berwarna yang disebut sebagai sajian jamuan festival di Funing.",
+          "daerah": "富宁县，文山壮族苗族自治州，云南省"
         }
       ],
       "makna_filosofis": "Festival ini menekankan keramahan, pertukaran sosial, dan hubungan antardesa. Pasar, pertunjukan, dan nyanyian membuat pertemuan ekonomi sekaligus menjadi ruang pewarisan budaya.",
@@ -227,28 +235,24 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行祭虎仪式，表达对虎文化的敬意（mengadakan ritual penghormatan terhadap budaya harimau）",
-        "表演老虎笙及其他传统舞蹈（menampilkan tarian Laohusheng dan tarian tradisional lainnya）",
-        "举行民族歌舞、篝火晚会和文艺演出（mengadakan pertunjukan seni etnis dan malam api unggun）",
-        "展示彝族服饰、图案和地方文化（memamerkan pakaian, motif, dan budaya lokal Yi）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "坨坨肉",
-          "pinyin": "tuó tuó ròu",
-          "id": "Daging potong besar yang dikenal dalam jamuan masyarakat Yi; bukan hidangan ritual wajib."
+          "kegiatan": "举行祭虎仪式，表达对虎文化的敬意（mengadakan ritual penghormatan terhadap budaya harimau）",
+          "daerah": "双柏县，楚雄彝族自治州，云南省"
         },
         {
-          "hanzi": "苦荞粑",
-          "pinyin": "kǔ qiáo bā",
-          "id": "Kue soba pahit yang dikenal dalam kuliner kawasan Yi."
+          "kegiatan": "表演老虎笙及其他传统舞蹈（menampilkan tarian Laohusheng dan tarian tradisional lainnya）",
+          "daerah": "双柏县，楚雄彝族自治州，云南省"
         },
         {
-          "hanzi": "烤乳猪",
-          "pinyin": "kǎo rǔ zhū",
-          "id": "Babi panggang muda sebagai sajian perjamuan regional; bukan menu wajib festival yang dipastikan sumber."
+          "kegiatan": "举行民族歌舞、篝火晚会和文艺演出（mengadakan pertunjukan seni etnis dan malam api unggun）",
+          "daerah": "双柏县，楚雄彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "展示彝族服饰、图案和地方文化（memamerkan pakaian, motif, dan budaya lokal Yi）",
+          "daerah": "双柏县，楚雄彝族自治州，云南省"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Harimau berfungsi sebagai lambang identitas dan hubungan leluhur dalam kepercayaan sejumlah komunitas Yi di Shuangbai. Festival ini menjadi sarana memperlihatkan nilai simbolik tersebut sekaligus meneruskan tarian dan ekspresi budaya lokal.",
       "variasi_daerah": "Berpusat di Kabupaten Shuangbai, Prefektur Chuxiong, Yunnan. Bentuk penghormatan harimau dan tariannya berkaitan dengan komunitas setempat; tidak digeneralisasi ke seluruh kelompok Yi."
     },
@@ -310,27 +314,33 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Kisah lokal menyebut 木邓 sebagai tokoh yang menemukan api dengan menggesekkan kayu dan kemudian dihormati sebagai dewa api. Kisah ini ditandai sebagai legenda asal-usul.",
       "adat_dan_kegiatan": [
-        "举行祭火仪式，表达对火的敬意（mengadakan ritual penghormatan kepada api）",
-        "举行钻木取火展示，重现传统取火方式（memperagakan cara tradisional menghasilkan api dengan gesekan kayu）",
-        "举行迎宾、敬献神树和地方祈愿仪式（mengadakan penyambutan tamu, penghormatan pohon keramat, dan doa lokal）",
-        "祭火后围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun setelah ritual）",
-        "在部分活动中举行松毛宴（mengadakan jamuan Songmaoyan dalam sebagian rangkaian acara）"
+        {
+          "kegiatan": "举行祭火仪式，表达对火的敬意（mengadakan ritual penghormatan kepada api）",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "举行钻木取火展示，重现传统取火方式（memperagakan cara tradisional menghasilkan api dengan gesekan kayu）",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "举行迎宾、敬献神树和地方祈愿仪式（mengadakan penyambutan tamu, penghormatan pohon keramat, dan doa lokal）",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "祭火后围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun setelah ritual）",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+        },
+        {
+          "kegiatan": "在部分活动中举行松毛宴（mengadakan jamuan Songmaoyan dalam sebagian rangkaian acara）",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "松毛宴",
           "pinyin": "sōng máo yàn",
-          "id": "Jamuan yang disajikan di atas alas daun pinus; tercatat dalam kegiatan festival Hongwan."
-        },
-        {
-          "hanzi": "烤肉",
-          "pinyin": "kǎo ròu",
-          "id": "Daging panggang yang dikenal dalam jamuan setempat; bukan sajian wajib ritual."
-        },
-        {
-          "hanzi": "荞粑",
-          "pinyin": "qiáo bā",
-          "id": "Kue soba yang dikenal dalam kuliner masyarakat Yi di Yunnan."
+          "id": "Jamuan yang disajikan di atas alas daun pinus; tercatat dalam kegiatan festival Hongwan.",
+          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
         }
       ],
       "makna_filosofis": "Penghormatan kepada api mencerminkan kesadaran akan peran api sebagai sumber kehangatan, cahaya, dan perlindungan. Pertunjukan取火 menghubungkan ingatan kolektif dengan pengetahuan tradisional.",
@@ -394,28 +404,24 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "来自剑川、洱源、丽江、大理等地的人们聚集山中（masyarakat dari Jianchuan, Eryuan, Lijiang, Dali, dan sekitarnya berkumpul di kawasan gunung）",
-        "以弦子伴奏进行山歌对唱（menyanyikan lagu rakyat berbalasan dengan iringan alat musik petik）",
-        "到当地寺庙烧香祈福（mengunjungi kuil setempat untuk berdoa dan memohon berkah）",
-        "参与地方本主信仰相关的民俗活动（mengikuti kegiatan rakyat yang berkaitan dengan kepercayaan Benzhu setempat）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "乳扇",
-          "pinyin": "rǔ shàn",
-          "id": "Olahan susu khas Bai di Dali; makanan regional, bukan hidangan wajib歌会."
+          "kegiatan": "来自剑川、洱源、丽江、大理等地的人们聚集山中（masyarakat dari Jianchuan, Eryuan, Lijiang, Dali, dan sekitarnya berkumpul di kawasan gunung）",
+          "daerah": "剑川县石宝山，大理白族自治州，云南省"
         },
         {
-          "hanzi": "饵块",
-          "pinyin": "ěr kuài",
-          "id": "Kue beras pipih yang dikenal dalam kuliner Yunnan."
+          "kegiatan": "以弦子伴奏进行山歌对唱（menyanyikan lagu rakyat berbalasan dengan iringan alat musik petik）",
+          "daerah": "剑川县石宝山，大理白族自治州，云南省"
         },
         {
-          "hanzi": "生皮",
-          "pinyin": "shēng pí",
-          "id": "Hidangan daging khas sebagian komunitas Bai di Dali; bukan sajian khusus yang dipastikan untuk semua peserta."
+          "kegiatan": "到当地寺庙烧香祈福（mengunjungi kuil setempat untuk berdoa dan memohon berkah）",
+          "daerah": "剑川县石宝山，大理白族自治州，云南省"
+        },
+        {
+          "kegiatan": "参与地方本主信仰相关的民俗活动（mengikuti kegiatan rakyat yang berkaitan dengan kepercayaan Benzhu setempat）",
+          "daerah": "剑川县石宝山，大理白族自治州，云南省"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Nyanyian berbalasan menjadi sarana mengungkapkan perasaan, menjalin hubungan sosial, dan meneruskan repertoar lagu tradisional. Pertemuan ini memperlihatkan keterkaitan seni suara, kepercayaan lokal, dan ruang pergaulan masyarakat.",
       "variasi_daerah": "Berpusat di Gunung Shibao, Kabupaten Jianchuan, Prefektur Otonom Bai Dali, Yunnan. Peserta dapat datang dari daerah Bai lain, tetapi tanggal dan tata acara yang dijelaskan di sini merujuk pada歌会 di Jianchuan."
     }
