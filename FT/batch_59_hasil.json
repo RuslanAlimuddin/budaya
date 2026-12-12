@@ -51,7 +51,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dokumen perlindungan budaya Lian南 mencatat 玩坡节 berlangsung pada hari kedua hingga ketujuh Tahun Baru Imlek. Penjelasan 'semacam hari pergaulan kaum muda' menggambarkan fungsi sosial, bukan aturan bahwa semua peserta harus mencari pasangan.",
+      "catatan": "Dokumen perlindungan budaya Liannan mencatat 玩坡节 berlangsung pada hari kedua hingga ketujuh Tahun Baru Imlek. Penjelasan 'semacam hari pergaulan kaum muda' menggambarkan fungsi sosial, bukan aturan bahwa semua peserta harus mencari pasangan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "连南瑶族自治县人民政府《瑶族文化（连南）生态保护实验区总体规划（2020—2035）》附表3《连南瑶族文化传统习俗保护对象》https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf；连南瑶族自治县人民政府《连南瑶族文化产业与节庆活动规划》https://www.liannan.gov.cn/zwgk/ghjh/content/mpost_1395582.html",
@@ -60,29 +60,22 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "在春节期间举行村寨间的节日交往（mengadakan pertemuan antardesa selama Tahun Baru Imlek）",
-        "青年男女借节日机会相识交流（kaum muda menggunakan kesempatan festival untuk saling mengenal）",
-        "通过唱歌、跳舞等活动增进交往（mempererat pergaulan melalui nyanyian dan tarian; rincian dapat berbeda menurut desa）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "糍粑",
-          "pinyin": "cí bā",
-          "id": "Kue ketan yang dikenal dalam jamuan masyarakat Yao di Guangdong; tidak terbukti sebagai hidangan wajib Wanpo."
+          "kegiatan": "在春节期间举行村寨间的节日交往",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
-          "hanzi": "米饭",
-          "pinyin": "mǐ fàn",
-          "id": "Nasi sebagai makanan pokok setempat; bukan hidangan khusus festival."
+          "kegiatan": "青年男女借节日机会相识交流",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
-          "hanzi": "油茶",
-          "pinyin": "yóu chá",
-          "id": "Minuman teh gurih yang dikenal di sebagian komunitas Yao; bukan menu wajib Wanpo."
+          "kegiatan": "通过唱歌、跳舞等活动增进交往",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Perayaan memperlihatkan peran pertemuan sosial dan seni lisan dalam membangun hubungan antarkeluarga serta antardesa. Kesempatan kaum muda berinteraksi juga menjadi ruang pewarisan lagu dan kebiasaan setempat.",
-      "variasi_daerah": "Entri ini khusus membahas Pai Yao di Kabupaten Otonom Yao Lian南, Qingyuan, Guangdong. Jangan digeneralisasi sebagai festival semua kelompok Yao."
+      "variasi_daerah": "Entri ini khusus membahas Pai Yao di Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong. Jangan digeneralisasi sebagai festival semua kelompok Yao."
     },
     {
       "id": "FT-292",
@@ -90,8 +83,8 @@
       "hanzi": "连南排瑶开耕节",
       "hanzi_tradisional": null,
       "pinyin": "lián nán pái yáo kāi gēng jié",
-      "arti_harfiah": "Festival Membuka Pengolahan Sawah masyarakat Pai Yao Lian南",
-      "makna": "开耕节 menandai dimulainya kegiatan pertanian musim semi pada komunitas Pai Yao di Lian南, Guangdong. Warga mengadakan ritual memohon cuaca baik dan panen melimpah, disertai nyanyian serta tarian pembuka musim kerja. Sumber lokal menyebut tradisi ini juga dikenal sebagai 踏青节 dan mengaitkannya dengan penutupan sementara kegiatan bernyanyi serta menari selama masa sibuk bertani.",
+      "arti_harfiah": "Festival Membuka Pengolahan Sawah masyarakat Pai Yao Liannan",
+      "makna": "开耕节 menandai dimulainya kegiatan pertanian musim semi pada komunitas Pai Yao di Liannan, Guangdong. Warga mengadakan ritual memohon cuaca baik dan panen melimpah, disertai nyanyian serta tarian pembuka musim kerja. Sumber lokal menyebut tradisi ini juga dikenal sebagai 踏青节 dan mengaitkannya dengan penutupan sementara kegiatan bernyanyi serta menari selama masa sibuk bertani.",
       "asal_usul": "Tradisi tumbuh dari kalender agraris masyarakat Pai Yao. Upacara pembukaan kerja ladang menegaskan dimulainya masa kerja pertanian, disertai penghormatan kepada leluhur dan harapan atas hasil panen. Penjelasan ini bersandar pada dokumentasi lokal, bukan legenda asal-usul.",
       "contoh": [
         {
@@ -133,7 +126,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dalam dokumen perlindungan budaya Lian南, tanggal tradisional dicatat pada 农历三月初三. Sumber dokumentasi lain menyebut upacara publik modern dapat dijadwalkan pada tanggal Masehi tertentu; tanggal acara modern tidak menggantikan tanggal lunar tradisi.",
+      "catatan": "Dalam dokumen perlindungan budaya Liannan, tanggal tradisional dicatat pada 农历三月初三. Sumber dokumentasi lain menyebut upacara publik modern dapat dijadwalkan pada tanggal Masehi tertentu; tanggal acara modern tidak menggantikan tanggal lunar tradisi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国地方志工作办公室/中国国情网《连南开耕节》https://www.zhongguodiqing.cn/mfms/202106/t20210610_5339853.shtml；连南瑶族自治县人民政府《瑶族文化（连南）生态保护实验区总体规划（2020—2035）》附表3 https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf",
@@ -142,31 +135,49 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行开耕祭祀，祈求风调雨顺、五谷丰登（mengadakan ritual pembukaan musim tanam dan memohon cuaca serta panen yang baik）",
-        "师公念瑶经、摇铃、敲锣并舞动铜刀（pemimpin ritual melantunkan teks Yao, membunyikan lonceng dan gong, serta menarikan gerak ritual）",
-        "向四方播撒玉米、稻谷等种子（menaburkan benih jagung dan padi ke berbagai arah）",
-        "为春耕的牛挂红花，象征农事正式开始（menghias sapi bajak dengan bunga merah sebagai penanda dimulainya pekerjaan ladang）",
-        "传统上封歌封舞，待七月初七开唱节后恢复（secara tradisional menghentikan nyanyian dan tarian hingga festival Kaichang tanggal tujuh bulan ketujuh）"
+        {
+          "kegiatan": "举行开耕祭祀，祈求风调雨顺、五谷丰登",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "师公念瑶经、摇铃、敲锣并舞动铜刀",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "向四方播撒玉米、稻谷等种子",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "为春耕的牛挂红花，象征农事正式开始",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "传统上封歌封舞，待七月初七开唱节后恢复",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "糍粑",
           "pinyin": "cí bā",
-          "id": "Kue ketan yang tercatat sebagai sajian dalam adat setempat; bukan menu wajib semua desa."
+          "id": "Kue ketan yang tercatat sebagai sajian dalam adat setempat; bukan menu wajib semua desa.",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
           "hanzi": "豆腐",
           "pinyin": "dòu fu",
-          "id": "Olahan kedelai yang disebut dalam daftar adat Lian南; penyajiannya bersifat lokal."
+          "id": "Olahan kedelai yang disebut dalam daftar adat Lian南; penyajiannya bersifat lokal.",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
           "hanzi": "鸡肉",
           "pinyin": "jī ròu",
-          "id": "Daging ayam yang disiapkan untuk jamuan atau persembahan menurut praktik setempat."
+          "id": "Daging ayam yang disiapkan untuk jamuan atau persembahan menurut praktik setempat.",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         }
       ],
       "makna_filosofis": "Ritual menyatukan kalender pertanian dengan penghormatan kepada leluhur dan harapan kolektif atas keselamatan serta kecukupan pangan. Penghentian sementara nyanyian menggambarkan prioritas kerja bersama selama musim sibuk.",
-      "variasi_daerah": "Data ini merujuk pada tradisi Pai Yao di Lian南, Guangdong, khususnya desa-desa yang tercakup dalam dokumentasi perlindungan budaya setempat."
+      "variasi_daerah": "Data ini merujuk pada tradisi Pai Yao di Liannan, Guangdong, khususnya desa-desa yang tercakup dalam dokumentasi perlindungan budaya setempat."
     },
     {
       "id": "FT-293",
@@ -174,9 +185,9 @@
       "hanzi": "连南瑶族尝新节",
       "hanzi_tradisional": null,
       "pinyin": "lián nán yáo zú cháng xīn jié",
-      "arti_harfiah": "Festival Mencicipi Hasil Baru masyarakat Yao Lian南",
-      "makna": "尝新节 adalah perayaan masyarakat Yao di Lian南 yang berkaitan dengan hasil panen baru. Pada tradisi yang didokumentasikan, keluarga mengambil hasil padi yang mulai matang, menyiapkan makanan dari beras baru, menghormati leluhur, dan berkumpul untuk makan bersama. Perayaan ini mengungkapkan rasa syukur atas hasil pertanian dan harapan agar panen berikutnya berhasil.",
-      "asal_usul": "Tradisi berakar pada siklus panen padi dan penghormatan kepada leluhur. Dalam dokumentasi Lian南, tanggalnya dikaitkan dengan tanggal enam bulan keenam lunar. Praktik dan penekanan ritual dapat berbeda di komunitas Yao lain.",
+      "arti_harfiah": "Festival Mencicipi Hasil Baru masyarakat Yao Liannan",
+      "makna": "尝新节 adalah perayaan masyarakat Yao di Liannan yang berkaitan dengan hasil panen baru. Pada tradisi yang didokumentasikan, keluarga mengambil hasil padi yang mulai matang, menyiapkan makanan dari beras baru, menghormati leluhur, dan berkumpul untuk makan bersama. Perayaan ini mengungkapkan rasa syukur atas hasil pertanian dan harapan agar panen berikutnya berhasil.",
+      "asal_usul": "Tradisi berakar pada siklus panen padi dan penghormatan kepada leluhur. Dalam dokumentasi Liannan, tanggalnya dikaitkan dengan tanggal enam bulan keenam lunar. Praktik dan penekanan ritual dapat berbeda di komunitas Yao lain.",
       "contoh": [
         {
           "hanzi": "瑶族尝新节与新谷收获有关。",
@@ -217,7 +228,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dokumen perlindungan budaya Lian南 mencatat 农历六月初六. Perayaan modern gabungan '尝新·开唱节' dapat diselenggarakan pada tanggal Masehi yang ditentukan panitia; tanggal acara modern tidak sama dengan tanggal tradisional masing-masing festival.",
+      "catatan": "Dokumen perlindungan budaya Liannan mencatat 农历六月初六. Perayaan modern gabungan '尝新·开唱节' dapat diselenggarakan pada tanggal Masehi yang ditentukan panitia; tanggal acara modern tidak sama dengan tanggal tradisional masing-masing festival.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "连南瑶族自治县人民政府《瑶族文化（连南）生态保护实验区总体规划（2020—2035）》附表3 https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf；连南瑶族自治县人民政府《连南“尝新·开唱节”》https://www.liannan.gov.cn/stly/lyxx/content/mpost_1889991.html",
@@ -226,30 +237,33 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "从田间采摘开始成熟的新谷（mengambil padi baru yang mulai matang dari sawah）",
-        "准备新米饭并举行祭祖仪式（menyiapkan nasi dari beras baru dan mengadakan penghormatan leluhur）",
-        "祈求谷魂和祖先保佑丰收（memohon perlindungan roh padi dan leluhur agar panen berhasil）",
-        "家人或村民共同分享新收获（keluarga atau warga berbagi hasil panen baru）"
+        {
+          "kegiatan": "从田间采摘开始成熟的新谷",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "准备新米饭并举行祭祖仪式",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "祈求谷魂和祖先保佑丰收",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "家人或村民共同分享新收获",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "新米饭",
           "pinyin": "xīn mǐ fàn",
-          "id": "Nasi dari beras panen baru; sajian utama yang berkaitan langsung dengan makna festival."
-        },
-        {
-          "hanzi": "鲜鱼",
-          "pinyin": "xiān yú",
-          "id": "Ikan segar yang disebut dalam gambaran jamuan tradisional Yao di wilayah Yongzhou; bukan kewajiban semua komunitas Lian南."
-        },
-        {
-          "hanzi": "糍粑",
-          "pinyin": "cí bā",
-          "id": "Kue ketan yang dikenal dalam jamuan Yao setempat; penyajiannya berbeda menurut desa."
+          "id": "Nasi dari beras panen baru; sajian utama yang berkaitan langsung dengan makna festival.",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         }
       ],
       "makna_filosofis": "Mencicipi hasil baru menghubungkan rasa syukur kepada alam dengan penghormatan kepada leluhur. Makan bersama menegaskan bahwa hasil pertanian merupakan penopang kehidupan keluarga dan komunitas.",
-      "variasi_daerah": "Tanggal dan kegiatan di sini merujuk pada komunitas Yao di Lian南, Qingyuan, Guangdong. Sumber pemerintah Yongzhou juga mencatat tradisi 嘗新 pada komunitas Yao setempat, tetapi makanan dan tanggal dapat berbeda."
+      "variasi_daerah": "Tanggal dan kegiatan di sini merujuk pada komunitas Yao di Liannan, Qingyuan, Guangdong. Sumber pemerintah Yongzhou juga mencatat tradisi 嘗新 pada komunitas Yao setempat, tetapi makanan dan tanggal dapat berbeda."
     },
     {
       "id": "FT-294",
@@ -257,8 +271,8 @@
       "hanzi": "连南排瑶开唱节",
       "hanzi_tradisional": null,
       "pinyin": "lián nán pái yáo kāi chàng jié",
-      "arti_harfiah": "Festival Membuka Kembali Nyanyian masyarakat Pai Yao Lian南",
-      "makna": "开唱节 adalah perayaan tradisional Pai Yao di Lian南 yang menandai berakhirnya masa sibuk pertanian dan dibukanya kembali kegiatan bernyanyi serta menari. Pada tanggal tujuh bulan ketujuh lunar, warga kembali menyanyikan lagu rakyat, menceritakan sejarah, dan kaum muda berkunjung antardesa untuk bernyanyi serta menari. Tradisi ini berhubungan langsung dengan penutupan kegiatan lagu selama musim kerja setelah 开耕节.",
+      "arti_harfiah": "Festival Membuka Kembali Nyanyian masyarakat Pai Yao Liannan",
+      "makna": "开唱节 adalah perayaan tradisional Pai Yao di Liannan yang menandai berakhirnya masa sibuk pertanian dan dibukanya kembali kegiatan bernyanyi serta menari. Pada tanggal tujuh bulan ketujuh lunar, warga kembali menyanyikan lagu rakyat, menceritakan sejarah, dan kaum muda berkunjung antardesa untuk bernyanyi serta menari. Tradisi ini berhubungan langsung dengan penutupan kegiatan lagu selama musim kerja setelah 开耕节.",
       "asal_usul": "Tradisi berkembang mengikuti kalender agraris Pai Yao. Setelah pembukaan musim tanam, kegiatan bernyanyi dan menari secara tradisional dihentikan selama masa kerja pertanian. 开唱节 menjadi penanda sosial untuk mengakhiri pembatasan tersebut dan menghidupkan kembali pertemuan serta tradisi lagu.",
       "contoh": [
         {
@@ -300,7 +314,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tradisional yang didokumentasikan adalah 农历七月初七. Festival ini khusus Pai Yao Lian南 dan memiliki hubungan kalender dengan 开耕节 pada 三月初三; acara gabungan modern dapat berlangsung pada tanggal Masehi yang berbeda.",
+      "catatan": "Tanggal tradisional yang didokumentasikan adalah 农历七月初七. Festival ini khusus Pai Yao Liannan dan memiliki hubungan kalender dengan 开耕节 pada 三月初三; acara gabungan modern dapat berlangsung pada tanggal Masehi yang berbeda.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "连南瑶族自治县人民政府《连南“尝新·开唱节”》https://www.liannan.gov.cn/stly/lyxx/content/mpost_1889991.html；连南瑶族自治县人民政府《瑶族文化（连南）生态保护实验区总体规划（2020—2035）》附表3 https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf",
@@ -309,30 +323,26 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "解除开耕节期间封歌封舞的传统限制（mengakhiri penghentian sementara nyanyian dan tarian sejak Kaigeng）",
-        "老人传唱民谣并讲述地方历史（orang tua menyanyikan lagu rakyat dan menceritakan sejarah lokal）",
-        "青年男女进村过寨唱歌跳舞（kaum muda mengunjungi desa-desa untuk bernyanyi dan menari）",
-        "通过歌唱和聚会延续瑶族口头传统（meneruskan tradisi lisan Yao melalui nyanyian dan pertemuan）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "糍粑",
-          "pinyin": "cí bā",
-          "id": "Kue ketan yang dikenal dalam jamuan masyarakat Yao setempat; bukan makanan wajib Kaichang."
+          "kegiatan": "解除开耕节期间封歌封舞的传统限制",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Minuman fermentasi beras yang dikenal dalam jamuan komunitas Yao; bukan menu wajib festival."
+          "kegiatan": "老人传唱民谣并讲述地方历史",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         },
         {
-          "hanzi": "米饭",
-          "pinyin": "mǐ fàn",
-          "id": "Nasi sebagai makanan pokok setempat; tidak tercatat sebagai sajian khusus Kaichang."
+          "kegiatan": "青年男女进村过寨唱歌跳舞",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
+        },
+        {
+          "kegiatan": "通过歌唱和聚会延续瑶族口头传统",
+          "daerah": "Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Festival menunjukkan hubungan erat antara kerja pertanian dan ekspresi budaya. Kembalinya lagu setelah musim sibuk juga menjadi sarana meneruskan sejarah, mempererat pergaulan, dan menjaga tradisi lisan.",
-      "variasi_daerah": "Keterangan ini merujuk pada Pai Yao di Lian南, Guangdong; tidak semua komunitas Yao memiliki aturan封歌 dan tanggal pembukaan nyanyian yang sama."
+      "variasi_daerah": "Keterangan ini merujuk pada Pai Yao di Liannan, Guangdong; tidak semua komunitas Yao memiliki aturan封歌 dan tanggal pembukaan nyanyian yang sama."
     },
     {
       "id": "FT-295",
@@ -392,26 +402,29 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Sejumlah cerita rakyat mengaitkan konsumsi daun 乌稔 dengan masa sulit atau perjuangan leluhur She. Versi cerita berbeda-beda dan tidak dipastikan sebagai kronologi sejarah.",
       "adat_dan_kegiatan": [
-        "采摘乌稔树的嫩叶（memetik daun muda pohon wuren）",
-        "用乌稔叶汁浸泡糯米并蒸制乌饭（merendam beras ketan dalam sari daun wuren lalu mengukusnya）",
-        "以乌饭款待亲友并馈赠邻里（menjamu kerabat dan memberi nasi hitam kepada tetangga）",
-        "在部分社区举行祭祖、歌舞或踏青活动（di sebagian komunitas mengadakan penghormatan leluhur, nyanyian, tarian, atau kegiatan berjalan di alam）"
+        {
+          "kegiatan": "采摘乌稔树的嫩叶",
+          "daerah": "Komunitas She di Fujian dan Zhejiang; rujukan praktik makanan terutama dari Fujian"
+        },
+        {
+          "kegiatan": "用乌稔叶汁浸泡糯米并蒸制乌饭",
+          "daerah": "Komunitas She di Fujian dan Zhejiang; rujukan praktik makanan terutama dari Fujian"
+        },
+        {
+          "kegiatan": "以乌饭款待亲友并馈赠邻里",
+          "daerah": "Komunitas She di Fujian dan Zhejiang; rujukan praktik makanan terutama dari Fujian"
+        },
+        {
+          "kegiatan": "在部分社区举行祭祖、歌舞或踏青活动",
+          "daerah": "Komunitas She di Fujian dan Zhejiang; rujukan praktik makanan terutama dari Fujian"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "乌饭",
           "pinyin": "wū fàn",
-          "id": "Nasi berwarna gelap dari beras ketan yang diolah dengan sari daun 乌稔."
-        },
-        {
-          "hanzi": "糯米",
-          "pinyin": "nuò mǐ",
-          "id": "Bahan utama untuk membuat 乌饭."
-        },
-        {
-          "hanzi": "乌稔叶",
-          "pinyin": "wū rěn yè",
-          "id": "Daun yang digunakan untuk merendam atau memberi warna pada beras; bahan pangan tradisional, bukan hidangan tersendiri."
+          "id": "Nasi berwarna gelap dari beras ketan yang diolah dengan sari daun 乌稔.",
+          "daerah": "Komunitas She di Fujian dan Zhejiang; rujukan praktik makanan terutama dari Fujian"
         }
       ],
       "makna_filosofis": "Nasi hitam melambangkan ingatan kolektif, rasa syukur, dan keramahan. Proses menyiapkan makanan bersama serta berbagi dengan kerabat memperkuat hubungan komunitas dan kesinambungan identitas budaya She.",
