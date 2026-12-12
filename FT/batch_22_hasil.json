@@ -247,7 +247,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber Pemerintah Yongzhou menyebut tanggal 正月? Tidak: tanggal yang tercantum adalah 农历二月初一 (hari pertama bulan lunar kedua). Oleh karena itu tanggal_lunar ditulis 二月初一. Perayaan ini merupakan tradisi Yao setempat dan tidak boleh dianggap seragam untuk seluruh kelompok Yao.",
+      "catatan": "Sumber Pemerintah Yongzhou menyebut tanggal 农历二月初一 (hari pertama bulan lunar kedua). Karena tanggal ini ditetapkan secara langsung dalam kalender lunar Tiongkok, tanggal_lunar ditulis 二月初一. Perayaan ini merupakan tradisi Yao setempat dan tidak boleh dianggap seragam untuk seluruh kelompok Yao.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Pemerintah Yongzhou, 瑶文化—敬鸟节: https://yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml",
