@@ -60,47 +60,31 @@
       "asal_usul_legenda": "Kisah pejabat Zhou bernama 张福德 sebagai asal 福德神 adalah legenda rakyat, bukan biografi terverifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "日常在土地神坛添香拜祭（warga menambah dupa dan bersembahyang di altar）",
+          "kegiatan": "日常在土地神坛添香拜祭",
           "daerah": "澳门街巷、家宅及土地神坛"
         },
         {
-          "kegiatan": "农历二月初二举行土地诞贺诞仪式（upacara perayaan Dewa Tanah）",
+          "kegiatan": "农历二月初二举行土地诞贺诞仪式",
           "daerah": "澳门雀仔园福德祠等土地庙"
         },
         {
-          "kegiatan": "体育堂口轮流舞狮并奉红包贺诞（perkumpulan warga menampilkan barongsai dan memberi angpao）",
+          "kegiatan": "体育堂口轮流舞狮并奉红包贺诞",
           "daerah": "澳门土地庙及福德祠"
         },
         {
-          "kegiatan": "安排神功戏演出（opera ritual untuk menghormati dewa dan menghibur warga）",
+          "kegiatan": "安排神功戏演出",
           "daerah": "澳门土地诞活动场地"
         },
         {
-          "kegiatan": "向长者及街坊会员派发礼品（membagikan bingkisan kepada lansia dan warga）",
+          "kegiatan": "向长者及街坊会员派发礼品",
           "daerah": "澳门社区"
         },
         {
-          "kegiatan": "举办敬老宴（jamuan penghormatan bagi lansia）",
+          "kegiatan": "举办敬老宴",
           "daerah": "澳门社区"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "杏仁饼",
-          "pinyin": "xìng rén bǐng",
-          "id": "Kue almond khas Makau; bukan persembahan wajib."
-        },
-        {
-          "hanzi": "猪扒包",
-          "pinyin": "zhū pá bāo",
-          "id": "Roti isi babi populer di Makau; bukan sajian khusus."
-        },
-        {
-          "hanzi": "水蟹粥",
-          "pinyin": "shuǐ xiè zhōu",
-          "id": "Bubur kepiting; kuliner regional."
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Penghormatan ini mengungkapkan rasa syukur atas tempat tinggal, harapan keselamatan, dan solidaritas komunitas.",
       "variasi_daerah": "Altar tersebar di jalan, rumah, dan kuil Makau; sumber menyoroti 雀仔园福德祠."
     },
@@ -162,47 +146,31 @@
       "asal_usul_legenda": "Kisah anak misterius yang dipercaya sebagai Nezha dan meninggalkan jejak di batu merupakan legenda asal-usul kuil, bukan peristiwa sejarah terverifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历五月十八日举行开印仪式（ritual pembukaan cap simbolis）",
+          "kegiatan": "农历五月十八日举行开印仪式",
           "daerah": "柿山哪吒古庙"
         },
         {
-          "kegiatan": "举行建醮祈福活动（ritual Tao memohon keselamatan）",
+          "kegiatan": "举行建醮祈福活动",
           "daerah": "柿山哪吒古庙及大三巴哪吒庙"
         },
         {
-          "kegiatan": "八人抬神像在澳门市区巡游（delapan orang mengusung arca dalam prosesi）",
+          "kegiatan": "八人抬神像在澳门市区巡游",
           "daerah": "澳门中心城区"
         },
         {
-          "kegiatan": "男童扮哪吒随队巡游（anak laki-laki berkostum Nezha ikut prosesi）",
+          "kegiatan": "男童扮哪吒随队巡游",
           "daerah": "澳门中心城区"
         },
         {
-          "kegiatan": "农历五月十七日举行飘色巡游（pawai piaose tanggal 17 bulan kelima lunar）",
+          "kegiatan": "农历五月十七日举行飘色巡游",
           "daerah": "澳门历史城区"
         },
         {
-          "kegiatan": "庙前演出神功戏（opera ritual di depan kuil）",
+          "kegiatan": "庙前演出神功戏",
           "daerah": "大三巴哪吒庙"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "猪扒包",
-          "pinyin": "zhū pá bāo",
-          "id": "Roti isi babi populer; bukan persembahan wajib."
-        },
-        {
-          "hanzi": "葡式蛋挞",
-          "pinyin": "pú shì dàn tà",
-          "id": "Egg tart Portugis; kuliner regional."
-        },
-        {
-          "hanzi": "杏仁饼",
-          "pinyin": "xìng rén bǐng",
-          "id": "Kue almond Makau; bukan makanan ritual khusus."
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi mencerminkan harapan keselamatan dari wabah dan nilai keberanian serta bakti yang dilekatkan pada Nezha.",
       "variasi_daerah": "Dua pusat utama ialah 柿山哪吒古庙 dan 大三巴哪吒庙; urutan acara berbeda."
     },
@@ -264,47 +232,31 @@
       "asal_usul_legenda": "Kisah kesaktian Huang Chuping bersumber dari tradisi Tao dan 《神仙传》; bukan fakta medis atau sejarah yang dibuktikan ilmiah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历八月廿三庆祝黄大仙宝诞（merayakan hari penghormatan Huang Daxian）",
+          "kegiatan": "农历八月廿三庆祝黄大仙宝诞",
           "daerah": "香港啬色园黄大仙祠"
         },
         {
-          "kegiatan": "岁初举行头炷香活动（menyalakan dupa pertama tahun lunar）",
+          "kegiatan": "岁初举行头炷香活动",
           "daerah": "香港啬色园黄大仙祠"
         },
         {
-          "kegiatan": "岁末举行还神仪式（ritual syukur menjelang akhir tahun）",
+          "kegiatan": "岁末举行还神仪式",
           "daerah": "香港黄大仙祠及信众家庭"
         },
         {
-          "kegiatan": "举行大献供和祈福法会（persembahan besar dan upacara doa）",
+          "kegiatan": "举行大献供和祈福法会",
           "daerah": "香港啬色园黄大仙祠"
         },
         {
-          "kegiatan": "举办庙会及宗教文化活动（pekan kuil dan kegiatan budaya agama）",
+          "kegiatan": "举办庙会及宗教文化活动",
           "daerah": "香港啬色园"
         },
         {
-          "kegiatan": "开展赠医施药、教育及安老慈善服务（bantuan kesehatan, pendidikan, dan lansia）",
+          "kegiatan": "开展赠医施药、教育及安老慈善服务",
           "daerah": "啬色园及香港社区"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "香港蛋挞",
-          "pinyin": "xiāng gǎng dàn tà",
-          "id": "Egg tart Hong Kong; bukan persembahan wajib."
-        },
-        {
-          "hanzi": "菠萝包",
-          "pinyin": "bō luó bāo",
-          "id": "Roti manis Hong Kong; bukan sajian ritual."
-        },
-        {
-          "hanzi": "云吞面",
-          "pinyin": "yún tūn miàn",
-          "id": "Mi wonton; kuliner regional."
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Prinsip 普济劝善 menekankan bantuan kepada sesama dan perilaku baik; doa pribadi terhubung dengan pelayanan sosial.",
       "variasi_daerah": "Tradisi Hong Kong berakar dari Jinhua dan Guangdong; Sik Sik Yuen menjadi pusat utama."
     },
@@ -366,43 +318,27 @@
       "asal_usul_legenda": "Penghormatan kepada 汪公 berakar pada ingatan sejarah tentang 汪华 dan berkembang menjadi pemujaan lokal; status pelindung merupakan kepercayaan masyarakat.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "正月在汪公庙举行公祭仪式（upacara bersama bulan pertama lunar）",
+          "kegiatan": "正月在汪公庙举行公祭仪式",
           "daerah": "贵州省安顺市西秀区狗场屯、鸡场屯、鲍屯"
         },
         {
-          "kegiatan": "恭请汪公入轿（menempatkan representasi Wang Gong ke tandu）",
+          "kegiatan": "恭请汪公入轿",
           "daerah": "屯堡村寨汪公庙"
         },
         {
-          "kegiatan": "抬轿绕村祈福（mengusung tandu keliling desa untuk memohon keselamatan）",
+          "kegiatan": "抬轿绕村祈福",
           "daerah": "安顺屯堡村寨"
         },
         {
-          "kegiatan": "地戏队、秧歌队和彩车随行（kelompok opera tanah, tari Yangge, dan kendaraan hias mengikuti）",
+          "kegiatan": "地戏队、秧歌队和彩车随行",
           "daerah": "屯堡迎春队伍"
         },
         {
-          "kegiatan": "村寨遍插彩旗并搭建彩门（desa dihiasi bendera dan gerbang dekoratif）",
+          "kegiatan": "村寨遍插彩旗并搭建彩门",
           "daerah": "举办抬亭子的屯堡村寨"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "安顺裹卷",
-          "pinyin": "ān shùn guǒ juǎn",
-          "id": "Gulungan berisi sayuran khas Anshun; bukan sajian ritual wajib."
-        },
-        {
-          "hanzi": "荞凉粉",
-          "pinyin": "qiáo liáng fěn",
-          "id": "Hidangan dingin soba Guizhou; kuliner regional."
-        },
-        {
-          "hanzi": "油炸粑",
-          "pinyin": "yóu zhá bā",
-          "id": "Penganan goreng Guizhou; bukan persembahan khusus."
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Prosesi mempertahankan ingatan asal-usul komunitas dan memperkuat solidaritas antardesa dalam budaya Tunpu.",
       "variasi_daerah": "Berlangsung di beberapa desa Tunpu termasuk 狗场屯、鸡场屯 dan 鲍屯; rute dan rombongan seni berbeda."
     },
@@ -464,47 +400,31 @@
       "asal_usul_legenda": "旺楚克扎拉布 dijelaskan sebagai sebutan bagi gunung suci yang diagungkan. Makna dan daya pelindungnya merupakan keyakinan setempat.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "祭祀前准备供品和器具（menyiapkan persembahan dan perlengkapan ritual）",
+          "kegiatan": "祭祀前准备供品和器具",
           "daerah": "科尔沁右翼前旗"
         },
         {
-          "kegiatan": "清晨徒步将山神像请至主敖包（membawa representasi dewa gunung menuju ovoo utama）",
+          "kegiatan": "清晨徒步将山神像请至主敖包",
           "daerah": "巴音居日合乌拉山顶"
         },
         {
-          "kegiatan": "主祭人宣读祭祀意义和程序（pemimpin membacakan makna dan urutan ritual）",
+          "kegiatan": "主祭人宣读祭祀意义和程序",
           "daerah": "主敖包"
         },
         {
-          "kegiatan": "献上全羊、奶食等供品（mempersembahkan domba dan makanan olahan susu）",
+          "kegiatan": "献上全羊、奶食等供品",
           "daerah": "巴音居日合乌拉主敖包"
         },
         {
-          "kegiatan": "吟唱赞词并诵读祭祀经文（melantunkan pujian dan teks ritual）",
+          "kegiatan": "吟唱赞词并诵读祭祀经文",
           "daerah": "巴音居日合乌拉山顶"
         },
         {
-          "kegiatan": "顺太阳方向绕敖包群三圈并祈福（mengelilingi kelompok ovoo tiga kali searah matahari dan berdoa）",
+          "kegiatan": "顺太阳方向绕敖包群三圈并祈福",
           "daerah": "山顶49座敖包"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "手把肉",
-          "pinyin": "shǒu bǎ ròu",
-          "id": "Daging domba atau kambing rebus; kuliner pastoral, bukan menu wajib untuk pengunjung."
-        },
-        {
-          "hanzi": "奶豆腐",
-          "pinyin": "nǎi dòu fu",
-          "id": "Olahan susu tradisional; kuliner regional."
-        },
-        {
-          "hanzi": "炒米",
-          "pinyin": "chǎo mǐ",
-          "id": "Biji-bijian panggang khas Mongolia; kuliner regional."
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual mengekspresikan penghormatan alam dan hubungan masyarakat pastoral dengan lingkungan serta kebersamaan lintas kelompok etnis.",
       "variasi_daerah": "Berpusat di Panji Kanan Horqin; ritual melibatkan 49 ovoo di puncak gunung, dengan kegiatan masyarakat di sekitar Wulantumo."
     }
