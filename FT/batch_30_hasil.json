@@ -341,8 +341,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "seni",
-        "keluarga"
+        "keluarga",
+        "waktu"
       ],
       "tingkat": "menengah",
       "catatan": "Perayaan umumnya berlangsung dari Tahun Baru Imlek hingga Festival Lentera, sekitar正月初一 sampai正月十五, tetapi tanggal pembukaan, penutupan, dan lokasi pameran modern dapat diperluas atau berubah. Karena durasi tradisi dan jadwal kontemporer tidak selalu identik, tanggal_lunar diisi null.",
