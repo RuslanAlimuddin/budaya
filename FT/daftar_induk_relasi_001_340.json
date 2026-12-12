@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "c7c3d6d226a1bc7481d31fc454dd571798652ff7"
+    "sha": "255b172943c5b6fb848949945337c965fd6a968e"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -433,30 +433,34 @@
         "ids": [
           "FT-004",
           "FT-296",
-          "FT-297"
+          "FT-297",
+          "FT-083"
         ],
         "names": [
           "中秋节",
           "中秋博饼",
-          "佛山秋色"
+          "佛山秋色",
+          "仫佬族走坡节"
         ],
         "classification": "parent_festival_and_local_mid_autumn_customs",
         "confidence": "menengah-tinggi",
-        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004."
+        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004. FT-083 dicatat sebagai tradisi lokal yang berlangsung pada tanggal 中秋, bukan sebagai duplikasi festival induk."
       },
       {
         "id": "SEM-014",
         "ids": [
           "FT-006",
-          "FT-290"
+          "FT-290",
+          "FT-093"
         ],
         "names": [
           "元宵节",
-          "闽西客家元宵节庆"
+          "闽西客家元宵节庆",
+          "仡佬毛龙节"
         ],
         "classification": "parent_festival_and_regional_variant",
         "confidence": "tinggi",
-        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
+        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006. Pertahankan FT-093 sebagai tradisi lokal Shiqian dan hubungkan ke 元宵节 sebagai konteks kalender."
       },
       {
         "id": "SEM-015",
@@ -775,18 +779,20 @@
           "FT-321",
           "FT-325",
           "FT-330",
-          "FT-332"
+          "FT-332",
+          "FT-087"
         ],
         "names": [
           "梅里神山祭祀",
           "东镇沂山祭仪",
           "康定转山会",
           "巴音居日合乌拉祭",
-          "六十棵榆树祭"
+          "六十棵榆树祭",
+          "热贡六月会"
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
-        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon."
+        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon. Pertahankan FT-087 sebagai festival tersendiri; hubungan tematik tempat suci tidak menyamakan identitas atau objek pemujaannya dengan tradisi lain."
       },
       {
         "id": "SEM-036",
@@ -831,7 +837,6 @@
     ],
     "parent_or_local_relations": [
       {
-        "id": "PARENT-001",
         "ids": [
           "FT-001",
           "FT-303",
@@ -840,20 +845,20 @@
         ],
         "parent_name": "春节",
         "classification": "parent_festival_and_local_customs",
+        "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri.",
         "recommendation": "Pertahankan sebagai tradisi lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis."
       },
       {
-        "id": "PARENT-002",
         "ids": [
           "FT-006",
           "FT-312"
         ],
         "parent_name": "元宵节",
         "classification": "parent_festival_and_local_custom",
+        "rationale": "FT-312 adalah praktik 黄河阵 di Zhulu Ke, Liaoxi, yang berlangsung dalam konteks 元宵节. Perlu diperlakukan sebagai adat lokal yang terhubung dengan festival induk.",
         "recommendation": "Hubungkan ke 元宵节 dan pertahankan detail lokal jika dokumentasinya menunjukkan tradisi tersendiri."
       },
       {
-        "id": "PARENT-003",
         "ids": [
           "FT-007",
           "FT-298",
@@ -861,10 +866,10 @@
         ],
         "parent_name": "重阳节",
         "classification": "parent_festival_and_local_customs",
+        "rationale": "FT-298 dan FT-299 mencatat adat lokal perayaan 重阳 di lokasi berbeda. Kesamaan hari raya induk tidak membuktikan kedua tradisi lokal itu duplikat satu sama lain.",
         "recommendation": "Pertahankan sebagai praktik lokal dan tautkan ke festival induk 重阳节."
       },
       {
-        "id": "PARENT-004",
         "ids": [
           "FT-009",
           "FT-206",
@@ -872,10 +877,10 @@
         ],
         "parent_name": "冬至",
         "classification": "solar_term_and_local_ritual",
+        "rationale": "FT-206 dan FT-273 merupakan satu tradisi lokal 三门祭冬 yang dilakukan saat 冬至. FT-009 冬至 adalah penanda musim/istilah matahari dan perayaan umum, bukan entri yang otomatis menggantikan ritual lokal Sanmen.",
         "recommendation": "Konsolidasikan FT-206 dan FT-273 sebagai satu identitas lokal; tautkan ke 冬至 sebagai konteks kalender."
       },
       {
-        "id": "PARENT-005",
         "ids": [
           "FT-014",
           "FT-058",
@@ -884,10 +889,10 @@
         ],
         "parent_name": "三月三",
         "classification": "shared_calendar_date_distinct_communities",
+        "rationale": "FT-014 mencatat 三月三 secara umum, sedangkan FT-058/FT-220 mencatat perayaan masyarakat She dan FT-090 mencatat tradisi masyarakat Li. Kesamaan tanggal tidak cukup untuk menyatukan tradisi lintas komunitas.",
         "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
       },
       {
-        "id": "PARENT-006",
         "ids": [
           "FT-003",
           "FT-286",
@@ -897,10 +902,10 @@
         ],
         "parent_name": "端午节",
         "classification": "parent_festival_and_local_dragon_boat_customs",
+        "rationale": "FT-286 西塞神舟会、FT-287 罗店划龙船习俗、FT-288 安海嗦啰嗹习俗, dan FT-289 蒋村龙舟胜会 adalah tradisi lokal yang berkaitan dengan perahu naga atau ritual air pada periode budaya端午. Masing-masing memiliki lokasi, bentuk prosesi, komunitas, dan identitas dokumentasi sendiri.",
         "recommendation": "Pertahankan setiap tradisi lokal; tautkan ke FT-003 sebagai konteks festival kalender bila tanggal dan sumber entri mendukung."
       },
       {
-        "id": "PARENT-007",
         "ids": [
           "FT-004",
           "FT-296",
@@ -908,21 +913,22 @@
         ],
         "parent_name": "中秋节",
         "classification": "parent_festival_and_local_mid_autumn_customs",
+        "rationale": "FT-296 中秋博饼 adalah permainan khas Xiamen/Minnan yang berlangsung saat Mid-Autumn, sedangkan FT-297 佛山秋色 adalah perayaan arak-arakan lokal Foshan pada periode musim gugur sekitar Mid-Autumn. Keduanya merupakan praktik regional berbeda, bukan duplikasi FT-004 atau satu sama lain.",
         "recommendation": "Pertahankan tradisi lokal dan hubungkan ke FT-004 sebagai festival induk."
       },
       {
-        "id": "PARENT-008",
         "ids": [
           "FT-006",
           "FT-290"
         ],
         "parent_name": "元宵节",
         "classification": "parent_festival_and_regional_hakka_customs",
+        "rationale": "FT-290 闽西客家元宵节庆 adalah rangkaian perayaan Yuanxiao masyarakat Hakka di Fujian barat, dengan prosesi dan bentuk lokal yang beragam. Ia merupakan cakupan regional yang lebih terperinci dari konteks 元宵节.",
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 184,
-    "semantic_review_status": "targeted_review_extended_through_FT-080_with_gaps"
+    "reviewed_id_count": 197,
+    "semantic_review_status": "targeted_review_extended_through_FT-095_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -932,6 +938,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 184 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-066–FT-071 dan FT-077–FT-080; FT-072–FT-076 telah diperiksa sebelumnya. Ini bukan sertifikasi audit menyeluruh.",
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 197 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-081–FT-089, FT-091, dan FT-093–FT-095. FT-090 dan FT-092 telah diperiksa sebelumnya; masih ada ID berlubang yang belum diperiksa. Ini bukan sertifikasi audit menyeluruh.",
   "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, terutama hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
 }
