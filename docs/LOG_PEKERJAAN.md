@@ -260,3 +260,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-367 menggunakan bentuk belajar 蚂拐 agar pinyin mǎ guǎi dan jumlah suku kata konsisten; ejaan resmi dengan karakter langka 蚂虫另 dicatat dalam `catatan` dan `sumber_ref`.
 - Validasi: JSON sah; 5 ID berurutan dan unik; 3 contoh serta 3 kata kunci per entri; 4 kegiatan per entri; tema sesuai daftar Bagian 3; jumlah Hanzi/pinyin pada contoh dan kata kunci cocok; sumber URL tersedia; seluruh tanggal lunar mengikuti aturan penetapan waktu. Tidak ada prompt, batch historis, register duplikasi, `main`, atau repo `mandarin_app` yang diubah.
 - Commit data terakhir: `ec255a568e1c7bdf1be57ee3f5d8018c05844a51`.
+
+
+## 2026-12-13 — Pembuatan FT Batch 75 (FT-371–FT-375)
+- Setelah persetujuan pengguna atas lima kandidat, dibuat `FT/batch_75_hasil.json` berisi: 春节（行花街） (FT-371), 俄罗斯族巴斯克节 (FT-372), 诺茹孜节 (FT-373), 江孜达玛节 (FT-374), dan 塔塔尔族撒班节 (FT-375).
+- Sumber utama seluruh entri adalah dokumentasi resmi 中国非物质文化遗产网. Kandidat dipilih setelah pemeriksaan nama terhadap register/batch terdahulu; pemeriksaan nama bukan klaim bahwa seluruh kemungkinan relasi semantik telah habis.
+- Penanggalan mengikuti dasar tradisi: FT-371 腊月廿八 sebagai awal rentang hingga 除夕; FT-372 null karena mengikuti kalender Paskah Ortodoks; FT-373 null karena mengikuti kalender Kazakh dan ekuinoks musim semi; FT-374 null karena tanggalnya memakai kalender Tibet; FT-375 null karena jadwal bervariasi dan sumber mencatat bentuk regional yang berbeda.
+- Makanan hanya dicatat bila sumber menyebut hidangan tertentu: FT-372 古里契; FT-373 诺茹孜饭、熏马肠、熏肉. Entri lain dibiarkan kosong karena sumber yang digunakan tidak mengidentifikasi hidangan festival tertentu secara memadai.
+- Validasi teknis pasca-koreksi: JSON berhasil diparse; lima ID FT-371–FT-375 unik dan berurutan; tiap entri memiliki tiga contoh, tiga kata kunci, dan empat kegiatan dengan nama daerah; tema menggunakan 1–3 nilai resmi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada contoh dan kata kunci; sumber URL tersedia.
+- Commit pembuatan data: `8358767c76484c029e49dbface0383da6649d2fc`. Koreksi pinyin dan tema: `6c724c3e14e39e0d19d51b61f156b7f7e1cb3a83`. Blob batch terakhir: `dbf051eccf3b3ac219b7cb22739035883e896519`.
+- Tidak ada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
+- Status: Batch 75 telah dibuat dan lolos pemeriksaan teknis dasar. Pemeriksaan teknis tidak menggantikan verifikasi isi selektif terhadap klaim budaya.
