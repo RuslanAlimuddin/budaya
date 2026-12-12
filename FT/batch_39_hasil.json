@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-191",
+      "kategori": "FT",
+      "hanzi": "火宫殿庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "huǒ gōng diàn miào huì",
+      "arti_harfiah": "Pekan Kuil Huogongdian",
+      "makna": "Tradisi pekan kuil di Changsha yang berpusat pada penghormatan kepada 火神祝融. Kegiatan menggabungkan ritual api, opera Xiang, pertunjukan rakyat, kerajinan, dan kuliner khas Hunan. Huogongdian juga berkembang menjadi ruang perdagangan dan budaya makanan.",
+      "asal_usul": "Pemujaan api menjadi dasar tradisi ini. Catatan sejarah lokal tentang Kuil Dewa Api tercantum dalam sumber sejarah Changsha sejak masa Ming dan Qing. Kegiatan kuil kemudian berkembang menjadi pertemuan rakyat yang memadukan upacara, hiburan, dan perdagangan.",
+      "contoh": [
+        {
+          "hanzi": "长沙火宫殿庙会历史悠久。",
+          "pinyin": "cháng shā huǒ gōng diàn miào huì lì shǐ yōu jiǔ",
+          "id": "Pekan Kuil Huogongdian di Changsha memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "人们祭拜火神祝融。",
+          "pinyin": "rén men jì bài huǒ shén zhù róng",
+          "id": "Masyarakat memberi penghormatan kepada Dewa Api Zhurong."
+        },
+        {
+          "hanzi": "庙会上有湘剧和民间杂耍。",
+          "pinyin": "miào huì shàng yǒu xiāng jù hé mín jiān zá shuǎ",
+          "id": "Di pekan kuil terdapat opera Xiang dan atraksi rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "火神",
+          "pinyin": "huǒ shén",
+          "id": "Dewa Api yang menjadi pusat penghormatan tradisi."
+        },
+        {
+          "hanzi": "祝融",
+          "pinyin": "zhù róng",
+          "id": "Figur mitologis yang dihormati sebagai Dewa Api."
+        },
+        {
+          "hanzi": "湘剧",
+          "pinyin": "xiāng jù",
+          "id": "Opera tradisional Hunan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pekan kuil tradisional utama berlangsung pada 六月廿三, hari peringatan Dewa Api menurut kalender lunar. Festival Tahun Baru yang kini diselenggarakan di lokasi yang sama merupakan program musiman kontemporer dan tidak boleh disamakan dengan tanggal tradisional utama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "湖南省人民政府, 长沙火宫殿庙会: https://www.hunan.gov.cn/jxxx/hxwh/gms/201711/t20171111_4685336.html ; 湖南省人民政府, 长沙老字号之：火宫殿: https://www.hunan.gov.cn/jxxx/hxwh/cwd/201711/t20171111_4685378.html ; 中国非物质文化遗产网, 庙会（火宫殿庙会）: https://www.ihchina.cn/project_details/15126.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月廿三",
+      "tanggal_masehi_kira_kira": "Hari ke-23 bulan keenam kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer menghubungkan pemujaan api dengan 祝融 sebagai figur penguasa api dalam tradisi Tiongkok kuno. Hubungan mitologis ini menjelaskan keyakinan masyarakat, bukan bukti sejarah tentang keberadaan figur tersebut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dan kelompok masyarakat mengadakan ritual penghormatan kepada 火神 di kompleks kuil.",
+          "daerah": "火宫殿, 坡子街, Tianxin, Changsha, Hunan"
+        },
+        {
+          "kegiatan": "Panggung menampilkan opera 湘剧, lagu rakyat, cerita lisan, dan pertunjukan akrobat.",
+          "daerah": "Kompleks Huogongdian, Changsha, Hunan"
+        },
+        {
+          "kegiatan": "Perajin memperagakan pembuatan figur adonan, kerajinan kertas, dan permainan rakyat.",
+          "daerah": "Kompleks Huogongdian, Changsha, Hunan"
+        },
+        {
+          "kegiatan": "Pedagang dan rumah makan menyajikan jajanan serta produk kuliner khas Changsha.",
+          "daerah": "Kawasan Huogongdian dan Pozi Street, Changsha, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "臭豆腐",
+          "pinyin": "chòu dòu fu",
+          "id": "Tahu fermentasi yang digoreng dan disajikan dengan saus pedas; salah satu jajanan ikonik Changsha.",
+          "daerah": "Changsha, Hunan"
+        },
+        {
+          "hanzi": "姊妹团子",
+          "pinyin": "zǐ mèi tuán zi",
+          "id": "Kue ketan kukus tradisional yang dikenal sebagai jajanan lama Huogongdian.",
+          "daerah": "Huogongdian, Changsha, Hunan"
+        },
+        {
+          "hanzi": "红烧蹄花",
+          "pinyin": "hóng shāo tí huā",
+          "id": "Olahan kaki babi yang dimasak perlahan dengan bumbu; dikenal dalam kuliner Changsha.",
+          "daerah": "Changsha, Hunan"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan bagaimana pemujaan api, seni pertunjukan, perdagangan, dan makanan membentuk ruang budaya bersama. Makna perlindungan api merupakan keyakinan historis masyarakat.",
+      "variasi_daerah": "火宫殿庙会 berpusat di Changsha. Tanggal tradisional 六月廿三 perlu dibedakan dari acara tematik Tahun Baru yang diselenggarakan pada masa kini."
+    },
+    {
+      "id": "FT-192",
+      "kategori": "FT",
+      "hanzi": "河上龙灯胜会",
+      "hanzi_tradisional": null,
+      "pinyin": "hé shàng lóng dēng shèng huì",
+      "arti_harfiah": "Perayaan Besar Lampion Naga Heshang",
+      "makna": "Perayaan Festival Lentera di Heshang, Xiaoshan, Hangzhou, yang menampilkan naga panjang berbentuk papan, lampion, 马灯, 高照, serta rangkaian ritual pembukaan dan penutupan. Setiap bagian papan naga secara simbolis dikaitkan dengan satu anggota laki-laki keluarga atau komunitas.",
+      "asal_usul": "Tradisi ini ditelusuri hingga masa Shaoxing pada Dinasti Song Selatan. Tradisi pembuatan dan pengusungan naga papan diwariskan oleh perajin serta penyelenggara lokal, dengan organisasi warga yang mengatur persiapan dan jalannya perayaan.",
+      "contoh": [
+        {
+          "hanzi": "河上龙灯胜会在元宵节举行。",
+          "pinyin": "hé shàng lóng dēng shèng huì zài yuán xiāo jié jǔ xíng",
+          "id": "Perayaan Lampion Naga Heshang diselenggarakan pada Festival Lentera."
+        },
+        {
+          "hanzi": "村民一起制作板龙。",
+          "pinyin": "cūn mín yì qǐ zhì zuò bǎn lóng",
+          "id": "Warga desa bersama-sama membuat naga papan."
+        },
+        {
+          "hanzi": "龙灯在街上巡游五天。",
+          "pinyin": "lóng dēng zài jiē shàng xún yóu wǔ tiān",
+          "id": "Lampion naga berarak di jalan selama lima hari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "板龙",
+          "pinyin": "bǎn lóng",
+          "id": "Naga panjang yang tubuhnya tersusun dari papan-papan bersegmen."
+        },
+        {
+          "hanzi": "开光大典",
+          "pinyin": "kāi guāng dà diǎn",
+          "id": "Upacara pembukaan dan pemberian makna sakral pada lampion naga."
+        },
+        {
+          "hanzi": "化灯",
+          "pinyin": "huà dēng",
+          "id": "Ritual penutupan dengan membakar bagian naga atau lampion."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian utama berlangsung selama lima hari pada sekitar 元宵节. Upacara pembukaan 开光大典 dilaksanakan 正月初五; prosesi penutupan 化灯 berlangsung pada akhir rangkaian. Karena tanggal keseluruhan tidak hanya satu hari, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（河上龙灯胜会）: https://www.ihchina.cn/project_details/15085 ; 中国非物质文化遗产网, 傅叶茂（代表性传承人）: https://www.ihchina.cn/ccr_detail/3725.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Rangkaian lima hari berlangsung di sekitar Festival Lentera, dengan pembukaan pada hari ke-5 bulan pertama lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Makna naga sebagai lambang kemakmuran dan kelangsungan keluarga merupakan penafsiran simbolik masyarakat. Penjelasan tentang satu segmen naga yang mewakili seorang laki-laki adalah bagian dari tradisi lokal, bukan aturan universal budaya naga Tiongkok.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Perajin membuat kepala, ekor, dan segmen-segmen papan naga dengan teknik pertukangan dan hiasan tradisional.",
+          "daerah": "Xitou Village, Heshang, Xiaoshan, Hangzhou, Zhejiang"
+        },
+        {
+          "kegiatan": "Penyelenggara mengadakan 开光大典 sebelum naga dibawa keluar untuk perayaan.",
+          "daerah": "Xitou Village, Heshang, Xiaoshan, Hangzhou, Zhejiang"
+        },
+        {
+          "kegiatan": "Rombongan mengarak 板龙 bersama 马灯 dan 高照 selama rangkaian Festival Lentera.",
+          "daerah": "Heshang Town, Xiaoshan, Hangzhou, Zhejiang"
+        },
+        {
+          "kegiatan": "Pada penutupan, peserta menjalankan 化灯 dengan membakar kepala dan bagian naga di sungai sebagai simbol mengantarkan naga kembali ke langit.",
+          "daerah": "Sungai di Heshang, Xiaoshan, Hangzhou, Zhejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "萧山萝卜干",
+          "pinyin": "xiāo shān luó bo gān",
+          "id": "Lobak asin kering khas Xiaoshan yang sering menjadi pendamping hidangan.",
+          "daerah": "Xiaoshan, Hangzhou, Zhejiang"
+        },
+        {
+          "hanzi": "杭州小笼包",
+          "pinyin": "háng zhōu xiǎo lóng bāo",
+          "id": "Pangsit kukus berisi daging dan kuah yang dikenal di Hangzhou.",
+          "daerah": "Hangzhou, Zhejiang"
+        },
+        {
+          "hanzi": "片儿川",
+          "pinyin": "piàn ér chuān",
+          "id": "Mi kuah Hangzhou dengan sayuran asin, rebung, dan irisan daging.",
+          "daerah": "Hangzhou, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menonjolkan gotong royong, keterampilan perajin, dan identitas kampung. Bentuk naga yang panjang menjadi lambang harapan akan kemakmuran serta kesinambungan komunitas.",
+      "variasi_daerah": "河上龙灯胜会 berpusat di Xitou Village, Heshang, Xiaoshan. Bentuk naga papan dan urutan ritualnya merupakan ciri setempat, bukan bentuk umum semua perayaan naga."
+    },
+    {
+      "id": "FT-193",
+      "kategori": "FT",
+      "hanzi": "淄博花灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "zī bó huā dēng huì",
+      "arti_harfiah": "Festival Lampion Zibo",
+      "makna": "Perayaan Festival Lentera di Zibo, Shandong, yang dikenal dengan kegiatan 闹花灯. Ciri khasnya meliputi lampion kendaraan, lampion kotak, susunan 九曲黄河灯, pertunjukan 五音戏, 打铁花, serta permainan rakyat dan pasar makanan.",
+      "asal_usul": "Sumber warisan budaya menghubungkan asal-usul tradisi ini dengan budaya agraris dan pemeliharaan ulat sutra di wilayah tengah Shandong. Kebiasaan membawa lampion pada malam bulan purnama bulan pertama berkembang menjadi kegiatan menyambut musim semi dan memohon kesejahteraan keluarga.",
+      "contoh": [
+        {
+          "hanzi": "淄博花灯会每年庆祝元宵节。",
+          "pinyin": "zī bó huā dēng huì měi nián qìng zhù yuán xiāo jié",
+          "id": "Festival Lampion Zibo merayakan Festival Lentera setiap tahun."
+        },
+        {
+          "hanzi": "街上挂满了彩色花灯。",
+          "pinyin": "jiē shàng guà mǎn le cǎi sè huā dēng",
+          "id": "Jalanan dipenuhi lampion berwarna-warni."
+        },
+        {
+          "hanzi": "人们一边赏灯一边看表演。",
+          "pinyin": "rén men yì biān shǎng dēng yì biān kàn biǎo yǎn",
+          "id": "Masyarakat menikmati lampion sambil menonton pertunjukan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "闹花灯",
+          "pinyin": "nào huā dēng",
+          "id": "Kegiatan meramaikan Festival Lentera dengan memasang dan menikmati lampion."
+        },
+        {
+          "hanzi": "九曲黄河灯",
+          "pinyin": "jiǔ qū huáng hé dēng",
+          "id": "Susunan lampion berliku yang dilalui atau dinikmati peserta."
+        },
+        {
+          "hanzi": "打铁花",
+          "pinyin": "dǎ tiě huā",
+          "id": "Pertunjukan percikan logam cair yang menghasilkan pola cahaya di udara."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival biasanya berlangsung tiga hari, dari 正月十四 hingga 正月十六, dengan puncak pada 元宵节 正月十五. Karena mencakup beberapa tanggal, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（淄博花灯会）: https://www.ihchina.cn/project_details/15087/ ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal 14–16 bulan pertama kalender lunar; puncak pada tanggal 15 saat Festival Lentera. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer setempat mengaitkan cahaya lampion dengan harapan agar keluarga memperoleh keturunan dan kemakmuran, melalui permainan bunyi antara 灯 dan 丁. Ini adalah penafsiran simbolik, bukan asal-usul tunggal yang dapat dipastikan secara historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga memasang dan menikmati berbagai lampion, termasuk 车子灯 dan 盒子灯.",
+          "daerah": "Zhangdian dan kawasan kota Zibo, Shandong"
+        },
+        {
+          "kegiatan": "Peserta memasuki atau menyaksikan susunan lampion 九曲黄河灯.",
+          "daerah": "Area perayaan Festival Lentera, Zibo, Shandong"
+        },
+        {
+          "kegiatan": "Kelompok seni menampilkan 五音戏, 打铁花, serta pertunjukan tradisional lainnya.",
+          "daerah": "Zibo, Shandong"
+        },
+        {
+          "kegiatan": "Pasar malam dan pedagang jajanan membuka lapak selama perayaan.",
+          "daerah": "Zhangdian, Zibo, Shandong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "周村烧饼",
+          "pinyin": "zhōu cūn shāo bǐng",
+          "id": "Biskuit tipis renyah bertabur wijen yang menjadi produk terkenal Zibo.",
+          "daerah": "Zhoucun, Zibo, Shandong"
+        },
+        {
+          "hanzi": "博山酥锅",
+          "pinyin": "bó shān sū guō",
+          "id": "Hidangan rebus berlapis dengan sayuran dan daging yang dimasak lama.",
+          "daerah": "Boshan, Zibo, Shandong"
+        },
+        {
+          "hanzi": "豆腐箱",
+          "pinyin": "dòu fu xiāng",
+          "id": "Tahu goreng berongga yang diisi campuran daging dan bahan lain.",
+          "daerah": "Boshan, Zibo, Shandong"
+        }
+      ],
+      "makna_filosofis": "Lampion menjadi simbol cahaya, harapan, dan kebersamaan pada awal tahun. Pertunjukan serta pasar mempertemukan seni tradisional, keluarga, dan kehidupan ekonomi kota.",
+      "variasi_daerah": "淄博花灯会 tersebar dengan pusat kegiatan di Zhangdian dan wilayah Zibo. Ragam lampion dan pertunjukan dapat berubah menurut penyelenggara dan tahun."
+    },
+    {
+      "id": "FT-194",
+      "kategori": "FT",
+      "hanzi": "彬县灯山会",
+      "hanzi_tradisional": null,
+      "pinyin": "bīn xiàn dēng shān huì",
+      "arti_harfiah": "Perayaan Gunung Lampion Binxian",
+      "makna": "Tradisi Festival Lentera di Huaguoshan, Shu帘村, Binzhou, Shaanxi, yang menyalakan ratusan hingga ribuan lampu minyak pada lubang-lubang yang dibuat di permukaan tebing. Susunan cahaya membentuk gambar bangunan, menara, bintang, dan pola simbolik yang terlihat dari kejauhan.",
+      "asal_usul": "Wilayah Binzhou memiliki tradisi kuil yang tercatat dalam sejarah lokal sejak masa Tang. Susunan 灯山 yang dikenal sekarang diperluas pada masa Ming, lalu organisasi warga menjaga urutan penyalaan dan pewarisan tugas antargenerasi.",
+      "contoh": [
+        {
+          "hanzi": "彬县灯山会在正月十五举行。",
+          "pinyin": "bīn xiàn dēng shān huì zài zhēng yuè shí wǔ jǔ xíng",
+          "id": "Perayaan Gunung Lampion Binxian berlangsung pada hari kelima belas bulan pertama lunar."
+        },
+        {
+          "hanzi": "村民点亮山崖上的油灯。",
+          "pinyin": "cūn mín diǎn liàng shān yá shàng de yóu dēng",
+          "id": "Warga menyalakan lampu minyak di tebing gunung."
+        },
+        {
+          "hanzi": "灯光组成各种美丽的图案。",
+          "pinyin": "dēng guāng zǔ chéng gè zhǒng měi lì de tú àn",
+          "id": "Cahaya lampu membentuk berbagai pola yang indah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灯山",
+          "pinyin": "dēng shān",
+          "id": "Susunan lampu pada permukaan bukit atau tebing yang membentuk pola besar."
+        },
+        {
+          "hanzi": "灯窝",
+          "pinyin": "dēng wō",
+          "id": "Lubang pada batu atau tebing yang menjadi tempat meletakkan lampu."
+        },
+        {
+          "hanzi": "点灯山",
+          "pinyin": "diǎn dēng shān",
+          "id": "Ritual menyalakan lampu pada susunan tebing."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dilaksanakan pada 元宵节, yaitu 正月十五. Penanggalan Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（彬县灯山会）: https://www.ihchina.cn/art/detail/id/15088.html ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan pertama kalender lunar, saat Festival Lentera; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi ini tidak memiliki satu legenda asal-usul yang perlu dianggap pasti. Makna gambar lampu dan penghormatan kepada figur keagamaan mengikuti penjelasan ritual serta ingatan masyarakat setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membersihkan dan menyiapkan lubang lampu pada permukaan tebing sebelum perayaan.",
+          "daerah": "Huaguoshan, Shu帘村, Binzhou, Shaanxi"
+        },
+        {
+          "kegiatan": "Penduduk bergiliran mengorganisasi kegiatan dan menyiapkan lampu minyak serta sumbu.",
+          "daerah": "Shu帘村, Binzhou, Shaanxi"
+        },
+        {
+          "kegiatan": "Peserta menjalankan ritual penghormatan dan menyalakan lampu sesuai urutan tradisional pada malam 元宵节.",
+          "daerah": "Huaguoshan, Shu帘村, Binzhou, Shaanxi"
+        },
+        {
+          "kegiatan": "Lampu membentuk gambar seperti kuil, 雷峰塔, 北斗七星, tandu, dan gerbang hias di permukaan tebing.",
+          "daerah": "Tebing Huaguoshan, Binzhou, Shaanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "彬州御面",
+          "pinyin": "bīn zhōu yù miàn",
+          "id": "Olahan mi atau lembaran pati gandum yang disajikan dengan bumbu khas Binzhou.",
+          "daerah": "Binzhou, Shaanxi"
+        },
+        {
+          "hanzi": "荞面饸饹",
+          "pinyin": "qiáo miàn hé le",
+          "id": "Mi soba yang ditekan melalui cetakan dan disajikan dengan kuah atau saus.",
+          "daerah": "Binzhou dan Guanzhong, Shaanxi"
+        },
+        {
+          "hanzi": "油糕",
+          "pinyin": "yóu gāo",
+          "id": "Kue tepung yang digoreng dan dikenal dalam kuliner Shaanxi utara.",
+          "daerah": "Shaanxi"
+        }
+      ],
+      "makna_filosofis": "Pola cahaya pada tebing menunjukkan kecakapan teknis dan kerja kolektif masyarakat. Tradisi ini menggabungkan seni visual, keyakinan, dan pembagian tanggung jawab antarkeluarga.",
+      "variasi_daerah": "彬县灯山会 berpusat di Huaguoshan, Shu帘村. Bentuk lubang lampu dan gambar yang disusun merupakan ciri lokasi tersebut, bukan praktik umum semua festival lampion."
+    },
+    {
+      "id": "FT-195",
+      "kategori": "FT",
+      "hanzi": "茅山会船",
+      "hanzi_tradisional": null,
+      "pinyin": "máo shān huì chuán",
+      "arti_harfiah": "Pertemuan Perahu Maoshan",
+      "makna": "Tradisi 清明 di Maoshan, Xinghua, Jiangsu, yang menggabungkan prosesi perahu, penghormatan kepada orang-orang yang gugur dalam konflik masa lalu, dan pertunjukan keterampilan mengemudikan perahu dengan galah. Perahu-perahu dihias bendera dan bergerak bersama di jaringan sungai setempat.",
+      "asal_usul": "Tradisi ini memiliki sejarah lebih dari 800 tahun dan dikaitkan dengan peristiwa pertempuran pada masa Song Selatan. Masyarakat kemudian memperingati para korban dengan berlayar menuju lokasi pemakaman dan medan perang lama untuk memberikan persembahan.",
+      "contoh": [
+        {
+          "hanzi": "茅山会船在清明节举行。",
+          "pinyin": "máo shān huì chuán zài qīng míng jié jǔ xíng",
+          "id": "Pertemuan Perahu Maoshan berlangsung pada Festival Qingming."
+        },
+        {
+          "hanzi": "村民撑船祭奠阵亡者。",
+          "pinyin": "cūn mín chēng chuán jì diàn zhèn wáng zhě",
+          "id": "Warga mengayuh perahu untuk mengenang mereka yang gugur."
+        },
+        {
+          "hanzi": "河面上有许多彩旗和船只。",
+          "pinyin": "hé miàn shàng yǒu xǔ duō cǎi qí hé chuán zhī",
+          "id": "Di permukaan sungai terdapat banyak bendera warna-warni dan perahu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "会船",
+          "pinyin": "huì chuán",
+          "id": "Pertemuan sejumlah perahu yang digerakkan bersama dalam acara tradisional."
+        },
+        {
+          "hanzi": "撑篙",
+          "pinyin": "chēng gāo",
+          "id": "Menggerakkan perahu dengan mendorong dasar sungai menggunakan galah."
+        },
+        {
+          "hanzi": "洒麦饭",
+          "pinyin": "sǎ mài fàn",
+          "id": "Menaburkan makanan berbahan biji-bijian sebagai bagian dari ritual penghormatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan inti berlangsung pada 清明节 dan persiapannya dimulai sekitar sepuluh hari sebelumnya. Qingming ditentukan oleh 节气 dalam kalender matahari, bukan tanggal lunar tetap; karena itu tanggal_lunar wajib null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 清明节（茅山会船）: https://www.ihchina.cn/project_details/14910.html ; 江苏省人民政府, 兴化：茅山会船激情上演: https://www.jiangsu.gov.cn/art/2025/4/5/art_84347_11534411.html ; 兴化市人民政府, 江苏兴化：旗幡如海锣鼓喧 千年会船续乡魂: https://www.xinghua.gov.cn/ztzl/gjlswhmczt/rwxh/art/2025/art_419234781.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar awal April, pada periode Qingming menurut kalender matahari; tanggal tepat berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer mengaitkan tradisi ini dengan penghormatan kepada pasukan dan warga yang gugur dalam berbagai konflik di kawasan tersebut. Hubungan dengan tiap peristiwa sejarah perlu dibaca menurut dokumentasi lokal dan tidak menyamakan seluruh korban dari masa yang berbeda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga desa membentuk kelompok perahu, menyiapkan galah, memasang bendera, dan menghias perahu sebelum hari Qingming.",
+          "daerah": "Maoshan Town, Xinghua, Jiangsu"
+        },
+        {
+          "kegiatan": "Pada pagi Qingming, rombongan berlayar menuju kawasan pemakaman lama dan lokasi pertempuran untuk memberikan persembahan.",
+          "daerah": "Tanggang River dan kawasan pemakaman lama, Maoshan, Xinghua"
+        },
+        {
+          "kegiatan": "Peserta menaburkan 麦饭, menuangkan arak persembahan, membakar kertas ritual, dan memberi penghormatan kepada para korban.",
+          "daerah": "Kawasan祭祀口 di Tanggang River, Xinghua, Jiangsu"
+        },
+        {
+          "kegiatan": "Setelah ritual, perahu bergerak di Xidahe untuk memperagakan formasi dan keterampilan mengemudi dengan galah.",
+          "daerah": "Xidahe, Maoshan Village, Dainan, Xinghua, Jiangsu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "兴化鱼圆",
+          "pinyin": "xīng huà yú yuán",
+          "id": "Bola ikan khas kawasan perairan Xinghua.",
+          "daerah": "Xinghua, Jiangsu"
+        },
+        {
+          "hanzi": "兴化大闸蟹",
+          "pinyin": "xīng huà dà zhá xiè",
+          "id": "Kepiting air tawar yang menjadi produk pangan terkenal kawasan Xinghua.",
+          "daerah": "Danau dan perairan Xinghua, Jiangsu"
+        },
+        {
+          "hanzi": "兴化米糕",
+          "pinyin": "xīng huà mǐ gāo",
+          "id": "Kue beras tradisional yang dikenal dalam kuliner lokal.",
+          "daerah": "Xinghua, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menekankan penghormatan terhadap korban perang, solidaritas antardesa, dan kerja sama kolektif. Perahu menjadi sarana ritual sekaligus lambang ingatan sejarah serta identitas masyarakat perairan.",
+      "variasi_daerah": "茅山会船 berpusat di Maoshan, Xinghua, dan berbeda dari 溱潼会船 meskipun keduanya memiliki akar tradisi serupa. Waktu persiapan, lokasi ritual, dan bentuk prosesi dapat bervariasi menurut desa."
+    }
+  ]
+}
