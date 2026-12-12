@@ -338,6 +338,40 @@
       "classification": "shared_calendar_date_distinct_communities",
       "rationale": "FT-014 mencatat 三月三 secara umum, sedangkan FT-058/FT-220 mencatat perayaan masyarakat She dan FT-090 mencatat tradisi masyarakat Li. Kesamaan tanggal tidak cukup untuk menyatukan tradisi lintas komunitas.",
       "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
+    },
+    {
+      "ids": [
+        "FT-003",
+        "FT-286",
+        "FT-287",
+        "FT-288",
+        "FT-289"
+      ],
+      "parent_name": "端午节",
+      "classification": "parent_festival_and_local_dragon_boat_customs",
+      "rationale": "FT-286 西塞神舟会、FT-287 罗店划龙船习俗、FT-288 安海嗦啰嗹习俗, dan FT-289 蒋村龙舟胜会 adalah tradisi lokal yang berkaitan dengan perahu naga atau ritual air pada periode budaya端午. Masing-masing memiliki lokasi, bentuk prosesi, komunitas, dan identitas dokumentasi sendiri.",
+      "recommendation": "Pertahankan setiap tradisi lokal; tautkan ke FT-003 sebagai konteks festival kalender bila tanggal dan sumber entri mendukung."
+    },
+    {
+      "ids": [
+        "FT-004",
+        "FT-296",
+        "FT-297"
+      ],
+      "parent_name": "中秋节",
+      "classification": "parent_festival_and_local_mid_autumn_customs",
+      "rationale": "FT-296 中秋博饼 adalah permainan khas Xiamen/Minnan yang berlangsung saat Mid-Autumn, sedangkan FT-297 佛山秋色 adalah perayaan arak-arakan lokal Foshan pada periode musim gugur sekitar Mid-Autumn. Keduanya merupakan praktik regional berbeda, bukan duplikasi FT-004 atau satu sama lain.",
+      "recommendation": "Pertahankan tradisi lokal dan hubungkan ke FT-004 sebagai festival induk."
+    },
+    {
+      "ids": [
+        "FT-006",
+        "FT-290"
+      ],
+      "parent_name": "元宵节",
+      "classification": "parent_festival_and_regional_hakka_customs",
+      "rationale": "FT-290 闽西客家元宵节庆 adalah rangkaian perayaan Yuanxiao masyarakat Hakka di Fujian barat, dengan prosesi dan bentuk lokal yang beragam. Ia merupakan cakupan regional yang lebih terperinci dari konteks 元宵节.",
+      "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
     }
   ],
   "semantic_review": {
@@ -367,7 +401,14 @@
       "FT-256",
       "FT-258",
       "FT-259",
-      "FT-276"
+      "FT-276",
+      "FT-286",
+      "FT-287",
+      "FT-288",
+      "FT-289",
+      "FT-290",
+      "FT-296",
+      "FT-297"
     ],
     "cases": [
       {
@@ -538,13 +579,66 @@
         "confidence": "tinggi",
         "rationale": "Hari ketiga bulan ketiga lunar menjadi tanggal berbagai tradisi. FT-058 adalah perayaan She, FT-090 tradisi Li, FT-254 ritual lokal Gelao untuk 婆王, dan FT-014 menjelaskan tradisi 三月三 secara umum. Kesamaan tanggal tidak membuktikan satu festival.",
         "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas."
+      },
+      {
+        "relation_id": "SEM-012",
+        "ids": [
+          "FT-003",
+          "FT-286",
+          "FT-287",
+          "FT-288",
+          "FT-289"
+        ],
+        "names": [
+          "端午节",
+          "西塞神舟会",
+          "罗店划龙船习俗",
+          "安海嗦啰嗹习俗",
+          "蒋村龙舟胜会"
+        ],
+        "classification": "parent_festival_and_local_dragon_boat_customs",
+        "confidence": "menengah-tinggi",
+        "rationale": "Keempat tradisi lokal berada dalam lingkup budaya perahu naga atau ritual air yang berkaitan dengan musim 端午, tetapi memiliki lokasi dan bentuk upacara tersendiri. Kesamaan musim dan tema tidak menjadikannya satu identitas.",
+        "recommendation": "Pertahankan masing-masing tradisi dan tautkan ke FT-003 sebagai konteks kalender."
+      },
+      {
+        "relation_id": "SEM-013",
+        "ids": [
+          "FT-004",
+          "FT-296",
+          "FT-297"
+        ],
+        "names": [
+          "中秋节",
+          "中秋博饼",
+          "佛山秋色"
+        ],
+        "classification": "parent_festival_and_local_mid_autumn_customs",
+        "confidence": "menengah-tinggi",
+        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain.",
+        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004."
+      },
+      {
+        "relation_id": "SEM-014",
+        "ids": [
+          "FT-006",
+          "FT-290"
+        ],
+        "names": [
+          "元宵节",
+          "闽西客家元宵节庆"
+        ],
+        "classification": "parent_festival_and_regional_variant",
+        "confidence": "tinggi",
+        "rationale": "FT-290 mendokumentasikan bentuk perayaan Yuanxiao khas masyarakat Hakka di Fujian barat. Hubungannya adalah festival umum dan bentuk regional, bukan duplikasi yang perlu dihapus.",
+        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
       }
     ],
     "conclusion": {
       "additional_high_confidence_duplicates_confirmed": 0,
-      "parent_or_local_variant_relations": 2,
+      "parent_or_local_variant_relations": 5,
       "similar_but_distinct_relations": 9,
-      "note": "Dalam kelompok yang diperiksa pada tahap ini, tidak ditemukan pasangan baru yang cukup bukti untuk dinyatakan sebagai duplikasi identitas tambahan. Ditemukan dua hubungan festival induk/varian lokal dan sembilan kelompok kemiripan yang harus tetap dipisahkan."
+      "note": "Dalam kelompok nama dan tema yang diperiksa, tidak ditemukan pasangan baru yang cukup bukti untuk dinyatakan sebagai duplikasi identitas tambahan. Terdapat lima hubungan festival induk/varian lokal dan sembilan kelompok kemiripan yang harus tetap dipisahkan."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
