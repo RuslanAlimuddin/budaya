@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-261",
+      "kategori": "FT",
+      "hanzi": "五大连池药泉会",
+      "hanzi_tradisional": null,
+      "pinyin": "wǔ dà lián chí yào quán huì",
+      "arti_harfiah": "Perayaan Mata Air Obat Wudalianchi",
+      "makna": "五大连池药泉会, juga disebut 圣水节, adalah perayaan rakyat di kawasan Wudalianchi, Heilongjiang. Perayaan ini melibatkan masyarakat Daur, Ewenki, Mongol, Manchu, dan Han. Isinya memadukan penghormatan kepada alam, ritual mata air, pertunjukan rakyat, dan kegiatan rekreasi. Karena melibatkan beberapa komunitas, perayaan ini tidak tepat disebut festival eksklusif satu kelompok etnis.",
+      "asal_usul": "Menurut dokumentasi pemerintah provinsi, tradisi ini dikaitkan dengan kisah pemburu Daur yang menemukan mata air mineral di kaki Yaquanshan lebih dari dua ratus tahun lalu. Masyarakat kemudian mengadakan kegiatan tahunan di sekitar mata air. Kisah penemuan tersebut adalah asal-usul tradisi yang dicatat secara lokal, bukan bukti medis mengenai khasiat air.",
+      "contoh": [
+        {
+          "hanzi": "药泉会在五大连池举行。",
+          "pinyin": "yào quán huì zài wǔ dà lián chí jǔ xíng",
+          "id": "Perayaan Mata Air Obat diadakan di Wudalianchi."
+        },
+        {
+          "hanzi": "人们在泉水边参加民俗活动。",
+          "pinyin": "rén men zài quán shuǐ biān cān jiā mín sú huó dòng",
+          "id": "Orang-orang mengikuti kegiatan rakyat di tepi mata air."
+        },
+        {
+          "hanzi": "这个节日融合了多种文化。",
+          "pinyin": "zhè ge jié rì róng hé le duō zhǒng wén huà",
+          "id": "Perayaan ini memadukan beragam budaya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "药泉会",
+          "pinyin": "yào quán huì",
+          "id": "Perayaan mata air obat."
+        },
+        {
+          "hanzi": "圣水节",
+          "pinyin": "shèng shuǐ jié",
+          "id": "Festival Air Suci."
+        },
+        {
+          "hanzi": "五大连池",
+          "pinyin": "wǔ dà lián chí",
+          "id": "Kawasan danau vulkanik di Heilongjiang."
+        }
+      ],
+      "tema": [
+        "alam",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Diselenggarakan sekitar Festival Duanwu, pada tanggal empat hingga enam bulan kelima lunar menurut catatan provinsi. Program masa kini mencakup berbagai atraksi dan pertunjukan; kegiatan wisata kontemporer jangan dianggap seluruhnya sebagai unsur ritual lama. Klaim khasiat medis air mineral tidak disimpulkan dari catatan festival.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初四至初六（端午节前后）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Catatan lokal menghubungkan perayaan dengan penemuan mata air mineral oleh pemburu Daur lebih dari dua abad lalu. Kisah tersebut merupakan narasi asal-usul tradisi.",
+      "adat_dan_kegiatan": [
+        "举行敬天和祭泉等仪式（mengadakan penghormatan kepada langit dan mata air）",
+        "开展民俗表演、秧歌和舞龙（menampilkan pertunjukan rakyat, tari Yangge, dan tari naga）",
+        "举行篝火活动和泉湖灯会（mengadakan acara api unggun dan festival lampion di kawasan mata air dan danau）",
+        "体验洗眼、取泉水等地方习俗（mengikuti kebiasaan lokal seperti membasuh mata dan mengambil air mata air）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "素斋",
+          "pinyin": "sù zhāi",
+          "id": "Hidangan vegetarian yang disebut dalam rangkaian acara lokal."
+        },
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Kue beras ketan yang berkaitan dengan waktu perayaan sekitar Duanwu."
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "id": "Ikan sebagai bahan pangan regional; bukan sajian wajib festival yang dipastikan sumber."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menonjolkan rasa hormat terhadap alam dan sumber air, sekaligus menjadi ruang perjumpaan antarkelompok masyarakat. Nilai kebersamaan tersebut tampak dalam kegiatan budaya dan perayaan bersama.",
+      "variasi_daerah": "Berpusat di kawasan wisata Wudalianchi, Heilongjiang. Perayaan diikuti beberapa kelompok etnis setempat; unsur ritual dan hiburan dapat berubah menurut penyelenggaraan dan periode."
+    },
+    {
+      "id": "FT-262",
+      "kategori": "FT",
+      "hanzi": "朝鲜族流头节",
+      "hanzi_tradisional": null,
+      "pinyin": "cháo xiǎn zú liú tóu jié",
+      "arti_harfiah": "Festival Liutou masyarakat Korea Tiongkok",
+      "makna": "流头节 adalah tradisi masyarakat Korea Tiongkok yang dirayakan pada tanggal lima belas bulan keenam lunar. Nama 流头 merujuk pada kebiasaan membasuh kepala atau mandi di aliran air yang mengalir ke timur. Tradisi ini menggabungkan penghormatan kepada dewa pertanian dan leluhur, penyucian diri, harapan kesehatan, serta jamuan bersama.",
+      "asal_usul": "Tradisi ini berakar pada kebiasaan agraris masyarakat Korea pada masa ketika pertanian menjadi pusat kehidupan. Air yang mengalir ke timur dipandang memiliki makna penyucian dalam kepercayaan tradisional. Catatan kebudayaan daerah menyebut kegiatan ini sebagai kebiasaan yang berkembang sejak masa pertanian kuno, tanpa menetapkan satu tokoh pendiri atau peristiwa tunggal.",
+      "contoh": [
+        {
+          "hanzi": "流头节在农历六月十五举行。",
+          "pinyin": "liú tóu jié zài nóng lì liù yuè shí wǔ jǔ xíng",
+          "id": "Festival Liutou diadakan pada tanggal lima belas bulan keenam lunar."
+        },
+        {
+          "hanzi": "人们到东流的河水边洗头。",
+          "pinyin": "rén men dào dōng liú de hé shuǐ biān xǐ tóu",
+          "id": "Orang-orang pergi ke tepi sungai yang mengalir ke timur untuk membasuh kepala."
+        },
+        {
+          "hanzi": "大家祈求健康和丰收。",
+          "pinyin": "dà jiā qí qiú jiàn kāng hé fēng shōu",
+          "id": "Semua orang memohon kesehatan dan panen berlimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "流头节",
+          "pinyin": "liú tóu jié",
+          "id": "Festival Liutou."
+        },
+        {
+          "hanzi": "东流水",
+          "pinyin": "dōng liú shuǐ",
+          "id": "Air yang mengalir ke arah timur."
+        },
+        {
+          "hanzi": "荐新",
+          "pinyin": "jiàn xīn",
+          "id": "Mempersembahkan hasil atau bahan pangan baru dalam ritual."
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang dicatat adalah 农历六月十五. Praktik tradisional mencakup persembahan kepada dewa pertanian dan leluhur, mandi di air yang mengalir ke timur, serta jamuan. Pelaksanaan kontemporer dapat berbeda menurut komunitas.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行流头荐新，祭拜农神和祖先（mempersembahkan hasil baru serta menghormati dewa pertanian dan leluhur）",
+        "到向东流动的河水中洗头或沐浴（membasuh kepala atau mandi di sungai yang mengalir ke timur）",
+        "食用流头面等节令食品（menyantap makanan musiman seperti mi Liutou）",
+        "举办流头宴，亲友共同聚餐（mengadakan jamuan Liutou bersama kerabat dan teman）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "流头面",
+          "pinyin": "liú tóu miàn",
+          "id": "Mi khas yang dikaitkan dengan perayaan Liutou."
+        },
+        {
+          "hanzi": "冷面",
+          "pinyin": "lěng miàn",
+          "id": "Mi dingin yang dikenal dalam kuliner Korea Tiongkok; tidak selalu khusus untuk festival."
+        },
+        {
+          "hanzi": "打糕",
+          "pinyin": "dǎ gāo",
+          "id": "Kue beras ketan tumbuk yang dikenal dalam tradisi kuliner Korea."
+        }
+      ],
+      "makna_filosofis": "Air yang mengalir menjadi lambang penyucian dan pembaruan, sementara persembahan hasil baru mengekspresikan rasa syukur atas pertanian. Jamuan bersama memperkuat hubungan keluarga dan komunitas.",
+      "variasi_daerah": "Dokumentasi yang dirujuk berasal dari Ning'an, Heilongjiang. Tradisi serupa dapat memiliki nama atau rangkaian berbeda pada komunitas Korea di wilayah lain."
+    },
+    {
+      "id": "FT-263",
+      "kategori": "FT",
+      "hanzi": "达斡尔族抹黑节",
+      "hanzi_tradisional": null,
+      "pinyin": "dá wò ěr zú mǒ hēi jié",
+      "arti_harfiah": "Festival Mengoles Wajah dengan Jelaga masyarakat Daur",
+      "makna": "抹黑节, disebut dalam bahasa Daur 阔得格·乌都日, dirayakan pada tanggal enam belas bulan pertama lunar di wilayah Meilisi, Qiqihar. Warga mengoleskan jelaga atau bahan hitam pada wajah sebagai lambang penolak bala dan harapan keberuntungan. Tradisi ini berkembang dari kebiasaan rakyat setempat dan kini juga menjadi kegiatan perayaan komunitas.",
+      "asal_usul": "Cerita rakyat menghubungkan kebiasaan ini dengan praktik leluhur Khitan yang menakut-nakuti roh jahat pada malam tahun baru. Menurut kisah tersebut, setelah malam tahun baru roh jahat kembali berkeliaran pada tanggal enam belas bulan pertama, sehingga orang mengoleskan abu hitam untuk menghindarinya. Kisah ini merupakan legenda penjelas tradisi, bukan bukti sejarah langsung tentang asal-usulnya.",
+      "contoh": [
+        {
+          "hanzi": "抹黑节在正月十六举行。",
+          "pinyin": "mǒ hēi jié zài zhēng yuè shí liù jǔ xíng",
+          "id": "Festival Mengoles Hitam diadakan pada tanggal enam belas bulan pertama."
+        },
+        {
+          "hanzi": "人们把黑灰抹在脸上。",
+          "pinyin": "rén men bǎ hēi huī mǒ zài liǎn shàng",
+          "id": "Orang-orang mengoleskan abu hitam pada wajah."
+        },
+        {
+          "hanzi": "大家希望新的一年平安顺利。",
+          "pinyin": "dà jiā xī wàng xīn de yì nián píng ān shùn lì",
+          "id": "Semua orang berharap tahun baru berjalan aman dan lancar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "抹黑节",
+          "pinyin": "mǒ hēi jié",
+          "id": "Festival mengoleskan warna hitam."
+        },
+        {
+          "hanzi": "黑灰",
+          "pinyin": "hēi huī",
+          "id": "Abu berwarna hitam."
+        },
+        {
+          "hanzi": "驱邪",
+          "pinyin": "qū xié",
+          "id": "Menolak atau mengusir gangguan jahat menurut kepercayaan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dirayakan pada 正月十六 di wilayah Meilisi, Qiqihar. Bahan hitam yang digunakan dalam praktik modern dapat berbeda dari abu tungku yang disebut dalam cerita asal-usul. Legenda tentang leluhur Khitan tidak diperlakukan sebagai fakta sejarah yang terverifikasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda setempat menyatakan leluhur Khitan menakut-nakuti roh jahat pada malam tahun baru dan mengoleskan abu hitam pada wajah setelahnya untuk menolak gangguan. Ini adalah kisah rakyat.",
+      "adat_dan_kegiatan": [
+        "在正月十六举行抹黑活动（mengadakan kegiatan mengoleskan warna hitam pada tanggal enam belas bulan pertama）",
+        "把黑灰或安全的黑色颜料轻轻抹在脸上（mengoleskan abu hitam atau pewarna hitam yang aman pada wajah）",
+        "亲友互相抹黑并送上祝福（kerabat saling mengoleskan warna hitam dan menyampaikan harapan baik）",
+        "参加社区组织的节庆和文艺活动（mengikuti perayaan dan kegiatan seni yang diselenggarakan komunitas）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "Pangsit yang lazim dalam perayaan tahun baru di kawasan Tiongkok utara."
+        },
+        {
+          "hanzi": "粘豆包",
+          "pinyin": "nián dòu bāo",
+          "id": "Roti kukus ketan berisi pasta kacang yang dikenal dalam kuliner Manchuria."
+        },
+        {
+          "hanzi": "杀猪菜",
+          "pinyin": "shā zhū cài",
+          "id": "Hidangan daging babi khas wilayah timur laut; bukan sajian wajib festival."
+        }
+      ],
+      "makna_filosofis": "Warna hitam menjadi simbol penolakan terhadap kesialan dan harapan memasuki tahun baru dengan selamat. Saling mengoleskan warna juga dapat menjadi bentuk keakraban dan kegembiraan komunal.",
+      "variasi_daerah": "Praktik ini terdokumentasi di wilayah Meilisi, Qiqihar, Heilongjiang. Tradisi keluarga dan perayaan publik modern dapat berbeda dalam bahan dan cara pelaksanaannya."
+    },
+    {
+      "id": "FT-264",
+      "kategori": "FT",
+      "hanzi": "锡伯族鱼清明",
+      "hanzi_tradisional": null,
+      "pinyin": "xī bó zú yú qīng míng",
+      "arti_harfiah": "Festival Qingming Ikan masyarakat Xibe",
+      "makna": "鱼清明 adalah tradisi penghormatan leluhur masyarakat Xibe di sejumlah wilayah Heilongjiang. Berbeda dari Qingming yang umum dikenal, persembahan pada bulan ketiga lunar menonjolkan ikan sebagai sajian ritual. Di Lanxi, kegiatan tradisional mencakup menangkap ikan, jamuan ikan, serta kegiatan berkuda, memanah, gulat, permainan, musik, dan pertemuan marga.",
+      "asal_usul": "Catatan kebudayaan provinsi menjelaskan bahwa masyarakat Xibe di sejumlah daerah memiliki dua waktu Qingming, yaitu pada bulan ketiga dan bulan ketujuh lunar. Persembahan ikan pada Qingming bulan ketiga menjadi ciri yang memberi nama 鱼清明. Tradisi ini dikaitkan dengan penghormatan leluhur dan jejak budaya berburu serta menangkap ikan.",
+      "contoh": [
+        {
+          "hanzi": "鱼清明是锡伯族的传统习俗。",
+          "pinyin": "yú qīng míng shì xī bó zú de chuán tǒng xí sú",
+          "id": "Yuqingming adalah tradisi masyarakat Xibe."
+        },
+        {
+          "hanzi": "祭扫时人们准备鱼类供品。",
+          "pinyin": "jì sǎo shí rén men zhǔn bèi yú lèi gòng pǐn",
+          "id": "Saat ritual penghormatan leluhur, orang-orang menyiapkan persembahan berupa ikan."
+        },
+        {
+          "hanzi": "节日期间还有赛马和歌舞活动。",
+          "pinyin": "jié rì qī jiān hái yǒu sài mǎ hé gē wǔ huó dòng",
+          "id": "Selama perayaan juga ada pacuan kuda dan kegiatan nyanyian serta tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "鱼清明",
+          "pinyin": "yú qīng míng",
+          "id": "Qingming dengan persembahan ikan."
+        },
+        {
+          "hanzi": "祭扫",
+          "pinyin": "jì sǎo",
+          "id": "Menghormati leluhur dan membersihkan makam."
+        },
+        {
+          "hanzi": "鱼宴",
+          "pinyin": "yú yàn",
+          "id": "Jamuan makan berbahan ikan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Catatan provinsi menyebut dua waktu Qingming pada masyarakat Xibe di beberapa wilayah: bulan ketiga dan bulan ketujuh lunar. Entri ini berfokus pada 鱼清明 di bulan ketiga; jangan menyamakan seluruh komunitas Xibe atau menganggap tanggalnya selalu sama dengan Qingming kalender solar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "农历三月（部分地区另有七月清明）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "准备鱼类供品祭扫祖先（menyiapkan persembahan ikan untuk menghormati leluhur dan makam）",
+        "组织捕鱼和鱼宴（mengadakan kegiatan menangkap ikan dan jamuan ikan）",
+        "举行赛马、射箭和摔跤等竞技（mengadakan pacuan kuda, panahan, gulat, dan kompetisi lain）",
+        "开展音乐、歌舞和抓嘎拉哈等活动（mengadakan musik, nyanyian, tarian, dan permainan tulang tradisional）",
+        "召开哈拉会议，维系氏族联系（mengadakan pertemuan hala untuk menjaga hubungan kelompok marga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼菜",
+          "pinyin": "yú cài",
+          "id": "Hidangan ikan yang digunakan sebagai persembahan."
+        },
+        {
+          "hanzi": "鱼汤",
+          "pinyin": "yú tāng",
+          "id": "Sup ikan yang sesuai dengan tradisi kuliner setempat."
+        },
+        {
+          "hanzi": "鱼宴",
+          "pinyin": "yú yàn",
+          "id": "Jamuan dengan berbagai hidangan ikan."
+        }
+      ],
+      "makna_filosofis": "Ikan menjadi lambang hubungan masyarakat dengan lingkungan perairan sekaligus persembahan untuk mengenang leluhur. Kegiatan bersama menggabungkan ingatan keluarga, warisan berburu dan menangkap ikan, serta solidaritas kelompok.",
+      "variasi_daerah": "Tradisi ini terdokumentasi di Lanxi, Heilongjiang. Sumber menyebut adanya Qingming pada bulan ketiga dan ketujuh di sejumlah komunitas Xibe; rincian ritual dan kegiatan dapat berbeda menurut daerah."
+    },
+    {
+      "id": "FT-265",
+      "kategori": "FT",
+      "hanzi": "多克多尔山祭祀",
+      "hanzi_tradisional": null,
+      "pinyin": "duō kè duō ěr shān jì sì",
+      "arti_harfiah": "Ritual Penghormatan Gunung Duokeduoer",
+      "makna": "多克多尔山祭祀 adalah tradisi ritual masyarakat Mongol di wilayah Dorbod, Heilongjiang, yang berpusat pada penghormatan terhadap Gunung Duokeduoer. Upacara ini dilaksanakan pada malam hari dan memiliki aturan ritual yang ketat. Tradisi tersebut berkaitan dengan kehidupan pastoral dan keyakinan lokal mengenai perlindungan gunung.",
+      "asal_usul": "Legenda setempat menceritakan bahwa pada masa Dinasti Ming, banjir besar Sungai Nenjiang mengancam permukiman. Gunung Duokeduoer konon muncul secara tiba-tiba dan menahan aliran banjir sehingga masyarakat terselamatkan. Cerita tersebut menjelaskan asal-usul penghormatan terhadap gunung dalam tradisi lokal, tetapi tidak diperlakukan sebagai fakta geologi atau sejarah yang terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "多克多尔山祭祀在夜间举行。",
+          "pinyin": "duō kè duō ěr shān jì sì zài yè jiān jǔ xíng",
+          "id": "Ritual Gunung Duokeduoer diadakan pada malam hari."
+        },
+        {
+          "hanzi": "祭祀仪式庄严而安静。",
+          "pinyin": "jì sì yí shì zhuāng yán ér ān jìng",
+          "id": "Upacara ritual berlangsung khidmat dan tenang."
+        },
+        {
+          "hanzi": "当地人祈求平安和顺利。",
+          "pinyin": "dāng dì rén qí qiú píng ān hé shùn lì",
+          "id": "Masyarakat setempat memohon keselamatan dan kelancaran."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "多克多尔山",
+          "pinyin": "duō kè duō ěr shān",
+          "id": "Gunung Duokeduoer."
+        },
+        {
+          "hanzi": "夜祭",
+          "pinyin": "yè jì",
+          "id": "Ritual yang dilaksanakan pada malam hari."
+        },
+        {
+          "hanzi": "祭牲",
+          "pinyin": "jì shēng",
+          "id": "Hewan yang disiapkan sebagai persembahan ritual."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi Heilongjiang menyebut ritual malam, aturan menjaga keheningan, dan penggunaan hewan berbulu hitam sebagai persembahan. Sumber juga mencatat bahwa persembahan tidak dimakan dan ditinggalkan di alam. Detail ini bersifat lokal dan tidak mewakili semua ritual Mongol.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda lokal mengisahkan gunung muncul pada masa banjir Sungai Nenjiang di era Jiajing Dinasti Ming dan menyelamatkan komunitas dari banjir. Narasi ini adalah legenda asal-usul tradisi.",
+      "adat_dan_kegiatan": [
+        "在夜间举行祭山仪式（mengadakan ritual penghormatan gunung pada malam hari）",
+        "由萨满和首领诵读祈祷词或祭词（dukun dan pemimpin membacakan doa atau teks persembahan）",
+        "按地方规矩准备黑色毛牲作为祭牲（menyiapkan hewan berbulu hitam sebagai persembahan sesuai aturan lokal）",
+        "祭品仪式后留在野外，不供人食用（persembahan ditinggalkan di alam dan tidak dimakan manusia）",
+        "参加者遵守仪式期间的肃静要求（peserta menjaga keheningan selama upacara）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "黑毛牲畜",
+          "pinyin": "hēi máo shēng chù",
+          "id": "Hewan ternak berbulu hitam yang disebut sebagai persembahan; bukan makanan untuk jamuan."
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "Teh susu yang dikenal dalam tradisi kuliner Mongol; tidak dipastikan sebagai sajian ritual ini."
+        },
+        {
+          "hanzi": "奶食",
+          "pinyin": "nǎi shí",
+          "id": "Olahan susu yang lazim dalam budaya pangan pastoral Mongol; bukan sajian wajib ritual ini."
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan penghormatan terhadap gunung dan alam sebagai bagian dari ruang hidup pastoral. Aturan ketat dan persembahan yang tidak dikonsumsi menunjukkan bahwa kegiatan tersebut merupakan tindakan ritual, bukan pesta makan.",
+      "variasi_daerah": "Terdokumentasi di wilayah Dorbod Mongol Autonomous County, Heilongjiang. Tata cara dan legenda Gunung Duokeduoer merupakan tradisi lokal, bukan bentuk umum penghormatan gunung pada seluruh masyarakat Mongol."
+    }
+  ]
+}
