@@ -55,55 +55,36 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（悦城龙母诞）》https://www.ihchina.cn/project_details/15159.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
+      "tanggal_lunar": "农历五月初一至初八（龙母生辰诞）；农历八月初一至初八（龙母得道诞）",
       "tanggal_masehi_kira_kira": "sekitar Mei–Juni (bulan kelima lunar) dan Agustus–September (bulan kedelapan lunar)",
       "asal_usul_legenda": "Cerita tentang 龙母 sebagai ibu pelindung dan tokoh sakral merupakan bagian dari tradisi kepercayaan lokal. Kisah-kisah ajaib tidak diperlakukan sebagai fakta sejarah yang terverifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行万民朝圣贺诞活动（masyarakat dan peziarah datang memberi penghormatan pada hari perayaan）",
+          "kegiatan": "举行万民朝圣贺诞活动",
           "daerah": "广东省肇庆市德庆县悦城镇"
         },
         {
-          "kegiatan": "举行龙母沐浴仪式（mengadakan ritual memandikan simbol atau patung Bunda Naga）",
+          "kegiatan": "举行龙母沐浴仪式",
           "daerah": "悦城龙母祖庙"
         },
         {
-          "kegiatan": "举行龙母更衣仪式（mengadakan ritual mengganti pakaian patung Bunda Naga）",
+          "kegiatan": "举行龙母更衣仪式",
           "daerah": "悦城龙母祖庙"
         },
         {
-          "kegiatan": "举行慈龙孝子祭母活动（mengadakan ritual penghormatan anak berbakti kepada Bunda Naga）",
+          "kegiatan": "举行慈龙孝子祭母活动",
           "daerah": "悦城龙母祖庙"
         },
         {
-          "kegiatan": "开展济物放生教化活动（melakukan kegiatan pelepasan makhluk hidup sebagai bagian dari ajaran belas kasih menurut tradisi）",
+          "kegiatan": "开展济物放生教化活动",
           "daerah": "悦城及祖庙周边"
         },
         {
-          "kegiatan": "民众瞻拜龙母圣迹（pengunjung memberi penghormatan pada tempat-tempat yang dikaitkan dengan kisah Bunda Naga）",
+          "kegiatan": "民众瞻拜龙母圣迹",
           "daerah": "悦城龙母祖庙及周边"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "裹蒸粽",
-          "pinyin": "guǒ zhēng zòng",
-          "id": "Kue ketan kukus berisi aneka bahan yang dikenal di Zhaoqing; bukan sajian ritual wajib.",
-          "daerah": "广东省肇庆市"
-        },
-        {
-          "hanzi": "德庆酥",
-          "pinyin": "dé qìng sū",
-          "id": "Kue kering khas Deqing yang dijumpai sebagai oleh-oleh lokal; bukan persembahan wajib.",
-          "daerah": "广东省德庆县"
-        },
-        {
-          "hanzi": "竹篙粉",
-          "pinyin": "zhú gāo fěn",
-          "id": "Makanan berbahan tepung beras yang dikenal di kawasan Zhaoqing; keterkaitannya adalah kuliner regional.",
-          "daerah": "广东省肇庆市"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi ini mencerminkan rasa syukur, harapan akan keselamatan, dan ikatan komunitas yang terbentuk melalui penghormatan bersama. Kisah Bunda Naga juga menjadi sarana pewarisan nilai kasih sayang dan perlindungan.",
       "variasi_daerah": "Berpusat di Yuecheng, Deqing. Dua periode perayaan dalam setahun memiliki penamaan dan konteks berbeda; bentuk kegiatan di komunitas penganut luar daerah dapat bervariasi."
     },
@@ -166,27 +147,27 @@
       "asal_usul_legenda": "Keyakinan bahwa roti yang diperoleh membawa keberuntungan merupakan penjelasan simbolis masyarakat. Tidak perlu dipahami sebagai hubungan sebab-akibat yang terbukti.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "在北帝庙举行太平清醮仪式（mengadakan ritual Taiping Qingjiao di Kuil Pak Tai）",
+          "kegiatan": "在北帝庙举行太平清醮仪式",
           "daerah": "香港长洲岛北帝庙"
         },
         {
-          "kegiatan": "搭建竹棚包山并悬挂平安包（membangun menara bambu dan menggantung roti keberuntungan）",
+          "kegiatan": "搭建竹棚包山并悬挂平安包",
           "daerah": "北帝庙前"
         },
         {
-          "kegiatan": "举行抢包山比赛（mengadakan perlombaan memanjat menara dan mengambil roti）",
+          "kegiatan": "举行抢包山比赛",
           "daerah": "长洲岛"
         },
         {
-          "kegiatan": "举行飘色巡游（mengadakan parade Piu Sik dengan panggung dan figur hias）",
+          "kegiatan": "举行飘色巡游",
           "daerah": "长洲岛街道"
         },
         {
-          "kegiatan": "举行舞狮舞麒麟表演（menampilkan barongsai dan tarian qilin）",
+          "kegiatan": "举行舞狮舞麒麟表演",
           "daerah": "长洲岛"
         },
         {
-          "kegiatan": "将抢得的平安包分派给居民分享（membagikan roti yang diperoleh kepada warga agar berbagi simbol keberuntungan）",
+          "kegiatan": "将抢得的平安包分派给居民分享",
           "daerah": "长洲岛社区"
         }
       ],
@@ -195,18 +176,6 @@
           "hanzi": "平安包",
           "pinyin": "píng ān bāo",
           "id": "Roti kukus isi pasta biji teratai yang menjadi simbol khas perayaan; dibagikan kepada warga.",
-          "daerah": "香港长洲岛"
-        },
-        {
-          "hanzi": "莲蓉包",
-          "pinyin": "lián róng bāo",
-          "id": "Roti kukus isi pasta biji teratai yang digantung pada menara包山.",
-          "daerah": "香港长洲岛"
-        },
-        {
-          "hanzi": "长洲糯米糍",
-          "pinyin": "cháng zhōu nuò mǐ cí",
-          "id": "Kue ketan yang dapat dijumpai sebagai kudapan lokal; bukan makanan wajib ritual.",
           "daerah": "香港长洲岛"
         }
       ],
@@ -272,50 +241,31 @@
       "asal_usul_legenda": "Kisah-kisah mukjizat tentang Yizhong berkembang dalam tradisi kepercayaan. Cerita tersebut dicatat sebagai legenda religius dan tidak disajikan sebagai fakta yang dapat diverifikasi secara ilmiah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "到三平寺朝圣和进香（berziarah dan membakar dupa di Kuil Sanping）",
+          "kegiatan": "到三平寺朝圣和进香",
           "daerah": "福建省漳州市平和县文峰镇三平寺"
         },
         {
-          "kegiatan": "举行净手仪式（membersihkan tangan sebelum mengikuti tata ritual）",
+          "kegiatan": "举行净手仪式",
           "daerah": "三平寺"
         },
         {
-          "kegiatan": "在监斋环节按仪式规程祈愿（mengikuti tahap ritual dan menyampaikan permohonan）",
+          "kegiatan": "在监斋环节按仪式规程祈愿",
           "daerah": "三平寺"
         },
         {
-          "kegiatan": "进行借钱、还钱及按约捐献（melakukan peminjaman simbolis, pengembalian, dan sumbangan sesuai janji）",
+          "kegiatan": "进行借钱、还钱及按约捐献",
           "daerah": "三平寺"
         },
         {
-          "kegiatan": "台湾及闽南分庙举办祖师信俗活动（kuil cabang di Taiwan dan Minnan menyelenggarakan kegiatan penghormatan）",
+          "kegiatan": "台湾及闽南分庙举办祖师信俗活动",
           "daerah": "福建省、台湾地区等地"
         },
         {
-          "kegiatan": "海外信众组织相关祭拜活动（komunitas penganut di luar negeri mengadakan kegiatan penghormatan）",
+          "kegiatan": "海外信众组织相关祭拜活动",
           "daerah": "东南亚部分华人社群"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "平和枇杷",
-          "pinyin": "píng hé pí pá",
-          "id": "Buah loquat khas Kabupaten Pinghe; produk daerah, bukan sajian ritual wajib.",
-          "daerah": "福建省漳州市平和县"
-        },
-        {
-          "hanzi": "漳州卤面",
-          "pinyin": "zhāng zhōu lǔ miàn",
-          "id": "Mi kuah kental khas Zhangzhou yang dikenal di wilayah sekitar; bukan hidangan ritual wajib.",
-          "daerah": "福建省漳州市"
-        },
-        {
-          "hanzi": "四果汤",
-          "pinyin": "sì guǒ tāng",
-          "id": "Minuman pencuci mulut khas Fujian selatan; kuliner regional, bukan persembahan wajib.",
-          "daerah": "闽南地区"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi menegaskan penghormatan kepada tokoh agama, kemurahan hati, pemenuhan janji, dan hubungan antarkomunitas. Penyebarannya juga memperlihatkan hubungan budaya lintas Selat Taiwan dan diaspora Minnan.",
       "variasi_daerah": "Pusat tradisi berada di Kuil Sanping, Pinghe. Kuil cabang di Taiwan dan komunitas luar negeri mengembangkan kegiatan sesuai kondisi lokal; rincian ritual dapat berbeda."
     },
@@ -378,27 +328,27 @@
       "asal_usul_legenda": "Sumber sejarah lokal menghubungkan tari醉龙 dengan upaya mengusir wabah pada masa lampau. Penjelasan tersebut merupakan konteks sejarah kepercayaan masyarakat, bukan bukti bahwa tarian mencegah penyakit.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历四月初七傍晚鱼行从业者聚餐（pedagang dan pekerja ikan berkumpul makan bersama pada malam tanggal tujuh）",
+          "kegiatan": "农历四月初七傍晚鱼行从业者聚餐",
           "daerah": "澳门鲜鱼行及相关市场"
         },
         {
-          "kegiatan": "席间舞动香案上的木龙祈福（menarikan naga kayu di atas meja altar untuk memohon berkah）",
+          "kegiatan": "席间舞动香案上的木龙祈福",
           "daerah": "澳门鱼行社区"
         },
         {
-          "kegiatan": "农历四月初八举行舞醉龙巡游（mengadakan parade tari Naga Mabuk pada tanggal delapan bulan keempat lunar）",
+          "kegiatan": "农历四月初八举行舞醉龙巡游",
           "daerah": "澳门"
         },
         {
-          "kegiatan": "举行醒狮表演（menampilkan barongsai）",
+          "kegiatan": "举行醒狮表演",
           "daerah": "澳门"
         },
         {
-          "kegiatan": "免费派送龙船头长寿饭（membagikan nasi umur panjang kepada masyarakat secara gratis）",
+          "kegiatan": "免费派送龙船头长寿饭",
           "daerah": "澳门市区"
         },
         {
-          "kegiatan": "鲜鱼行成员共同组织节庆活动（anggota perkumpulan pedagang ikan bekerja sama menyelenggarakan festival）",
+          "kegiatan": "鲜鱼行成员共同组织节庆活动",
           "daerah": "澳门鲜鱼行"
         }
       ],
@@ -407,18 +357,6 @@
           "hanzi": "龙船头长寿饭",
           "pinyin": "lóng chuán tóu cháng shòu fàn",
           "id": "Nasi bersama yang disajikan dalam perayaan dan dibagikan kepada masyarakat; hidangan khas kegiatan ini.",
-          "daerah": "澳门"
-        },
-        {
-          "hanzi": "澳门水蟹粥",
-          "pinyin": "ào mén shuǐ xiè zhōu",
-          "id": "Bubur kepiting air yang dikenal dalam kuliner Makau; makanan regional, bukan menu ritual wajib.",
-          "daerah": "澳门"
-        },
-        {
-          "hanzi": "猪扒包",
-          "pinyin": "zhū pá bāo",
-          "id": "Roti isi daging babi khas Makau; kuliner lokal yang dapat dijumpai di kota, bukan sajian festival wajib.",
           "daerah": "澳门"
         }
       ],
@@ -479,55 +417,36 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（孝子祭）》https://www.ihchina.cn/project_details/15162",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
+      "tanggal_lunar": "农历三月初三、九月初九",
       "tanggal_masehi_kira_kira": "sekitar April (bulan ketiga lunar) dan September–Oktober (bulan kesembilan lunar)",
       "asal_usul_legenda": "Kisah Zhou Xiong sebagai pelindung air dan wilayah merupakan bagian dari kepercayaan rakyat yang berkembang setelah kematiannya. Catatan ini membedakan biografi yang dilaporkan sumber dari keyakinan spiritual masyarakat.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历三月初三和九月初九举行春秋庙会（mengadakan pekan kuil musim semi dan gugur pada tanggal tiga bulan ketiga serta tanggal sembilan bulan kesembilan lunar）",
+          "kegiatan": "农历三月初三和九月初九举行春秋庙会",
           "daerah": "浙江省杭州市富阳区新登一带"
         },
         {
-          "kegiatan": "抬着周雄塑像和神像到各村出巡（mengarak patung Zhou Xiong dan patung penghormatan ke berbagai desa）",
+          "kegiatan": "抬着周雄塑像和神像到各村出巡",
           "daerah": "富阳区相关村落"
         },
         {
-          "kegiatan": "巡游队伍由锣队、仪仗队和民间表演队组成（prosesi diikuti kelompok gong, pembawa perlengkapan upacara, dan kelompok seni rakyat）",
+          "kegiatan": "巡游队伍由锣队、仪仗队和民间表演队组成",
           "daerah": "富阳区相关村落"
         },
         {
-          "kegiatan": "在郎家村停留一晚（rombongan singgah semalam di Desa Langjia yang dikaitkan dengan keluarga nenek Zhou Xiong）",
+          "kegiatan": "在郎家村停留一晚",
           "daerah": "浙江省富阳区郎家村"
         },
         {
-          "kegiatan": "举行奏乐、上香、献供和恭读祭文（mengadakan musik, persembahan dupa, sajian ritual, dan pembacaan teks penghormatan）",
+          "kegiatan": "举行奏乐、上香、献供和恭读祭文",
           "daerah": "太太殿（周王庙）"
         },
         {
-          "kegiatan": "仪式结束后举行民间艺术表演（mengadakan pertunjukan seni rakyat setelah upacara selesai）",
+          "kegiatan": "仪式结束后举行民间艺术表演",
           "daerah": "富阳区相关社区"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "五谷",
-          "pinyin": "wǔ gǔ",
-          "id": "Persembahan biji-bijian yang disebut dalam upacara; bukan satu hidangan siap santap.",
-          "daerah": "浙江省杭州市富阳区"
-        },
-        {
-          "hanzi": "时令果蔬",
-          "pinyin": "shí lìng guǒ shū",
-          "id": "Buah dan sayuran musiman yang disebut sebagai bagian dari persembahan; jenisnya mengikuti musim.",
-          "daerah": "浙江省杭州市富阳区"
-        },
-        {
-          "hanzi": "三牲供品",
-          "pinyin": "sān shēng gòng pǐn",
-          "id": "Persembahan tiga jenis hewan menurut istilah ritual; dicatat sebagai persembahan, bukan rekomendasi konsumsi.",
-          "daerah": "浙江省杭州市富阳区"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual menonjolkan bakti kepada orang tua, penghormatan kepada tokoh lokal, dan ingatan bersama antargenerasi. Keterlibatan warga desa dalam prosesi memperkuat ikatan sosial dan identitas komunitas.",
       "variasi_daerah": "Berpusat di Fuyang, Zhejiang, khususnya lingkungan 太太殿 atau 周王庙. Bentuk arak-arakan dan kelompok peserta dapat berbeda menurut desa penyelenggara."
     }
