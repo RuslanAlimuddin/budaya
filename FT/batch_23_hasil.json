@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-111",
+      "kategori": "FT",
+      "hanzi": "水族苏宁喜节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ zú sū níng xǐ jié",
+      "arti_harfiah": "Festival Su Ningxi masyarakat Shui.",
+      "makna": "Perayaan tradisional masyarakat Shui yang juga disebut 祭娘娘节 atau 妇幼节. Tradisi ini menghormati dewi ibu dan berkaitan dengan harapan keselamatan ibu serta anak. Perayaan terutama terdokumentasi di beberapa desa di Kabupaten Otonom Shui Sandu dan wilayah sekitar Dushan, Guizhou.",
+      "asal_usul": "Menurut Komisi Urusan Etnis Nasional Tiongkok, nama Su Ningxi berasal dari bahasa Shui dan berarti perayaan hari Chou pada bulan keempat kalender Shui. Kalender Shui memiliki susunan bulan yang berbeda dari kalender lunar Tiongkok; bulan keempatnya bertepatan kira-kira dengan bulan lunar kedua belas.",
+      "contoh": [
+        {
+          "hanzi": "苏宁喜节是水族的传统节日。",
+          "pinyin": "sū níng xǐ jié shì shuǐ zú de chuán tǒng jié rì",
+          "id": "Festival Su Ningxi merupakan perayaan tradisional masyarakat Shui."
+        },
+        {
+          "hanzi": "人们走亲访友，互相祝福。",
+          "pinyin": "rén men zǒu qīn fǎng yǒu hù xiāng zhù fú",
+          "id": "Orang-orang mengunjungi kerabat dan teman serta saling mendoakan."
+        },
+        {
+          "hanzi": "孩子们提着小篮子拜年。",
+          "pinyin": "hái zi men tí zhe xiǎo lán zi bài nián",
+          "id": "Anak-anak membawa keranjang kecil untuk berkunjung dan menyampaikan ucapan tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "水历",
+          "pinyin": "shuǐ lì",
+          "id": "kalender tradisional masyarakat Shui"
+        },
+        {
+          "hanzi": "祭娘娘",
+          "pinyin": "jì niáng niáng",
+          "id": "ritual penghormatan kepada dewi ibu"
+        },
+        {
+          "hanzi": "彩色糯饭",
+          "pinyin": "cǎi sè nuò fàn",
+          "id": "nasi ketan berwarna"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Su Ningxi berarti perayaan hari Chou pada bulan keempat kalender Shui. Bulan keempat kalender Shui bertepatan kira-kira dengan bulan lunar kedua belas, tetapi tanggal-harinya ditentukan oleh siklus hari Chou. Karena tidak ada tanggal lunar Tiongkok tetap, tanggal_lunar diisi null. Perayaan terdokumentasi terutama di Ban Kong dan Jiyong, Desa Heyong, Sandu, serta Huozhai, Dushan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml; UNESCO Memory of the World, 水书及水历对照资料: https://www.saac.gov.cn/mowcn/cn/c100513/202312/bd7f23c06c8040babd1f4e379613dd6e/files/d1a5077bb19743b8a4928dfcf0e5ea95.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan lunar Tiongkok kedua belas, pada hari Chou menurut kalender Shui; tanggal Gregorian berubah dan tidak dapat ditentukan tanpa tahun kalender Shui yang digunakan.",
+      "asal_usul_legenda": "Sumber resmi menghubungkan perayaan dengan penghormatan kepada 生母娘娘, dewi ibu atau pelindung kelahiran. Makna ritual tersebut dicatat sebagai kepercayaan tradisional masyarakat Shui; tidak ada satu legenda asal-usul tunggal yang cukup terverifikasi untuk ditambahkan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga dan kerabat saling berkunjung untuk menyampaikan ucapan dan doa baik.",
+          "daerah": "Desa Ban Kong dan Jiyong, Desa Heyong, Sandu, Guizhou"
+        },
+        {
+          "kegiatan": "Anak-anak membawa keranjang kecil dan berkeliling rumah untuk menerima jamuan tahun baru.",
+          "daerah": "Komunitas Shui di Heyong, Sandu, serta Huozhai, Dushan"
+        },
+        {
+          "kegiatan": "Tuan rumah membagikan nasi ketan berwarna, potongan daging, tahu kering, dan telur merah kepada anak-anak.",
+          "daerah": "Desa-desa Shui yang merayakan Su Ningxi di Sandu dan Dushan"
+        },
+        {
+          "kegiatan": "Keluarga melaksanakan penghormatan kepada dewi ibu sesuai adat lokal.",
+          "daerah": "Komunitas Shui di Guizhou selatan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "彩色糯饭",
+          "pinyin": "cǎi sè nuò fàn",
+          "id": "nasi ketan berwarna yang dibagikan kepada anak-anak dalam catatan perayaan Su Ningxi.",
+          "daerah": "Heyong, Sandu dan Huozhai, Dushan, Guizhou"
+        },
+        {
+          "hanzi": "红鸡蛋",
+          "pinyin": "hóng jī dàn",
+          "id": "telur ayam yang diberi warna merah dan dibagikan sebagai sajian keberuntungan.",
+          "daerah": "Komunitas Shui di Sandu dan Dushan, Guizhou"
+        },
+        {
+          "hanzi": "豆腐干",
+          "pinyin": "dòu fu gān",
+          "id": "tahu kering yang termasuk makanan yang dibagikan kepada anak-anak saat perayaan.",
+          "daerah": "Heyong, Sandu dan Huozhai, Dushan, Guizhou"
+        }
+      ],
+      "makna_filosofis": "Su Ningxi menonjolkan penghormatan terhadap ibu, keselamatan anak, dan saling berbagi antarkeluarga. Tradisi kunjungan dan pembagian makanan memperkuat ikatan sosial sekaligus menyampaikan harapan kesejahteraan keluarga.",
+      "variasi_daerah": "Catatan yang tersedia secara khusus menyebut Ban Kong dan Jiyong di Desa Heyong, Sandu, serta Huozhai di Dushan. Bentuk perayaan tidak boleh diasumsikan berlaku seragam bagi semua komunitas Shui."
+    },
+    {
+      "id": "FT-112",
+      "kategori": "FT",
+      "hanzi": "水族铜鼓节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ zú tóng gǔ jié",
+      "arti_harfiah": "Festival Genderang Perunggu masyarakat Shui.",
+      "makna": "Perayaan komunitas Shui di kawasan Jichang dan Yanghe, Duyun, yang berpusat pada pertemuan warga dan permainan musik genderang perunggu. Tradisi ini memperingati keberhasilan leluhur mengatasi ancaman dan kesulitan setelah menetap di wilayah tersebut.",
+      "asal_usul": "Menurut Komisi Urusan Etnis Nasional Tiongkok, legenda lokal menceritakan bahwa leluhur yang bermigrasi menghadapi konflik antarkelompok serta ancaman harimau dan macan tutul. Setelah keadaan membaik, desa-desa sepakat berkumpul di Chenmengpo untuk merayakan keberhasilan itu pada hari Mao pertama setelah Qingming.",
+      "contoh": [
+        {
+          "hanzi": "铜鼓节是水族的民间节日。",
+          "pinyin": "tóng gǔ jié shì shuǐ zú de mín jiān jié rì",
+          "id": "Festival Genderang Perunggu merupakan perayaan rakyat masyarakat Shui."
+        },
+        {
+          "hanzi": "人们敲响铜鼓，欢聚一堂。",
+          "pinyin": "rén men qiāo xiǎng tóng gǔ huān jù yì táng",
+          "id": "Orang-orang membunyikan genderang perunggu dan berkumpul bersama."
+        },
+        {
+          "hanzi": "节日安排在清明后的卯日。",
+          "pinyin": "jié rì ān pái zài qīng míng hòu de mǎo rì",
+          "id": "Festival dijadwalkan pada hari Mao setelah Qingming."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "铜鼓",
+          "pinyin": "tóng gǔ",
+          "id": "genderang perunggu"
+        },
+        {
+          "hanzi": "卯日",
+          "pinyin": "mǎo rì",
+          "id": "hari Mao dalam siklus dua belas cabang bumi"
+        },
+        {
+          "hanzi": "陈蒙坡",
+          "pinyin": "chén méng pō",
+          "id": "kawasan Chenmengpo, tempat pertemuan tradisional"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada hari Mao pertama setelah Qingming, bukan pada tanggal tetap kalender lunar. Karena tanggal bergantung pada urutan hari cabang bumi setelah istilah matahari Qingming, tanggal_lunar diisi null. Lokasi yang disebut sumber adalah Chenmengpo Yakouzhai, dengan peserta dari kawasan Jichang dan Yanghe, Duyun, Guizhou.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Hari Mao pertama setelah Qingming; biasanya pada musim semi, tetapi tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Legenda setempat menyatakan leluhur Shui yang baru bermigrasi menghadapi konflik dan ancaman binatang buas. Setelah masyarakat berhasil mengatasi bahaya, mereka menetapkan pertemuan tahunan untuk memperingati keselamatan tersebut. Kisah ini merupakan legenda asal-usul komunitas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dari desa-desa berkumpul di kawasan Chenmengpo Yakouzhai.",
+          "daerah": "Jichang dan Yanghe, Duyun, Guizhou"
+        },
+        {
+          "kegiatan": "Genderang perunggu dan genderang kulit dipukul untuk mengiringi pertemuan dan pertunjukan.",
+          "daerah": "Chenmengpo, Duyun, Guizhou"
+        },
+        {
+          "kegiatan": "Warga meniup alat musik tiup tradisional dan menyanyikan lagu rakyat.",
+          "daerah": "Komunitas Shui di Jichang dan Yanghe"
+        },
+        {
+          "kegiatan": "Keluarga dan kerabat saling mengunjungi serta menikmati suasana perayaan.",
+          "daerah": "Desa-desa Shui sekitar Chenmengpo, Duyun"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼包韭菜",
+          "pinyin": "yú bāo jiǔ cài",
+          "id": "ikan yang diolah bersama daun kucai; dikenal sebagai sajian persembahan dalam tradisi Shui secara lebih luas, tetapi bukan hidangan khusus yang dipastikan untuk 铜鼓节.",
+          "daerah": "Komunitas Shui di Guizhou, terutama kawasan Sandu"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang lazim dalam jamuan dan perayaan masyarakat Shui; bukan menu wajib festival ini.",
+          "daerah": "Wilayah masyarakat Shui di Duyun dan Sandu, Guizhou"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "ikan kuah asam yang dikenal dalam kuliner Guizhou; dicatat sebagai pangan regional, bukan persembahan khusus 铜鼓节.",
+          "daerah": "Guizhou selatan, termasuk kawasan Duyun"
+        }
+      ],
+      "makna_filosofis": "Genderang menjadi lambang ingatan kolektif dan kemampuan komunitas menghadapi kesulitan. Pertemuan tahunan memperbarui solidaritas antardesa serta rasa syukur atas keselamatan bersama.",
+      "variasi_daerah": "Sumber merujuk khusus pada komunitas Shui di Jichang dan Yanghe, Duyun, yang berkumpul di Chenmengpo. Jangan menyamakan festival lokal ini dengan seluruh tradisi genderang perunggu di kelompok etnis lain."
+    },
+    {
+      "id": "FT-113",
+      "kategori": "FT",
+      "hanzi": "水族洗澡节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ zú xǐ zǎo jié",
+      "arti_harfiah": "Festival Mandi masyarakat Shui.",
+      "makna": "Tradisi lokal masyarakat Shui di kawasan Yangchang, Dushan, Guizhou, yang berlangsung di sumber air panas pada tanggal enam bulan keenam kalender lunar. Kegiatan mandi dan berkumpul di mata air menjadi bagian dari kebiasaan perayaan setempat.",
+      "asal_usul": "Komisi Urusan Etnis Nasional Tiongkok mencatat bahwa masyarakat Shui di kawasan Yangchang, Dushan, merayakan 洗澡节 pada tanggal enam bulan keenam kalender lunar dengan berkumpul di sumber air panas. Sumber tersebut tidak menguraikan satu legenda pendirian yang terperinci.",
+      "contoh": [
+        {
+          "hanzi": "洗澡节在农历六月初六举行。",
+          "pinyin": "xǐ zǎo jié zài nóng lì liù yuè chū liù jǔ xíng",
+          "id": "Festival Mandi diadakan pada hari keenam bulan keenam kalender lunar."
+        },
+        {
+          "hanzi": "人们到温泉边洗浴。",
+          "pinyin": "rén men dào wēn quán biān xǐ yù",
+          "id": "Orang-orang pergi mandi di tepi sumber air panas."
+        },
+        {
+          "hanzi": "村民借节日相聚交流。",
+          "pinyin": "cūn mín jiè jié rì xiāng jù jiāo liú",
+          "id": "Warga desa memanfaatkan festival untuk berkumpul dan berinteraksi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "洗澡",
+          "pinyin": "xǐ zǎo",
+          "id": "mandi"
+        },
+        {
+          "hanzi": "温泉",
+          "pinyin": "wēn quán",
+          "id": "sumber air panas"
+        },
+        {
+          "hanzi": "六月初六",
+          "pinyin": "liù yuè chū liù",
+          "id": "hari keenam bulan keenam kalender lunar"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Tanggal yang dicatat adalah 农历六月初六, yaitu hari keenam bulan keenam kalender lunar Tiongkok. Tradisi ini bersifat lokal dan sumber secara khusus menyebut kawasan Yangchang di Dushan; jangan digeneralisasi sebagai festival semua masyarakat Shui.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": "Hari keenam bulan keenam kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber resmi yang digunakan hanya mencatat lokasi, tanggal, dan kebiasaan mandi di sumber air panas. Karena tidak ada legenda asal-usul yang cukup terdokumentasi, entri ini tidak menambahkan cerita spekulatif.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga datang ke sumber air panas untuk mandi dan berkumpul.",
+          "daerah": "Kawasan Yangchang, Dushan, Guizhou"
+        },
+        {
+          "kegiatan": "Keluarga dan tetangga memanfaatkan hari perayaan untuk bersilaturahmi.",
+          "daerah": "Komunitas Shui di Yangchang, Dushan"
+        },
+        {
+          "kegiatan": "Warga beristirahat di sekitar sumber air panas dan berbagi makanan.",
+          "daerah": "Wilayah mata air panas Yangchang, Dushan"
+        },
+        {
+          "kegiatan": "Perayaan mengikuti kebiasaan keluarga dan desa setempat, bukan satu rangkaian nasional yang seragam.",
+          "daerah": "Komunitas Shui di Yangchang, Dushan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "彩色糯饭",
+          "pinyin": "cǎi sè nuò fàn",
+          "id": "nasi ketan berwarna yang dikenal dalam perayaan masyarakat Shui; tidak diklaim sebagai menu wajib festival mandi.",
+          "daerah": "Komunitas Shui di Dushan dan Sandu, Guizhou"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "hidangan ikan kuah asam yang populer di Guizhou; dicatat sebagai makanan regional, bukan sajian ritual khusus.",
+          "daerah": "Dushan dan wilayah Guizhou selatan"
+        },
+        {
+          "hanzi": "豆腐干",
+          "pinyin": "dòu fu gān",
+          "id": "tahu kering yang menjadi salah satu makanan lokal yang dikenal di kawasan Guizhou.",
+          "daerah": "Dushan, Guizhou"
+        }
+      ],
+      "makna_filosofis": "Tradisi mandi bersama menonjolkan hubungan komunitas dengan sumber air dan ruang alam setempat. Makna kesehatan dan kebersihan dipahami sebagai nilai budaya; tidak ada klaim bahwa air panas festival menyembuhkan penyakit.",
+      "variasi_daerah": "Sumber yang tersedia secara khusus menyebut kawasan Yangchang di Dushan. Bentuk kegiatan, lokasi mata air, dan partisipasi dapat berbeda di desa lain; belum cukup bukti untuk menyebutnya sebagai tradisi seluruh masyarakat Shui."
+    },
+    {
+      "id": "FT-114",
+      "kategori": "FT",
+      "hanzi": "仡佬族祭山节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú jì shān jié",
+      "arti_harfiah": "Festival Persembahan kepada Dewa Gunung masyarakat Gelao.",
+      "makna": "Perayaan masyarakat Gelao untuk menghormati dewa gunung dan memohon keselamatan desa, cuaca yang baik, serta hasil pertanian yang memadai. Di banyak komunitas Gelao, kegiatan berlangsung pada hari ketiga bulan ketiga kalender lunar dan umumnya melibatkan laki-laki serta warga satu desa.",
+      "asal_usul": "Komisi Urusan Etnis Nasional Tiongkok mencatat bahwa masyarakat Gelao, kecuali beberapa wilayah seperti Guanling dan Qinglong, umumnya mengadakan 祭山节 pada 三月初三. Upacara merupakan bagian dari tradisi penghormatan terhadap gunung dan leluhur yang berkembang dalam komunitas agraris di kawasan pegunungan.",
+      "contoh": [
+        {
+          "hanzi": "祭山节是仡佬族的传统节日。",
+          "pinyin": "jì shān jié shì gē lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Persembahan Gunung merupakan perayaan tradisional masyarakat Gelao."
+        },
+        {
+          "hanzi": "村民祈求风调雨顺。",
+          "pinyin": "cūn mín qí qiú fēng tiáo yǔ shùn",
+          "id": "Warga desa memohon cuaca yang mendukung pertanian."
+        },
+        {
+          "hanzi": "大家一起祭拜山神。",
+          "pinyin": "dà jiā yì qǐ jì bài shān shén",
+          "id": "Semua orang bersama-sama memberikan penghormatan kepada dewa gunung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祭山",
+          "pinyin": "jì shān",
+          "id": "ritual penghormatan kepada gunung"
+        },
+        {
+          "hanzi": "山神",
+          "pinyin": "shān shén",
+          "id": "dewa atau roh pelindung gunung dalam kepercayaan tradisional"
+        },
+        {
+          "hanzi": "三月初三",
+          "pinyin": "sān yuè chū sān",
+          "id": "hari ketiga bulan ketiga kalender lunar"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang umum dicatat adalah 农历三月初三. Sumber Komisi Urusan Etnis Nasional menyatakan ada pengecualian wilayah, termasuk Guanling dan Qinglong; bentuk dan tata upacara juga berbeda antarkomunitas. Tanggal ini tidak boleh dianggap berlaku mutlak bagi semua masyarakat Gelao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 仡佬族风俗习惯: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Hari ketiga bulan ketiga kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kepercayaan masyarakat Gelao menghubungkan gunung, pepohonan tua, dan batu besar dengan kekuatan pelindung. Sumber resmi mencatat penghormatan kepada山神 dan leluhur, tetapi tidak menyajikan satu legenda pendirian festival yang berlaku universal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Laki-laki dari desa mengikuti upacara penghormatan kepada dewa gunung.",
+          "daerah": "Komunitas Gelao di Liuzhi, Guizhou"
+        },
+        {
+          "kegiatan": "Warga mengadakan persembahan dan doa untuk keselamatan desa serta cuaca yang baik.",
+          "daerah": "Wilayah Gelao di Liuzhi dan kawasan Guizhou lainnya yang mempertahankan tradisi"
+        },
+        {
+          "kegiatan": "Warga berkumpul sebagai satu komunitas desa; tata upacara berbeda menurut tempat.",
+          "daerah": "Desa-desa Gelao di Guizhou, dengan pengecualian lokal yang tercatat"
+        },
+        {
+          "kegiatan": "Di beberapa komunitas, tari 祭山神舞 menjadi bagian dari ekspresi budaya terkait penghormatan gunung.",
+          "daerah": "Komunitas Gelao di Liuzhi, Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dikenal dalam jamuan dan persembahan masyarakat Gelao; tidak diklaim sebagai menu wajib festival.",
+          "daerah": "Komunitas Gelao di Guizhou"
+        },
+        {
+          "hanzi": "咂酒",
+          "pinyin": "zā jiǔ",
+          "id": "minuman fermentasi tradisional yang dikenal dalam jamuan masyarakat Gelao; penyajian bergantung komunitas.",
+          "daerah": "Dafang dan wilayah Gelao di Guizhou"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging awetan yang dikenal dalam kuliner pegunungan Guizhou; dicatat sebagai pangan regional.",
+          "daerah": "Liuzhi dan wilayah Guizhou"
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan ketergantungan masyarakat pegunungan pada alam dan penghormatan terhadap ruang hidup bersama. Penghormatan kepada gunung juga dapat berfungsi sebagai pengingat untuk menjaga hutan, sumber air, dan keselamatan komunitas.",
+      "variasi_daerah": "Komisi Urusan Etnis Nasional menyebut bahwa sebagian besar komunitas Gelao menjalankan tradisi ini, tetapi Guanling dan Qinglong merupakan pengecualian. Tata cara, peserta, dan unsur tari berbeda menurut desa."
+    },
+    {
+      "id": "FT-115",
+      "kategori": "FT",
+      "hanzi": "鄂温克族米阔勒节",
+      "hanzi_tradisional": null,
+      "pinyin": "è wēn kè zú mǐ kuò lè jié",
+      "arti_harfiah": "Festival Mikule masyarakat Ewenki.",
+      "makna": "Perayaan pastoral masyarakat Ewenki di lembah Sungai Morgele untuk menandai keberhasilan penggembalaan dan pertambahan ternak selama setahun. Periode ini juga menjadi waktu kerja bersama bagi keluarga penggembala, termasuk penandaan ternak dan kegiatan pengelolaan kawanan.",
+      "asal_usul": "Komisi Urusan Etnis Nasional mencatat bahwa 米阔勒 merupakan perayaan masyarakat Ewenki di lembah Sungai Morgele. Setiap bulan Mei, para penggembala merayakannya untuk menghitung pertambahan ternak dan menyelesaikan pekerjaan musim semi seperti penandaan, pemotongan ekor, atau pengebirian ternak sesuai kebutuhan peternakan.",
+      "contoh": [
+        {
+          "hanzi": "米阔勒节是鄂温克族的牧业节日。",
+          "pinyin": "mǐ kuò lè jié shì è wēn kè zú de mù yè jié rì",
+          "id": "Festival Mikule merupakan perayaan peternakan masyarakat Ewenki."
+        },
+        {
+          "hanzi": "牧民在五月庆祝牲畜增多。",
+          "pinyin": "mù mín zài wǔ yuè qìng zhù shēng chù zēng duō",
+          "id": "Para penggembala merayakan pertambahan ternak pada bulan Mei."
+        },
+        {
+          "hanzi": "大家准备食物，招待参加劳动的人。",
+          "pinyin": "dà jiā zhǔn bèi shí wù zhāo dài cān jiā láo dòng de rén",
+          "id": "Semua orang menyiapkan makanan untuk menjamu mereka yang ikut bekerja."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "牧业",
+          "pinyin": "mù yè",
+          "id": "peternakan dan penggembalaan"
+        },
+        {
+          "hanzi": "牲畜",
+          "pinyin": "shēng chù",
+          "id": "ternak"
+        },
+        {
+          "hanzi": "烙印",
+          "pinyin": "lào yìn",
+          "id": "penandaan ternak dengan cap"
+        }
+      ],
+      "tema": [
+        "hewan",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Komisi Urusan Etnis Nasional menyebut perayaan berlangsung setiap bulan Mei, tanpa menetapkan tanggal lunar atau satu hari Gregorian tertentu. Karena waktu kegiatan mengikuti kalender kerja penggembalaan setempat, tanggal_lunar diisi null. Tradisi ini secara khusus berasal dari masyarakat Ewenki di lembah Sungai Morgele.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 鄂温克族风俗习惯: https://www.neac.gov.cn/seac/ztzl/ewkz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan Mei setiap tahun; sumber tidak menetapkan hari tertentu.",
+      "asal_usul_legenda": "Sumber resmi menjelaskan fungsi sosial dan pastoral festival, bukan legenda pendiriannya. Karena itu asal-usul dijelaskan melalui siklus penggembalaan dan penghitungan pertambahan ternak, tanpa menambahkan cerita rakyat yang belum terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga penggembala menghitung pertambahan ternak selama satu tahun.",
+          "daerah": "Lembah Sungai Morgele, Hulunbuir, Mongolia Dalam"
+        },
+        {
+          "kegiatan": "Penggembala melakukan penandaan ternak dan pekerjaan pengelolaan kawanan.",
+          "daerah": "Padang rumput masyarakat Ewenki di lembah Morgele"
+        },
+        {
+          "kegiatan": "Pada sebagian kelompok ternak, dilakukan pemotongan ekor atau pengebirian sesuai praktik peternakan setempat.",
+          "daerah": "Kawasan penggembalaan Ewenki di Hulunbuir"
+        },
+        {
+          "kegiatan": "Keluarga menyiapkan jamuan dan menjamu orang-orang yang ikut membantu pekerjaan peternakan.",
+          "daerah": "Permukiman penggembala Ewenki di lembah Morgele"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging rebus yang dimakan dengan tangan dan dikenal dalam jamuan masyarakat penggembala di Mongolia Dalam.",
+          "daerah": "Hulunbuir, Mongolia Dalam"
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu asin yang umum disajikan dalam rumah tangga penggembala.",
+          "daerah": "Komunitas Ewenki di Hulunbuir"
+        },
+        {
+          "hanzi": "奶制品",
+          "pinyin": "nǎi zhì pǐn",
+          "id": "produk susu seperti keju atau dadih yang menjadi bagian pangan pastoral; jenisnya berbeda menurut keluarga.",
+          "daerah": "Padang rumput Hulunbuir, Mongolia Dalam"
+        }
+      ],
+      "makna_filosofis": "Mikule menegaskan hubungan erat antara manusia, hewan ternak, dan siklus padang rumput. Perayaan atas pertambahan ternak sekaligus mengakui kerja kolektif keluarga penggembala dan pentingnya merawat sumber penghidupan.",
+      "variasi_daerah": "Sumber secara spesifik mengaitkan 米阔勒 dengan Ewenki di lembah Morgele. Jangan menyamakan tradisi ini dengan festival pastoral kelompok etnis lain atau menganggap semua komunitas Ewenki merayakannya dengan rangkaian identik."
+    }
+  ]
+}
