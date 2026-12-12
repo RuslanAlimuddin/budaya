@@ -1,0 +1,418 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-231",
+      "kategori": "FT",
+      "hanzi": "人日节",
+      "hanzi_tradisional": null,
+      "pinyin": "rén rì jié",
+      "arti_harfiah": "Festival Hari Manusia",
+      "makna": "人日节 adalah penanda tradisional hari ketujuh bulan pertama lunar, yang dalam kepercayaan lama dipandang sebagai hari penciptaan atau perayaan manusia. Nama lainnya antara lain 人胜节 dan 人庆节. Kebiasaannya meliputi mengenakan hiasan berbentuk manusia, menikmati hidangan tertentu, serta menyampaikan harapan untuk keselamatan dan kesejahteraan.",
+      "asal_usul": "Tradisi ini berhubungan dengan kepercayaan penanggalan kuno yang mengaitkan tujuh hari pertama tahun baru dengan penciptaan atau penentuan nasib berbagai makhluk. Catatan tentang 人日 muncul dalam karya sastra sejak masa Dinasti Sui dan kebiasaan mengenakan 人胜 dikenal pada masa berikutnya.",
+      "contoh": [
+        {
+          "hanzi": "正月初七是传统的人日。",
+          "pinyin": "zhēng yuè chū qī shì chuán tǒng de rén rì",
+          "id": "Hari ketujuh bulan pertama adalah Hari Manusia tradisional."
+        },
+        {
+          "hanzi": "人们佩戴彩色的人胜。",
+          "pinyin": "rén men pèi dài cǎi sè de rén shèng",
+          "id": "Orang-orang mengenakan hiasan manusia berwarna-warni."
+        },
+        {
+          "hanzi": "人日寄托平安健康的愿望。",
+          "pinyin": "rén rì jì tuō píng ān jiàn kāng de yuàn wàng",
+          "id": "Hari Manusia menyampaikan harapan akan keselamatan dan kesehatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "人胜",
+          "pinyin": "rén shèng",
+          "id": "Hiasan berbentuk manusia dari kertas, kain, atau bahan lain."
+        },
+        {
+          "hanzi": "七宝羹",
+          "pinyin": "qī bǎo gēng",
+          "id": "Sup tujuh bahan yang dimakan sebagai simbol keberuntungan di beberapa daerah."
+        },
+        {
+          "hanzi": "人庆",
+          "pinyin": "rén qìng",
+          "id": "Sebutan lain yang bermakna perayaan manusia."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "kesehatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggalnya adalah 正月初七. Jenis makanan dan bentuk perayaan berbeda menurut daerah; 捞鱼生 terutama merupakan kebiasaan beberapa komunitas di Tiongkok selatan, bukan tradisi universal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《正月初七是“人日”》: https://www.ihchina.cn/news_1_details/11193.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "正月初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "佩戴或制作人胜（membuat atau mengenakan hiasan berbentuk manusia）",
+        "登高、踏青或举行文人雅集（mendaki, berjalan di alam, atau berkumpul untuk kegiatan sastra）",
+        "部分地区食用七宝羹、面条或其他吉祥食品（di beberapa daerah menyantap sup tujuh bahan, mi, atau makanan simbolis）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "七宝羹",
+          "pinyin": "qī bǎo gēng",
+          "id": "Sup tujuh bahan yang dimakan sebagai doa keberuntungan."
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "id": "Mi yang melambangkan umur panjang dalam sebagian kebiasaan."
+        },
+        {
+          "hanzi": "捞鱼生",
+          "pinyin": "lāo yú shēng",
+          "id": "Hidangan ikan mentah yang diaduk bersama, dikenal di sebagian wilayah selatan."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan masyarakat dengan keluarga, alam, keyakinan, dan harapan akan kesejahteraan. Maknanya dipahami berdasarkan konteks sejarah dan daerah, bukan dianggap sebagai kebiasaan yang seragam di seluruh Tiongkok.",
+      "variasi_daerah": "Tanggal, ritual, dan makanan berbeda menurut wilayah serta periode. Catatan lokal tidak digeneralisasi sebagai praktik universal."
+    },
+    {
+      "id": "FT-232",
+      "kategori": "FT",
+      "hanzi": "立春",
+      "hanzi_tradisional": null,
+      "pinyin": "lì chūn",
+      "arti_harfiah": "Awal Musim Semi",
+      "makna": "立春 adalah salah satu dari 24 jieqi dalam kalender tradisional Tiongkok dan menandai awal musim semi menurut sistem penanggalan matahari. Dalam tradisi masyarakat, hari ini juga dikaitkan dengan kegiatan 迎春, menyambut musim semi, serta doa agar pertanian dan kehidupan pada tahun baru berjalan baik.",
+      "asal_usul": "Penetapan 立春 berakar pada pengamatan tahunan terhadap pergerakan matahari dan perubahan musim. Sejak masa kuno, pemerintah dan masyarakat mengadakan upacara menyambut musim semi; di beberapa daerah, tradisi lokal seperti 九华立春祭 dan 班春劝农 masih diwariskan.",
+      "contoh": [
+        {
+          "hanzi": "立春是二十四节气之一。",
+          "pinyin": "lì chūn shì èr shí sì jié qì zhī yī",
+          "id": "Lichun adalah salah satu dari 24 penanda musim."
+        },
+        {
+          "hanzi": "人们举行迎春仪式。",
+          "pinyin": "rén men jǔ xíng yíng chūn yí shì",
+          "id": "Orang-orang mengadakan upacara menyambut musim semi."
+        },
+        {
+          "hanzi": "立春提醒人们关注农时。",
+          "pinyin": "lì chūn tí xǐng rén men guān zhù nóng shí",
+          "id": "Lichun mengingatkan orang untuk memperhatikan waktu bercocok tanam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "迎春",
+          "pinyin": "yíng chūn",
+          "id": "Menyambut datangnya musim semi."
+        },
+        {
+          "hanzi": "春牛",
+          "pinyin": "chūn niú",
+          "id": "Figur atau simbol sapi yang berkaitan dengan pertanian dan musim semi."
+        },
+        {
+          "hanzi": "句芒",
+          "pinyin": "jù máng",
+          "id": "Tokoh mitologis yang diasosiasikan dengan musim semi dan pertumbuhan tanaman."
+        }
+      ],
+      "tema": [
+        "alam",
+        "waktu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "立春 ditentukan oleh posisi matahari, bukan tanggal lunar tetap; biasanya jatuh sekitar 3–5 Februari. Tanggal dan jam tepatnya berubah setiap tahun. Upacara 迎春 adalah tradisi budaya, bukan berarti seluruh wilayah mengadakan ritual yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《二十四节气之立春》: https://www.ihchina.cn/art/detail/id/10142.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行迎春祭礼或民俗表演（mengadakan ritual penyambutan musim semi atau pertunjukan rakyat）",
+        "鞭春牛或展示春牛图（melakukan simbolisasi membajak sapi atau menampilkan gambar sapi musim semi）",
+        "部分地区吃春饼等应季食品（di beberapa daerah menyantap panekuk musim semi dan makanan musiman）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "春饼",
+          "pinyin": "chūn bǐng",
+          "id": "Panekuk tipis yang di beberapa daerah dimakan saat menyambut musim semi."
+        },
+        {
+          "hanzi": "春卷",
+          "pinyin": "chūn juǎn",
+          "id": "Lumpia musim semi yang populer di sejumlah wilayah."
+        },
+        {
+          "hanzi": "萝卜",
+          "pinyin": "luó bo",
+          "id": "Lobak yang dimakan dalam beberapa tradisi 立春."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan masyarakat dengan keluarga, alam, keyakinan, dan harapan akan kesejahteraan. Maknanya dipahami berdasarkan konteks sejarah dan daerah, bukan dianggap sebagai kebiasaan yang seragam di seluruh Tiongkok.",
+      "variasi_daerah": "Tanggal, ritual, dan makanan berbeda menurut wilayah serta periode. Catatan lokal tidak digeneralisasi sebagai praktik universal."
+    },
+    {
+      "id": "FT-233",
+      "kategori": "FT",
+      "hanzi": "二月二龙抬头",
+      "hanzi_tradisional": null,
+      "pinyin": "èr yuè èr lóng tái tóu",
+      "arti_harfiah": "Hari Kedua Bulan Kedua: Naga Mengangkat Kepala",
+      "makna": "二月二龙抬头 adalah perayaan rakyat pada tanggal dua bulan kedua lunar yang melambangkan kebangkitan musim semi, meningkatnya aktivitas pertanian, dan harapan akan hujan yang cukup. Istilah 龙抬头 dikaitkan dengan kemunculan bagian kepala rasi Naga Timur di langit menjelang musim semi, lalu berkembang menjadi simbol keberuntungan dan kesuburan.",
+      "asal_usul": "Hari kedua bulan kedua memiliki lapisan sejarah yang beragam. Tradisi lama pada tanggal ini berhubungan dengan musim pertanian, pergantian musim, dan kebiasaan masyarakat. Sebutan 龙抬头 telah tercatat dalam sumber zaman Yuan; kemudian berkembang beragam kebiasaan seperti memotong rambut, menabur abu sebagai naga, dan menyantap makanan yang diberi nama simbolis naga.",
+      "contoh": [
+        {
+          "hanzi": "二月二龙抬头是春天的民俗节日。",
+          "pinyin": "èr yuè èr lóng tái tóu shì chūn tiān de mín sú jié rì",
+          "id": "Hari Naga Mengangkat Kepala adalah perayaan rakyat musim semi."
+        },
+        {
+          "hanzi": "人们在这一天理发。",
+          "pinyin": "rén men zài zhè yì tiān lǐ fà",
+          "id": "Orang-orang memotong rambut pada hari ini."
+        },
+        {
+          "hanzi": "农家祈求风调雨顺。",
+          "pinyin": "nóng jiā qí qiú fēng tiáo yǔ shùn",
+          "id": "Keluarga petani memohon cuaca dan hujan yang mendukung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙抬头",
+          "pinyin": "lóng tái tóu",
+          "id": "Naga mengangkat kepala; lambang kebangkitan musim semi."
+        },
+        {
+          "hanzi": "剃龙头",
+          "pinyin": "tì lóng tóu",
+          "id": "Memotong rambut pada hari ini sebagai lambang keberuntungan."
+        },
+        {
+          "hanzi": "引田龙",
+          "pinyin": "yǐn tián lóng",
+          "id": "Ritual simbolis mengundang naga dan hujan untuk pertanian."
+        }
+      ],
+      "tema": [
+        "alam",
+        "waktu",
+        "budaya_tradisi",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggalnya 正月? Tidak: 二月初二 dalam kalender lunar. Tradisi dan makanan berbeda menurut wilayah. Entri ini membahas perayaan rakyat umum 二月二龙抬头, bukan menyamakan seluruhnya dengan 中和节 atau 春社日 yang memiliki sejarah dan bentuk ritual tersendiri.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《二月二 龙抬头》: https://www.ihchina.cn/project_details/10632/ ; 中国非物质文化遗产网《二月二民俗：元朝时就有“二月二龙抬头”之说》: https://www.ihchina.cn/art/detail/id/10343.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "部分地区理发，称为剃龙头（di beberapa daerah memotong rambut sebagai simbol keberuntungan）",
+        "用草木灰或谷物粉引龙、围仓（menggambar jalur naga atau lumbung dengan abu atau tepung biji-bijian）",
+        "举行春耕祈愿活动（mengadakan kegiatan doa untuk musim tanam）",
+        "吃春饼、面条或饺子等龙主题食品（menyantap panekuk, mi, atau pangsit yang diberi nama simbolis naga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "春饼",
+          "pinyin": "chūn bǐng",
+          "id": "Panekuk yang disebut 吃龙鳞, memakan sisik naga."
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "id": "Mi yang disebut 扶龙须, menopang kumis naga."
+        },
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "Pangsit yang disebut 吃龙耳, memakan telinga naga."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan masyarakat dengan keluarga, alam, keyakinan, dan harapan akan kesejahteraan. Maknanya dipahami berdasarkan konteks sejarah dan daerah, bukan dianggap sebagai kebiasaan yang seragam di seluruh Tiongkok.",
+      "variasi_daerah": "Tanggal, ritual, dan makanan berbeda menurut wilayah serta periode. Catatan lokal tidak digeneralisasi sebagai praktik universal."
+    },
+    {
+      "id": "FT-234",
+      "kategori": "FT",
+      "hanzi": "腊日",
+      "hanzi_tradisional": null,
+      "pinyin": "là rì",
+      "arti_harfiah": "Hari Ritual Akhir Tahun",
+      "makna": "腊日 adalah hari ritual akhir tahun dalam masyarakat Tiongkok kuno untuk mempersembahkan kurban kepada leluhur dan berbagai dewa, mengucap syukur atas hasil pertanian, serta memohon perlindungan bagi tahun berikutnya. Pada masa awal tanggalnya tidak tetap; pada masa Han dikaitkan dengan hari 戌 ketiga setelah titik balik matahari musim dingin. Tradisi ini merupakan pendahulu historis yang berhubungan dengan perkembangan 腊八节, tetapi keduanya tidak selalu identik.",
+      "asal_usul": "腊日 berasal dari ritual tahunan masyarakat agraris yang dikenal sebagai 腊祭 dan 蜡祭. Dalam catatan sejarah, tanggalnya berubah menurut masa: sebelum penetapan kalender tertentu, hari ritual mengikuti perhitungan kalender; pada masa Han, hari 戌 ketiga setelah 冬至 menjadi patokan. Pada masa Dinasti Selatan dan Utara, tanggal delapan bulan kedua belas kemudian menjadi tetap dan terkait dengan perkembangan 腊八节.",
+      "contoh": [
+        {
+          "hanzi": "腊日是古代岁末的祭祀日。",
+          "pinyin": "là rì shì gǔ dài suì mò de jì sì rì",
+          "id": "Lari adalah hari ritual akhir tahun pada zaman kuno."
+        },
+        {
+          "hanzi": "人们祭祀祖先和百神。",
+          "pinyin": "rén men jì sì zǔ xiān hé bǎi shén",
+          "id": "Orang-orang mempersembahkan ritual kepada leluhur dan berbagai dewa."
+        },
+        {
+          "hanzi": "腊祭表达对丰收的感谢。",
+          "pinyin": "là jì biǎo dá duì fēng shōu de gǎn xiè",
+          "id": "Ritual akhir tahun mengungkapkan rasa syukur atas panen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "腊祭",
+          "pinyin": "là jì",
+          "id": "Ritual persembahan akhir tahun."
+        },
+        {
+          "hanzi": "蜡祭",
+          "pinyin": "zhà jì",
+          "id": "Ritual kuno yang berkaitan dengan dewa-dewa pertanian."
+        },
+        {
+          "hanzi": "岁终",
+          "pinyin": "suì zhōng",
+          "id": "Akhir tahun."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "腊日 kuno tidak memiliki tanggal lunar tetap pada masa awal. Jangan menyamakannya begitu saja dengan 腊八节: tanggal 腊八固定 pada 十二月初八 berkembang kemudian, sedangkan 腊日 pada masa Han mengikuti hari 戌 ketiga setelah 冬至. Karena itu tanggal_lunar dibiarkan null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《腊日与“报信儿的腊八粥”》: https://www.ihchina.cn/art/detail/id/7475.html ; 中国非物质文化遗产网《腊八节习俗》: https://www.ihchina.cn/project_details/23622.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "祭祀祖先与农业相关的神灵（mempersembahkan ritual kepada leluhur dan dewa pertanian）",
+        "准备祭品并举行岁终宴饮（menyiapkan persembahan dan jamuan akhir tahun）",
+        "部分时期举行驱疫、逐除等仪式（pada masa tertentu mengadakan ritual pengusiran penyakit dan kesialan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "祭肉",
+          "pinyin": "jì ròu",
+          "id": "Daging persembahan dalam ritual kuno."
+        },
+        {
+          "hanzi": "酒",
+          "pinyin": "jiǔ",
+          "id": "Minuman fermentasi yang digunakan dalam persembahan dan jamuan."
+        },
+        {
+          "hanzi": "谷物",
+          "pinyin": "gǔ wù",
+          "id": "Biji-bijian hasil panen sebagai persembahan pertanian."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan masyarakat dengan keluarga, alam, keyakinan, dan harapan akan kesejahteraan. Maknanya dipahami berdasarkan konteks sejarah dan daerah, bukan dianggap sebagai kebiasaan yang seragam di seluruh Tiongkok.",
+      "variasi_daerah": "Tanggal, ritual, dan makanan berbeda menurut wilayah serta periode. Catatan lokal tidak digeneralisasi sebagai praktik universal."
+    },
+    {
+      "id": "FT-235",
+      "kategori": "FT",
+      "hanzi": "观音诞",
+      "hanzi_tradisional": null,
+      "pinyin": "guān yīn dàn",
+      "arti_harfiah": "Peringatan Hari Kelahiran Guanyin",
+      "makna": "观音诞 adalah peringatan yang berkaitan dengan Bodhisattva Guanyin dalam tradisi kepercayaan dan Buddhisme Tiongkok. Di sejumlah komunitas, tanggal dua bulan kedua lunar diperingati sebagai hari kelahiran Guanyin. Di Huadu, Guangzhou, tradisi lokal juga mengenal empat tanggal peringatan yang dikaitkan dengan kelahiran, penahbisan, pencapaian pencerahan, dan kisah Guanyin sebagai pelindung perairan.",
+      "asal_usul": "Penghormatan kepada Guanyin berkembang luas dalam Buddhisme Asia Timur dan menyatu dengan praktik pemujaan rakyat setempat. Bentuk perayaan berbeda menurut komunitas; sumber pemerintah Distrik Huadu mendokumentasikan empat tanggal peringatan dalam tradisi lokalnya, bukan satu kalender universal untuk seluruh Tiongkok.",
+      "contoh": [
+        {
+          "hanzi": "观音诞是纪念观音菩萨的日子。",
+          "pinyin": "guān yīn dàn shì jì niàn guān yīn pú sà de rì zi",
+          "id": "Guanyin Dan adalah hari untuk memperingati Bodhisattva Guanyin."
+        },
+        {
+          "hanzi": "信众到寺庙礼佛祈福。",
+          "pinyin": "xìn zhòng dào sì miào lǐ fó qí fú",
+          "id": "Umat pergi ke kuil untuk memberi penghormatan dan berdoa."
+        },
+        {
+          "hanzi": "不同地方有不同的纪念日期。",
+          "pinyin": "bù tóng dì fāng yǒu bù tóng de jì niàn rì qī",
+          "id": "Tempat yang berbeda memiliki tanggal peringatan yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "观音菩萨",
+          "pinyin": "guān yīn pú sà",
+          "id": "Bodhisattva Guanyin."
+        },
+        {
+          "hanzi": "礼佛",
+          "pinyin": "lǐ fó",
+          "id": "Memberi penghormatan kepada Buddha atau bodhisattva."
+        },
+        {
+          "hanzi": "祈福",
+          "pinyin": "qí fú",
+          "id": "Memohon berkah dan keselamatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Huadu, Guangzhou, tercatat empat tanggal peringatan: 二月十九（诞辰）, 六月十九（出家受戒）, 九月十九（成道）, 十一月十九（入海为水神的地方传说）. Tanggal dan penjelasan ini adalah tradisi lokal; tidak boleh digeneralisasi sebagai kalender tunggal semua komunitas Buddhis.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "广州市花都区人民政府《风土人情·观音诞》: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月十九（Huadu；另有六月十九、九月十九、十一月十九等地方纪念日）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "到寺庙礼佛、上香或供花（berkunjung ke kuil, memberi penghormatan, dupa, atau bunga）",
+        "诵经、祈福并参与慈善活动（membaca sutra, berdoa, dan mengikuti kegiatan amal）",
+        "部分地区举行庙会或民间纪念活动（di beberapa daerah mengadakan pasar kuil atau kegiatan peringatan rakyat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "素斋",
+          "pinyin": "sù zhāi",
+          "id": "Hidangan vegetarian yang dapat disajikan dalam kegiatan keagamaan."
+        },
+        {
+          "hanzi": "斋饭",
+          "pinyin": "zhāi fàn",
+          "id": "Makanan vegetarian yang disiapkan untuk umat atau pengunjung kuil."
+        },
+        {
+          "hanzi": "寿桃",
+          "pinyin": "shòu táo",
+          "id": "Roti kukus berbentuk persik umur panjang, dapat muncul sebagai sajian simbolis setempat."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mencerminkan hubungan masyarakat dengan keluarga, alam, keyakinan, dan harapan akan kesejahteraan. Maknanya dipahami berdasarkan konteks sejarah dan daerah, bukan dianggap sebagai kebiasaan yang seragam di seluruh Tiongkok.",
+      "variasi_daerah": "Tanggal, ritual, dan makanan berbeda menurut wilayah serta periode. Catatan lokal tidak digeneralisasi sebagai praktik universal."
+    }
+  ]
+}
