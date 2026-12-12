@@ -250,3 +250,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Blob file batch terverifikasi: f2c2ad925e270a5ac78b97a54cc48e1fbad96dd1.
 - Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch main, atau repo mandarin_app.
 - Status: Batch 73 telah dibuat dan lolos pemeriksaan teknis dasar; ini bukan klaim bahwa seluruh rincian budaya telah menjalani audit isi independen.
+
+
+## 2026-12-13 — FT Batch 74 (FT-366–370)
+- Setelah persetujuan pengguna, dibuat `FT/batch_74_hasil.json` dengan lima kandidat: 望果节 (FT-366), 壮族蚂拐节 (FT-367; sumber resmi menampilkan karakter langka 蚂虫另), 仫佬族依饭节 (FT-368), 毛南族肥套 (FT-369), dan 察干苏力德祭 (FT-370).
+- Sumber utama seluruh entri berasal dari dokumentasi resmi 中国非物质文化遗产网. Untuk FT-368 ditambahkan kalender rakyat resmi sebagai pembanding konteks waktu.
+- Penanggalan: FT-366 mengikuti kalender Tibet dan kematangan panen; FT-367 berlangsung sebagai rangkaian 正月初一 hingga 二月初二; FT-368 dipilih secara lokal sekitar 立冬 dalam siklus sepuluh tahunan; FT-369 adalah rumpun ritual, bukan festival bertanggal tunggal; FT-370 mencakup beberapa jenis ritual dengan jadwal masing-masing. Karena tidak ada satu tanggal lunar yang mewakili masing-masing rangkaian, `tanggal_lunar` diisi null.
+- Makanan hanya diisi untuk FT-366 dengan 青稞酒 karena sumber menyebut penyajian minuman tersebut; entri lain dibiarkan kosong karena sumber utama tidak mendokumentasikan makanan khusus yang cukup kuat. Tidak ada makanan yang direka untuk memenuhi jumlah minimum prompt.
+- FT-367 menggunakan bentuk belajar 蚂拐 agar pinyin mǎ guǎi dan jumlah suku kata konsisten; ejaan resmi dengan karakter langka 蚂虫另 dicatat dalam `catatan` dan `sumber_ref`.
+- Validasi: JSON sah; 5 ID berurutan dan unik; 3 contoh serta 3 kata kunci per entri; 4 kegiatan per entri; tema sesuai daftar Bagian 3; jumlah Hanzi/pinyin pada contoh dan kata kunci cocok; sumber URL tersedia; seluruh tanggal lunar mengikuti aturan penetapan waktu. Tidak ada prompt, batch historis, register duplikasi, `main`, atau repo `mandarin_app` yang diubah.
+- Commit data terakhir: `b52152667acdb8f51bb89cc2408925a5d254abbc`.
