@@ -1,5 +1,34 @@
 # STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
 
+Terakhir diperbarui: 2026-12-13
+
+## STATUS TERKINI — SUMBER KEBENARAN
+- Blueprint induk: `docs/BLUEPRINT_INDUK.md` (arah jangka panjang, tahap, gerbang mutu, dan urutan prioritas).
+- Branch kerja aktif: `audit-bagian3-v1.6-penanggalan-festival`.
+- Repo kerja: `RuslanAlimuddin/budaya`.
+- Repo `RuslanAlimuddin/mandarin_app` tetap hanya referensi baca-saja.
+- Claude tidak lagi menjadi anggota alur kerja aktif. ChatGPT melanjutkan pekerjaan secara mandiri; hasil evaluasi Claude yang lama tetap dicatat sebagai riwayat.
+- Prompt resmi tidak diubah tanpa persetujuan. Batch historis dipertahankan. Tidak ada merge ke `main` tanpa instruksi eksplisit.
+- Prinsip efisiensi: tidak mengulang audit/batch yang sudah selesai kecuali ada temuan baru yang relevan.
+
+### Posisi kategori
+- Bagian 1 (CY/YY/GY/GE): dinyatakan memenuhi standar berdasarkan hasil evaluasi historis. Tidak perlu retest penuh.
+- Bagian 2 (YU/ER/XH/MG): dinyatakan memenuhi standar; batch 01b memperoleh 22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK. Tiga catatan minor dilaporkan ditangani saat kurasi; retest penuh tidak diperlukan.
+- Bagian 3 (TK/FL/SM/FT): prompt v2.0 tersedia. Pekerjaan lanjutan telah berlangsung pada branch aktif; gunakan batch dan checkpoint terbaru sebagai titik lanjut, bukan langkah berikutnya yang tertulis dalam catatan 10 Desember.
+- FT-001–FT-340: 68 batch. Register relasi/duplikasi mencakup 340 ID unik, dengan 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Pemeriksaan relasi/duplikasi ini bukan verifikasi ulang seluruh fakta terhadap sumber primer.
+- Bagian 4 (kategori 13–16): belum dikembangkan dalam struktur kategori yang telah dikonfirmasi; direncanakan setelah Bagian 3 ditutup.
+
+### Prioritas langsung
+1. Jaga konsistensi blueprint, status, log, dan panduan serah-terima.
+2. Lanjutkan koreksi Bagian 3 dari batch/ID terakhir yang sudah disepakati; jangan mengulang audit relasi FT-001–FT-340.
+3. Tutup temuan Bagian 3 yang benar-benar masih terbuka.
+4. Setelah Bagian 3 selesai, rancang prompt dan uji kategori 13–16.
+5. Siapkan rancangan indeks lintas kategori dan spesifikasi ekspor untuk aplikasi; jangan mengubah repo mandarin_app.
+
+---
+
+# STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
+
 Terakhir diperbarui: 2026-12-10
 
 ## Tujuan dan batas repo
