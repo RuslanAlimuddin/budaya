@@ -50,14 +50,14 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "sekitar Februari–Maret",
+      "catatan": "Hari 土地诞 di Makau diperingati pada tanggal 2 bulan kedua lunar; rincian kegiatan berbeda antar-kuil.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 澳门土地信俗 https://www.ihchina.cn/project_details/23891.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "二月初二",
-      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
-      "asal_usul_legenda": "Hari 土地诞 di Makau diperingati pada tanggal 2 bulan kedua lunar; rincian kegiatan berbeda antar-kuil.",
+      "tanggal_masehi_kira_kira": "sekitar Februari–Maret",
+      "asal_usul_legenda": "Kisah pejabat Zhou bernama 张福德 sebagai asal 福德神 adalah legenda rakyat, bukan biografi terverifikasi.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "日常在土地神坛添香拜祭（warga menambah dupa dan bersembahyang di altar）",
@@ -101,8 +101,8 @@
           "id": "Bubur kepiting; kuliner regional."
         }
       ],
-      "makna_filosofis": "Kisah pejabat Zhou bernama 张福德 sebagai asal 福德神 adalah legenda rakyat, bukan biografi terverifikasi.",
-      "variasi_daerah": "Penghormatan ini mengungkapkan rasa syukur atas tempat tinggal, harapan keselamatan, dan solidaritas komunitas."
+      "makna_filosofis": "Penghormatan ini mengungkapkan rasa syukur atas tempat tinggal, harapan keselamatan, dan solidaritas komunitas.",
+      "variasi_daerah": "Altar tersebar di jalan, rumah, dan kuil Makau; sumber menyoroti 雀仔园福德祠."
     },
     {
       "id": "FT-327",
@@ -152,14 +152,14 @@
         "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "sekitar Juni–Juli",
+      "catatan": "Hari utama tanggal 18 bulan kelima lunar; Kuil 大三巴 memulai ritual tanggal 16 dan pawai 飘色 berlangsung tanggal 17.",
       "catatan_bunyi": "哪吒 dibaca nǎ zhā dalam Mandarin baku.",
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 澳门哪吒信俗 https://www.ihchina.cn/project_details/15180.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "五月十八（大三巴哪吒庙部分活动自五月十六日起）",
-      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
-      "asal_usul_legenda": "Hari utama tanggal 18 bulan kelima lunar; Kuil 大三巴 memulai ritual tanggal 16 dan pawai 飘色 berlangsung tanggal 17.",
+      "tanggal_masehi_kira_kira": "sekitar Juni–Juli",
+      "asal_usul_legenda": "Kisah anak misterius yang dipercaya sebagai Nezha dan meninggalkan jejak di batu merupakan legenda asal-usul kuil, bukan peristiwa sejarah terverifikasi.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "农历五月十八日举行开印仪式（ritual pembukaan cap simbolis）",
@@ -203,8 +203,8 @@
           "id": "Kue almond Makau; bukan makanan ritual khusus."
         }
       ],
-      "makna_filosofis": "Kisah anak misterius yang dipercaya sebagai Nezha dan meninggalkan jejak di batu merupakan legenda asal-usul kuil, bukan peristiwa sejarah terverifikasi.",
-      "variasi_daerah": "Tradisi mencerminkan harapan keselamatan dari wabah dan nilai keberanian serta bakti yang dilekatkan pada Nezha."
+      "makna_filosofis": "Tradisi mencerminkan harapan keselamatan dari wabah dan nilai keberanian serta bakti yang dilekatkan pada Nezha.",
+      "variasi_daerah": "Dua pusat utama ialah 柿山哪吒古庙 dan 大三巴哪吒庙; urutan acara berbeda."
     },
     {
       "id": "FT-328",
@@ -254,14 +254,14 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "sekitar September–Oktober",
+      "catatan": "Tanggal 23 bulan kedelapan lunar adalah hari penghormatan Huang Daxian. 头炷香 dilakukan pada awal tahun lunar; 还神 menjelang akhir tahun.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 黄大仙信俗 https://www.ihchina.cn/project_details/15179.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月廿三（黄大仙宝诞）",
-      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
-      "asal_usul_legenda": "Tanggal 23 bulan kedelapan lunar adalah hari penghormatan Huang Daxian. 头炷香 dilakukan pada awal tahun lunar; 还神 menjelang akhir tahun.",
+      "tanggal_masehi_kira_kira": "sekitar September–Oktober",
+      "asal_usul_legenda": "Kisah kesaktian Huang Chuping bersumber dari tradisi Tao dan 《神仙传》; bukan fakta medis atau sejarah yang dibuktikan ilmiah.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "农历八月廿三庆祝黄大仙宝诞（merayakan hari penghormatan Huang Daxian）",
@@ -305,8 +305,8 @@
           "id": "Mi wonton; kuliner regional."
         }
       ],
-      "makna_filosofis": "Kisah kesaktian Huang Chuping bersumber dari tradisi Tao dan 《神仙传》; bukan fakta medis atau sejarah yang dibuktikan ilmiah.",
-      "variasi_daerah": "Prinsip 普济劝善 menekankan bantuan kepada sesama dan perilaku baik; doa pribadi terhubung dengan pelayanan sosial."
+      "makna_filosofis": "Prinsip 普济劝善 menekankan bantuan kepada sesama dan perilaku baik; doa pribadi terhubung dengan pelayanan sosial.",
+      "variasi_daerah": "Tradisi Hong Kong berakar dari Jinhua dan Guangdong; Sik Sik Yuen menjadi pusat utama."
     },
     {
       "id": "FT-329",
@@ -356,14 +356,14 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "sekitar Januari–Februari",
+      "catatan": "Kegiatan berlangsung pada bulan pertama lunar. Catatan sejarah menyebut tanggal 18 sebagai hari kelahiran Wang Gong; jadwal prosesi dapat berbeda antar-desa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 屯堡抬亭子 https://www.ihchina.cn/project_details/15173.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月（传统记载涉及正月十八汪公诞辰；各村安排可不同）",
-      "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
-      "asal_usul_legenda": "Kegiatan berlangsung pada bulan pertama lunar. Catatan sejarah menyebut tanggal 18 sebagai hari kelahiran Wang Gong; jadwal prosesi dapat berbeda antar-desa.",
+      "tanggal_masehi_kira_kira": "sekitar Januari–Februari",
+      "asal_usul_legenda": "Penghormatan kepada 汪公 berakar pada ingatan sejarah tentang 汪华 dan berkembang menjadi pemujaan lokal; status pelindung merupakan kepercayaan masyarakat.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "正月在汪公庙举行公祭仪式（upacara bersama bulan pertama lunar）",
@@ -403,8 +403,8 @@
           "id": "Penganan goreng Guizhou; bukan persembahan khusus."
         }
       ],
-      "makna_filosofis": "Penghormatan kepada 汪公 berakar pada ingatan sejarah tentang 汪华 dan berkembang menjadi pemujaan lokal; status pelindung merupakan kepercayaan masyarakat.",
-      "variasi_daerah": "Prosesi mempertahankan ingatan asal-usul komunitas dan memperkuat solidaritas antardesa dalam budaya Tunpu."
+      "makna_filosofis": "Prosesi mempertahankan ingatan asal-usul komunitas dan memperkuat solidaritas antardesa dalam budaya Tunpu.",
+      "variasi_daerah": "Berlangsung di beberapa desa Tunpu termasuk 狗场屯、鸡场屯 dan 鲍屯; rute dan rombongan seni berbeda."
     },
     {
       "id": "FT-330",
@@ -454,14 +454,14 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "sekitar Mei–Juni",
+      "catatan": "Tanggal ritual historis adalah 27 bulan keempat lunar. Pelaksanaan sekarang dikelola asosiasi masyarakat dan dapat menyesuaikan penyelenggaraan; keyakinan pada dewa gunung bukan klaim empiris.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 巴音居日合乌拉祭 https://www.ihchina.cn/project_details/23887.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "四月二十七（历史记载的祭日）",
       "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
-      "asal_usul_legenda": "Tanggal ritual historis adalah 27 bulan keempat lunar. Pelaksanaan sekarang dikelola asosiasi masyarakat dan dapat menyesuaikan penyelenggaraan; keyakinan pada dewa gunung bukan klaim empiris.",
+      "asal_usul_legenda": "旺楚克扎拉布 dijelaskan sebagai sebutan bagi gunung suci yang diagungkan. Makna dan daya pelindungnya merupakan keyakinan setempat.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "祭祀前准备供品和器具（menyiapkan persembahan dan perlengkapan ritual）",
@@ -505,8 +505,8 @@
           "id": "Biji-bijian panggang khas Mongolia; kuliner regional."
         }
       ],
-      "makna_filosofis": "旺楚克扎拉布 dijelaskan sebagai sebutan bagi gunung suci yang diagungkan. Makna dan daya pelindungnya merupakan keyakinan setempat.",
-      "variasi_daerah": "Ritual mengekspresikan penghormatan alam dan hubungan masyarakat pastoral dengan lingkungan serta kebersamaan lintas kelompok etnis."
+      "makna_filosofis": "Ritual mengekspresikan penghormatan alam dan hubungan masyarakat pastoral dengan lingkungan serta kebersamaan lintas kelompok etnis.",
+      "variasi_daerah": "Berpusat di Panji Kanan Horqin; ritual melibatkan 49 ovoo di puncak gunung, dengan kegiatan masyarakat di sekitar Wulantumo."
     }
   ]
 }
