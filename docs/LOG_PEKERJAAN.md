@@ -164,3 +164,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah: JSON dapat diparse; lima ID berurutan FT-341–345; pinyin nama dan 15 contoh sesuai jumlah karakter Hanzi; setiap entri memiliki minimal tiga contoh dan 3–6 kegiatan dengan daerah; struktur field penanggalan dan legenda tersedia. Tidak ada kesalahan validasi mesin yang ditemukan.
 - File dibuat pada commit 5feb6e04fe9815bfbaafe2044b0fbd0cd779d155, kemudian koreksi redaksi Indonesia dan tema FT-344 pada commit ebc427b8c55d3ced2b250996a4ab375b07e01ee4. Blob batch terakhir: 68124648fd6f644a30b186f35581272d2a822d8f.
 - Status: batch tersedia untuk pemeriksaan isi lanjutan. Validasi mesin tidak menggantikan pemeriksaan fakta dan kualitas budaya per entri.
+
+
+## 2026-12-13 — Audit isi dan koreksi Batch 69 (FT-341–FT-345)
+- Atas persetujuan pengguna, diterapkan koreksi isi pada kelima entri Batch 69.
+- FT-341: dipisahkan sejarah perkembangan ritual sejak masa Dinasti Ming dari dua cerita lisan tentang asal kepercayaan kepada 兄弟公; ditambahkan keterangan bahwa praktik yang semula didominasi laki-laki berkembang menjadi kepercayaan masyarakat pesisir yang lebih luas.
+- FT-342: dipisahkan catatan sejarah penempatan pasukan dan penghormatan kepada 18 tokoh dari penjelasan perkembangan kepercayaan rakyat kepada 龙神.
+- FT-343: dipisahkan akar penghormatan terhadap api dan perpaduannya dengan kepercayaan kepada Hu Gong dari penjelasan simbolis api dalam cerita populer.
+- FT-344: sejarah perkembangan sejak masa Song dan kejayaan pada masa Qing dipisahkan dari dua cerita rakyat tentang genderang; kolom variasi daerah diterjemahkan ke bahasa Indonesia.
+- FT-345: riwayat kebakaran 1836 dan latihan 1916 dipusatkan pada asal-usul sejarah. Kolom legenda menjelaskan secara terbuka bahwa sumber yang diperiksa tidak mencatat legenda supernatural tersendiri.
+- Tanggal, kegiatan, tema, dan daftar makanan tidak diubah. makanan_khas tetap kosong karena bukti hubungan hidangan tertentu dengan tradisi belum memadai; tidak ada makanan yang dikarang.
+- File yang diubah hanya FT/batch_69_hasil.json dan docs/LOG_PEKERJAAN.md. Prompt resmi, batch lain, main, dan repo mandarin_app tidak disentuh.
+- Commit koreksi data: 3477ed5e73d3f86cf7bf3d3fd801e4a8b67265e1.
