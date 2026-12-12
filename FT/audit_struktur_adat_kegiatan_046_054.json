@@ -181,5 +181,43 @@
     "historical_batches_modified": false,
     "main_branch_modified": false,
     "factual_source_verification": "This audit verifies structure and language mixing only; it does not independently re-verify the historical or ritual accuracy of the activities."
+  },
+  "repository_wide_scan": {
+    "status": "complete",
+    "batches_scanned": 68,
+    "entries_scanned": 340,
+    "activity_items_scanned": 1434,
+    "schema_distribution": {
+      "object_items_matching_expected_item_type": 1262,
+      "string_items": 172,
+      "other_item_types": 0,
+      "entries_missing_array_field": 0
+    },
+    "affected_scope": {
+      "batches": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "ids": "FT-226–FT-270",
+      "entries": 45,
+      "activity_items": 172,
+      "string_items_with_indonesian_parenthetical_translation": 172
+    },
+    "unaffected_scope": {
+      "batches": "01–45 and 55–68",
+      "entries": 295,
+      "activity_items": 1262,
+      "item_type": "object",
+      "unexpected_item_types": 0
+    },
+    "conclusion": "Dalam pemindaian struktur seluruh 68 batch, ketidaksesuaian adat_dan_kegiatan hanya ditemukan pada batch 46–54. Seluruh 45 entri terdampak memakai array berisi string, sedangkan 295 entri di luar rentang tersebut memakai array berisi objek.",
+    "limitation": "Pemeriksaan ini hanya memvalidasi bentuk tipe item dan pola terjemahan dalam tanda kurung. Pemeriksaan ini tidak memvalidasi akurasi fakta, kelengkapan daerah, atau kebenaran terjemahan."
   }
 }
