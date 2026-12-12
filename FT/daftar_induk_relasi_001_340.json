@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "04428ba05df721bcf7b80f822c7db965fd0eabbd"
+    "sha": "aaceaff6047647aa568731a376d4833f38cd3e1f"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -901,19 +901,21 @@
           "FT-042",
           "FT-115",
           "FT-177",
-          "FT-191"
+          "FT-191",
+          "FT-284"
         ],
         "names": [
           "火把节",
           "鄂伦春族古伦木沓节",
           "鄂温克族火神节",
           "商丘火神台庙会",
-          "火宫殿庙会"
+          "火宫殿庙会",
+          "彝族阿细祭火"
         ],
         "classification": "shared_fire_symbolism_distinct_festival_and_veneration_traditions",
         "confidence": "high",
-        "rationale": "FT-012 火把节 adalah festival musiman dengan tradisi obor dan api yang berkembang di beberapa komunitas, terutama Yi, dengan kegiatan agraris, sosial, dan ritual yang bervariasi. FT-042 古伦木沓节 dan FT-115 火神节 merupakan tradisi komunitas Oroqen dan Ewenki yang mencakup penghormatan api; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; FT-191 berpusat pada祝融 di Huogongdian, Changsha. Kesamaan simbol api tidak menunjukkan kesamaan identitas, tokoh, kalender, maupun rangkaian upacara.",
-        "recommendation": "Pertahankan kelima entri sebagai tradisi berbeda. Hubungkan hanya melalui tema api; jangan menyebut火把节 sebagai varian lokal dari祭火 atau menyamakan figur阏伯 dan祝融."
+        "rationale": "FT-012 火把节 adalah festival musiman dengan tradisi obor dan api yang berkembang di beberapa komunitas, terutama Yi, dengan kegiatan agraris, sosial, dan ritual yang bervariasi. FT-042 古伦木沓节 dan FT-115 火神节 merupakan tradisi komunitas Oroqen dan Ewenki yang mencakup penghormatan api; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; FT-191 berpusat pada祝融 di Huogongdian, Changsha. Kesamaan simbol api tidak menunjukkan kesamaan identitas, tokoh, kalender, maupun rangkaian upacara. FT-284 彝族阿细祭火 adalah ritual komunitas Yi Axi di Maitreya yang secara eksplisit menghormati api dan mempertahankan teknik tradisional menghasilkan api. Kesamaan terbatas pada simbolisme dan pemujaan api; kalender, komunitas, objek penghormatan, serta tata ritualnya berbeda dari festival api dan pemujaan 祝融 yang telah dicatat.",
+        "recommendation": "Pertahankan kelima entri sebagai tradisi berbeda. Hubungkan hanya melalui tema api; jangan menyebut火把节 sebagai varian lokal dari祭火 atau menyamakan figur阏伯 dan祝融. FT-284 dipertahankan sebagai ritual api masyarakat Yi Axi yang mandiri; hubungan hanya pada tema penghormatan api."
       },
       {
         "relation_id": "SEM-038",
@@ -1143,7 +1145,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 331,
+    "reviewed_id_count": 335,
     "semantic_review_status": "ongoing_targeted_review",
     "reviewed_ids": [
       "FT-001",
@@ -1426,6 +1428,10 @@
       "FT-278",
       "FT-279",
       "FT-280",
+      "FT-281",
+      "FT-282",
+      "FT-283",
+      "FT-284",
       "FT-285",
       "FT-286",
       "FT-287",
@@ -1487,7 +1493,7 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节. Pemeriksaan batch 55–56: FT-271–FT-275 dan FT-277–FT-280 dinilai; FT-277/FT-278 ditambahkan ke relasi tematik yang sesuai.",
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节. Pemeriksaan batch 55–56: FT-271–FT-275 dan FT-277–FT-280 dinilai; FT-277/FT-278 ditambahkan ke relasi tematik yang sesuai. Pemeriksaan batch 57–58: FT-281–FT-284 dinilai; FT-284 ditambahkan ke SEM-037.",
   "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
   "semantic_review_status": "ongoing_targeted_review",
   "related_but_not_automatically_duplicate": [
