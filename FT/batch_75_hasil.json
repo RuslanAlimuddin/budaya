@@ -1,0 +1,431 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-371",
+      "kategori": "FT",
+      "hanzi": "春节（行花街）",
+      "hanzi_tradisional": null,
+      "pinyin": "chūn jié ( xíng huā jiē )",
+      "arti_harfiah": "Festival Musim Semi (berjalan-jalan di jalan bunga).",
+      "makna": "行花街 adalah kebiasaan masyarakat Guang府 menjelang Tahun Baru Imlek: warga mengunjungi pasar bunga untuk membeli atau menikmati bunga, tanaman hias, dan barang tahun baru. Tradisi ini memadukan kebiasaan menyambut tahun baru, budaya bunga, perdagangan, serta harapan akan keberuntungan.",
+      "asal_usul": "Dokumentasi warisan budaya menyebut kebiasaan ini berasal dari Guangzhou. Pasar bunga Guangzhou telah dikenal sejak masa Ming dan semakin ramai menjelang malam pergantian tahun pada akhir masa Qing. Seiring waktu, 行花街 menyebar ke kawasan Delta Sungai Mutiara, Hong Kong, Makau, dan komunitas diaspora.",
+      "contoh": [
+        {
+          "hanzi": "广州人春节前喜欢行花街。",
+          "pinyin": "guǎng zhōu rén chūn jié qián xǐ huān xíng huā jiē",
+          "id": "Warga Guangzhou suka mengunjungi pasar bunga menjelang Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "花市里摆满了鲜花和年桔。",
+          "pinyin": "huā shì lǐ bǎi mǎn le xiān huā hé nián jú",
+          "id": "Pasar bunga dipenuhi bunga segar dan pohon jeruk tahun baru."
+        },
+        {
+          "hanzi": "一家人边逛花街边挑选年花。",
+          "pinyin": "yì jiā rén biān guàng huā jiē biān tiāo xuǎn nián huā",
+          "id": "Satu keluarga berjalan-jalan di pasar bunga sambil memilih bunga untuk tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "迎春花市",
+          "pinyin": "yíng chūn huā shì",
+          "id": "Pasar bunga menyambut musim semi dan Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "年桔",
+          "pinyin": "nián jú",
+          "id": "Pohon jeruk hias yang populer sebagai lambang keberuntungan saat Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "花档",
+          "pinyin": "huā dàng",
+          "id": "Lapak atau kios penjual bunga di pasar bunga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan berlangsung dari 腊月廿八 sampai malam 除夕 menurut dokumentasi resmi untuk bentuk tradisi yang dicatat di Guangzhou Yuexiu. Karena memiliki rentang beberapa hari, tanggal_lunar mencatat hari pembukaan 腊月廿八; bukan berarti kegiatan hanya berlangsung sehari. Di tempat lain, jadwal pasar dapat disesuaikan dengan penyelenggaraan setempat.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《春节（行花街）》 https://www.ihchina.cn/art/detail/id/23860.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "腊月廿八",
+      "tanggal_masehi_kira_kira": "Berubah setiap tahun mengikuti kalender lunar; umumnya beberapa hari sebelum Tahun Baru Imlek.",
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus dalam sumber utama; sejarah yang terdokumentasi mengaitkan tradisi ini dengan perkembangan pasar bunga Guangzhou.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "逛迎春花市，欣赏和选购鲜花、盆花及年桔",
+          "daerah": "广东省广州市越秀区及广州传统花市"
+        },
+        {
+          "kegiatan": "购买贺年品并与亲友结伴游逛",
+          "daerah": "广州市越秀区"
+        },
+        {
+          "kegiatan": "花农、花贩设档售卖年花并进行交易",
+          "daerah": "广州市及珠江三角洲部分城市"
+        },
+        {
+          "kegiatan": "通过花卉寓意表达辞旧迎新、祈福贺岁的愿望",
+          "daerah": "广府地区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Memilih bunga dan tanaman yang memiliki makna baik merupakan cara masyarakat menyampaikan harapan untuk kehidupan baru yang sejahtera. Pasar bunga juga memperlihatkan hubungan antara alam, perdagangan kota, dan kebersamaan keluarga dalam perayaan tahun baru.",
+      "variasi_daerah": "Tradisi berawal di Guangzhou dan meluas ke berbagai kota Delta Sungai Mutiara, Hong Kong, Makau, serta komunitas diaspora. Jenis bunga, lokasi pasar, dan pengaturan jadwal dapat berbeda menurut kota."
+    },
+    {
+      "id": "FT-372",
+      "kategori": "FT",
+      "hanzi": "俄罗斯族巴斯克节",
+      "hanzi_tradisional": null,
+      "pinyin": "é luó sī zú bā sī kè jié",
+      "arti_harfiah": "Festival Paskah masyarakat Rusia.",
+      "makna": "巴斯克节 adalah sebutan komunitas Rusia setempat untuk perayaan Paskah yang menjadi salah satu hari raya terpenting masyarakat Rusia Ortodoks di Eerguna, Mongolia Dalam. Perayaan menggabungkan persiapan rumah dan ikon keagamaan, makanan khusus, serta nyanyian dan tarian bersama.",
+      "asal_usul": "Perayaan ini berasal dari tradisi Kristen Ortodoks untuk memperingati kebangkitan Yesus. Dalam komunitas Rusia di Eerguna, perayaan tersebut diwariskan bersama adat rumah tangga, makanan, musik, dan tari yang membentuk identitas budaya setempat.",
+      "conto例": [],
+      "contoh": [
+        {
+          "hanzi": "俄罗斯族把复活节称为巴斯克节。",
+          "pinyin": "é luó sī zú bǎ fù huó jié chēng wéi bā sī kè jié",
+          "id": "Masyarakat Rusia menyebut Paskah sebagai Festival Bask."
+        },
+        {
+          "hanzi": "节日前，人们打扫房间并装饰圣像龛。",
+          "pinyin": "jié rì qián rén men dǎ sǎo fáng jiān bìng zhuāng shì shèng xiàng kān",
+          "id": "Sebelum festival, orang-orang membersihkan rumah dan menghias sudut ikon suci."
+        },
+        {
+          "hanzi": "家人一起分享古里契蛋糕。",
+          "pinyin": "jiā rén yì qǐ fēn xiǎng gǔ lǐ qì dàngāo",
+          "id": "Keluarga berbagi kue kulich bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "耶稣复活节",
+          "pinyin": "yē sū fù huó jié",
+          "id": "Hari raya Paskah untuk memperingati kebangkitan Yesus."
+        },
+        {
+          "hanzi": "古里契",
+          "pinyin": "gǔ lǐ qì",
+          "id": "Kue Paskah berbentuk silinder tinggi dalam tradisi Rusia."
+        },
+        {
+          "hanzi": "圣像龛",
+          "pinyin": "shèng xiàng kān",
+          "id": "Sudut atau tempat khusus untuk ikon suci dalam rumah Kristen Ortodoks."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal Paskah Ortodoks berubah menurut perhitungan kalender gerejawi dan dapat berbeda dari tanggal Paskah gereja Barat. Sumber warisan budaya menyebut perayaan setempat umumnya berlangsung pada akhir April hingga awal Mei menurut kalender Gregorian dan berlangsung sekitar satu minggu. Karena bukan tanggal tetap kalender lunar Tiongkok, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《俄罗斯族巴斯克节》 https://www.ihchina.cn/project_details/15281/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya akhir April hingga awal Mei; tanggal berubah setiap tahun mengikuti kalender Paskah Ortodoks.",
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul lokal yang terpisah. Dasar keagamaan festival ini adalah peringatan Paskah dalam tradisi Kristen Ortodoks.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "粉刷和整理居室，布置圣像龛",
+          "daerah": "内蒙古自治区额尔古纳市俄罗斯族社区"
+        },
+        {
+          "kegiatan": "烘烤古里契等节日糕点并款待亲友",
+          "daerah": "额尔古纳市俄罗斯族家庭"
+        },
+        {
+          "kegiatan": "举行家庭和社区聚会，共同庆祝复活节",
+          "daerah": "额尔古纳市俄罗斯族社区"
+        },
+        {
+          "kegiatan": "演奏俄罗斯民间音乐并跳舞",
+          "daerah": "额尔古纳市俄罗斯族社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "古里契",
+          "pinyin": "gǔ lǐ qì",
+          "id": "Kue Paskah Rusia berbentuk silinder tinggi, dihias krim dan dibagikan untuk perayaan.",
+          "daerah": "内蒙古自治区额尔古纳市俄罗斯族家庭"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menegaskan makna kebangkitan dan harapan dalam iman Ortodoks. Persiapan rumah, makanan bersama, dan musik juga memperkuat ikatan keluarga serta kesinambungan identitas komunitas Rusia setempat.",
+      "variasi_daerah": "Entri ini berfokus pada komunitas Rusia di Eerguna, Mongolia Dalam. Tanggal Paskah mengikuti kalender gerejawi dan tidak selalu sama dengan perayaan Paskah komunitas Kristen lain."
+    },
+    {
+      "id": "FT-373",
+      "kategori": "FT",
+      "hanzi": "诺茹孜节",
+      "hanzi_tradisional": null,
+      "pinyin": "nuò rú zī jié",
+      "arti_harfiah": "Festival Tahun Baru Noruz.",
+      "makna": "诺茹孜节 adalah perayaan tahun baru tradisional masyarakat Kazakh di wilayah Tacheng, Xinjiang. Perayaan menandai datangnya musim semi dan awal tahun menurut kalender tradisional Kazakh, dengan kunjungan antarkampung, hidangan bersama, ucapan berkat, nyanyian, dan permainan rakyat.",
+      "asal_usul": "Sumber warisan budaya Tiongkok menyebut tradisi ini telah terbentuk sebelum masyarakat Kazakh memeluk Islam dan diwariskan hingga sekarang. Noruz merupakan perayaan musim semi dan pergantian tahun yang memiliki akar budaya luas di kawasan Asia Tengah; rincian bentuk setempat berkembang dalam kehidupan pastoral masyarakat Kazakh.",
+      "contoh": [
+        {
+          "hanzi": "哈萨克族在春分前后庆祝诺茹孜节。",
+          "pinyin": "hā sà kè zú zài chūn fēn qián hòu qìng zhù nuò rú zī jié",
+          "id": "Masyarakat Kazakh merayakan Festival Noruz sekitar ekuinoks musim semi."
+        },
+        {
+          "hanzi": "人们挨家挨户品尝诺茹孜饭。",
+          "pinyin": "rén men āi jiā āi hù pǐn cháng nuò rú zī fàn",
+          "id": "Orang-orang mengunjungi rumah demi rumah untuk mencicipi hidangan Noruz."
+        },
+        {
+          "hanzi": "长者向大家念祝词。",
+          "pinyin": "zhǎng zhě xiàng dà jiā niàn zhù cí",
+          "id": "Para tetua membacakan ucapan berkat kepada semua orang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "诺茹孜饭",
+          "pinyin": "nuò rú zī fàn",
+          "id": "Hidangan perayaan yang dibuat dari tujuh bahan pangan."
+        },
+        {
+          "hanzi": "巴塔",
+          "pinyin": "bā tǎ",
+          "id": "Ucapan berkat tradisional yang disampaikan oleh tetua."
+        },
+        {
+          "hanzi": "阿乌勒",
+          "pinyin": "ā wū lè",
+          "id": "Permukiman atau kampung masyarakat Kazakh."
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival mengikuti kalender tradisional Kazakh, bukan kalender lunar Tiongkok. Bulan pertama kalender Kazakh bertepatan dengan bulan Maret Gregorian; 21 atau 22 Maret, saat 春分 (ekuinoks musim semi), diperingati sebagai awal tahun. Perayaan tradisional dapat berlangsung sekitar dua minggu. Karena tanggalnya ditentukan oleh kalender etnis dan ekuinoks, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《诺茹孜节》 https://www.ihchina.cn/project_details/15283.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 21–22 Maret, bertepatan dengan ekuinoks musim semi.",
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus yang dapat diverifikasi dalam sumber utama; dokumentasi menempatkan festival ini sebagai tradisi tahun baru musiman masyarakat Kazakh yang telah ada sebelum Islam.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "用小麦、小米、大米、肉、奶疙瘩、盐和水制作诺茹孜饭",
+          "daerah": "新疆维吾尔自治区塔城地区哈萨克族社区"
+        },
+        {
+          "kegiatan": "走访不同阿乌勒，互相拜年并分享节日饭食",
+          "daerah": "塔城地区哈萨克族牧村"
+        },
+        {
+          "kegiatan": "长者向家庭和牲畜念诵巴塔祝词",
+          "daerah": "塔城地区哈萨克族家庭及牧村"
+        },
+        {
+          "kegiatan": "举行唱歌、跳舞、阿依特斯、赛马和摔跤等活动",
+          "daerah": "塔城地区哈萨克族社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "诺茹孜饭",
+          "pinyin": "nuò rú zī fàn",
+          "id": "Hidangan tahun baru yang menurut sumber dibuat dari gandum, millet, beras, daging, keju kering susu, garam, dan air.",
+          "daerah": "新疆维吾尔自治区塔城地区哈萨克族家庭"
+        },
+        {
+          "hanzi": "熏马肠",
+          "pinyin": "xūn mǎ cháng",
+          "id": "Sosis usus kuda asap yang disimpan dari musim dingin dan disantap saat perayaan.",
+          "daerah": "新疆维吾尔自治区塔城地区哈萨克族家庭"
+        },
+        {
+          "hanzi": "熏肉",
+          "pinyin": "xūn ròu",
+          "id": "Daging asap yang disimpan untuk musim dingin dan disajikan pada perayaan Noruz.",
+          "daerah": "新疆维吾尔自治区塔城地区哈萨克族家庭"
+        }
+      ],
+      "makna_filosofis": "Pergantian tahun pada musim semi mengungkapkan harapan akan pembaruan, kelimpahan pangan, dan keselamatan keluarga serta ternak. Berbagi hidangan dan saling mengunjungi memperkuat hubungan antarkeluarga dan antarkampung.",
+      "variasi_daerah": "Entri ini mengikuti dokumentasi komunitas Kazakh di Tacheng. Noruz dirayakan luas di berbagai masyarakat Asia Tengah, tetapi nama, hidangan, susunan kegiatan, dan bentuk ucapan berkat dapat berbeda menurut komunitas."
+    },
+    {
+      "id": "FT-374",
+      "kategori": "FT",
+      "hanzi": "江孜达玛节",
+      "hanzi_tradisional": null,
+      "pinyin": "jiāng zī dá mǎ jié",
+      "arti_harfiah": "Festival Dama Gyantse.",
+      "makna": "江孜达玛节 adalah festival tradisional Tibet di wilayah Gyantse yang memadukan kegiatan keagamaan, olahraga berkuda dan memanah, pertunjukan seni, serta pameran perdagangan. Nama Tibet-nya dijelaskan sebagai kegiatan pacuan kuda dan panahan.",
+      "asal_usul": "Dokumentasi resmi menghubungkan perkembangan festival dengan penghormatan kepada penguasa lokal 绕丹贡桑帕巴桑布. Setelah upacara peringatan sempat terhenti akibat perang, tradisi tersebut dipulihkan pada 1408. Pada masa berikutnya kegiatan hiburan berkembang dan perlombaan berkuda serta memanah ditambahkan.",
+      "contoh": [
+        {
+          "hanzi": "江孜达玛节是西藏的传统节日。",
+          "pinyin": "jiāng zī dá mǎ jié shì xī zàng de chuán tǒng jié rì",
+          "id": "Festival Dama Gyantse merupakan festival tradisional Tibet."
+        },
+        {
+          "hanzi": "节日期间举行赛马和射箭比赛。",
+          "pinyin": "jié rì qī jiān jǔ xíng sài mǎ hé shè jiàn bǐ sài",
+          "id": "Selama festival diselenggarakan perlombaan pacuan kuda dan panahan."
+        },
+        {
+          "hanzi": "人们还可以观看文艺表演和物资展销。",
+          "pinyin": "rén men hái kě yǐ guān kàn wén yì biǎo yǎn hé wù zī zhǎn xiāo",
+          "id": "Masyarakat juga dapat menyaksikan pertunjukan seni dan pameran perdagangan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "藏历",
+          "pinyin": "zàng lì",
+          "id": "Kalender tradisional Tibet."
+        },
+        {
+          "hanzi": "跑马射箭",
+          "pinyin": "pǎo mǎ shè jiàn",
+          "id": "Kegiatan berkuda dan memanah yang menjadi ciri festival."
+        },
+        {
+          "hanzi": "展佛",
+          "pinyin": "zhǎn fó",
+          "id": "Ritual menampilkan atau membentangkan gambar suci Buddha untuk penghormatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "olahraga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber resmi mencatat rentang 藏历四月初十至二十八. Karena tanggal ini berasal dari kalender Tibet, bukan tanggal lunar Tiongkok, tanggal_lunar diisi null. Pada catatan sejarah tahun 1408, kegiatan ritual berlangsung hingga tanggal 27 dan hiburan dimulai pada tanggal 28.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《江孜达玛节》 https://www.ihchina.cn/project_details/15101/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: sumber resmi mengisahkan bahwa festival berkembang dari upacara peringatan bagi 绕丹贡桑帕巴桑布, yang kemudian dipulihkan pada 1408 dan secara bertahap berkembang menjadi festival dengan perlombaan serta hiburan. Narasi ini merupakan asal-usul historis yang dituturkan dalam dokumentasi warisan budaya, bukan legenda supernatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行展佛、跳神等宗教仪式",
+          "daerah": "西藏自治区日喀则市江孜县"
+        },
+        {
+          "kegiatan": "举办赛马和射箭比赛",
+          "daerah": "江孜县达玛节活动场地"
+        },
+        {
+          "kegiatan": "开展角力、抛石等传统竞技",
+          "daerah": "江孜县"
+        },
+        {
+          "kegiatan": "组织文艺表演和物资展销活动",
+          "daerah": "江孜县达玛节会场"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival ini memperlihatkan hubungan antara penghormatan keagamaan, ingatan sejarah lokal, keterampilan fisik, dan kehidupan sosial. Perpaduan ritual, olahraga, seni, serta perdagangan menjadikannya ruang pertemuan masyarakat.",
+      "variasi_daerah": "Tradisi ini secara khusus terdokumentasi di Kabupaten Gyantse, Shigatse, Tibet. Rincian festival dan kalender yang dipakai tidak boleh digeneralisasi ke seluruh perayaan masyarakat Tibet."
+    },
+    {
+      "id": "FT-375",
+      "kategori": "FT",
+      "hanzi": "塔塔尔族撒班节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǎ tǎ ěr zú sā bān jié",
+      "arti_harfiah": "Festival Sabantuy masyarakat Tatar.",
+      "makna": "撒班节, juga disebut 犁头节, adalah festival agraris masyarakat Tatar yang merayakan tradisi pertanian dan penggunaan bajak. Di Xinjiang, tradisi ini tercatat di Tacheng dan Qitai serta sejumlah kawasan lain. Perayaan mencakup pertemuan komunitas, olahraga, musik, tari, pakaian, makanan, dan kerajinan.",
+      "asal_usul": "Sumber warisan budaya mencatat penjelasan bahwa nama 撒班 dikaitkan dengan 犁铧 (mata bajak) dan perubahan cara bercocok tanam masyarakat Tatar. Sumber lain merekam versi populer tentang pertemuan para penggembala dan petani pada musim semi untuk mengadakan kegiatan bersama; versi ini tidak diperlakukan sebagai kepastian sejarah.",
+      "contoh": [
+        {
+          "hanzi": "撒班节是塔塔尔族的传统农事节日。",
+          "pinyin": "sā bān jié shì tǎ tǎ ěr zú de chuán tǒng nóng shì jié rì",
+          "id": "Festival Sabantuy merupakan festival pertanian tradisional masyarakat Tatar."
+        },
+        {
+          "hanzi": "节日里人们参加体育比赛。",
+          "pinyin": "jié rì lǐ rén men cān jiā tǐ yù bǐ sài",
+          "id": "Orang-orang mengikuti perlombaan olahraga selama festival."
+        },
+        {
+          "hanzi": "大家通过音乐和舞蹈欢庆丰收。",
+          "pinyin": "dà jiā tōng guò yīn yuè hé wǔ dǎo huān qìng fēng shōu",
+          "id": "Semua orang merayakan hasil pertanian melalui musik dan tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "犁头节",
+          "pinyin": "lí tóu jié",
+          "id": "Nama lain Sabantuy yang berarti Festival Bajak."
+        },
+        {
+          "hanzi": "犁铧",
+          "pinyin": "lí huá",
+          "id": "Mata bajak atau bagian bajak yang membelah tanah."
+        },
+        {
+          "hanzi": "农事节日",
+          "pinyin": "nóng shì jié rì",
+          "id": "Festival yang berkaitan dengan kegiatan dan siklus pertanian."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber dokumentasi warisan budaya untuk Tacheng menyebut waktu tradisional pada musim semi saat pekerjaan membajak, yang kemudian bergeser ke pertengahan hingga akhir Juni karena perubahan iklim. Catatan proyek untuk bentuk lain menyebut perayaan pada 20–25 Juni. Karena tanggal dan rentang dapat berbeda menurut komunitas/daerah dan sumber, tanggal_lunar diisi null; rentang Gregorian bukan tanggal lunar baku.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《塔塔尔族撒班节》 https://www.ihchina.cn/project_details/15102.html ; https://www.ihchina.cn/project_details/15103.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya pertengahan hingga akhir Juni; satu dokumentasi daerah mencatat 20–25 Juni.",
+      "asal_usul_legenda": "Versi populer: salah satu cerita mengaitkan terbentuknya festival dengan pertemuan masyarakat Tatar yang pulang dari padang rumput dan ladang pada musim semi untuk mengadakan perlombaan dan hiburan. Keterangan ini merupakan cerita asal-usul populer, bukan fakta sejarah yang dapat dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行体育竞技和群众性游戏活动",
+          "daerah": "新疆维吾尔自治区塔城地区及奇台县塔塔尔族社区"
+        },
+        {
+          "kegiatan": "演奏传统音乐并举行舞蹈表演",
+          "daerah": "塔城地区塔塔尔族社区"
+        },
+        {
+          "kegiatan": "展示塔塔尔族传统服饰、饮食和手工艺",
+          "daerah": "新疆维吾尔自治区塔城地区、奇台县"
+        },
+        {
+          "kegiatan": "举行社区聚会，庆祝农事生产和季节变化",
+          "daerah": "塔城地区及奇台县塔塔尔族社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival ini menegaskan nilai kerja pertanian, kebersamaan, dan penghargaan terhadap alat serta keterampilan yang menopang kehidupan. Musik, olahraga, dan pertemuan komunitas membantu mewariskan identitas Tatar lintas generasi.",
+      "variasi_daerah": "Sumber resmi mencatat tradisi di Tacheng dan Qitai serta wilayah lain di Xinjiang. Waktu pelaksanaan berubah dari musim kerja membajak menjadi Juni pada beberapa komunitas; bentuk kegiatan dan penekanan lokal tidak harus sama."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "塔塔尔族撒班节",
+  "catatan_batch": "Lima tradisi baru FT-371–FT-375. Penanggalan mengikuti dasar kalender masing-masing komunitas; tanggal lunar Tiongkok tidak dipaksakan untuk kalender etnis/Tibet atau jadwal yang bervariasi. Makanan hanya diisi bila sumber menyebut hidangan tertentu."
+}
