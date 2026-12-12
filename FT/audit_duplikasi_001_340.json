@@ -374,7 +374,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-080_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-095_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -456,8 +456,21 @@
       "FT-078",
       "FT-079",
       "FT-080",
+      "FT-081",
+      "FT-082",
+      "FT-083",
+      "FT-084",
+      "FT-085",
+      "FT-086",
+      "FT-087",
+      "FT-088",
+      "FT-089",
       "FT-090",
+      "FT-091",
       "FT-092",
+      "FT-093",
+      "FT-094",
+      "FT-095",
       "FT-097",
       "FT-101",
       "FT-107",
@@ -761,32 +774,36 @@
         "ids": [
           "FT-004",
           "FT-296",
-          "FT-297"
+          "FT-297",
+          "FT-083"
         ],
         "names": [
           "中秋节",
           "中秋博饼",
-          "佛山秋色"
+          "佛山秋色",
+          "仫佬族走坡节"
         ],
         "classification": "parent_festival_and_local_mid_autumn_customs",
         "confidence": "menengah-tinggi",
-        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain.",
-        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004."
+        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain. FT-083 走坡节 di Luocheng sejak 1983 ditetapkan pada 八月十五, bertepatan dengan 中秋节. Hubungan ini hanya konteks kalender; pertemuan sosial dan nyanyian antarpemuda Mulao memiliki identitas dan tata cara sendiri.",
+        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004. FT-083 dicatat sebagai tradisi lokal yang berlangsung pada tanggal 中秋, bukan sebagai duplikasi festival induk."
       },
       {
         "relation_id": "SEM-014",
         "ids": [
           "FT-006",
-          "FT-290"
+          "FT-290",
+          "FT-093"
         ],
         "names": [
           "元宵节",
-          "闽西客家元宵节庆"
+          "闽西客家元宵节庆",
+          "仡佬毛龙节"
         ],
         "classification": "parent_festival_and_regional_variant",
         "confidence": "tinggi",
-        "rationale": "FT-290 mendokumentasikan bentuk perayaan Yuanxiao khas masyarakat Hakka di Fujian barat. Hubungannya adalah festival umum dan bentuk regional, bukan duplikasi yang perlu dihapus.",
-        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
+        "rationale": "FT-290 mendokumentasikan bentuk perayaan Yuanxiao khas masyarakat Hakka di Fujian barat. Hubungannya adalah festival umum dan bentuk regional, bukan duplikasi yang perlu dihapus. FT-093 仡佬毛龙节 terutama aktif selama 元宵节 menurut sumber ICH. Hubungan dengan FT-006 adalah konteks kalender pertunjukan dan ritual naga lokal Shiqian, bukan identitas festival yang sama.",
+        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006. Pertahankan FT-093 sebagai tradisi lokal Shiqian dan hubungkan ke 元宵节 sebagai konteks kalender."
       },
       {
         "relation_id": "SEM-015",
@@ -1125,19 +1142,21 @@
           "FT-321",
           "FT-325",
           "FT-330",
-          "FT-332"
+          "FT-332",
+          "FT-087"
         ],
         "names": [
           "梅里神山祭祀",
           "东镇沂山祭仪",
           "康定转山会",
           "巴音居日合乌拉祭",
-          "六十棵榆树祭"
+          "六十棵榆树祭",
+          "热贡六月会"
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival.",
-        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon."
+        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas.",
+        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon. Pertahankan FT-087 sebagai festival tersendiri; hubungan tematik tempat suci tidak menyamakan identitas atau objek pemujaannya dengan tradisi lain."
       },
       {
         "relation_id": "SEM-036",
@@ -1198,8 +1217,8 @@
       "Batch 61–68, yaitu FT-301–FT-340, telah diperiksa secara terarah pada identitas, lokasi, objek penghormatan, tanggal, dan rangkaian kegiatan. Pemeriksaan ini tidak menggantikan verifikasi sumber primer untuk setiap detail historis.",
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu."
     ],
-    "reviewed_id_count": 184,
-    "semantic_review_status": "targeted_review_extended_through_FT-080_with_gaps"
+    "reviewed_id_count": 197,
+    "semantic_review_status": "targeted_review_extended_through_FT-095_with_gaps"
   },
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 184 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-066–FT-071 dan FT-077–FT-080; FT-072–FT-076 telah diperiksa sebelumnya. Ini bukan sertifikasi audit menyeluruh."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 197 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-081–FT-089, FT-091, dan FT-093–FT-095. FT-090 dan FT-092 telah diperiksa sebelumnya; masih ada ID berlubang yang belum diperiksa. Ini bukan sertifikasi audit menyeluruh."
 }
