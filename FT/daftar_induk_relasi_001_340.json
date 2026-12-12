@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "396066197cd9684f873ebe23d7d16648d6d72bd7"
+    "sha": "14605155db5420a23ff62ead136c88244ada4e7a"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -543,6 +543,106 @@
         "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
         "confidence": "high",
         "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
+      },
+      {
+        "id": "SEM-020",
+        "ids": [
+          "FT-072",
+          "FT-073"
+        ],
+        "names": [
+          "蒙古族祭敖包",
+          "达斡尔族沃其贝节"
+        ],
+        "classification": "shared_ovoo_ritual_type_distinct_ethnic_local_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan keduanya. Hubungkan sebagai tradisi penghormatan ovoo yang memiliki bentuk lintas komunitas, bukan sebagai duplikasi festival."
+      },
+      {
+        "id": "SEM-021",
+        "ids": [
+          "FT-074",
+          "FT-075"
+        ],
+        "names": [
+          "青海老爷山花儿会",
+          "甘肃莲花山花儿会"
+        ],
+        "classification": "shared_huaer_song_genre_distinct_regional_gatherings",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua pertemuan regional; catat hubungan melalui genre lagu 花儿."
+      },
+      {
+        "id": "SEM-022",
+        "ids": [
+          "FT-076",
+          "FT-285"
+        ],
+        "names": [
+          "禾丰布依族六月六歌节",
+          "石宝山歌会"
+        ],
+        "classification": "similar_song_gathering_distinct_ethnic_traditions",
+        "confidence": "medium",
+        "recommendation": "Jangan gabungkan. Hubungkan hanya sebagai tradisi pertemuan nyanyian rakyat."
+      },
+      {
+        "id": "SEM-023",
+        "ids": [
+          "FT-292",
+          "FT-294"
+        ],
+        "names": [
+          "连南排瑶开耕节",
+          "连南排瑶开唱节"
+        ],
+        "classification": "complementary_phases_of_one_local_agricultural_song_cycle",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua kegiatan berbeda, tetapi tautkan sebagai pasangan pembuka dan penutup masa kerja pertanian. Jangan satukan menjadi satu entri."
+      },
+      {
+        "id": "SEM-024",
+        "ids": [
+          "FT-033",
+          "FT-248",
+          "FT-293"
+        ],
+        "names": [
+          "佤族新米节",
+          "苗族新禾节",
+          "连南瑶族尝新节"
+        ],
+        "classification": "shared_new_harvest_theme_distinct_ethnic_local_customs",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai tradisi berbeda. Gunakan hubungan tematik panen baru untuk navigasi, bukan deduplikasi."
+      },
+      {
+        "id": "SEM-025",
+        "ids": [
+          "FT-092",
+          "FT-132"
+        ],
+        "names": [
+          "祭寨神林",
+          "彝族密枝节"
+        ],
+        "classification": "sacred_forest_ritual_theme_distinct_ethnic_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua tradisi etnis yang berbeda; hubungkan pada tema hutan keramat dan perlindungan desa."
+      },
+      {
+        "id": "SEM-026",
+        "ids": [
+          "FT-097",
+          "FT-114"
+        ],
+        "names": [
+          "羌族夬儒节",
+          "仡佬族祭山节"
+        ],
+        "classification": "mountain_veneration_theme_distinct_ethnic_rites",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda; catat kesamaan tema tanpa menyatukan identitas."
       }
     ],
     "parent_or_local_relations": [
@@ -637,8 +737,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 52,
-    "semantic_review_status": "targeted_review_extended_for_temple_fairs_lantern_festivals_and_shared_religious_figures"
+    "reviewed_id_count": 66,
+    "semantic_review_status": "targeted_review_extended_for_ovoo_rituals_song_gatherings_agricultural_calendar_new_harvest_sacred_forest_and_mountain_rites"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -648,6 +748,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Cakupan FT-001–FT-340 berarti semua 68 batch telah dipindai untuk nama literal. Audit semantik diperluas secara terarah pada kelompok yang berpotensi tumpang tindih, tetapi belum merupakan sertifikasi menyeluruh untuk seluruh kemungkinan variasi nama dan hubungan tradisi.",
-  "next_step": "Lanjutkan audit pada kelompok etnis dan ritual keagamaan yang belum dibandingkan mendalam sebelum menetapkan kandidat FT-341–FT-345."
+  "coverage_note": "Semua 68 batch FT-001–FT-340 telah dipindai untuk inventaris nama dan penanda tema. Audit semantik mendalam dilakukan secara terarah pada kelompok yang berpotensi tumpang tindih; hasil ini bukan sertifikasi menyeluruh atas semua kemungkinan alias, sinonim, atau hubungan asal-usul.",
+  "next_step": "Lanjutkan penyisiran hubungan tradisi berdasarkan objek ritual dan kalender lokal yang belum dibandingkan; setelah itu evaluasi kelayakan memulai kandidat FT-341–FT-345."
 }
