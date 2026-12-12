@@ -190,3 +190,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Status: Batch 70 selesai disusun dan lolos pemeriksaan teknis dasar; pemeriksaan isi selektif tetap dapat dilakukan bila ditemukan bukti baru.
 
 - Pemeriksaan terhadap daftar tema khusus Bagian 3 menemukan bahwa draf awal memuat beberapa label tema di luar 28 nilai yang diizinkan. Seluruh tema FT-346–FT-350 diselaraskan ke daftar resmi (1–3 tema per entri) sebelum dinyatakan selesai. Koreksi skema tema: `7a90c0b18ede52dc3e8e909e2426a590cf12d4a4`.
+
+## 2026-12-13 — Pembuatan Batch 71 FT-351–355
+- Setelah persetujuan pengguna, disusun lima entri baru: 瑶族祝著节 (FT-351), 壮族侬峒节 (FT-352), 元宵节（瑷珲上元节） (FT-353), 端午节（西塞神舟会） (FT-354), dan 端午节（五大连池药泉会） (FT-355).
+- Sumber utama seluruh entri adalah dokumentasi proyek pada 中国非物质文化遗产网. Informasi tanggal dan kegiatan dibatasi pada rincian yang tercantum di halaman resmi.
+- Penanggalan: FT-351 = 五月廿九; FT-352 = null karena tanggal dipilih per komunitas 峒 dalam rentang musim semi dan sebagian musim gugur; FT-353 = 正月十五; FT-354 = 五月十八 sebagai hari pelepasan kapal (rangkaian dimulai 四月初八); FT-355 = 五月初五 sebagai inti Duanwu dengan kegiatan lokal 五月初四–初六.
+- Makanan khas dibiarkan [] pada kelima entri karena sumber resmi yang diperiksa tidak mengaitkan hidangan tertentu secara cukup jelas dengan tradisi masing-masing. Tidak menambahkan makanan berdasarkan dugaan.
+- Pemeriksaan struktur menemukan dan memperbaiki satu salah nama properti pada FT-353 (contoh → contoh) serta satu bagian makna filosofis yang sempat tertinggal dalam bahasa Mandarin; keduanya diperbaiki sebelum pencatatan final.
+- File: `FT/batch_71_hasil.json`. Commit data awal: `c06398dab5158ca4bfd06b972e13b998fc38e1a1`; koreksi struktur dan bahasa: `c538ef92e9363405ca6294f43adf5ce7f213e340`.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: batch dibuat dan menunggu audit isi serta validasi teknis akhir. Catatan: aturan prompt meminta 2–5 makanan khas; bukti yang tersedia belum cukup untuk mengisi tanpa spekulasi. Isu ini perlu diputuskan sebagai kebijakan mutu/evidensi sebelum memaksa isian.
