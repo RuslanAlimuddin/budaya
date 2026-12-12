@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "84844bb660917cb77aba9e0cf113b27c8848ef85"
+    "sha": "396066197cd9684f873ebe23d7d16648d6d72bd7"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -453,6 +453,96 @@
         "classification": "parent_festival_and_regional_variant",
         "confidence": "tinggi",
         "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
+      },
+      {
+        "id": "SEM-015",
+        "ids": [
+          "FT-143",
+          "FT-152"
+        ],
+        "names": [
+          "东岳庙庙会",
+          "泰山东岳庙会"
+        ],
+        "classification": "same_deity_different_temple_fairs",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua pekan kuil lokal yang berbeda; catat hubungan figur keagamaan yang sama."
+      },
+      {
+        "id": "SEM-016",
+        "ids": [
+          "FT-167",
+          "FT-168"
+        ],
+        "names": [
+          "茶园游会",
+          "圣堂庙会"
+        ],
+        "classification": "same_deity_different_local_fairs",
+        "confidence": "medium",
+        "recommendation": "Jangan gabungkan tanpa bukti bahwa keduanya satu organisasi atau satu rangkaian perayaan; tautkan sebagai penghormatan kepada figur yang sama."
+      },
+      {
+        "id": "SEM-017",
+        "ids": [
+          "FT-169",
+          "FT-180"
+        ],
+        "names": [
+          "天成观庙会",
+          "药王山庙会"
+        ],
+        "classification": "same_historical_figure_different_local_fairs",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua tradisi lokal terpisah dan catat figur penghormatan yang sama."
+      },
+      {
+        "id": "SEM-018",
+        "ids": [
+          "FT-174",
+          "FT-335",
+          "FT-336"
+        ],
+        "names": [
+          "张山寨七七会",
+          "张山寨七七会",
+          "陈靖姑信俗"
+        ],
+        "classification": "shared_revered_figure_local_festival_and_broader_faith_custom",
+        "confidence": "medium-high",
+        "recommendation": "Pertahankan FT-336 sebagai tradisi kepercayaan yang lebih luas; tautkan FT-174/FT-335 sebagai perayaan lokal yang berhubungan dengan figur tersebut. Jangan membuat duplikasi identitas festival."
+      },
+      {
+        "id": "SEM-019",
+        "ids": [
+          "FT-149",
+          "FT-150",
+          "FT-192",
+          "FT-193",
+          "FT-194",
+          "FT-200",
+          "FT-201",
+          "FT-202",
+          "FT-203",
+          "FT-204",
+          "FT-205"
+        ],
+        "names": [
+          "秦淮灯会",
+          "豫园灯会",
+          "河上龙灯胜会",
+          "淄博花灯会",
+          "彬县灯山会",
+          "潜江灯会",
+          "苇子灯阵",
+          "南安英都拔拔灯",
+          "泮村灯会",
+          "胜芳灯会",
+          "河曲河灯会"
+        ],
+        "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
       }
     ],
     "parent_or_local_relations": [
@@ -546,7 +636,9 @@
         "classification": "parent_festival_and_regional_hakka_customs",
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
-    ]
+    ],
+    "reviewed_id_count": 52,
+    "semantic_review_status": "targeted_review_extended_for_temple_fairs_lantern_festivals_and_shared_religious_figures"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -556,6 +648,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Cakupan FT-001–FT-340 berarti semua 68 batch telah dipindai untuk nama literal. Audit semantik masih bertahap; register ini bukan sertifikasi bahwa seluruh kemungkinan hubungan telah ditemukan.",
-  "next_step": "Lanjutkan audit kelompok entri yang belum diperiksa semantik sebelum menetapkan kandidat FT-341–FT-345."
+  "coverage_note": "Cakupan FT-001–FT-340 berarti semua 68 batch telah dipindai untuk nama literal. Audit semantik diperluas secara terarah pada kelompok yang berpotensi tumpang tindih, tetapi belum merupakan sertifikasi menyeluruh untuk seluruh kemungkinan variasi nama dan hubungan tradisi.",
+  "next_step": "Lanjutkan audit pada kelompok etnis dan ritual keagamaan yang belum dibandingkan mendalam sebelum menetapkan kandidat FT-341–FT-345."
 }
