@@ -1,0 +1,499 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-101",
+      "kategori": "FT",
+      "hanzi": "佤族木鼓节",
+      "hanzi_tradisional": null,
+      "pinyin": "wǎ zú mù gǔ jié",
+      "arti_harfiah": "Festival genderang kayu masyarakat Wa.",
+      "makna": "Perayaan tradisional masyarakat Wa yang berpusat pada 木鼓, genderang kayu yang ditempatkan di rumah genderang desa. Genderang digunakan dalam upacara, pengumpulan warga, penyampaian tanda bahaya, dan kegiatan komunal. Tradisi festival berkaitan dengan penghormatan leluhur dan perlindungan kampung.",
+      "asal_usul": "Dalam kalender adat yang diterbitkan China ICH, 木鼓节 berlangsung pada bulan 格瑞 dalam kalender Wa, kira-kira bertepatan dengan Desember. Genderang kayu memiliki fungsi ritual dan sosial penting di desa-desa Wa.",
+      "contoh": [
+        {
+          "hanzi": "木鼓是佤族文化的重要象征。",
+          "pinyin": "mù gǔ shì wǎ zú wén huà de zhòng yào xiàng zhēng",
+          "id": "Genderang kayu merupakan simbol penting budaya Wa."
+        },
+        {
+          "hanzi": "村民敲响木鼓，召集大家。",
+          "pinyin": "cūn mín qiāo xiǎng mù gǔ zhào jí dà jiā",
+          "id": "Warga memukul genderang kayu untuk mengumpulkan masyarakat."
+        },
+        {
+          "hanzi": "木鼓节在佤历格瑞月举行。",
+          "pinyin": "mù gǔ jié zài wǎ lì gé ruì yuè jǔ xíng",
+          "id": "Festival genderang kayu berlangsung pada bulan Gerui kalender Wa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木鼓",
+          "pinyin": "mù gǔ",
+          "id": "genderang kayu"
+        },
+        {
+          "hanzi": "格瑞月",
+          "pinyin": "gé ruì yuè",
+          "id": "bulan Gerui dalam kalender Wa"
+        },
+        {
+          "hanzi": "木鼓房",
+          "pinyin": "mù gǔ fáng",
+          "id": "rumah atau bangunan penyimpanan genderang kayu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kalender Wa menempatkan 格瑞月 sekitar Desember. Karena sumber tidak menetapkan tanggal lunar Tiongkok atau satu hari Gregorian tertentu, tanggal_lunar diisi null. Penjelasan kalender etnis dipertahankan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历—佤族木鼓节: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan Desember, bertepatan dengan bulan 格瑞 dalam kalender Wa; tanggal spesifik tidak ditetapkan sebagai tanggal lunar Tiongkok.",
+      "asal_usul_legenda": "China ICH mengaitkan asal-usul festival dengan penghormatan leluhur dan tradisi totemik yang berkembang dalam masyarakat Wa. Penjelasan ini merupakan catatan sumber budaya, bukan klaim sejarah arkeologis yang telah dibuktikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga desa mengadakan kegiatan bersama yang berkaitan dengan pemindahan atau penggunaan genderang kayu.",
+          "daerah": "Desa-desa Wa, Cangyuan dan wilayah Wa di Yunnan"
+        },
+        {
+          "kegiatan": "Genderang dipukul untuk kegiatan ritual dan mengumpulkan warga desa.",
+          "daerah": "Desa-desa Wa, Yunnan"
+        },
+        {
+          "kegiatan": "Genderang digunakan sebagai tanda peringatan atau pemberitahuan dalam kehidupan komunitas.",
+          "daerah": "Permukiman Wa, Yunnan"
+        },
+        {
+          "kegiatan": "Pertunjukan musik dan kegiatan sosial dapat menyertai perayaan sesuai tradisi desa setempat.",
+          "daerah": "Komunitas Wa, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鸡肉烂饭",
+          "pinyin": "jī ròu làn fàn",
+          "id": "bubur nasi gurih dengan ayam yang dikenal sebagai makanan Wa; tidak diklaim sebagai menu wajib festival.",
+          "daerah": "Cangyuan, Yunnan"
+        },
+        {
+          "hanzi": "红米饭",
+          "pinyin": "hóng mǐ fàn",
+          "id": "nasi dari beras merah yang dikenal dalam pangan masyarakat Wa.",
+          "daerah": "Wilayah komunitas Wa, Yunnan"
+        },
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "minuman fermentasi tradisional yang disajikan dalam sebagian jamuan komunitas.",
+          "daerah": "Wilayah komunitas Wa, Yunnan"
+        }
+      ],
+      "makna_filosofis": "木鼓 menjadi penghubung simbolis antara leluhur, perlindungan kampung, komunikasi, dan kehidupan bersama. Fungsi sosial genderang menunjukkan bahwa benda budaya dapat sekaligus menjadi sarana ritual dan komunikasi komunitas.",
+      "variasi_daerah": "Waktu dan bentuk kegiatan bergantung pada kalender dan kebiasaan desa Wa. Catatan bulan 格瑞月 sekitar Desember tidak boleh diubah menjadi tanggal lunar Tiongkok atau dianggap sebagai tanggal yang seragam di semua desa."
+    },
+    {
+      "id": "FT-102",
+      "kategori": "FT",
+      "hanzi": "珞巴族旭独龙节",
+      "hanzi_tradisional": null,
+      "pinyin": "luò bā zú xù dú lóng jié",
+      "arti_harfiah": "Festival Xudulong masyarakat Lhoba.",
+      "makna": "Perayaan tahun baru masyarakat Lhoba di wilayah barat Luoyu, khususnya sekitar lembah Kamen dan Xiba Xiaqu. Perayaan menyampaikan rasa syukur atas keselamatan sepanjang tahun dan harapan panen baik pada tahun berikutnya. Kelompok Lhoba di wilayah timur memiliki tradisi tahun baru dengan nama dan waktu berbeda.",
+      "asal_usul": "旭独龙节 juga disebut 洞更谷乳木 dalam sumber kalender adat China ICH. Perayaan mengikuti kalender komunitas Lhoba; karena permukiman antarkelompok tersebar, tanggalnya tidak seragam.",
+      "contoh": [
+        {
+          "hanzi": "旭独龙节是珞巴族的传统节日。",
+          "pinyin": "xù dú lóng jié shì luò bā zú de chuán tǒng jié rì",
+          "id": "Festival Xudulong adalah perayaan tradisional masyarakat Lhoba."
+        },
+        {
+          "hanzi": "人们庆祝平安，也祈求丰收。",
+          "pinyin": "rén men qìng zhù píng ān yě qí qiú fēng shōu",
+          "id": "Orang-orang merayakan keselamatan dan memohon panen yang baik."
+        },
+        {
+          "hanzi": "不同地区的节日日期并不相同。",
+          "pinyin": "bù tóng dì qū de jié rì rì qī bìng bù xiāng tóng",
+          "id": "Tanggal festival berbeda-beda di tiap wilayah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "旭独龙节",
+          "pinyin": "xù dú lóng jié",
+          "id": "nama festival Lhoba di wilayah barat Luoyu"
+        },
+        {
+          "hanzi": "珞巴族",
+          "pinyin": "luò bā zú",
+          "id": "masyarakat Lhoba"
+        },
+        {
+          "hanzi": "丰收",
+          "pinyin": "fēng shōu",
+          "id": "panen melimpah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber China ICH membedakan komunitas barat yang merayakan 旭独龙节 pada bulan kedua kalender Tibet dari komunitas timur yang memiliki perayaan 洞更谷乳木 pada tanggal 15 bulan kedua belas kalender Tibet. Karena ini kalender Tibet dan terdapat variasi regional, tanggal_lunar Tiongkok diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历—珞巴族旭独龙节: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar bulan kedua kalender Tibet untuk kelompok Lhoba di wilayah barat; komunitas Lhoba di wilayah timur Yarlung Tsangpo memiliki perayaan berbeda pada bulan kedua belas kalender Tibet.",
+      "asal_usul_legenda": "Sumber kalender adat menyebut tujuan perayaan sebagai ungkapan syukur atas keselamatan dan doa untuk panen tahun berikutnya. Tidak ditambahkan legenda pendiri yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membersihkan rumah dan menyiapkan jamuan untuk menyambut tahun baru.",
+          "daerah": "Wilayah Kamen dan Xiba Xiaqu, Luoyu barat, Tibet"
+        },
+        {
+          "kegiatan": "Warga berkumpul bersama kerabat dan tetangga untuk merayakan pergantian tahun.",
+          "daerah": "Komunitas Lhoba di Luoyu barat"
+        },
+        {
+          "kegiatan": "Kegiatan perayaan mengungkapkan harapan agar keluarga dan desa tetap aman.",
+          "daerah": "Komunitas Lhoba di Luoyu barat"
+        },
+        {
+          "kegiatan": "Sebagian komunitas timur merayakan tahun baru tersendiri pada bulan kedua belas kalender Tibet.",
+          "daerah": "Wilayah Ximeng di hilir Yarlung Tsangpo, Tibet"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang menjadi salah satu pangan dataran tinggi Tibet; bukan menu wajib yang ditetapkan sumber festival.",
+          "daerah": "Wilayah Tibet dan komunitas sekitar Luoyu"
+        },
+        {
+          "hanzi": "牦牛肉",
+          "pinyin": "máo niú ròu",
+          "id": "daging yak yang dikonsumsi di sejumlah komunitas dataran tinggi.",
+          "daerah": "Wilayah dataran tinggi Tibet"
+        },
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "minuman fermentasi dari jelai dataran tinggi yang dikenal di wilayah Tibet; penyajiannya berbeda menurut komunitas.",
+          "daerah": "Wilayah Tibet"
+        }
+      ],
+      "makna_filosofis": "Perayaan mengungkapkan harapan atas keselamatan, kelangsungan hidup, dan keberhasilan pertanian. Variasi kalender dan nama menunjukkan keragaman praktik antarkelompok Lhoba.",
+      "variasi_daerah": "旭独龙节 merujuk pada komunitas Lhoba wilayah barat Luoyu. Komunitas timur di sekitar Ximeng menyebut tahun barunya 洞更谷乳木 dan merayakannya pada tanggal 15 bulan kedua belas kalender Tibet. Jangan menggabungkan keduanya menjadi satu tanggal."
+    },
+    {
+      "id": "FT-103",
+      "kategori": "FT",
+      "hanzi": "畲族会亲节",
+      "hanzi_tradisional": null,
+      "pinyin": "shē zú huì qīn jié",
+      "arti_harfiah": "Festival berkumpul dan mengunjungi kerabat masyarakat She.",
+      "makna": "Perayaan masyarakat She yang berlangsung menjelang musim semi dan masa kerja pertanian. Keluarga serta kerabat yang tinggal berjauhan berkumpul untuk saling mengunjungi, menyampaikan kabar, dan mempererat hubungan antarkampung.",
+      "asal_usul": "China ICH menjelaskan tradisi ini berkembang karena persebaran keturunan dan jauhnya jarak antarkeluarga di wilayah selatan Zhejiang dan timur Fujian. Hari kedua bulan kedua lunar dipilih sebagai kesempatan tahunan untuk bertemu sebelum kesibukan musim tanam.",
+      "contoh": [
+        {
+          "hanzi": "会亲节是畲族的传统节日。",
+          "pinyin": "huì qīn jié shì shē zú de chuán tǒng jié rì",
+          "id": "Festival Huqin adalah perayaan tradisional masyarakat She."
+        },
+        {
+          "hanzi": "亲人们从各地赶来相聚。",
+          "pinyin": "qīn rén men cóng gè dì gǎn lái xiāng jù",
+          "id": "Para kerabat datang dari berbagai tempat untuk berkumpul."
+        },
+        {
+          "hanzi": "大家互相问候，分享近况。",
+          "pinyin": "dà jiā hù xiāng wèn hòu fēn xiǎng jìn kuàng",
+          "id": "Semua orang saling menyapa dan berbagi kabar terbaru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "会亲节",
+          "pinyin": "huì qīn jié",
+          "id": "festival berkumpul dan mengunjungi kerabat"
+        },
+        {
+          "hanzi": "走亲访友",
+          "pinyin": "zǒu qīn fǎng yǒu",
+          "id": "mengunjungi kerabat dan teman"
+        },
+        {
+          "hanzi": "二月二",
+          "pinyin": "èr yuè èr",
+          "id": "hari kedua bulan kedua lunar"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber kalender adat China ICH mencatat 会亲节 pada tanggal 2 bulan kedua lunar. Tanggal ini dipakai sebagai tanggal tradisional perayaan; acara dan skala pertemuan dapat berbeda antarkampung.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历—畲族会亲节: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": "Hari kedua bulan kedua kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber resmi menjelaskan asal-usul sosial perayaan dari kebutuhan kerabat yang tersebar untuk bertemu. Tidak ada legenda supernatural yang perlu ditambahkan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Kerabat dari berbagai desa berkumpul untuk saling mengunjungi.",
+          "daerah": "Wilayah She di selatan Zhejiang dan timur Fujian"
+        },
+        {
+          "kegiatan": "Keluarga saling menyampaikan salam dan kabar setelah lama tidak bertemu.",
+          "daerah": "Desa-desa masyarakat She, Zhejiang dan Fujian"
+        },
+        {
+          "kegiatan": "Pada malam hari, bunyi petasan atau meriam isyarat dapat menandai kegiatan pertemuan dan arak-arakan lampion.",
+          "daerah": "Sebagian desa She di Zhejiang dan Fujian"
+        },
+        {
+          "kegiatan": "Warga berjalan bersama melewati desa sambil membawa lampion dalam kegiatan lokal.",
+          "daerah": "Desa-desa She yang mempertahankan tradisi 会亲节"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌米饭",
+          "pinyin": "wū mǐ fàn",
+          "id": "nasi hitam dari beras yang diwarnai dengan ekstrak tumbuhan, dikenal dalam tradisi pangan She; tidak dinyatakan wajib untuk 会亲节.",
+          "daerah": "Komunitas She di Zhejiang dan Fujian"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang disajikan pada sejumlah perayaan masyarakat di wilayah selatan Tiongkok.",
+          "daerah": "Wilayah She di Zhejiang dan Fujian"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang umum dalam jamuan komunitas setempat.",
+          "daerah": "Wilayah She di Zhejiang dan Fujian"
+        }
+      ],
+      "makna_filosofis": "会亲节 menonjolkan hubungan keluarga dan jejaring antardesa. Pertemuan tahunan menjaga kedekatan kerabat yang terpisah oleh jarak dan pekerjaan.",
+      "variasi_daerah": "Tradisi ini dikenal di komunitas She di Zhejiang selatan dan Fujian timur. Rangkaian kegiatan, termasuk arak-arakan lampion, dapat berbeda antardesa; jangan menganggap semua desa mengadakan kegiatan yang sama."
+    },
+    {
+      "id": "FT-104",
+      "kategori": "FT",
+      "hanzi": "阿昌族会街节",
+      "hanzi_tradisional": null,
+      "pinyin": "ā chāng zú huì jiē jié",
+      "arti_harfiah": "Festival pasar dan pertemuan masyarakat Achang.",
+      "makna": "Perayaan masyarakat Achang di wilayah Dehong, Yunnan, yang menggabungkan kegiatan pasar, pertukaran barang, pertemuan sosial, dan hiburan. Festival ini juga menjadi kesempatan bagi kaum muda untuk berkenalan dan mengekspresikan perasaan.",
+      "asal_usul": "China ICH menggambarkan 会街节 sebagai festival keagamaan besar masyarakat Achang di Dehong. Perayaan berlangsung beberapa hari dan setiap hari dapat berpindah atau berpusat pada kegiatan pasar yang berbeda.",
+      "contoh": [
+        {
+          "hanzi": "会街节是阿昌族的重要节日。",
+          "pinyin": "huì jiē jié shì ā chāng zú de zhòng yào jié rì",
+          "id": "Festival Huijie adalah perayaan penting masyarakat Achang."
+        },
+        {
+          "hanzi": "人们在街上交换商品。",
+          "pinyin": "rén men zài jiē shàng jiāo huàn shāng pǐn",
+          "id": "Orang-orang bertukar barang di pasar."
+        },
+        {
+          "hanzi": "年轻人也借此机会认识朋友。",
+          "pinyin": "nián qīng rén yě jiè cǐ jī huì rèn shi péng you",
+          "id": "Kaum muda juga memanfaatkan kesempatan ini untuk berkenalan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "会街节",
+          "pinyin": "huì jiē jié",
+          "id": "festival pertemuan dan pasar masyarakat Achang"
+        },
+        {
+          "hanzi": "赶街",
+          "pinyin": "gǎn jiē",
+          "id": "pergi ke pasar berkala"
+        },
+        {
+          "hanzi": "物资交流",
+          "pinyin": "wù zī jiāo liú",
+          "id": "pertukaran barang dan kebutuhan"
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber kalender adat mencatat 会街节 dimulai pada tanggal 10 bulan kesembilan lunar dan berlangsung lima hari. Tanggal lunar pada field utama adalah hari pembuka; durasi dijelaskan di sini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历—阿昌族会街节: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月初十",
+      "tanggal_masehi_kira_kira": "Mulai hari ke-10 bulan kesembilan kalender lunar Tiongkok, berlangsung sekitar lima hari hingga hari ke-14.",
+      "asal_usul_legenda": "Sumber resmi yang diperiksa berfokus pada fungsi sosial, pasar, dan kegiatan keagamaan festival; tidak mencantumkan satu legenda pendiri. Entri ini tidak mengarang legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dan pedagang berkumpul untuk melakukan pertukaran barang dan kebutuhan sehari-hari.",
+          "daerah": "Wilayah Dehong, Yunnan"
+        },
+        {
+          "kegiatan": "Kegiatan pasar berlangsung selama lima hari dengan keramaian yang berpindah atau berganti menurut hari.",
+          "daerah": "Komunitas Achang di Dehong"
+        },
+        {
+          "kegiatan": "Kaum muda bertemu, berkenalan, dan berinteraksi dalam suasana perayaan.",
+          "daerah": "Wilayah Achang di Dehong"
+        },
+        {
+          "kegiatan": "Permainan dan pertunjukan seperti tarian naga hijau serta gajah putih menjadi bagian hiburan yang disebut dalam kalender adat.",
+          "daerah": "Komunitas Achang di Dehong, Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "过手米线",
+          "pinyin": "guò shǒu mǐ xiàn",
+          "id": "mi khas Achang yang disantap dengan lauk dan bumbu yang disiapkan terpisah; makanan daerah, bukan menu wajib festival.",
+          "daerah": "Dehong, Yunnan"
+        },
+        {
+          "hanzi": "撒撇",
+          "pinyin": "sā piě",
+          "id": "hidangan khas wilayah Dehong dengan saus atau kuah bercita rasa khas; ragamnya berbeda menurut komunitas.",
+          "daerah": "Dehong, Yunnan"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang dapat disajikan dalam jamuan setempat.",
+          "daerah": "Komunitas Achang di Dehong"
+        }
+      ],
+      "makna_filosofis": "Festival mempertemukan fungsi ekonomi dan sosial: pertukaran barang, pertemuan antarkampung, dan kesempatan membangun hubungan. Ia juga menunjukkan bahwa pasar tradisional dapat menjadi ruang perayaan budaya.",
+      "variasi_daerah": "Entri ini merujuk pada tradisi Achang di Dehong, Yunnan. Sumber kalender adat mencatat tanggal 10–14 bulan kesembilan lunar; bentuk hiburan dan lokasi pasar dapat berubah menurut tempat."
+    },
+    {
+      "id": "FT-105",
+      "kategori": "FT",
+      "hanzi": "拉祜族扩塔节",
+      "hanzi_tradisional": null,
+      "pinyin": "lā hù zú kuò tǎ jié",
+      "arti_harfiah": "Festival Tahun Baru masyarakat Lahu.",
+      "makna": "Perayaan tahun baru masyarakat Lahu yang terdiri atas perayaan tahun besar dan tahun kecil. Hari pertama bulan pertama lunar disebut tahun besar dan hari ke-15 disebut tahun kecil. Sumber kalender adat menyebut tahun besar sebagai tahun perempuan dan tahun kecil sebagai tahun laki-laki.",
+      "asal_usul": "扩塔节 merupakan perayaan tahun baru tradisional masyarakat Lahu. Penanggalannya mengikuti kalender lunar Tiongkok dalam sumber kalender adat yang dirujuk, dengan dua puncak perayaan pada bulan pertama.",
+      "contoh": [
+        {
+          "hanzi": "扩塔节是拉祜族的新年。",
+          "pinyin": "kuò tǎ jié shì lā hù zú de xīn nián",
+          "id": "Festival Kuota adalah tahun baru masyarakat Lahu."
+        },
+        {
+          "hanzi": "拉祜族过大年，也过小年。",
+          "pinyin": "lā hù zú guò dà nián yě guò xiǎo nián",
+          "id": "Masyarakat Lahu merayakan tahun besar dan tahun kecil."
+        },
+        {
+          "hanzi": "节日期间，家人和朋友互相拜年。",
+          "pinyin": "jié rì qī jiān jiā rén hé péng you hù xiāng bài nián",
+          "id": "Selama festival, keluarga dan teman saling mengucapkan selamat tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "扩塔节",
+          "pinyin": "kuò tǎ jié",
+          "id": "perayaan tahun baru masyarakat Lahu"
+        },
+        {
+          "hanzi": "大年",
+          "pinyin": "dà nián",
+          "id": "tahun besar, hari pertama tahun baru"
+        },
+        {
+          "hanzi": "小年",
+          "pinyin": "xiǎo nián",
+          "id": "tahun kecil, perayaan pada hari ke-15 bulan pertama"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber kalender adat mencatat dua hari perayaan terpisah, yaitu 正月初一 dan 正月十五. Karena tidak ada satu tanggal tunggal untuk keseluruhan festival, tanggal_lunar diisi null dan kedua tanggal dijelaskan secara eksplisit.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 2019年民俗年历—拉祜族扩塔节: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tahun besar pada hari pertama bulan pertama lunar; tahun kecil pada hari ke-15 bulan pertama lunar. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber kalender adat menjelaskan pembagian tahun besar dan tahun kecil, tetapi tidak menyertakan satu legenda asal-usul. Entri tidak menambahkan kisah yang tidak terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga menyambut tahun besar pada hari pertama bulan pertama lunar.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        },
+        {
+          "kegiatan": "Komunitas merayakan tahun kecil pada hari ke-15 bulan pertama lunar.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        },
+        {
+          "kegiatan": "Keluarga dan tetangga saling mengunjungi serta menyampaikan ucapan tahun baru.",
+          "daerah": "Desa-desa Lahu, Yunnan"
+        },
+        {
+          "kegiatan": "Perayaan menjadi kesempatan berkumpul dan mempertahankan hubungan antarkeluarga.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang umum dalam jamuan perayaan di wilayah Yunnan; bukan menu wajib yang ditetapkan sumber festival.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "hidangan ayam yang lazim dalam jamuan keluarga dan perayaan lokal.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang dikenal dalam jamuan komunitas di Yunnan.",
+          "daerah": "Komunitas Lahu di Yunnan"
+        }
+      ],
+      "makna_filosofis": "Pembagian tahun besar dan tahun kecil mencerminkan struktur perayaan yang khas dalam tradisi Lahu. Kegiatan saling mengunjungi meneguhkan hubungan keluarga dan komunitas pada awal tahun.",
+      "variasi_daerah": "Sumber kalender adat menyebut tahun besar sebagai tahun perempuan dan tahun kecil sebagai tahun laki-laki. Catatan ini dipertahankan sebagai keterangan sumber, bukan ditafsirkan sebagai aturan sosial yang berlaku universal bagi seluruh komunitas Lahu."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-105",
+  "catatan_batch": "Batch 21 — FT-101 sampai FT-105. Kalender Wa dan Tibet tidak dipaksakan menjadi tanggal lunar Tiongkok; tanggal dua tahap Lahu dicatat null."
+}
