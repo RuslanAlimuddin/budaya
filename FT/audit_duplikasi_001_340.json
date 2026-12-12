@@ -199,9 +199,9 @@
     "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
   ],
   "next_steps": [
-    "Gunakan exact-name groups, duplicate findings, dan seluruh semantic relations sebagai daftar pembanding kandidat baru.",
-    "Lanjutkan audit terarah terhadap entri yang belum masuk reviewed_ids, terutama tradisi kalender serupa, pemujaan tokoh, dan ritual lokal dengan nama umum.",
-    "Jangan menghapus atau menggabungkan batch historis; konsolidasi hanya boleh dilakukan pada inventaris aktif setelah bukti identitas cukup."
+    "Lanjutkan pemeriksaan batch FT-001–FT-300 yang belum masuk reviewed_ids dengan pola perbandingan identitas, lokasi, objek ritual, kalender, dan rangkaian kegiatan.",
+    "Gunakan exact-name groups dan 36 semantic relations sebagai daftar pembanding saat memeriksa kandidat.",
+    "Jangan menghapus atau menggabungkan batch historis; konsolidasi hanya pada inventaris aktif setelah bukti identitas cukup."
   ],
   "inventory_scan": {
     "status": "initial_full_batch_name_scan_completed",
@@ -459,8 +459,46 @@
       "FT-294",
       "FT-296",
       "FT-297",
+      "FT-301",
+      "FT-302",
+      "FT-303",
+      "FT-304",
+      "FT-305",
+      "FT-306",
+      "FT-307",
+      "FT-308",
+      "FT-309",
+      "FT-310",
+      "FT-311",
+      "FT-312",
+      "FT-313",
+      "FT-314",
+      "FT-315",
+      "FT-316",
+      "FT-317",
+      "FT-318",
+      "FT-319",
+      "FT-320",
+      "FT-321",
+      "FT-322",
+      "FT-323",
+      "FT-324",
+      "FT-325",
+      "FT-326",
+      "FT-327",
+      "FT-328",
+      "FT-329",
+      "FT-330",
+      "FT-331",
+      "FT-332",
+      "FT-333",
+      "FT-334",
       "FT-335",
-      "FT-336"
+      "FT-336",
+      "FT-337",
+      "FT-338",
+      "FT-339",
+      "FT-340"
     ],
     "cases": [
       {
@@ -1012,13 +1050,51 @@
         "confidence": "high",
         "rationale": "FT-189 mendokumentasikan perayaan 上元 di Aihui, Heihe, dengan tradisi lokal yang berkembang dari perjumpaan budaya Han, Manchu, Daur, Ewenki, dan Oroqen. Ia berlangsung dalam konteks kalender 元宵节, tetapi memiliki sejarah lokal, kelompok pewaris, dan bentuk kegiatan tersendiri.",
         "recommendation": "Pertahankan FT-189 sebagai dokumentasi regional dan hubungkan ke FT-006 sebagai festival kalender induk. Jangan menyatukan dengan semua festival lampion lain."
+      },
+      {
+        "relation_id": "SEM-035",
+        "ids": [
+          "FT-308",
+          "FT-321",
+          "FT-325",
+          "FT-330",
+          "FT-332"
+        ],
+        "names": [
+          "梅里神山祭祀",
+          "东镇沂山祭仪",
+          "康定转山会",
+          "巴音居日合乌拉祭",
+          "六十棵榆树祭"
+        ],
+        "classification": "sacred_landscape_veneration_distinct_local_traditions",
+        "confidence": "high",
+        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival.",
+        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon."
+      },
+      {
+        "relation_id": "SEM-036",
+        "ids": [
+          "FT-302",
+          "FT-313",
+          "FT-314"
+        ],
+        "names": [
+          "祭祀兄弟公出海仪式",
+          "波罗诞",
+          "潮神祭祀"
+        ],
+        "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
+        "confidence": "high",
+        "rationale": "Ketiganya berkaitan dengan keselamatan laut atau penghormatan kekuatan laut, tetapi FT-302 adalah ritual produksi nelayan Tanmen yang menghormati 兄弟公 dan dilakukan di kuil, kapal, serta wilayah tangkap; FT-313 adalah perayaan kuil 南海神 di Guangzhou; FT-314 adalah penghormatan 潮神 terkait pasang Sungai Qiantang di Haining. Figur, lokasi, komunitas, kalender, dan fungsi ritual berbeda.",
+        "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Catat hubungan tematik maritim tanpa menyamakan 兄弟公, 南海神, dan 潮神."
       }
     ],
     "conclusion": {
       "additional_high_confidence_duplicates_confirmed": 0,
       "parent_or_local_variant_relations": 7,
-      "similar_but_distinct_relations": 27,
-      "note": "Pemeriksaan tambahan pada tradisi air dan perayaan tahun baru Theravada, genderang sakral, penghormatan api, siklus雨安居, penghormatan Guanyin, kisah Nüwa, serta adat lokal Festival Lentera tidak menemukan duplikasi identitas baru. Hubungan yang ditemukan dicatat sebagai relasi kalender, figur, tema, atau fase siklus; entri tetap dipertahankan terpisah."
+      "similar_but_distinct_relations": 29,
+      "note": "Pemeriksaan tambahan batch 61–68 (FT-301–FT-340) mengidentifikasi dua kelompok relasi tematik baru: penghormatan bentang alam dan ritual maritim. Tidak ditemukan duplikasi identitas baru selain duplikasi yang telah tercatat sebelumnya. Kelompok-kelompok yang mirip tema tetap dipertahankan sebagai tradisi lokal yang berbeda."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
@@ -1026,7 +1102,8 @@
       "Kelompok yang belum diperiksa mendalam tetap harus dibandingkan saat kandidat baru ditemukan.",
       "Hubungan identitas figur keagamaan dapat memiliki variasi penamaan dan tradisi lokal; catatan relasi tidak berarti semua ritual atau festival merupakan satu peristiwa yang sama.",
       "Hubungan tematik seperti panen baru, hutan keramat, penghormatan gunung, dan pertemuan nyanyian menunjukkan kesamaan fungsi budaya, bukan bukti bahwa tradisi tersebut memiliki asal-usul atau identitas yang sama.",
-      "Cakupan semantik tetap bersifat terarah: 84 ID telah masuk daftar pemeriksaan semantik terpilih, sementara 256 ID belum diperiksa satu per satu secara mendalam. Tidak ada klaim bahwa semua kemungkinan relasi atau duplikasi pada FT-001–FT-340 telah ditemukan."
+      "Cakupan semantik tetap bersifat terarah: 84 ID telah masuk daftar pemeriksaan semantik terpilih, sementara 256 ID belum diperiksa satu per satu secara mendalam. Tidak ada klaim bahwa semua kemungkinan relasi atau duplikasi pada FT-001–FT-340 telah ditemukan.",
+      "Batch 61–68, yaitu FT-301–FT-340, telah diperiksa secara terarah pada identitas, lokasi, objek penghormatan, tanggal, dan rangkaian kegiatan. Pemeriksaan ini tidak menggantikan verifikasi sumber primer untuk setiap detail historis."
     ]
   }
 }
