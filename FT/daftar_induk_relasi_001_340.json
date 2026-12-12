@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "c6e1c2d53422b77a6c126ffe13022b2095f6416e"
+    "sha": "592c93c67e506df07cde08b03330b68975f3b51d"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -549,16 +549,18 @@
       {
         "id": "SEM-020",
         "ids": [
+          "FT-044",
           "FT-072",
           "FT-073"
         ],
         "names": [
+          "鄂温克族瑟宾节",
           "蒙古族祭敖包",
           "达斡尔族沃其贝节"
         ],
         "classification": "shared_ovoo_ritual_type_distinct_ethnic_local_traditions",
         "confidence": "high",
-        "recommendation": "Pertahankan keduanya. Hubungkan sebagai tradisi penghormatan ovoo yang memiliki bentuk lintas komunitas, bukan sebagai duplikasi festival."
+        "recommendation": "保留三个独立条目，仅以敖包或山地圣地祭祀形式建立主题关联；不得合并节日身份。"
       },
       {
         "id": "SEM-021",
@@ -787,18 +789,20 @@
       {
         "id": "SEM-036",
         "ids": [
+          "FT-046",
           "FT-302",
           "FT-313",
           "FT-314"
         ],
         "names": [
+          "京族哈节",
           "祭祀兄弟公出海仪式",
           "波罗诞",
           "潮神祭祀"
         ],
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
-        "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Catat hubungan tematik maritim tanpa menyamakan 兄弟公, 南海神, dan 潮神."
+        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。"
       },
       {
         "id": "SEM-037",
@@ -913,8 +917,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 155,
-    "semantic_review_status": "targeted_review_extended_to_FT-017_FT-021_and_Miao_sisters_flower_mountain_gatherings"
+    "reviewed_id_count": 174,
+    "semantic_review_status": "targeted_review_extended_through_FT-063"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -924,6 +928,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 155 dari 340 ID tercatat telah diperiksa secara terarah. FT-017–FT-021 telah diperiksa satu per satu. Ini bukan sertifikasi audit menyeluruh.",
-  "next_step": "Lanjutkan penyisiran ID FT-001–FT-300 yang belum masuk reviewed_ids; jangan menambah entri festival baru sebelum cakupan audit existing diperluas."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 174 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan FT-043–FT-063 pada ID yang sebelumnya belum ditinjau telah diselesaikan. Ini bukan sertifikasi audit menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, terutama hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
 }
