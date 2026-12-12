@@ -1,0 +1,419 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-236",
+      "kategori": "FT",
+      "hanzi": "天贶节",
+      "hanzi_tradisional": null,
+      "pinyin": "tiān kuàng jié",
+      "arti_harfiah": "Festival Anugerah Langit",
+      "makna": "天贶节 adalah tradisi pada tanggal enam bulan keenam kalender lunar. Nama 天贶 berarti anugerah dari langit. Dalam catatan sejarah, perayaan ini berkaitan dengan penetapan hari tersebut pada masa Song, sedangkan kebiasaan masyarakat kemudian menonjolkan kegiatan menjemur pakaian, buku, kitab, dan benda berharga setelah musim lembap.",
+      "asal_usul": "Nama 天贶节 dikaitkan dengan Kaisar Song Zhenzong yang pada 1008 mengumumkan penerimaan kitab dari langit dan menetapkan tanggal tersebut sebagai hari 天贶. Tradisi menjemur barang memiliki akar praktis yang lebih luas; kisah Xuanzang menjemur kitab setelah perjalanan laut merupakan legenda populer, bukan bukti tunggal asal-usul festival.",
+      "contoh": [
+        {
+          "hanzi": "农历六月初六是天贶节。",
+          "pinyin": "nóng lì liù yuè chū liù shì tiān kuàng jié",
+          "id": "Tanggal enam bulan keenam lunar adalah Festival Tian Kuang."
+        },
+        {
+          "hanzi": "人们在晴天晒书和衣物。",
+          "pinyin": "rén men zài qíng tiān shài shū hé yī wù",
+          "id": "Orang-orang menjemur buku dan pakaian saat cuaca cerah."
+        },
+        {
+          "hanzi": "晒书有助于防潮防虫。",
+          "pinyin": "shài shū yǒu zhù yú fáng cháo fáng chóng",
+          "id": "Menjemur buku membantu mencegah lembap dan serangga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "天贶",
+          "pinyin": "tiān kuàng",
+          "id": "Anugerah dari langit; makna nama festival."
+        },
+        {
+          "hanzi": "曝书",
+          "pinyin": "pù shū",
+          "id": "Menjemur buku untuk mengurangi kelembapan dan hama."
+        },
+        {
+          "hanzi": "晒红绿",
+          "pinyin": "shài hóng lǜ",
+          "id": "Kebiasaan menjemur pakaian berwarna pada tanggal enam bulan enam."
+        }
+      ],
+      "tema": [
+        "waktu",
+        "budaya_tradisi",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tetap 六月初六. Jangan menyamakan legenda Xuanzang dengan bukti sejarah asal penamaan. Kebiasaan dan cakupan perayaan berbeda menurut daerah; di Huai'an dikenal 晒红绿, sedangkan di lingkungan perpustakaan dan kolektor tradisi 晒书 lebih menonjol.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》 https://www.ihchina.cn/project_details/18325 ; 人民网《六月初六“洗晒节”，有什么有趣的习俗？》 https://culture.people.com.cn/n1/2020/0723/c1013-31794367.html ; 北京市古籍保护中心《2019年首都图书馆“晒书”活动纪要》 https://www.bjgujibaohu.com/news/default/detail?id=588",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda populer menceritakan Xuanzang menjemur kitab suci yang basah setelah menyeberangi sungai. Cerita ini menjelaskan kebiasaan 晒经 secara folkloris, tetapi bukan dasar historis yang pasti bagi penamaan 天贶节.",
+      "adat_dan_kegiatan": [
+        "晒衣物、被褥和器具（menjemur pakaian, selimut, dan perkakas）",
+        "晒书、晒经或整理族谱（menjemur buku, kitab, atau merapikan silsilah keluarga）",
+        "部分地区举行地方性民俗活动（di sejumlah daerah mengadakan kegiatan rakyat setempat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "绿豆汤",
+          "pinyin": "lǜ dòu tāng",
+          "id": "Sup kacang hijau yang dikonsumsi saat musim panas di sebagian wilayah; bukan makanan wajib festival."
+        },
+        {
+          "hanzi": "藕",
+          "pinyin": "ǒu",
+          "id": "Akar teratai yang disebut sebagai pangan musiman pada masa Xiaoshu."
+        },
+        {
+          "hanzi": "新米",
+          "pinyin": "xīn mǐ",
+          "id": "Beras baru yang dinikmati saat panen awal di beberapa daerah."
+        }
+      ],
+      "makna_filosofis": "Kegiatan menjemur mencerminkan pengetahuan praktis masyarakat dalam merawat pakaian dan bahan bacaan pada musim lembap. Penetapan hari baik dan kisah anugerah langit menambahkan lapisan simbolis tentang perlindungan dan keberkahan.",
+      "variasi_daerah": "Di Huai'an dikenal 晒红绿; di Beijing terdapat tradisi menjemur koleksi istana dan buku; di sejumlah wilayah Hunan tanggal enam bulan enam juga terkait ritual lokal yang berbeda. Praktik tersebut tidak seragam."
+    },
+    {
+      "id": "FT-237",
+      "kategori": "FT",
+      "hanzi": "土家族六月六晒龙袍节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǔ jiā zú liù yuè liù shài lóng páo jié",
+      "arti_harfiah": "Festival Menjemur Jubah Naga Tujia pada Tanggal Enam Bulan Enam",
+      "makna": "Dalam komunitas Tujia di sebagian wilayah Xiangxi dan Zhangjiajie, tanggal enam bulan keenam lunar dikenal sebagai 晒龙袍. Tradisi ini memadukan penjemuran pakaian pada musim lembap dengan penghormatan kepada pemimpin lokal yang dikenang sebagai 土王 atau 土司王. Bentuk perayaannya berbeda antardesa dan tidak mewakili seluruh masyarakat Tujia.",
+      "asal_usul": "Versi legenda yang populer menghubungkan hari tersebut dengan kematian pemimpin Tujia bernama 覃垕. Masyarakat dikisahkan menyelamatkan dan membersihkan jubahnya yang berlumuran darah, lalu menjemur pakaian untuk mengenangnya. Catatan lokal mengaitkan praktik ini dengan ritual penghormatan kepada 土王; rincian cerita berasal dari tradisi lisan dan perlu dibedakan dari dokumentasi sejarah.",
+      "contoh": [
+        {
+          "hanzi": "土家族六月六有晒龙袍的习俗。",
+          "pinyin": "tǔ jiā zú liù yuè liù yǒu shài lóng páo de xí sú",
+          "id": "Komunitas Tujia memiliki kebiasaan menjemur jubah naga pada tanggal enam bulan enam."
+        },
+        {
+          "hanzi": "人们晒衣服并祭祀土王。",
+          "pinyin": "rén men shài yī fu bìng jì sì tǔ wáng",
+          "id": "Orang-orang menjemur pakaian dan melakukan penghormatan kepada raja lokal."
+        },
+        {
+          "hanzi": "各地的节日活动有所不同。",
+          "pinyin": "gè dì de jié rì huó dòng yǒu suǒ bù tóng",
+          "id": "Kegiatan festival berbeda-beda di setiap daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "晒龙袍",
+          "pinyin": "shài lóng páo",
+          "id": "Menjemur jubah naga; nama tradisi tanggal enam bulan enam."
+        },
+        {
+          "hanzi": "土王",
+          "pinyin": "tǔ wáng",
+          "id": "Pemimpin lokal yang dihormati dalam tradisi Tujia."
+        },
+        {
+          "hanzi": "摆手祭祖",
+          "pinyin": "bǎi shǒu jì zǔ",
+          "id": "Ritual penghormatan leluhur yang disertai tradisi tari atau gerak tangan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "politik_sejarah",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tetap 六月初六. Perayaan ini merupakan tradisi Tujia di wilayah tertentu, terutama bagian Xiangxi/Zhangjiajie. Legenda 覃垕 adalah versi cerita rakyat yang paling dikenal, bukan satu-satunya penjelasan yang terdokumentasi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "湖南省人民政府《六月六》 https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685298.html ; 中国文明网《土家族六月六》 https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_tjz/201108/t20110829_96779.html ; 新湖南《土家族“六月六”因何而来？》 https://m.voc.com.cn/xhn/news/202605/32772350.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda populer menyebut覃垕, seorang pemimpin Tujia, dihukum mati dan jubahnya yang berlumuran darah dibawa pulang oleh masyarakat. Penjemuran pakaian dan ritual penghormatan kemudian dipahami sebagai bentuk mengenang tokoh tersebut. Cerita ini harus disebut sebagai legenda, bukan fakta yang telah dipastikan seluruh rinciannya.",
+      "adat_dan_kegiatan": [
+        "翻晒衣物和被褥（menjemur pakaian dan selimut）",
+        "部分村寨焚香祭祀土王或祖先（di sejumlah desa membakar dupa untuk menghormati 土王 atau leluhur）",
+        "在湘西部分地区举行摆手祭祖、聚餐等活动（di sebagian Xiangxi mengadakan ritual leluhur dan makan bersama）",
+        "部分地方有尝新谷等农事习俗（di beberapa tempat terdapat kebiasaan mencicipi hasil panen baru）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang disiapkan dalam sejumlah perayaan lokal."
+        },
+        {
+          "hanzi": "豆腐",
+          "pinyin": "dòu fu",
+          "id": "Tahu yang disebut dalam jamuan keluarga di sebagian wilayah Xiangxi."
+        },
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "Nasi dari hasil panen baru yang disantap di beberapa komunitas."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mempertemukan ingatan kolektif, penghormatan kepada leluhur atau pemimpin lokal, dan pengetahuan praktis menghadapi kelembapan musim panas. Makna tersebut hidup melalui praktik komunitas, bukan satu tafsir tunggal.",
+      "variasi_daerah": "Di Zhangjiajie dan beberapa kawasan Tujia di Xiangxi, cerita 覃垕 dan ritual 土王 menonjol; di wilayah lain kegiatan dapat lebih berpusat pada menjemur pakaian atau penghormatan leluhur. Jangan digeneralisasi ke semua kelompok Tujia."
+    },
+    {
+      "id": "FT-238",
+      "kategori": "FT",
+      "hanzi": "满族虫王节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎn zú chóng wáng jié",
+      "arti_harfiah": "Festival Raja Serangga Manchu",
+      "makna": "虫王节 adalah tradisi yang pernah dijalankan oleh sebagian komunitas Manchu di kawasan Xiuyan dan Fengcheng, Liaoning, pada tanggal enam bulan keenam lunar. Masyarakat mendatangi kuil yang berkaitan dengan 虫王 dan memohon agar hama tidak merusak tanaman. Dalam catatan setempat, praktik ritual tersebut kemudian banyak memudar, sementara kebiasaan menjemur pakaian untuk mencegah ngengat atau serangga tetap dikenal.",
+      "asal_usul": "Tradisi ini tumbuh dari kehidupan pertanian di wilayah yang rentan terhadap serangan serangga pada musim panas. Ritual kepada 虫王 dipahami sebagai permohonan perlindungan tanaman. Sumber yang tersedia menggambarkan praktik lokal masa lalu; tidak cukup dasar untuk menyatakan bahwa semua orang Manchu menjalankannya.",
+      "contoh": [
+        {
+          "hanzi": "满族虫王节在六月初六举行。",
+          "pinyin": "mǎn zú chóng wáng jié zài liù yuè chū liù jǔ xíng",
+          "id": "Festival Raja Serangga Manchu diadakan pada tanggal enam bulan enam."
+        },
+        {
+          "hanzi": "过去有人到虫王庙祈求免灾。",
+          "pinyin": "guò qù yǒu rén dào chóng wáng miào qí qiú miǎn zāi",
+          "id": "Dahulu sebagian orang pergi ke kuil Raja Serangga untuk memohon terhindar dari bencana."
+        },
+        {
+          "hanzi": "农民希望庄稼免受虫害。",
+          "pinyin": "nóng mín xī wàng zhuāng jia miǎn shòu chóng hài",
+          "id": "Petani berharap tanaman terhindar dari serangan hama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "虫王",
+          "pinyin": "chóng wáng",
+          "id": "Raja serangga dalam kepercayaan rakyat setempat."
+        },
+        {
+          "hanzi": "虫王庙",
+          "pinyin": "chóng wáng miào",
+          "id": "Kuil atau tempat pemujaan yang dikaitkan dengan Raja Serangga."
+        },
+        {
+          "hanzi": "虫害",
+          "pinyin": "chóng hài",
+          "id": "Kerusakan tanaman akibat serangga atau hama."
+        }
+      ],
+      "tema": [
+        "alam",
+        "hewan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang dilaporkan adalah 六月初六. Tradisi ini secara khusus terdokumentasi di kalangan Manchu di sekitar 岫岩 dan 凤城, Liaoning; bukan festival universal seluruh orang Manchu. Praktik ritual masa lalu perlu dibedakan dari kebiasaan menjemur pakaian yang masih tercatat di sumber modern.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "怀柔区人民政府《满族传统节日综述》 https://www.bj.hr.gov.cn/zjhr/lswh/tswh/201910/t20191010_414322.html ; 东北石油大学党委统战部《少数民族风俗介绍》 https://dwtzb.nepu.edu.cn/info/1042/1276.htm",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "六月初六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "过去由家庭派代表到虫王庙祭拜（dahulu keluarga mengutus wakil untuk bersembahyang di kuil 虫王）",
+        "举行祭祀并祈求农作物免受虫害（mengadakan ritual dan memohon tanaman terlindung dari hama）",
+        "在部分家庭中翻晒衣物以防虫蛀（di sebagian keluarga menjemur pakaian untuk mencegah kerusakan akibat serangga）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "Daging babi disebut dalam catatan mengenai persembahan ritual masa lalu; bukan hidangan wajib masa kini."
+        },
+        {
+          "hanzi": "高粱米",
+          "pinyin": "gāo liáng mǐ",
+          "id": "Serealia yang berkaitan dengan pangan pertanian masyarakat Manchu di kawasan timur laut."
+        },
+        {
+          "hanzi": "玉米",
+          "pinyin": "yù mǐ",
+          "id": "Jagung sebagai bahan pangan pertanian setempat, bukan sajian khusus festival yang terverifikasi."
+        }
+      ],
+      "makna_filosofis": "Ritual ini mencerminkan ketergantungan masyarakat tani pada hasil panen dan upaya simbolis menghadapi ancaman alam. Penjelasan ini menggambarkan kepercayaan rakyat secara historis, bukan klaim bahwa ritual dapat mengendalikan hama.",
+      "variasi_daerah": "Sumber menyebut komunitas Manchu di 岫岩 dan 凤城, Liaoning. Daerah lain dapat memiliki tradisi enam bulan enam yang berbeda, termasuk 天贶节 atau 晒衣习俗; semuanya tidak boleh disamakan."
+    },
+    {
+      "id": "FT-239",
+      "kategori": "FT",
+      "hanzi": "满族开山节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎn zú kāi shān jié",
+      "arti_harfiah": "Festival Membuka Gunung Manchu",
+      "makna": "开山节 adalah tradisi musiman sebagian komunitas Manchu di kawasan timur laut, yang berlangsung setelah Festival Pertengahan Musim Gugur atau sekitar pertengahan bulan kesembilan lunar. Tradisi ini berkaitan dengan dimulainya kegiatan mengumpulkan hasil hutan dan tanaman obat serta ungkapan syukur kepada 山神, roh atau dewa gunung dalam kepercayaan rakyat.",
+      "asal_usul": "Tradisi ini tumbuh dari kehidupan masyarakat Manchu yang bergantung pada hutan, pengumpulan tanaman obat, jamur, buah liar, dan hasil pegunungan. Sebelum memasuki kawasan hutan, masyarakat melakukan doa agar perjalanan aman dan hasil pencarian baik. Waktu pelaksanaan tidak seragam dan mengikuti kondisi setempat.",
+      "contoh": [
+        {
+          "hanzi": "满族开山节与采山活动有关。",
+          "pinyin": "mǎn zú kāi shān jié yǔ cǎi shān huó dòng yǒu guān",
+          "id": "Festival Membuka Gunung Manchu berkaitan dengan kegiatan mengumpulkan hasil hutan."
+        },
+        {
+          "hanzi": "人们进山前祭拜山神。",
+          "pinyin": "rén men jìn shān qián jì bài shān shén",
+          "id": "Orang-orang menghormati dewa gunung sebelum memasuki hutan."
+        },
+        {
+          "hanzi": "采到的人参受到珍惜。",
+          "pinyin": "cǎi dào de rén shēn shòu dào zhēn xī",
+          "id": "Ginseng yang ditemukan diperlakukan dengan penuh perhatian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "开山",
+          "pinyin": "kāi shān",
+          "id": "Membuka atau memulai kegiatan memasuki kawasan pegunungan."
+        },
+        {
+          "hanzi": "山神",
+          "pinyin": "shān shén",
+          "id": "Dewa atau roh gunung dalam kepercayaan rakyat."
+        },
+        {
+          "hanzi": "采山",
+          "pinyin": "cǎi shān",
+          "id": "Mengumpulkan hasil hutan seperti jamur, buah liar, dan tanaman obat."
+        }
+      ],
+      "tema": [
+        "alam",
+        "perjalanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktunya tidak memiliki satu tanggal lunar tetap: sumber menyebut setelah 中秋节 atau sekitar 农历九月中旬. Karena waktu dapat berubah menurut komunitas dan kondisi setempat, tanggal_lunar diisi null. Jangan menyamakan tradisi ini dengan festival nasional atau menganggapnya masih dirayakan secara luas.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "东北石油大学党委统战部《少数民族风俗介绍》 https://dwtzb.nepu.edu.cn/info/1042/1276.htm ; 怀柔区人民政府《满族传统节日综述》 https://www.bj.hr.gov.cn/zjhr/lswh/tswh/201910/t20191010_414322.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "择定秋季进山采集的时段（menentukan waktu memasuki hutan pada musim gugur）",
+        "进山前焚香或祭拜山神，祈求平安（sebelum masuk hutan membakar dupa atau menghormati dewa gunung demi keselamatan）",
+        "采集人参、草药、蘑菇和野果（mengumpulkan ginseng, tanaman obat, jamur, dan buah liar）",
+        "将珍贵的人参供奉或妥善保存（mempersembahkan atau menyimpan ginseng yang dianggap berharga dengan hati-hati）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "人参",
+          "pinyin": "rén shēn",
+          "id": "Ginseng yang menjadi hasil hutan bernilai; bukan makanan perjamuan wajib."
+        },
+        {
+          "hanzi": "蘑菇",
+          "pinyin": "mó gu",
+          "id": "Jamur liar yang dikumpulkan pada musim gugur."
+        },
+        {
+          "hanzi": "松子",
+          "pinyin": "sōng zǐ",
+          "id": "Biji pinus yang termasuk hasil hutan musiman."
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mengekspresikan rasa hormat terhadap alam, rasa syukur atas hasil hutan, dan kesadaran akan keselamatan ketika memasuki pegunungan. Ritual merupakan bagian dari kepercayaan masyarakat pada masa dan tempat tertentu.",
+      "variasi_daerah": "Dikenal dalam catatan tentang komunitas Manchu di kawasan timur laut, terutama lingkungan yang terkait dengan pegunungan Changbai. Waktu pelaksanaan disebut setelah 中秋节 atau sekitar pertengahan bulan kesembilan lunar dan tidak baku."
+    },
+    {
+      "id": "FT-240",
+      "kategori": "FT",
+      "hanzi": "满族吃肉节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎn zú chī ròu jié",
+      "arti_harfiah": "Festival Makan Daging Manchu",
+      "makna": "吃肉节 adalah sebutan bagi perayaan Manchu pada tanggal pertama bulan kedua lunar, terutama dalam catatan mengenai lingkungan istana Qing dan masyarakat Manchu di Beijing. Perayaan ini mencakup ritual persembahan, penghormatan kepada leluhur, dan pembagian daging matang kepada anggota keluarga atau kelompok kerabat. Nama tersebut menggambarkan bagian jamuan yang menonjol, bukan pesta makan tanpa konteks ritual.",
+      "asal_usul": "Tradisi ini dikaitkan dengan kebiasaan menyambut musim semi yang menurut pemahaman masyarakat Manchu di wilayah timur laut mulai terasa pada bulan kedua lunar. Catatan mengenai upacara di istana Qing menyebut peran permaisuri dan para perempuan keluarga bangsawan dalam ritual di 坤宁宫; di luar istana, keluarga berkumpul di rumah pemimpin kekerabatan, melakukan persembahan, lalu membagikan daging.",
+      "contoh": [
+        {
+          "hanzi": "满族吃肉节在二月初一。",
+          "pinyin": "mǎn zú chī ròu jié zài èr yuè chū yī",
+          "id": "Festival Makan Daging Manchu berlangsung pada hari pertama bulan kedua."
+        },
+        {
+          "hanzi": "家族成员聚在一起祭祖。",
+          "pinyin": "jiā zú chéng yuán jù zài yì qǐ jì zǔ",
+          "id": "Anggota keluarga berkumpul untuk menghormati leluhur."
+        },
+        {
+          "hanzi": "仪式后大家分食白肉。",
+          "pinyin": "yí shì hòu dà jiā fēn shí bái ròu",
+          "id": "Setelah ritual, semua orang membagikan dan menyantap daging putih rebus."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "吃肉节",
+          "pinyin": "chī ròu jié",
+          "id": "Nama perayaan Manchu yang menonjolkan jamuan daging."
+        },
+        {
+          "hanzi": "祭堂子",
+          "pinyin": "jì táng zi",
+          "id": "Ritual penghormatan di tempat suci yang disebut 堂子."
+        },
+        {
+          "hanzi": "白肉",
+          "pinyin": "bái ròu",
+          "id": "Daging rebus yang dibagikan setelah upacara dalam catatan tradisi ini."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang disebut dalam sumber adalah 二月初一. Ini adalah sebutan tradisi Manchu yang tercatat terutama dalam konteks Beijing/istana Qing dan tidak boleh disamakan begitu saja dengan 中和节 (FT-212) atau dianggap sebagai festival yang sama di semua komunitas. Praktik historis tidak otomatis mencerminkan kebiasaan Manchu masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "黑龙江省密山市民族宗教事务局《满族的吃肉节》 https://www.hljms.gov.cn/mss/c100519/201809/c06_32060.shtml ; 怀柔区人民政府《满族传统节日综述》 https://www.bj.hr.gov.cn/zjhr/lswh/tswh/201910/t20191010_414322.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "二月初一",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "家族成员到族长或穆昆达家中团聚（anggota keluarga berkumpul di rumah pemimpin kekerabatan）",
+        "先祭天、祭祖，再举行家族礼仪（melakukan persembahan kepada langit dan leluhur sebelum jamuan keluarga）",
+        "按辈分分食煮熟的白肉（membagikan daging rebus menurut urutan generasi）",
+        "饮酒或共同用餐以庆贺新春（minum dan makan bersama untuk menyambut musim semi）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "白肉",
+          "pinyin": "bái ròu",
+          "id": "Daging rebus yang dibagikan setelah ritual."
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "Daging babi yang disebut dalam catatan upacara persembahan istana."
+        },
+        {
+          "hanzi": "江米面太阳鸡糕",
+          "pinyin": "jiāng mǐ miàn tài yáng jī gāo",
+          "id": "Kue tepung ketan berbentuk ayam matahari yang disebut dalam tradisi Han pada 中和节; bukan makanan khusus 吃肉节."
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menegaskan hubungan kekerabatan, penghormatan kepada leluhur, dan penyambutan pergantian musim. Pembagian makanan setelah ritual menjadi simbol kebersamaan dan keteraturan keluarga.",
+      "variasi_daerah": "Sumber menggambarkan tradisi Manchu di Beijing dan upacara istana Qing. Bentuk di komunitas Manchu lain dapat berbeda; sumber yang ada tidak mendukung klaim bahwa setiap keluarga Manchu merayakannya dengan cara yang sama."
+    }
+  ]
+}
