@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "a441eed71be3d1b30e89e1ea83dc5c48d5badb98"
+    "sha": "8512ccbf1abb666dd76d08a5c0beb9937f62c97d"
   },
   "status": "relational_master_register_initial",
   "inventory": {
