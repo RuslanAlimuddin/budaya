@@ -141,7 +141,7 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 澳门哪吒信俗 https://www.ihchina.cn/project_details/15180.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "五月十八（大三巴哪吒庙部分活动自五月十六日起）",
+      "tanggal_lunar": "五月十八",
       "tanggal_masehi_kira_kira": "sekitar Juni–Juli",
       "asal_usul_legenda": "Kisah anak misterius yang dipercaya sebagai Nezha dan meninggalkan jejak di batu merupakan legenda asal-usul kuil, bukan peristiwa sejarah terverifikasi.",
       "adat_dan_kegiatan": [
@@ -227,7 +227,7 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 黄大仙信俗 https://www.ihchina.cn/project_details/15179.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "八月廿三（黄大仙宝诞）",
+      "tanggal_lunar": "八月廿三",
       "tanggal_masehi_kira_kira": "sekitar September–Oktober",
       "asal_usul_legenda": "Kisah kesaktian Huang Chuping bersumber dari tradisi Tao dan 《神仙传》; bukan fakta medis atau sejarah yang dibuktikan ilmiah.",
       "adat_dan_kegiatan": [
@@ -308,12 +308,12 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Kegiatan berlangsung pada bulan pertama lunar. Catatan sejarah menyebut tanggal 18 sebagai hari kelahiran Wang Gong; jadwal prosesi dapat berbeda antar-desa.",
+      "catatan": "Tradisi ini berlangsung pada bulan pertama lunar sebagai bagian dari 迎春盛会. Tanggal pelaksanaan ditentukan menurut desa: laporan 2025 mencatat 狗场屯 pada 正月十六 dan 吉昌村 pada 正月十八; sumber warisan budaya juga mencatat 正月十八 sebagai tanggal historis penghormatan Wang Gong. Karena jadwal prosesi tidak seragam antar-desa, tanggal_lunar dibiarkan null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 屯堡抬亭子 https://www.ihchina.cn/project_details/15173.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "正月（传统记载涉及正月十八汪公诞辰；各村安排可不同）",
+      "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "sekitar Januari–Februari",
       "asal_usul_legenda": "Penghormatan kepada 汪公 berakar pada ingatan sejarah tentang 汪华 dan berkembang menjadi pemujaan lokal; status pelindung merupakan kepercayaan masyarakat.",
       "adat_dan_kegiatan": [
@@ -390,12 +390,12 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal ritual historis adalah 27 bulan keempat lunar. Pelaksanaan sekarang dikelola asosiasi masyarakat dan dapat menyesuaikan penyelenggaraan; keyakinan pada dewa gunung bukan klaim empiris.",
+      "catatan": "Sumber resmi pemerintah daerah menyebut ritual dilaksanakan setiap tahun pada tanggal 27 bulan keempat lunar. Secara historis, upacara dipimpin kediaman penguasa panji; kini pelaksanaan dikelola asosiasi budaya ritual masyarakat. Keyakinan pada dewa gunung merupakan bagian dari tradisi setempat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网 巴音居日合乌拉祭 https://www.ihchina.cn/project_details/23887.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "四月二十七（历史记载的祭日）",
+      "tanggal_lunar": "四月廿七",
       "tanggal_masehi_kira_kira": "sekitar Mei–Juni",
       "asal_usul_legenda": "旺楚克扎拉布 dijelaskan sebagai sebutan bagi gunung suci yang diagungkan. Makna dan daya pelindungnya merupakan keyakinan setempat.",
       "adat_dan_kegiatan": [
