@@ -1,0 +1,497 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-221",
+      "kategori": "FT",
+      "hanzi": "上巳节",
+      "hanzi_tradisional": null,
+      "pinyin": "shàng sì jié",
+      "arti_harfiah": "Festival Shangsi",
+      "makna": "上巳节 adalah perayaan musim semi kuno yang pada masa awal berlangsung pada hari 巳 pertama bulan ketiga lunar, lalu sejak zaman Wei-Jin semakin ditetapkan pada hari ketiga bulan ketiga. Tradisinya mencakup祓禊 di tepi air, mandi atau membasuh diri sebagai lambang penyucian, berjalan-jalan di musim semi, serta pertemuan sosial dan kegiatan sastra.",
+      "asal_usul": "Perayaan berakar pada ritual penyucian musim semi dan kebiasaan masyarakat berkumpul di tepi sungai. Catatan Han menyebut kegiatan membersihkan diri di air mengalir; pada masa Wei-Jin tanggalnya semakin dibakukan pada 三月初三 dan kalangan terpelajar mengembangkan 曲水流觞, perjamuan puisi di tepi aliran air.",
+      "contoh": [
+        {
+          "hanzi": "上巳节是古老的春季节日。",
+          "pinyin": "shàng sì jié shì gǔ lǎo de chūn jì jié rì",
+          "id": "Festival Shangsi adalah perayaan musim semi yang kuno."
+        },
+        {
+          "hanzi": "古人到水边举行祓禊。",
+          "pinyin": "gǔ rén dào shuǐ biān jǔ xíng fú xì",
+          "id": "Orang zaman dahulu mengadakan ritual penyucian di tepi air."
+        },
+        {
+          "hanzi": "文人喜欢曲水流觞。",
+          "pinyin": "wén rén xǐ huan qū shuǐ liú shāng",
+          "id": "Kaum terpelajar menyukai tradisi cawan yang dialirkan mengikuti arus."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祓禊",
+          "pinyin": "fú xì",
+          "id": "Ritual penyucian diri di tepi air untuk memohon keselamatan."
+        },
+        {
+          "hanzi": "曲水流觞",
+          "pinyin": "qū shuǐ liú shāng",
+          "id": "Perjamuan ketika cawan minuman dialirkan di parit atau aliran air berkelok."
+        },
+        {
+          "hanzi": "踏青",
+          "pinyin": "tà qīng",
+          "id": "Berjalan-jalan menikmati alam pada musim semi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan",
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal modern yang paling dikenal adalah 农历三月初三, tetapi sumber awal menyebut hari 巳 pertama bulan ketiga; penetapan tanggal berubah dalam sejarah. Sebagian tradisi Shangsi kemudian menyatu dengan kegiatan Qingming dan festival 三月三 kelompok etnis lain. Entri ini membahas tradisi klasik Shangsi, bukan menyamakan semua festival 三月三.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 节庆丨“三月三”是什么节日？这些习俗你知道吗？: https://www.ihchina.cn/art/detail/id/29208.html ; 四川大学博物馆, 上巳春嬉 遇见浪漫: https://sum.scu.edu.cn/info/1049/1803.htm ; 全国哲学社会科学工作办公室, 中国传统节日体系之管见: https://www.nopss.gov.cn/n1/2025/0121/c459958-40406333.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三（魏晋以后逐渐固定）",
+      "tanggal_masehi_kira_kira": "Hari ketiga bulan ketiga kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Asal-usulnya dikaitkan dengan ritual penyucian musim semi di tepi air. Kisah-kisah tentang pertemuan pemuda-pemudi atau kegiatan tertentu merupakan penjelasan tradisi sosial, bukan satu legenda pendiri yang dapat dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Masyarakat berkumpul di tepi sungai untuk祓禊, yakni membasuh diri atau melakukan ritual penyucian guna menolak kesialan dan memohon kesehatan.",
+          "daerah": "Tradisi klasik di berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Warga melakukan踏青, berjalan-jalan menikmati alam dan bunga musim semi.",
+          "daerah": "Berbagai daerah Tiongkok"
+        },
+        {
+          "kegiatan": "Kalangan terpelajar mengadakan曲水流觞, mengalirkan cawan minuman di aliran air sambil menyusun puisi.",
+          "daerah": "Tradisi sastra Wei-Jin, terutama kawasan Jiangnan"
+        },
+        {
+          "kegiatan": "Pertemuan sosial dan kegiatan nyanyian atau pergaulan musim semi berkembang dalam bentuk lokal.",
+          "daerah": "Berbagai wilayah; bentuk kegiatan berbeda menurut zaman dan daerah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "兰花酒",
+          "pinyin": "lán huā jiǔ",
+          "id": "Minuman beraroma bunga yang dalam beberapa uraian tradisi diasosiasikan dengan perjamuan musim semi; bukan sajian wajib universal.",
+          "daerah": "Tradisi sastra dan jamuan musim semi klasik"
+        },
+        {
+          "hanzi": "春饼",
+          "pinyin": "chūn bǐng",
+          "id": "Panekuk tipis musim semi yang dikenal dalam kebiasaan makan musim semi; tidak eksklusif untuk Shangsi.",
+          "daerah": "Berbagai wilayah Tiongkok utara"
+        },
+        {
+          "hanzi": "时令果品",
+          "pinyin": "shí lìng guǒ pǐn",
+          "id": "Buah musiman yang dapat disajikan dalam pertemuan luar ruang; jenisnya mengikuti daerah dan musim.",
+          "daerah": "Berbagai daerah Tiongkok"
+        }
+      ],
+      "makna_filosofis": "Shangsi menghubungkan penyucian diri, kesehatan, kegembiraan menyambut musim semi, dan hubungan sosial. Tradisi ini memperlihatkan cara masyarakat lama menandai pergantian musim melalui ritual sekaligus kegiatan bersama.",
+      "variasi_daerah": "Tanggal awalnya mengikuti hari 巳, lalu semakin dikenal sebagai 三月初三. Bentuknya berkembang dari ritual penyucian menjadi kegiatan sosial, sastra, dan rekreasi. Sejumlah tradisi 三月三 kelompok etnis masa kini memiliki identitas dan rangkaian tersendiri."
+    },
+    {
+      "id": "FT-222",
+      "kategori": "FT",
+      "hanzi": "寒食节",
+      "hanzi_tradisional": null,
+      "pinyin": "hán shí jié",
+      "arti_harfiah": "Festival Makanan Dingin",
+      "makna": "寒食节 adalah perayaan tradisional menjelang Qingming yang ditandai larangan menyalakan api dan kebiasaan menyantap makanan yang telah disiapkan sebelumnya. Dalam perkembangannya, kegiatan ziarah makam, mengenang leluhur, berjalan-jalan, dan permainan musim semi juga terkait dengannya. Sejak masa Tang dan Song, banyak kebiasaannya menyatu dengan Qingming.",
+      "asal_usul": "Penjelasan historis yang lebih kuat menghubungkan larangan api dengan kebiasaan kuno mengganti api menurut musim. Kisah介子推 dari negara Jin menjadi legenda populer yang kemudian menjelaskan larangan api, tetapi tidak dapat dianggap sebagai asal-usul historis yang telah terbukti.",
+      "contoh": [
+        {
+          "hanzi": "寒食节在清明前后。",
+          "pinyin": "hán shí jié zài qīng míng qián hòu",
+          "id": "Festival Hanshi berlangsung menjelang Qingming."
+        },
+        {
+          "hanzi": "人们过去有禁火吃冷食的习俗。",
+          "pinyin": "rén men guò qù yǒu jìn huǒ chī lěng shí de xí sú",
+          "id": "Dahulu masyarakat memiliki kebiasaan tidak menyalakan api dan makan makanan dingin."
+        },
+        {
+          "hanzi": "一些地方保留寒食传统。",
+          "pinyin": "yì xiē dì fang bǎo liú hán shí chuán tǒng",
+          "id": "Sejumlah daerah mempertahankan tradisi Hanshi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "禁火",
+          "pinyin": "jìn huǒ",
+          "id": "Larangan menyalakan api selama masa perayaan."
+        },
+        {
+          "hanzi": "冷食",
+          "pinyin": "lěng shí",
+          "id": "Makanan yang disiapkan lebih dahulu dan disantap tanpa dipanaskan."
+        },
+        {
+          "hanzi": "介子推",
+          "pinyin": "jiè zǐ tuī",
+          "id": "Tokoh dalam legenda yang populer dikaitkan dengan asal-usul Hanshi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan",
+        "sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional dihitung sekitar 105 hari setelah 冬至 dan umumnya jatuh satu atau dua hari sebelum Qingming, sehingga tidak mempunyai tanggal lunar tetap. Pada banyak daerah, Hanshi telah menyatu dengan Qingming; kebiasaan禁火 kini tidak berlaku secara umum. Legenda介子推 harus dibedakan dari penjelasan historis tentang改火.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 中国人的文化时间——书话千年清明: https://www.ihchina.cn/Article/Index/detail?id=22706 ; 中国非物质文化遗产网, 清明节（介休寒食清明习俗）: https://www.ihchina.cn/project_details/14909/ ; 中国非物质文化遗产网, 春雨纷纷草木青（二十四节气）: https://www.ihchina.cn/news_1_details/24811.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 105 hari setelah titik balik matahari musim dingin, biasanya satu atau dua hari sebelum Qingming; tanggal berubah setiap tahun.",
+      "asal_usul_legenda": "Legenda menyebut介子推, pejabat setia negara Jin, meninggal dalam kebakaran hutan setelah menolak hadiah dari Adipati Wen. Untuk mengenangnya, masyarakat konon dilarang menyalakan api. Namun kajian sejarah mengaitkan禁火 lebih kuat dengan kebiasaan改火 musiman yang lebih tua.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Rumah tangga menyiapkan makanan sebelum hari perayaan dan menghindari menyalakan api selama masa禁火.",
+          "daerah": "Tradisi historis di berbagai wilayah, terutama Shanxi"
+        },
+        {
+          "kegiatan": "Masyarakat menyantap makanan dingin atau makanan yang telah dimasak sebelumnya.",
+          "daerah": "Berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Di Jiexiu dan kawasan Jinzhong, tradisi setempat memadukan禁火,祭祀,扫墓,插柳,踏春, dan permainan rakyat.",
+          "daerah": "Jiexiu dan Jinzhong, Shanxi"
+        },
+        {
+          "kegiatan": "Sejak masa Tang, ziarah makam pada Hanshi semakin diterima dan kemudian berbaur dengan Qingming.",
+          "daerah": "Berbagai wilayah Tiongkok"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "子推燕",
+          "pinyin": "zǐ tuī yàn",
+          "id": "Kue atau roti kukus berbentuk burung walet yang dikaitkan dengan tradisi Hanshi di sejumlah wilayah utara.",
+          "daerah": "Shanxi dan wilayah utara"
+        },
+        {
+          "hanzi": "青团",
+          "pinyin": "qīng tuán",
+          "id": "Kue ketan berwarna hijau yang dikenal dalam tradisi makanan musim semi dan kini lebih umum diasosiasikan dengan Qingming; tidak wajib untuk semua komunitas Hanshi.",
+          "daerah": "Jiangnan dan Shanghai"
+        },
+        {
+          "hanzi": "冷粥",
+          "pinyin": "lěng zhōu",
+          "id": "Bubur yang disiapkan sebelum masa larangan api dan disantap dingin.",
+          "daerah": "Tradisi Hanshi historis di berbagai daerah"
+        }
+      ],
+      "makna_filosofis": "Hanshi memuat ingatan tentang pengelolaan api, penghormatan leluhur, dan perubahan musim. Perpaduannya dengan Qingming menunjukkan bagaimana tradisi lama dapat berubah sambil mempertahankan unsur mengenang keluarga dan orang yang telah meninggal.",
+      "variasi_daerah": "Larangan api pernah berlangsung satu hingga beberapa hari, bahkan lebih lama pada masa tertentu. Makanan dan kegiatan berbeda menurut wilayah. Di Jiexiu, tradisi Hanshi-Qingming masih dilestarikan sebagai praktik budaya setempat, sedangkan di banyak daerah lain unsur Hanshi telah melebur ke dalam Qingming."
+    },
+    {
+      "id": "FT-223",
+      "kategori": "FT",
+      "hanzi": "春社日",
+      "hanzi_tradisional": null,
+      "pinyin": "chūn shè rì",
+      "arti_harfiah": "Hari Perayaan Musim Semi untuk Dewa Tanah",
+      "makna": "春社日 adalah hari ritual musim semi untuk menghormati社神, dewa atau roh pelindung tanah dan komunitas. Tujuan utamanya adalah memohon kesuburan tanah, hasil panen, dan kesejahteraan ternak. Selain persembahan, hari ini juga menjadi kesempatan berkumpul bagi warga desa.",
+      "asal_usul": "Ritual社 berakar pada pemujaan tanah dalam masyarakat agraris awal. Catatan klasik menyebut春社 sebagai bagian dari tata ritual musim semi; pada masa berikutnya, tanggalnya lazim dihitung sebagai戊日 kelima setelah立春. Tradisi ini menggabungkan persembahan kepada社神 dengan jamuan dan pertemuan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "春社日是祭祀土地神的日子。",
+          "pinyin": "chūn shè rì shì jì sì tǔ dì shén de rì zi",
+          "id": "Hari Chun She adalah hari untuk menghormati dewa tanah."
+        },
+        {
+          "hanzi": "村民祈求五谷丰登。",
+          "pinyin": "cūn mín qí qiú wǔ gǔ fēng dēng",
+          "id": "Warga desa memohon hasil panen yang melimpah."
+        },
+        {
+          "hanzi": "社日也是乡邻聚会的机会。",
+          "pinyin": "shè rì yě shì xiāng lín jù huì de jī huì",
+          "id": "Hari She juga menjadi kesempatan berkumpul bagi para tetangga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "社神",
+          "pinyin": "shè shén",
+          "id": "Dewa atau roh pelindung tanah dan masyarakat setempat."
+        },
+        {
+          "hanzi": "戊日",
+          "pinyin": "wù rì",
+          "id": "Hari yang berbatang langit 戊 dalam sistem penanggalan干支."
+        },
+        {
+          "hanzi": "祈谷",
+          "pinyin": "qí gǔ",
+          "id": "Ritual memohon hasil panen dan tanaman pangan yang baik."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal 春社 tidak tetap pada tanggal lunar tertentu. Dalam perhitungan tradisional, umumnya dipilih戊日 kelima setelah立春, sering jatuh sekitar masa春分. Praktik ritual bervariasi; entri ini menjelaskan bentuk historis dan tidak menyatakan bahwa semua desa masih mengadakan perayaan tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 二十四节气之立春: https://www.ihchina.cn/art/detail/id/10142.html ; 中国气象局, 二十四节气相关民俗资料: https://www.cma.gov.cn/ztbd/2023zt/jq/xz/202309/P020230925510240809153.pdf ; 全国哲学社会科学工作办公室, 中国传统节日体系之管见: https://www.nopss.gov.cn/n1/2025/0121/c459958-40406333.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "戊日 kelima setelah 立春; umumnya sekitar Februari atau Maret dan berubah setiap tahun.",
+      "asal_usul_legenda": "春社 tidak mempunyai satu legenda pendiri yang dapat dipastikan. Dasarnya adalah penghormatan agraris kepada tanah dan社神, dengan harapan tanah subur serta hasil panen baik.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mempersembahkan hasil bumi atau korban ritual kepada社神 untuk memohon kesuburan tanah dan panen.",
+          "daerah": "Tradisi historis di berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Masyarakat berkumpul di sekitar tempat pemujaan atau pohon yang dianggap menjadi pusat社, kemudian makan dan minum bersama.",
+          "daerah": "Komunitas desa tradisional"
+        },
+        {
+          "kegiatan": "Sejumlah komunitas mengadakan tabuhan genderang, nyanyian, atau hiburan setelah ritual.",
+          "daerah": "Berbagai wilayah dengan variasi lokal"
+        },
+        {
+          "kegiatan": "Keluarga dan tetangga saling berkunjung sebagai bagian dari pertemuan sosial musim semi.",
+          "daerah": "Tradisi desa di berbagai wilayah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "社饭",
+          "pinyin": "shè fàn",
+          "id": "Nasi campur yang dalam beberapa komunitas lokal dikaitkan dengan pertemuan atau ritual社日; resep dan bahan berbeda menurut daerah.",
+          "daerah": "Sejumlah komunitas di Hubei, Hunan, dan Guizhou"
+        },
+        {
+          "hanzi": "社酒",
+          "pinyin": "shè jiǔ",
+          "id": "Minuman atau arak yang disiapkan untuk jamuan社日 dalam catatan tradisi setempat.",
+          "daerah": "Komunitas desa tradisional"
+        },
+        {
+          "hanzi": "时令糕点",
+          "pinyin": "shí lìng gāo diǎn",
+          "id": "Kue musiman yang dapat disajikan dalam jamuan warga; bukan hidangan wajib nasional untuk春社.",
+          "daerah": "Berbagai daerah"
+        }
+      ],
+      "makna_filosofis": "春社 mencerminkan ketergantungan masyarakat agraris pada tanah dan siklus alam. Persembahan menjadi ungkapan harapan, sedangkan jamuan bersama memperkuat solidaritas dan tanggung jawab antartetangga.",
+      "variasi_daerah": "Waktu, bentuk persembahan, makanan, dan hiburan berbeda menurut wilayah. Dalam sejarah,春社 dan秋社 merupakan pasangan ritual musim tanam dan musim panen; sebagian praktik kemudian berubah atau menghilang."
+    },
+    {
+      "id": "FT-224",
+      "kategori": "FT",
+      "hanzi": "秋社日",
+      "hanzi_tradisional": null,
+      "pinyin": "qiū shè rì",
+      "arti_harfiah": "Hari Perayaan Musim Gugur untuk Dewa Tanah",
+      "makna": "秋社日 adalah ritual musim gugur untuk berterima kasih kepada社神 setelah panen. Jika春社 berisi permohonan agar tanaman tumbuh baik,秋社 lebih menekankan persembahan syukur atas hasil bumi dan doa agar kehidupan masyarakat tetap tenteram. Hari ini juga dapat menjadi pertemuan sosial warga.",
+      "asal_usul": "秋社 berkembang sebagai pasangan春社 dalam sistem ritual agraris. Penanggalannya lazim dihitung sebagai戊日 kelima setelah立秋, biasanya berada di sekitar秋分. Catatan sejarah menunjukkan upacara社日 pernah menjadi peristiwa penting, termasuk kegiatan persembahan dan jamuan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "秋社日是感谢丰收的日子。",
+          "pinyin": "qiū shè rì shì gǎn xiè fēng shōu de rì zi",
+          "id": "Hari Qiu She adalah hari untuk berterima kasih atas panen."
+        },
+        {
+          "hanzi": "人们祭拜土地神。",
+          "pinyin": "rén men jì bài tǔ dì shén",
+          "id": "Masyarakat memberikan penghormatan kepada dewa tanah."
+        },
+        {
+          "hanzi": "乡亲们一起庆祝丰收。",
+          "pinyin": "xiāng qīn men yì qǐ qìng zhù fēng shōu",
+          "id": "Warga desa bersama-sama merayakan hasil panen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "秋社",
+          "pinyin": "qiū shè",
+          "id": "Ritual社 musim gugur untuk menyampaikan syukur setelah panen."
+        },
+        {
+          "hanzi": "报功",
+          "pinyin": "bào gōng",
+          "id": "Ungkapan menyampaikan hasil atau rasa terima kasih kepada dewa pelindung."
+        },
+        {
+          "hanzi": "秋收",
+          "pinyin": "qiū shōu",
+          "id": "Masa panen musim gugur."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal秋社 tidak tetap pada tanggal lunar tertentu. Perhitungan tradisional umumnya memakai戊日 kelima setelah立秋 dan sering jatuh sekitar秋分. Praktik historis dan daerah tidak seragam; tidak semua komunitas masih menyelenggarakan ritual ini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国气象局, 二十四节气相关民俗资料: https://www.cma.gov.cn/ztbd/2023zt/jq/xz/202309/P020230925510240809153.pdf ; 上海市民政局, 古代“丰收节”也放假: https://mzj.sh.gov.cn/lnb-wsws/20260922/c40d4282a6b945b9a1886ee78de2fc04.html ; 中国非物质文化遗产网, 二十四节气之立春: https://www.ihchina.cn/art/detail/id/10142.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "戊日 kelima setelah 立秋; umumnya sekitar September atau Oktober dan berubah setiap tahun.",
+      "asal_usul_legenda": "秋社 tidak bertumpu pada legenda tokoh tertentu. Maknanya berasal dari ritual agraris untuk mengucapkan syukur kepada社神 setelah hasil panen diperoleh.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Masyarakat mempersembahkan hasil panen kepada社神 sebagai ungkapan syukur dan permohonan keselamatan.",
+          "daerah": "Tradisi historis di berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Warga mengadakan jamuan bersama setelah upacara, berbagi makanan dan minuman hasil bumi.",
+          "daerah": "Komunitas desa tradisional"
+        },
+        {
+          "kegiatan": "Sebagian tempat menyelenggarakan tabuhan genderang, nyanyian, dan hiburan rakyat.",
+          "daerah": "Wilayah yang mempertahankan kebiasaan社日"
+        },
+        {
+          "kegiatan": "Keluarga dan tetangga berkumpul untuk merayakan selesainya pekerjaan panen.",
+          "daerah": "Komunitas agraris di berbagai daerah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "社饭",
+          "pinyin": "shè fàn",
+          "id": "Nasi campur yang dikaitkan dengan pertemuan社日 di sejumlah komunitas; komposisinya berbeda menurut daerah.",
+          "daerah": "Sejumlah komunitas di Hubei, Hunan, dan Guizhou"
+        },
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "Nasi dari beras hasil panen baru yang dapat menjadi bagian dari jamuan syukur panen.",
+          "daerah": "Komunitas pertanian di berbagai wilayah"
+        },
+        {
+          "hanzi": "社酒",
+          "pinyin": "shè jiǔ",
+          "id": "Minuman atau arak untuk jamuan社日 dalam kebiasaan setempat.",
+          "daerah": "Komunitas desa tradisional"
+        }
+      ],
+      "makna_filosofis": "秋社 menekankan rasa syukur dan kesadaran bahwa hasil panen bergantung pada alam, kerja bersama, serta dukungan komunitas. Ritualnya mengubah keberhasilan pertanian menjadi kesempatan mempererat hubungan sosial.",
+      "variasi_daerah": "秋社 merupakan pasangan春社, tetapi tanggal dan kegiatan dapat berbeda menurut kalender lokal. Di sejumlah tempat ia berfungsi sebagai perayaan panen; di tempat lain tinggal sebagai catatan sejarah atau kebiasaan keluarga."
+    },
+    {
+      "id": "FT-225",
+      "kategori": "FT",
+      "hanzi": "天穿节",
+      "hanzi_tradisional": null,
+      "pinyin": "tiān chuān jié",
+      "arti_harfiah": "Festival Menambal Langit",
+      "makna": "天穿节 adalah tradisi rakyat yang umumnya diperingati sekitar hari kedua puluh bulan pertama lunar. Kegiatan khasnya adalah membuat kue atau makanan pipih, lalu meletakkannya di atap atau tempat tertentu sebagai lambang menambal celah langit. Tradisi ini berkaitan dengan kisah Nüwa yang memperbaiki langit dan harapan akan cuaca baik serta keselamatan.",
+      "asal_usul": "Perayaan berakar pada legenda 女娲补天. Catatan tertulis mengenai kebiasaan補天穿 sudah ditemukan pada masa Jin Timur dan berkembang dalam tradisi setempat di berbagai wilayah. Bentuk ritualnya sederhana dan biasanya dilakukan di tingkat rumah tangga, bukan festival besar dengan satu pusat perayaan.",
+      "contoh": [
+        {
+          "hanzi": "天穿节通常在正月二十前后。",
+          "pinyin": "tiān chuān jié tōng cháng zài zhēng yuè èr shí qián hòu",
+          "id": "Festival Tianchuan biasanya berlangsung sekitar hari kedua puluh bulan pertama lunar."
+        },
+        {
+          "hanzi": "人们烙饼来象征补天。",
+          "pinyin": "rén men lào bǐng lái xiàng zhēng bǔ tiān",
+          "id": "Masyarakat membuat panekuk sebagai lambang menambal langit."
+        },
+        {
+          "hanzi": "这个习俗寄托了平安的愿望。",
+          "pinyin": "zhè ge xí sú jì tuō le píng ān de yuàn wàng",
+          "id": "Kebiasaan ini menyampaikan harapan akan keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "女娲补天",
+          "pinyin": "nǚ wā bǔ tiān",
+          "id": "Legenda Nüwa memperbaiki langit yang rusak."
+        },
+        {
+          "hanzi": "补天穿",
+          "pinyin": "bǔ tiān chuān",
+          "id": "Ritual simbolis menambal bagian langit yang berlubang."
+        },
+        {
+          "hanzi": "天穿日",
+          "pinyin": "tiān chuān rì",
+          "id": "Hari yang dikaitkan dengan tradisi menambal langit."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang paling umum disebut adalah正月二十, tetapi sumber etnografi dan kamus mencatat variasi lokal seperti正月二十三 atau akhir bulan pertama. Karena itu tanggal lunar ditulis sebagai perkiraan umum, bukan tanggal universal. Praktik umumnya berskala rumah tangga.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "北京师范大学民俗典籍文字研究中心, 天穿节相关民俗研究: https://mdw.bnu.edu.cn/xsjl/xwgg/33070ddd9fdc4339871e9194c57f4f4a.htm ; 教育部《重編國語辭典修訂本》, 天穿節: https://dict.revised.moe.edu.tw/dictView.jsp?ID=53245&la=0&powerMode=0",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月二十前后（各地有异）",
+      "tanggal_masehi_kira_kira": "Sekitar hari ke-20 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Menurut legenda, 女娲 memperbaiki langit setelah bencana yang merusak tatanan alam. Kebiasaan membuat dan meletakkan kue di atap dipahami sebagai tindakan simbolis menambal langit; ini merupakan kisah mitologis, bukan peristiwa sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membuat kue pipih atau makanan dari tepung, lalu meletakkannya di atap atau tempat tertentu sebagai lambang menambal langit.",
+          "daerah": "Tradisi rumah tangga di sejumlah wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "Sebagian komunitas menambahkan benang atau jarum pada kue untuk menegaskan makna menjahit dan menambal.",
+          "daerah": "Variasi lokal di wilayah Jiangnan dan daerah lain"
+        },
+        {
+          "kegiatan": "Keluarga menyantap makanan yang dibuat sebagai bagian dari peringatan dan doa keselamatan.",
+          "daerah": "Komunitas yang masih mengenal tradisi天穿"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "煎饼",
+          "pinyin": "jiān bǐng",
+          "id": "Panekuk tipis yang dibuat sebagai lambang menambal langit; bentuknya dapat berbeda menurut daerah.",
+          "daerah": "Sejumlah wilayah di Tiongkok utara dan selatan"
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "Kue beras atau ketan yang disebut sebagai salah satu makanan simbolis dalam sebagian variasi lokal.",
+          "daerah": "Sejumlah komunitas di Tiongkok selatan"
+        },
+        {
+          "hanzi": "烙饼",
+          "pinyin": "lào bǐng",
+          "id": "Roti pipih yang dipanggang di wajan dan dapat digunakan dalam ritual补天穿.",
+          "daerah": "Komunitas lokal yang mempertahankan kebiasaan天穿"
+        }
+      ],
+      "makna_filosofis": "天穿节 menyampaikan harapan agar kerusakan dan bencana dapat dipulihkan. Tindakan sederhana membuat kue menjadi lambang kepedulian terhadap keluarga, keseimbangan alam, dan keselamatan hidup.",
+      "variasi_daerah": "Tanggal, nama lokal, dan bentuk makanan berbeda-beda. Sumber penelitian mencatat kebiasaan sekitar正月二十 di sejumlah daerah, sementara sumber lain menyebut tanggal alternatif. Perayaan umumnya dilakukan dalam lingkup keluarga dan tidak selalu menjadi kegiatan publik."
+    }
+  ]
+}
