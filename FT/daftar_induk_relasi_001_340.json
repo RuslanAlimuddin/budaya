@@ -1050,6 +1050,22 @@
         "confidence": "tinggi",
         "rationale": "Keempat entri secara eksplisit menempatkan observansi pada 六月初六. Namun FT-236 天贶节 berhubungan dengan penjemuran buku/barang dan tradisi 天贶; FT-237 adalah tradisi Tujia 晒龙袍 serta penghormatan 土王; FT-238 adalah ritual lokal Manchu memohon perlindungan tanaman dari hama; FT-259 adalah penghormatan Gelao kepada bibit padi dan dewa tanah. Kesamaan tanggal kalender tidak membuktikan kesamaan asal-usul, komunitas, atau ritual.",
         "recommendation": "Hubungkan hanya sebagai kelompok observansi yang berbagi tanggal 六月初六. Pertahankan identitas, komunitas, objek penghormatan, dan praktik masing-masing; jangan menggabungkan ke satu festival."
+      },
+      {
+        "relation_id": "SEM-046",
+        "ids": [
+          "FT-002",
+          "FT-222"
+        ],
+        "names": [
+          "清明节",
+          "寒食节"
+        ],
+        "classification": "historical_festival_customs_absorbed_into_parent_festival",
+        "confidence": "high",
+        "rationale": "寒食节 (FT-222) dan 清明节 (FT-002) memiliki identitas historis berbeda dan tidak boleh dideduplikasi. Sumber China Intangible Cultural Heritage mengenai 清明节（介休寒食清明习俗） serta kajian sejarah Zhejiang menjelaskan proses pertautan tradisi Hanshi dan Qingming; larangan api/makanan dingin dan sejumlah kebiasaan Hanshi berangsur menyatu atau diserap ke dalam perayaan Qingming. Hubungan yang dicatat adalah peleburan historis dan penyerapan adat, bukan kesamaan identitas sejak awal.",
+        "recommendation": "Pertahankan FT-002 清明节 dan FT-222 寒食节 sebagai dua catatan historis berbeda. Hubungkan melalui proses historis penyerapan sebagian adat Hanshi ke dalam Qingming; jangan menggabungkan ID atau menghapus rincian khas Hanshi.",
+        "source_basis": "China Intangible Cultural Heritage (清明节（介休寒食清明习俗） dan uraian sejarah hubungan 寒食–清明); Zhejiang Provincial Federation of Social Sciences (kajian proses penggabungan 清明、寒食、上巳)."
       }
     ],
     "parent_or_local_relations": [
@@ -1500,7 +1516,7 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 45 relasi semantik, dan 8 kelompok relasi induk/lokal. Daftar reviewed_ids berisi 340 ID unik. Cakupan ini menyatakan peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah.",
+  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 46 relasi semantik, dan 8 kelompok relasi induk/lokal. Daftar reviewed_ids berisi 340 ID unik. Cakupan ini menyatakan peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah. SEM-046 mencatat penyerapan historis sebagian adat 寒食节 ke dalam 清明节; kedua entri tetap terpisah.",
   "next_step": "Tahap audit relasi 001–340 selesai. Tidak perlu mengulang pemeriksaan individual. Gunakan daftar induk ini sebagai acuan konsolidasi dan serahkan laporan keputusan kepada Claude untuk menentukan tahap koreksi berikutnya.",
   "semantic_review_status": "complete",
   "related_but_not_automatically_duplicate": [
