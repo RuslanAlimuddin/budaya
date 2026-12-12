@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "92338517696311a3503ee0006f87f6a1439a0ed2"
+    "sha": "fbc5b18c2f27a4bac7a9e89ba78f606d64a9143c"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -761,6 +761,42 @@
         "classification": "parent_festival_and_regional_shangyuan_observance",
         "confidence": "high",
         "recommendation": "Pertahankan FT-189 sebagai dokumentasi regional dan hubungkan ke FT-006 sebagai festival kalender induk. Jangan menyatukan dengan semua festival lampion lain."
+      },
+      {
+        "id": "SEM-035",
+        "ids": [
+          "FT-308",
+          "FT-321",
+          "FT-325",
+          "FT-330",
+          "FT-332"
+        ],
+        "names": [
+          "梅里神山祭祀",
+          "东镇沂山祭仪",
+          "康定转山会",
+          "巴音居日合乌拉祭",
+          "六十棵榆树祭"
+        ],
+        "classification": "sacred_landscape_veneration_distinct_local_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan kelima entri secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, dan penghormatan pohon."
+      },
+      {
+        "id": "SEM-036",
+        "ids": [
+          "FT-302",
+          "FT-313",
+          "FT-314"
+        ],
+        "names": [
+          "祭祀兄弟公出海仪式",
+          "波罗诞",
+          "潮神祭祀"
+        ],
+        "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Catat hubungan tematik maritim tanpa menyamakan 兄弟公, 南海神, dan 潮神."
       }
     ],
     "parent_or_local_relations": [
@@ -866,6 +902,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register ini mencakup 34 relasi semantik terarah yang teridentifikasi sampai pembaruan terakhir; 84 dari 340 ID tercatat dalam reviewed_ids. Ini bukan sertifikasi audit semantik menyeluruh atas seluruh 340 entri.",
-  "next_step": "Teruskan pemeriksaan terarah atas ID yang belum masuk reviewed_ids dan periksa bukti sumber sebelum menetapkan relasi baru."
+  "coverage_note": "Register mencakup 36 relasi semantik terarah; 122 dari 340 ID tercatat telah diperiksa secara terarah. Batch FT-301–FT-340 telah diperiksa. Ini bukan sertifikasi audit menyeluruh atas seluruh 340 entri.",
+  "next_step": "Lanjutkan pemeriksaan terarah terhadap ID FT-001–FT-300 yang belum tercatat dalam reviewed_ids."
 }
