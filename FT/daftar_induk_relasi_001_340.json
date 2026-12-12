@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "02459e79fde4e5f86e8aa4662e21aa98c8330ce8"
+    "sha": "04428ba05df721bcf7b80f822c7db965fd0eabbd"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -283,17 +283,19 @@
         "ids": [
           "FT-021",
           "FT-064",
-          "FT-065"
+          "FT-065",
+          "FT-277"
         ],
         "names": [
           "姊妹节",
           "苗族花山节",
-          "苗族跳花节"
+          "苗族跳花节",
+          "瑶族耍望节"
         ],
         "classification": "similar_ritual_theme_distinct_local_festivals",
         "confidence": "menengah-tinggi",
-        "rationale": "Ketiganya merupakan festival komunitas Miao yang menyediakan ruang pertemuan sosial, nyanyian, dan tarian, termasuk pergaulan kaum muda. Namun identitas ritual dan konteksnya berbeda: 姊妹节 di Taijiang berpusat pada 姊妹饭 dan tradisi pertemuan muda-mudi pada 三月十五至十七; 花山节 di Pingbian berpusat pada tiang bunga serta penghormatan leluhur pada 正月初三; 跳花节 di Anshun berpusat pada 花树 dan harapan kesuburan pada 正月初七. Kesamaan sosial-budaya tidak menjadikannya satu festival.",
-        "recommendation": "Pertahankan ketiganya sebagai tradisi lokal yang berbeda. Hubungkan hanya sebagai festival Miao dengan unsur pertemuan, nyanyian, tarian, dan pergaulan sosial; jangan gabungkan identitas atau kalendernya."
+        "rationale": "Ketiganya merupakan festival komunitas Miao yang menyediakan ruang pertemuan sosial, nyanyian, dan tarian, termasuk pergaulan kaum muda. Namun identitas ritual dan konteksnya berbeda: 姊妹节 di Taijiang berpusat pada 姊妹饭 dan tradisi pertemuan muda-mudi pada 三月十五至十七; 花山节 di Pingbian berpusat pada tiang bunga serta penghormatan leluhur pada 正月初三; 跳花节 di Anshun berpusat pada 花树 dan harapan kesuburan pada 正月初七. Kesamaan sosial-budaya tidak menjadikannya satu festival. FT-277 瑶族耍望节 juga memberi ruang bagi kaum muda untuk berkenalan dan menyampaikan perasaan melalui nyanyian berbalasan. Kesamaannya terbatas pada fungsi sosial pertemuan dan interaksi kaum muda; komunitas Yao, siklus penyelenggaraan tiga/lima tahunan, kalender, dan bentuk tradisi tetap berbeda dari festival Miao yang telah dicatat.",
+        "recommendation": "Pertahankan ketiganya sebagai tradisi lokal yang berbeda. Hubungkan hanya sebagai festival Miao dengan unsur pertemuan, nyanyian, tarian, dan pergaulan sosial; jangan gabungkan identitas atau kalendernya. FT-277 dipertahankan sebagai tradisi sosial Yao tersendiri; hubungan hanya pada tema pertemuan kaum muda dan interaksi melalui lagu."
       },
       {
         "relation_id": "SEM-004",
@@ -456,7 +458,8 @@
           "FT-297",
           "FT-083",
           "FT-209",
-          "FT-210"
+          "FT-210",
+          "FT-278"
         ],
         "names": [
           "中秋节",
@@ -464,12 +467,13 @@
           "佛山秋色",
           "仫佬族走坡节",
           "吉安中秋烧塔习俗",
-          "大坑舞火龙"
+          "大坑舞火龙",
+          "朝鲜族秋夕节"
         ],
         "classification": "parent_festival_and_local_mid_autumn_customs",
         "confidence": "menengah-tinggi",
-        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain. FT-083 走坡节 di Luocheng sejak 1983 ditetapkan pada 八月十五, bertepatan dengan 中秋节. Hubungan ini hanya konteks kalender; pertemuan sosial dan nyanyian antarpemuda Mulao memiliki identitas dan tata cara sendiri. FT-209 吉安中秋烧塔习俗 berlangsung pada 八月十五 dan secara eksplisit didokumentasikan sebagai 中秋节, dengan pembakaran menara genteng sebagai praktik lokal. FT-210 大坑舞火龙 berlangsung sekitar 八月十四至十六 dan merupakan tradisi Hakka Tai Hang untuk merayakan Mid-Autumn melalui tari naga berdupa. Keduanya terkait kalender 中秋, tetapi satu berpusat pada menara api dan penghormatan bulan, sedangkan yang lain pada arak-arakan naga api dengan organisasi komunitas sendiri.",
-        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004. FT-083 dicatat sebagai tradisi lokal yang berlangsung pada tanggal 中秋, bukan sebagai duplikasi festival induk. Pertahankan FT-209 dan FT-210 sebagai adat Mid-Autumn lokal yang berbeda; hubungan hanya pada kalender festival induk, bukan penyamaan bentuk ritual atau komunitas."
+        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain. FT-083 走坡节 di Luocheng sejak 1983 ditetapkan pada 八月十五, bertepatan dengan 中秋节. Hubungan ini hanya konteks kalender; pertemuan sosial dan nyanyian antarpemuda Mulao memiliki identitas dan tata cara sendiri. FT-209 吉安中秋烧塔习俗 berlangsung pada 八月十五 dan secara eksplisit didokumentasikan sebagai 中秋节, dengan pembakaran menara genteng sebagai praktik lokal. FT-210 大坑舞火龙 berlangsung sekitar 八月十四至十六 dan merupakan tradisi Hakka Tai Hang untuk merayakan Mid-Autumn melalui tari naga berdupa. Keduanya terkait kalender 中秋, tetapi satu berpusat pada menara api dan penghormatan bulan, sedangkan yang lain pada arak-arakan naga api dengan organisasi komunitas sendiri. FT-278 朝鲜族秋夕节 berlangsung pada 农历八月十五, sama dengan tanggal perayaan 中秋节, dan dalam komunitas Korea di Tiongkok menekankan syukur panen, penghormatan leluhur, serta pertemuan keluarga. Relasi yang dicatat adalah kesamaan tanggal dan konteks musim panen; identitas budaya Korea, praktik makam, makanan, dan kegiatan komunitas tetap berbeda dari perayaan Mid-Autumn Han maupun tradisi lokal lain.",
+        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004. FT-083 dicatat sebagai tradisi lokal yang berlangsung pada tanggal 中秋, bukan sebagai duplikasi festival induk. Pertahankan FT-209 dan FT-210 sebagai adat Mid-Autumn lokal yang berbeda; hubungan hanya pada kalender festival induk, bukan penyamaan bentuk ritual atau komunitas. FT-278 dipertahankan sebagai tradisi panen dan leluhur komunitas Korea di Tiongkok; hubungkan ke kelompok kalender 中秋节 tanpa menyamakannya dengan festival Han."
       },
       {
         "relation_id": "SEM-014",
@@ -1139,7 +1143,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 322,
+    "reviewed_id_count": 331,
     "semantic_review_status": "ongoing_targeted_review",
     "reviewed_ids": [
       "FT-001",
@@ -1412,7 +1416,16 @@
       "FT-268",
       "FT-269",
       "FT-270",
+      "FT-271",
+      "FT-272",
+      "FT-273",
+      "FT-274",
+      "FT-275",
       "FT-276",
+      "FT-277",
+      "FT-278",
+      "FT-279",
+      "FT-280",
       "FT-285",
       "FT-286",
       "FT-287",
@@ -1474,7 +1487,7 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节.",
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节. Pemeriksaan batch 44: FT-216–FT-220 telah dibaca dan dinilai; pasangan duplikasi yang sudah ada dipertahankan tanpa relasi semantik tambahan, FT-217 tidak memperoleh relasi baru. Pemeriksaan batch 45–46: FT-222, FT-224, FT-226–FT-230 telah ditelaah; SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan musiman, serta FT-230 ditautkan ke konteks 春节. Pemeriksaan batch 47–48: FT-231–FT-234 dan FT-236–FT-240 telah dinilai; SEM-044 menghubungkan FT-214/FT-233 pada tanggal 二月初二 dan SEM-045 mencatat kelompok empat observansi 六月初六 yang berbeda. Pemeriksaan batch 49–50: FT-242, FT-244–FT-247, FT-249, FT-250 dinilai; FT-250 ditambahkan ke SEM-024 dan FT-245 ditautkan ke konteks persiapan 春节. Pemeriksaan batch 51–52: FT-253, FT-255, FT-257, dan FT-260 dinilai; tidak ada relasi baru yang cukup spesifik. Pemeriksaan batch 53–54: FT-261–FT-270 dinilai; FT-262 dan FT-265 ditambahkan ke relasi tematik yang sudah ada, FT-270 ditautkan ke konteks 春节. Pemeriksaan batch 55–56: FT-271–FT-275 dan FT-277–FT-280 dinilai; FT-277/FT-278 ditambahkan ke relasi tematik yang sesuai.",
   "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
   "semantic_review_status": "ongoing_targeted_review",
   "related_but_not_automatically_duplicate": [
