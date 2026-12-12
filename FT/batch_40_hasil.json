@@ -247,8 +247,7 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "musik_lagu",
-        "bahasa_permainan_kata"
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "Rangkaian berlangsung 正月初五至十七. Kegiatan meliputi ritual awal, kunjungan desa 正月初七 atau 初九, puncak tari naga dan 嘘花 正月十四至十五, serta 化龙 正月十七. Karena multi-hari, tanggal_lunar null.",
@@ -350,7 +349,7 @@
       "tema": [
         "budaya_tradisi",
         "alam",
-        "nasihat_hidup"
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "Persiapan dan kegiatan dimulai sejak 腊月 dan berakhir 正月十七. Tahapnya meliputi迎旗起灯, 转灯, 迎灯, 踩道, dan议事. Karena rangkaian panjang dan jadwal komunitas, tanggal_lunar null.",
