@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-281",
+      "kategori": "FT",
+      "hanzi": "牟定三月会",
+      "hanzi_tradisional": null,
+      "pinyin": "móu dìng sān yuè huì",
+      "arti_harfiah": "Perayaan Bulan Ketiga Mouding",
+      "makna": "牟定三月会 adalah pertemuan budaya tahunan di Kabupaten Mouding, Prefektur Chuxiong, Yunnan. Tradisi ini dikenal melalui pertunjukan 彝族左脚舞 (tarian tradisional Yi yang langkah utamanya dimulai dengan kaki kiri), pertemuan warga, pasar rakyat, serta kegiatan seni. Bentuk acara masa kini juga memuat unsur pariwisata dan kegiatan publik.",
+      "asal_usul": "Tradisi赶会 (pertemuan pasar atau pertemuan masyarakat berkala) berkembang bersama kehidupan sosial masyarakat setempat. Di Mouding, perayaan ini terhubung erat dengan tradisi 左脚舞 masyarakat Yi. Sumber pemerintah menyebutnya sebagai pertemuan etnis yang diwariskan, tetapi tidak menetapkan satu tanggal pendirian historis yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "牟定三月会是彝族传统盛会。",
+          "pinyin": "móu dìng sān yuè huì shì yí zú chuán tǒng shèng huì",
+          "id": "Perayaan Bulan Ketiga Mouding adalah pertemuan tradisional masyarakat Yi."
+        },
+        {
+          "hanzi": "人们围成圆圈跳左脚舞。",
+          "pinyin": "rén men wéi chéng yuán quān tiào zuǒ jiǎo wǔ",
+          "id": "Orang-orang membentuk lingkaran dan menari tarian Zuojiao."
+        },
+        {
+          "hanzi": "节日期间还有集市和歌舞表演。",
+          "pinyin": "jié rì qī jiān hái yǒu jí shì hé gē wǔ biǎo yǎn",
+          "id": "Selama perayaan juga ada pasar dan pertunjukan nyanyian serta tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三月会",
+          "pinyin": "sān yuè huì",
+          "id": "Pertemuan atau perayaan bulan ketiga."
+        },
+        {
+          "hanzi": "左脚舞",
+          "pinyin": "zuǒ jiǎo wǔ",
+          "id": "Tarian tradisional yang dimulai dengan langkah kaki kiri."
+        },
+        {
+          "hanzi": "赶会",
+          "pinyin": "gǎn huì",
+          "id": "Menghadiri pertemuan pasar atau perayaan berkala."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama 三月会 mengacu pada tradisi setempat, bukan tanggal tetap tanggal tiga bulan ketiga. Agenda kontemporer dapat berlangsung pada tanggal Masehi berbeda setiap tahun; edisi 2026 diselenggarakan 13–15 Mei. Entri ini khusus Kabupaten Mouding dan tidak mewakili semua perayaan bulan ketiga di Yunnan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "牟定县人民政府《三月盛会左脚欢・文明观展乐享旅途》https://mdx.gov.cn/info/1542/365145.htm；牟定县人民政府《牟定“三月会”启幕仪式入选国家公共文化云网络直录播名单》https://www.mdx.gov.cn/info/1040/353705.htm；牟定县人民政府《牟定县文化和旅游局关于答复县政协十届三次会议第131号提案的函》https://mdx.gov.cn/info/8373/138714.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Jadwal berubah setiap tahun; edisi 2026 berlangsung 13–15 Mei.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行左脚舞展演和群众集体跳舞（mengadakan pertunjukan dan tarian massal Zuojiao）",
+        "举办民族歌舞、彝绣和传统体育展示（menampilkan nyanyian-tarian etnis, sulam Yi, dan olahraga tradisional）",
+        "设置乡村集市和地方产品展销（mengadakan pasar rakyat dan pameran produk lokal）",
+        "开展篝火晚会及社区联欢（mengadakan malam api unggun dan pertemuan komunitas）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "Daging potong besar yang dikenal dalam jamuan masyarakat Yi; bukan hidangan wajib acara."
+        },
+        {
+          "hanzi": "荞粑",
+          "pinyin": "qiáo bā",
+          "id": "Kue soba yang dikenal dalam kuliner kawasan Yi di Yunnan."
+        },
+        {
+          "hanzi": "酸菜",
+          "pinyin": "suān cài",
+          "id": "Sayuran fermentasi asam sebagai makanan pendamping regional."
+        }
+      ],
+      "makna_filosofis": "Pertemuan ini memperkuat hubungan antardesa dan memperlihatkan bagaimana tarian bersama dapat menjadi ruang berbagi identitas budaya. Bentuk modernnya juga menunjukkan perubahan tradisi lokal menjadi ruang publik lintas komunitas.",
+      "variasi_daerah": "Berpusat di Kabupaten Mouding, Chuxiong, Yunnan. Kegiatan dan jadwal tiap tahun dapat berubah; jangan disamakan dengan festival lain yang juga memakai nama 三月会."
+    },
+    {
+      "id": "FT-282",
+      "kategori": "FT",
+      "hanzi": "陇端节",
+      "hanzi_tradisional": null,
+      "pinyin": "lǒng duān jié",
+      "arti_harfiah": "Festival Berkumpul di Tanah Lapang",
+      "makna": "陇端节, juga disebut 陇端街, adalah perayaan masyarakat Zhuang di Kabupaten Funing, Yunnan. Nama ini berasal dari bahasa Zhuang dan menggambarkan ajakan berkumpul di tempat yang lapang. Perayaan menjadi ruang pertunjukan opera lokal, nyanyian berbalasan, permainan rakyat, pasar, dan pertemuan sosial.",
+      "asal_usul": "Catatan warisan budaya Yunnan menghubungkan asal-usul tradisi dengan kisah penghormatan kepada tokoh sejarah Zhuang, Nong Zhigao, pada masa Dinasti Song Utara. Hubungan tersebut merupakan penjelasan asal-usul yang dicatat dalam tradisi lokal; rincian kisahnya tidak boleh diperlakukan sebagai satu-satunya penjelasan sejarah yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "富宁壮族每年举办陇端节。",
+          "pinyin": "fù níng zhuàng zú měi nián jǔ bàn lǒng duān jié",
+          "id": "Masyarakat Zhuang di Funing mengadakan Festival Longduan setiap tahun."
+        },
+        {
+          "hanzi": "人们在田坝上唱歌跳舞。",
+          "pinyin": "rén men zài tián bà shàng chàng gē tiào wǔ",
+          "id": "Orang-orang bernyanyi dan menari di tanah lapang."
+        },
+        {
+          "hanzi": "节日期间还有壮戏和集市。",
+          "pinyin": "jié rì qī jiān hái yǒu zhuàng xì hé jí shì",
+          "id": "Selama festival juga ada opera Zhuang dan pasar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "陇端节",
+          "pinyin": "lǒng duān jié",
+          "id": "Festival Longduan."
+        },
+        {
+          "hanzi": "壮戏",
+          "pinyin": "zhuàng xì",
+          "id": "Opera tradisional masyarakat Zhuang."
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "Bernyanyi secara berbalasan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak memiliki satu tanggal-hari lunar yang berlaku untuk semua desa. Di Funing, Yunnan, penyelenggaraan umumnya dipilih dalam rentang bulan lunar pertama hingga awal bulan keempat, selama 1–3 hari; desa tuan rumah menentukan jadwal. Jangan mengubah rentang ini menjadi satu tanggal lunar tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "云南非物质文化遗产保护网《陇端节》https://www.ynich.cn/rule/gala/1886.html；云南省人民政府驻上海办事处《云南少数民族节日》https://www.ynszfzshbsc.cn/index/Index/ynsq/id/9.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tradisi lokal mengaitkan festival dengan penghormatan kepada Nong Zhigao. Narasi tersebut dicatat sebagai kisah asal-usul setempat, bukan fakta sejarah tunggal yang telah diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        "选择田坝或宽阔平地作为会场（memilih sawah atau tanah lapang sebagai tempat pertemuan）",
+        "邀请周边村寨前来赶会（mengundang desa-desa sekitar untuk menghadiri pertemuan）",
+        "演出壮戏，白天常演武戏、夜间演文戏（menampilkan opera Zhuang; siang dapat menampilkan lakon perang dan malam lakon sipil）",
+        "举行山歌对唱、打陀螺和拔河（mengadakan nyanyian berbalasan, gasing, dan tarik tambang）",
+        "设置商品集市并举办长街宴（mengadakan pasar dan jamuan panjang di jalan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "红鸡蛋",
+          "pinyin": "hóng jī dàn",
+          "id": "Telur merah yang menurut sumber warisan budaya Funing disiapkan untuk menjamu tamu."
+        },
+        {
+          "hanzi": "花糯饭",
+          "pinyin": "huā nuò fàn",
+          "id": "Nasi ketan berwarna yang disebut sebagai sajian jamuan festival di Funing."
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang dikenal di sejumlah komunitas Zhuang; bukan menu wajib yang berlaku di semua desa."
+        }
+      ],
+      "makna_filosofis": "Festival ini menekankan keramahan, pertukaran sosial, dan hubungan antardesa. Pasar, pertunjukan, dan nyanyian membuat pertemuan ekonomi sekaligus menjadi ruang pewarisan budaya.",
+      "variasi_daerah": "Khususnya terdokumentasi di Kabupaten Funing, Wenshan, Yunnan. Waktu dan tata acara ditentukan oleh desa penyelenggara; tidak semua komunitas Zhuang di luar Funing menjalankan tradisi ini dengan bentuk yang sama."
+    },
+    {
+      "id": "FT-283",
+      "kategori": "FT",
+      "hanzi": "双柏彝族虎文化节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuāng bǎi yí zú hǔ wén huà jié",
+      "arti_harfiah": "Festival Budaya Harimau Yi di Shuangbai",
+      "makna": "双柏彝族虎文化节 adalah festival budaya masyarakat Yi di Kabupaten Shuangbai, Yunnan, yang menampilkan tradisi penghormatan terhadap harimau. Kegiatan yang didokumentasikan meliputi ritual 祭虎 (penghormatan kepada harimau), pertunjukan tiga jenis tarian Sheng, serta pameran budaya dan kegiatan masyarakat. Festival publik modern ini mengangkat tradisi lokal, bukan bukti bahwa seluruh masyarakat Yi memiliki satu bentuk pemujaan harimau yang seragam.",
+      "asal_usul": "Masyarakat Yi di beberapa wilayah Shuangbai memiliki tradisi simbolik yang kuat terkait harimau dan menghubungkan identitas komunitas dengan leluhur harimau. Pemerintah daerah mencatat penyelenggaraan festival budaya harimau sejak 2007. Penyelenggaraan tahunan modern menggabungkan ritual, pertunjukan, dan promosi budaya.",
+      "contoh": [
+        {
+          "hanzi": "双柏彝族崇敬老虎。",
+          "pinyin": "shuāng bǎi yí zú chóng jìng lǎo hǔ",
+          "id": "Masyarakat Yi di Shuangbai menghormati harimau."
+        },
+        {
+          "hanzi": "节日期间举行祭虎仪式。",
+          "pinyin": "jié rì qī jiān jǔ xíng jì hǔ yí shì",
+          "id": "Selama festival diadakan ritual penghormatan kepada harimau."
+        },
+        {
+          "hanzi": "人们跳起传统的三笙舞。",
+          "pinyin": "rén men tiào qǐ chuán tǒng de sān shēng wǔ",
+          "id": "Orang-orang menarikan tarian tradisional Sansheng."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "虎文化节",
+          "pinyin": "hǔ wén huà jié",
+          "id": "Festival Budaya Harimau."
+        },
+        {
+          "hanzi": "祭虎",
+          "pinyin": "jì hǔ",
+          "id": "Ritual penghormatan kepada harimau."
+        },
+        {
+          "hanzi": "三笙",
+          "pinyin": "sān shēng",
+          "id": "Tiga bentuk tradisi tarian Sheng yang ditampilkan dalam festival."
+        }
+      ],
+      "tema": [
+        "hewan",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival budaya tahunan modern ini diselenggarakan di Kabupaten Shuangbai, Yunnan. Sumber pemerintah menyebut periode sekitar tanggal 8–10 bulan kedua lunar. Jadwal kegiatan pendukung dapat berubah; jangan menganggap semua ritual yang ditampilkan pada festival publik dilakukan oleh seluruh komunitas Yi.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "双柏县人民政府《双柏彝族虎文化节开幕，神秘的祭虎大典、狂野的“三笙”舞蹈展现原汁原味的民族风！》https://www.cxshb.gov.cn/info/1049/331742.htm；双柏县人民政府《演绎6500年前虎崇拜场景，云南双柏打出彝族虎文化旅游名片》https://cxshb.gov.cn/info/1049/331482.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初八至初十",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "举行祭虎仪式，表达对虎文化的敬意（mengadakan ritual penghormatan terhadap budaya harimau）",
+        "表演老虎笙及其他传统舞蹈（menampilkan tarian Laohusheng dan tarian tradisional lainnya）",
+        "举行民族歌舞、篝火晚会和文艺演出（mengadakan pertunjukan seni etnis dan malam api unggun）",
+        "展示彝族服饰、图案和地方文化（memamerkan pakaian, motif, dan budaya lokal Yi）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "Daging potong besar yang dikenal dalam jamuan masyarakat Yi; bukan hidangan ritual wajib."
+        },
+        {
+          "hanzi": "苦荞粑",
+          "pinyin": "kǔ qiáo bā",
+          "id": "Kue soba pahit yang dikenal dalam kuliner kawasan Yi."
+        },
+        {
+          "hanzi": "烤乳猪",
+          "pinyin": "kǎo rǔ zhū",
+          "id": "Babi panggang muda sebagai sajian perjamuan regional; bukan menu wajib festival yang dipastikan sumber."
+        }
+      ],
+      "makna_filosofis": "Harimau berfungsi sebagai lambang identitas dan hubungan leluhur dalam kepercayaan sejumlah komunitas Yi di Shuangbai. Festival ini menjadi sarana memperlihatkan nilai simbolik tersebut sekaligus meneruskan tarian dan ekspresi budaya lokal.",
+      "variasi_daerah": "Berpusat di Kabupaten Shuangbai, Prefektur Chuxiong, Yunnan. Bentuk penghormatan harimau dan tariannya berkaitan dengan komunitas setempat; tidak digeneralisasi ke seluruh kelompok Yi."
+    },
+    {
+      "id": "FT-284",
+      "kategori": "FT",
+      "hanzi": "彝族阿细祭火",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú ā xì jì huǒ",
+      "arti_harfiah": "Ritual Penghormatan Api masyarakat Yi Axi",
+      "makna": "阿细祭火, dalam bahasa Axi disebut 木邓赛禄, adalah tradisi ritual masyarakat Yi Axi di wilayah Maitreya, Yunnan. Api dihormati sebagai unsur penting bagi kehidupan. Di Hongwan, kegiatan tahunan mencakup penghormatan kepada api, demonstrasi cara tradisional menghasilkan api dengan gesekan kayu, serta nyanyian dan tarian bersama.",
+      "asal_usul": "Menurut penuturan tradisi setempat, masyarakat Axi menghormati tokoh legendaris 木邓 sebagai pahlawan yang menemukan api dengan cara menggesekkan kayu. Cerita ini merupakan narasi budaya, bukan catatan sejarah yang membuktikan satu penemu api tertentu. Ritual ini tercatat sebagai warisan budaya takbenda tingkat provinsi Yunnan sejak 2013.",
+      "contoh": [
+        {
+          "hanzi": "阿细人每年举行祭火仪式。",
+          "pinyin": "ā xì rén měi nián jǔ xíng jì huǒ yí shì",
+          "id": "Masyarakat Axi mengadakan ritual penghormatan api setiap tahun."
+        },
+        {
+          "hanzi": "人们用木头钻取火种。",
+          "pinyin": "rén men yòng mù tou zuān qǔ huǒ zhǒng",
+          "id": "Orang-orang menghasilkan bara api dengan menggesekkan kayu."
+        },
+        {
+          "hanzi": "祭火以后大家围着篝火跳舞。",
+          "pinyin": "jì huǒ yǐ hòu dà jiā wéi zhe gōu huǒ tiào wǔ",
+          "id": "Setelah ritual api, semua orang menari mengelilingi api unggun."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "阿细祭火",
+          "pinyin": "ā xì jì huǒ",
+          "id": "Ritual penghormatan api Axi."
+        },
+        {
+          "hanzi": "木邓赛禄",
+          "pinyin": "mù dèng sài lù",
+          "id": "Istilah bahasa Axi untuk ritual penghormatan kepada dewa api."
+        },
+        {
+          "hanzi": "钻木取火",
+          "pinyin": "zuān mù qǔ huǒ",
+          "id": "Menghasilkan api dengan gesekan kayu."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual utama di Desa Hongwan, Kota Maitreya, berlangsung pada 农历二月初三. Pemerintah Maitreya juga mencatat kegiatan terkait pada tanggal dua bulan kedua di desa lain, sehingga tanggal pada entri ini merujuk pada upacara Hongwan, bukan semua kegiatan Axi di wilayah tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "红河哈尼族彝族自治州人民政府《彝族阿细祭火》https://www.hh.gov.cn/info/11931/737572.htm；红河哈尼族彝族自治州人民政府《弥勒红万阿细祭火节等你赴约》https://www.hh.gov.cn/info/9021/1250932.htm；弥勒市人民政府《彝族阿细祭火》https://www.hhml.gov.cn/info/2901/457462.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah lokal menyebut 木邓 sebagai tokoh yang menemukan api dengan menggesekkan kayu dan kemudian dihormati sebagai dewa api. Kisah ini ditandai sebagai legenda asal-usul.",
+      "adat_dan_kegiatan": [
+        "举行祭火仪式，表达对火的敬意（mengadakan ritual penghormatan kepada api）",
+        "举行钻木取火展示，重现传统取火方式（memperagakan cara tradisional menghasilkan api dengan gesekan kayu）",
+        "举行迎宾、敬献神树和地方祈愿仪式（mengadakan penyambutan tamu, penghormatan pohon keramat, dan doa lokal）",
+        "祭火后围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun setelah ritual）",
+        "在部分活动中举行松毛宴（mengadakan jamuan Songmaoyan dalam sebagian rangkaian acara）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "松毛宴",
+          "pinyin": "sōng máo yàn",
+          "id": "Jamuan yang disajikan di atas alas daun pinus; tercatat dalam kegiatan festival Hongwan."
+        },
+        {
+          "hanzi": "烤肉",
+          "pinyin": "kǎo ròu",
+          "id": "Daging panggang yang dikenal dalam jamuan setempat; bukan sajian wajib ritual."
+        },
+        {
+          "hanzi": "荞粑",
+          "pinyin": "qiáo bā",
+          "id": "Kue soba yang dikenal dalam kuliner masyarakat Yi di Yunnan."
+        }
+      ],
+      "makna_filosofis": "Penghormatan kepada api mencerminkan kesadaran akan peran api sebagai sumber kehangatan, cahaya, dan perlindungan. Pertunjukan取火 menghubungkan ingatan kolektif dengan pengetahuan tradisional.",
+      "variasi_daerah": "Berpusat pada masyarakat Yi Axi di Kota Maitreya, khususnya Desa Hongwan di Xiyi. Tata ritual dan jadwal kegiatan tidak otomatis berlaku bagi seluruh kelompok Yi atau semua komunitas Axi."
+    },
+    {
+      "id": "FT-285",
+      "kategori": "FT",
+      "hanzi": "石宝山歌会",
+      "hanzi_tradisional": null,
+      "pinyin": "shí bǎo shān gē huì",
+      "arti_harfiah": "Pertemuan Nyanyian Gunung Shibao",
+      "makna": "石宝山歌会 adalah pertemuan nyanyian tradisional masyarakat Bai yang berlangsung di kawasan Gunung Shibao, Kabupaten Jianchuan, Dali, Yunnan. Peserta menyanyikan lagu rakyat secara berbalasan dengan iringan alat musik petik. Kegiatan juga dapat mencakup kunjungan ke tempat ibadah dan tradisi penghormatan kepada dewa pelindung lokal.",
+      "asal_usul": "Pertemuan ini berkembang sebagai tradisi berkumpul masyarakat Bai di kawasan Jianchuan dan wilayah sekitarnya. Catatan warisan budaya takbenda nasional menyebut tradisi ini telah berlangsung lebih dari seribu tahun. Nyanyian berbalasan menjadi inti pertemuan dan berfungsi sebagai sarana pergaulan serta pewarisan lagu rakyat.",
+      "contoh": [
+        {
+          "hanzi": "石宝山歌会在剑川举行。",
+          "pinyin": "shí bǎo shān gē huì zài jiàn chuān jǔ xíng",
+          "id": "Pertemuan Nyanyian Shibao diadakan di Jianchuan."
+        },
+        {
+          "hanzi": "歌手们弹弦子对唱山歌。",
+          "pinyin": "gē shǒu men tán xián zi duì chàng shān gē",
+          "id": "Para penyanyi memainkan alat musik petik dan menyanyikan lagu rakyat secara berbalasan."
+        },
+        {
+          "hanzi": "人们也会到寺庙祈福。",
+          "pinyin": "rén men yě huì dào sì miào qí fú",
+          "id": "Orang-orang juga mengunjungi kuil untuk berdoa memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "歌会",
+          "pinyin": "gē huì",
+          "id": "Pertemuan atau festival nyanyian."
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "Bernyanyi secara berbalasan."
+        },
+        {
+          "hanzi": "剑川",
+          "pinyin": "jiàn chuān",
+          "id": "Kabupaten Jianchuan di Prefektur Dali, Yunnan."
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Menurut dokumentasi warisan budaya takbenda nasional,歌会 berlangsung dari 农历七月二十七 hingga 八月初一 di Gunung Shibao, Jianchuan. Rentang tanggal ini merujuk pada tradisi setempat, bukan jadwal seluruh pertemuan lagu masyarakat Bai.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《石宝山歌会》https://www.ihchina.cn/news_1_details/23396.html；云南省人民政府驻上海办事处《云南少数民族节日》https://www.ynszfzshbsc.cn/index/Index/ynsq/id/9.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月二十七至八月初一",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "来自剑川、洱源、丽江、大理等地的人们聚集山中（masyarakat dari Jianchuan, Eryuan, Lijiang, Dali, dan sekitarnya berkumpul di kawasan gunung）",
+        "以弦子伴奏进行山歌对唱（menyanyikan lagu rakyat berbalasan dengan iringan alat musik petik）",
+        "到当地寺庙烧香祈福（mengunjungi kuil setempat untuk berdoa dan memohon berkah）",
+        "参与地方本主信仰相关的民俗活动（mengikuti kegiatan rakyat yang berkaitan dengan kepercayaan Benzhu setempat）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乳扇",
+          "pinyin": "rǔ shàn",
+          "id": "Olahan susu khas Bai di Dali; makanan regional, bukan hidangan wajib歌会."
+        },
+        {
+          "hanzi": "饵块",
+          "pinyin": "ěr kuài",
+          "id": "Kue beras pipih yang dikenal dalam kuliner Yunnan."
+        },
+        {
+          "hanzi": "生皮",
+          "pinyin": "shēng pí",
+          "id": "Hidangan daging khas sebagian komunitas Bai di Dali; bukan sajian khusus yang dipastikan untuk semua peserta."
+        }
+      ],
+      "makna_filosofis": "Nyanyian berbalasan menjadi sarana mengungkapkan perasaan, menjalin hubungan sosial, dan meneruskan repertoar lagu tradisional. Pertemuan ini memperlihatkan keterkaitan seni suara, kepercayaan lokal, dan ruang pergaulan masyarakat.",
+      "variasi_daerah": "Berpusat di Gunung Shibao, Kabupaten Jianchuan, Prefektur Otonom Bai Dali, Yunnan. Peserta dapat datang dari daerah Bai lain, tetapi tanggal dan tata acara yang dijelaskan di sini merujuk pada歌会 di Jianchuan."
+    }
+  ]
+}
