@@ -60,27 +60,39 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "农历四月初八举行龙舟开工仪式并扎制神舟（memulai pekerjaan dan membuat perahu suci pada hari kedelapan bulan keempat lunar）",
-        "农历五月初五子时由道士主持神舟开光（pemimpin ritual memimpin pemberkatan perahu pada tengah malam tanggal lima bulan kelima lunar）",
-        "会期举行楚剧演出、祭祀和巡游（mengadakan opera Chu, ritual persembahan, dan arak-arakan）",
-        "五月十六前后挨家巡游，居民设香案迎接（melakukan prosesi dari rumah ke rumah; warga menyiapkan meja persembahan untuk menyambutnya）",
-        "五月十八举行送神舟下水仪式（mengadakan prosesi pelepasan perahu suci ke sungai pada tanggal delapan belas bulan kelima lunar）"
+        {
+          "kegiatan": "农历四月初八举行龙舟开工仪式并扎制神舟；村民共同准备仪式用船。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
+        },
+        {
+          "kegiatan": "农历五月初五子时由道士主持神舟开光仪式。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
+        },
+        {
+          "kegiatan": "会期举行楚剧演出、祭祀和神舟巡游。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
+        },
+        {
+          "kegiatan": "五月十六前后挨家巡游，居民设香案迎接。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
+        },
+        {
+          "kegiatan": "五月十八举行送神舟下水仪式。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
+        }
       ],
       "makanan_khas": [
         {
-          "hanzi": "粽子",
-          "pinyin": "zòng zi",
-          "id": "Kue ketan bungkus daun yang lazim dikonsumsi pada musim Duanwu; bukan sajian wajib yang dirinci sumber Xisai."
-        },
-        {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Arak beras yang disebut dalam persembahan rumah tangga selama prosesi; dicatat sebagai unsur persembahan, bukan anjuran konsumsi."
+          "hanzi": "酒",
+          "pinyin": "jiǔ",
+          "id": "当地巡游期间，居民可将酒作为家户供品；此处记录为仪式供品，不是饮用建议。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
         },
         {
           "hanzi": "水果",
           "pinyin": "shuǐ guǒ",
-          "id": "Buah-buahan yang menurut dokumentasi lokal dapat disajikan sebagai persembahan di rumah warga."
+          "id": "当地居民在迎接巡游时可准备水果作为供品；并非所有家庭都必须准备。",
+          "daerah": "湖北省黄石市西塞山区道士洑村"
         }
       ],
       "makna_filosofis": "Pembuatan dan pelepasan perahu secara kolektif mencerminkan harapan akan keselamatan komunitas, kerja bersama, dan hubungan warga dengan sungai serta kepercayaan lokal.",
@@ -143,26 +155,29 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行立竿、出龙和点睛等仪式（mengadakan ritual mendirikan tiang, mengeluarkan perahu naga, dan membuka mata naga）",
-        "举行接龙、送标和旺盆等地方仪式（mengadakan ritual lokal menerima naga, mengantar tanda, dan 旺盆）",
-        "装饰龙船，船体常见平底、昂首和翘尾（menghias perahu yang umumnya beralas datar, berkepala terangkat, dan berekor melengkung）",
-        "在当地狭窄河道中进行水上表演（melakukan pertunjukan perahu di jalur air lokal yang sempit）"
+        {
+          "kegiatan": "举行立竿、出龙和点睛等仪式。",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "举行接龙、送标和旺盆等地方仪式。",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "装饰龙船，船体常见平底、昂首和翘尾等造型。",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "在当地狭窄河道中进行水上表演，突出观赏性而非单纯竞速。",
+          "daerah": "上海市宝山区罗店镇"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "粽子",
           "pinyin": "zòng zi",
-          "id": "Kue ketan bungkus daun yang lazim dikonsumsi pada Duanwu."
-        },
-        {
-          "hanzi": "黄鱼",
-          "pinyin": "huáng yú",
-          "id": "Ikan kuning, salah satu makanan dalam tradisi 五黄 yang disebut pada perayaan Duanwu di Jiangnan."
-        },
-        {
-          "hanzi": "咸鸭蛋",
-          "pinyin": "xián yā dàn",
-          "id": "Telur asin bebek; kuning telurnya termasuk unsur 五黄 dalam tradisi Duanwu setempat."
+          "id": "端午节期间常见的节令食品；这里记录为罗店端午节俗的节令饮食，不表示它是划龙船仪式的必备供品。",
+          "daerah": "上海市宝山区罗店镇"
         }
       ],
       "makna_filosofis": "Perahu yang dihias dan dipertunjukkan memperlihatkan keterampilan kerajinan masyarakat air Jiangnan. Prosesi bersama juga berfungsi sebagai doa simbolik untuk kesehatan dan keselamatan lingkungan.",
@@ -176,7 +191,7 @@
       "pinyin": "ān hǎi suō luō lián xí sú",
       "arti_harfiah": "Adat Suoluolian Anhai",
       "makna": "安海嗦啰嗹习俗 adalah tradisi pertunjukan dan doa masyarakat Anhai, Jinjiang, Fujian, pada perayaan Duanwu. Tradisi ini juga disebut 采莲. Rombongan menampilkan tokoh铺兵 (petugas pembuka jalan), pembawa panji, dan tokoh花婆 yang diperankan laki-laki, disertai gong, gerak tari, serta nyanyian khas. Adegan tersebut menghidupkan kembali prosesi 采莲 dan menyampaikan doa untuk kesehatan, kemakmuran, serta cuaca yang baik.",
-      "asal_usul": "Tradisi ini dikenal sebagai bagian penting dari perayaan Duanwu Anhai. Cerita setempat menghubungkannya dengan tradisi 采莲 yang dahulu tersebar di kawasan Quanzhou dan permukiman pesisir, tetapi menurut pemerintah Jinjiang, Anhai merupakan tempat yang masih mempertahankan bentuk pertunjukan tradisionalnya secara utuh.",
+      "asal_usul": "国家级非物质文化遗产资料将嗦啰嗹的源流与中原地区古老习俗及采莲传统联系起来，并记载其在清初已流传于泉州一带；清代中后期，相关表演又逐渐与龙图腾崇拜等地方信仰相结合。地方政府资料则强调安海保留了较完整的传统表演形态。上述内容属于文献所述的传统源流脉络，不应理解为每一环节都有连续、完整的历史记录。",
       "contoh": [
         {
           "hanzi": "安海端午节有嗦啰嗹表演。",
@@ -226,26 +241,35 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Penuturan lokal menyebut tradisi 采莲 dahulu tersebar di kawasan Quanzhou dan pesisir. Hal ini dicatat sebagai asal-usul tradisi lisan, bukan sebagai kronologi sejarah yang telah diverifikasi secara rinci.",
       "adat_dan_kegiatan": [
-        "铺兵踏着醉步并敲打铜锣开路（tokoh Pubing berjalan dengan langkah khas sambil memukul gong untuk membuka jalan）",
-        "旗手挥动幡旗并高喊吉祥语（pembawa panji mengibarkan bendera dan menyerukan ucapan keberuntungan）",
-        "男扮花婆，手提花篮、摇扇并表演科步（pemeran laki-laki berperan sebagai Huapo, membawa keranjang bunga, mengipasi diri, dan melakukan gerak tari ritual）",
-        "队伍伴随嗦啰嗹曲巡行并与群众互动（rombongan berarak diiringi lagu Suoluolian dan berinteraksi dengan masyarakat）"
+        {
+          "kegiatan": "铺兵踏着醉步并敲打铜锣开路。",
+          "daerah": "福建省泉州市晋江市安海镇"
+        },
+        {
+          "kegiatan": "旗手挥动幡旗并高喊吉祥语。",
+          "daerah": "福建省泉州市晋江市安海镇"
+        },
+        {
+          "kegiatan": "男扮花婆，手提花篮、摇扇并表演科步。",
+          "daerah": "福建省泉州市晋江市安海镇"
+        },
+        {
+          "kegiatan": "队伍伴随嗦啰嗹曲巡行并与群众互动。",
+          "daerah": "福建省泉州市晋江市安海镇"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "粽子",
           "pinyin": "zòng zi",
-          "id": "Kue ketan bungkus daun yang lazim dimakan saat Duanwu; bukan hidangan khusus Suoluolian."
+          "id": "端午节常见节令食品；并非嗦啰嗹表演专属或必备的祭品。",
+          "daerah": "福建省泉州市晋江市安海镇"
         },
         {
-          "hanzi": "面线糊",
-          "pinyin": "miàn xiàn hú",
-          "id": "Sup mi bihun halus khas kawasan Quanzhou; makanan regional, bukan hidangan wajib festival."
-        },
-        {
-          "hanzi": "土笋冻",
-          "pinyin": "tǔ sǔn dòng",
-          "id": "Gel khas pesisir Quanzhou yang dibuat dari cacing laut; makanan regional, bukan hidangan wajib festival."
+          "hanzi": "煎饦",
+          "pinyin": "jiān tuō",
+          "id": "安海端午节俗中见于地方资料的传统食品；不同家庭的制作和食用习惯可能不同。",
+          "daerah": "福建省泉州市晋江市安海镇"
         }
       ],
       "makna_filosofis": "Nyanyian, gerak prosesi, dan ucapan keberuntungan menyampaikan harapan bersama untuk kesehatan, hasil panen yang baik, dan kedamaian. Keterlibatan warga juga membantu menjaga kesinambungan pertunjukan lokal.",
@@ -309,27 +333,45 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Cerita lokal menyebut Kaisar Qianlong memberi nama 龙舟胜会 setelah menyaksikan keramaian perahu naga di Jiangcun. Kisah ini diperlakukan sebagai legenda asal nama, bukan fakta sejarah terverifikasi.",
       "adat_dan_kegiatan": [
-        "农历四月二十四起举行请龙王、供龙王和谢龙王等仪式（mulai tanggal 24 bulan keempat lunar mengadakan ritual mengundang, menghormati, dan berterima kasih kepada Raja Naga）",
-        "村民准备龙舟并举行龙舟酒聚会（warga menyiapkan perahu dan mengadakan jamuan Longzhoujiu）",
-        "端午当天大量龙舟汇集在深潭口洋（pada hari Duanwu banyak perahu berkumpul di perairan Shentan Kouyang）",
-        "龙舟沿水域四周划行，最后在中央原地旋转（perahu mengitari perairan lalu berputar di tempat pada bagian tengah）",
-        "活动结束后村民按村聚餐（setelah kegiatan warga makan bersama menurut kelompok desa）"
+        {
+          "kegiatan": "农历四月二十四起举行请龙王、供龙王和谢龙王等仪式。",
+          "daerah": "浙江省杭州市西湖区蒋村"
+        },
+        {
+          "kegiatan": "村民准备龙舟并举行龙舟酒聚会。",
+          "daerah": "浙江省杭州市西湖区蒋村"
+        },
+        {
+          "kegiatan": "端午当天大量龙舟汇集在深潭口洋。",
+          "daerah": "浙江省杭州市西湖区蒋村"
+        },
+        {
+          "kegiatan": "龙舟沿水域四周划行，最后在中央原地旋转表演。",
+          "daerah": "浙江省杭州市西湖区蒋村"
+        },
+        {
+          "kegiatan": "活动结束后村民按村聚餐。",
+          "daerah": "浙江省杭州市西湖区蒋村"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "粽子",
           "pinyin": "zòng zi",
-          "id": "Kue ketan bungkus daun yang disebut sebagai makanan Duanwu setempat."
+          "id": "端午节当地常见的节令食品。",
+          "daerah": "浙江省杭州市西湖区蒋村"
         },
         {
           "hanzi": "黄鱼",
           "pinyin": "huáng yú",
-          "id": "Ikan kuning yang termasuk salah satu unsur 五黄 dalam kebiasaan Duanwu Jiangnan."
+          "id": "江南端午节俗五黄饮食中的一种；记录为当地节令饮食习惯，不代表龙舟仪式必备供品。",
+          "daerah": "浙江省杭州市西湖区蒋村及杭州江南地区"
         },
         {
           "hanzi": "咸鸭蛋",
           "pinyin": "xián yā dàn",
-          "id": "Telur asin bebek; kuning telurnya termasuk unsur 五黄."
+          "id": "咸鸭蛋的蛋黄属于江南端午五黄饮食习俗之一；不代表龙舟仪式必备供品。",
+          "daerah": "浙江省杭州市西湖区蒋村及杭州江南地区"
         }
       ],
       "makna_filosofis": "Kegiatan bersama mencerminkan solidaritas warga dan harapan akan keselamatan dari banjir. Perahu naga menjadi ruang untuk mengumpulkan tenaga komunitas dan merayakan kebersamaan.",
@@ -392,27 +434,33 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "连城姑田举行游大龙，数百人擎龙穿村而过（di Gutian, Liancheng, ratusan orang mengarak naga besar melewati desa）",
-        "连城罗坊举行走古事，参与者抬着古事棚巡行（di Luofang, Liancheng, peserta mengarak panggung bergerak dalam tradisi Zou Gushi）",
-        "连城芷溪制作并巡游精美花灯（di Zhixi, Liancheng, warga membuat dan mengarak lampion hias）",
-        "连城新泉举行烧炮活动，表达吉祥祈愿（di Xinquan, Liancheng, petasan dinyalakan sebagai ungkapan doa keberuntungan）",
-        "永定抚市等地也有各自的花灯故事和地方表演（di Fushi, Yongding, terdapat tradisi lampion dan pertunjukan lokal tersendiri）"
+        {
+          "kegiatan": "连城姑田举行游大龙，数百人擎龙穿村而过。",
+          "daerah": "福建省龙岩市连城县姑田镇"
+        },
+        {
+          "kegiatan": "连城罗坊举行走古事，参与者抬着古事棚巡行。",
+          "daerah": "福建省龙岩市连城县罗坊乡"
+        },
+        {
+          "kegiatan": "连城芷溪制作并巡游精美花灯。",
+          "daerah": "福建省龙岩市连城县芷溪村"
+        },
+        {
+          "kegiatan": "连城新泉举行烧炮活动，表达吉祥祈愿。",
+          "daerah": "福建省龙岩市连城县新泉镇"
+        },
+        {
+          "kegiatan": "永定抚市等地也有各自的花灯故事和地方表演。",
+          "daerah": "福建省龙岩市永定区抚市镇等地"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "汤圆",
           "pinyin": "tāng yuán",
-          "id": "Bola ketan manis yang lazim disantap pada Yuanxiao; bukan menu khusus semua tradisi Hakka Minxi."
-        },
-        {
-          "hanzi": "芋子包",
-          "pinyin": "yù zi bāo",
-          "id": "Penganan berbahan talas yang dikenal di kuliner Hakka Fujian barat; makanan regional, bukan sajian wajib festival."
-        },
-        {
-          "hanzi": "客家米酒",
-          "pinyin": "kè jiā mǐ jiǔ",
-          "id": "Arak beras tradisional masyarakat Hakka; disebut sebagai makanan/minuman regional, bukan kewajiban ritual."
+          "id": "元宵节常见食品；此处作为节令饮食记录，不表示所有闽西客家村落都以汤圆作为固定祭品。",
+          "daerah": "福建省闽西客家地区"
         }
       ],
       "makna_filosofis": "Perayaan ini menguatkan ikatan desa, kerja gotong royong, kreativitas seni, dan kesinambungan ingatan Hakka. Variasi lokal menunjukkan bahwa satu festival bersama dapat memiliki banyak ekspresi budaya.",
