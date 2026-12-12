@@ -199,9 +199,8 @@
     "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
   ],
   "next_steps": [
-    "Lanjutkan pemeriksaan FT-017–FT-021 sebelum memperluas ke batch berikutnya.",
-    "Lanjutkan penyisiran FT-001–FT-300 yang belum tercatat dalam reviewed_ids, terutama hubungan tokoh pelindung, leluhur, dan kuil.",
-    "Gunakan daftar relasi sebagai alat pembanding, bukan alasan untuk menggabungkan tradisi yang hanya memiliki simbol atau tema umum yang sama."
+    "Lanjutkan penyisiran FT-001–FT-300 yang belum tercatat dalam reviewed_ids, terutama hubungan tokoh pelindung, leluhur, kuil, dan tradisi lokal.",
+    "Gunakan daftar relasi sebagai alat pembanding; kesamaan tema atau unsur pertunjukan tidak membuktikan identitas festival yang sama."
   ],
   "inventory_scan": {
     "status": "initial_full_batch_name_scan_completed",
@@ -375,7 +374,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_expanded_through_additional_cross_batch_groups",
+    "status": "targeted_semantic_review_expanded_through_cross_batch_comparison",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -526,7 +525,12 @@
       "FT-337",
       "FT-338",
       "FT-339",
-      "FT-340"
+      "FT-340",
+      "FT-017",
+      "FT-018",
+      "FT-019",
+      "FT-020",
+      "FT-021"
     ],
     "cases": [
       {
@@ -562,17 +566,19 @@
       {
         "relation_id": "SEM-003",
         "ids": [
+          "FT-021",
           "FT-064",
           "FT-065"
         ],
         "names": [
+          "姊妹节",
           "苗族花山节",
           "苗族跳花节"
         ],
         "classification": "similar_ritual_theme_distinct_local_festivals",
         "confidence": "menengah-tinggi",
-        "rationale": "Keduanya melibatkan tiang/pohon bunga, nyanyian, tarian, dan pertemuan masyarakat Miao, tetapi sumber ICH menunjuk lokasi berbeda—Pingbian, Yunnan, dan Wayaocun, Anshun, Guizhou—dengan nama, tanggal, dan tata ritual tersendiri. Kesamaan istilah 花 dan unsur bunga tidak membuktikan satu identitas festival.",
-        "recommendation": "Jangan gabungkan. Pertahankan sebagai tradisi lokal berbeda; catat hubungan tematik saja."
+        "rationale": "Ketiganya merupakan festival komunitas Miao yang menyediakan ruang pertemuan sosial, nyanyian, dan tarian, termasuk pergaulan kaum muda. Namun identitas ritual dan konteksnya berbeda: 姊妹节 di Taijiang berpusat pada 姊妹饭 dan tradisi pertemuan muda-mudi pada 三月十五至十七; 花山节 di Pingbian berpusat pada tiang bunga serta penghormatan leluhur pada 正月初三; 跳花节 di Anshun berpusat pada 花树 dan harapan kesuburan pada 正月初七. Kesamaan sosial-budaya tidak menjadikannya satu festival.",
+        "recommendation": "Pertahankan ketiganya sebagai tradisi lokal yang berbeda. Hubungkan hanya sebagai festival Miao dengan unsur pertemuan, nyanyian, tarian, dan pergaulan sosial; jangan gabungkan identitas atau kalendernya."
       },
       {
         "relation_id": "SEM-004",
