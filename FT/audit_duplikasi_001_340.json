@@ -408,7 +408,27 @@
       "FT-289",
       "FT-290",
       "FT-296",
-      "FT-297"
+      "FT-297",
+      "FT-143",
+      "FT-152",
+      "FT-167",
+      "FT-168",
+      "FT-169",
+      "FT-180",
+      "FT-174",
+      "FT-335",
+      "FT-336",
+      "FT-149",
+      "FT-150",
+      "FT-192",
+      "FT-193",
+      "FT-194",
+      "FT-200",
+      "FT-201",
+      "FT-202",
+      "FT-203",
+      "FT-204",
+      "FT-205"
     ],
     "cases": [
       {
@@ -632,18 +652,114 @@
         "confidence": "tinggi",
         "rationale": "FT-290 mendokumentasikan bentuk perayaan Yuanxiao khas masyarakat Hakka di Fujian barat. Hubungannya adalah festival umum dan bentuk regional, bukan duplikasi yang perlu dihapus.",
         "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
+      },
+      {
+        "relation_id": "SEM-015",
+        "ids": [
+          "FT-143",
+          "FT-152"
+        ],
+        "names": [
+          "东岳庙庙会",
+          "泰山东岳庙会"
+        ],
+        "classification": "same_deity_different_temple_fairs",
+        "confidence": "high",
+        "rationale": "Keduanya berhubungan dengan penghormatan kepada 东岳大帝, tetapi satu berpusat di Dongyue Temple Beijing dan satu di kawasan Kuil Dongyue Gunung Tai, Tai'an. Lokasi, sejarah kuil, organisasi, dan rangkaian kegiatan berbeda.",
+        "recommendation": "Pertahankan sebagai dua pekan kuil lokal yang berbeda; catat hubungan figur keagamaan yang sama."
+      },
+      {
+        "relation_id": "SEM-016",
+        "ids": [
+          "FT-167",
+          "FT-168"
+        ],
+        "names": [
+          "茶园游会",
+          "圣堂庙会"
+        ],
+        "classification": "same_deity_different_local_fairs",
+        "confidence": "medium",
+        "rationale": "Kedua perayaan di kawasan Suzhou/Dongguan yang tercatat dalam batch berbeda sama-sama berpusat pada penghormatan kepada 东岳大帝, tetapi lokasi, jaringan desa, nama tradisi, dan tata prosesi berbeda.",
+        "recommendation": "Jangan gabungkan tanpa bukti bahwa keduanya satu organisasi atau satu rangkaian perayaan; tautkan sebagai penghormatan kepada figur yang sama."
+      },
+      {
+        "relation_id": "SEM-017",
+        "ids": [
+          "FT-169",
+          "FT-180"
+        ],
+        "names": [
+          "天成观庙会",
+          "药王山庙会"
+        ],
+        "classification": "same_historical_figure_different_local_fairs",
+        "confidence": "high",
+        "rationale": "Kedua tradisi menghormati 孙思邈 sebagai 药王, tetapi FT-169 berpusat di Tianchengguan, Chaoyang, Liaoning, sedangkan FT-180 di Yaowang Mountain, Tongchuan, Shaanxi. Masing-masing memiliki komunitas, lokasi, dan sejarah pekan kuil sendiri.",
+        "recommendation": "Pertahankan sebagai dua tradisi lokal terpisah dan catat figur penghormatan yang sama."
+      },
+      {
+        "relation_id": "SEM-018",
+        "ids": [
+          "FT-174",
+          "FT-335",
+          "FT-336"
+        ],
+        "names": [
+          "张山寨七七会",
+          "张山寨七七会",
+          "陈靖姑信俗"
+        ],
+        "classification": "shared_revered_figure_local_festival_and_broader_faith_custom",
+        "confidence": "medium-high",
+        "rationale": "FT-174 dan FT-335 merupakan duplikasi entri festival lokal Zhangshanzhai yang sudah tercatat sebagai satu identitas. Keduanya menghormati 陈十四娘娘. FT-336 mendokumentasikan tradisi 陈靖姑信俗/临水夫人 yang berkaitan dengan figur Chen Jinggu, yang dalam tradisi lokal juga dikenal sebagai Chen Shisi Niangniang. Hubungan figur perlu dicatat, tetapi cakupan ritual dan wilayah dokumentasinya berbeda.",
+        "recommendation": "Pertahankan FT-336 sebagai tradisi kepercayaan yang lebih luas; tautkan FT-174/FT-335 sebagai perayaan lokal yang berhubungan dengan figur tersebut. Jangan membuat duplikasi identitas festival."
+      },
+      {
+        "relation_id": "SEM-019",
+        "ids": [
+          "FT-149",
+          "FT-150",
+          "FT-192",
+          "FT-193",
+          "FT-194",
+          "FT-200",
+          "FT-201",
+          "FT-202",
+          "FT-203",
+          "FT-204",
+          "FT-205"
+        ],
+        "names": [
+          "秦淮灯会",
+          "豫园灯会",
+          "河上龙灯胜会",
+          "淄博花灯会",
+          "彬县灯山会",
+          "潜江灯会",
+          "苇子灯阵",
+          "南安英都拔拔灯",
+          "泮村灯会",
+          "胜芳灯会",
+          "河曲河灯会"
+        ],
+        "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
+        "confidence": "high",
+        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai.",
+        "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
       }
     ],
     "conclusion": {
       "additional_high_confidence_duplicates_confirmed": 0,
       "parent_or_local_variant_relations": 5,
-      "similar_but_distinct_relations": 9,
-      "note": "Dalam kelompok nama dan tema yang diperiksa, tidak ditemukan pasangan baru yang cukup bukti untuk dinyatakan sebagai duplikasi identitas tambahan. Terdapat lima hubungan festival induk/varian lokal dan sembilan kelompok kemiripan yang harus tetap dipisahkan."
+      "similar_but_distinct_relations": 14,
+      "note": "Audit semantik bertahap tidak menemukan duplikasi identitas baru pada kelompok yang baru diperiksa. Hubungan tambahan terutama berupa pekan kuil lokal dengan figur penghormatan sama, tradisi lampion pada kalender yang sama, serta satu hubungan figur 陈靖姑/陈十四娘娘 yang perlu ditautkan tanpa menyatukan cakupan ritual."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
       "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
-      "Kelompok yang belum diperiksa mendalam tetap harus dibandingkan saat kandidat baru ditemukan."
+      "Kelompok yang belum diperiksa mendalam tetap harus dibandingkan saat kandidat baru ditemukan.",
+      "Hubungan identitas figur keagamaan dapat memiliki variasi penamaan dan tradisi lokal; catatan relasi tidak berarti semua ritual atau festival merupakan satu peristiwa yang sama."
     ]
   }
 }
