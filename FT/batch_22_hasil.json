@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-106",
+      "kategori": "FT",
+      "hanzi": "藏族沐浴节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú mù yù jié",
+      "arti_harfiah": "Festival Mandi masyarakat Tibet.",
+      "makna": "Perayaan tahunan masyarakat Tibet yang dikenal dalam bahasa Tibet sebagai 嘎玛日吉. Selama sekitar tujuh hari, keluarga dan warga berkumpul di tepi sungai atau danau untuk mandi, mencuci pakaian, beristirahat, dan bersosialisasi. Tradisi ini menggabungkan pengetahuan musim, kebersihan, dan kepercayaan lokal mengenai air pada masa tertentu.",
+      "asal_usul": "Sumber pemerintah Daerah Otonom Tibet menyebut tradisi ini telah berlangsung lebih dari delapan ratus tahun. Waktunya dikaitkan dengan kemunculan bintang tertentu pada awal musim gugur menurut penanggalan Tibet, bukan satu tanggal lunar Tiongkok yang tetap.",
+      "contoh": [
+        {
+          "hanzi": "沐浴节是藏族的传统节日。",
+          "pinyin": "mù yù jié shì zàng zú de chuán tǒng jié rì",
+          "id": "Festival Mandi merupakan perayaan tradisional masyarakat Tibet."
+        },
+        {
+          "hanzi": "节日期间，人们常到河边洗浴。",
+          "pinyin": "jié rì qī jiān rén men cháng dào hé biān xǐ yù",
+          "id": "Selama festival, orang-orang sering pergi mandi di tepi sungai."
+        },
+        {
+          "hanzi": "家人一边休息，一边分享食物。",
+          "pinyin": "jiā rén yì biān xiū xi yì biān fēn xiǎng shí wù",
+          "id": "Keluarga beristirahat sambil berbagi makanan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "沐浴",
+          "pinyin": "mù yù",
+          "id": "mandi atau berendam"
+        },
+        {
+          "hanzi": "河边",
+          "pinyin": "hé biān",
+          "id": "tepi sungai"
+        },
+        {
+          "hanzi": "藏历",
+          "pinyin": "zàng lì",
+          "id": "kalender Tibet"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, dengan awal periode dikaitkan dengan kemunculan bintang tertentu. Karena dasar waktunya kalender Tibet dan pengamatan langit, tanggal_lunar diisi null; jangan dikonversi menjadi tanggal lunar Tiongkok yang tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Kantor Urusan Luar Negeri Daerah Otonom Tibet, 沐浴节: https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100940.html; Pemerintah Daerah Otonom Tibet, 西藏“沐浴节”: https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/201809/t20180912_120393.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya pada awal musim gugur, sekitar periode kalender Tibet bulan ketujuh; tanggal Gregorian berubah menurut kalender dan penentuan astronomis setempat.",
+      "asal_usul_legenda": "Dalam kepercayaan setempat, air pada masa kemunculan bintang tertentu dianggap sangat baik untuk membersihkan tubuh dan memohon kesehatan. Keyakinan tentang khasiat air tersebut dicatat sebagai tradisi budaya, bukan klaim medis yang terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membawa perlengkapan mandi dan berkumpul di tepi sungai atau danau.",
+          "daerah": "Lhasa dan wilayah Tibet lainnya"
+        },
+        {
+          "kegiatan": "Warga mandi, berenang, serta mencuci pakaian dan perlengkapan rumah tangga.",
+          "daerah": "Lhasa, Shigatse, dan Shannan, Daerah Otonom Tibet"
+        },
+        {
+          "kegiatan": "Keluarga beristirahat di tepi air, makan bersama, bernyanyi, dan berbincang.",
+          "daerah": "Komunitas Tibet di sekitar sungai dan kawasan terbuka"
+        },
+        {
+          "kegiatan": "Anak-anak bermain air sementara orang dewasa bersosialisasi.",
+          "daerah": "Komunitas Tibet yang merayakan 沐浴节"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yak yang umum diminum dalam kehidupan masyarakat Tibet; bukan hidangan wajib festival.",
+          "daerah": "Lhasa dan wilayah Tibet"
+        },
+        {
+          "hanzi": "青稞糌粑",
+          "pinyin": "qīng kē zān ba",
+          "id": "tepung jelai dataran tinggi panggang yang dicampur cairan atau teh; pangan pokok masyarakat Tibet.",
+          "daerah": "Wilayah Tibet, khususnya kawasan pertanian jelai dataran tinggi"
+        },
+        {
+          "hanzi": "藏面",
+          "pinyin": "zàng miàn",
+          "id": "mi Tibet yang dikenal sebagai makanan sehari-hari di Lhasa; bukan menu wajib festival.",
+          "daerah": "Lhasa, Daerah Otonom Tibet"
+        }
+      ],
+      "makna_filosofis": "Festival ini memperlihatkan hubungan antara manusia, musim, air, kebersihan, dan kebersamaan. Makna kesehatannya harus dipahami sebagai keyakinan dan praktik budaya komunitas, bukan pengganti perawatan medis.",
+      "variasi_daerah": "Waktu dan cara merayakan dapat berbeda menurut wilayah dan kondisi geografis Tibet. Sumber resmi menyebut Lhasa, Shigatse, dan Shannan sebagai kawasan tempat tradisi ini dikenal; jangan menganggap seluruh komunitas Tibet menjalankan kegiatan dengan cara identik."
+    },
+    {
+      "id": "FT-107",
+      "kategori": "FT",
+      "hanzi": "侗族扶罗尝新节",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú fú luó cháng xīn jié",
+      "arti_harfiah": "Festival Mencicipi Hasil Baru Fuluo masyarakat Dong.",
+      "makna": "Tradisi masyarakat Dong di Fuluo, Kabupaten Otonom Dong Xinhuang, untuk menyambut hasil padi baru dan mengungkapkan rasa syukur atas pangan. Kegiatan berpusat pada hasil panen pertama, persembahan kepada dewa pertanian dan leluhur, serta pertemuan antardesa yang disertai seni dan perlombaan rakyat.",
+      "asal_usul": "Pemerintah Kabupaten Xinhuang menyatakan tradisi di Fuluo telah berlangsung sekitar lima ratus tahun. Perayaan dijadwalkan pada hari Mao pertama di bulan keenam kalender lunar Tiongkok, ketika hasil padi baru mulai tersedia.",
+      "contoh": [
+        {
+          "hanzi": "尝新节是侗族的传统节日。",
+          "pinyin": "cháng xīn jié shì dòng zú de chuán tǒng jié rì",
+          "id": "Festival Mencicipi Hasil Baru merupakan perayaan tradisional masyarakat Dong."
+        },
+        {
+          "hanzi": "人们用新米感谢祖先。",
+          "pinyin": "rén men yòng xīn mǐ gǎn xiè zǔ xiān",
+          "id": "Orang-orang menggunakan beras baru untuk berterima kasih kepada leluhur."
+        },
+        {
+          "hanzi": "村民在节日里唱歌跳舞。",
+          "pinyin": "cūn mín zài jié rì lǐ chàng gē tiào wǔ",
+          "id": "Warga desa bernyanyi dan menari selama festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "尝新",
+          "pinyin": "cháng xīn",
+          "id": "mencicipi hasil pangan baru"
+        },
+        {
+          "hanzi": "新米",
+          "pinyin": "xīn mǐ",
+          "id": "beras baru"
+        },
+        {
+          "hanzi": "神农",
+          "pinyin": "shén nóng",
+          "id": "Shennong, tokoh budaya yang dikaitkan dengan pertanian"
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Untuk tradisi khusus Fuluo, sumber pemerintah menetapkan hari Mao pertama pada bulan lunar keenam (农历六月第一个卯日). Karena hari Mao bergeser dalam kalender, tanggal_lunar tidak dapat ditulis sebagai satu tanggal-hari tetap; diisi null. Ini adalah tradisi lokal Fuluo, bukan jadwal universal seluruh masyarakat Dong.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Kabupaten Otonom Dong Xinhuang, “扶罗尝新节五百年大典”系列活动方案 (2025-07-10): https://www.xinhuang.gov.cn/xinhuang/c135168/202507/d2b3e3868a434b74992eb311cabaa9fe.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Hari Mao pertama pada bulan lunar keenam; tanggal Gregorian berubah setiap tahun dan perlu dihitung dari kalender tahun yang bersangkutan.",
+      "asal_usul_legenda": "Tradisi setempat mengaitkan persembahan hasil baru dengan penghormatan kepada Shennong, tokoh budaya pertanian, serta rasa terima kasih kepada leluhur. Penjelasan ini merupakan narasi tradisi masyarakat Fuluo.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga memetik bulir padi muda atau hasil panen pertama untuk kegiatan尝新 dan persembahan.",
+          "daerah": "Desa Shan zhai (伞寨村), Kota Fuluo, Xinhuang, Hunan"
+        },
+        {
+          "kegiatan": "Masyarakat menyiapkan altar, persembahan, dan membacakan teks penghormatan.",
+          "daerah": "Kota Fuluo, Kabupaten Otonom Dong Xinhuang, Hunan"
+        },
+        {
+          "kegiatan": "Warga memainkan gong dan drum serta menyanyikan lagu tradisional.",
+          "daerah": "Fuluo dan desa-desa Dong di sekitarnya, Xinhuang"
+        },
+        {
+          "kegiatan": "Pertemuan antardesa dapat disertai lomba nyanyian rakyat, adu banteng, adu burung, dan kegiatan olahraga tradisional.",
+          "daerah": "Fuluo dan komunitas Dong sekitar Xinhuang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新米饭",
+          "pinyin": "xīn mǐ fàn",
+          "id": "nasi dari beras hasil panen baru yang menjadi pusat makna tradisi mencicipi hasil baru.",
+          "daerah": "Fuluo, Xinhuang, Hunan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang dikenal dalam kuliner masyarakat Dong; bukan klaim bahwa semua keluarga menyajikannya sebagai persembahan festival.",
+          "daerah": "Xinhuang dan kawasan masyarakat Dong di Hunan"
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi khas kuliner Dong di sejumlah wilayah; dicatat sebagai pangan regional, bukan hidangan wajib Fuluo.",
+          "daerah": "Komunitas Dong di Hunan dan Guizhou"
+        }
+      ],
+      "makna_filosofis": "Mencicipi hasil panen pertama menegaskan rasa syukur atas alam dan kerja pertanian. Tradisi ini juga memperkuat hubungan antarkeluarga dan antardesa melalui persembahan serta pertemuan bersama.",
+      "variasi_daerah": "Entri ini secara khusus merujuk pada tradisi Fuluo di Xinhuang. Festival 尝新 di daerah lain dapat memiliki tanggal, ritual, dan nama lokal berbeda sehingga tidak boleh digabungkan sebagai satu praktik seragam."
+    },
+    {
+      "id": "FT-108",
+      "kategori": "FT",
+      "hanzi": "瑶族敬鸟节",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú jìng niǎo jié",
+      "arti_harfiah": "Festival Menghormati Burung masyarakat Yao.",
+      "makna": "Hari tradisional pertanian masyarakat Yao yang juga disebut 禁鸟节、忌鸟节 atau 赶鸟节 di sejumlah tempat. Burung dipandang memiliki hubungan dengan tanaman dan hasil panen; kegiatan tradisi mengekspresikan penghormatan terhadap burung serta harapan agar tanaman terlindungi.",
+      "asal_usul": "Catatan kebudayaan Yao dari Pemerintah Yongzhou menyebut perayaan ini berlangsung pada hari pertama bulan lunar kedua. Masyarakat mengenakan pakaian tradisional dan melakukan kegiatan memberi makan burung, mengamati atau membandingkan burung, serta menyanyikan lagu tentang burung.",
+      "contoh": [
+        {
+          "hanzi": "敬鸟节是瑶族的农事节日。",
+          "pinyin": "jìng niǎo jié shì yáo zú de nóng shì jié rì",
+          "id": "Festival Menghormati Burung merupakan perayaan pertanian masyarakat Yao."
+        },
+        {
+          "hanzi": "人们在节日里给鸟喂食。",
+          "pinyin": "rén men zài jié rì lǐ gěi niǎo wèi shí",
+          "id": "Orang-orang memberi makan burung selama festival."
+        },
+        {
+          "hanzi": "大家希望庄稼有好收成。",
+          "pinyin": "dà jiā xī wàng zhuāng jia yǒu hǎo shōu chéng",
+          "id": "Semua orang berharap tanaman menghasilkan panen yang baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敬鸟",
+          "pinyin": "jìng niǎo",
+          "id": "menghormati burung"
+        },
+        {
+          "hanzi": "喂鸟",
+          "pinyin": "wèi niǎo",
+          "id": "memberi makan burung"
+        },
+        {
+          "hanzi": "农事",
+          "pinyin": "nóng shì",
+          "id": "urusan atau kegiatan pertanian"
+        }
+      ],
+      "tema": [
+        "hewan",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Pemerintah Yongzhou menyebut tanggal 正月? Tidak: tanggal yang tercantum adalah 农历二月初一 (hari pertama bulan lunar kedua). Oleh karena itu tanggal_lunar ditulis 二月初一. Perayaan ini merupakan tradisi Yao setempat dan tidak boleh dianggap seragam untuk seluruh kelompok Yao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Yongzhou, 瑶文化—敬鸟节: https://yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初一",
+      "tanggal_masehi_kira_kira": "Hari pertama bulan kedua kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi ini berakar pada pandangan agraris yang menghubungkan burung, tanaman, dan keseimbangan alam. Sumber yang digunakan menjelaskan praktik dan makna pertanian, tetapi tidak menetapkan satu legenda asal-usul tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengenakan pakaian tradisional untuk memperingati hari tersebut.",
+          "daerah": "Komunitas Yao di wilayah Yongzhou, Hunan"
+        },
+        {
+          "kegiatan": "Masyarakat memberi makan burung sebagai bentuk penghormatan.",
+          "daerah": "Desa-desa Yao di wilayah Yongzhou"
+        },
+        {
+          "kegiatan": "Warga mengadakan kegiatan mengamati, membandingkan, atau memuji burung melalui nyanyian.",
+          "daerah": "Komunitas Yao yang melestarikan 敬鸟节 di Hunan"
+        },
+        {
+          "kegiatan": "Keluarga dan warga berkumpul untuk menyampaikan harapan atas perlindungan tanaman dan hasil panen.",
+          "daerah": "Wilayah pedesaan Yao di Yongzhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dikenal dalam jamuan tradisional masyarakat di kawasan Hunan; bukan hidangan wajib festival.",
+          "daerah": "Wilayah pedesaan Hunan, termasuk kawasan masyarakat Yao"
+        },
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "minuman atau sajian teh gurih yang dikenal pada sebagian komunitas Yao; praktik penyajian berbeda antardaerah.",
+          "daerah": "Sejumlah komunitas Yao di Hunan dan Guangxi"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging awetan atau diasap yang dikenal dalam kuliner pedesaan Hunan; bukan menu khusus yang dipastikan untuk festival ini.",
+          "daerah": "Hunan, termasuk wilayah pedesaan Yongzhou"
+        }
+      ],
+      "makna_filosofis": "敬鸟节 menampilkan penghargaan terhadap makhluk hidup dan kesadaran bahwa pertanian bergantung pada hubungan yang rumit antara manusia, hewan, dan lingkungan. Nilai ekologis tersebut dijelaskan sebagai makna budaya, bukan penyederhanaan bahwa semua burung selalu menguntungkan tanaman.",
+      "variasi_daerah": "Nama lain seperti 禁鸟节、忌鸟节 dan 赶鸟节 digunakan di sejumlah tempat. Tanggal dan bentuk kegiatan dapat berbeda menurut komunitas; tanggal 二月初一 di sini merujuk pada catatan tradisi Yao yang dikutip Pemerintah Yongzhou."
+    },
+    {
+      "id": "FT-109",
+      "kategori": "FT",
+      "hanzi": "瑶乡老鼠年",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo xiāng lǎo shǔ nián",
+      "arti_harfiah": "Tahun Tikus di kampung Yao.",
+      "makna": "Perayaan tahun baru lokal yang dikenal pada sebagian komunitas Yao di kawasan Longchuantang dan Dashong, Hongjiang, Hunan. Tradisi ini dilaksanakan sebagai perayaan keluarga dan penghormatan leluhur dengan aturan serta pantangan setempat yang khas; tidak mewakili seluruh masyarakat Yao.",
+      "asal_usul": "Pemerintah Huaihua mencatat perayaan ini pada malam tanggal sebelas bulan kesebelas kalender lunar. Kisah asal-usul lokal menghubungkannya dengan pengalaman leluhur yang berpindah tempat dan memperoleh makanan dari seekor tikus besar ketika berada dalam keadaan lapar. Cerita tersebut dicatat sebagai legenda komunitas, bukan fakta sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "老鼠年是当地瑶族的年节。",
+          "pinyin": "lǎo shǔ nián shì dāng dì yáo zú de nián jié",
+          "id": "Tahun Tikus merupakan perayaan tahun baru masyarakat Yao setempat."
+        },
+        {
+          "hanzi": "家家户户准备丰盛的饭菜。",
+          "pinyin": "jiā jiā hù hù zhǔn bèi fēng shèng de fàn cài",
+          "id": "Setiap keluarga menyiapkan hidangan yang berlimpah."
+        },
+        {
+          "hanzi": "这个习俗有自己的传说。",
+          "pinyin": "zhè ge xí sú yǒu zì jǐ de chuán shuō",
+          "id": "Tradisi ini memiliki legendanya sendiri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "老鼠年",
+          "pinyin": "lǎo shǔ nián",
+          "id": "Tahun Tikus, nama perayaan tahun baru lokal"
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "mengadakan penghormatan atau persembahan kepada leluhur"
+        },
+        {
+          "hanzi": "庚饭",
+          "pinyin": "gēng fàn",
+          "id": "nama hidangan atau jamuan pagi yang disebut dalam catatan lokal"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "cerita_rakyat",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Pemerintah Huaihua menyebut malam tanggal 十一月十一日 (hari kesebelas bulan lunar kesebelas). Penanggalan merujuk pada kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun. Praktik ini terbatas pada komunitas tertentu di Hongjiang dan tidak boleh digeneralisasi kepada semua orang Yao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Kota Huaihua, 瑶族文化 (2023-07-18): https://www.huaihua.gov.cn/huaihua/c100196/202307/9fc36e3647404d7ca9b4fa77e94a424f.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十一月十一日",
+      "tanggal_masehi_kira_kira": "Malam hari kesebelas bulan lunar kesebelas; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Menurut legenda lokal yang dicatat Pemerintah Huaihua, leluhur kelompok setempat meninggalkan tempat tinggal lama akibat konflik dan mencari perlindungan di kawasan gua. Dalam keadaan lapar, mereka menangkap dan memasak seekor tikus besar; peristiwa itu kemudian dikenang melalui perayaan tahunan. Cerita ini adalah legenda asal-usul komunitas, bukan rekonstruksi sejarah yang telah dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga menyiapkan jamuan dan memperlakukan malam perayaan sebagai malam tahun baru.",
+          "daerah": "Komunitas Yao di Longchuantang dan Dashong, Hongjiang, Hunan"
+        },
+        {
+          "kegiatan": "Menurut pantangan lokal yang dicatat sumber, pekerjaan memasak pada malam tersebut dilakukan oleh laki-laki.",
+          "daerah": "Sebagian komunitas Yao di Hongjiang, Hunan"
+        },
+        {
+          "kegiatan": "Keluarga mengadakan penghormatan kepada leluhur dan menyantap jamuan bersama.",
+          "daerah": "Komunitas Yao yang mempertahankan 老鼠年 di Hongjiang"
+        },
+        {
+          "kegiatan": "Pada pagi berikutnya, keluarga menyantap 庚饭 sebagai bagian dari urutan tradisi setempat.",
+          "daerah": "Longchuantang dan kawasan terkait di Hongjiang, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鼠肉",
+          "pinyin": "shǔ ròu",
+          "id": "daging tikus yang disebut dalam legenda dan catatan ritual setempat; bukan anjuran konsumsi dan tidak boleh digeneralisasi sebagai makanan masyarakat Yao.",
+          "daerah": "Catatan tradisi lokal Hongjiang, Hunan"
+        },
+        {
+          "hanzi": "庚饭",
+          "pinyin": "gēng fàn",
+          "id": "jamuan nasi pagi yang disebut dalam deskripsi tradisi 老鼠年; komposisi rinci tidak dijelaskan sumber.",
+          "daerah": "Komunitas Yao di Hongjiang, Hunan"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging awetan yang dikenal dalam kuliner Hunan; dicatat sebagai pangan regional, bukan hidangan wajib 老鼠年.",
+          "daerah": "Hongjiang dan wilayah Hunan"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan cara sebuah komunitas menyimpan ingatan kolektif melalui makanan, cerita leluhur, pantangan, dan kalender lokal. Legenda tikus menjadi penanda identitas tradisi setempat, tetapi tidak boleh diperlakukan sebagai sejarah literal.",
+      "variasi_daerah": "老鼠年 merupakan tradisi lokal yang dilaporkan pada komunitas Yao tertentu di Hongjiang. Sumber yang tersedia tidak menunjukkan bahwa seluruh kelompok Yao merayakannya; praktik dan pantangannya harus dibatasi pada komunitas yang terdokumentasi."
+    },
+    {
+      "id": "FT-110",
+      "kategori": "FT",
+      "hanzi": "藏族央勒节",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú yāng lè jié",
+      "arti_harfiah": "Festival Yangle masyarakat Tibet.",
+      "makna": "Periode kegiatan keagamaan dan kemasyarakatan yang berkembang menjadi perayaan budaya rakyat di wilayah Zogong, Tibet. Dalam catatan lokal, kegiatan awalnya berkaitan dengan masa retret dan pembacaan kitab oleh komunitas biara; setelah masa tersebut selesai, masyarakat berkumpul untuk menyaksikan pertunjukan, menari, bernyanyi, dan menikmati pertemuan sosial.",
+      "asal_usul": "Pemerintah Kabupaten Zogong mencatat bahwa sebelum perubahan sosial modern, biara-biara di wilayah tersebut mengadakan pembacaan kitab secara bersama selama pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet. Setelah kegiatan berakhir, para biksu turun ke desa; rangkaian kegiatan itu kemudian dikenal sebagai 央勒节 dan berkembang menjadi perayaan rakyat.",
+      "contoh": [
+        {
+          "hanzi": "央勒节是当地的传统活动。",
+          "pinyin": "yāng lè jié shì dāng dì de chuán tǒng huó dòng",
+          "id": "Festival Yangle merupakan kegiatan tradisional setempat."
+        },
+        {
+          "hanzi": "人们聚在草地上唱歌跳舞。",
+          "pinyin": "rén men jù zài cǎo dì shàng chàng gē tiào wǔ",
+          "id": "Orang-orang berkumpul di padang rumput untuk bernyanyi dan menari."
+        },
+        {
+          "hanzi": "节日活动也包括民间表演。",
+          "pinyin": "jié rì huó dòng yě bāo kuò mín jiān biǎo yǎn",
+          "id": "Kegiatan festival juga mencakup pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "央勒节",
+          "pinyin": "yāng lè jié",
+          "id": "nama festival lokal di Zogong"
+        },
+        {
+          "hanzi": "锅庄",
+          "pinyin": "guō zhuāng",
+          "id": "tarian lingkaran tradisional Tibet"
+        },
+        {
+          "hanzi": "弦子",
+          "pinyin": "xián zi",
+          "id": "musik dan tarian rakyat Tibet yang diiringi alat musik berdawai"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan awal yang mendasari 央勒节 berlangsung dari pertengahan bulan kelima sampai akhir bulan keenam kalender Tibet. Karena mengikuti kalender Tibet dan sumber tidak memberikan satu tanggal lunar Tiongkok atau tanggal Gregorian yang pasti, tanggal_lunar diisi null. Bentuk perayaan rakyat modern dapat memiliki jadwal lokal tersendiri.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Pemerintah Kabupaten Zogong, 节庆: https://zuogong.changdu.gov.cn/zgx/c105861/202006/254471f8ba094525ac9056546455bb00.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Masa tradisionalnya berlangsung dari pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet; tidak ada konversi Gregorian tunggal yang ditetapkan dalam sumber.",
+      "asal_usul_legenda": "Sumber pemerintah Zogong menjelaskan perkembangan historis kegiatan dari masa pembacaan kitab di biara menjadi pertemuan budaya rakyat. Tidak ditemukan satu legenda pendirian khusus; karena itu asal-usul ditulis berdasarkan catatan sejarah lokal, bukan cerita rekaan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada masa tradisional, komunitas biara mengadakan pembacaan kitab secara bersama selama periode tertentu.",
+          "daerah": "Biara-biara di wilayah Zogong, Changdu, Tibet"
+        },
+        {
+          "kegiatan": "Setelah masa kegiatan biara selesai, para biksu turun ke desa dan masyarakat berkumpul.",
+          "daerah": "Desa-desa di wilayah Zogong, Tibet"
+        },
+        {
+          "kegiatan": "Warga mengenakan pakaian tradisional, mendirikan tenda, dan berkumpul di padang rumput.",
+          "daerah": "Kawasan padang rumput dan hutan di Zogong"
+        },
+        {
+          "kegiatan": "Pertunjukan tarian Guozhuang, musik Xianzi, dan hiburan rakyat menjadi bagian dari bentuk perayaan yang berkembang.",
+          "daerah": "Komunitas lokal Zogong, Changdu, Tibet"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yang umum disajikan dalam kehidupan dan jamuan masyarakat Tibet; bukan menu wajib festival.",
+          "daerah": "Zogong dan wilayah Tibet timur"
+        },
+        {
+          "hanzi": "青稞饼",
+          "pinyin": "qīng kē bǐng",
+          "id": "roti atau kue pipih berbahan jelai dataran tinggi yang dikenal dalam pangan Tibet; bukan hidangan wajib festival.",
+          "daerah": "Changdu dan wilayah Tibet timur"
+        },
+        {
+          "hanzi": "牦牛肉",
+          "pinyin": "máo niú ròu",
+          "id": "daging yak yang digunakan dalam kuliner dataran tinggi Tibet; penyajiannya bergantung keluarga dan wilayah.",
+          "daerah": "Zogong dan kawasan dataran tinggi Tibet"
+        }
+      ],
+      "makna_filosofis": "Perubahan 央勒节 dari kegiatan biara menjadi pertemuan rakyat menunjukkan hubungan historis antara kalender keagamaan, kehidupan desa, dan ekspresi budaya. Tarian, musik, serta pertemuan bersama menjadi sarana membangun ikatan sosial.",
+      "variasi_daerah": "Deskripsi ini khusus merujuk pada catatan Kabupaten Zogong. Bentuk dan makna kegiatan dapat berubah antarwilayah Tibet; jangan menyamakannya dengan festival Tibet lain atau menganggap seluruh biara menjalankan jadwal dan rangkaian yang sama."
+    }
+  ]
+}
