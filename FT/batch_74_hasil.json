@@ -8,41 +8,41 @@
       "hanzi": "望果节",
       "hanzi_tradisional": null,
       "pinyin": "wàng guǒ jié",
-      "arti_harfiah": "Festival mengelilingi ladang。",
-      "makna": "Festival panen masyarakat Tibet yang menandai berakhirnya pantangan tertentu selama pengelolaan ladang musim panas dan menyambut masa panen. Warga berjalan mengelilingi lahan pertanian sambil membawa simbol ritual dan kitab suci, kemudian mengadakan pertunjukan seni serta kegiatan bersama。",
-      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi ini telah berlangsung lebih dari 1.500 tahun dan berkembang dari kehidupan agraris masyarakat Tibet. Makna namanya dijelaskan melalui unsur kata Tibet yang merujuk pada ladang dan kegiatan mengelilinginya。",
+      "arti_harfiah": "Festival mengelilingi ladang.",
+      "makna": "Festival panen masyarakat Tibet yang menandai berakhirnya pantangan tertentu selama pengelolaan ladang musim panas dan menyambut masa panen. Warga berjalan mengelilingi lahan pertanian sambil membawa simbol ritual dan kitab suci, kemudian mengadakan pertunjukan seni serta kegiatan bersama.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi ini telah berlangsung lebih dari 1.500 tahun dan berkembang dari kehidupan agraris masyarakat Tibet. Makna namanya dijelaskan melalui unsur kata Tibet yang merujuk pada ladang dan kegiatan mengelilinginya.",
       "contoh": [
         {
           "hanzi": "望果节是藏族农民的重要节日。",
           "pinyin": "wàng guǒ jié shì zàng zú nóng mín de zhòng yào jié rì",
-          "id": "Festival Wangguo merupakan perayaan penting bagi petani Tibet。"
+          "id": "Festival Wangguo merupakan perayaan penting bagi petani Tibet."
         },
         {
           "hanzi": "村民绕着麦田祈求丰收。",
           "pinyin": "cūn mín rào zhe mài tián qí qiú fēng shōu",
-          "id": "Penduduk desa mengelilingi ladang gandum untuk memohon panen yang baik。"
+          "id": "Penduduk desa mengelilingi ladang gandum untuk memohon panen yang baik."
         },
         {
           "hanzi": "节日里还有赛马和歌舞表演。",
           "pinyin": "jié rì lǐ hái yǒu sài mǎ hé gē wǔ biǎo yǎn",
-          "id": "Selama festival juga ada pacuan kuda serta pertunjukan nyanyian dan tarian。"
+          "id": "Selama festival juga ada pacuan kuda serta pertunjukan nyanyian dan tarian."
         }
       ],
       "kata_kunci": [
         {
           "hanzi": "青稞",
           "pinyin": "qīng kē",
-          "id": "Jelai dataran tinggi yang menjadi tanaman pangan penting di Tibet。"
+          "id": "Jelai dataran tinggi yang menjadi tanaman pangan penting di Tibet."
         },
         {
           "hanzi": "达塔",
           "pinyin": "dá tǎ",
-          "id": "Panah warna-warni yang dibawa dalam prosesi ritual Wangguo。"
+          "id": "Panah warna-warni yang dibawa dalam prosesi ritual Wangguo."
         },
         {
           "hanzi": "开镰",
           "pinyin": "kāi lián",
-          "id": "Dimulainya kegiatan menuai hasil pertanian dengan sabit。"
+          "id": "Dimulainya kegiatan menuai hasil pertanian dengan sabit."
         }
       ],
       "tema": [
@@ -51,14 +51,14 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Umumnya berlangsung pada bulan ketujuh atau kedelapan kalender Tibet setelah jelai menguning, sekitar dua hingga tiga hari sebelum panen dimulai; waktu tepat ditentukan bersama oleh warga berdasarkan kematangan tanaman. Karena itu tanggal_lunar diisi null. Di sejumlah tempat perayaan dapat berlangsung tiga hingga empat hari。",
+      "catatan": "Festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Umumnya berlangsung pada bulan ketujuh atau kedelapan kalender Tibet setelah jelai menguning, sekitar dua hingga tiga hari sebelum panen dimulai; waktu tepat ditentukan bersama oleh warga berdasarkan kematangan tanaman. Karena itu tanggal_lunar diisi null. Di sejumlah tempat perayaan dapat berlangsung tiga hingga empat hari.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《望果节》 https://www.ihchina.cn/project_details/15315.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; tradisi ini dijelaskan terutama sebagai perayaan agraris masyarakat Tibet。",
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; tradisi ini dijelaskan terutama sebagai perayaan agraris masyarakat Tibet.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "手持达塔彩箭、麦穗并背负经书，绕行村庄农田",
@@ -81,54 +81,54 @@
         {
           "hanzi": "青稞酒",
           "pinyin": "qīng kē jiǔ",
-          "id": "Minuman fermentasi dari jelai dataran tinggi yang disuguhkan untuk menyambut rombongan setelah prosesi mengelilingi ladang。",
+          "id": "Minuman fermentasi dari jelai dataran tinggi yang disuguhkan untuk menyambut rombongan setelah prosesi mengelilingi ladang.",
           "daerah": "西藏自治区部分望果节举办村庄"
         }
       ],
-      "makna_filosofis": "Prosesi mengelilingi ladang mengekspresikan rasa syukur atas hasil bumi dan harapan agar alam memberi panen yang baik. Keterlibatan warga menegaskan bahwa pertanian dan keselamatan pangan merupakan urusan bersama komunitas。",
-      "variasi_daerah": "Festival tersebar di kawasan pertanian Lhasa, Shigatse, Shannan, Nyingchi, dan Ngari. Waktu, lama perayaan, serta susunan kegiatan ditentukan oleh kondisi pertanian dan kesepakatan masing-masing desa atau komunitas。"
+      "makna_filosofis": "Prosesi mengelilingi ladang mengekspresikan rasa syukur atas hasil bumi dan harapan agar alam memberi panen yang baik. Keterlibatan warga menegaskan bahwa pertanian dan keselamatan pangan merupakan urusan bersama komunitas.",
+      "variasi_daerah": "Festival tersebar di kawasan pertanian Lhasa, Shigatse, Shannan, Nyingchi, dan Ngari. Waktu, lama perayaan, serta susunan kegiatan ditentukan oleh kondisi pertanian dan kesepakatan masing-masing desa atau komunitas."
     },
     {
       "id": "FT-367",
       "kategori": "FT",
-      "hanzi": "壮族蚂虫另节",
+      "hanzi": "壮族蚂拐节",
       "hanzi_tradisional": null,
-      "pinyin": "zhuàng zú mǎ chóng lìng jié",
-      "arti_harfiah": "Festival katak masyarakat Zhuang。",
-      "makna": "Festival masyarakat Zhuang di sepanjang kawasan Sungai Hongshui, Guangxi, yang berpusat pada penghormatan kepada katak sebagai lambang kekuatan yang dipercaya mengatur hujan. Rangkaian ritual dan nyanyian memohon hujan yang cukup, hasil panen baik, serta kesejahteraan manusia dan ternak。",
-      "asal_usul": "Tradisi ini tumbuh dari kepercayaan agraris masyarakat Zhuang di kawasan Sungai Hongshui. Dokumentasi resmi mencatat bahwa katak disebut 蚂虫另 dalam bahasa setempat dan dihormati melalui rangkaian upacara desa; kisah tentang dewi katak yang mengatur hujan merupakan kepercayaan rakyat, bukan fakta sejarah yang dapat diverifikasi。",
+      "pinyin": "zhuàng zú mǎ guǎi jié",
+      "arti_harfiah": "Festival katak masyarakat Zhuang.",
+      "makna": "Festival masyarakat Zhuang di sepanjang kawasan Sungai Hongshui, Guangxi, yang berpusat pada penghormatan kepada katak sebagai lambang kekuatan yang dipercaya mengatur hujan. Rangkaian ritual dan nyanyian memohon hujan yang cukup, hasil panen baik, serta kesejahteraan manusia dan ternak.",
+      "asal_usul": "Tradisi ini tumbuh dari kepercayaan agraris masyarakat Zhuang di kawasan Sungai Hongshui. Dokumentasi resmi mencatat bahwa katak disebut 蚂虫另 dalam bahasa setempat dan dihormati melalui rangkaian upacara desa; kisah tentang dewi katak yang mengatur hujan merupakan kepercayaan rakyat, bukan fakta sejarah yang dapat diverifikasi.",
       "contoh": [
         {
-          "hanzi": "壮族村寨每年举行蚂虫另节。",
-          "pinyin": "zhuàng zú cūn zhài měi nián jǔ xíng mǎ chóng lìng jié",
-          "id": "Desa-desa masyarakat Zhuang menyelenggarakan Festival Katak setiap tahun。"
+          "hanzi": "壮族村寨每年举行蚂拐节。",
+          "pinyin": "zhuàng zú cūn zhài měi nián jǔ xíng mǎ guǎi jié",
+          "id": "Desa-desa masyarakat Zhuang menyelenggarakan Festival Katak setiap tahun."
         },
         {
           "hanzi": "人们敲锣打鼓寻找青蛙。",
           "pinyin": "rén men qiāo luó dǎ gǔ xún zhǎo qīng wā",
-          "id": "Orang-orang memukul gong dan genderang untuk mencari katak。"
+          "id": "Orang-orang memukul gong dan genderang untuk mencari katak."
         },
         {
           "hanzi": "大家唱歌跳舞祈求丰收。",
           "pinyin": "dà jiā chàng gē tiào wǔ qí qiú fēng shōu",
-          "id": "Semua orang bernyanyi dan menari untuk memohon panen yang baik。"
+          "id": "Semua orang bernyanyi dan menari untuk memohon panen yang baik."
         }
       ],
       "kata_kunci": [
         {
-          "hanzi": "蚂虫另亭",
-          "pinyin": "mǎ chóng lìng tíng",
-          "id": "Bangunan atau tempat pemujaan katak yang menjadi titik kegiatan ritual desa。"
+          "hanzi": "蚂拐亭",
+          "pinyin": "mǎ guǎi tíng",
+          "id": "Bangunan atau tempat pemujaan katak yang menjadi titik kegiatan ritual desa."
         },
         {
-          "hanzi": "蚂虫另歌会",
-          "pinyin": "mǎ chóng lìng gē huì",
-          "id": "Pertemuan nyanyian rakyat yang diselenggarakan selama festival。"
+          "hanzi": "蚂拐歌会",
+          "pinyin": "mǎ guǎi gē huì",
+          "id": "Pertemuan nyanyian rakyat yang diselenggarakan selama festival."
         },
         {
-          "hanzi": "葬蚂虫另",
-          "pinyin": "zàng mǎ chóng lìng",
-          "id": "Tahap pemakaman simbolis katak dalam rangkaian upacara。"
+          "hanzi": "葬蚂拐",
+          "pinyin": "zàng mǎ guǎi",
+          "id": "Tahap pemakaman simbolis katak dalam rangkaian upacara."
         }
       ],
       "tema": [
@@ -137,17 +137,17 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Periode festival umumnya dimulai pada 正月初一 dan berakhir pada 二月初二. Karena perayaan berlangsung sebagai rangkaian kegiatan selama beberapa minggu, bukan satu hari tunggal, tanggal_lunar diisi null. Nama 蚂虫另 pada laman resmi ditampilkan sebagai pengganti karakter langka yang dibentuk dari radikal 虫 dan komponen 另; bacaan lokal istilah tersebut dijelaskan sebagai mǎ guǎi. Pinyin per karakter pada kolom kosakata mengikuti representasi tertulis tiga karakter tersebut。",
+      "catatan": "Periode festival umumnya dimulai pada 正月初一 dan berakhir pada 二月初二. Karena perayaan berlangsung sebagai rangkaian kegiatan selama beberapa minggu, bukan satu hari tunggal, tanggal_lunar diisi null. Sumber resmi menampilkan nama dengan karakter langka 蚂虫另 (虫旁加另); untuk tampilan belajar dan pinyin yang konsisten, hanzi entri dinormalisasi menjadi bentuk transkripsi umum 蚂拐.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《壮族蚂虫另节》 https://www.ihchina.cn/project_details/14956/",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": "Versi populer: masyarakat Zhuang di sekitar Sungai Hongshui meyakini bahwa dewi katak memiliki kuasa atas hujan dan kesuburan. Karena itu, katak dihormati melalui ritual untuk memohon hujan yang tepat, panen melimpah, dan kesejahteraan; kisah ini dicatat sebagai kepercayaan rakyat。",
+      "asal_usul_legenda": "Versi populer: masyarakat Zhuang di sekitar Sungai Hongshui meyakini bahwa dewi katak memiliki kuasa atas hujan dan kesuburan. Karena itu, katak dihormati melalui ritual untuk memohon hujan yang tepat, panen melimpah, dan kesejahteraan; kisah ini dicatat sebagai kepercayaan rakyat.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行找蚂虫另、孝蚂虫另和葬蚂虫另三个仪式阶段",
+          "kegiatan": "举行找蚂拐、孝蚂拐和葬蚂拐三个仪式阶段",
           "daerah": "广西壮族自治区红水河流域壮族村寨"
         },
         {
@@ -155,17 +155,17 @@
           "daerah": "广西壮族自治区红水河两岸村寨"
         },
         {
-          "kegiatan": "表演模仿青蛙动作的蚂虫另舞",
+          "kegiatan": "表演模仿青蛙动作的蚂拐舞",
           "daerah": "广西壮族自治区河池市及红水河沿岸"
         },
         {
-          "kegiatan": "演唱蚂虫另歌并举行集体庆祝活动",
+          "kegiatan": "演唱蚂拐歌并举行集体庆祝活动",
           "daerah": "广西壮族自治区红水河流域"
         }
       ],
       "makanan_khas": [],
-      "makna_filosofis": "Penghormatan kepada katak mencerminkan hubungan erat antara kehidupan pertanian, siklus hujan, dan keyakinan masyarakat terhadap alam. Ritual bersama juga memperkuat ikatan antardesa dan pewarisan tradisi。",
-      "variasi_daerah": "Tradisi terutama tercatat di desa-desa Zhuang sepanjang Sungai Hongshui di Guangxi barat laut, khususnya wilayah Hechi. Sumber menyebut persebaran sepanjang puluhan kilometer di kedua tepi sungai; bentuk kegiatan dapat berbeda antar-desa。"
+      "makna_filosofis": "Penghormatan kepada katak mencerminkan hubungan erat antara kehidupan pertanian, siklus hujan, dan keyakinan masyarakat terhadap alam. Ritual bersama juga memperkuat ikatan antardesa dan pewarisan tradisi.",
+      "variasi_daerah": "Tradisi terutama tercatat di desa-desa Zhuang sepanjang Sungai Hongshui di Guangxi barat laut, khususnya wilayah Hechi. Sumber menyebut persebaran sepanjang puluhan kilometer di kedua tepi sungai; bentuk kegiatan dapat berbeda antar-desa."
     },
     {
       "id": "FT-368",
@@ -173,41 +173,41 @@
       "hanzi": "仫佬族依饭节",
       "hanzi_tradisional": null,
       "pinyin": "mù lǎo zú yī fàn jié",
-      "arti_harfiah": "Festival Yifan masyarakat Mulao。",
-      "makna": "Festival khas masyarakat Mulao di Luocheng, Guangxi, yang mengandung ungkapan syukur dan permohonan berkah. Upacara dilakukan dalam siklus tertentu untuk memohon keselamatan keluarga, kesejahteraan ternak, dan hasil pertanian yang baik, serta menjadi kesempatan bagi warga untuk berkumpul dan merayakan panen。",
-      "asal_usul": "依饭节 juga dikenal sebagai 喜乐愿 atau 依饭公爷, dengan makna tradisional mengembalikan nazar kepada leluhur. Dokumentasi resmi mencatat dua kisah rakyat mengenai asal-usulnya, tetapi keduanya merupakan legenda yang diwariskan dan tidak dapat diperlakukan sebagai catatan sejarah yang telah terbukti。",
+      "arti_harfiah": "Festival Yifan masyarakat Mulao.",
+      "makna": "Festival khas masyarakat Mulao di Luocheng, Guangxi, yang mengandung ungkapan syukur dan permohonan berkah. Upacara dilakukan dalam siklus tertentu untuk memohon keselamatan keluarga, kesejahteraan ternak, dan hasil pertanian yang baik, serta menjadi kesempatan bagi warga untuk berkumpul dan merayakan panen.",
+      "asal_usul": "依饭节 juga dikenal sebagai 喜乐愿 atau 依饭公爷, dengan makna tradisional mengembalikan nazar kepada leluhur. Dokumentasi resmi mencatat dua kisah rakyat mengenai asal-usulnya, tetapi keduanya merupakan legenda yang diwariskan dan tidak dapat diperlakukan sebagai catatan sejarah yang telah terbukti.",
       "contoh": [
         {
           "hanzi": "仫佬族依饭节带有感恩和祝愿的意义。",
           "pinyin": "mù lǎo zú yī fàn jié dài yǒu gǎn ēn hé zhù yuàn de yì yì",
-          "id": "Festival Yifan masyarakat Mulao mengandung makna syukur dan doa。"
+          "id": "Festival Yifan masyarakat Mulao mengandung makna syukur dan doa."
         },
         {
           "hanzi": "村民在祠堂里举行祭祀活动。",
           "pinyin": "cūn mín zài cí táng lǐ jǔ xíng jì sì huó dòng",
-          "id": "Penduduk desa mengadakan upacara persembahan di aula leluhur。"
+          "id": "Penduduk desa mengadakan upacara persembahan di aula leluhur."
         },
         {
           "hanzi": "仪式结束后，大家一起庆祝丰收。",
           "pinyin": "yí shì jié shù hòu dà jiā yì qǐ qìng zhù fēng shōu",
-          "id": "Setelah upacara selesai, semua orang merayakan panen bersama。"
+          "id": "Setelah upacara selesai, semua orang merayakan panen bersama."
         }
       ],
       "kata_kunci": [
         {
           "hanzi": "还愿",
           "pinyin": "huán yuàn",
-          "id": "Menunaikan nazar atau janji ritual sebagai ungkapan terima kasih。"
+          "id": "Menunaikan nazar atau janji ritual sebagai ungkapan terima kasih."
         },
         {
           "hanzi": "祠堂",
           "pinyin": "cí táng",
-          "id": "Bangunan tempat penghormatan leluhur suatu keluarga atau marga。"
+          "id": "Bangunan tempat penghormatan leluhur suatu keluarga atau marga."
         },
         {
           "hanzi": "请圣",
           "pinyin": "qǐng shèng",
-          "id": "Tahap ritual untuk mengundang atau memohon kehadiran kekuatan suci。"
+          "id": "Tahap ritual untuk mengundang atau memohon kehadiran kekuatan suci."
         }
       ],
       "tema": [
@@ -216,14 +216,14 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dalam setiap siklus sepuluh tahun, festival diselenggarakan tiga kali pada sekitar 立冬 (awal musim dingin menurut istilah matahari), pada hari baik yang dipilih setempat dan berdasarkan satuan komunitas yang disebut “冬”. Karena tanggalnya tidak tetap dan ditentukan menurut kalender serta pilihan lokal, tanggal_lunar diisi null. Sumber kalender rakyat juga menyebut pelaksanaan sekitar 冬至 pada tahun-tahun tertentu; keterangan itu tidak menggantikan aturan tanggal lokal pada dokumentasi proyek ICH。",
+      "catatan": "Dalam setiap siklus sepuluh tahun, festival diselenggarakan tiga kali pada sekitar 立冬 (awal musim dingin menurut istilah matahari), pada hari baik yang dipilih setempat dan berdasarkan satuan komunitas yang disebut “冬”. Karena tanggalnya tidak tetap dan ditentukan menurut kalender serta pilihan lokal, tanggal_lunar diisi null. Sumber kalender rakyat juga menyebut pelaksanaan sekitar 冬至 pada tahun-tahun tertentu; keterangan itu tidak menggantikan aturan tanggal lokal pada dokumentasi proyek ICH.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《仫佬族依饭节》 https://www.ihchina.cn/project_details/14957.html；中国非物质文化遗产网《2019年民俗年历》 https://www.ihchina.cn/news_1_details/18325.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "通常在立冬前后（约11月上旬），具体日期按当地择吉安排",
-      "asal_usul_legenda": "Versi populer: salah satu cerita menyebut leluhur Mulao pernah diselamatkan oleh dua penjaga bernama Liang dan Wu serta seorang perempuan berpakaian putih yang menunggang kuda putih. Setelah berhasil, leluhur menetapkan hari keselamatan itu sebagai waktu mengadakan Yifan untuk mengenang pertolongan tersebut. Cerita lain menghubungkan ritual dengan perlawanan masyarakat terhadap serangan pada masa Dinasti Song; kedua kisah ini merupakan legenda yang dicatat dalam tradisi, bukan fakta sejarah yang dipastikan。",
+      "asal_usul_legenda": "Versi populer: salah satu cerita menyebut leluhur Mulao pernah diselamatkan oleh dua penjaga bernama Liang dan Wu serta seorang perempuan berpakaian putih yang menunggang kuda putih. Setelah berhasil, leluhur menetapkan hari keselamatan itu sebagai waktu mengadakan Yifan untuk mengenang pertolongan tersebut. Cerita lain menghubungkan ritual dengan perlawanan masyarakat terhadap serangan pada masa Dinasti Song; kedua kisah ini merupakan legenda yang dicatat dalam tradisi, bukan fakta sejarah yang dipastikan.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "举行安坛仪式并布置祭祀场所",
@@ -243,8 +243,8 @@
         }
       ],
       "makanan_khas": [],
-      "makna_filosofis": "Rangkaian mengembalikan nazar menekankan rasa terima kasih, penghormatan kepada leluhur, dan harapan akan keselamatan bersama. Pelaksanaan bergilir pada tingkat komunitas juga menjaga hubungan sosial antarkeluarga dan kesinambungan tradisi。",
-      "variasi_daerah": "Festival terutama didokumentasikan di Luocheng Mulao Autonomous County, Guangxi. Penyelenggaraan mengikuti satuan komunitas lokal yang disebut “冬”, sehingga waktu dan pelaksanaan tidak seragam untuk semua desa。"
+      "makna_filosofis": "Rangkaian mengembalikan nazar menekankan rasa terima kasih, penghormatan kepada leluhur, dan harapan akan keselamatan bersama. Pelaksanaan bergilir pada tingkat komunitas juga menjaga hubungan sosial antarkeluarga dan kesinambungan tradisi.",
+      "variasi_daerah": "Festival terutama didokumentasikan di Luocheng Mulao Autonomous County, Guangxi. Penyelenggaraan mengikuti satuan komunitas lokal yang disebut “冬”, sehingga waktu dan pelaksanaan tidak seragam untuk semua desa."
     },
     {
       "id": "FT-369",
@@ -252,41 +252,41 @@
       "hanzi": "毛南族肥套",
       "hanzi_tradisional": null,
       "pinyin": "máo nán zú féi tào",
-      "arti_harfiah": "Tradisi Feitao masyarakat Maonan。",
-      "makna": "肥套 merupakan sebutan kolektif bagi berbagai kegiatan ritual membayar nazar masyarakat Maonan di Huanjiang, Guangxi. Tradisi ini memadukan unsur ritual Nuo dengan sastra lisan, nyanyian rakyat, drama, tarian, musik, perkusi, cerita, dan pembuatan topeng; bukan satu festival tunggal dengan tanggal perayaan tahunan yang seragam。",
-      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi 肥套 berkembang pada masa Ming dan Qing. Pada mulanya, kegiatan ini berupa ritual Nuo untuk menghormati langit, bumi, dan alam; dalam perkembangannya, berbagai bentuk seni dan sastra lisan masyarakat Maonan menyatu ke dalam rangkaian tradisi。",
+      "arti_harfiah": "Tradisi Feitao masyarakat Maonan.",
+      "makna": "肥套 merupakan sebutan kolektif bagi berbagai kegiatan ritual membayar nazar masyarakat Maonan di Huanjiang, Guangxi. Tradisi ini memadukan unsur ritual Nuo dengan sastra lisan, nyanyian rakyat, drama, tarian, musik, perkusi, cerita, dan pembuatan topeng; bukan satu festival tunggal dengan tanggal perayaan tahunan yang seragam.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi 肥套 berkembang pada masa Ming dan Qing. Pada mulanya, kegiatan ini berupa ritual Nuo untuk menghormati langit, bumi, dan alam; dalam perkembangannya, berbagai bentuk seni dan sastra lisan masyarakat Maonan menyatu ke dalam rangkaian tradisi.",
       "contoh": [
         {
           "hanzi": "毛南族肥套包含多种民俗艺术形式。",
           "pinyin": "máo nán zú féi tào bāo hán duō zhǒng mín sú yì shù xíng shì",
-          "id": "Tradisi Feitao masyarakat Maonan mencakup beragam bentuk seni rakyat。"
+          "id": "Tradisi Feitao masyarakat Maonan mencakup beragam bentuk seni rakyat."
         },
         {
           "hanzi": "艺人制作傩面具并表演傩戏。",
           "pinyin": "yì rén zhì zuò nuó miàn jù bìng biǎo yǎn nuó xì",
-          "id": "Seniman membuat topeng Nuo dan mementaskan drama Nuo。"
+          "id": "Seniman membuat topeng Nuo dan mementaskan drama Nuo."
         },
         {
           "hanzi": "村民通过歌舞表达美好愿望。",
           "pinyin": "cūn mín tōng guò gē wǔ biǎo dá měi hǎo yuàn wàng",
-          "id": "Penduduk desa menyampaikan harapan baik melalui nyanyian dan tarian。"
+          "id": "Penduduk desa menyampaikan harapan baik melalui nyanyian dan tarian."
         }
       ],
       "kata_kunci": [
         {
           "hanzi": "还愿",
           "pinyin": "huán yuàn",
-          "id": "Pelaksanaan ritual untuk menunaikan nazar atau janji kepada kekuatan yang dihormati。"
+          "id": "Pelaksanaan ritual untuk menunaikan nazar atau janji kepada kekuatan yang dihormati."
         },
         {
           "hanzi": "傩祭",
           "pinyin": "nuó jì",
-          "id": "Ritual tradisional untuk mengusir gangguan dan memohon perlindungan。"
+          "id": "Ritual tradisional untuk mengusir gangguan dan memohon perlindungan."
         },
         {
           "hanzi": "傩面具",
           "pinyin": "nuó miàn jù",
-          "id": "Topeng yang digunakan dalam pertunjukan dan ritual Nuo。"
+          "id": "Topeng yang digunakan dalam pertunjukan dan ritual Nuo."
         }
       ],
       "tema": [
@@ -295,14 +295,14 @@
         "cerita_rakyat"
       ],
       "tingkat": "lanjut",
-      "catatan": "肥套 adalah nama payung untuk berbagai kegiatan membayar nazar dan bentuk seni ritual, bukan satu festival yang mempunyai satu tanggal tetap. Karena itu tanggal_lunar dan tanggal_masehi_kira_kira diisi null. Sumber utama menyebut perkembangannya pada masa Ming-Qing, tetapi tidak memberikan tanggal kalender tahunan。",
+      "catatan": "肥套 adalah nama payung untuk berbagai kegiatan membayar nazar dan bentuk seni ritual, bukan satu festival yang mempunyai satu tanggal tetap. Karena itu tanggal_lunar dan tanggal_masehi_kira_kira diisi null. Sumber utama menyebut perkembangannya pada masa Ming-Qing, tetapi tidak memberikan tanggal kalender tahunan.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《毛南族肥套》 https://www.ihchina.cn/Article/Index/detail?id=14958",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus dalam sumber utama. Dokumentasi resmi menerangkan pembentukan 肥套 sebagai perkembangan ritual Nuo masyarakat Maonan yang kemudian menyerap beragam seni dan tradisi lisan。",
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus dalam sumber utama. Dokumentasi resmi menerangkan pembentukan 肥套 sebagai perkembangan ritual Nuo masyarakat Maonan yang kemudian menyerap beragam seni dan tradisi lisan.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "举行傩歌演唱和傩舞表演",
@@ -322,8 +322,8 @@
         }
       ],
       "makanan_khas": [],
-      "makna_filosofis": "Ritual dan seni pertunjukan menjadi sarana masyarakat Maonan menyampaikan harapan akan keberlanjutan komunitas, hujan yang mencukupi, dan hasil panen yang baik. Perpaduan seni lisan, musik, tari, dan topeng juga memperlihatkan bagaimana tradisi ritual menjadi ruang pewarisan identitas budaya。",
-      "variasi_daerah": "Dokumentasi proyek warisan budaya menempatkan tradisi ini di Huanjiang Maonan Autonomous County, Guangxi. Sumber tidak merinci pembagian bentuk 肥套 menurut desa atau menyatakan bahwa semua komunitas melaksanakan susunan yang sama。"
+      "makna_filosofis": "Ritual dan seni pertunjukan menjadi sarana masyarakat Maonan menyampaikan harapan akan keberlanjutan komunitas, hujan yang mencukupi, dan hasil panen yang baik. Perpaduan seni lisan, musik, tari, dan topeng juga memperlihatkan bagaimana tradisi ritual menjadi ruang pewarisan identitas budaya.",
+      "variasi_daerah": "Dokumentasi proyek warisan budaya menempatkan tradisi ini di Huanjiang Maonan Autonomous County, Guangxi. Sumber tidak merinci pembagian bentuk 肥套 menurut desa atau menyatakan bahwa semua komunitas melaksanakan susunan yang sama."
     },
     {
       "id": "FT-370",
@@ -331,41 +331,41 @@
       "hanzi": "察干苏力德祭",
       "hanzi_tradisional": null,
       "pinyin": "chá gān sū lì dé jì",
-      "arti_harfiah": "Ritual penghormatan kepada Sulide Putih。",
-      "makna": "Ritual tradisional masyarakat Mongol di Uxin Banner, Mongolia Dalam, untuk menghormati panji suci 察干苏力德 serta mengekspresikan penghormatan kepada Langit Abadi, bumi, alam, dan leluhur. Tradisi ini memiliki beberapa jenis upacara dengan jadwal, tata cara, pelaksana, dan persembahan yang diatur secara ketat。",
-      "asal_usul": "Sumber resmi menghubungkan tradisi ini dengan sejarah panji Sulide dalam kekuasaan Mongol. Dua pusat pewarisan di Uxin Banner masing-masing dikaitkan dengan panji yang menurut tradisi didirikan oleh Genghis Khan pada 1206 dan diberikan kepada Muqali pada 1217. Keterangan tersebut disampaikan sebagai narasi sejarah tradisi yang tercatat oleh proyek warisan budaya。",
+      "arti_harfiah": "Ritual penghormatan kepada Sulide Putih.",
+      "makna": "Ritual tradisional masyarakat Mongol di Uxin Banner, Mongolia Dalam, untuk menghormati panji suci 察干苏力德 serta mengekspresikan penghormatan kepada Langit Abadi, bumi, alam, dan leluhur. Tradisi ini memiliki beberapa jenis upacara dengan jadwal, tata cara, pelaksana, dan persembahan yang diatur secara ketat.",
+      "asal_usul": "Sumber resmi menghubungkan tradisi ini dengan sejarah panji Sulide dalam kekuasaan Mongol. Dua pusat pewarisan di Uxin Banner masing-masing dikaitkan dengan panji yang menurut tradisi didirikan oleh Genghis Khan pada 1206 dan diberikan kepada Muqali pada 1217. Keterangan tersebut disampaikan sebagai narasi sejarah tradisi yang tercatat oleh proyek warisan budaya.",
       "contoh": [
         {
           "hanzi": "察干苏力德祭是蒙古族的传统仪式。",
           "pinyin": "chá gān sū lì dé jì shì měng gǔ zú de chuán tǒng yí shì",
-          "id": "Ritual Chagan Sulide merupakan upacara tradisional masyarakat Mongol。"
+          "id": "Ritual Chagan Sulide merupakan upacara tradisional masyarakat Mongol."
         },
         {
           "hanzi": "人们通过祭祀表达敬意。",
           "pinyin": "rén men tōng guò jì sì biǎo dá jìng yì",
-          "id": "Masyarakat menyampaikan penghormatan melalui upacara persembahan。"
+          "id": "Masyarakat menyampaikan penghormatan melalui upacara persembahan."
         },
         {
           "hanzi": "祭祀活动有严格的程序。",
           "pinyin": "jì sì huó dòng yǒu yán gé de chéng xù",
-          "id": "Kegiatan ritual memiliki tata urutan yang ketat。"
+          "id": "Kegiatan ritual memiliki tata urutan yang ketat."
         }
       ],
       "kata_kunci": [
         {
           "hanzi": "苏力德",
           "pinyin": "sū lì dé",
-          "id": "Panji atau lambang sakral dalam tradisi kepercayaan masyarakat Mongol。"
+          "id": "Panji atau lambang sakral dalam tradisi kepercayaan masyarakat Mongol."
         },
         {
           "hanzi": "长生天",
           "pinyin": "cháng shēng tiān",
-          "id": "Langit Abadi, konsep kekuatan langit dalam tradisi kepercayaan Mongol。"
+          "id": "Langit Abadi, konsep kekuatan langit dalam tradisi kepercayaan Mongol."
         },
         {
           "hanzi": "九游白纛",
           "pinyin": "jiǔ yóu bái dào",
-          "id": "Sebutan lain untuk panji putih bersulur sembilan yang dihormati dalam tradisi ini。"
+          "id": "Sebutan lain untuk panji putih bersulur sembilan yang dihormati dalam tradisi ini."
         }
       ],
       "tema": [
@@ -374,14 +374,14 @@
         "moral"
       ],
       "tingkat": "lanjut",
-      "catatan": "Sumber resmi mencatat beberapa bentuk ritual: 天祭、星祭、火祭、日祭、月祭、季祭、年祭、过年祭 dan 大祭, masing-masing dengan aturan waktu tersendiri. Tidak ada satu tanggal lunar yang mewakili seluruh rangkaian; karena itu tanggal_lunar diisi null. Dua pusat tradisi yang disebut sumber berada di 毛布拉格村 dan 塔莱乌素嘎查, Uxin Banner。",
+      "catatan": "Sumber resmi mencatat beberapa bentuk ritual: 天祭、星祭、火祭、日祭、月祭、季祭、年祭、过年祭 dan 大祭, masing-masing dengan aturan waktu tersendiri. Tidak ada satu tanggal lunar yang mewakili seluruh rangkaian; karena itu tanggal_lunar diisi null. Dua pusat tradisi yang disebut sumber berada di 毛布拉格村 dan 塔莱乌素嘎查, Uxin Banner.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《察干苏力德祭》 https://www.ihchina.cn/Article/Index/detail?id=15317",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": "Versi populer: tradisi setempat menghubungkan panji putih 察干苏力德 dengan pendirian kekuasaan Mongol oleh Genghis Khan pada 1206 dan pemberiannya kepada Muqali pada 1217. Hubungan ini merupakan narasi sejarah yang dicatat dalam dokumentasi warisan budaya; sumber tidak menyajikannya sebagai legenda supernatural。",
+      "asal_usul_legenda": "Versi populer: tradisi setempat menghubungkan panji putih 察干苏力德 dengan pendirian kekuasaan Mongol oleh Genghis Khan pada 1206 dan pemberiannya kepada Muqali pada 1217. Hubungan ini merupakan narasi sejarah yang dicatat dalam dokumentasi warisan budaya; sumber tidak menyajikannya sebagai legenda supernatural.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "举行天祭、星祭、火祭、日祭和月祭等仪式",
@@ -401,8 +401,8 @@
         }
       ],
       "makanan_khas": [],
-      "makna_filosofis": "Panji putih dipahami sebagai lambang kesatuan, keharmonisan, dan hubungan manusia dengan kekuatan langit serta alam. Tata ritual yang diwariskan juga menjaga kesinambungan ingatan sejarah dan identitas komunitas Mongol setempat。",
-      "variasi_daerah": "Sumber resmi membedakan dua pusat tradisi di Uxin Banner: 毛布拉格村 yang menghormati panji yang dikaitkan dengan pendirian kekaisaran Mongol, dan 塔莱乌素嘎查 yang menghormati panji yang dikaitkan dengan Muqali. Bentuk ritual dan jadwalnya beragam。"
+      "makna_filosofis": "Panji putih dipahami sebagai lambang kesatuan, keharmonisan, dan hubungan manusia dengan kekuatan langit serta alam. Tata ritual yang diwariskan juga menjaga kesinambungan ingatan sejarah dan identitas komunitas Mongol setempat.",
+      "variasi_daerah": "Sumber resmi membedakan dua pusat tradisi di Uxin Banner: 毛布拉格村 yang menghormati panji yang dikaitkan dengan pendirian kekaisaran Mongol, dan 塔莱乌素嘎查 yang menghormati panji yang dikaitkan dengan Muqali. Bentuk ritual dan jadwalnya beragam."
     }
   ],
   "selesai": true,
