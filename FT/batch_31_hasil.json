@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-151",
+      "kategori": "FT",
+      "hanzi": "青羊宫花会",
+      "hanzi_tradisional": null,
+      "pinyin": "qīng yáng gōng huā huì",
+      "arti_harfiah": "Pasar Bunga Kuil Qingyang",
+      "makna": "Perayaan musim semi di sekitar Kuil Qingyang dan Erxian'an, Chengdu, Sichuan; menggabungkan ziarah Tao, melihat bunga, perdagangan hasil kerajinan dan pertanian, makanan, serta hiburan rakyat.",
+      "asal_usul": "Pasar bunga Chengdu dikenal sejak masa Tang. Pada masa Qing, pertemuan sekitar tanggal 15 bulan kedua lunar di Qingyang Palace dan Erxian'an berkembang menjadi pasar bunga besar. Pada akhir Qing, kegiatan juga menjadi tempat pameran produk dan perdagangan.",
+      "contoh": [
+        {
+          "hanzi": "青羊宫花会是成都的春季活动。",
+          "pinyin": "qīng yáng gōng huā huì shì chéng dū de chūn jì huó dòng",
+          "id": "Perayaan Bunga Kuil Qingyang adalah kegiatan musim semi di Chengdu."
+        },
+        {
+          "hanzi": "人们在花会上欣赏花木。",
+          "pinyin": "rén men zài huā huì shàng xīn shǎng huā mù",
+          "id": "Orang-orang menikmati bunga dan tanaman hias."
+        },
+        {
+          "hanzi": "市场上还有地方小吃和手工艺品。",
+          "pinyin": "shì chǎng shàng hái yǒu dì fāng xiǎo chī hé shǒu gōng yì pǐn",
+          "id": "Pasar juga menawarkan makanan lokal dan kerajinan tangan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "青羊宫",
+          "pinyin": "qīng yáng gōng",
+          "id": "Kuil Tao Qingyang di Chengdu."
+        },
+        {
+          "hanzi": "二仙庵",
+          "pinyin": "èr xiān ān",
+          "id": "Kompleks kuil Tao Erxian'an."
+        },
+        {
+          "hanzi": "花朝节",
+          "pinyin": "huā zhāo jié",
+          "id": "Perayaan tradisional yang berkaitan dengan bunga dan musim semi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari tradisional utama jatuh pada tanggal 15 bulan kedua lunar (二月十五), bertepatan dengan 花朝节 dalam tradisi setempat. Pameran modern dapat memakai jadwal tersendiri; tanggal tradisional bukan jadwal acara modern yang tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "四川文明网／四川日报, 青羊宫花会: https://sc.wenming.cn/mlsc/202011/t20201127_5866582.shtml ; 华中师范大学学报: https://journal.ccnu.edu.cn/sk/CN/abstract/abstract6166.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月十五",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun mengikuti kalender lunar, umumnya pada awal musim semi.",
+      "asal_usul_legenda": "Kisah dan keyakinan Tao terkait Qingyang Palace merupakan bagian dari tradisi keagamaan setempat; uraian ini mendeskripsikan praktik sosial, bukan menyatakan klaim agama sebagai fakta empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung berziarah dan mengikuti kegiatan keagamaan.",
+          "daerah": "青羊宫, Chengdu, Sichuan"
+        },
+        {
+          "kegiatan": "Warga menikmati bunga dan tanaman hias yang dipamerkan.",
+          "daerah": "青羊宫 dan 二仙庵, Chengdu"
+        },
+        {
+          "kegiatan": "Pedagang menjual hasil pertanian, perkakas, kerajinan, dan barang rumah tangga.",
+          "daerah": "Area pasar sekitar Qingyang Palace"
+        },
+        {
+          "kegiatan": "Pertunjukan rakyat dan stan makanan menjadi bagian dari suasana perayaan.",
+          "daerah": "Kawasan Qingyang Palace dan taman budaya sekitarnya"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "担担面",
+          "pinyin": "dàn dàn miàn",
+          "id": "Mi Sichuan dengan saus pedas gurih; kuliner Chengdu, bukan sajian ritual wajib.",
+          "daerah": "Chengdu, Sichuan"
+        },
+        {
+          "hanzi": "钟水饺",
+          "pinyin": "zhōng shuǐ jiǎo",
+          "id": "Pangsit rebus dengan saus khas Chengdu.",
+          "daerah": "Chengdu, Sichuan"
+        },
+        {
+          "hanzi": "三大炮",
+          "pinyin": "sān dà pào",
+          "id": "Jajanan ketan manis khas Sichuan.",
+          "daerah": "Chengdu, Sichuan"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menunjukkan hubungan antara musim berbunga, keyakinan lokal, perdagangan, dan rekreasi warga; transformasinya memperlihatkan perubahan ruang tradisional menjadi tempat pameran modern.",
+      "variasi_daerah": "Khusus pasar bunga Qingyang Palace dan Erxian'an, Chengdu; jangan disamakan dengan pameran bunga lain di Sichuan."
+    },
+    {
+      "id": "FT-152",
+      "kategori": "FT",
+      "hanzi": "泰山东岳庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "tài shān dōng yuè miào huì",
+      "arti_harfiah": "Perayaan Kuil Dongyue di Gunung Tai",
+      "makna": "Perayaan rakyat di Kuil Dongyue, Tai'an, Shandong, memadukan penghormatan keagamaan, perdagangan, hiburan, dan wisata. Tradisi berkaitan dengan pemujaan Gunung Tai serta kepercayaan kepada Dongyue Dadi dan Bixia Yuanjun.",
+      "asal_usul": "Tradisi tumbuh dari pemujaan Gunung Tai. Bentuk awal berkembang pada masa Han, bertumbuh pada masa Tang-Song, dan ramai pada era Yuan, Ming, Qing, serta Republik Tiongkok. Sejak masa Song, tanggal 28 bulan ketiga lunar dipakai sebagai hari peringatan Dongyue Dadi.",
+      "contoh": [
+        {
+          "hanzi": "泰山东岳庙会在山东泰安举行。",
+          "pinyin": "tài shān dōng yuè miào huì zài shān dōng tài ān jǔ xíng",
+          "id": "Perayaan Kuil Dongyue Gunung Tai diselenggarakan di Tai'an, Shandong."
+        },
+        {
+          "hanzi": "庙会融合了宗教活动和民间贸易。",
+          "pinyin": "miào huì róng hé le zōng jiào huó dòng hé mín jiān mào yì",
+          "id": "Perayaan menggabungkan kegiatan keagamaan dan perdagangan rakyat."
+        },
+        {
+          "hanzi": "人们也会观看传统表演。",
+          "pinyin": "rén men yě huì guān kàn chuán tǒng biǎo yǎn",
+          "id": "Masyarakat juga menonton pertunjukan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "东岳大帝",
+          "pinyin": "dōng yuè dà dì",
+          "id": "Figur dewa yang dihormati dalam kepercayaan rakyat terkait Gunung Tai."
+        },
+        {
+          "hanzi": "碧霞元君",
+          "pinyin": "bì xiá yuán jūn",
+          "id": "Figur dewi yang dipuja dalam tradisi keagamaan Gunung Tai."
+        },
+        {
+          "hanzi": "岱岳观",
+          "pinyin": "dài yuè guàn",
+          "id": "Kompleks kuil Tao terkait sejarah perayaan Gunung Tai."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama tradisional adalah tanggal 28 bulan ketiga lunar (三月二十八). Setelah pemulihan pada 1986, satu edisi modern berlangsung 6–12 Mei; tanggal sipil itu jadwal edisi tertentu, bukan pengganti tanggal tradisional.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 泰山东岳庙会: https://www.ihchina.cn/project_details/15124",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十八",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah tiap tahun; penyelenggaraan modern dapat memiliki rentang sipil yang ditetapkan panitia.",
+      "asal_usul_legenda": "Kepercayaan kepada Dongyue Dadi dan Bixia Yuanjun merupakan bagian dari praktik keagamaan masyarakat setempat. Uraian ini mencatat tradisi tersebut secara deskriptif.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peserta mengikuti penghormatan dan persembahan di kompleks kuil.",
+          "daerah": "泰山东岳庙, Tai'an, Shandong"
+        },
+        {
+          "kegiatan": "Pasar mempertemukan pedagang dan pengunjung untuk transaksi barang.",
+          "daerah": "Kawasan perayaan Gunung Tai, Tai'an"
+        },
+        {
+          "kegiatan": "Pertunjukan budaya dan hiburan rakyat ditampilkan.",
+          "daerah": "Area sekitar岱岳观旧址 dan kawasan Gunung Tai"
+        },
+        {
+          "kegiatan": "Pengunjung berwisata dan mengunjungi situs budaya.",
+          "daerah": "Tai'an dan Gunung Tai, Shandong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "泰山煎饼",
+          "pinyin": "tài shān jiān bǐng",
+          "id": "Panekuk tipis khas kawasan Gunung Tai.",
+          "daerah": "Tai'an, Shandong"
+        },
+        {
+          "hanzi": "把子肉",
+          "pinyin": "bǎ zi ròu",
+          "id": "Hidangan daging babi rebus berbumbu yang dikenal di Shandong; bukan sajian wajib ritual.",
+          "daerah": "Shandong"
+        },
+        {
+          "hanzi": "泰安豆腐面",
+          "pinyin": "tài ān dòu fu miàn",
+          "id": "Olahan mi dan tahu yang dikenal dalam kuliner setempat.",
+          "daerah": "Tai'an, Shandong"
+        }
+      ],
+      "makna_filosofis": "Perayaan memperlihatkan bagaimana gunung suci menjadi pusat hubungan antara keyakinan, ekonomi lokal, wisata, dan identitas masyarakat.",
+      "variasi_daerah": "Merujuk pada泰山东岳庙会 di Tai'an, bukan东岳庙庙会 di Beijing yang telah tercatat sebagai FT-143."
+    },
+    {
+      "id": "FT-153",
+      "kategori": "FT",
+      "hanzi": "金村庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "jīn cūn miào huì",
+      "arti_harfiah": "Perayaan Kuil Jincun",
+      "makna": "Perayaan rakyat di Desa Jincun, Kota Tangqiao, Zhangjiagang, Jiangsu, dengan Yongchang Temple sebagai pusat. Tradisi memadukan ritual Buddha, penghormatan kepada Jin Qi yang dikenang sebagai pahlawan anti-perompak Jepang, arak-arakan, pertunjukan rakyat, dan pasar.",
+      "asal_usul": "Yongchang Temple berdiri sejak masa Dinasti Selatan dan perayaan berkembang sejak Dinasti Song sebagai kegiatan memandikan rupang Buddha untuk memperingati kelahiran Sakyamuni. Pada masa Jiajing Dinasti Ming, masyarakat mulai memperingati Jin Qi yang gugur dalam pertempuran pada tanggal 8 bulan keempat lunar.",
+      "contoh": [
+        {
+          "hanzi": "金村庙会在张家港举行。",
+          "pinyin": "jīn cūn miào huì zài zhāng jiā gǎng jǔ xíng",
+          "id": "Perayaan Kuil Jincun diselenggarakan di Zhangjiagang."
+        },
+        {
+          "hanzi": "村民共同准备庙会活动。",
+          "pinyin": "cūn mín gòng tóng zhǔn bèi miào huì huó dòng",
+          "id": "Warga desa bersama-sama menyiapkan perayaan."
+        },
+        {
+          "hanzi": "巡游队伍经过村庄时很热闹。",
+          "pinyin": "xún yóu duì wǔ jīng guò cūn zhuāng shí hěn rè nào",
+          "id": "Arak-arakan berlangsung meriah ketika melewati desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "永昌寺",
+          "pinyin": "yǒng chāng sì",
+          "id": "Kuil Yongchang, pusat perayaan di Desa Jincun."
+        },
+        {
+          "hanzi": "金七",
+          "pinyin": "jīn qī",
+          "id": "Tokoh lokal yang diperingati dalam tradisi perayaan."
+        },
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "Ritual memandikan rupang Buddha pada peringatan kelahiran Buddha."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berlangsung pada tanggal 8 bulan keempat lunar (四月初八), dengan kegiatan sekitar tiga hari. Tanggal ini merupakan hari utama tradisional, bukan tanggal Gregorian tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 金村庙会: https://www.ihchina.cn/project_details/15139.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun mengikuti kalender lunar.",
+      "asal_usul_legenda": "Menurut tradisi masyarakat setempat, Jin Qi dikenang sebagai tokoh yang gugur ketika melawan perompak Jepang. Ini dicatat sebagai narasi penghormatan lokal sesuai dokumentasi warisan budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengadakan ritual memandikan rupang Buddha di Yongchang Temple.",
+          "daerah": "永昌寺, Desa Jincun, Zhangjiagang"
+        },
+        {
+          "kegiatan": "Ritual penghormatan kepada Jin Qi dan arak-arakan patung tokoh dilaksanakan.",
+          "daerah": "总管殿 dan jalan Desa Jincun"
+        },
+        {
+          "kegiatan": "Warga memasang meja dupa dan menyambut rombongan arak-arakan.",
+          "daerah": "Desa Jincun, Kota Tangqiao, Zhangjiagang"
+        },
+        {
+          "kegiatan": "Kelompok seni menampilkan genderang, tari naga, egrang, dan musik tradisional Jiangnan.",
+          "daerah": "Area perayaan dan pasar sekitar Yongchang Temple"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "Bola ketan yang dibuat warga untuk dibagikan kepada pengunjung.",
+          "daerah": "Desa Jincun, Zhangjiagang"
+        },
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "id": "Mi yang disiapkan warga untuk dibagikan kepada peziarah.",
+          "daerah": "Desa Jincun, Zhangjiagang"
+        },
+        {
+          "hanzi": "苏式糕点",
+          "pinyin": "sū shì gāo diǎn",
+          "id": "Kue tradisional gaya Suzhou yang dijual di kawasan Jiangnan.",
+          "daerah": "Zhangjiagang dan Suzhou, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Perayaan menonjolkan gotong royong desa: persiapan dilakukan warga, biaya dikumpulkan bersama, dan makanan dibagikan kepada pengunjung. Tradisi memperlihatkan pertemuan Buddha dan penghormatan kepada tokoh lokal.",
+      "variasi_daerah": "Khusus Jincun Yongchang Temple di Zhangjiagang; jangan disamakan dengan kuil lain yang memakai nama 永昌寺."
+    },
+    {
+      "id": "FT-154",
+      "kategori": "FT",
+      "hanzi": "苏州轧神仙庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "sū zhōu gá shén xiān miào huì",
+      "arti_harfiah": "Perayaan Zha Shenxian di Suzhou",
+      "makna": "Perayaan rakyat di sekitar Shenxian Temple dan kawasan Changmen, Suzhou, Jiangsu. Tradisi berpusat pada penghormatan kepada Lü Dongbin dan berkembang menjadi pertemuan keagamaan, pasar bunga, penjualan makanan, pertunjukan rakyat, serta layanan pengobatan tradisional.",
+      "asal_usul": "Tradisi terbentuk pada masa Chunxi Dinasti Song Selatan (1174–1194). Kisah lokal menyebut Wang Dayou pulih setelah mengikuti ritual Yunshui Zhai pada hari ulang tahun Lü Dongbin. Sejak itu masyarakat datang ke Fuji Guan untuk memberi penghormatan dan memohon berkah.",
+      "contoh": [
+        {
+          "hanzi": "苏州轧神仙庙会历史悠久。",
+          "pinyin": "sū zhōu gá shén xiān miào huì lì shǐ yōu jiǔ",
+          "id": "Perayaan Zha Shenxian di Suzhou memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "人们在四月十四日到庙里祈福。",
+          "pinyin": "rén men zài sì yuè shí sì rì dào miào lǐ qí fú",
+          "id": "Masyarakat datang ke kuil untuk memohon berkah pada tanggal 14 bulan keempat lunar."
+        },
+        {
+          "hanzi": "庙会期间有花市和民间表演。",
+          "pinyin": "miào huì qī jiān yǒu huā shì hé mín jiān biǎo yǎn",
+          "id": "Selama perayaan terdapat pasar bunga dan pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "轧神仙",
+          "pinyin": "gá shén xiān",
+          "id": "Nama perayaan; 轧 dibaca gá dalam dialek Wu dan bermakna berdesakan."
+        },
+        {
+          "hanzi": "吕洞宾",
+          "pinyin": "lǚ dòng bīn",
+          "id": "Figur Lü Dongbin dalam tradisi Delapan Dewa Tao."
+        },
+        {
+          "hanzi": "福济观",
+          "pinyin": "fú jì guàn",
+          "id": "Kuil Tao yang menjadi pusat tradisi perayaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama adalah tanggal 14 bulan keempat lunar (四月十四), dipandang sebagai hari kelahiran Lü Dongbin dalam tradisi setempat. Perayaan biasanya berlangsung sekitar tiga hari.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 苏州轧神仙庙会: https://www.ihchina.cn/art/detail/id/15138.html ; 苏州非物质文化遗产信息网: https://szfy.wglj.suzhou.com.cn/fy-project/95",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月十四",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun mengikuti kalender lunar.",
+      "asal_usul_legenda": "Kisah Lü Dongbin turun ke dunia dalam penyamaran dan memberi petunjuk kepada manusia merupakan legenda populer Tao setempat, bukan catatan sejarah yang dapat dipastikan secara empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dan pengunjung datang ke Shenxian Temple untuk membakar dupa dan memohon berkah.",
+          "daerah": "神仙庙 dan 福济观, kawasan Changmen, Suzhou"
+        },
+        {
+          "kegiatan": "Kelompok pengobatan tradisional mengadakan penghormatan kepada Lü Dongbin.",
+          "daerah": "Kawasan kuil di Changmen, Suzhou"
+        },
+        {
+          "kegiatan": "Pasar bunga dan stan kerajinan rakyat dibuka bagi pengunjung.",
+          "daerah": "Changmen dan jalan sekitar Shenxian Temple, Suzhou"
+        },
+        {
+          "kegiatan": "Pertunjukan rakyat, penjualan makanan, dan kegiatan pasar berlangsung.",
+          "daerah": "Kawasan Gusu, Suzhou, Jiangsu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "苏式糕团",
+          "pinyin": "sū shì gāo tuán",
+          "id": "Kue ketan tradisional gaya Suzhou.",
+          "daerah": "Suzhou, Jiangsu"
+        },
+        {
+          "hanzi": "枣泥麻饼",
+          "pinyin": "zǎo ní má bǐng",
+          "id": "Kue pipih berisi pasta kurma merah yang dikenal di Suzhou.",
+          "daerah": "Suzhou, Jiangsu"
+        },
+        {
+          "hanzi": "糖粥",
+          "pinyin": "táng zhōu",
+          "id": "Bubur manis khas Suzhou.",
+          "daerah": "Suzhou, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Perayaan menggabungkan penghormatan keagamaan, harapan kesehatan, perdagangan, dan hiburan. Istilah 轧 merekam nuansa dialek Wu dalam identitas lokal.",
+      "variasi_daerah": "Khusus perayaan di kawasan Changmen, Suzhou; jangan disamakan dengan festival Lü Dongbin di daerah lain."
+    },
+    {
+      "id": "FT-155",
+      "kategori": "FT",
+      "hanzi": "浚县正月古庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "xùn xiàn zhēng yuè gǔ miào huì",
+      "arti_harfiah": "Perayaan Kuil Kuno Bulan Pertama di Junxian",
+      "makna": "Perayaan rakyat besar di Kabupaten Junxian, Hebi, Henan, berpusat di Gunung Dapi dan Gunung Fuqiu. Tradisi memadukan ziarah, persembahan, pertunjukan shehuo, kesenian rakyat, perdagangan kerajinan, dan pasar makanan pada masa Tahun Baru Imlek.",
+      "asal_usul": "Tradisi berkembang di sekitar kuil-kuil di Gunung Dapi dan Fuqiu dan menurut dokumentasi warisan budaya telah berlangsung lebih dari 1.600 tahun. Kuil Yu Wang dibangun pada masa Wanli Dinasti Ming untuk mengenang legenda Yu Agung; Bixia Gong menjadi pusat pemujaan Bixia Yuanjun.",
+      "contoh": [
+        {
+          "hanzi": "浚县正月古庙会规模很大。",
+          "pinyin": "xùn xiàn zhēng yuè gǔ miào huì guī mó hěn dà",
+          "id": "Perayaan Kuil Kuno Bulan Pertama di Junxian berskala besar."
+        },
+        {
+          "hanzi": "人们在大伾山和浮丘山赶庙会。",
+          "pinyin": "rén men zài dà pī shān hé fú qiū shān gǎn miào huì",
+          "id": "Masyarakat mengunjungi perayaan di Gunung Dapi dan Gunung Fuqiu."
+        },
+        {
+          "hanzi": "社火表演是庙会的重要活动。",
+          "pinyin": "shè huǒ biǎo yǎn shì miào huì de zhòng yào huó dòng",
+          "id": "Pertunjukan shehuo merupakan kegiatan penting dalam perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "大伾山",
+          "pinyin": "dà pī shān",
+          "id": "Gunung Dapi, pusat kegiatan perayaan di Junxian."
+        },
+        {
+          "hanzi": "浮丘山",
+          "pinyin": "fú qiū shān",
+          "id": "Gunung Fuqiu, lokasi kompleks kuil dan kegiatan perayaan."
+        },
+        {
+          "hanzi": "社火",
+          "pinyin": "shè huǒ",
+          "id": "Pertunjukan rakyat kolektif seperti tari, musik, dan arak-arakan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung dari tanggal 1 bulan pertama hingga tanggal 2 bulan kedua lunar (正月初一至二月初二). Ini merupakan rentang panjang, bukan satu hari tunggal. Puncak pertunjukan shehuo sering berlangsung pada tanggal 9, 15, dan 16 bulan pertama lunar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 浚县正月古庙会: https://www.ihchina.cn/project_details/15140.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初一至二月初二",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun; rentang dimulai saat Tahun Baru Imlek dan berakhir pada tanggal 2 bulan kedua lunar.",
+      "asal_usul_legenda": "Kisah Yu Agung mengendalikan banjir dan kisah Bixia Yuanjun merupakan bagian dari tradisi sejarah-legenda dan kepercayaan setempat; disajikan sebagai narasi budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Masyarakat berziarah dan memberi penghormatan di kuil-kuil setempat.",
+          "daerah": "大伾山 dan 浮丘山, Junxian, Henan"
+        },
+        {
+          "kegiatan": "Kelompok shehuo dari Junxian dan kabupaten sekitar melakukan arak-arakan, terutama tanggal 9, 15, dan 16 bulan pertama lunar.",
+          "daerah": "Jalur pendakian dan halaman kuil di Junxian"
+        },
+        {
+          "kegiatan": "Seniman menampilkan musik, opera rakyat, boneka bayangan, dan pertunjukan tradisional.",
+          "daerah": "Area panggung dan pasar庙会 di Junxian"
+        },
+        {
+          "kegiatan": "Pedagang menjual kerajinan, makanan, dan barang kebutuhan selama perayaan.",
+          "daerah": "Pasar sekitar Gunung Dapi dan Gunung Fuqiu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "浚县子馍",
+          "pinyin": "xùn xiàn zǐ mó",
+          "id": "Roti panggang khas Junxian yang dikenal sebagai makanan lokal.",
+          "daerah": "Junxian, Hebi, Henan"
+        },
+        {
+          "hanzi": "八大碗",
+          "pinyin": "bā dà wǎn",
+          "id": "Jamuan tradisional delapan sajian yang dikenal di Henan utara.",
+          "daerah": "Junxian dan Henan utara"
+        },
+        {
+          "hanzi": "豆沫",
+          "pinyin": "dòu mò",
+          "id": "Sup gurih berbahan kacang-kacangan dan sayuran yang dikenal di Hebi.",
+          "daerah": "Hebi, Henan"
+        }
+      ],
+      "makna_filosofis": "Perayaan menjadi ruang bersama bagi keluarga, pedagang, seniman, dan peziarah. Rentang panjangnya menghidupkan ekonomi lokal serta meneruskan seni pertunjukan dan tradisi komunal.",
+      "variasi_daerah": "Khusus perayaan di Junxian, Gunung Dapi dan Gunung Fuqiu; jangan samakan dengan庙会 Tahun Baru di wilayah Henan lain."
+    }
+  ]
+}
