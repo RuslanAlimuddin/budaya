@@ -377,7 +377,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-190_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-199_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -573,6 +573,11 @@
       "FT-192",
       "FT-193",
       "FT-194",
+      "FT-195",
+      "FT-196",
+      "FT-197",
+      "FT-198",
+      "FT-199",
       "FT-200",
       "FT-201",
       "FT-202",
@@ -956,7 +961,11 @@
           "FT-203",
           "FT-204",
           "FT-205",
-          "FT-184"
+          "FT-184",
+          "FT-196",
+          "FT-197",
+          "FT-198",
+          "FT-199"
         ],
         "names": [
           "秦淮灯会",
@@ -970,12 +979,16 @@
           "泮村灯会",
           "胜芳灯会",
           "河曲河灯会",
-          "石城灯会"
+          "石城灯会",
+          "嵩山百节龙",
+          "德江炸龙习俗",
+          "苗族舞龙嘘花习俗",
+          "东山转灯"
         ],
         "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai. FT-184 石城灯会 di Shicheng, Gannan, juga merupakan tradisi灯会 lokal: kelompok berjalan dari desa ke desa sejak 正月初一 dengan berbagai bentuk灯彩, dan rangkaian berakhir pada 元宵节. Bentuk lampu, komunitas, dan rute lokalnya tetap berbeda dari entri lain dalam kelompok ini.",
-        "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
+        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai. FT-184 石城灯会 di Shicheng, Gannan, juga merupakan tradisi灯会 lokal: kelompok berjalan dari desa ke desa sejak 正月初一 dengan berbagai bentuk灯彩, dan rangkaian berakhir pada 元宵节. Bentuk lampu, komunitas, dan rute lokalnya tetap berbeda dari entri lain dalam kelompok ini. FT-196 嵩山百节龙 (Ezhou) berlangsung dalam rangkaian Tahun Baru hingga 正月十八 dengan arak-arakan naga terutama 正月初一至十五; FT-197 德江炸龙习俗 mencapai puncak 炸龙 pada 正月十五 dan ditutup 烧龙 pada 正月十六; FT-198 苗族舞龙嘘花习俗 berlangsung 正月初五至十七 dengan puncak tari naga dan 嘘花 pada 正月十四至十五; FT-199 东山转灯 berlangsung dari 腊月 hingga 正月十七 dan secara eksplisit didokumentasikan dalam konteks 元宵节. Keempatnya memperluas kelompok tradisi lampion/naga yang terkait kalender Yuanxiao, tetapi komunitas, urutan ritual, bentuk naga/lampion, dan lokasi masing-masing tetap berbeda.",
+        "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung. FT-196 hingga FT-199 dipertahankan sebagai tradisi lokal tersendiri; hubungkan melalui konteks tradisi lampion dan kalender Yuanxiao tanpa menganggapnya satu festival atau satu bentuk tari naga."
       },
       {
         "relation_id": "SEM-020",
@@ -1358,7 +1371,7 @@
         "recommendation": "Pertahankan FT-182, FT-183, dan FT-184 sebagai tradisi lokal terpisah yang berlangsung dalam rangkaian 元宵节. Jangan menyamakan prosesi Qiantong, perayaan panji/piring Liulin, dan parade lampion Shicheng atau menggabungkannya dengan festival Yuanxiao umum. FT-190 tetap dipertahankan sebagai tradisi Hakka Gannan yang mandiri dengan siklus Tahun Baru yang panjang; hubungkan ke 元宵节 sebagai konteks dokumentasi dan penutupan rangkaian pada 正月十六, bukan sebagai identitas yang sama."
       }
     ],
-    "conclusion": "[object Object] Pemeriksaan batch 38 menambahkan FT-186, FT-187, dan FT-190 ke daftar ID yang telah ditelaah; FT-186 memperluas relasi tematik penghormatan gunung suci pada SEM-035, sedangkan FT-190 memperluas hubungan kalender 元宵节 pada SEM-041. FT-187 tidak ditautkan karena belum ada bukti cukup spesifik untuk relasi yang sudah tercatat.",
+    "conclusion": "[object Object] Pemeriksaan batch 38 menambahkan FT-186, FT-187, dan FT-190 ke daftar ID yang telah ditelaah; FT-186 memperluas relasi tematik penghormatan gunung suci pada SEM-035, sedangkan FT-190 memperluas hubungan kalender 元宵节 pada SEM-041. FT-187 tidak ditautkan karena belum ada bukti cukup spesifik untuk relasi yang sudah tercatat. Pemeriksaan batch 39–40 menambahkan FT-195–FT-199 sebagai ID yang telah dibaca dan dinilai. FT-196–FT-199 ditambahkan ke SEM-019 karena keterkaitan dokumentasi dan kalender dengan tradisi lampion/元宵节; FT-195 tidak ditautkan ke kelompok perahu naga atau perlindungan maritim karena fokus ritualnya adalah penghormatan kepada korban konflik pada 清明节.",
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
       "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
@@ -1369,7 +1382,7 @@
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu.",
       "Per 2026-12-13, 262 ID telah diperiksa satu per satu secara terarah; 78 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
     ],
-    "reviewed_id_count": 265,
+    "reviewed_id_count": 270,
     "semantic_review_status": "ongoing_targeted_review"
   },
   "coverage_note": "Pemeriksaan semantik terarah mencakup ID yang tercantum dalam semantic_review.reviewed_ids sampai FT-165 dengan celah; ID lain belum otomatis dianggap diperiksa."
