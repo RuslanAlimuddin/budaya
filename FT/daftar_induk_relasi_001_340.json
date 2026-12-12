@@ -1,0 +1,561 @@
+{
+  "schema_version": "1.0",
+  "title": "Daftar Induk Relasi Identitas Festival FT-001–FT-340",
+  "repository": "RuslanAlimuddin/budaya",
+  "branch": "audit-bagian3-v1.6-penanggalan-festival",
+  "scope": {
+    "first_id": "FT-001",
+    "last_id": "FT-340",
+    "batch_count": 68,
+    "entry_count": 340,
+    "source_pattern": "FT/batch_01_hasil.json sampai FT/batch_68_hasil.json"
+  },
+  "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
+  "source_audit": {
+    "path": "FT/audit_duplikasi_001_340.json",
+    "sha": "84844bb660917cb77aba9e0cf113b27c8848ef85"
+  },
+  "status": "relational_master_register_initial",
+  "inventory": {
+    "exact_name_groups": [
+      {
+        "hanzi": "侗年",
+        "ids": [
+          "FT-023",
+          "FT-216"
+        ]
+      },
+      {
+        "hanzi": "羌年",
+        "ids": [
+          "FT-024",
+          "FT-219"
+        ]
+      },
+      {
+        "hanzi": "畲族三月三",
+        "ids": [
+          "FT-058",
+          "FT-220"
+        ]
+      },
+      {
+        "hanzi": "彝族年",
+        "ids": [
+          "FT-066",
+          "FT-218"
+        ]
+      },
+      {
+        "hanzi": "佤族木鼓节",
+        "ids": [
+          "FT-101",
+          "FT-274"
+        ]
+      },
+      {
+        "hanzi": "泰伯庙会",
+        "ids": [
+          "FT-162",
+          "FT-311"
+        ]
+      },
+      {
+        "hanzi": "张山寨七七会",
+        "ids": [
+          "FT-174",
+          "FT-335"
+        ]
+      },
+      {
+        "hanzi": "泮村灯会",
+        "ids": [
+          "FT-203",
+          "FT-272"
+        ]
+      },
+      {
+        "hanzi": "三门祭冬",
+        "ids": [
+          "FT-206",
+          "FT-273"
+        ]
+      },
+      {
+        "hanzi": "特懋克节",
+        "ids": [
+          "FT-037",
+          "FT-271"
+        ]
+      }
+    ],
+    "duplicate_identity_groups": [
+      {
+        "id": "DUP-001",
+        "ids": [
+          "FT-024",
+          "FT-219"
+        ],
+        "names": [
+          "羌年",
+          "羌年"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan kedua catatan batch sebagai riwayat."
+      },
+      {
+        "id": "DUP-002",
+        "ids": [
+          "FT-058",
+          "FT-220"
+        ],
+        "names": [
+          "畲族三月三",
+          "畲族三月三"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; simpan rincian lokal sebagai variasi atau cakupan wilayah."
+      },
+      {
+        "id": "DUP-003",
+        "ids": [
+          "FT-066",
+          "FT-218"
+        ],
+        "names": [
+          "彝族年",
+          "彝族年"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan perbedaan rincian sebagai catatan sumber."
+      },
+      {
+        "id": "DUP-004",
+        "ids": [
+          "FT-037",
+          "FT-271"
+        ],
+        "names": [
+          "特懋克节",
+          "特懋克节"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan tambahan rincian sumber terbaru."
+      },
+      {
+        "id": "DUP-005",
+        "ids": [
+          "FT-203",
+          "FT-272"
+        ],
+        "names": [
+          "泮村灯会",
+          "泮村灯会"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan rincian jadwal dan variasi penyelenggaraan."
+      },
+      {
+        "id": "DUP-006",
+        "ids": [
+          "FT-206",
+          "FT-273"
+        ],
+        "names": [
+          "三门祭冬",
+          "三门祭冬"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan rincian ritual lokal."
+      },
+      {
+        "id": "DUP-007",
+        "ids": [
+          "FT-101",
+          "FT-274"
+        ],
+        "names": [
+          "佤族木鼓节",
+          "佤族木鼓节"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; catat variasi antarkomunitas Wa, jangan menyamaratakan jadwal semua desa."
+      },
+      {
+        "id": "DUP-008",
+        "ids": [
+          "FT-069",
+          "FT-275"
+        ],
+        "names": [
+          "鄂温克族米阔鲁节",
+          "米阔勒节"
+        ],
+        "classification": "duplicate_alias_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dengan 米阔鲁节 dan 米阔勒节 dicatat sebagai varian nama. Jangan membuat entri baru untuk salah satu ejaan."
+      },
+      {
+        "id": "DUP-009",
+        "ids": [
+          "FT-162",
+          "FT-311"
+        ],
+        "names": [
+          "泰伯庙会",
+          "泰伯庙会"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan detail kegiatan dan sejarah yang saling melengkapi."
+      },
+      {
+        "id": "DUP-010",
+        "ids": [
+          "FT-174",
+          "FT-335"
+        ],
+        "names": [
+          "张山寨七七会",
+          "张山寨七七会"
+        ],
+        "classification": "duplicate_high_confidence",
+        "confidence": "tinggi",
+        "recommendation": "Satu identitas festival dalam inventaris aktif; pertahankan perbedaan rincian prosesi dan pengelolaan bergilir."
+      },
+      {
+        "id": "REL-001",
+        "ids": [
+          "FT-023",
+          "FT-216"
+        ],
+        "names": [
+          "侗年",
+          "侗年"
+        ],
+        "classification": "same_festival_local_scope",
+        "confidence": "menengah-tinggi",
+        "recommendation": "Hubungkan sebagai satu identitas festival dengan catatan cakupan lokal Rongjiang. Jangan membuang rincian lokal FT-216."
+      }
+    ],
+    "semantic_relations": [
+      {
+        "id": "SEM-001",
+        "ids": [
+          "FT-005",
+          "FT-276"
+        ],
+        "names": [
+          "七夕",
+          "西和乞巧节"
+        ],
+        "classification": "parent_festival_and_regional_variant",
+        "confidence": "high",
+        "recommendation": "Pertahankan FT-276 sebagai dokumentasi tradisi lokal Xihe dan tautkan ke FT-005 sebagai festival induk. Jangan menghapus salah satu."
+      },
+      {
+        "id": "SEM-002",
+        "ids": [
+          "FT-223",
+          "FT-256"
+        ],
+        "names": [
+          "春社日",
+          "仡佬族春社节"
+        ],
+        "classification": "general_observance_and_ethnic_local_form",
+        "confidence": "menengah-tinggi",
+        "recommendation": "Hubungkan FT-256 sebagai bentuk lokal Gelao dari tradisi 春社; pertahankan rincian etnis dan lokalnya."
+      },
+      {
+        "id": "SEM-003",
+        "ids": [
+          "FT-064",
+          "FT-065"
+        ],
+        "names": [
+          "苗族花山节",
+          "苗族跳花节"
+        ],
+        "classification": "similar_ritual_theme_distinct_local_festivals",
+        "confidence": "menengah-tinggi",
+        "recommendation": "Jangan gabungkan. Pertahankan sebagai tradisi lokal berbeda; catat hubungan tematik saja."
+      },
+      {
+        "id": "SEM-004",
+        "ids": [
+          "FT-108",
+          "FT-252"
+        ],
+        "names": [
+          "瑶族敬鸟节",
+          "仡佬族敬雀节"
+        ],
+        "classification": "similar_bird_veneration_distinct_communities",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda. Jangan menyatukan hanya karena sama-sama menghormati burung."
+      },
+      {
+        "id": "SEM-005",
+        "ids": [
+          "FT-121",
+          "FT-122"
+        ],
+        "names": [
+          "佤族新火节",
+          "佤族播种节"
+        ],
+        "classification": "same_community_distinct_rituals",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan keduanya sebagai festival/ritual terpisah."
+      },
+      {
+        "id": "SEM-006",
+        "ids": [
+          "FT-040",
+          "FT-241"
+        ],
+        "names": [
+          "毛南族分龙节",
+          "畲族分龙节"
+        ],
+        "classification": "shared_name_and_rain_ritual_distinct_communities",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan sebagai tradisi etnis dan wilayah yang berbeda; tambahkan relasi nama serupa, bukan deduplikasi."
+      },
+      {
+        "id": "SEM-007",
+        "ids": [
+          "FT-022",
+          "FT-243"
+        ],
+        "names": [
+          "水族端节",
+          "水族额节"
+        ],
+        "classification": "same_ethnic_group_distinct_calendar_festivals",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda; jangan menggabungkan berdasarkan fungsi umum tahun baru/panen."
+      },
+      {
+        "id": "SEM-008",
+        "ids": [
+          "FT-041",
+          "FT-107"
+        ],
+        "names": [
+          "仡佬族吃新节",
+          "侗族扶罗尝新节"
+        ],
+        "classification": "shared_new_harvest_ritual_distinct_communities",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan sebagai tradisi berbeda; kesamaan fungsi panen baru bukan bukti duplikasi."
+      },
+      {
+        "id": "SEM-009",
+        "ids": [
+          "FT-258",
+          "FT-259"
+        ],
+        "names": [
+          "仡佬族保苗节",
+          "仡佬族六月初六敬秧苗土地"
+        ],
+        "classification": "related_agricultural_rites_distinct_calendar_and_focus",
+        "confidence": "menengah",
+        "recommendation": "Pertahankan sementara sebagai dua catatan lokal. Tandai hubungan tema agraris; jangan gabungkan tanpa sumber primer yang menyatakan identitasnya sama."
+      },
+      {
+        "id": "SEM-010",
+        "ids": [
+          "FT-251",
+          "FT-113"
+        ],
+        "names": [
+          "瑶族洗泥节",
+          "水族洗澡节"
+        ],
+        "classification": "similar_wording_distinct_rituals",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan sebagai tradisi berbeda. Jangan menyamakan hanya berdasarkan unsur kata 洗."
+      },
+      {
+        "id": "SEM-011",
+        "ids": [
+          "FT-014",
+          "FT-058",
+          "FT-090",
+          "FT-254"
+        ],
+        "names": [
+          "三月三",
+          "畲族三月三",
+          "黎族三月三节",
+          "仡佬族祭婆王节"
+        ],
+        "classification": "shared_calendar_date_distinct_communities_and_rituals",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas."
+      },
+      {
+        "id": "SEM-012",
+        "ids": [
+          "FT-003",
+          "FT-286",
+          "FT-287",
+          "FT-288",
+          "FT-289"
+        ],
+        "names": [
+          "端午节",
+          "西塞神舟会",
+          "罗店划龙船习俗",
+          "安海嗦啰嗹习俗",
+          "蒋村龙舟胜会"
+        ],
+        "classification": "parent_festival_and_local_dragon_boat_customs",
+        "confidence": "menengah-tinggi",
+        "recommendation": "Pertahankan masing-masing tradisi dan tautkan ke FT-003 sebagai konteks kalender."
+      },
+      {
+        "id": "SEM-013",
+        "ids": [
+          "FT-004",
+          "FT-296",
+          "FT-297"
+        ],
+        "names": [
+          "中秋节",
+          "中秋博饼",
+          "佛山秋色"
+        ],
+        "classification": "parent_festival_and_local_mid_autumn_customs",
+        "confidence": "menengah-tinggi",
+        "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004."
+      },
+      {
+        "id": "SEM-014",
+        "ids": [
+          "FT-006",
+          "FT-290"
+        ],
+        "names": [
+          "元宵节",
+          "闽西客家元宵节庆"
+        ],
+        "classification": "parent_festival_and_regional_variant",
+        "confidence": "tinggi",
+        "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006."
+      }
+    ],
+    "parent_or_local_relations": [
+      {
+        "id": "PARENT-001",
+        "ids": [
+          "FT-001",
+          "FT-303",
+          "FT-304",
+          "FT-305"
+        ],
+        "parent_name": "春节",
+        "classification": "parent_festival_and_local_customs",
+        "recommendation": "Pertahankan sebagai tradisi lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis."
+      },
+      {
+        "id": "PARENT-002",
+        "ids": [
+          "FT-006",
+          "FT-312"
+        ],
+        "parent_name": "元宵节",
+        "classification": "parent_festival_and_local_custom",
+        "recommendation": "Hubungkan ke 元宵节 dan pertahankan detail lokal jika dokumentasinya menunjukkan tradisi tersendiri."
+      },
+      {
+        "id": "PARENT-003",
+        "ids": [
+          "FT-007",
+          "FT-298",
+          "FT-299"
+        ],
+        "parent_name": "重阳节",
+        "classification": "parent_festival_and_local_customs",
+        "recommendation": "Pertahankan sebagai praktik lokal dan tautkan ke festival induk 重阳节."
+      },
+      {
+        "id": "PARENT-004",
+        "ids": [
+          "FT-009",
+          "FT-206",
+          "FT-273"
+        ],
+        "parent_name": "冬至",
+        "classification": "solar_term_and_local_ritual",
+        "recommendation": "Konsolidasikan FT-206 dan FT-273 sebagai satu identitas lokal; tautkan ke 冬至 sebagai konteks kalender."
+      },
+      {
+        "id": "PARENT-005",
+        "ids": [
+          "FT-014",
+          "FT-058",
+          "FT-220",
+          "FT-090"
+        ],
+        "parent_name": "三月三",
+        "classification": "shared_calendar_date_distinct_communities",
+        "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
+      },
+      {
+        "id": "PARENT-006",
+        "ids": [
+          "FT-003",
+          "FT-286",
+          "FT-287",
+          "FT-288",
+          "FT-289"
+        ],
+        "parent_name": "端午节",
+        "classification": "parent_festival_and_local_dragon_boat_customs",
+        "recommendation": "Pertahankan setiap tradisi lokal; tautkan ke FT-003 sebagai konteks festival kalender bila tanggal dan sumber entri mendukung."
+      },
+      {
+        "id": "PARENT-007",
+        "ids": [
+          "FT-004",
+          "FT-296",
+          "FT-297"
+        ],
+        "parent_name": "中秋节",
+        "classification": "parent_festival_and_local_mid_autumn_customs",
+        "recommendation": "Pertahankan tradisi lokal dan hubungkan ke FT-004 sebagai festival induk."
+      },
+      {
+        "id": "PARENT-008",
+        "ids": [
+          "FT-006",
+          "FT-290"
+        ],
+        "parent_name": "元宵节",
+        "classification": "parent_festival_and_regional_hakka_customs",
+        "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
+      }
+    ]
+  },
+  "operating_rules": [
+    "Jangan menghapus atau mengubah ID historis melalui register ini.",
+    "Duplikasi identitas yang terkonfirmasi dihitung sebagai satu identitas dalam inventaris aktif, tetapi seluruh ID sumber tetap dipertahankan.",
+    "Alias hanya disatukan bila komunitas, wilayah, inti ritual, dan sumber mendukung identitas yang sama.",
+    "Festival induk dan tradisi lokal yang memiliki dokumentasi serta ciri lokal mandiri tetap dicatat terpisah dan saling ditautkan.",
+    "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
+    "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
+  ],
+  "coverage_note": "Cakupan FT-001–FT-340 berarti semua 68 batch telah dipindai untuk nama literal. Audit semantik masih bertahap; register ini bukan sertifikasi bahwa seluruh kemungkinan hubungan telah ditemukan.",
+  "next_step": "Lanjutkan audit kelompok entri yang belum diperiksa semantik sebelum menetapkan kandidat FT-341–FT-345."
+}
