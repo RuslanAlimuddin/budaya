@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-271",
+      "kategori": "FT",
+      "hanzi": "特懋克节",
+      "hanzi_tradisional": null,
+      "pinyin": "tè mào kè jié",
+      "arti_harfiah": "Festival Besar Pandai Besi",
+      "makna": "特懋克 adalah perayaan terpenting masyarakat Jino di Xishuangbanna, Yunnan. Nama ini dijelaskan sebagai “festival pandai besi besar” dan memperingati arti penting pengetahuan serta penggunaan perkakas besi dalam kehidupan masyarakat. Perayaan juga menandai pergantian tahun dan datangnya musim persiapan pertanian.",
+      "asal_usul": "Menurut dokumentasi warisan budaya takbenda Tiongkok, dahulu tanggal festival ditentukan tiap desa berdasarkan keadaan alam oleh tetua yang disebut 卓巴. Tradisi tiga hari berpusat pada penghormatan terhadap genderang besar, rumah pandai besi, dan persiapan bercocok tanam. Pemerintah daerah kemudian menetapkan 6–8 Februari sebagai tanggal perayaan modern.",
+      "contoh": [
+        {
+          "hanzi": "特懋克节是基诺族最重要的传统节日。",
+          "pinyin": "tè mào kè jié shì jī nuò zú zuì zhòng yào de chuán tǒng jié rì",
+          "id": "Festival Temao ke adalah perayaan tradisional terpenting masyarakat Jino."
+        },
+        {
+          "hanzi": "节日期间，人们举行祭鼓仪式。",
+          "pinyin": "jié rì qī jiān rén men jǔ xíng jì gǔ yí shì",
+          "id": "Selama festival, masyarakat mengadakan ritual penghormatan genderang."
+        },
+        {
+          "hanzi": "第三天的活动与春耕准备有关。",
+          "pinyin": "dì sān tiān de huó dòng yǔ chūn gēng zhǔn bèi yǒu guān",
+          "id": "Kegiatan hari ketiga berkaitan dengan persiapan bercocok tanam musim semi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "特懋克节",
+          "pinyin": "tè mào kè jié",
+          "id": "Festival Temao ke."
+        },
+        {
+          "hanzi": "基诺族",
+          "pinyin": "jī nuò zú",
+          "id": "Masyarakat Jino."
+        },
+        {
+          "hanzi": "祭鼓",
+          "pinyin": "jì gǔ",
+          "id": "Ritual penghormatan genderang."
+        }
+      ],
+      "tema": [
+        "kerja",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rincian tiga hari: hari pertama祭鼓, hari kedua祭铁房, hari ketiga备耕. Tanggal tradisional dahulu tidak seragam; 6–8 Februari adalah penetapan modern. Upacara penyembelihan hewan disebut dalam sebagian dokumentasi lama, tetapi tidak dijadikan gambaran universal semua desa masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《特懋克节》https://www.ihchina.cn/project_details/26013.html；云南省民族宗教事务委员会《西双版纳州各族同胞欢庆“特懋克”节》https://mzzj.yn.gov.cn/html/2026/difangdongtai_0209/4062660.html；国家民委《基诺族风俗习惯》https://www.neac.gov.cn/seac/ztzl/jnz/fsxg.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "传统上按村寨物候择日；现代通常为公历2月6日至8日",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "第一天举行祭大鼓仪式（hari pertama mengadakan ritual penghormatan genderang besar）",
+        "第二天祭祀铁匠房和铁匠神（hari kedua memberi penghormatan kepada bengkel dan dewa pandai besi）",
+        "第三天举行备耕仪式，祈求丰收（hari ketiga mengadakan ritual persiapan pertanian dan memohon panen baik）",
+        "举行大鼓舞、打铁舞等传统歌舞（menampilkan tarian genderang besar dan tarian pandai besi）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "Nasi ketan sebagai makanan yang dikenal dalam perjamuan masyarakat setempat; bukan hidangan wajib yang dibuktikan untuk setiap desa."
+        },
+        {
+          "hanzi": "牛肉",
+          "pinyin": "niú ròu",
+          "id": "Daging sapi yang disebut dalam beberapa catatan perayaan; bentuk penyajiannya dapat berbeda."
+        },
+        {
+          "hanzi": "竹笋",
+          "pinyin": "zhú sǔn",
+          "id": "Rebung, salah satu hasil pangan lokal yang juga dijual dalam kegiatan festival masa kini."
+        }
+      ],
+      "makna_filosofis": "Festival ini mengingatkan masyarakat pada keterampilan teknologi yang mengubah kehidupan sehari-hari, sekaligus menghubungkan penghormatan terhadap leluhur dengan persiapan kerja pertanian.",
+      "variasi_daerah": "Berpusat pada masyarakat Jino di Jinuoshan, Jinghong, Prefektur Otonom Dai Xishuangbanna, Yunnan. Pelaksanaan dan tanggal historis berbeda antardesa; perayaan modern cenderung dipusatkan pada 6–8 Februari."
+    },
+    {
+      "id": "FT-272",
+      "kategori": "FT",
+      "hanzi": "泮村灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "pàn cūn dēng huì",
+      "arti_harfiah": "Festival Lampion Pan Village",
+      "makna": "泮村灯会 adalah tradisi arak-arakan lampion di Desa Pan, Kota Shuikou, Kaiping, Guangdong. Tiga lampion bunga besar diarak mengelilingi puluhan desa dengan iringan barongsai, liong, genderang, dan bendera. Festival ini menjadi sarana doa keselamatan dan kemakmuran serta memperkuat ikatan antardesa.",
+      "asal_usul": "Menurut catatan pemerintah Kaiping, tradisi ini bermula pada masa Dinasti Ming dan pertama kali diselenggarakan pada 1464. Kisah tentang lampion dan suara gaduh untuk membangunkan singa penjaga desa merupakan legenda asal-usul yang menjelaskan makna simbolis perayaan, bukan fakta sejarah yang dapat diverifikasi secara independen. Festival ini masuk daftar warisan budaya takbenda nasional pada 2008.",
+      "contoh": [
+        {
+          "hanzi": "泮村灯会每年在正月十三举行。",
+          "pinyin": "pàn cūn dēng huì měi nián zài zhēng yuè shí sān jǔ xíng",
+          "id": "Festival Lampion Pan Village diadakan setiap tanggal tiga belas bulan pertama lunar."
+        },
+        {
+          "hanzi": "村民抬着花灯巡游村庄。",
+          "pinyin": "cūn mín tái zhe huā dēng xún yóu cūn zhuāng",
+          "id": "Warga mengarak lampion bunga berkeliling desa."
+        },
+        {
+          "hanzi": "舞龙舞狮为节日增添了热闹气氛。",
+          "pinyin": "wǔ lóng wǔ shī wèi jié rì zēng tiān le rè nào qì fēn",
+          "id": "Pertunjukan liong dan barongsai menambah suasana meriah festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "泮村灯会",
+          "pinyin": "pàn cūn dēng huì",
+          "id": "Festival Lampion Pan Village."
+        },
+        {
+          "hanzi": "花灯",
+          "pinyin": "huā dēng",
+          "id": "Lampion hias."
+        },
+        {
+          "hanzi": "巡游",
+          "pinyin": "xún yóu",
+          "id": "Arak-arakan atau parade keliling."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Urutan upacara yang dicatat pemerintah setempat meliputi 扎灯, 送灯, 起灯, 舞灯, dan 打灯. Kisah lima gunung hewan dan singa yang tertidur harus dipahami sebagai legenda setempat. Tanggal tradisional adalah 正月十三.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "开平市人民政府《泮村灯会》https://www.kaiping.gov.cn/kpszfw/xwdt/ttxw/content/post_2790435.html；中国非物质文化遗产网《灯会（泮村灯会）》https://www.ihchina.cn/project_details/15111.html；开平市图书馆《泮村灯会》https://www.kaiping.gov.cn/kpswhgdlytyj/kptsg/btwh/kpfwzwhyc/content/post_2334557.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "扎制三个大型花灯（membuat tiga lampion bunga berukuran besar）",
+        "正月十二将花灯送至祖祠供奉（pada tanggal dua belas bulan pertama lunar, mengantar lampion ke balai leluhur）",
+        "正月十三举行起灯仪式并祭拜祖先（pada tanggal tiga belas mengadakan upacara mengangkat lampion dan menghormati leluhur）",
+        "由龙狮队伍陪同花灯巡游四十多个村庄（arak-arakan lampion mengunjungi lebih dari empat puluh desa dengan iringan liong dan barongsai）",
+        "巡游结束后举行打灯仪式，分取灯材寓意吉祥（setelah parade, bahan lampion dibagikan sebagai simbol keberuntungan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "Kue beras ketan yang lazim pada perayaan Tahun Baru di Tiongkok selatan; tidak dipastikan sebagai sajian khusus festival ini."
+        },
+        {
+          "hanzi": "糖果",
+          "pinyin": "táng guǒ",
+          "id": "Permen yang umum disajikan kepada tamu pada perayaan."
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "id": "Teh untuk menjamu tamu dan peserta; bukan makanan ritual khusus."
+        }
+      ],
+      "makna_filosofis": "Arak-arakan lampion menjadi lambang doa keselamatan dan kesejahteraan. Kegiatan bersama dari persiapan hingga parade mempererat kerja sama antardesa dan menjaga kesinambungan tradisi.",
+      "variasi_daerah": "Berpusat di Pan Village, Shuikou, Kaiping, Jiangmen, Guangdong. Tiga lampion besar dan rute parade dapat disesuaikan menurut pengaturan komunitas dan penyelenggara."
+    },
+    {
+      "id": "FT-273",
+      "kategori": "FT",
+      "hanzi": "三门祭冬",
+      "hanzi_tradisional": null,
+      "pinyin": "sān mén jì dōng",
+      "arti_harfiah": "Ritual Penghormatan Musim Dingin Sanmen",
+      "makna": "三门祭冬 adalah ritual masyarakat di Kabupaten Sanmen, Taizhou, Zhejiang, yang dilaksanakan saat titik balik matahari musim dingin (冬至). Keluarga besar dan komunitas desa melakukan penghormatan kepada langit dan leluhur, upacara penghormatan kepada orang lanjut usia, serta jamuan bagi para tetua. Tradisi ini telah berlangsung lebih dari 700 tahun menurut dokumentasi daerah.",
+      "asal_usul": "Tradisi berkembang di desa-desa yang memiliki ikatan klan kuat. Salah satu rangkaian khasnya adalah mengambil air mata air yang mengalir terus-menerus dari pegunungan sehari sebelum 冬至, lalu membawanya ke balai leluhur untuk keperluan ritual. Tradisi ini masuk daftar warisan budaya takbenda nasional pada 2014 dan berkaitan dengan pengakuan internasional terhadap 24 istilah matahari.",
+      "contoh": [
+        {
+          "hanzi": "三门祭冬在冬至举行。",
+          "pinyin": "sān mén jì dōng zài dōng zhì jǔ xíng",
+          "id": "Ritual Sanmen Jidong dilaksanakan pada hari Dongzhi."
+        },
+        {
+          "hanzi": "族人提前一天去山中取水。",
+          "pinyin": "zú rén tí qián yì tiān qù shān zhōng qǔ shuǐ",
+          "id": "Anggota klan pergi mengambil air di gunung sehari sebelumnya."
+        },
+        {
+          "hanzi": "老人们一起参加冬至宴。",
+          "pinyin": "lǎo rén men yì qǐ cān jiā dōng zhì yàn",
+          "id": "Para tetua bersama-sama menghadiri jamuan Dongzhi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三门祭冬",
+          "pinyin": "sān mén jì dōng",
+          "id": "Ritual Jidong Sanmen."
+        },
+        {
+          "hanzi": "冬至",
+          "pinyin": "dōng zhì",
+          "id": "Titik balik matahari musim dingin."
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "Ritual penghormatan leluhur."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian upacara dan skala pelaksanaan berbeda antardesa. Penjelasan tentang air yang melambangkan kesinambungan keturunan adalah makna simbolis yang dicatat dalam tradisi keluarga, bukan klaim ilmiah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "浙江省地方志《品读三门——民俗三门》https://dfz.zj.gov.cn/zlyz/ossfs/h5/DQ-K-331000-2021-001-0503/files/basic-html/page15.html；浙江省社会科学界联合会《寻味二十四节气·冬至》https://www.zjskw.gov.cn/art/2024/8/15/art_1229516293_60162.html；台州市委党史研究室《三门亭旁镇杨家村入选省级民俗村》https://tzsz.zjtz.gov.cn/art/2023/6/21/art_1229142710_58905354.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "冬至（冬季至日；公历通常为12月21日至23日之间）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "冬至前一天到山中取长流水（sehari sebelum Dongzhi mengambil air yang mengalir terus dari mata air pegunungan）",
+        "举行祷天、祭祖和祝寿仪式（mengadakan doa kepada langit, penghormatan leluhur, dan upacara ulang tahun）",
+        "举行敬老礼并设老人宴（memberi penghormatan kepada orang lanjut usia dan mengadakan jamuan khusus tetua）",
+        "安排祝寿戏及相关民俗表演（menyelenggarakan pertunjukan tradisional untuk memeriahkan penghormatan）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "冬至圆",
+          "pinyin": "dōng zhì yuán",
+          "id": "Bola atau kue bulat dari tepung beras ketan yang disantap saat Dongzhi."
+        },
+        {
+          "hanzi": "年糕",
+          "pinyin": "nián gāo",
+          "id": "Kue beras ketan yang dikenal dalam tradisi musim dingin setempat."
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "id": "Ikan sebagai bagian dari hidangan persembahan atau jamuan di sejumlah komunitas; jenisnya dapat berbeda."
+        }
+      ],
+      "makna_filosofis": "Ritual ini menyatukan rasa syukur kepada alam, penghormatan kepada leluhur, dan kepedulian terhadap generasi tua. Pengambilan air yang mengalir terus menjadi lambang kesinambungan keluarga.",
+      "variasi_daerah": "Terutama terdokumentasi di desa-desa klan Kabupaten Sanmen, seperti Yangjia di Tingpang, Shangye, Xuanzhu, dan Xiaopu. Rangkaian yang paling lengkap tercatat di Desa Yangjia."
+    },
+    {
+      "id": "FT-274",
+      "kategori": "FT",
+      "hanzi": "佤族木鼓节",
+      "hanzi_tradisional": null,
+      "pinyin": "wǎ zú mù gǔ jié",
+      "arti_harfiah": "Festival Genderang Kayu Masyarakat Wa",
+      "makna": "木鼓节 adalah perayaan masyarakat Wa yang berkaitan dengan genderang kayu, benda sakral yang memiliki fungsi ritual dan sosial. Dalam kalender tradisi Wa, bulan 格瑞月, kira-kira bertepatan dengan Desember, dahulu menjadi masa pelaksanaan kegiatan menarik atau membawa genderang kayu bersama-sama oleh satu desa. Genderang digunakan untuk ritual, menyampaikan tanda bahaya, mengumpulkan warga, dan kegiatan hiburan.",
+      "asal_usul": "Asal-usul festival dikaitkan dalam dokumentasi warisan budaya dengan penghormatan totem leluhur pada masyarakat matrilineal. Setiap desa Wa secara tradisional memiliki rumah genderang untuk menyimpan dan menghormati genderang kayu. Catatan kalender budaya menyebut tradisi tahunan, tetapi bentuk dan waktu pelaksanaannya dapat berbeda antarkomunitas.",
+      "contoh": [
+        {
+          "hanzi": "木鼓节是佤族的重要传统节日。",
+          "pinyin": "mù gǔ jié shì wǎ zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Genderang Kayu adalah perayaan tradisional penting masyarakat Wa."
+        },
+        {
+          "hanzi": "木鼓在佤族文化中具有重要意义。",
+          "pinyin": "mù gǔ zài wǎ zú wén huà zhōng jù yǒu zhòng yào yì yì",
+          "id": "Genderang kayu memiliki arti penting dalam budaya Wa."
+        },
+        {
+          "hanzi": "村民围绕木鼓跳舞。",
+          "pinyin": "cūn mín wéi rào mù gǔ tiào wǔ",
+          "id": "Warga desa menari mengelilingi genderang kayu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木鼓节",
+          "pinyin": "mù gǔ jié",
+          "id": "Festival Genderang Kayu."
+        },
+        {
+          "hanzi": "木鼓房",
+          "pinyin": "mù gǔ fáng",
+          "id": "Rumah penyimpanan genderang kayu."
+        },
+        {
+          "hanzi": "祭祀",
+          "pinyin": "jì sì",
+          "id": "Ritual penghormatan atau persembahan."
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "格瑞月 kira-kira bertepatan dengan Desember menurut kalender Gregorian, tetapi jangan mengubahnya menjadi tanggal tetap untuk seluruh komunitas Wa. Entri ini membahas festival木鼓节, bukan menyamakan seluruh pertunjukan木鼓舞 dengan satu perayaan tunggal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》https://www.ihchina.cn/project_details/18325.html；中国非物质文化遗产网《木鼓舞（沧源佤族木鼓舞）》https://www.ihchina.cn/project_details/12965.html",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "佤历“格瑞月”（约相当于公历12月；具体活动依社区习惯）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "在村寨中举行拉木鼓活动（mengadakan kegiatan menarik atau membawa genderang kayu di desa）",
+        "将木鼓安置或供奉于木鼓房（menempatkan dan menghormati genderang kayu di rumah genderang）",
+        "敲击木鼓并举行祭祀仪式（memukul genderang kayu dan mengadakan ritual penghormatan）",
+        "村民围绕木鼓歌场唱歌跳舞（warga bernyanyi dan menari di arena genderang kayu）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "稀饭",
+          "pinyin": "xī fàn",
+          "id": "Bubur sebagai makanan sederhana dalam jamuan komunitas; tidak dipastikan sebagai hidangan khusus festival."
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "id": "Nasi sebagai makanan pokok masyarakat setempat."
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "Daging ayam yang umum dalam jamuan masyarakat; tidak dinyatakan sebagai persembahan wajib."
+        }
+      ],
+      "makna_filosofis": "Genderang kayu menyatukan fungsi spiritual dan sosial: menghubungkan masyarakat dengan leluhur menurut kepercayaan setempat, sekaligus menjadi sarana komunikasi dan pengumpulan warga.",
+      "variasi_daerah": "Terdapat pada komunitas Wa di Yunnan, khususnya dokumentasi budaya Cangyuan. Sumber kalender budaya menyebut tradisi 木鼓节 secara umum; bentuk pertunjukan dan ritual genderang kayu bervariasi antardesa."
+    },
+    {
+      "id": "FT-275",
+      "kategori": "FT",
+      "hanzi": "米阔勒节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǐ kuò lè jié",
+      "arti_harfiah": "Festival Mi Kuo Le",
+      "makna": "米阔勒节 adalah perayaan masyarakat Ewenki di kawasan aliran Sungai Morgele, Mongolia Dalam. Perayaan ini berkaitan dengan kehidupan peternakan dan menandai keberhasilan penggembalaan serta pertambahan ternak selama setahun. Hari perayaan juga menjadi kesempatan keluarga dan kerabat berkumpul setelah pekerjaan penting di padang rumput.",
+      "asal_usul": "Menurut Komisi Urusan Etnis Nasional Tiongkok, masyarakat penggembala merayakan 米阔勒 pada bulan kelima setiap tahun. Kegiatan utamanya berkaitan dengan penandaan dan pengelolaan ternak, termasuk memberi cap dan mengatur ternak muda. Jamuan bersama menjadi bentuk penghargaan atas kerja yang dilakukan warga.",
+      "contoh": [
+        {
+          "hanzi": "米阔勒节是鄂温克族的传统节日。",
+          "pinyin": "mǐ kuò lè jié shì è wēn kè zú de chuán tǒng jié rì",
+          "id": "Festival Mikuele adalah perayaan tradisional masyarakat Ewenki."
+        },
+        {
+          "hanzi": "牧民在节日期间照料牲畜。",
+          "pinyin": "mù mín zài jié rì qī jiān zhào liào shēng chù",
+          "id": "Para penggembala merawat ternak selama festival."
+        },
+        {
+          "hanzi": "大家聚在一起庆祝牧业丰收。",
+          "pinyin": "dà jiā jù zài yì qǐ qìng zhù mù yè fēng shōu",
+          "id": "Semua orang berkumpul untuk merayakan keberhasilan peternakan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "米阔勒节",
+          "pinyin": "mǐ kuò lè jié",
+          "id": "Festival Mikuele."
+        },
+        {
+          "hanzi": "鄂温克族",
+          "pinyin": "è wēn kè zú",
+          "id": "Masyarakat Ewenki."
+        },
+        {
+          "hanzi": "牧业",
+          "pinyin": "mù yè",
+          "id": "Peternakan atau usaha penggembalaan."
+        }
+      ],
+      "tema": [
+        "hewan",
+        "kerja",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Komisi Urusan Etnis Nasional secara khusus menempatkan tradisi ini di lembah Sungai Morgele dan pada bulan kelima. Jangan menyamakan 米阔勒节 dengan perayaan lain masyarakat Ewenki yang memakai nama atau tujuan berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "国家民族事务委员会《鄂温克族风俗习惯》https://www.neac.gov.cn/seac/ztzl/ewkz/fsxg.shtml",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "农历五月（sumber menyebut bulan kelima, tanpa menetapkan tanggal tunggal）",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "在牧场举行牲畜管理和标记活动（melakukan pengelolaan dan pemberian tanda pada ternak di padang penggembalaan）",
+        "为羊羔等幼畜进行标记和照料（memberi tanda dan merawat anak ternak seperti anak domba）",
+        "牧民展示骑马、套马等牧业技能（penggembala memperlihatkan keterampilan berkuda dan menangkap kuda dengan laso）",
+        "各家准备食品，招待共同劳动的亲友（keluarga menyiapkan makanan untuk menjamu kerabat dan peserta kerja bersama）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "Daging rebus yang dimakan dengan tangan, dikenal dalam tradisi pangan masyarakat penggembala Mongolia Dalam."
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "Teh susu yang umum dalam budaya pangan masyarakat penggembala."
+        },
+        {
+          "hanzi": "奶制品",
+          "pinyin": "nǎi zhì pǐn",
+          "id": "Produk olahan susu yang menjadi bagian dari pola makan peternak; bukan hidangan ritual khusus yang dipastikan."
+        }
+      ],
+      "makna_filosofis": "Festival ini menegaskan hubungan antara kesejahteraan masyarakat penggembala dan kesehatan ternak. Kegiatan bersama memperlihatkan bahwa pekerjaan peternakan juga menjadi ruang solidaritas, pertukaran keterampilan, dan perayaan hasil kerja.",
+      "variasi_daerah": "Tercatat pada masyarakat Ewenki di lembah Sungai Morgele, Mongolia Dalam. Tradisi ini bersifat regional dan tidak mewakili seluruh komunitas Ewenki."
+    }
+  ]
+}
