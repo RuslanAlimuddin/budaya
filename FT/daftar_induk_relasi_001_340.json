@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "04f30ce0cf0a3cf94189cf2e2e4c5cdd6bd8381a"
+    "sha": "f45a5f234c35b0af045c2eb8e9db87cb6de773ad"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -378,15 +378,17 @@
         "id": "SEM-010",
         "ids": [
           "FT-251",
-          "FT-113"
+          "FT-113",
+          "FT-106"
         ],
         "names": [
           "瑶族洗泥节",
-          "水族洗澡节"
+          "水族洗澡节",
+          "藏族沐浴节"
         ],
         "classification": "similar_wording_distinct_rituals",
         "confidence": "tinggi",
-        "recommendation": "Pertahankan sebagai tradisi berbeda. Jangan menyamakan hanya berdasarkan unsur kata 洗."
+        "recommendation": "Pertahankan FT-251, FT-113, dan FT-106 sebagai tradisi lokal yang berbeda. Hubungkan hanya melalui tema mandi atau pembersihan tubuh; jangan menyatukan identitas festival, kalender, komunitas, atau penjelasan khasiat air."
       },
       {
         "id": "SEM-011",
@@ -931,8 +933,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 201,
-    "semantic_review_status": "targeted_semantic_review_extended_through_FT-100_with_gaps"
+    "reviewed_id_count": 206,
+    "semantic_review_status": "targeted_semantic_review_extended_through_FT-106_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -942,6 +944,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 201 dari 340 ID tercatat telah diperiksa satu per satu. FT-096, FT-098, FT-099, FT-100 baru diperiksa; FT-097 sebelumnya telah diperiksa. Masih ada 139 ID belum diperiksa. Ini bukan sertifikasi audit menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, dimulai dari FT-102; prioritaskan hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 206 dari 340 ID tercatat telah diperiksa satu per satu. FT-102–FT-106 baru ditelaah; 134 ID masih belum diperiksa. Ini bukan sertifikasi audit menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, dimulai dari FT-109; FT-107 dan FT-108 telah diperiksa sebelumnya."
 }
