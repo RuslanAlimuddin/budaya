@@ -207,23 +207,6 @@
       "arti_harfiah": "Perayaan aula nyanyian masyarakat Yao.",
       "makna": "Perayaan besar masyarakat Pai Yao di Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong. Perayaan menggabungkan penghormatan leluhur, ingatan sejarah, syukur atas panen, pertunjukan tari dan nyanyian, serta pertemuan sosial antarkeluarga dan kaum muda.",
       "asal_usul": "Catatan sejarah yang dikutip dalam dokumentasi warisan budaya menyebut bentuk lengkap 耍歌堂 telah ada pada masa Hongwu Dinasti Ming. Tradisi ini diwariskan di desa-desa Pai Yao Liannan dan menjadi sarana mengingat leluhur, sejarah komunitas, serta merayakan hasil panen. Tanggalnya berkaitan dengan peringatan 盘古王婆 pada bulan lunar kesepuluh.",
-      "conto例": [
-        {
-          "hanzi": "瑶族耍歌堂是连南排瑶的重要传统活动。",
-          "pinyin": "yáo zú shuǎ gē táng shì lián nán pái yáo de zhòng yào chuán tǒng huó dòng",
-          "id": "Festival nyanyian Yao merupakan tradisi penting masyarakat Pai Yao di Liannan."
-        },
-        {
-          "hanzi": "人们在歌堂里唱瑶歌、跳长鼓舞。",
-          "pinyin": "rén men zài gē táng lǐ chàng yáo gē tiào cháng gǔ wǔ",
-          "id": "Orang-orang menyanyikan lagu Yao dan menarikan tari genderang panjang di tempat perayaan."
-        },
-        {
-          "hanzi": "年轻人借节日交流感情。",
-          "pinyin": "nián qīng rén jiè jié rì jiāo liú gǎn qíng",
-          "id": "Kaum muda menggunakan perayaan untuk menjalin hubungan dan berinteraksi."
-        }
-      ],
       "kata_kunci": [
         {
           "hanzi": "排瑶",
@@ -294,7 +277,24 @@
         }
       ],
       "makna_filosofis": "耍歌堂 menyatukan ingatan leluhur, sejarah kelompok, rasa syukur atas panen, pewarisan lagu, dan hubungan sosial. Pertemuan pemuda melalui nyanyian merupakan fungsi sosial yang tercatat, bukan satu-satunya tujuan perayaan.",
-      "variasi_daerah": "Tradisi yang dimaksud adalah Pai Yao di Liannan, Qingyuan, Guangdong, terutama enam wilayah Sanpai, Woshui, Daping, Xiangping, Sanjiang, dan kawasan Nangang. Bentuk besar dan kecil berbeda durasi serta frekuensi; jadwal desa dapat berbeda."
+      "variasi_daerah": "Tradisi yang dimaksud adalah Pai Yao di Liannan, Qingyuan, Guangdong, terutama enam wilayah Sanpai, Woshui, Daping, Xiangping, Sanjiang, dan kawasan Nangang. Bentuk besar dan kecil berbeda durasi serta frekuensi; jadwal desa dapat berbeda.",
+      "contoh": [
+        {
+          "hanzi": "瑶族耍歌堂是连南排瑶的重要传统活动。",
+          "pinyin": "yáo zú shuǎ gē táng shì lián nán pái yáo de zhòng yào chuán tǒng huó dòng",
+          "id": "Festival nyanyian Yao merupakan tradisi penting masyarakat Pai Yao di Liannan."
+        },
+        {
+          "hanzi": "人们在歌堂里唱瑶歌、跳长鼓舞。",
+          "pinyin": "rén men zài gē táng lǐ chàng yáo gē tiào cháng gǔ wǔ",
+          "id": "Orang-orang menyanyikan lagu Yao dan menarikan tari genderang panjang di tempat perayaan."
+        },
+        {
+          "hanzi": "年轻人借节日交流感情。",
+          "pinyin": "nián qīng rén jiè jié rì jiāo liú gǎn qíng",
+          "id": "Kaum muda menggunakan perayaan untuk menjalin hubungan dan berinteraksi."
+        }
+      ]
     },
     {
       "id": "FT-089",
