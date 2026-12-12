@@ -1,0 +1,478 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-336",
+      "kategori": "FT",
+      "hanzi": "陈靖姑信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "chén jìng gū xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan rakyat kepada Chen Jinggu.",
+      "makna": "Tradisi penghormatan kepada 陈靖姑, yang juga dikenal sebagai 临水夫人, terutama berkembang di wilayah Gutian dan Fuzhou, Fujian. Praktiknya mencakup penghormatan di kuil, ritual 请香接火, dan kegiatan komunitas yang berkaitan dengan harapan keselamatan keluarga serta perlindungan ibu dan anak.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok mencatat bahwa tradisi ini berakar pada penghormatan rakyat kepada Chen Jinggu dan berkembang sejak masa Song, kemudian meluas pada masa Ming dan Qing. Riwayat hidup Chen Jinggu dalam tradisi lokal memadukan catatan sejarah, penghormatan keagamaan, dan legenda; unsur naratifnya tidak seluruhnya dapat diperlakukan sebagai fakta sejarah.",
+      "contoh": [
+        {
+          "hanzi": "陈靖姑信俗在福建古田流传。",
+          "pinyin": "chén jìng gū xìn sú zài fú jiàn gǔ tián liú chuán",
+          "id": "Tradisi kepercayaan Chen Jinggu diwariskan di Gutian, Fujian."
+        },
+        {
+          "hanzi": "信众到临水宫进香。",
+          "pinyin": "xìn zhòng dào lín shuǐ gōng jìn xiāng",
+          "id": "Para penganut datang ke Kuil Linshui untuk bersembahyang dan membawa dupa."
+        },
+        {
+          "hanzi": "请香接火是重要的民俗仪式。",
+          "pinyin": "qǐng xiāng jiē huǒ shì zhòng yào de mín sú yí shì",
+          "id": "Ritual mengambil dupa dan api suci merupakan praktik adat yang penting."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "临水夫人",
+          "pinyin": "lín shuǐ fū rén",
+          "id": "Gelar kehormatan Chen Jinggu dalam tradisi kepercayaan setempat."
+        },
+        {
+          "hanzi": "请香接火",
+          "pinyin": "qǐng xiāng jiē huǒ",
+          "id": "Ritual membawa pulang dupa dan api dari kuil asal sebagai lambang kesinambungan pemujaan."
+        },
+        {
+          "hanzi": "夫人社",
+          "pinyin": "fū rén shè",
+          "id": "Kelompok komunitas yang berkumpul untuk mengikuti kegiatan penghormatan kepada Linshui Furen."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan penghormatan berlangsung sepanjang tahun, sedangkan rangkaian yang paling ramai berkaitan dengan bulan kelahiran Chen Jinggu pada bulan pertama kalender lunar. Sumber tidak menetapkan satu tanggal-hari tunggal yang berlaku untuk semua komunitas; tanggal_lunar karena itu dibiarkan null. Praktik di berbagai kuil dan komunitas dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（陈靖姑信俗）》 https://www.ihchina.cn/project_details/15147.html；福州市人民政府《陈靖姑信俗》 https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/msfq/201308/t20130809_129762.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Januari–Februari untuk bulan pertama kalender lunar",
+      "asal_usul_legenda": "Versi populer: kisah Chen Jinggu menceritakan bahwa ia memohon hujan untuk menolong masyarakat yang mengalami kekeringan dan kemudian dihormati sebagai 临水夫人. Rincian kisah tersebut merupakan bagian dari tradisi kepercayaan dan legenda setempat, bukan seluruhnya fakta sejarah yang dapat diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "到古田临水宫朝拜并举行祭祀（berkunjung dan bersembahyang di Kuil Linshui）",
+          "daerah": "福建省宁德市古田县"
+        },
+        {
+          "kegiatan": "举行请香接火仪俗（melaksanakan ritual mengambil dupa dan api dari kuil asal untuk dibawa ke komunitas masing-masing）",
+          "daerah": "古田临水宫及各地分庙"
+        },
+        {
+          "kegiatan": "农历正月组织夫人社成员参加诞辰月活动（kelompok komunitas mengikuti kegiatan pada bulan penghormatan kelahiran）",
+          "daerah": "福建省古田县及相关信众社区"
+        },
+        {
+          "kegiatan": "结合道教科仪、民间音乐、戏曲和舞蹈举行庆典（menggabungkan tata ritual Tao, musik rakyat, opera, dan tari dalam perayaan）",
+          "daerah": "福建省福州、古田及各地分庙"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "福州鱼丸",
+          "pinyin": "fú zhōu yú wán",
+          "id": "Bakso ikan khas Fuzhou; dicantumkan sebagai kuliner daerah, bukan hidangan wajib ritual.",
+          "daerah": "福建省福州市"
+        },
+        {
+          "hanzi": "佛跳墙",
+          "pinyin": "fó tiào qiáng",
+          "id": "Hidangan rebus mewah khas Fujian; merupakan kuliner regional dan bukan persembahan khusus yang diwajibkan dalam tradisi ini.",
+          "daerah": "福建省福州市"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan bagaimana komunitas mengungkapkan harapan akan keselamatan keluarga, perlindungan ibu dan anak, serta hubungan sosial melalui ritual bersama. Makna tersebut dijelaskan sebagai nilai budaya yang dilekatkan masyarakat pada tradisi, bukan sebagai klaim bahwa ritual menjamin hasil tertentu.",
+      "variasi_daerah": "Pusat penting tradisi berada di Gutian, Fujian, sementara penghormatan kepada Chen Jinggu juga berkembang di Fuzhou, Taiwan, Hong Kong, Makau, dan komunitas Tionghoa perantauan. Tata ritual dan waktu kegiatan dapat berbeda antar-kuil; kegiatan 请香接火 merupakan salah satu praktik yang menonjol."
+    },
+    {
+      "id": "FT-337",
+      "kategori": "FT",
+      "hanzi": "千童信子节",
+      "hanzi_tradisional": null,
+      "pinyin": "qiān tóng xìn zi jié",
+      "arti_harfiah": "Festival Penghormatan kepada Seribu Anak.",
+      "makna": "Tradisi peringatan dan ritual masyarakat di wilayah Yanshan, Hebei, yang mengenang kisah sekelompok anak laki-laki dan perempuan yang menurut legenda dibawa Xu Fu menyeberangi laut. Festival ini memadukan ritual penghormatan, arak-arakan, pertunjukan rakyat, dan ingatan kolektif masyarakat setempat.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok mencatat 千童信子节 sebagai tradisi di Kabupaten Yanshan, Hebei, yang dikaitkan dengan kisah Xu Fu membawa anak-anak menyeberangi laut pada masa Qin. Hubungan langsung antara legenda tersebut dan peristiwa sejarah perlu dibedakan: festival merupakan tradisi memori masyarakat, sedangkan rincian kisah asalnya tidak seluruhnya dapat dipastikan sebagai fakta sejarah.",
+      "contoh": [
+        {
+          "hanzi": "千童信子节流传于河北盐山。",
+          "pinyin": "qiān tóng xìn zi jié liú chuán yú hé běi yán shān",
+          "id": "Festival Qiántóng Xìnzi diwariskan di Yanshan, Hebei."
+        },
+        {
+          "hanzi": "人们举行祭祀和街头巡游。",
+          "pinyin": "rén men jǔ xíng jì sì hé jiē tóu xún yóu",
+          "id": "Masyarakat mengadakan ritual penghormatan dan arak-arakan di jalan."
+        },
+        {
+          "hanzi": "信子表演融合了民间艺术。",
+          "pinyin": "xìn zi biǎo yǎn róng hé le mín jiān yì shù",
+          "id": "Pertunjukan Xinzi memadukan berbagai kesenian rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "信子",
+          "pinyin": "xìn zi",
+          "id": "Nama tradisi dan bentuk pertunjukan arak-arakan bertingkat yang menjadi ciri festival."
+        },
+        {
+          "hanzi": "千童城",
+          "pinyin": "qiān tóng chéng",
+          "id": "Nama tempat historis yang dikaitkan dalam narasi lokal dengan kisah seribu anak."
+        },
+        {
+          "hanzi": "徐福",
+          "pinyin": "xú fú",
+          "id": "Tokoh yang dalam kisah tradisional dikaitkan dengan pelayaran membawa anak-anak ke seberang laut."
+        }
+      ],
+      "tema": [
+        "anak",
+        "cerita_rakyat",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival utama 千童信子节 menurut dokumentasi resmi berlangsung pada tahun 甲子 dalam siklus kalender干支, pada tanggal 28 bulan ketiga lunar. Pada tahun lain, tanggal 28 bulan ketiga dapat diadakan kegiatan penghormatan biasa; jangan menyamakan kegiatan tahunan tersebut dengan penyelenggaraan festival besar dalam siklus 甲子.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（千童信子节）》 https://www.ihchina.cn/project_details/15143.html；中国非物质文化遗产网《千童信子节：穿越两千年的召唤》 https://www.ihchina.cn/project_details/10985/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月廿八",
+      "tanggal_masehi_kira_kira": "berubah setiap tahun; tanggal lunar 28 bulan ketiga",
+      "asal_usul_legenda": "Versi populer: masyarakat mengisahkan bahwa Xu Fu membawa anak-anak laki-laki dan perempuan berlayar ke arah timur dan tidak kembali. Keluarga yang ditinggalkan kemudian mengenang mereka melalui ritual pemanggilan dan penghormatan. Kisah ini merupakan narasi asal-usul yang hidup dalam ingatan lokal; rincian legenda tidak boleh dinyatakan sebagai bukti sejarah tanpa verifikasi tersendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在开化寺千童碑、千童殿举行开祭仪式（membuka rangkaian ritual di monumen dan aula Qiantong, Kuil Kaihua）",
+          "daerah": "河北省沧州市盐山县千童镇"
+        },
+        {
+          "kegiatan": "由参与者抬着高架信子沿街巡游（peserta mengangkat struktur Xinzi tinggi dalam arak-arakan jalanan）",
+          "daerah": "河北省盐山县千童镇"
+        },
+        {
+          "kegiatan": "信子高台上安排儿童进行主题造型表演（anak-anak menampilkan formasi bertema di panggung tinggi Xinzi）",
+          "daerah": "河北省盐山县千童镇"
+        },
+        {
+          "kegiatan": "结合舞狮、高跷、旱船、竹马和秧歌等民间表演（menggabungkan barongsai, egrang, perahu kering, kuda bambu, dan Yangge）",
+          "daerah": "河北省盐山县千童镇"
+        },
+        {
+          "kegiatan": "祭仪队伍沿传统街道行进并表达对远行者的追念（rombongan ritual melewati jalan tradisional untuk mengenang mereka yang pergi jauh）",
+          "daerah": "河北省盐山县千童镇"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "沧州火锅鸡",
+          "pinyin": "cāng zhōu huǒ guō jī",
+          "id": "Hidangan ayam berkuah pedas yang dikenal di wilayah Cangzhou; kuliner regional, bukan makanan ritual khusus festival.",
+          "daerah": "河北省沧州市"
+        },
+        {
+          "hanzi": "金丝小枣",
+          "pinyin": "jīn sī xiǎo zǎo",
+          "id": "Kurma kecil manis yang dikenal sebagai hasil pertanian khas wilayah Cangzhou; bukan persembahan wajib festival.",
+          "daerah": "河北省沧州市"
+        }
+      ],
+      "makna_filosofis": "Festival ini mengekspresikan ingatan kolektif, kerinduan keluarga, dan penghormatan kepada generasi yang hilang dalam cerita masyarakat. Pertunjukan bersama juga memperkuat identitas lokal dan kesinambungan kesenian rakyat.",
+      "variasi_daerah": "Tradisi ini berpusat di wilayah Qiantong, Kabupaten Yanshan, Hebei. Bentuk dan skala penyelenggaraan dapat berubah menurut periode sejarah; sumber resmi membedakan festival besar dalam siklus 甲子 dari kegiatan penghormatan yang dilakukan pada tahun-tahun lain."
+    },
+    {
+      "id": "FT-338",
+      "kategori": "FT",
+      "hanzi": "石浦-富岗如意信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "shí pǔ — fù gǎng rú yì xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan Ruyi Shipu–Fugang.",
+      "makna": "Tradisi kepercayaan rakyat yang menghubungkan komunitas nelayan Sh pu di Xiangshan, Zhejiang, dengan komunitas Fugang di Taitung, Taiwan. Kedua komunitas menghormati 如意娘娘 sebagai figur pelindung keselamatan di laut; hubungan ritual dan kunjungan timbal balik menjadi bagian penting dari praktik budaya ini.",
+      "asal_usul": "Dokumentasi resmi menyebut bahwa masyarakat nelayan di Sh pu dan Fugang sama-sama menghormati 如意娘娘. Tradisi ini berkembang sebagai praktik kepercayaan lokal, dan hubungan lintas selat antara kedua komunitas menjadi semakin khas dalam kondisi sejarah ketika hubungan daratan dan Taiwan terpisah. Kisah tentang asal-usul figur 如意娘娘 disampaikan sebagai tradisi kepercayaan, bukan fakta sejarah yang seluruh rinciannya telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "石浦和富岗都流传如意信俗。",
+          "pinyin": "shí pǔ hé fù gǎng dōu liú chuán rú yì xìn sú",
+          "id": "Tradisi kepercayaan Ruyi diwariskan di Sh pu dan Fugang."
+        },
+        {
+          "hanzi": "渔民祈求出海平安。",
+          "pinyin": "yú mín qí qiú chū hǎi píng ān",
+          "id": "Para nelayan memohon keselamatan saat melaut."
+        },
+        {
+          "hanzi": "两地社区保持迎亲和省亲的传统。",
+          "pinyin": "liǎng dì shè qū bǎo chí yíng qīn hé xǐng qīn de chuán tǒng",
+          "id": "Komunitas di kedua tempat mempertahankan tradisi menyambut dan mengunjungi kerabat secara simbolis."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "如意娘娘",
+          "pinyin": "rú yì niáng niáng",
+          "id": "Figur perempuan yang dihormati dalam tradisi kepercayaan Sh pu–Fugang."
+        },
+        {
+          "hanzi": "迎亲",
+          "pinyin": "yíng qīn",
+          "id": "Ritual penyambutan yang dalam tradisi ini menjadi bagian dari hubungan simbolis antarkomunitas."
+        },
+        {
+          "hanzi": "省亲",
+          "pinyin": "xǐng qīn",
+          "id": "Kunjungan untuk menemui kerabat; dalam konteks ini merujuk pada kunjungan ritual timbal balik."
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "persahabatan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menjelaskan hubungan ritual antara Sh pu di Kabupaten Xiangshan, Zhejiang, dan Fugang di Taitung, Taiwan, tetapi tidak menetapkan satu tanggal lunar yang berlaku tetap bagi semua kegiatan. Tanggal_lunar dibiarkan null; jadwal kunjungan dan kegiatan dapat ditentukan oleh komunitas terkait.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（石浦-富岗如意信俗）》 https://www.ihchina.cn/project_details/15145.html；国务院《关于公布第二批国家级非物质文化遗产名录和第一批国家级非物质文化遗产扩展项目名录的通知》 https://www.ihchina.cn/project_details/11664",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: masyarakat nelayan menghormati 如意娘娘 sebagai figur pelindung keselamatan di laut. Sumber resmi menjelaskan keberadaan kepercayaan dan hubungan komunitas, tetapi tidak memberikan satu cerita legenda terperinci yang dapat dipastikan sebagai asal tunggal tradisi ini.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在石浦渔山渔村举行祭拜如意娘娘的活动（mengadakan penghormatan kepada Ruyi Niangniang di komunitas nelayan Sh pu）",
+          "daerah": "浙江省宁波市象山县石浦镇渔山渔村"
+        },
+        {
+          "kegiatan": "台湾富岗社区举行相应的祭祀和信俗活动（mengadakan kegiatan penghormatan terkait di komunitas Fugang）",
+          "daerah": "台湾省台东县富冈"
+        },
+        {
+          "kegiatan": "按传统举行两地之间迎亲、省亲式的往来仪俗（melaksanakan kunjungan ritual timbal balik antara kedua komunitas）",
+          "daerah": "浙江省象山县石浦与台湾省台东县富冈"
+        },
+        {
+          "kegiatan": "渔民在相关仪式中表达祈求海上平安的愿望（nelayan mengungkapkan harapan akan keselamatan di laut melalui ritual）",
+          "daerah": "石浦渔山渔村及富冈社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "象山海鲜面",
+          "pinyin": "xiàng shān hǎi xiān miàn",
+          "id": "Mi dengan hasil laut yang dikenal sebagai kuliner pesisir Xiangshan; bukan hidangan ritual wajib.",
+          "daerah": "浙江省宁波市象山县"
+        },
+        {
+          "hanzi": "米馒头",
+          "pinyin": "mǐ mán tou",
+          "id": "Roti kukus berbahan beras yang dijumpai dalam kuliner setempat; bukan persembahan khusus yang dipastikan oleh sumber festival.",
+          "daerah": "浙江省宁波市象山县"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan peran ritual sebagai pengikat hubungan sosial lintas wilayah dan lintas selat. Harapan akan keselamatan nelayan di laut menjadi salah satu nilai yang dinyatakan dalam kepercayaan masyarakat pesisir.",
+      "variasi_daerah": "Tradisi ini memiliki dua pusat komunitas yang disebut secara khusus: Sh pu, Xiangshan, Zhejiang, dan Fugang, Taitung, Taiwan. Bentuk kegiatan lokal dapat berbeda; hubungan timbal balik kedua komunitas merupakan ciri yang tidak boleh digeneralisasi sebagai kebiasaan seluruh nelayan Tiongkok."
+    },
+    {
+      "id": "FT-339",
+      "kategori": "FT",
+      "hanzi": "保生大帝信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "bǎo shēng dà dì xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Kaisar Baosheng.",
+      "makna": "Tradisi penghormatan kepada 吴本, yang dikenal sebagai 保生大帝 atau 吴真人, seorang tokoh yang dihormati masyarakat sebagai figur pelindung kesehatan. Tradisi ini berkembang di Fujian dan Taiwan serta mencakup persembahyangan, kunjungan dupa, permohonan obat simbolis, dan prosesi keliling.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok menyatakan bahwa tradisi ini berakar pada penghormatan kepada Wu Ben, yang hidup pada masa Song Utara dan dikenal dalam tradisi setempat karena keahlian pengobatannya. Setelah wafat, penghormatan terhadapnya berkembang menjadi kepercayaan rakyat dan menyebar bersama perpindahan penduduk dari Fujian ke Taiwan. Gelar dan kisah kesaktiannya merupakan bagian dari sejarah penghormatan serta kepercayaan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "保生大帝信俗在闽台地区流传。",
+          "pinyin": "bǎo shēng dà dì xìn sú zài mǐn tái dì qū liú chuán",
+          "id": "Tradisi kepercayaan Baosheng Dadi diwariskan di wilayah Fujian dan Taiwan."
+        },
+        {
+          "hanzi": "信众到慈济宫进香。",
+          "pinyin": "xìn zhòng dào cí jì gōng jìn xiāng",
+          "id": "Para penganut datang ke Kuil Ciji untuk bersembahyang dan membawa dupa."
+        },
+        {
+          "hanzi": "农历三月十五是吴真人诞辰纪念日。",
+          "pinyin": "nóng lì sān yuè shí wǔ shì wú zhēn rén dàn chén jì niàn rì",
+          "id": "Tanggal 15 bulan ketiga lunar diperingati sebagai hari kelahiran Wu Zhenren."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "吴本",
+          "pinyin": "wú běn",
+          "id": "Nama pribadi tokoh yang dihormati sebagai Baosheng Dadi."
+        },
+        {
+          "hanzi": "吴真人",
+          "pinyin": "wú zhēn rén",
+          "id": "Gelar kehormatan bagi Wu Ben dalam tradisi setempat."
+        },
+        {
+          "hanzi": "慈济宫",
+          "pinyin": "cí jì gōng",
+          "id": "Kuil yang menjadi pusat penting penghormatan kepada Baosheng Dadi."
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari kelahiran Wu Zhenren diperingati pada tanggal 15 bulan ketiga kalender lunar. Ritual yang didokumentasikan di 白礁慈济宫 antara lain persembahan, pembacaan teks ritual, dan prosesi keliling. Bentuk perayaan di kuil dan komunitas lain dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（保生大帝信俗）》 https://www.ihchina.cn/project_details/15149/；中国非物质文化遗产网《国务院关于公布第二批国家级非物质文化遗产名录和第一批国家级非物质文化遗产扩展项目名录的通知》 https://www.ihchina.cn/project_details/11664",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei",
+      "asal_usul_legenda": "Versi populer: Wu Ben dikenang sebagai tabib yang menolong masyarakat dan kemudian dihormati sebagai 保生大帝. Cerita mengenai kemampuan penyembuhan luar biasa dan gelar kehormatan merupakan bagian dari tradisi kepercayaan; entri ini tidak menyajikannya sebagai bukti medis atau klaim ilmiah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在青礁慈济宫举行祭祀和进香活动（mengadakan ritual dan kunjungan dupa di Kuil Ciji Qingjiao）",
+          "daerah": "福建省厦门市海沧区青礁村"
+        },
+        {
+          "kegiatan": "在白礁慈济宫举行吴真人诞辰祭典（mengadakan upacara peringatan hari kelahiran Wu Zhenren）",
+          "daerah": "福建省漳州市台商投资区角美镇白礁村"
+        },
+        {
+          "kegiatan": "献花、献茗、献果并诵读疏文（mempersembahkan bunga, teh, buah, dan membacakan teks persembahan）",
+          "daerah": "福建省白礁慈济宫"
+        },
+        {
+          "kegiatan": "举行绕境巡游并配合地方民间艺术表演（mengadakan prosesi keliling wilayah yang disertai kesenian rakyat）",
+          "daerah": "福建省龙海市及相关社区"
+        },
+        {
+          "kegiatan": "信众前往祖庙进香并参与地方祭典（penganut mengunjungi kuil asal untuk membawa dupa dan mengikuti upacara lokal）",
+          "daerah": "福建省厦门、漳州及台湾相关社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "面线糊",
+          "pinyin": "miàn xiàn hú",
+          "id": "Bubur mi tipis khas Minnan; dicantumkan sebagai kuliner regional, bukan persembahan ritual wajib.",
+          "daerah": "福建省闽南地区"
+        },
+        {
+          "hanzi": "五香卷",
+          "pinyin": "wǔ xiāng juǎn",
+          "id": "Gulungan goreng berbumbu yang dikenal dalam kuliner Minnan; bukan hidangan wajib dalam upacara Baosheng Dadi.",
+          "daerah": "福建省闽南地区"
+        }
+      ],
+      "makna_filosofis": "Penghormatan kepada Baosheng Dadi mengungkapkan penghargaan masyarakat terhadap pertolongan, kesehatan, dan kepedulian kepada sesama. Penyebaran tradisi antara Fujian dan Taiwan juga menunjukkan peran kuil dan ritual dalam mempertahankan hubungan komunitas.",
+      "variasi_daerah": "Pusat penting berada di Qingjiao, Xiamen, dan Baijiao, Longhai, Fujian. Tradisi juga berkembang di Taiwan dan komunitas diaspora; urutan ritual, bentuk prosesi, serta kesenian pendamping dapat berbeda menurut kuil dan daerah."
+    },
+    {
+      "id": "FT-340",
+      "kategori": "FT",
+      "hanzi": "西王母信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "xī wáng mǔ xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan kepada Ibu Suri dari Barat.",
+      "makna": "Tradisi kepercayaan masyarakat Jingchuan, Gansu, yang berpusat pada penghormatan kepada 西王母. Kegiatannya memadukan ritual persembahan, kunjungan ke kuil, kesenian, dan kegiatan sosial. Tradisi ini menjadi salah satu ekspresi budaya lokal di kawasan Jingchuan.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok mencatat bahwa tradisi 西王母信俗 telah berkembang di Jingchuan sejak masa Song. Sumber tersebut menyebut prasasti yang berkaitan dengan ritual pada masa pemerintahan Kaibao, Song Utara. Kepercayaan kepada Xiwangmu memiliki lapisan sejarah dan mitologi yang panjang; perkembangan tradisi lokal Jingchuan tidak boleh disederhanakan menjadi satu kisah asal-usul saja.",
+      "contoh": [
+        {
+          "hanzi": "西王母信俗在甘肃泾川流传。",
+          "pinyin": "xī wáng mǔ xìn sú zài gān sù jīng chuān liú chuán",
+          "id": "Tradisi kepercayaan Xiwangmu diwariskan di Jingchuan, Gansu."
+        },
+        {
+          "hanzi": "农历三月二十举行西王母祭典。",
+          "pinyin": "nóng lì sān yuè èr shí jǔ xíng xī wáng mǔ jì diǎn",
+          "id": "Upacara penghormatan Xiwangmu diselenggarakan pada tanggal 20 bulan ketiga lunar."
+        },
+        {
+          "hanzi": "各地信众前往王母宫参加活动。",
+          "pinyin": "gè dì xìn zhòng qián wǎng wáng mǔ gōng cān jiā huó dòng",
+          "id": "Para penganut dari berbagai daerah datang ke Kuil Wangmu untuk mengikuti kegiatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "西王母",
+          "pinyin": "xī wáng mǔ",
+          "id": "Tokoh perempuan ilahi dalam mitologi dan tradisi kepercayaan Tiongkok."
+        },
+        {
+          "hanzi": "王母宫",
+          "pinyin": "wáng mǔ gōng",
+          "id": "Kompleks kuil penghormatan kepada Xiwangmu di Jingchuan."
+        },
+        {
+          "hanzi": "回山",
+          "pinyin": "huí shān",
+          "id": "Nama kawasan gunung di Jingchuan yang terkait dengan pusat penghormatan Xiwangmu."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara utama di Jingchuan diperingati pada tanggal 20 bulan ketiga kalender lunar. Sumber resmi menyebut ritual tahunan di Kuil Leluhur Xiwangmu, termasuk kedatangan peziarah dari daerah sekitar. Tata kegiatan dan jumlah peserta dapat berubah dari tahun ke tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（西王母信俗）》 https://www.ihchina.cn/project_details/15152/；国务院《关于公布第二批国家级非物质文化遗产名录和第一批国家级非物质文化遗产扩展项目名录的通知》 https://www.ihchina.cn/project_details/11664",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十",
+      "tanggal_masehi_kira_kira": "sekitar April–Mei",
+      "asal_usul_legenda": "Versi populer: dalam mitologi Tiongkok, 西王母 digambarkan sebagai figur ilahi perempuan yang berhubungan dengan Kunlun dan kisah-kisah keabadian. Gambaran tersebut berkembang dalam berbagai teks dan tradisi; tidak boleh dianggap sebagai satu catatan sejarah tentang tokoh manusia yang benar-benar hidup.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在泾川回山王母宫举行祭典（mengadakan upacara di Kuil Wangmu, Huishan, Jingchuan）",
+          "daerah": "甘肃省平凉市泾川县回山"
+        },
+        {
+          "kegiatan": "信众前往祖庙进香、献供（penganut datang ke kuil utama untuk membawa dupa dan persembahan）",
+          "daerah": "甘肃省泾川县王母宫"
+        },
+        {
+          "kegiatan": "举行诵祝、礼拜和相关民俗仪式（mengadakan pembacaan doa, penghormatan, dan ritual rakyat terkait）",
+          "daerah": "甘肃省泾川县"
+        },
+        {
+          "kegiatan": "结合地方节庆、民间工艺和表演活动（menggabungkan festival lokal, kerajinan rakyat, dan pertunjukan）",
+          "daerah": "甘肃省泾川县及周边社区"
+        },
+        {
+          "kegiatan": "来自陕西、宁夏及甘肃其他地区的信众参与祭典（penganut dari Shaanxi, Ningxia, dan wilayah lain di Gansu mengikuti upacara）",
+          "daerah": "甘肃省泾川县王母宫"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "泾川锅盔",
+          "pinyin": "jīng chuān guō kuī",
+          "id": "Roti pipih panggang yang dikenal sebagai kuliner lokal Jingchuan; bukan makanan ritual wajib.",
+          "daerah": "甘肃省平凉市泾川县"
+        },
+        {
+          "hanzi": "平凉烧鸡",
+          "pinyin": "píng liáng shāo jī",
+          "id": "Ayam panggang khas wilayah Pingliang; dicantumkan sebagai kuliner daerah, bukan persembahan khusus festival.",
+          "daerah": "甘肃省平凉市"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan cara masyarakat mengekspresikan harapan akan kesejahteraan, kesehatan, keharmonisan keluarga, dan hubungan dengan warisan mitologi setempat. Nilai-nilai tersebut merupakan makna budaya yang dilekatkan masyarakat pada ritual.",
+      "variasi_daerah": "Entri ini secara khusus membahas tradisi Jingchuan, Gansu, dengan pusat kegiatan di Wangmu Gong, Huishan. Penghormatan kepada Xiwangmu juga dikenal di tempat lain di Tiongkok, tetapi bentuk ritual, cerita lokal, dan kalender perayaannya tidak otomatis sama."
+    }
+  ]
+}
