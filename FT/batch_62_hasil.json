@@ -60,30 +60,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Cerita rakyat tentang Lady Xian dan ekspedisi militer menjadi bagian ingatan komunitas. Penjelasan ritual ini tidak menganggap seluruh kisah lisan sebagai bukti sejarah yang setara dengan catatan dokumenter.",
       "adat_dan_kegiatan": [
-        "举行祭典，向冼夫人神像上香并诵读祠文（mengadakan upacara dan membacakan teks penghormatan）",
-        "举行装军仪式，模拟古代出征队伍（mengadakan prosesi berpakaian dan berbaris seperti pasukan）",
-        "抬着冼夫人神像巡游村寨（mengarak patung Lady Xian mengelilingi desa）",
-        "表演盅盘舞、八音舞、龙舞、狮舞和武术（menampilkan tari tradisional, barongsai, dan bela diri）",
-        "举办集市，展示和交易农副产品（mengadakan pasar produk pertanian dan hasil sampingannya）",
-        "不同村社按各自固定日期组织活动（setiap komunitas menyelenggarakan kegiatan pada jadwal lokalnya）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "海南鸡饭",
-          "pinyin": "hǎi nán jī fàn",
-          "id": "Nasi ayam Hainan yang dikenal luas di kawasan; bukan sajian wajib festival."
+          "kegiatan": "举行祭典，向冼夫人神像上香并诵读祠文",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
         },
         {
-          "hanzi": "清补凉",
-          "pinyin": "qīng bǔ liáng",
-          "id": "Hidangan pencuci mulut khas Hainan; tidak dinyatakan sebagai persembahan ritual."
+          "kegiatan": "举行装军仪式，模拟古代出征队伍",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
         },
         {
-          "hanzi": "椰子饭",
-          "pinyin": "yē zi fàn",
-          "id": "Nasi olahan kelapa yang dikenal dalam kuliner Hainan; bukan makanan wajib Junpo."
+          "kegiatan": "抬着冼夫人神像巡游村寨",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
+        },
+        {
+          "kegiatan": "表演盅盘舞、八音舞、龙舞、狮舞和武术",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
+        },
+        {
+          "kegiatan": "举办集市，展示和交易农副产品",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
+        },
+        {
+          "kegiatan": "不同村社按各自固定日期组织活动",
+          "daerah": "Komunitas desa di Hainan; jadwal dan bentuk kegiatan berbeda menurut wilayah, 境, dan 峒."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Festival menjadi ruang untuk mengingat tokoh sejarah lokal, membangun kebersamaan lintas komunitas, dan meneruskan seni pertunjukan. Partisipasi bersama juga memperkuat identitas sosial dan hubungan antardesa.",
       "variasi_daerah": "Tradisi tersebar di Hainan utara, termasuk Haikou, Ding'an, dan Chengmai. Tata upacara, tanggal, dan skala berbeda menurut desa atau 境、峒."
     },
@@ -136,39 +138,41 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian dimulai pada tanggal 13 bulan keempat lunar, upacara utama berlangsung tiga hari sejak tanggal 15. Air yang digunakan merupakan bagian dari tata ritual setempat; penjelasan tentang air suci adalah keyakinan peserta, bukan klaim medis.",
+      "catatan": "Persiapan dimulai pada tanggal 13 bulan keempat lunar. Upacara utama dimulai tanggal 15 dan berlangsung tiga hari; kegiatan persiapan pengambilan air dilakukan pada tanggal 13–14. Air yang digunakan merupakan bagian dari tata ritual setempat; penjelasan tentang air suci adalah keyakinan peserta, bukan klaim medis.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（同心莲花山青苗水会）》https://www.ihchina.cn/project_details/15178.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "农历四月十三日开始准备，四月十五日至十七日为正会",
+      "tanggal_lunar": "农历四月十五日开始，正会为期三日；十三、十四日举行前期取水准备",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "农历四月十三日选定水窖并封口（memilih dan menutup tempat penampungan air）",
-        "四月十四日开封取水头（membuka penutup dan mengambil air pertama）",
-        "四月十五日仪仗队伍取水、过关（rombongan mengambil air dan melewati gerbang ritual）",
-        "在雷祖殿前举行献水仪式（mempersembahkan air di depan aula Leizu）",
-        "向各神殿和佛堂依次献水（mempersembahkan air di aula pemujaan lainnya）",
-        "四月十六日继续取水、献水并举行诵经活动（melanjutkan pengambilan dan persembahan air serta pembacaan kitab）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "羊肉",
-          "pinyin": "yáng ròu",
-          "id": "Daging domba yang umum dalam kuliner Ningxia; bukan persembahan wajib 青苗水会."
+          "kegiatan": "农历四月十三日选定水窖并封口",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
         },
         {
-          "hanzi": "手抓羊肉",
-          "pinyin": "shǒu zhuā yáng ròu",
-          "id": "Daging domba rebus yang dimakan dengan tangan; makanan regional, bukan menu ritual yang dipastikan."
+          "kegiatan": "四月十四日开封取水头",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
         },
         {
-          "hanzi": "馓子",
-          "pinyin": "sǎn zi",
-          "id": "Kudapan goreng berbentuk pilin yang dikenal di kawasan barat laut; tidak ditetapkan sebagai hidangan wajib."
+          "kegiatan": "四月十五日仪仗队伍取水、过关",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+        },
+        {
+          "kegiatan": "在雷祖殿前举行献水仪式",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+        },
+        {
+          "kegiatan": "向各神殿和佛堂依次献水",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+        },
+        {
+          "kegiatan": "四月十六日继续取水、献水并举行诵经活动",
+          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Pusat perhatian pada air menggambarkan harapan masyarakat kawasan kering terhadap hujan dan keberlanjutan hidup. Ziarah bersama juga memperkuat ikatan sosial dan berbagi harapan akan keselamatan.",
       "variasi_daerah": "Berpusat di Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia. Peserta datang dari Ningxia, Gansu, dan Mongolia Dalam; tata ritual utamanya terkait komunitas setempat."
     },
@@ -230,30 +234,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Kepercayaan lokal menghubungkan Kawagebo dengan Bon dan Buddhisme Tibet. Narasi keagamaan tentang manifestasi dewa atau kekuatan suci merupakan bagian keyakinan tradisional, bukan fakta sejarah empiris.",
       "adat_dan_kegiatan": [
-        "以村落或家庭为单位举行祭山仪式（mengadakan ritual penghormatan gunung oleh desa atau keluarga）",
-        "在祭祀地点煨桑，焚烧芳香植物（membakar persembahan aromatik di tempat ritual）",
-        "悬挂经幡和风马旗（menggantung bendera doa dan bendera Lungta）",
-        "沿不同路线转山、转经或磕拜（berziarah mengelilingi gunung melalui rute berbeda）",
-        "举行招福仪式并表达对神山的敬意（mengadakan doa keberuntungan dan penghormatan kepada gunung suci）",
-        "由僧人或受戒俗人祭师主持部分仪式（sebagian ritual dipimpin oleh biksu atau pemimpin ritual awam）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "酥油茶",
-          "pinyin": "sū yóu chá",
-          "id": "Teh mentega yang dikenal di kawasan Tibet; bukan sajian wajib seluruh ritual."
+          "kegiatan": "以村落或家庭为单位举行祭山仪式",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
         },
         {
-          "hanzi": "糌粑",
-          "pinyin": "zān ba",
-          "id": "Makanan pokok berbahan tepung jelai panggang; makanan budaya kawasan, bukan persembahan yang dipastikan."
+          "kegiatan": "在祭祀地点煨桑，焚烧芳香植物",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
         },
         {
-          "hanzi": "青稞饼",
-          "pinyin": "qīng kē bǐng",
-          "id": "Roti jelai dataran tinggi; makanan regional, bukan menu wajib ritual."
+          "kegiatan": "悬挂经幡和风马旗",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
+        },
+        {
+          "kegiatan": "沿不同路线转山、转经或磕拜",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
+        },
+        {
+          "kegiatan": "举行招福仪式并表达对神山的敬意",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
+        },
+        {
+          "kegiatan": "由僧人或受戒俗人祭师主持部分仪式",
+          "daerah": "Komunitas Tibet di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan; tata ritual dapat berbeda menurut desa dan garis tradisi."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual mengajarkan penghormatan terhadap gunung, kehidupan, dan lingkungan. Dalam dokumentasi warisan budaya, kepercayaan gunung suci juga dikaitkan dengan sikap menjaga alam dan menghargai kehidupan.",
       "variasi_daerah": "Berpusat di Kabupaten Deqin, Prefektur Otonom Tibet Diqing, Yunnan, dengan Kawagebo sebagai pusat penting. Setiap gunung dan desa memiliki garis ritual dan tata pewarisan tersendiri."
     },
@@ -315,30 +321,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Legenda menyebut dua perempuan yang kemudian dihormati sebagai 九天圣母京华娘娘 dan 九天圣母京皇娘娘. Kisah kelahiran pada masa Ming dan penampakan mereka merupakan cerita tradisional setempat, bukan biografi sejarah yang dapat diverifikasi seluruhnya.",
       "adat_dan_kegiatan": [
-        "在锁龙五大会所属村社选定祭祀服务人员（memilih petugas ritual dari desa-desa komunitas Wuhui）",
-        "农历六月初六至十二日举行坐床仪式（mengadakan tahap Zuochuang pada tanggal 6–12 bulan keenam）",
-        "被选人员在家中设置神位并举行宴请（petugas terpilih menyiapkan altar dan jamuan di rumah）",
-        "村民抬着神像沿固定路线巡行并取水（warga mengarak patung dewi melalui rute tetap dan mengambil air）",
-        "在月楼滩庙搭设新床并坐庙三天（menyiapkan tempat tidur ritual dan tinggal di kuil selama tiga hari）",
-        "在庙中安排戏曲和娱乐活动（mengadakan pertunjukan opera dan hiburan di kuil）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "洋芋",
-          "pinyin": "yáng yù",
-          "id": "Kentang yang umum dalam masakan Gansu; bukan sajian ritual wajib."
+          "kegiatan": "在锁龙五大会所属村社选定祭祀服务人员",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
         },
         {
-          "hanzi": "荞麦面",
-          "pinyin": "qiáo mài miàn",
-          "id": "Mi soba yang dikenal di kawasan Gansu; tidak ditetapkan sebagai makanan upacara."
+          "kegiatan": "农历六月初六至十二日举行坐床仪式",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
         },
         {
-          "hanzi": "浆水面",
-          "pinyin": "jiāng shuǐ miàn",
-          "id": "Mi dengan kuah fermentasi khas Gansu; makanan regional, bukan hidangan wajib Qingmiao Hui."
+          "kegiatan": "被选人员在家中设置神位并举行宴请",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+        },
+        {
+          "kegiatan": "村民抬着神像沿固定路线巡行并取水",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+        },
+        {
+          "kegiatan": "在月楼滩庙搭设新床并坐庙三天",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+        },
+        {
+          "kegiatan": "在庙中安排戏曲和娱乐活动",
+          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi memperlihatkan harapan masyarakat agraris terhadap air, keselamatan, dan kehidupan yang tenteram. Pemilihan petugas dan keterlibatan seluruh desa menciptakan kerja bersama serta memperkuat hubungan sosial.",
       "variasi_daerah": "Terdokumentasi pada sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu. Struktur ritual terkait lima komunitas pertemuan (五大会) dan tidak boleh digeneralisasi sebagai adat seluruh penduduk Gansu."
     },
@@ -401,30 +409,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Sumber resmi mengutip catatan 《钦州志》 masa Jiajing tentang pertunjukan di bukit pada bulan kedelapan. Kemiripan gerak dengan seni tari kuno Yue merupakan interpretasi budaya, bukan bukti asal-usul tunggal yang pasti.",
       "adat_dan_kegiatan": [
-        "傍晚由班首主持开坛仪式（pemimpin kelompok membuka altar pada sore hari）",
-        "舞师戴面具并依次表演不同角色舞段（penari bertopeng membawakan rangkaian peran）",
-        "以鼓和锣伴奏，通宵表演（mengiringi tarian dengan genderang dan gong sepanjang malam）",
-        "表演扯大红、跳三师、跳师郎等舞段（menampilkan segmen tari tradisional dengan nama-nama khusus）",
-        "表演操兵、跳四帅、抛云梯等舞段（menampilkan adegan barisan prajurit dan gerak ritual lainnya）",
-        "清晨表演收精、赶龙船，将纸船送到河边焚化（pada pagi hari mengadakan prosesi simbolis mengusir bala dengan perahu kertas yang dibakar di tepi sungai）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "猪肉",
-          "pinyin": "zhū ròu",
-          "id": "Daging babi yang dapat disajikan dalam jamuan desa; bukan persembahan wajib yang dinyatakan sumber."
+          "kegiatan": "傍晚由班首主持开坛仪式",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
         },
         {
-          "hanzi": "鸡肉",
-          "pinyin": "jī ròu",
-          "id": "Daging ayam untuk jamuan keluarga atau tamu; bukan menu ritual khusus."
+          "kegiatan": "舞师戴面具并依次表演不同角色舞段",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
         },
         {
-          "hanzi": "糯米饭",
-          "pinyin": "nuò mǐ fàn",
-          "id": "Nasi ketan yang dikenal dalam kuliner Guangxi; bukan makanan wajib Tiaoling tou."
+          "kegiatan": "以鼓和锣伴奏，通宵表演",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
+        },
+        {
+          "kegiatan": "表演扯大红、跳三师、跳师郎等舞段",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
+        },
+        {
+          "kegiatan": "表演操兵、跳四帅、抛云梯等舞段",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
+        },
+        {
+          "kegiatan": "清晨表演收精、赶龙船，将纸船送到河边焚化",
+          "daerah": "Desa-desa di Distrik Qinbei dan Qinnan serta Kabupaten Lingshan dan Pubei, Qinzhou, Guangxi; pelaksanaan bergiliran menurut desa."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual menjadi sarana kolektif untuk menyatakan harapan atas panen, kesehatan, dan ketenteraman desa. Perpaduan unsur Zhuang dan Han juga memperlihatkan pertukaran budaya antarkomunitas.",
       "variasi_daerah": "Tersebar di desa-desa Distrik Qinbei, Qinnan, Kabupaten Lingshan, dan Kabupaten Pubei di Qinzhou. Rangkaian gerak, jadwal, dan bentuk jamuan dapat berbeda antardesa."
     }
