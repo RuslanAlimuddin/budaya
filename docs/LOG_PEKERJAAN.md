@@ -176,3 +176,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tanggal, kegiatan, tema, dan daftar makanan tidak diubah. makanan_khas tetap kosong karena bukti hubungan hidangan tertentu dengan tradisi belum memadai; tidak ada makanan yang dikarang.
 - File yang diubah hanya FT/batch_69_hasil.json dan docs/LOG_PEKERJAAN.md. Prompt resmi, batch lain, main, dan repo mandarin_app tidak disentuh.
 - Commit koreksi data: 3477ed5e73d3f86cf7bf3d3fd801e4a8b67265e1.
+
+
+## 2026-12-13 — Pembuatan FT Batch 70 (FT-346–FT-350)
+- Atas persetujuan pengguna atas lima kandidat, dibuat `FT/batch_70_hasil.json` di branch aktif.
+- Entri: FT-346 秀山苗族羊马节; FT-347 巴音居日合乌拉祭; FT-348 梅源芒种开犁节; FT-349 内乡打春牛习俗; FT-350 送大暑船.
+- Sumber utama berasal dari 中国非物质文化遗产网 dan pemerintah/pusat pelestarian budaya daerah. Asal-usul historis dipisahkan dari cerita lisan; entri tanpa legenda spesifik menyatakannya secara terbuka, tanpa mengarang cerita.
+- Penanggalan yang mengikuti jieqi atau siklus hari bercabang tidak dipaksakan menjadi tanggal lunar tetap. Makanan hanya dicatat bila sumber menyebutkannya secara eksplisit; FT-350 tetap kosong.
+- Pemeriksaan teknis pasca-unggah: JSON valid; ID tepat FT-346–FT-350; masing-masing memiliki tiga contoh; jumlah suku kata pinyin cocok dengan jumlah karakter Hanzi pada entri, contoh, dan kata kunci; setiap entri memiliki enam kegiatan. Jumlah makanan tercatat FT-346=1, FT-347=2, FT-348=1, FT-349=1, FT-350=0.
+- Commit pembuatan batch: `267cdde065545c5648b14aad6e7991d4d269180a`.
+- File batch aktif terverifikasi dengan blob SHA `f3ca4ae663655d36d65b30890ad11f859151b4e4`.
+- Tidak ada batch lama, prompt resmi, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
+- Status: Batch 70 selesai disusun dan lolos pemeriksaan teknis dasar; pemeriksaan isi selektif tetap dapat dilakukan bila ditemukan bukti baru.
