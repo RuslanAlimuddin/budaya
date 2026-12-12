@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "ae324e5cfbaa906c34b087013575a3db74c62b40"
+    "sha": "c6e1c2d53422b77a6c126ffe13022b2095f6416e"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -277,16 +277,18 @@
       {
         "id": "SEM-003",
         "ids": [
+          "FT-021",
           "FT-064",
           "FT-065"
         ],
         "names": [
+          "姊妹节",
           "苗族花山节",
           "苗族跳花节"
         ],
         "classification": "similar_ritual_theme_distinct_local_festivals",
         "confidence": "menengah-tinggi",
-        "recommendation": "Jangan gabungkan. Pertahankan sebagai tradisi lokal berbeda; catat hubungan tematik saja."
+        "recommendation": "Pertahankan ketiganya sebagai tradisi lokal yang berbeda. Hubungkan hanya sebagai festival Miao dengan unsur pertemuan, nyanyian, tarian, dan pergaulan sosial; jangan gabungkan identitas atau kalendernya."
       },
       {
         "id": "SEM-004",
@@ -911,8 +913,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 66,
-    "semantic_review_status": "targeted_review_extended_for_ovoo_rituals_song_gatherings_agricultural_calendar_new_harvest_sacred_forest_and_mountain_rites"
+    "reviewed_id_count": 155,
+    "semantic_review_status": "targeted_review_extended_to_FT-017_FT-021_and_Miao_sisters_flower_mountain_gatherings"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -922,6 +924,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 150 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 dicatat; FT-017–FT-021 belum dihitung. Ini bukan sertifikasi audit menyeluruh.",
-  "next_step": "Selesaikan pemeriksaan FT-017–FT-021, lalu lanjutkan penyisiran ID yang belum masuk reviewed_ids."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 155 dari 340 ID tercatat telah diperiksa secara terarah. FT-017–FT-021 telah diperiksa satu per satu. Ini bukan sertifikasi audit menyeluruh.",
+  "next_step": "Lanjutkan penyisiran ID FT-001–FT-300 yang belum masuk reviewed_ids; jangan menambah entri festival baru sebelum cakupan audit existing diperluas."
 }
