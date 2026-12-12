@@ -106,3 +106,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Koreksi substantif yang terkonfirmasi: FT-301 memisahkan durasi ritual tiga hari dari masa 封山 hingga 农历八月十五; FT-302 menjelaskan bahwa ritual awalnya terutama dilakukan kaum laki-laki nelayan sebelum meluas; FT-303 mempertahankan rentang kegiatan lokal dari 腊月二十三 hingga 次年二月初二; FT-304 tidak memaksakan tanggal harian yang tidak tetap; FT-305 mempertahankan waktu tradisional 腊月二十八至除夕夜.
 - JSON berhasil diparse. Batch 60 hanya dibaca sebagai pembanding skema dan tidak diubah. Tidak ada batch lain, prompt, `main`, atau repo `mandarin_app` yang diubah dalam verifikasi ini.
 - Kesimpulan: **FT Batch 61 — lima koreksi telah diterapkan dan terverifikasi; tidak ada perubahan ulang yang diperlukan.**
+
+
+## 2026-12-13 — Koreksi Batch 62 (FT-306–FT-310)
+- Atas persetujuan pengguna, koreksi diterapkan hanya pada FT-306 dan FT-310.
+- FT-306: `tanggal_lunar` diubah menjadi `null` karena jadwal Ding'an dan Haikou berbeda; rincian masing-masing wilayah dipertahankan di `catatan`.
+- FT-310: `tanggal_lunar` diubah menjadi `null` karena pelaksanaan bergiliran pada rentang bulan lunar kedelapan–kesepuluh; tema `hewan` dihapus sehingga tersisa `alam`, `musik_lagu`, dan `budaya_tradisi`.
+- FT-307, FT-308, dan FT-309 tidak diubah.
+- File yang diubah: `FT/batch_62_hasil.json` dan `docs/LOG_PEKERJAAN.md`. Tidak ada perubahan pada prompt, batch lain, `main`, atau `mandarin_app`.
+- Commit koreksi data: `5d43d1bddff164e73b077357e9b6cbf44ad7ccc7`; commit perapian catatan FT-306: `fb9040647625dbdacdc7a25761dd85e27aae2458`.
