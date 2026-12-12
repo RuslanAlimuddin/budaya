@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "14605155db5420a23ff62ead136c88244ada4e7a"
+    "sha": "14bcd5b6712bfaa9b3ce6315590c9bea322661bc"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -643,6 +643,124 @@
         "classification": "mountain_veneration_theme_distinct_ethnic_rites",
         "confidence": "high",
         "recommendation": "Pertahankan sebagai dua tradisi berbeda; catat kesamaan tema tanpa menyatukan identitas."
+      },
+      {
+        "id": "SEM-027",
+        "ids": [
+          "FT-011",
+          "FT-053",
+          "FT-134"
+        ],
+        "names": [
+          "泼水节",
+          "德昂族浇花节",
+          "布朗族桑康节"
+        ],
+        "classification": "shared_water_ritual_and_new_year_theme_distinct_ethnic_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Hubungkan hanya melalui tema penggunaan air dalam perayaan dan pengaruh Buddhisme Theravada; jangan menyatukan identitas atau menganggap semua komunitas menjalankan Songkran yang sama."
+      },
+      {
+        "id": "SEM-028",
+        "ids": [
+          "FT-057",
+          "FT-101"
+        ],
+        "names": [
+          "苗族鼓藏节",
+          "佤族木鼓节"
+        ],
+        "classification": "shared_sacred_drum_theme_distinct_ethnic_rites",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai tradisi terpisah. Catat hubungan tematik genderang sakral tanpa menganggap satu berasal dari atau merupakan varian yang lain."
+      },
+      {
+        "id": "SEM-029",
+        "ids": [
+          "FT-042",
+          "FT-115",
+          "FT-177",
+          "FT-191"
+        ],
+        "names": [
+          "鄂伦春族古伦木沓节",
+          "鄂温克族火神节",
+          "商丘火神台庙会",
+          "火宫殿庙会"
+        ],
+        "classification": "shared_fire_veneration_theme_distinct_local_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan seluruh entri. Hubungkan melalui tema penghormatan api saja; jangan menyamakan 阏伯, 祝融, dan dewa api dalam tradisi Ewenki atau Oroqen."
+      },
+      {
+        "id": "SEM-030",
+        "ids": [
+          "FT-126",
+          "FT-127"
+        ],
+        "names": [
+          "傣族关门节",
+          "傣族开门节"
+        ],
+        "classification": "complementary_phases_of_one_theravada_retreat_cycle",
+        "confidence": "high",
+        "recommendation": "Pertahankan sebagai dua entri yang saling terhubung dalam satu siklus kalender Buddhis Theravada. Tandai 关门节 sebagai fase pembukaan dan 开门节 sebagai fase penutupan."
+      },
+      {
+        "id": "SEM-031",
+        "ids": [
+          "FT-163",
+          "FT-235"
+        ],
+        "names": [
+          "宝顶架香庙会",
+          "观音诞"
+        ],
+        "classification": "shared_guanyin_veneration_local_temple_fair_and_broader_observance",
+        "confidence": "medium-high",
+        "recommendation": "Pertahankan FT-163 sebagai tradisi ziarah lokal dan FT-235 sebagai catatan peringatan Guanyin yang lebih luas. Hubungkan melalui figur Guanyin, tetapi jangan gabungkan."
+      },
+      {
+        "id": "SEM-032",
+        "ids": [
+          "FT-140",
+          "FT-225"
+        ],
+        "names": [
+          "女娲祭典",
+          "天穿节"
+        ],
+        "classification": "shared_nuwa_mythic_figure_distinct_ritual_traditions",
+        "confidence": "medium-high",
+        "recommendation": "Pertahankan sebagai dua tradisi. Catat hubungan melalui kisah Nüwa, bukan sebagai satu identitas festival."
+      },
+      {
+        "id": "SEM-033",
+        "ids": [
+          "FT-006",
+          "FT-188"
+        ],
+        "names": [
+          "元宵节",
+          "敛巧饭习俗"
+        ],
+        "classification": "parent_festival_and_local_lantern_day_custom",
+        "confidence": "high",
+        "recommendation": "Pertahankan FT-188 sebagai adat lokal dan tautkan ke FT-006 sebagai konteks festival induk. Jangan menggantinya dengan uraian umum 元宵节."
+      },
+      {
+        "id": "SEM-034",
+        "ids": [
+          "FT-006",
+          "FT-189"
+        ],
+        "names": [
+          "元宵节",
+          "瑷珲上元节"
+        ],
+        "classification": "parent_festival_and_regional_shangyuan_observance",
+        "confidence": "high",
+        "recommendation": "Pertahankan FT-189 sebagai dokumentasi regional dan hubungkan ke FT-006 sebagai festival kalender induk. Jangan menyatukan dengan semua festival lampion lain."
       }
     ],
     "parent_or_local_relations": [
@@ -748,6 +866,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Semua 68 batch FT-001–FT-340 telah dipindai untuk inventaris nama dan penanda tema. Audit semantik mendalam dilakukan secara terarah pada kelompok yang berpotensi tumpang tindih; hasil ini bukan sertifikasi menyeluruh atas semua kemungkinan alias, sinonim, atau hubungan asal-usul.",
-  "next_step": "Lanjutkan penyisiran hubungan tradisi berdasarkan objek ritual dan kalender lokal yang belum dibandingkan; setelah itu evaluasi kelayakan memulai kandidat FT-341–FT-345."
+  "coverage_note": "Register ini mencakup 34 relasi semantik terarah yang teridentifikasi sampai pembaruan terakhir; 84 dari 340 ID tercatat dalam reviewed_ids. Ini bukan sertifikasi audit semantik menyeluruh atas seluruh 340 entri.",
+  "next_step": "Teruskan pemeriksaan terarah atas ID yang belum masuk reviewed_ids dan periksa bukti sumber sebelum menetapkan relasi baru."
 }
