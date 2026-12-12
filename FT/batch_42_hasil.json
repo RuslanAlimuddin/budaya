@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-206",
+      "kategori": "FT",
+      "hanzi": "三门祭冬",
+      "hanzi_tradisional": null,
+      "pinyin": "sān mén jì dōng",
+      "arti_harfiah": "Ritual persembahan musim dingin di Sanmen",
+      "makna": "Tradisi masyarakat di Kabupaten Sanmen, Zhejiang, untuk menyambut 冬至 dengan doa kepada langit, penghormatan leluhur, pertunjukan祝寿戏, penghormatan kepada warga lanjut usia, dan jamuan bagi para tetua. Tradisi ini dijalankan terutama oleh komunitas desa yang memiliki ikatan marga.",
+      "asal_usul": "Kebiasaan ini berkembang dalam komunitas desa yang hidup dari pertanian dan perikanan serta mempertahankan kehidupan keluarga besar. Catatan sejarah lokal dan silsilah keluarga mencatat praktik persembahan musim dingin; tradisi terus diwariskan melalui aturan dan peran ritual antargenerasi.",
+      "contoh": [
+        {
+          "hanzi": "三门祭冬在冬至举行。",
+          "pinyin": "sān mén jì dōng zài dōng zhì jǔ xíng",
+          "id": "Ritual Sanmen Jidong dilaksanakan pada titik balik matahari musim dingin."
+        },
+        {
+          "hanzi": "村民举行祭祖仪式。",
+          "pinyin": "cūn mín jǔ xíng jì zǔ yí shì",
+          "id": "Warga desa melaksanakan upacara penghormatan leluhur."
+        },
+        {
+          "hanzi": "祭冬以后还有敬老宴。",
+          "pinyin": "jì dōng yǐ hòu hái yǒu jìng lǎo yàn",
+          "id": "Setelah ritual Jidong, ada pula jamuan untuk menghormati para lansia."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "冬至",
+          "pinyin": "dōng zhì",
+          "id": "Titik balik matahari musim dingin dalam kalender 24 jieqi."
+        },
+        {
+          "hanzi": "祭祖",
+          "pinyin": "jì zǔ",
+          "id": "Ritual memberikan penghormatan kepada leluhur."
+        },
+        {
+          "hanzi": "敬老宴",
+          "pinyin": "jìng lǎo yàn",
+          "id": "Jamuan untuk menghormati warga lanjut usia."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal ditentukan oleh 节气 冬至, bukan tanggal lunar tetap. Karena itu tanggal_lunar wajib null. 冬至 jatuh sekitar 21–23 Desember kalender Gregorian; tanggal pastinya bergeser menurut perhitungan astronomis setiap tahun. Upacara desa umumnya berlangsung pada hari 冬至.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 三门祭冬: https://www.ihchina.cn/project_details/15063.html ; 中国非物质文化遗产网, 冬至与三门祭冬: https://www.ihchina.cn/Article/Index/detail?id=9743 ; 台州文旅, 三门饮食文化: https://tz.zjol.com.cn/tzxw/202310/t20231029_26402948.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar 21–23 Desember, pada hari 冬至 menurut kalender matahari; tanggal tepat berubah setiap tahun.",
+      "asal_usul_legenda": "Masyarakat setempat menghubungkan praktik ini dengan rasa syukur kepada langit dan leluhur serta keyakinan bahwa keluarga besar perlu menjaga kesinambungan garis keturunan. Penjelasan tentang asal-usul kuno diperlakukan sebagai tradisi lokal, bukan bukti bahwa seluruh detail legenda merupakan fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Petugas ritual mengambil air mengalir dan memulai doa kepada langit sebelum upacara leluhur.",
+          "daerah": "Desa-desa pewaris 三门祭冬, Kabupaten Sanmen, Taizhou, Zhejiang"
+        },
+        {
+          "kegiatan": "Keluarga besar menyelenggarakan upacara penghormatan leluhur dengan tata urutan dan peran yang diatur oleh aturan marga.",
+          "daerah": "Yangjia, Tingpang; Shang keng, Haiyou; Xiaopu, Jiantiao, Kabupaten Sanmen"
+        },
+        {
+          "kegiatan": "Setelah upacara, dipentaskan 戏曲祝寿 untuk menyampaikan doa panjang umur.",
+          "daerah": "Komunitas desa penyelenggara di Kabupaten Sanmen"
+        },
+        {
+          "kegiatan": "Warga mengadakan penghormatan kepada orang tua dan jamuan bagi para lansia.",
+          "daerah": "Desa-desa penyelenggara 三门祭冬, Kabupaten Sanmen"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "冬至圆",
+          "pinyin": "dōng zhì yuán",
+          "id": "Bola ketan yang secara lokal disajikan saat musim dingin dan dikaitkan dengan kebiasaan makan pada 冬至.",
+          "daerah": "Sanmen, Zhejiang"
+        },
+        {
+          "hanzi": "三门青蟹",
+          "pinyin": "sān mén qīng xiè",
+          "id": "Kepiting bakau khas Teluk Sanmen yang dikenal sebagai hasil laut utama daerah.",
+          "daerah": "Teluk Sanmen, Zhejiang"
+        },
+        {
+          "hanzi": "三门麦饼",
+          "pinyin": "sān mén mài bǐng",
+          "id": "Roti pipih berisi gurih atau manis yang menjadi makanan lokal; bukan hidangan wajib dalam ritual.",
+          "daerah": "Sanmen, Taizhou, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "三门祭冬 menegaskan rasa syukur kepada alam dan leluhur, memperkuat hubungan keluarga besar, serta menempatkan penghormatan kepada orang tua sebagai tanggung jawab sosial. Jamuan bersama menjadi sarana menjaga solidaritas antargenerasi.",
+      "variasi_daerah": "Rangkaian ritual dan ukuran perayaan berbeda antardesa dan antarmarga di Sanmen. Yangjia, Shang keng, dan Xiaopu dikenal memiliki prosesi yang relatif lengkap; tradisi ini tidak mewakili seluruh kebiasaan 冬至 di Zhejiang."
+    },
+    {
+      "id": "FT-207",
+      "kategori": "FT",
+      "hanzi": "安仁赶分社",
+      "hanzi_tradisional": null,
+      "pinyin": "ān rén gǎn fēn shè",
+      "arti_harfiah": "Pasar dan perayaan musim semi Anren",
+      "makna": "Ruang perayaan tradisional di Kabupaten Anren, Hunan, yang berlangsung sekitar 春分 dan 春社. Warga menghormati 神农, memohon hasil panen, mengadakan pasar obat tradisional, bertukar pengetahuan pertanian, serta menyelenggarakan pertunjukan rakyat dan kegiatan awal musim tanam.",
+      "asal_usul": "Tradisi berkembang dari kebiasaan masyarakat Anren menyelenggarakan persembahan kepada dewa tanah dan memohon hasil panen pada 春社. Cerita lokal menghubungkannya dengan 神农 dan pengetahuan pertanian serta obat-obatan; catatan daerah dari masa Qing juga menyebut ritual祀社祈谷.",
+      "contoh": [
+        {
+          "hanzi": "安仁赶分社在春分前后举行。",
+          "pinyin": "ān rén gǎn fēn shè zài chūn fēn qián hòu jǔ xíng",
+          "id": "Anren Gan Fenshe diselenggarakan di sekitar ekuinoks musim semi."
+        },
+        {
+          "hanzi": "人们祭祀神农，祈求丰收。",
+          "pinyin": "rén men jì sì shén nóng qí qiú fēng shōu",
+          "id": "Masyarakat menghormati Shennong dan memohon panen berlimpah."
+        },
+        {
+          "hanzi": "药材市场吸引许多客商。",
+          "pinyin": "yào cái shì chǎng xī yǐn xǔ duō kè shāng",
+          "id": "Pasar bahan obat menarik banyak pedagang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春分",
+          "pinyin": "chūn fēn",
+          "id": "Ekuinoks musim semi, salah satu dari 24 jieqi."
+        },
+        {
+          "hanzi": "春社",
+          "pinyin": "chūn shè",
+          "id": "Hari atau rangkaian ritual tradisional untuk menghormati dewa tanah dan memohon hasil panen."
+        },
+        {
+          "hanzi": "祈谷",
+          "pinyin": "qí gǔ",
+          "id": "Doa memohon keberhasilan panen."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "perdagangan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu utama mengikuti 节气 春分 dan 春社, bukan tanggal lunar tetap. Kegiatan inti terpusat sekitar tiga hari sebelum dan sesudah 春分, sementara keseluruhan pasar serta kegiatan terkait dapat berlangsung hingga sekitar setengah bulan. Karena dasar penanggalannya mengikuti 春分/社日 dan rentang kegiatan, tanggal_lunar diisi null; tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 安仁赶分社: https://www.ihchina.cn/solarname_details/6997.html ; 中国非物质文化遗产网, 农历二十四节气（安仁赶分社）: https://www.ihchina.cn/project_details/15064.html ; 湖南省文化和旅游厅, 安仁赶分社热闹过春分: https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202303/t20230327_29297971.html ; 湖南省人民政府, 安仁特色农产品: https://www.hunan.gov.cn/topic/fkxxgzbd/szdt/202004/t20200420_11960829.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Berpusat pada 春分, sekitar 20–21 Maret; pasar dan kegiatan dapat meluas hingga sekitar setengah bulan. Tanggal tepat mengikuti perhitungan 节气 setiap tahun.",
+      "asal_usul_legenda": "Kisah setempat menyebut 神农 mengajarkan pertanian dan pengobatan di kawasan Anren. Kisah tersebut merupakan narasi asal-usul tradisional yang menjelaskan penghormatan masyarakat, bukan bukti bahwa setiap peristiwa legenda dapat diverifikasi secara historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga melakukan persembahan kepada 神农 dan berdoa untuk hasil panen pada hari 春社.",
+          "daerah": "Shennong Hall dan pusat Kabupaten Anren, Chenzhou, Hunan"
+        },
+        {
+          "kegiatan": "Pedagang dan petani berkumpul untuk memperdagangkan bahan obat, benih, alat pertanian, serta kebutuhan rumah tangga.",
+          "daerah": "Nanmenzhou dan kawasan pasar Anren, Hunan"
+        },
+        {
+          "kegiatan": "Kelompok seni rakyat mengadakan opera lokal, berjalan di atas egrang, perahu darat, permainan rakyat, dan pertunjukan naga-singa.",
+          "daerah": "Pusat Kabupaten Anren dan lokasi kegiatan Gan Fenshe"
+        },
+        {
+          "kegiatan": "Warga mengadakan kegiatan makan obat tradisional dan menandai dimulainya pekerjaan pertanian musim semi.",
+          "daerah": "Desa-desa pertanian di Kabupaten Anren, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "安仁烫皮",
+          "pinyin": "ān rén tàng pí",
+          "id": "Kulit atau lembaran beras kukus yang digulung dengan isian seperti sayuran, tahu, dan cabai; salah satu makanan khas Anren.",
+          "daerah": "Anren, Chenzhou, Hunan"
+        },
+        {
+          "hanzi": "草药炖猪脚",
+          "pinyin": "cǎo yào dùn zhū jiǎo",
+          "id": "Kaki babi yang dimasak bersama bahan herbal lokal; hidangan daerah yang dikaitkan dengan tradisi pangan berbahan tanaman obat.",
+          "daerah": "Anren, Hunan"
+        },
+        {
+          "hanzi": "艾叶饼",
+          "pinyin": "ài yè bǐng",
+          "id": "Kue pipih yang menggunakan daun mugwort; salah satu makanan lokal yang diperkenalkan dalam kegiatan kuliner Anren.",
+          "daerah": "Anren, Hunan"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menghubungkan siklus alam dengan kerja pertanian dan perdagangan, sekaligus mengingatkan masyarakat untuk berbagi pengetahuan serta memohon kesejahteraan bersama. Unsur 神农 mencerminkan penghargaan terhadap pertanian dan pengetahuan tanaman obat.",
+      "variasi_daerah": "赶分社 merupakan tradisi khas Kabupaten Anren. Rangkaian pasar, ritual, dan pertunjukan berkembang sesuai penyelenggara lokal; jangan menyamakan semua perayaan 春社 di wilayah Hunan dengan tradisi Anren."
+    },
+    {
+      "id": "FT-208",
+      "kategori": "FT",
+      "hanzi": "泽林旱龙舟",
+      "hanzi_tradisional": null,
+      "pinyin": "zé lín hàn lóng zhōu",
+      "arti_harfiah": "Perahu naga darat Zelin",
+      "makna": "Tradisi perayaan masyarakat Desa Zelin, Ezhou, Hubei, yang menggunakan perahu naga buatan untuk prosesi di jalan, bukan untuk berlomba di air. Kegiatan ini dahulu berkaitan dengan ritual mengirim perahu untuk mengusir wabah dan memohon keselamatan; kini juga menjadi ruang kebersamaan dan pertunjukan budaya setempat.",
+      "asal_usul": "Catatan lokal menyebut kebiasaan membuat perahu dari jerami atau alang-alang untuk mengirim wabah ke sungai. Pada masa Qing, bentuknya berkembang menjadi perahu naga darat yang diarak sebagai bagian dari pertemuan kuil. Tradisi ini kemudian dikenal sebagai 太平船会 dan pernah terputus sebelum dipulihkan kembali oleh masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "泽林旱龙舟在端午期间举行。",
+          "pinyin": "zé lín hàn lóng zhōu zài duān wǔ qī jiān jǔ xíng",
+          "id": "Perahu Naga Darat Zelin diselenggarakan selama periode Duanwu."
+        },
+        {
+          "hanzi": "村民抬着龙舟巡游。",
+          "pinyin": "cūn mín tái zhe lóng zhōu xún yóu",
+          "id": "Warga mengangkat perahu naga untuk berarak."
+        },
+        {
+          "hanzi": "活动最后举行饯舟仪式。",
+          "pinyin": "huó dòng zuì hòu jǔ xíng jiàn zhōu yí shì",
+          "id": "Pada akhir kegiatan dilaksanakan upacara pelepasan perahu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "旱龙舟",
+          "pinyin": "hàn lóng zhōu",
+          "id": "Perahu naga yang diarak di darat, bukan digunakan untuk lomba air."
+        },
+        {
+          "hanzi": "太平船会",
+          "pinyin": "tài píng chuán huì",
+          "id": "Nama lain pertemuan tradisional yang berpusat pada perahu pembawa harapan keselamatan."
+        },
+        {
+          "hanzi": "饯舟",
+          "pinyin": "jiàn zhōu",
+          "id": "Ritual penutup atau pelepasan perahu dalam rangkaian tradisi ini."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian tradisional berlangsung pada 五月十五至五月十八 (hari ke-15 sampai ke-18 bulan kelima lunar). Karena tanggal_lunar pada skema mengakomodasi satu tanggal baku, sedangkan kegiatan berlangsung beberapa hari dengan prosesi utama pada tanggal 15 dan 18, tanggal_lunar diisi null dan rentang lengkap dicatat di sini. Jangan mengubahnya menjadi 五月初五; perayaan lokal ini mengikuti 大端午.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "鄂州市人民政府, 国家非物质文化遗产名录——端午节（泽林旱龙舟）: https://www.ezhou.gov.cn/gk/zdlyxxgk/whty/feiyi/202111/t20211104_438818.html ; 中国非物质文化遗产网, 端午节（泽林旱龙舟）: https://www.ihchina.cn/project_details/14925.html ; 鄂州市人民政府, 泽林旱龙舟传承记录: https://www.ezhou.gov.cn/smpd/jywh/201808/t20180829_53038.html ; 鄂州市人民政府, 泽林鱼圆制作技艺: https://www.ezhou.gov.cn/gk/zc/zcjd/zcjdzy/202408/t20240813_641824.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Hari ke-15 hingga ke-18 bulan kelima kalender lunar; tanggal Gregorian berubah setiap tahun. Prosesi arak utama berlangsung pada tanggal 15 dan 18 menurut keterangan pemerintah setempat.",
+      "asal_usul_legenda": "Kisah lokal menjelaskan bahwa perahu awalnya dibuat untuk mengirim wabah dan penyakit menjauh dari permukiman. Makna pengusiran wabah merupakan kepercayaan ritual masyarakat pada masa lalu, bukan penjelasan medis tentang pencegahan penyakit.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membuat perahu naga bertingkat yang dihias figur dan simbol pelindung, lalu menjalankan rangkaian persiapan ritual.",
+          "daerah": "Desa Zelin, Distrik Echeng, Ezhou, Hubei"
+        },
+        {
+          "kegiatan": "Perahu dibawa berarak di jalan desa dengan iringan genderang dan prosesi penghormatan.",
+          "daerah": "Jalan-jalan Desa Zelin, Ezhou"
+        },
+        {
+          "kegiatan": "Pada hari-hari perayaan, keluarga membakar mugwort dan tanaman aromatik serta menjalankan kebiasaan mandi atau minum ramuan tradisional.",
+          "daerah": "Rumah tangga dan ruang publik Desa Zelin"
+        },
+        {
+          "kegiatan": "Rangkaian ditutup dengan 饯舟, ketika perahu dibawa ke tepi sungai dan dibakar sebagai simbol pelepasan.",
+          "daerah": "Zelinju River, Desa Zelin, Ezhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "泽林鱼圆",
+          "pinyin": "zé lín yú yuán",
+          "id": "Bola ikan air tawar yang dibuat dengan teknik pengolahan ikan setempat; dikenal sebagai hidangan penting dalam jamuan lokal.",
+          "daerah": "Zelin, Ezhou, Hubei"
+        },
+        {
+          "hanzi": "辣子鱼",
+          "pinyin": "là zi yú",
+          "id": "Olahan ikan berbumbu cabai yang direkomendasikan sebagai makanan khas kawasan Zelin dan Ezhou.",
+          "daerah": "Zelin dan Ezhou, Hubei"
+        },
+        {
+          "hanzi": "武昌鱼",
+          "pinyin": "wǔ chāng yú",
+          "id": "Ikan air tawar yang menjadi salah satu ikon kuliner kawasan Ezhou-Wuhan; bukan sajian wajib ritual.",
+          "daerah": "Ezhou dan kawasan Hubei timur"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan perubahan ritual perlindungan masyarakat menjadi perayaan yang memperkuat ingatan kolektif dan gotong royong. Perahu yang diarak bersama menjadi lambang harapan akan keselamatan dan kehidupan yang tenteram.",
+      "variasi_daerah": "泽林旱龙舟 berpusat di Desa Zelin dan memiliki struktur, tokoh, serta urutan prosesi sendiri. Istilah 大端午 dan tanggal 15–18 bulan kelima lunar adalah ciri setempat, bukan jadwal umum seluruh perayaan Duanwu."
+    },
+    {
+      "id": "FT-209",
+      "kategori": "FT",
+      "hanzi": "吉安中秋烧塔习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "jí ān zhōng qiū shāo tǎ xí sú",
+      "arti_harfiah": "Kebiasaan membakar menara saat Festival Pertengahan Musim Gugur di Ji'an",
+      "makna": "Tradisi masyarakat Ji'an, terutama Kabupaten Anfu, yang menyusun pecahan genteng menjadi menara lalu menyalakan api di dalamnya pada malam Festival Pertengahan Musim Gugur. Kegiatan utama meliputi membangun menara, membakarnya hingga menyala merah, kemudian menutup perayaan; beberapa tempat juga mengadakan tari naga dan membawa lampion.",
+      "asal_usul": "Kebiasaan ini dikenal di wilayah Min-Gan-Yue dan tercatat dalam gazetteer lokal sejak masa Qing. Di Anfu, tradisi bertahan di sejumlah desa di sekitar aliran Sungai Chenshan. Bentuk menara bata dan genteng mengingatkan pada stupa, tetapi rincian asal-usulnya dijelaskan sebagai perkembangan tradisi rakyat setempat.",
+      "contoh": [
+        {
+          "hanzi": "吉安中秋烧塔习俗流传已久。",
+          "pinyin": "jí ān zhōng qiū shāo tǎ xí sú liú chuán yǐ jiǔ",
+          "id": "Tradisi membakar menara saat Festival Pertengahan Musim Gugur di Ji'an telah diwariskan sejak lama."
+        },
+        {
+          "hanzi": "村民用瓦片堆成宝塔。",
+          "pinyin": "cūn mín yòng wǎ piàn duī chéng bǎo tǎ",
+          "id": "Warga menyusun pecahan genteng menjadi menara."
+        },
+        {
+          "hanzi": "夜晚大家围着火塔赏月。",
+          "pinyin": "yè wǎn dà jiā wéi zhe huǒ tǎ shǎng yuè",
+          "id": "Pada malam hari, masyarakat berkumpul di sekitar menara api sambil menikmati bulan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "烧塔",
+          "pinyin": "shāo tǎ",
+          "id": "Membakar menara yang disusun dari genteng atau bata."
+        },
+        {
+          "hanzi": "垒塔",
+          "pinyin": "lěi tǎ",
+          "id": "Menyusun menara dari pecahan genteng sebelum dinyalakan."
+        },
+        {
+          "hanzi": "封塔",
+          "pinyin": "fēng tǎ",
+          "id": "Tahap menutup atau mengakhiri pembakaran menara."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berlangsung pada 八月十五, malam Festival Pertengahan Musim Gugur. Tanggal lunar baku; tanggal Gregorian berubah setiap tahun. Pembangunan menara biasanya dimulai sejak pagi, sedangkan pembakaran dilakukan setelah malam tiba dan bulan terlihat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 中秋节（吉安中秋烧塔习俗）: https://www.ihchina.cn/project_details/14938/ ; 中国非物质文化遗产网, 中秋节相关民俗: https://www.ihchina.cn/Article/Index/detail?id=23991 ; 江西安福火腿资料: https://www.afj.cn/info/tzsc/jjyp/44.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan kedelapan kalender lunar, yaitu malam Festival Pertengahan Musim Gugur; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sebagian penjelasan menghubungkan bentuk menara dengan gambaran stupa Buddha yang kemudian diadaptasi menjadi kebiasaan rakyat. Hubungan tersebut merupakan penafsiran sejarah budaya; tidak ada dasar untuk menyatakan satu kisah asal-usul tunggal berlaku bagi seluruh desa yang menjalankannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengumpulkan pecahan genteng dan menyusun dasar serta dinding menara berlapis dengan celah untuk memasukkan bahan bakar.",
+          "daerah": "Desa-desa di wilayah Anfu, terutama kawasan aliran Sungai Chenshan, Ji'an, Jiangxi"
+        },
+        {
+          "kegiatan": "Pada malam hari, keluarga berkumpul di sekitar menara, melakukan penghormatan bulan dan menyalakan api hingga menara membara.",
+          "daerah": "Desa Zhexi, Jintian, Anfu, serta desa-desa pewaris di Ji'an"
+        },
+        {
+          "kegiatan": "Pelaksana utama terus menambahkan bahan bakar dan mengatur nyala hingga menara menyala merah.",
+          "daerah": "Lapangan desa tempat menara dibangun di Anfu"
+        },
+        {
+          "kegiatan": "Setelah pembakaran selesai, menara ditutup; di sejumlah tempat kegiatan disertai tari naga, bendera naga-phoenix, dan lampion.",
+          "daerah": "Komunitas penyelenggara 中秋烧塔 di wilayah Ji'an"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "安福火腿",
+          "pinyin": "ān fú huǒ tuǐ",
+          "id": "Ham tradisional Anfu yang dibuat melalui penggaraman dan pematangan; produk lokal yang dapat disajikan dalam jamuan, bukan persembahan wajib.",
+          "daerah": "Anfu, Ji'an, Jiangxi"
+        },
+        {
+          "hanzi": "安福米粉",
+          "pinyin": "ān fú mǐ fěn",
+          "id": "Mi beras yang dikenal di kawasan Anfu dan sekitarnya.",
+          "daerah": "Anfu, Ji'an, Jiangxi"
+        },
+        {
+          "hanzi": "柚子",
+          "pinyin": "yòu zi",
+          "id": "Buah pomelo yang umum disajikan saat Festival Pertengahan Musim Gugur dan dapat menjadi persembahan bulan.",
+          "daerah": "Ji'an dan wilayah Jiangxi"
+        }
+      ],
+      "makna_filosofis": "Menara api menjadi pusat pertemuan warga untuk merayakan bulan, menyampaikan harapan baik, dan memperkuat hubungan antarkeluarga. Cahaya menara juga memperlihatkan bagaimana bahan bangunan sehari-hari diolah menjadi simbol perayaan bersama.",
+      "variasi_daerah": "Tradisi烧塔 tersebar di sejumlah wilayah Fujian, Guangdong, dan Jiangxi dengan variasi bentuk menara, bahan bakar, dan prosesi. Catatan ini membahas bentuk yang diwariskan di wilayah Ji'an, terutama Anfu, bukan semua tradisi烧塔 di Tiongkok."
+    },
+    {
+      "id": "FT-210",
+      "kategori": "FT",
+      "hanzi": "大坑舞火龙",
+      "hanzi_tradisional": null,
+      "pinyin": "dà kēng wǔ huǒ lóng",
+      "arti_harfiah": "Tari Naga Api Tai Hang",
+      "makna": "Tradisi masyarakat Tai Hang di Pulau Hong Kong untuk merayakan Festival Pertengahan Musim Gugur. Warga membuat naga panjang yang ditancapi dupa menyala, melakukan upacara pembukaan di Lotus Temple, lalu menari dan mengarak naga melalui jalan-jalan lingkungan selama beberapa malam.",
+      "asal_usul": "Tradisi ini berkembang dalam komunitas Hakka Tai Hang. Ingatan lokal menghubungkannya dengan upaya masyarakat menghadapi wabah dan memohon keselamatan; dari ritual komunitas, tari naga api berkembang menjadi perayaan tahunan yang diwariskan melalui organisasi warga.",
+      "contoh": [
+        {
+          "hanzi": "大坑舞火龙是中秋节的传统活动。",
+          "pinyin": "dà kēng wǔ huǒ lóng shì zhōng qiū jié de chuán tǒng huó dòng",
+          "id": "Tari Naga Api Tai Hang merupakan kegiatan tradisional Festival Pertengahan Musim Gugur."
+        },
+        {
+          "hanzi": "居民在莲花宫举行开光仪式。",
+          "pinyin": "jū mín zài lián huā gōng jǔ xíng kāi guāng yí shì",
+          "id": "Warga mengadakan upacara pemberkatan di Lotus Temple."
+        },
+        {
+          "hanzi": "火龙穿过大坑的街道。",
+          "pinyin": "huǒ lóng chuān guò dà kēng de jiē dào",
+          "id": "Naga api melewati jalan-jalan Tai Hang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "火龙",
+          "pinyin": "huǒ lóng",
+          "id": "Naga yang dihiasi dupa menyala dan digerakkan dalam tarian."
+        },
+        {
+          "hanzi": "开光",
+          "pinyin": "kāi guāng",
+          "id": "Upacara ritual untuk memberkati atau mengaktifkan simbol keagamaan."
+        },
+        {
+          "hanzi": "莲花宫",
+          "pinyin": "lián huā gōng",
+          "id": "Kuil di Tai Hang yang menjadi lokasi upacara pembukaan tari naga api."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni_pertunjukan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan tradisional berlangsung selama tiga malam di sekitar Festival Pertengahan Musim Gugur, umumnya 八月十四至八月十六. Upacara pembukaan dilakukan pada malam pertama; pada malam terakhir terdapat prosesi penutup yang dikenal sebagai 龙归天. Karena berupa rentang beberapa tanggal lunar, tanggal_lunar diisi null dan rentang ditulis di sini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 大坑舞火龙: https://www.ihchina.cn/project_details/23991 ; 香港发展局, 大坑火龙文化馆: https://www.heritage.gov.hk/sc/about-us/revitalisation-scheme/tai-hang-fire-dragon-heritage-centre/index.html ; 香港旅游发展局, 大坑火龙文化与节庆: https://www.discoverhongkong.com/content/dam/dhk/intl/explore/culture/chinese-fes/Three-Day-Exploration-Spiritual-Traditions-Festivals_TC.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tiga malam sekitar Festival Pertengahan Musim Gugur, umumnya tanggal 14–16 bulan kedelapan lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kisah setempat mengaitkan tari naga dengan usaha mengusir wabah dan memohon perlindungan. Unsur tersebut merupakan ingatan dan kepercayaan komunitas Hakka Tai Hang, bukan bukti medis bahwa ritual dapat mencegah penyakit.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membuat naga baru dari rangka bambu dan bahan anyaman, kemudian menancapkan ribuan batang dupa.",
+          "daerah": "Komunitas Tai Hang, Causeway Bay, Hong Kong"
+        },
+        {
+          "kegiatan": "Pada malam pertama, naga dibawa ke Lotus Temple untuk upacara pembukaan dan pemberkatan.",
+          "daerah": "Lotus Temple, Tai Hang, Hong Kong"
+        },
+        {
+          "kegiatan": "Penari menggerakkan naga api melalui jalan-jalan dan gang lingkungan selama malam perayaan.",
+          "daerah": "Jalan-jalan Tai Hang, Hong Kong Island"
+        },
+        {
+          "kegiatan": "Pada malam penutup, rombongan menjalankan prosesi 龙归天 dan mengakhiri rangkaian tari naga.",
+          "daerah": "Tai Hang dan kawasan tepi laut Hong Kong Island"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "客家酿豆腐",
+          "pinyin": "kè jiā niàng dòu fu",
+          "id": "Tahu isi daging yang dikenal dalam tradisi kuliner Hakka; disajikan sebagai hidangan daerah, bukan makanan ritual wajib.",
+          "daerah": "Komunitas Hakka di Tai Hang dan Hong Kong"
+        },
+        {
+          "hanzi": "梅菜扣肉",
+          "pinyin": "méi cài kòu ròu",
+          "id": "Daging babi kukus dengan sayuran asin kering, salah satu hidangan yang dikenal dalam masakan Hakka.",
+          "daerah": "Hong Kong dan komunitas Hakka"
+        },
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "Kue bulan yang lazim dimakan saat Festival Pertengahan Musim Gugur.",
+          "daerah": "Hong Kong"
+        }
+      ],
+      "makna_filosofis": "Tari Naga Api memperlihatkan bagaimana komunitas perkotaan mempertahankan ingatan desa dan solidaritas melalui kerja kolektif. Pembuatan naga, latihan, dan prosesi tahunan menghubungkan generasi lama dengan generasi muda.",
+      "variasi_daerah": "大坑舞火龙 merupakan tradisi khas komunitas Tai Hang di Hong Kong dan berbeda dari tari naga biasa karena naga ditancapi dupa menyala serta diarak selama beberapa malam. Jangan menggeneralisasikannya sebagai kebiasaan seluruh Hong Kong atau semua perayaan中秋."
+    }
+  ]
+}
