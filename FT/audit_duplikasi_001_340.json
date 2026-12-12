@@ -377,7 +377,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-185_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-190_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -564,8 +564,11 @@
       "FT-183",
       "FT-184",
       "FT-185",
+      "FT-186",
+      "FT-187",
       "FT-188",
       "FT-189",
+      "FT-190",
       "FT-191",
       "FT-192",
       "FT-193",
@@ -1221,7 +1224,8 @@
           "FT-332",
           "FT-087",
           "FT-096",
-          "FT-099"
+          "FT-099",
+          "FT-186"
         ],
         "names": [
           "梅里神山祭祀",
@@ -1231,12 +1235,13 @@
           "六十棵榆树祭",
           "热贡六月会",
           "普米族转山会",
-          "藏族桑祭插箭节"
+          "藏族桑祭插箭节",
+          "九华山庙会"
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas. FT-096 普米族转山会 mencatat penghormatan kepada dewa gunung dan Dewi Gamu di Ninglang serta praktik lokal Lanping; FT-099 藏族桑祭插箭节 mencatat ritual 拉则/插箭 dan 煨桑 kepada dewa gunung di Ruoergai. Keduanya memperluas hubungan tematik bentang alam dan tempat suci, tetapi komunitas Pumi dan Tibet, objek penghormatan, kalender, serta tata ritual tetap berbeda.",
-        "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet."
+        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas. FT-096 普米族转山会 mencatat penghormatan kepada dewa gunung dan Dewi Gamu di Ninglang serta praktik lokal Lanping; FT-099 藏族桑祭插箭节 mencatat ritual 拉则/插箭 dan 煨桑 kepada dewa gunung di Ruoergai. Keduanya memperluas hubungan tematik bentang alam dan tempat suci, tetapi komunitas Pumi dan Tibet, objek penghormatan, kalender, serta tata ritual tetap berbeda. FT-186 九华山庙会 di Gunung Jiuhua, Anhui, juga berpusat pada ziarah ke gunung suci Buddha dan penghormatan kepada 地藏菩萨. Hubungan yang dicatat hanya tema gunung suci dan tempat ziarah; tradisi Buddhis Jiuhua, figur 地藏菩萨, rangkaian hari peringatan, dan organisasi biara tetap berbeda dari tradisi gunung lainnya.",
+        "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet. FT-186 九华山庙会 dipertahankan sebagai tradisi ziarah Buddhis Jiuhua yang mandiri; hubungkan hanya melalui tema gunung suci/tempat ziarah, bukan sebagai festival atau ritual yang sama."
       },
       {
         "relation_id": "SEM-036",
@@ -1337,26 +1342,23 @@
           "FT-006",
           "FT-182",
           "FT-183",
-          "FT-184"
+          "FT-184",
+          "FT-190"
         ],
         "names": [
           "元宵节",
           "前童元宵行会",
           "柳林盘子会",
-          "石城灯会"
+          "石城灯会",
+          "赣南客家唱船习俗"
         ],
         "classification": "parent_festival_and_local_yuanxiao_customs",
         "confidence": "high",
-        "rationale": "Ketiga tradisi lokal memiliki hubungan kalender yang langsung dengan 元宵节, tetapi bentuk dan komunitasnya berbeda. FT-182 前童元宵行会 mengadakan persiapan 正月初十 dan prosesi utama 正月十四, sehari sebelum 元宵节 正月十五; FT-183 柳林盘子会 berlangsung 正月十三至正月廿六 dengan puncak 正月十五; FT-184 石城灯会 berlangsung 正月初一 hingga 正月十五 dan melakukan 谢灯 pada 元宵节. Qiantong menonjolkan prosesi dan penghormatan leluhur, Liulin pada 彩盘/灯彩 dan pertunjukan rakyat, sedangkan Shicheng pada parade berbagai灯彩. Ketiganya adalah tradisi lokal mandiri yang terhubung oleh kalender Yuanxiao, bukan satu perayaan yang sama.",
-        "recommendation": "Pertahankan FT-182, FT-183, dan FT-184 sebagai tradisi lokal terpisah yang berlangsung dalam rangkaian 元宵节. Jangan menyamakan prosesi Qiantong, perayaan panji/piring Liulin, dan parade lampion Shicheng atau menggabungkannya dengan festival Yuanxiao umum."
+        "rationale": "Ketiga tradisi lokal memiliki hubungan kalender yang langsung dengan 元宵节, tetapi bentuk dan komunitasnya berbeda. FT-182 前童元宵行会 mengadakan persiapan 正月初十 dan prosesi utama 正月十四, sehari sebelum 元宵节 正月十五; FT-183 柳林盘子会 berlangsung 正月十三至正月廿六 dengan puncak 正月十五; FT-184 石城灯会 berlangsung 正月初一 hingga 正月十五 dan melakukan 谢灯 pada 元宵节. Qiantong menonjolkan prosesi dan penghormatan leluhur, Liulin pada 彩盘/灯彩 dan pertunjukan rakyat, sedangkan Shicheng pada parade berbagai灯彩. Ketiganya adalah tradisi lokal mandiri yang terhubung oleh kalender Yuanxiao, bukan satu perayaan yang sama. FT-190 赣南客家唱船习俗 memiliki rangkaian panjang dari 腊月廿七/廿八 hingga 正月十六. Sumber ICH mencantumkannya dalam konteks 元宵节（赣南客家唱船习俗）, dan penutupan pada 正月十六 berada tepat sesudah hari inti 元宵节 正月十五. Hubungan ini adalah konteks kalender dan pengelompokan dokumentasi, bukan klaim bahwa seluruh rangkaian唱船 hanya berlangsung pada malam Yuanxiao.",
+        "recommendation": "Pertahankan FT-182, FT-183, dan FT-184 sebagai tradisi lokal terpisah yang berlangsung dalam rangkaian 元宵节. Jangan menyamakan prosesi Qiantong, perayaan panji/piring Liulin, dan parade lampion Shicheng atau menggabungkannya dengan festival Yuanxiao umum. FT-190 tetap dipertahankan sebagai tradisi Hakka Gannan yang mandiri dengan siklus Tahun Baru yang panjang; hubungkan ke 元宵节 sebagai konteks dokumentasi dan penutupan rangkaian pada 正月十六, bukan sebagai identitas yang sama."
       }
     ],
-    "conclusion": {
-      "additional_high_confidence_duplicates_confirmed": 0,
-      "parent_or_local_variant_relations": 7,
-      "similar_but_distinct_relations": 30,
-      "note": "Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 meninjau kembali hubungan festival kalender umum, tradisi api, tradisi agraris, dan festival komunitas. Hubungan baru SEM-037 mencatat kesamaan simbol api antara火把节 dan tradisi penghormatan api yang berbeda. Tidak ditemukan duplikasi identitas baru dalam kelompok yang diperiksa. Pemeriksaan FT-096–FT-100 menambahkan FT-096 dan FT-099 ke SEM-035; FT-098 dan FT-100 diperiksa tanpa relasi spesifik yang cukup kuat. Pemeriksaan FT-102–FT-106 menambahkan FT-106 藏族沐浴节 ke SEM-010 sebagai tradisi mandi yang berhubungan secara tematik tetapi berbeda identitas; FT-102–FT-105 tidak memiliki hubungan spesifik yang cukup kuat untuk dicatat. Pemeriksaan FT-109–FT-112 dan FT-116–FT-120 selesai. Tidak ditemukan dasar spesifik yang cukup kuat untuk menambahkan relasi semantik baru: tahun baru lokal Yao, kegiatan keagamaan-rakyat Tibet, perayaan dewi ibu Shui, genderang perunggu Shui, ritual招兵 She, tiang lentera Gelao, tahun baru Monpa, adu banteng Dong, dan penghormatan pohon Gelao tetap dipertahankan sebagai tradisi berbeda. Kemiripan kalender atau unsur umum seperti tahun baru, genderang, lentera, dan penghormatan alam tidak dijadikan dasar penggabungan. Pemeriksaan FT-123–FT-125 selesai. FT-123 纳西族祭天节 merupakan ritual penghormatan langit, alam, dan leluhur dalam tradisi Dongba; tidak disamakan dengan ritual bentang alam/pegunungan yang tercatat di SEM-035. FT-124 纳西族棒棒会 merupakan pasar tradisional Lijiang pada 正月十五; kemiripan dengan kegiatan pasar atau pekan kuil lain tidak cukup untuk relasi identitas/ritual spesifik. FT-125 彝族插花节 merupakan perayaan Yi di Chuxiong pada 二月初八 dengan azalea merah, penghormatan leluhur, doa agraris, dan legenda Miyi Luo yang tetap ditandai sebagai legenda; kemiripan unsur bunga dan pertunjukan dengan festival lain belum cukup untuk relasi semantik baru. Tidak ada duplikasi atau relasi baru yang ditambahkan. Pemeriksaan FT-128–FT-130 selesai. FT-128 蒙古族珠拉格节 merupakan perayaan pastoral susu kuda yang terdokumentasi khususnya di Hanggin Banner, Ordos; tidak ada dasar untuk menghubungkannya dengan festival panen atau jamuan susu lain sebagai identitas yang sama. FT-129 藏族甘丹安曲节 memperingati Tsongkhapa dalam tradisi Gelug; unsur menyalakan lampu tidak cukup untuk menyatukannya dengan festival lampion umum pada SEM-019. FT-130 藏族萨嘎达瓦节 merupakan perayaan Buddhis Tibet sepanjang bulan keempat kalender Tibet, dengan puncak pada tanggal 15; tema ziarah dan tempat suci terlalu umum untuk menambah relasi spesifik ke SEM-035. Tidak ditemukan duplikasi atau relasi semantik baru yang didukung. Pemeriksaan FT-131, FT-133, dan FT-135 selesai; FT-132 dan FT-134 telah tercatat sebagai diperiksa sebelumnya dan dikaji ulang untuk konteks batch ini. FT-131 彝族赛装节 merupakan peragaan busana dan sulaman Yi di Zhiju, Yongren; kemiripan kegiatan pertemuan dan pertunjukan dengan festival komunitas lain terlalu umum untuk relasi khusus. FT-133 朝鲜族百种节 merupakan perayaan pertanian masyarakat Korea Tiongkok pada 七月十五, dengan祈丰祭, penghormatan petani, dan百种场; tema pertanian/panen tidak cukup untuk menggabungkannya dengan festival panen baru dalam SEM-024 karena fokus dan siklus lokal berbeda. FT-135 彝族花脸节 merupakan tradisi lokal Qiu bei dengan pengolesan jelaga pada wajah; cerita pengusiran kesialan tetap dicatat sebagai penjelasan tradisional, dan tidak ditemukan pasangan ritual spesifik yang mendukung relasi baru. FT-132 彝族密枝节 telah tercakup dalam SEM-025 dan FT-134 布朗族桑康节 telah tercakup dalam SEM-027. Tidak ada duplikasi atau relasi semantik baru yang ditambahkan. Pemeriksaan individual FT-136–FT-139 selesai; FT-140 telah tercatat diperiksa sebelumnya dan relasinya tetap SEM-032 (女娲祭典 ↔ 天穿节). FT-136 都江堰放水节 berkaitan dengan pengelolaan irigasi, pembukaan air Qingming, dan penghormatan kepada Li Bing; tidak ada tradisi yang cukup spesifik dalam kasus relasi aktif untuk digabungkan. FT-137 祭孔大典 berpusat pada penghormatan Konfusius di Qufu melalui 释奠礼, musik dan tarian ritual; kemiripan umum dengan upacara tokoh/dewa lain tidak cukup untuk relasi semantik. FT-138 妈祖祭典 di Meizhou memiliki hubungan langsung dengan tradisi perlindungan pelayaran dan penghormatan dewa laut; dimasukkan sebagai anggota tambahan SEM-036 bersama tradisi maritim yang telah dicatat, tanpa menyamakan identitas ritual dan tanggal lokal. FT-139 太昊伏羲祭典 di Tianshui berpusat pada tokoh leluhur mitologis Fuxi dan upacara di kuil; narasi mitologis serta penghormatan leluhur budaya tidak cukup untuk disamakan dengan 女娲祭典 atau tradisi gunung/laut yang ada. Tidak ditemukan duplikasi baru. Pemeriksaan individual FT-141, FT-142, FT-144, dan FT-145 selesai; FT-143 telah tercatat diperiksa sebelumnya dan tetap berada pada SEM-015 bersama 泰山东岳庙会. FT-141 黄帝陵祭典 dan FT-142 炎帝陵祭典 sama-sama penghormatan kepada figur leluhur budaya, tetapi objek penghormatan, lokasi, sejarah, dan tata ritual berbeda; kesamaan umum ini tidak cukup untuk relasi khusus. FT-144 妙峰山庙会 dan FT-145 丫髻山庙会 sama-sama menghormati 碧霞元君 dan melibatkan ziarah gunung di Beijing, sehingga dibuat relasi tematik baru SEM-038; keduanya tetap tradisi lokal yang terpisah dengan kalender dan organisasi ritual berbeda. Tidak ditemukan duplikasi baru. Pemeriksaan individual FT-146–FT-148 selesai. FT-146 晋祠庙会 berpusat pada penghormatan kepada邑姜 di Kuil Jin, Taiyuan; tidak ditemukan pasangan ritual lokal yang cukup spesifik dalam relasi aktif. FT-147 上海龙华庙会 berpusat pada Kuil Longhua dan memadukan ziarah, pasar, serta tradisi musim bunga; hubungan dengan perayaan lampion lain terlalu umum dan tidak membuktikan identitas sama. FT-148 武当山庙会 berpusat pada ziarah Tao dan penghormatan kepada真武 di Gunung Wudang; tidak ditemukan entri aktif dengan figur, lokasi, dan tata ritual yang sama. Tidak ditambahkan relasi semantik atau duplikasi baru. Pemeriksaan individual FT-151, FT-153, FT-154, dan FT-155 selesai; FT-152 telah tercatat diperiksa sebelumnya. FT-151 青羊宫花会 merupakan pasar bunga dan perayaan musim semi di sekitar Qingyang Palace dan Erxian'an, Chengdu; hubungan dengan festival lampion atau pertemuan bunga lain belum cukup spesifik untuk relasi baru. FT-153 金村庙会 menggabungkan 浴佛 dan penghormatan lokal kepada Jin Qi di Zhangjiagang; tidak ditemukan pasangan identitas ritual yang sama. FT-154 苏州轧神仙庙会 berpusat pada Lü Dongbin di Changmen, Suzhou; figur ini tidak sama dengan tokoh yang menjadi pusat entri aktif lain yang telah dibandingkan. FT-155 浚县正月古庙会 mencakup pemujaan 碧霞元君 di 碧霞宫, sehingga ditambahkan ke relasi tematik baru SEM-039 bersama FT-144 dan FT-145. Pekan kuil Junxian tetap berbeda karena cakupan kuil, rentang kalender, tokoh yang dihormati, dan rangkaian kegiatannya lebih luas. Tidak ditemukan duplikasi identitas baru. Pemeriksaan individual FT-156–FT-160 selesai. FT-156 洛阳牡丹文化节 dan FT-159 莫愁湖海棠花会 merupakan acara bunga musim semi modern di lokasi berbeda; kesamaan tema menikmati bunga tidak cukup untuk relasi spesifik. FT-157 潍坊国际风筝会 merupakan festival modern internasional layang-layang; tidak ditemukan entri aktif yang terbukti sebagai identitas atau pasangan lokalnya. FT-158 哈尔滨冰雪节 berakar pada kegiatan musim dingin dan seni es/salju Harbin; tidak ditemukan pasangan yang cukup spesifik. FT-160 白云观庙会 adalah pekan kuil Tao lokal di Beijing dalam rentang 春节; ditambahkan sebagai hubungan festival induk dengan FT-001 春节, bukan sebagai duplikasi. Tidak ditambahkan relasi semantik tematik baru. Pemeriksaan individual FT-161, FT-164, dan FT-165 selesai. FT-161 蒲县朝山会 ditautkan ke SEM-015 karena secara eksplisit menghormati 东岳大帝, tetapi tetap merupakan ziarah lokal mandiri. FT-164 丰都庙会 tidak memiliki pasangan yang cukup spesifik di antara entri yang telah ditinjau; kemiripan umum sebagai pekan kuil tidak cukup untuk relasi semantik. FT-165 千军台庄户幡会 ditautkan ke FT-006 元宵节 karena tanggal pelaksanaan dan konteks kalendernya secara langsung mendukung hubungan festival induk. Tidak ada deduplikasi otomatis. Pemeriksaan individual FT-162, FT-166, dan FT-170 selesai. FT-162 泰伯庙会 telah dibandingkan dengan FT-311 dan tetap tercatat sebagai duplikasi identitas DUP-009; catatan ini sebelumnya tidak tercantum dalam reviewed_ids dan kini diperbaiki. FT-166 贵德六月庙会 berpusat pada penghormatan Erlang Shen dan Wenchang Shen serta prosesi dua komunitas desa; tidak ditemukan entri yang telah ditinjau dengan figur, lokasi, dan rangkaian ritual cukup spesifik untuk relasi baru. FT-170 厂甸庙会 berlangsung dalam periode 春节 dan dicatat sebagai pekan kuil/pasar budaya lokal yang terhubung ke festival induk FT-001, tanpa menyamakan identitasnya dengan tradisi lokal lain. FT-167 dan FT-168 telah tercakup dalam SEM-016; FT-169 telah tercakup dalam SEM-017. Tidak ada duplikasi atau relasi semantik baru yang ditambahkan. Pemeriksaan individual FT-171–FT-173, FT-175–FT-176, FT-178–FT-179, dan FT-181–FT-185 selesai; FT-174, FT-177, dan FT-180 telah tercatat diperiksa sebelumnya. FT-171 当阳关陵庙会 berpusat pada Guan Yu, FT-173 西山万寿宫庙会 pada Xu Xun, FT-175 方岩庙会 pada Hu Ze, FT-176 绍兴舜王庙会 pada Kaisar Shun, dan FT-179 佛山祖庙庙会 pada 北帝; tidak ditemukan pasangan lokal yang cukup spesifik dalam relasi aktif. FT-172 汉阳归元庙会 mencapai puncak pada 正月初九 dan ditautkan ke FT-001 春节 sebagai ziarah lokal Tahun Baru, tanpa disamakan dengan pekan kuil lain. FT-178 南岳庙会 menghormati 祝融 dan ditambahkan ke SEM-029 karena figur ini juga menjadi pusat FT-191 火宫殿庙会; kedua tradisi tetap berbeda dalam lokasi, kalender, cakupan, dan susunan kegiatan. FT-181 赶茶场 memadukan penghormatan 茶神, pasar teh, dan 春社/秋社; kesamaan istilah 春社 tidak cukup untuk menyamakannya dengan ritual 社神 dalam SEM-002. FT-182 前童元宵行会, FT-183 柳林盘子会, dan FT-184 石城灯会 memiliki hubungan kalender yang jelas dengan 元宵节 dan ditambahkan sebagai tradisi lokal berbeda dalam SEM-041. FT-184 juga ditambahkan ke SEM-019 sebagai tradisi lampion lokal. FT-185 渔灯节 mencakup persembahan kepada 龙王/海神娘娘, ritual perahu dan laut, sehingga ditambahkan ke SEM-036 sebagai tradisi perlindungan maritim lokal. Tidak ada duplikasi identitas baru."
-    },
+    "conclusion": "[object Object] Pemeriksaan batch 38 menambahkan FT-186, FT-187, dan FT-190 ke daftar ID yang telah ditelaah; FT-186 memperluas relasi tematik penghormatan gunung suci pada SEM-035, sedangkan FT-190 memperluas hubungan kalender 元宵节 pada SEM-041. FT-187 tidak ditautkan karena belum ada bukti cukup spesifik untuk relasi yang sudah tercatat.",
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
       "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
@@ -1367,8 +1369,8 @@
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu.",
       "Per 2026-12-13, 262 ID telah diperiksa satu per satu secara terarah; 78 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
     ],
-    "reviewed_id_count": 262,
-    "semantic_review_status": "targeted_review_extended_through_FT-185_with_gaps"
+    "reviewed_id_count": 265,
+    "semantic_review_status": "ongoing_targeted_review"
   },
   "coverage_note": "Pemeriksaan semantik terarah mencakup ID yang tercantum dalam semantic_review.reviewed_ids sampai FT-165 dengan celah; ID lain belum otomatis dianggap diperiksa."
 }
