@@ -148,3 +148,10 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-331–FT-335, tanggal lunar, daftar makanan, dan bagian lain tidak diubah. Tidak ada penambahan makanan tanpa bukti.
 - Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
 - Commit koreksi data: `d80ce592b7913f6f74ff04ac597c73a0807c8e8a`.
+
+## 2026-12-13 — Koreksi Batch 68 (FT-336–FT-340)
+- Atas persetujuan pengguna, diterapkan satu koreksi terbatas pada FT/batch_68_hasil.json.
+- FT-337: tanggal_lunar diseragamkan menjadi 三月廿八; keterangan pembatasan festival besar pada tahun 甲子 tetap berada di catatan dan diringkas pada tanggal_masehi_kira_kira.
+- Empat entri lain tidak diubah. Tidak ada penambahan makanan tanpa bukti.
+- Tidak ada perubahan pada prompt, batch lain, main, atau repo mandarin_app.
+- Commit koreksi data: 373dfc8ab3d03933d19322fd9ae93d1b9cfcd1cb.
