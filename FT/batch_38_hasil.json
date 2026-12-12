@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-186",
+      "kategori": "FT",
+      "hanzi": "九华山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "jiǔ huá shān miào huì",
+      "arti_harfiah": "Pekan Kuil Gunung Jiuhua",
+      "makna": "Ruang kegiatan keagamaan dan kemasyarakatan di Gunung Jiuhua, Chizhou, Anhui, yang berpusat pada penghormatan kepada 地藏菩萨. Rangkaian tahunannya mencakup upacara Buddha, peringatan Kṣitigarbha, kegiatan pasar, serta pertunjukan rakyat.",
+      "asal_usul": "Tradisi berkembang di sekitar pusat ziarah Buddha Gunung Jiuhua. Ingatan keagamaan setempat menghubungkan gunung ini dengan 金乔觉, seorang biksu asal Silla yang dihormati sebagai 地藏菩萨; kisah tersebut merupakan tradisi keagamaan.",
+      "contoh": [
+        {
+          "hanzi": "九华山庙会吸引许多香客。",
+          "pinyin": "jiǔ huá shān miào huì xī yǐn xǔ duō xiāng kè",
+          "id": "Pekan Kuil Jiuhua menarik banyak peziarah."
+        },
+        {
+          "hanzi": "寺院举行浴佛法会。",
+          "pinyin": "sì yuàn jǔ xíng yù fó fǎ huì",
+          "id": "Biara mengadakan upacara memandikan rupang Buddha."
+        },
+        {
+          "hanzi": "人们在山上祈求平安。",
+          "pinyin": "rén men zài shān shàng qí qiú píng ān",
+          "id": "Masyarakat memohon keselamatan di gunung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "地藏菩萨",
+          "pinyin": "dì zàng pú sà",
+          "id": "Bodhisattwa Kṣitigarbha yang menjadi pusat penghormatan di Jiuhua."
+        },
+        {
+          "hanzi": "浴佛法会",
+          "pinyin": "yù fó fǎ huì",
+          "id": "Upacara memandikan rupang Buddha."
+        },
+        {
+          "hanzi": "盂兰盆会",
+          "pinyin": "yú lán pén huì",
+          "id": "Upacara Buddhis yang berkaitan dengan pelimpahan jasa bagi leluhur."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian tidak memiliki satu tanggal tunggal: 佛诞节 pada 四月初八, 自恣日 pada 七月十五, 地藏诞日 secara tradisional pada 七月三十, serta 阴骘大会 pada 十月十五. Tanggal_lunar null karena beberapa hari perayaan berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 九华山庙会: https://www.ihchina.cn/art/detail/id/15132.html ; 中国风景名胜区协会, 九华山文化活动: https://www.china-npa.org/info/2205.jspx",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Rangkaian tahunan pada hari ke-8 bulan ke-4, hari ke-15 bulan ke-7, sekitar hari ke-30 bulan ke-7, dan hari ke-15 bulan ke-10 kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer dalam tradisi Buddhis setempat menyebut 金乔觉 sebagai biksu yang menjalani laku spiritual di Jiuhua dan kemudian dihormati sebagai penjelmaan 地藏菩萨. Ini adalah kisah keagamaan yang diwariskan umat, bukan kesimpulan sejarah yang harus diterima secara literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Umat mengikuti 浴佛法会 dan pembacaan sutra pada peringatan 佛诞节.",
+          "daerah": "Biara-biara Gunung Jiuhua, Qingyang, Chizhou, Anhui"
+        },
+        {
+          "kegiatan": "Pada 七月十五 diselenggarakan 盂兰盆会 dan kegiatan pelimpahan jasa.",
+          "daerah": "Biara-biara Gunung Jiuhua, Chizhou, Anhui"
+        },
+        {
+          "kegiatan": "Peziarah mengikuti 大愿法会 untuk memperingati 地藏诞日.",
+          "daerah": "Kuil-kuil utama Gunung Jiuhua, Chizhou, Anhui"
+        },
+        {
+          "kegiatan": "Lampion naga, lampion singa, pertunjukan nuo, dan pasar hadir sesuai penyelenggara setempat.",
+          "daerah": "Kawasan permukiman dan kompleks kuil Gunung Jiuhua"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "九华素斋",
+          "pinyin": "jiǔ huá sù zhāi",
+          "id": "Hidangan vegetarian yang disajikan di kawasan ziarah Jiuhua; menu berbeda menurut biara dan rumah makan.",
+          "daerah": "Gunung Jiuhua, Anhui"
+        },
+        {
+          "hanzi": "九华黄精",
+          "pinyin": "jiǔ huá huáng jīng",
+          "id": "Produk pangan olahan dari tanaman 黄精 yang dikenal sebagai hasil khas kawasan Jiuhua.",
+          "daerah": "Qingyang, Chizhou, Anhui"
+        },
+        {
+          "hanzi": "石耳炖鸡",
+          "pinyin": "shí ěr dùn jī",
+          "id": "Sup ayam dengan jamur batu yang dikenal dalam kuliner pegunungan Anhui selatan.",
+          "daerah": "Kawasan Jiuhua dan Anhui selatan"
+        }
+      ],
+      "makna_filosofis": "Rangkaian ziarah memperlihatkan hubungan antara praktik keagamaan, penghormatan kepada leluhur, dan solidaritas komunitas. Makna keselamatan dan pelimpahan jasa dijelaskan sebagai keyakinan umat.",
+      "variasi_daerah": "Tradisi ini khusus terkait Gunung Jiuhua di Chizhou, Anhui. Tanggal dan jenis upacara mengikuti kalender Buddhis setempat; jangan menyamaratakan seluruh kegiatan menjadi satu festival satu hari."
+    },
+    {
+      "id": "FT-187",
+      "kategori": "FT",
+      "hanzi": "北山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "běi shān miào huì",
+      "arti_harfiah": "Pekan Kuil Gunung Beishan",
+      "makna": "Rangkaian pertemuan rakyat di kompleks kuil Gunung Beishan, Jilin, yang memadukan kegiatan keagamaan, seni rakyat, perdagangan, dan hiburan. Sejumlah hari peringatan Buddha, dewi, dan dewa pengobatan berlangsung berurutan pada musim semi.",
+      "asal_usul": "Kompleks kuil berkembang sejak masa Kangxi pada Dinasti Qing, ketika kuil Guandi, Yaowang, dan Yuhuangge dibangun di Beishan. Pertemuan berkala kemudian terbentuk di sekitar kuil-kuil tersebut dan diwariskan sebagai ruang budaya masyarakat Jilin.",
+      "contoh": [
+        {
+          "hanzi": "北山庙会每年春天举行。",
+          "pinyin": "běi shān miào huì měi nián chūn tiān jǔ xíng",
+          "id": "Pekan Kuil Beishan berlangsung setiap musim semi."
+        },
+        {
+          "hanzi": "药王庙会十分热闹。",
+          "pinyin": "yào wáng miào huì shí fēn rè nao",
+          "id": "Pekan Kuil Dewa Pengobatan sangat meriah."
+        },
+        {
+          "hanzi": "庙会上有民间表演和集市。",
+          "pinyin": "miào huì shàng yǒu mín jiān biǎo yǎn hé jí shì",
+          "id": "Di pekan kuil terdapat pertunjukan rakyat dan pasar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "药王庙会",
+          "pinyin": "yào wáng miào huì",
+          "id": "Pertemuan kuil Dewa Pengobatan yang menjadi puncak paling ramai."
+        },
+        {
+          "hanzi": "娘娘庙会",
+          "pinyin": "niáng niáng miào huì",
+          "id": "Pertemuan kuil yang berkaitan dengan pemujaan para dewi."
+        },
+        {
+          "hanzi": "关帝庙",
+          "pinyin": "guān dì miào",
+          "id": "Kuil yang menghormati Guan Yu sebagai Guandi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari-hari utama meliputi 四月初八 (佛诞), 四月十八 (娘娘庙会), 四月廿八 (药王庙会), dan 五月十三 (关帝庙会). Karena terdiri atas beberapa hari pertemuan, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 北山庙会: https://www.ihchina.cn/project_details/15129.html ; 吉林省地方志编纂委员会, 北山庙会: https://dfz.jl.gov.cn/fwzwhyc/xy/201709/t20170926_5217510.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Pertemuan utama berlangsung pada hari ke-8, ke-18, dan ke-28 bulan ke-4 serta hari ke-13 bulan ke-5 kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi ini tidak bertumpu pada satu legenda asal-usul tunggal. Cerita mengenai para dewa yang dihormati merupakan bagian dari kepercayaan kuil dan perlu dibedakan dari sejarah pembangunan kompleks kuil.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah berkunjung ke kuil-kuil di Beishan untuk berdoa dan memberi penghormatan.",
+          "daerah": "Kompleks kuil Gunung Beishan, Jilin, Jilin"
+        },
+        {
+          "kegiatan": "Pada 四月十八 berlangsung pertemuan 娘娘庙会.",
+          "daerah": "Kuil-kuil dewi di Gunung Beishan, Jilin"
+        },
+        {
+          "kegiatan": "Pada 四月廿八, pertemuan 药王庙会 menarik banyak peziarah dan pedagang.",
+          "daerah": "Kuil Yaowang, Gunung Beishan, Jilin"
+        },
+        {
+          "kegiatan": "Pedagang membuka lapak dan kelompok seni menampilkan opera, Yangge, akrobat, serta hiburan rakyat.",
+          "daerah": "Gunung Beishan dan area sekitar, Jilin"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "吉林煎粉",
+          "pinyin": "jí lín jiān fěn",
+          "id": "Olahan pati yang dipotong dan digoreng, disajikan dengan saus khas Jilin.",
+          "daerah": "Jilin, Jilin"
+        },
+        {
+          "hanzi": "锅包肉",
+          "pinyin": "guō bāo ròu",
+          "id": "Daging goreng berbalut saus asam-manis yang populer di kuliner Dongbei.",
+          "daerah": "Jilin dan wilayah Dongbei"
+        },
+        {
+          "hanzi": "黏豆包",
+          "pinyin": "nián dòu bāo",
+          "id": "Roti kukus dari tepung ketan atau millet dengan isian kacang merah.",
+          "daerah": "Jilin dan wilayah Dongbei"
+        }
+      ],
+      "makna_filosofis": "Kawasan kuil menjadi ruang perjumpaan lintas komunitas dan tradisi kepercayaan. Pertemuan ini juga menghubungkan kegiatan spiritual dengan perdagangan serta seni pertunjukan.",
+      "variasi_daerah": "北山庙会 berlangsung di Gunung Beishan, Jilin. Berbagai tanggal pertemuan memiliki pusat pemujaan berbeda; puncak keramaian secara tradisional terkait 药王庙会."
+    },
+    {
+      "id": "FT-188",
+      "kategori": "FT",
+      "hanzi": "敛巧饭习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "liǎn qiǎo fàn xí sú",
+      "arti_harfiah": "Kebiasaan Mengumpulkan Bahan untuk Hidangan Qiaofan",
+      "makna": "Tradisi makan bersama warga Yangshudi Xia Village, Huairou, Beijing, pada Festival Lentera hari keenam belas. Bahan pangan dikumpulkan dari rumah-rumah, dimasak bersama, lalu dibagikan sebagai lambang kebersamaan, rasa syukur kepada burung, dan harapan memperoleh keterampilan serta keberuntungan.",
+      "asal_usul": "Tradisi ini berkembang sejak masa Jiaqing–Daoguang pada Dinasti Qing di Yangshudi Xia Village, Liulimiao. Masyarakat setempat mewariskan kisah tentang burung pipit yang membantu leluhur desa memperoleh benih tanaman; kisah ini menjadi penjelasan folklor atas kebiasaan memberi makan burung.",
+      "contoh": [
+        {
+          "hanzi": "敛巧饭习俗已有很长的历史。",
+          "pinyin": "liǎn qiǎo fàn xí sú yǐ yǒu hěn cháng de lì shǐ",
+          "id": "Tradisi Lianqiaofan memiliki sejarah yang panjang."
+        },
+        {
+          "hanzi": "村民一起准备食物。",
+          "pinyin": "cūn mín yì qǐ zhǔn bèi shí wù",
+          "id": "Warga desa menyiapkan makanan bersama."
+        },
+        {
+          "hanzi": "大家吃饭以前先喂鸟。",
+          "pinyin": "dà jiā chī fàn yǐ qián xiān wèi niǎo",
+          "id": "Sebelum makan, semua orang memberi makan burung terlebih dahulu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "百家饭",
+          "pinyin": "bǎi jiā fàn",
+          "id": "Hidangan bersama yang dibuat dari sumbangan banyak keluarga."
+        },
+        {
+          "hanzi": "扬饭喂鸟",
+          "pinyin": "yáng fàn wèi niǎo",
+          "id": "Menaburkan beras atau biji-bijian untuk memberi makan burung."
+        },
+        {
+          "hanzi": "乞巧",
+          "pinyin": "qǐ qiǎo",
+          "id": "Memohon kecakapan atau keterampilan, terutama keterampilan tangan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari tradisinya adalah 正月十六. Kegiatan budaya modern dapat berlangsung selama beberapa hari, tetapi tanggal inti kebiasaan tradisional tetap 正月十六.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "北京市人民政府, 敛巧饭习俗: https://www.beijing.gov.cn/renwen/bjgk/hrgk/fy/202212/t20221220_2881127.html ; 怀柔区人民政府, 百年民俗 敛巧饭: https://www.bjhr.gov.cn/zjhr/jqhd/201910/t20191010_414338.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十六",
+      "tanggal_masehi_kira_kira": "Hari ke-16 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer menyebut burung pipit membawa atau menyelamatkan benih biji-bijian bagi leluhur desa yang kekurangan benih. Warga kemudian memberi makan burung sebagai ungkapan terima kasih; cerita ini merupakan legenda lokal, bukan catatan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Anak perempuan mengumpulkan millet, jagung, sayuran, daging, dan bahan pangan dari rumah-rumah warga.",
+          "daerah": "Yangshudi Xia Village, Liulimiao, Huairou, Beijing"
+        },
+        {
+          "kegiatan": "Perempuan dewasa memasak 百家饭 dan 百家菜 dalam kuali besar untuk dimakan bersama.",
+          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+        },
+        {
+          "kegiatan": "Sebelum makan, warga melakukan 扬饭喂鸟 sambil mengucapkan doa untuk panen dan kecukupan pangan.",
+          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+        },
+        {
+          "kegiatan": "Jarum, benang, bidal, atau uang logam dimasukkan secara simbolis ke dalam hidangan; pertunjukan rakyat dapat menyertai acara.",
+          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "敛巧饭",
+          "pinyin": "liǎn qiǎo fàn",
+          "id": "Hidangan nasi atau bubur komunal yang dimasak dari bahan sumbangan warga.",
+          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+        },
+        {
+          "hanzi": "小米粥",
+          "pinyin": "xiǎo mǐ zhōu",
+          "id": "Bubur millet yang menjadi salah satu olahan bahan pangan lokal.",
+          "daerah": "Huairou, Beijing"
+        },
+        {
+          "hanzi": "冻豆腐炖菜",
+          "pinyin": "dòng dòu fu dùn cài",
+          "id": "Masakan rebus sayuran dengan tahu beku, sesuai bahan yang dikumpulkan warga.",
+          "daerah": "Huairou, Beijing"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menekankan gotong royong, rasa syukur terhadap alam, kepedulian kepada burung, dan kebersamaan lintas keluarga. Unsur乞巧 menjadi simbol harapan agar anggota masyarakat memperoleh kecakapan dan kehidupan yang baik.",
+      "variasi_daerah": "Kebiasaan ini terutama diwariskan di Yangshudi Xia Village, Liulimiao, Huairou. Festival budaya modern dapat menambahkan panggung, pameran, dan kegiatan wisata, yang tidak semuanya merupakan unsur tradisi lama."
+    },
+    {
+      "id": "FT-189",
+      "kategori": "FT",
+      "hanzi": "瑷珲上元节",
+      "hanzi_tradisional": null,
+      "pinyin": "ài huī shàng yuán jié",
+      "arti_harfiah": "Festival Shangyuan Aihui",
+      "makna": "Perayaan Festival Lentera khas Aihui, Heihe, Heilongjiang, yang terbentuk melalui perjumpaan budaya Han, Manchu, Daur, Evenki, dan Oroqen. Tradisi menampilkan pejabat lampion, Yangge, teka-teki, arak-arakan, serta permainan rakyat musim dingin.",
+      "asal_usul": "Tradisi ini berkembang sejak masa Kangxi pada Dinasti Qing di Aihui. Kemakmurannya pernah digambarkan dalam puisi bambu tentang malam Yuanxiao karya Yang Xiheng, sehingga perayaan tersebut memiliki jejak dalam sastra lokal.",
+      "contoh": [
+        {
+          "hanzi": "瑷珲上元节有许多传统活动。",
+          "pinyin": "ài huī shàng yuán jié yǒu xǔ duō chuán tǒng huó dòng",
+          "id": "Festival Shangyuan Aihui memiliki banyak kegiatan tradisional."
+        },
+        {
+          "hanzi": "人们在街上扭秧歌。",
+          "pinyin": "rén men zài jiē shàng niǔ yāng ge",
+          "id": "Masyarakat menari Yangge di jalan."
+        },
+        {
+          "hanzi": "孩子们喜欢猜灯谜。",
+          "pinyin": "hái zi men xǐ huan cāi dēng mí",
+          "id": "Anak-anak suka menebak teka-teki lampion."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "立灯官",
+          "pinyin": "lì dēng guān",
+          "id": "Pengangkatan simbolis pejabat lampion selama perayaan."
+        },
+        {
+          "hanzi": "抹花谜",
+          "pinyin": "mǒ huā mí",
+          "id": "Kegiatan teka-teki atau permainan kata yang menjadi bagian festival."
+        },
+        {
+          "hanzi": "滚冰卖病",
+          "pinyin": "gǔn bīng mài bìng",
+          "id": "Ritual rakyat berguling atau berjalan di atas es dengan harapan membuang penyakit."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "bahasa_permainan_kata",
+        "anak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berpusat pada 元宵节, yaitu 正月十五. Kegiatan dapat dimulai dan disiapkan pada hari-hari sekitar tanggal tersebut, tetapi hari inti perayaan adalah tanggal lima belas bulan pertama lunar.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 瑷珲上元节: https://www.ihchina.cn/project_details/23872/ ; 黑河市爱辉区文化馆, 项目资料见国家级非遗名录",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-15 bulan pertama kalender lunar, saat Festival Lentera; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Catatan tradisi mengisahkan bahwa ketika kantor pemerintahan menutup urusan dan cap resmi selama perayaan Tahun Baru, masyarakat mengangkat 灯官 sebagai pemimpin simbolis. Kisah ini menjelaskan bentuk permainan sosial, bukan struktur pemerintahan resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengadakan 立灯官 dan prosesi 布阵容 dengan bendera, papan nama, tandu, serta tokoh-tokoh berpakaian tradisional.",
+          "daerah": "Kota Aihui, Heihe, Heilongjiang"
+        },
+        {
+          "kegiatan": "Kelompok warga menampilkan 扭秧歌 dan pertunjukan rakyat di jalan.",
+          "daerah": "Aihui, Heihe, Heilongjiang"
+        },
+        {
+          "kegiatan": "Peserta memasang atau menebak teka-teki lampion melalui kegiatan 抹花谜.",
+          "daerah": "Aihui, Heihe, Heilongjiang"
+        },
+        {
+          "kegiatan": "Permainan 滚冰卖病 dan kegiatan迎神赛社 dilakukan sebagai tradisi rakyat musim dingin.",
+          "daerah": "Aihui dan komunitas sekitar Heihe, Heilongjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "黏豆包",
+          "pinyin": "nián dòu bāo",
+          "id": "Roti kukus lengket berisi kacang merah yang dikenal di wilayah timur laut.",
+          "daerah": "Heihe dan Heilongjiang"
+        },
+        {
+          "hanzi": "冻梨",
+          "pinyin": "dòng lí",
+          "id": "Pir yang dibekukan dan dicairkan sebelum dimakan, makanan musim dingin khas Dongbei.",
+          "daerah": "Heilongjiang"
+        },
+        {
+          "hanzi": "酸菜白肉",
+          "pinyin": "suān cài bái ròu",
+          "id": "Hidangan daging babi dengan sawi asin yang populer di wilayah Dongbei.",
+          "daerah": "Heilongjiang"
+        }
+      ],
+      "makna_filosofis": "Perayaan memperlihatkan pertemuan berbagai kelompok etnis dalam ruang budaya bersama. Permainan, tarian, dan simbol pejabat lampion menjadi sarana hiburan serta penguatan identitas lokal.",
+      "variasi_daerah": "瑷珲上元节 berakar di Aihui, Heihe. Unsur budaya dari kelompok etnis yang berbeda tidak berarti setiap komunitas menjalankan semua ritual dengan cara yang sama."
+    },
+    {
+      "id": "FT-190",
+      "kategori": "FT",
+      "hanzi": "赣南客家唱船习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "gàn nán kè jiā chàng chuán xí sú",
+      "arti_harfiah": "Tradisi Nyanyian Perahu Hakka Gannan",
+      "makna": "Rangkaian tradisi Tahun Baru masyarakat Hakka di Nan Kang, Ganzhou, Jiangxi, yang berpusat pada perahu ritual atau 神船. Kegiatannya mencakup pembuatan perahu kertas, penyambutan, nyanyian ritual berbahasa Hakka, arak-arakan, tarian naga dan singa, serta pelepasan atau pembakaran perahu pada penutupan.",
+      "asal_usul": "Tradisi ini berakar pada kebiasaan ritual akhir tahun dan berkembang di komunitas Hakka Gannan. Nyanyian serta ritual perahu diwariskan antargenerasi melalui kelompok marga dan balai leluhur; tradisi setempat menghubungkan sejumlah nyanyian dengan penghormatan kepada 屈原.",
+      "contoh": [
+        {
+          "hanzi": "客家人举行唱船仪式。",
+          "pinyin": "kè jiā rén jǔ xíng chàng chuán yí shì",
+          "id": "Masyarakat Hakka mengadakan ritual nyanyian perahu."
+        },
+        {
+          "hanzi": "孩子们在神船旁边唱歌。",
+          "pinyin": "hái zi men zài shén chuán páng biān chàng gē",
+          "id": "Anak-anak bernyanyi di samping perahu ritual."
+        },
+        {
+          "hanzi": "村民一起送走神船。",
+          "pinyin": "cūn mín yì qǐ sòng zǒu shén chuán",
+          "id": "Warga desa bersama-sama mengantarkan perahu ritual."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "神船",
+          "pinyin": "shén chuán",
+          "id": "Perahu ritual yang menjadi pusat rangkaian tradisi."
+        },
+        {
+          "hanzi": "唱船歌",
+          "pinyin": "chàng chuán gē",
+          "id": "Nyanyian ritual yang dilantunkan selama rangkaian perahu."
+        },
+        {
+          "hanzi": "送船",
+          "pinyin": "sòng chuán",
+          "id": "Tahap penutupan dengan mengantar atau membakar perahu ritual."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian umumnya dimulai 腊月廿七 atau 腊月廿八 dan berakhir 正月十六, sekitar dua puluh hari. Karena melintasi dua bulan lunar dan tidak ditetapkan pada satu tanggal, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（赣南客家唱船习俗）: https://www.ihchina.cn/project_details/23873/ ; 南康区人民政府, 南康传统文化之民俗篇: https://www.nkjx.gov.cn/nkqrmzf/c104117/202304/129078f5d22c4d40ad57c052120801cc.shtml ; 南康区信息公开, 载满乡音乡韵的祈福之舟: https://www.nkjx.gov.cn/nkqxxgk/c116370/202502/b801027f81d94b62bd038a47b70e3f15.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Dari hari ke-27 atau ke-28 bulan kedua belas lunar hingga hari ke-16 bulan pertama lunar berikutnya; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Versi populer dalam penjelasan masyarakat mengaitkan nyanyian dan perahu ritual dengan penghormatan kepada 屈原 serta harapan mengusir wabah dan menyambut keberuntungan. Penjelasan ini merupakan ingatan ritual komunitas dan tidak boleh dianggap sebagai bukti bahwa seluruh unsur tradisi berasal langsung dari zaman 屈原.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga membuat 神船 dari kertas dan bahan kerajinan, kemudian menyiapkannya untuk rangkaian ritual.",
+          "daerah": "Nan Kang, Ganzhou, Jiangxi"
+        },
+        {
+          "kegiatan": "Sejak 正月初六 hingga 正月十五, keluarga atau cabang marga bergiliran menerima perahu dan gambar ritual di balai leluhur.",
+          "daerah": "Balai leluhur berbagai marga di Nan Kang, Ganzhou"
+        },
+        {
+          "kegiatan": "Anak laki-laki melantunkan nyanyian dari buku warisan dengan iringan gong dan genderang, menggunakan dialek Hakka setempat.",
+          "daerah": "Balai leluhur komunitas Hakka di Nan Kang, Ganzhou"
+        },
+        {
+          "kegiatan": "Rangkaian ditutup dengan prosesi送船 atau pembakaran perahu di kawasan 水口; tarian naga dan singa dapat menyertai perayaan.",
+          "daerah": "Desa-desa Hakka di Nan Kang, Ganzhou, Jiangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南康荷包胙",
+          "pinyin": "nán kāng hé bāo zuò",
+          "id": "Hidangan nasi ketan dan daging yang dibungkus daun, dikenal sebagai makanan khas Nan Kang.",
+          "daerah": "Nan Kang, Ganzhou, Jiangxi"
+        },
+        {
+          "hanzi": "赣南客家酿豆腐",
+          "pinyin": "gàn nán kè jiā niàng dòu fu",
+          "id": "Tahu yang diisi campuran daging dan dimasak dengan cara khas Hakka.",
+          "daerah": "Ganzhou, Jiangxi"
+        },
+        {
+          "hanzi": "南康米果",
+          "pinyin": "nán kāng mǐ guǒ",
+          "id": "Kue tradisional berbahan beras yang dibuat dalam beberapa bentuk dan rasa.",
+          "daerah": "Nan Kang, Ganzhou, Jiangxi"
+        }
+      ],
+      "makna_filosofis": "Nyanyian perahu menyampaikan pengetahuan sejarah, etika keluarga, penghormatan leluhur, dan nilai hidup bersama. Pewarisan lagu oleh anak-anak memperlihatkan peran pendidikan antargenerasi dalam menjaga bahasa serta identitas Hakka.",
+      "variasi_daerah": "Tradisi berpusat di Nan Kang, terutama kawasan Hengzhai, Daping, dan Longling, lalu menyebar ke desa sekitar. Jumlah lagu, urutan ritual, dan bentuk perahu dapat berbeda menurut kelompok marga dan desa."
+    }
+  ]
+}
