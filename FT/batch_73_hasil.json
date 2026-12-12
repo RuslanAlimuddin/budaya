@@ -1,0 +1,421 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-361",
+      "kategori": "FT",
+      "hanzi": "普米族拈达则封山仪式",
+      "hanzi_tradisional": null,
+      "pinyin": "pǔ mǐ zú niān dá zé fēng shān yí shì",
+      "arti_harfiah": "Ritual penutupan gunung 拈达则 masyarakat Pumi.",
+      "makna": "Ritual tahunan masyarakat Pumi di Ninglang, Yunnan, yang menata hubungan manusia dengan alam sekaligus menandai dimulainya masa perlindungan gunung. Upacara memadukan doa bagi keselamatan desa, penghormatan kepada kekuatan alam, penanaman pohon ritual, dan aturan adat untuk membatasi penebangan serta perburuan.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut tradisi ini diwariskan melalui kitab 拈达则经, doa ritual, nyanyian kuno, cerita rakyat, lukisan, dan peninggalan setempat. Sumber menjelaskan latar pembentukannya melalui kesadaran masyarakat Pumi tentang saling ketergantungan manusia dan alam; kisah migrasi leluhur dari Qinghai dan Gansu disampaikan sebagai tradisi lisan, bukan fakta sejarah yang dipastikan oleh sumber tertulis.",
+      "contoh": [
+        {
+          "hanzi": "普米族每年举行拈达则封山仪式。",
+          "pinyin": "pǔ mǐ zú měi nián jǔ xíng niān dá zé fēng shān yí shì",
+          "id": "Masyarakat Pumi setiap tahun menyelenggarakan ritual penutupan gunung 拈达则."
+        },
+        {
+          "hanzi": "仪式持续三天，祈求村寨平安。",
+          "pinyin": "yí shì chí xù sān tiān qí qiú cūn zhài píng ān",
+          "id": "Ritual berlangsung tiga hari dan memohon keselamatan bagi desa."
+        },
+        {
+          "hanzi": "封山期间禁止砍伐成材木和狩猎。",
+          "pinyin": "fēng shān qī jiān jìn zhǐ kǎn fá chéng cái mù hé shòu liè",
+          "id": "Selama masa penutupan gunung, penebangan pohon besar dan perburuan dilarang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拈达树",
+          "pinyin": "niān dá shù",
+          "id": "Pohon ritual yang didirikan dalam upacara sebagai lambang keselamatan dan keharmonisan."
+        },
+        {
+          "hanzi": "韩规",
+          "pinyin": "hán guī",
+          "id": "Pemimpin ritual sekaligus pewaris tradisi budaya Pumi."
+        },
+        {
+          "hanzi": "封山期",
+          "pinyin": "fēng shān qī",
+          "id": "Masa perlindungan gunung ketika kegiatan tertentu seperti penebangan dan berburu dibatasi."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual utama berlangsung setiap tahun pada bulan lunar ketiga selama tiga hari, tetapi sumber resmi tidak menetapkan tanggal-hari lunar yang tetap; karena itu tanggal_lunar diisi null. Masa penutupan gunung berlanjut hingga 八月十五. Tradisi ini terdokumentasi di Ninglang, Lijiang, Yunnan. Larangan adat memiliki pengecualian yang disebut sumber, seperti menggembala dan mengumpulkan ranting berduri.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《普米族拈达则封山仪式》 https://www.ihchina.cn/art/detail/id/23615.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: tradisi lisan Pumi menghubungkan kebiasaan menjaga gunung dengan pengalaman leluhur yang hidup dari berburu dan mengumpulkan hasil alam. Kisah migrasi leluhur dari Qinghai dan Gansu ke Sichuan dan Yunnan tercatat sebagai cerita yang diwariskan; bukan bukti tunggal mengenai asal-usul historis ritual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行拈达则祭祀并竖立拈达树",
+          "daerah": "云南省丽江市宁蒗彝族自治县"
+        },
+        {
+          "kegiatan": "焚天香、祭龙神并诵念《拈达则经》",
+          "daerah": "云南省丽江市宁蒗县普米族村寨"
+        },
+        {
+          "kegiatan": "制作面偶并举行药汤祛病仪式",
+          "daerah": "云南省丽江市宁蒗县"
+        },
+        {
+          "kegiatan": "举行种树、放生等赎还仪式",
+          "daerah": "云南省丽江市宁蒗县拈达山一带"
+        },
+        {
+          "kegiatan": "实施封山禁伐和禁猎的村规民约",
+          "daerah": "云南省丽江市宁蒗县普米族社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual ini menegaskan etika lingkungan Pumi: manusia bergantung pada alam dan karena itu wajib menjaga hutan, air, satwa, serta sumber kehidupan. Aturan adat memberi kewajiban ekologis bentuk sosial yang disepakati bersama.",
+      "variasi_daerah": "Dokumentasi resmi menempatkan praktik yang tercatat di Ninglang, Lijiang. Sumber menyatakan masyarakat Pumi di berbagai kawasan ikut menjalankan tradisi ini, tetapi tidak merinci variasi ritual per desa."
+    },
+    {
+      "id": "FT-362",
+      "kategori": "FT",
+      "hanzi": "矻扎扎节",
+      "hanzi_tradisional": null,
+      "pinyin": "kū zhā zhā jié",
+      "arti_harfiah": "Festival Kuzhazha.",
+      "makna": "Festival pertanian masyarakat Hani yang berkaitan dengan fase padi di sawah terasering, doa panen, dan pemeliharaan hubungan harmonis dengan alam. Di Yuanyang, festival berlangsung tiga hari dan mencakup ritual desa, pembagian persembahan, jamuan bersama, serta permainan dan kesenian rakyat.",
+      "asal_usul": "Festival berkembang dari adat pertanian Hani yang berpusat pada budidaya padi terasering. Dokumentasi resmi mengaitkannya dengan harapan panen yang baik dan rasa hormat terhadap alam. Waktu dan bentuk pelaksanaannya berakar pada siklus pertumbuhan padi serta tradisi masing-masing kelompok desa.",
+      "contoh": [
+        {
+          "hanzi": "矻扎扎节是哈尼族的重要农耕节日。",
+          "pinyin": "kū zhā zhā jié shì hā ní zú de zhòng yào nóng gēng jié rì",
+          "id": "Festival Kuzhazha merupakan festival pertanian penting masyarakat Hani."
+        },
+        {
+          "hanzi": "村民在节日期间祭祀天神和祖先。",
+          "pinyin": "cūn mín zài jié rì qī jiān jì sì tiān shén hé zǔ xiān",
+          "id": "Penduduk desa melakukan persembahan kepada dewa langit dan leluhur selama festival."
+        },
+        {
+          "hanzi": "大家一起吃饭、唱歌和荡秋千。",
+          "pinyin": "dà jiā yì qǐ chī fàn chàng gē hé dàng qiū qiān",
+          "id": "Semua orang makan bersama, bernyanyi, dan bermain ayunan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "梯田",
+          "pinyin": "tī tián",
+          "id": "Sawah bertingkat yang menjadi lingkungan utama pertanian Hani di kawasan ini."
+        },
+        {
+          "hanzi": "磨秋",
+          "pinyin": "mò qiū",
+          "id": "Permainan tradisional berputar yang dilakukan di lapangan festival."
+        },
+        {
+          "hanzi": "咪谷",
+          "pinyin": "mī gǔ",
+          "id": "Pemimpin yang memandu jalannya ritual festival."
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada bulan lunar keenam ketika padi di sawah terasering mulai berbunga dan mengeluarkan bulir. Tanggal-harinya dipilih menurut shio/hari baik oleh masing-masing desa, dan berbeda menurut siklus pertumbuhan padi di tiga kawasan Yuanyang; karena itu tanggal_lunar diisi null. Rangkaian yang dijelaskan sumber untuk desa-desa di Yuanyang berlangsung tiga hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《矻扎扎节》 https://www.ihchina.cn/art/detail/id/23612.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: tradisi Hani mengisahkan hubungan leluhur dengan alam dan makhluk hidup melalui ritual permohonan maaf serta doa agar manusia, hewan, dan tanaman dapat hidup berdampingan. Penjelasan ini menggambarkan makna kepercayaan yang tercatat, bukan peristiwa sejarah yang dapat dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "搭建磨秋和秋千并修整祭祀房",
+          "daerah": "云南省红河州元阳县新街镇、牛角寨镇、攀枝花乡等"
+        },
+        {
+          "kegiatan": "迎请天神到哈尼山寨过节",
+          "daerah": "云南省红河州元阳县哈尼族村寨"
+        },
+        {
+          "kegiatan": "牵公牛到磨秋场举行祭祀并分配供品",
+          "daerah": "云南省红河州元阳县各村寨"
+        },
+        {
+          "kegiatan": "举行谢神宴并祈求五谷丰登",
+          "daerah": "云南省红河州元阳县各村寨"
+        },
+        {
+          "kegiatan": "荡秋千、打磨秋、唱歌跳舞",
+          "daerah": "云南省红河州元阳县哈尼族村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival menegaskan rasa hormat terhadap alam dan ketergantungan pertanian pada keseimbangan lingkungan. Jamuan dan pembagian persembahan juga memperkuat solidaritas antarkeluarga dalam satu desa.",
+      "variasi_daerah": "Di Yuanyang, sumber membedakan tiga kawasan berdasarkan lokasi, bahasa, dan pakaian: 爱倮 di bagian tengah; 各和 di kawasan barat daya dan selatan sepanjang藤条江; serta 糯比 di bagian timur. Siklus padi berbeda sehingga tanggal pemilihan hari baik juga berbeda, meskipun isi dan makna festival relatif sama."
+    },
+    {
+      "id": "FT-363",
+      "kategori": "FT",
+      "hanzi": "三多节",
+      "hanzi_tradisional": null,
+      "pinyin": "sān duō jié",
+      "arti_harfiah": "Festival Sanduo.",
+      "makna": "Festival tradisional masyarakat Naxi yang dirayakan untuk menghormati Sanduo, figur pelindung wilayah yang dikaitkan dengan Gunung Salju Yulong. Perayaan memadukan ritual Dongba, persembahan, nyanyian dan tarian, kunjungan melihat bunga, jamuan di alam terbuka, pasar kuil, serta pertemuan lintas komunitas.",
+      "asal_usul": "Festival terbentuk dalam kehidupan penggembalaan dan pertanian masyarakat Naxi. Sanduo merupakan nama yang ditranskripsikan dari bahasa Naxi dan dipandang dalam tradisi setempat sebagai pahlawan pelindung serta personifikasi Gunung Salju Yulong. Dokumentasi resmi mencatat festival ini sebagai tradisi penting masyarakat Naxi di sekitar Yulong.",
+      "contoh": [
+        {
+          "hanzi": "三多节在每年农历二月初八举行。",
+          "pinyin": "sān duō jié zài měi nián nóng lì èr yuè chū bā jǔ xíng",
+          "id": "Festival Sanduo diselenggarakan setiap tanggal delapan bulan kedua kalender lunar."
+        },
+        {
+          "hanzi": "东巴主持祭典，人们敬香祈愿。",
+          "pinyin": "dōng bā zhǔ chí jì diǎn rén men jìng xiāng qí yuàn",
+          "id": "Pemuka Dongba memimpin upacara, dan masyarakat membakar dupa untuk menyampaikan harapan."
+        },
+        {
+          "hanzi": "节日期间，人们赏花、野炊和唱歌跳舞。",
+          "pinyin": "jié rì qī jiān rén men shǎng huā yě chuī hé chàng gē tiào wǔ",
+          "id": "Selama festival, masyarakat menikmati bunga, berpiknik, bernyanyi, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三多神",
+          "pinyin": "sān duō shén",
+          "id": "Figur pelindung wilayah yang dihormati dalam tradisi Naxi."
+        },
+        {
+          "hanzi": "东巴",
+          "pinyin": "dōng bā",
+          "id": "Pemuka ritual dan pewaris tradisi keagamaan Naxi."
+        },
+        {
+          "hanzi": "玉峰寺",
+          "pinyin": "yù fēng sì",
+          "id": "Kuil di kawasan Lijiang yang menjadi tujuan kunjungan melihat bunga selama festival."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama festival tetap pada 农历二月初八. Perayaan terpusat di sekitar 三多庙 dan kawasan Gunung Salju Yulong, Kabupaten Otonom Naxi Yulong, Lijiang, Yunnan. Desa Naxi yang jauh dari kuil juga melaksanakan persembahan setempat pada hari yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《三多节》 https://www.ihchina.cn/project_details/23614/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: Sanduo digambarkan dalam tradisi Naxi sebagai pahlawan gagah berani yang menolong orang dalam kesulitan dan sebagai perwujudan Gunung Salju Yulong. Ini merupakan gambaran kepercayaan dan cerita tradisional tentang pelindung wilayah, bukan biografi historis yang telah dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由东巴主持祭典并诵念祭三多经",
+          "daerah": "云南省丽江市玉龙纳西族自治县三多庙"
+        },
+        {
+          "kegiatan": "敬香许愿并向三多神献祭品",
+          "daerah": "云南省丽江市玉龙雪山周边纳西族村寨"
+        },
+        {
+          "kegiatan": "前往玉峰寺万朵山茶院赏花",
+          "daerah": "云南省丽江市玉峰寺"
+        },
+        {
+          "kegiatan": "举行对歌、打跳和野炊活动",
+          "daerah": "云南省丽江市玉龙雪山周边山林及村寨"
+        },
+        {
+          "kegiatan": "举办民族歌舞、手工艺和庙市活动",
+          "daerah": "云南省丽江市三多庙广场及丽江城区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival mengungkapkan pandangan Naxi tentang kesatuan manusia dan alam. Ritual syukur, kegiatan bersama, dan perjumpaan berbagai kelompok etnis menekankan penghormatan terhadap lingkungan serta kerukunan antarmasyarakat.",
+      "variasi_daerah": "Pusat perayaan berada di 三多庙, tetapi desa-desa Naxi yang jauh dari kuil juga melakukan persembahan di alam terbuka atau di sekitar rumah. Tradisi menyebar di kawasan permukiman Naxi sekitar Gunung Salju Yulong dan daerah aliran Lancang serta Jinsha."
+    },
+    {
+      "id": "FT-364",
+      "kategori": "FT",
+      "hanzi": "土族纳顿节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǔ zú nà dùn jié",
+      "arti_harfiah": "Festival Nadun masyarakat Tu.",
+      "makna": "Rangkaian perayaan masyarakat Tu di kawasan Sanchuan, Minhe, Qinghai, yang diselenggarakan bergiliran oleh lebih dari tujuh puluh desa mengikuti urutan panen. Festival menggabungkan ritual kuil, organisasi sosial desa, pertunjukan tari dan drama bertopeng, serta kegiatan komunal yang berlangsung selama lebih dari dua bulan.",
+      "asal_usul": "Sumber resmi menyatakan belum ditemukan catatan tertulis yang memastikan asal-usul Nadun. Sejumlah peneliti memperkirakan bentuknya mulai berkembang pada pertengahan Dinasti Yuan dan menjadi lebih mapan pada awal Dinasti Ming berdasarkan kajian isi, bentuk, serta busana tari dan drama nuo. Perkiraan ini harus dipahami sebagai pendapat akademis, bukan kepastian sejarah.",
+      "contoh": [
+        {
+          "hanzi": "纳顿节是土族重要的传统民俗活动。",
+          "pinyin": "nà dùn jié shì tǔ zú zhòng yào de chuán tǒng mín sú huó dòng",
+          "id": "Festival Nadun merupakan tradisi rakyat penting masyarakat Tu."
+        },
+        {
+          "hanzi": "各村按照庄稼收割的顺序举行纳顿。",
+          "pinyin": "gè cūn àn zhào zhuāng jia shōu gē de shùn xù jǔ xíng nà dùn",
+          "id": "Setiap desa menyelenggarakan Nadun menurut urutan waktu panen."
+        },
+        {
+          "hanzi": "节日期间有会手舞和面具舞表演。",
+          "pinyin": "jié rì qī jiān yǒu huì shǒu wǔ hé miàn jù wǔ biǎo yǎn",
+          "id": "Selama festival terdapat pertunjukan tari Huishou dan tari topeng."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三川地区",
+          "pinyin": "sān chuān dì qū",
+          "id": "Kawasan Sanchuan di Kabupaten Minhe, Qinghai, tempat tradisi Nadun berlangsung."
+        },
+        {
+          "hanzi": "傩戏",
+          "pinyin": "nuó xì",
+          "id": "Drama ritual tradisional yang menggunakan unsur tari, topeng, dan pertunjukan."
+        },
+        {
+          "hanzi": "牌头",
+          "pinyin": "pái tóu",
+          "id": "Pemimpin yang dipilih untuk mengoordinasikan persiapan dan pelaksanaan festival desa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian Nadun di kawasan Sanchuan berlangsung dari 农历七月十二 hingga 九月十五, tetapi tanggal awal dan urutan pelaksanaan berbeda menurut desa mengikuti waktu panen. Contoh yang disebut sumber dimulai dengan Nadun Desa Songjia pada 七月十二; karena tidak ada satu tanggal tunggal yang berlaku bagi semua desa, tanggal_lunar diisi null. Total rangkaian regional sekitar 63 hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《土族纳顿节》 https://www.ihchina.cn/art/detail/id/14972.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: sumber resmi yang dirujuk tidak mencatat satu legenda asal-usul khusus yang dapat dipastikan untuk Nadun. Penjelasan mengenai kemungkinan asal pada masa Yuan dan pemantapan pada masa Ming merupakan hipotesis sejumlah peneliti berdasarkan bentuk pertunjukan, bukan legenda rakyat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "从清明节起在村庙祭奠二郎神和地方神",
+          "daerah": "青海省海东市民和县三川地区"
+        },
+        {
+          "kegiatan": "推选大牌头和小牌头并筹备节会",
+          "daerah": "青海省海东市民和县官亭、中川等乡镇"
+        },
+        {
+          "kegiatan": "搭建帐篷、安放神像并举行祭典",
+          "daerah": "青海省海东市民和县纳顿节轮值村庄"
+        },
+        {
+          "kegiatan": "表演会手舞、面具舞和法拉舞",
+          "daerah": "青海省海东市民和县三川地区七十多个村庄"
+        },
+        {
+          "kegiatan": "按收割次序轮流举办村庄节会",
+          "daerah": "青海省海东市民和县下川、中川和上川"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Urutan festival yang mengikuti panen memperlihatkan hubungan erat antara kalender sosial dan produksi pertanian. Kepanitiaan desa, aturan bersama, serta pertunjukan kolektif membantu menjaga koordinasi masyarakat dan kesinambungan tradisi.",
+      "variasi_daerah": "Nadun dilaksanakan di tujuh wilayah administratif dan lebih dari tujuh puluh desa di kawasan Sanchuan. Giliran desa bergerak dari 下川 ke 中川 dan 上川 mengikuti urutan panen; jadwal tiap desa karena itu tidak identik."
+    },
+    {
+      "id": "FT-365",
+      "kategori": "FT",
+      "hanzi": "大理三月街",
+      "hanzi_tradisional": null,
+      "pinyin": "dà lǐ sān yuè jiē",
+      "arti_harfiah": "Pasar Jalanan Bulan Ketiga Dali.",
+      "makna": "Festival dan pekan pasar tradisional masyarakat Bai yang berpusat di Kota Tua Dali, Yunnan. Selama tujuh hari, kegiatan perdagangan bertemu dengan pertunjukan seni, olahraga tradisional, pasar kerajinan, serta pertukaran budaya dan sosial. Tradisi ini berkembang dari kegiatan kuil dan memiliki kaitan sejarah dengan penyebaran agama Buddha di Dali.",
+      "asal_usul": "Dokumentasi Warisan Budaya Takbenda Tiongkok menyebut 三月街 bermula pada masa pemerintahan Yonghui Dinasti Tang dan berkembang dari pekan kuil. Kemunculannya berkaitan erat dengan penyebaran agama Buddha di Dali. Catatan resmi tersebut memberikan kerangka sejarah tradisi, tetapi tidak menetapkan satu tokoh pendiri tertentu.",
+      "contoh": [
+        {
+          "hanzi": "大理三月街是白族的重要传统节日。",
+          "pinyin": "dà lǐ sān yuè jiē shì bái zú de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Jalanan Bulan Ketiga Dali merupakan perayaan tradisional penting masyarakat Bai."
+        },
+        {
+          "hanzi": "三月街从农历三月十五开始。",
+          "pinyin": "sān yuè jiē cóng nóng lì sān yuè shí wǔ kāi shǐ",
+          "id": "Festival San Yue Jie dimulai pada tanggal lima belas bulan ketiga kalender lunar."
+        },
+        {
+          "hanzi": "人们在街会上交易商品、观看歌舞表演。",
+          "pinyin": "rén men zài jiē huì shàng jiāo yì shāng pǐn guān kàn gē wǔ biǎo yǎn",
+          "id": "Masyarakat berdagang dan menyaksikan pertunjukan nyanyian serta tarian di pekan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白族",
+          "pinyin": "bái zú",
+          "id": "Kelompok etnis yang menjadi komunitas utama pewaris tradisi Dali San Yue Jie."
+        },
+        {
+          "hanzi": "庙会",
+          "pinyin": "miào huì",
+          "id": "Pasar atau pertemuan rakyat yang berkembang di sekitar kegiatan kuil."
+        },
+        {
+          "hanzi": "射弩",
+          "pinyin": "shè nǔ",
+          "id": "Olahraga tradisional memanah menggunakan busur silang."
+        }
+      ],
+      "tema": [
+        "uang",
+        "budaya_tradisi",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung tujuh hari, dari 农历三月十五 hingga 三月二十一. Lokasi utama adalah Kota Tua Dali, Prefektur Otonom Bai Dali, Yunnan. Tanggal ini adalah periode pasar utama yang dinyatakan sumber resmi.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《大理三月街》 https://www.ihchina.cn/art/detail/id/15246.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: tradisi setempat menghubungkan 三月街 dengan pertemuan keagamaan dan pasar di sekitar kuil. Sumber resmi menegaskan perkembangan dari pekan kuil sejak masa Dinasti Tang, tetapi tidak menyajikan legenda pendiri tertentu; karena itu tidak ditambahkan kisah tokoh atau kejadian yang tidak terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行药材、大牲畜和日用商品交易",
+          "daerah": "云南省大理白族自治州大理市大理古城"
+        },
+        {
+          "kegiatan": "开展山歌对唱和民族器乐演奏",
+          "daerah": "云南省大理市大理古城街市及广场"
+        },
+        {
+          "kegiatan": "举办射弩、摔跤、赛马和龙舟等活动",
+          "daerah": "云南省大理市三月街会场"
+        },
+        {
+          "kegiatan": "设置民族食品、手工艺品和地方商品市场",
+          "daerah": "云南省大理市大理古城"
+        },
+        {
+          "kegiatan": "举行民族服饰展示、歌舞和花灯活动",
+          "daerah": "云南省大理市大理古城及周边会场"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival memperlihatkan bagaimana kegiatan keagamaan, perdagangan, dan seni dapat membentuk ruang perjumpaan antarkelompok. Pasar dan pertunjukan menjadi sarana pertukaran ekonomi sekaligus pemeliharaan identitas budaya Bai.",
+      "variasi_daerah": "Tradisi yang didokumentasikan berpusat di Kota Tua Dali. Festival menarik peserta dari berbagai daerah Tiongkok dan luar negeri; bentuk pasar modern telah bertambah, tetapi inti perdagangan dan kegiatan budaya tetap menonjol."
+    }
+  ]
+}
