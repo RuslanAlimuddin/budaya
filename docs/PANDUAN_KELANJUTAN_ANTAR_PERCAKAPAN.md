@@ -100,3 +100,13 @@ Setiap kali pengguna mengirim satu pertanyaan/perintah/umpan balik dan GPT meres
 - FL: jelaskan perbedaan 法家 klasik dengan pengertian modern 法治/rule of law.
 - Perjelas tipe `jawaban` (objek/null), izinkan `kitab_sumber` null bila tidak diketahui, dan buat format `tanggal_lunar` FT lebih tegas.
 - Tidak ada batch dibuat dan tidak ada prompt resmi diubah. Minta penyusun memperbaiki/menjelaskan temuan sebelum batch uji 5 entri per kategori. `mandarin_app` tetap hanya baca-saja.
+
+
+## Pembaruan kendali proyek — 2026-12-13
+- Blueprint induk resmi: `docs/BLUEPRINT_INDUK.md`. Baca dokumen ini untuk tujuan akhir, tahap jangka panjang, gerbang mutu, dan prioritas.
+- Sumber status terkini: bagian paling atas `docs/STATUS_PROYEK.md`; riwayat pekerjaan: `docs/LOG_PEKERJAAN.md`.
+- Alur kerja sekarang dijalankan ChatGPT secara mandiri. Claude tidak lagi menjadi pihak yang harus ditunggu untuk evaluasi atau keputusan.
+- Branch aktif yang digunakan: `audit-bagian3-v1.6-penanggalan-festival`. Jangan pindah ke `main`, merge, atau mengubah repo `mandarin_app` tanpa instruksi eksplisit.
+- Jangan mengulang pemeriksaan relasi/duplikasi FT-001–FT-340 yang sudah mencakup 340 ID. Cakupan itu bukan verifikasi faktual menyeluruh terhadap sumber primer.
+- Saat melanjutkan, identifikasi batch/ID terakhir yang benar-benar disentuh di branch dan lanjutkan dari sana. Jangan mengikuti langkah lama yang sudah kedaluwarsa pada catatan historis.
+- Efisiensi adalah aturan kerja: lakukan pemeriksaan terarah hanya jika hasilnya dapat mengubah keputusan atau memperbaiki artefak.
