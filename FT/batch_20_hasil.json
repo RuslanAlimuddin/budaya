@@ -117,7 +117,7 @@
         },
         {
           "hanzi": "人们举行祭山仪式，祈求丰收。",
-          "pinyin": "rén men jǔ xíng jì shān yí shì，qí qiú fēng shōu",
+          "pinyin": "rén men jǔ xíng jì shān yí shì qí qiú fēng shōu",
           "id": "Orang-orang mengadakan ritual penghormatan gunung dan memohon panen yang baik."
         },
         {
@@ -342,7 +342,7 @@
       "tema": [
         "alam",
         "budaya_tradisi",
-        "kehendak_hati"
+        "nasihat_hidup"
       ],
       "tingkat": "menengah",
       "catatan": "Tanggal yang dicatat sumber adalah kalender Tibet, bukan kalender lunar Tiongkok. Oleh karena itu tanggal_lunar harus null. Pemerintah Ruoergai menyebut tanggal berbeda untuk komunitas agraris dan pastoral serta menegaskan bahwa desa/kelompok memiliki tempat ritual masing-masing.",
@@ -411,7 +411,7 @@
         },
         {
           "hanzi": "仪式中有傩歌、傩舞和傩戏。",
-          "pinyin": "yí shì zhōng yǒu nuó gē、nuó wǔ hé nuó xì",
+          "pinyin": "yí shì zhōng yǒu nuó gē nuó wǔ hé nuó xì",
           "id": "Dalam ritual terdapat nyanyian, tarian, dan drama Nuo."
         },
         {
