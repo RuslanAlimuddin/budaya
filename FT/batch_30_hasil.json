@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-146",
+      "kategori": "FT",
+      "hanzi": "晋祠庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "jìn cí miào huì",
+      "arti_harfiah": "Pasar dan Perayaan Kuil Jin",
+      "makna": "Perayaan rakyat di Kuil Jin, Distrik Jinyuan, Taiyuan, Shanxi. Intinya penghormatan kepada邑姜 (Yijiang) di Balairung Bunda Suci, disertai pertunjukan dan pertemuan masyarakat.",
+      "asal_usul": "Balairung Bunda Suci dibangun pada masa Song Utara. Setelah Yijiang mendapat gelar kehormatan pada 1369, berkembang perayaan tanggal dua bulan ketujuh lunar yang kemudian dikenal sebagai赛神会.",
+      "contoh": [
+        {
+          "hanzi": "晋祠庙会是太原的传统活动。",
+          "pinyin": "jìn cí miào huì shì tài yuán de chuán tǒng huó dòng",
+          "id": "Perayaan Kuil Jin merupakan kegiatan tradisional di Taiyuan."
+        },
+        {
+          "hanzi": "人们在七月初二祭祀圣母。",
+          "pinyin": "rén men zài qī yuè chū èr jì sì shèng mǔ",
+          "id": "Masyarakat menghormati Bunda Suci pada tanggal dua bulan ketujuh lunar."
+        },
+        {
+          "hanzi": "庙会期间还有戏曲表演。",
+          "pinyin": "miào huì qī jiān hái yǒu xì qǔ biǎo yǎn",
+          "id": "Selama perayaan juga ada pertunjukan opera tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "圣母殿",
+          "pinyin": "shèng mǔ diàn",
+          "id": "Balairung Bunda Suci di Kuil Jin."
+        },
+        {
+          "hanzi": "赛神会",
+          "pinyin": "sài shén huì",
+          "id": "Nama lama pertemuan penghormatan kepada tokoh suci."
+        },
+        {
+          "hanzi": "献殿",
+          "pinyin": "xiàn diàn",
+          "id": "Balairung tempat menata persembahan sebelum ritual."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama ritual adalah tanggal 2 bulan ketujuh lunar (七月初二). Kegiatan dimulai tanggal 1; pertunjukan di水镜台 berlangsung beberapa hari. Tanggal Gregorian berubah tiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 晋祠庙会: https://www.ihchina.cn/project_details/15120.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月初二",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun; hari utama tanggal 2 bulan ketujuh lunar.",
+      "asal_usul_legenda": "Tradisi setempat menghormati Yijiang sebagai tokoh yang dipuja di Balairung Bunda Suci. Kisah genealogisnya berasal dari tradisi sejarah-keagamaan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pertunjukan opera tradisional digelar sebagai pembukaan perayaan.",
+          "daerah": "水镜台, Kuil Jin, Distrik Jinyuan, Taiyuan"
+        },
+        {
+          "kegiatan": "Peserta mengadakan penghormatan dan persembahan di Balairung Bunda Suci.",
+          "daerah": "圣母殿 dan 献殿, Kuil Jin, Taiyuan"
+        },
+        {
+          "kegiatan": "Pertunjukan panggung berlangsung beberapa hari sejak hari utama.",
+          "daerah": "水镜台, Kuil Jin, Taiyuan"
+        },
+        {
+          "kegiatan": "Warga sekitar datang mengikuti kegiatan dan melihat pertunjukan.",
+          "daerah": "Kawasan Kuil Jin, Distrik Jinyuan, Taiyuan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "刀削面",
+          "pinyin": "dāo xiāo miàn",
+          "id": "Mi yang diiris langsung dari adonan; kuliner terkenal Shanxi, bukan hidangan wajib ritual.",
+          "daerah": "Taiyuan dan Shanxi"
+        },
+        {
+          "hanzi": "过油肉",
+          "pinyin": "guò yóu ròu",
+          "id": "Hidangan daging tumis khas Shanxi, bukan sajian wajib festival.",
+          "daerah": "Shanxi"
+        },
+        {
+          "hanzi": "头脑",
+          "pinyin": "tóu nǎo",
+          "id": "Sup hangat khas Taiyuan yang dikenal sebagai makanan tradisional setempat.",
+          "daerah": "Taiyuan, Shanxi"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan bagaimana penghormatan keagamaan, seni pertunjukan, dan pertemuan komunitas membentuk ruang budaya lokal.",
+      "variasi_daerah": "Entri ini merujuk khusus pada Kuil Jin di Distrik Jinyuan, Taiyuan; jangan samakan dengan庙会 lain di Shanxi."
+    },
+    {
+      "id": "FT-147",
+      "kategori": "FT",
+      "hanzi": "上海龙华庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "shàng hǎi lóng huá miào huì",
+      "arti_harfiah": "Pasar dan Perayaan Kuil Longhua di Shanghai",
+      "makna": "Perayaan rakyat di sekitar Kuil Longhua, Xuhui, Shanghai. Tradisi menggabungkan kegiatan keagamaan, pasar, perdagangan, kuliner, hiburan, dan menikmati musim semi.",
+      "asal_usul": "Asal-usulnya dikaitkan dengan kegiatan keagamaan di Kuil Longhua dan dapat ditelusuri setidaknya ke masa Tang menurut dokumentasi warisan budaya. Pada masa Ming berkembang menjadi perayaan perdagangan dan hiburan; pada masa Qing berpadu dengan kebiasaan menikmati bunga persik.",
+      "contoh": [
+        {
+          "hanzi": "上海龙华庙会有悠久的历史。",
+          "pinyin": "shàng hǎi lóng huá miào huì yǒu yōu jiǔ de lì shǐ",
+          "id": "Perayaan Kuil Longhua di Shanghai memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "人们在庙会上购买地方食品。",
+          "pinyin": "rén men zài miào huì shàng gòu mǎi dì fāng shí pǐn",
+          "id": "Masyarakat membeli makanan daerah di pasar perayaan kuil."
+        },
+        {
+          "hanzi": "春天大家也会赏桃花。",
+          "pinyin": "chūn tiān dà jiā yě huì shǎng táo huā",
+          "id": "Pada musim semi, orang-orang juga menikmati bunga persik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙华寺",
+          "pinyin": "lóng huá sì",
+          "id": "Kuil Longhua di Distrik Xuhui, Shanghai."
+        },
+        {
+          "hanzi": "香市",
+          "pinyin": "xiāng shì",
+          "id": "Pasar yang tumbuh di sekitar kegiatan ziarah dan persembahan dupa."
+        },
+        {
+          "hanzi": "水陆法会",
+          "pinyin": "shuǐ lù fǎ huì",
+          "id": "Upacara Buddhis untuk mendoakan makhluk dari alam air dan darat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "uang",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama historis bergeser dari tanggal 3 ke tanggal 15 bulan ketiga lunar (三月十五), berkaitan dengan musim bunga persik. Acara modern dapat berlangsung pada tanggal sipil yang ditentukan panitia; tanggal lunar di sini merujuk pola historis, bukan jadwal acara kontemporer.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 上海龙华庙会: https://www.ihchina.cn/project_details/15122/ ; 徐汇区政府: https://www.xuhui.gov.cn/xwzx_bmlf/20240423/535876.html ; 中国非遗网研究文章: https://www.ihchina.cn/Article/Index/detail?id=7756",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五",
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Qingming hingga pertengahan musim semi; tanggal acara modern diumumkan penyelenggara.",
+      "asal_usul_legenda": "Menurut tradisi setempat, Kuil Longhua dikaitkan dengan pemujaan Maitreya dalam wujud Budai. Kisah ini bagian dari keyakinan Buddhis, bukan fakta empiris yang dinyatakan di sini.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengunjung bersembahyang dan mengikuti kegiatan keagamaan.",
+          "daerah": "Kuil Longhua, Distrik Xuhui, Shanghai"
+        },
+        {
+          "kegiatan": "Pasar menampilkan hasil pertanian, kerajinan, dan produk dagang lokal.",
+          "daerah": "Area sekitar Kuil Longhua, Shanghai"
+        },
+        {
+          "kegiatan": "Warga menikmati bunga persik dan berjalan-jalan pada musim semi.",
+          "daerah": "Kawasan Longhua, Xuhui, Shanghai"
+        },
+        {
+          "kegiatan": "Program kontemporer dapat mencakup pertunjukan rakyat dan pameran kerajinan.",
+          "daerah": "Longhua Square dan area sekitar kuil, Shanghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "龙华素斋",
+          "pinyin": "lóng huá sù zhāi",
+          "id": "Hidangan vegetarian yang dikaitkan dengan tradisi kuliner kawasan kuil.",
+          "daerah": "Longhua, Shanghai"
+        },
+        {
+          "hanzi": "龙华五香豆",
+          "pinyin": "lóng huá wǔ xiāng dòu",
+          "id": "Kacang berbumbu lima rempah yang dikenal sebagai makanan khas Longhua.",
+          "daerah": "Longhua, Shanghai"
+        },
+        {
+          "hanzi": "海棠糕",
+          "pinyin": "hǎi táng gāo",
+          "id": "Kue tradisional yang dikenal dalam jajanan Shanghai.",
+          "daerah": "Shanghai"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan pertemuan antara keyakinan, perdagangan, rekreasi, dan kehidupan kota; tradisi berubah dari pasar desa menjadi perayaan perkotaan.",
+      "variasi_daerah": "Entri ini merujuk pada Kuil Longhua, Xuhui, Shanghai; kuil lain memiliki sejarah dan tanggal lokal berbeda."
+    },
+    {
+      "id": "FT-148",
+      "kategori": "FT",
+      "hanzi": "武当山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "wǔ dāng shān miào huì",
+      "arti_harfiah": "Pasar dan Perayaan Kuil Gunung Wudang",
+      "makna": "Perayaan rakyat dan ziarah di Gunung Wudang, Shiyan, Hubei, berkembang dari kegiatan umat mengunjungi tempat suci Tao. Tradisinya mencakup ziarah, persembahan, ritual Tao, dan kegiatan budaya.",
+      "asal_usul": "Dokumentasi warisan budaya Hubei mengaitkan tradisi ini dengan朝山进香 (ziarah gunung untuk mempersembahkan dupa). Sejarahnya ditelusuri hingga akhir Han Timur, berkembang pada masa Song, dan ramai pada masa Ming-Qing.",
+      "contoh": [
+        {
+          "hanzi": "武当山庙会流行于湖北十堰。",
+          "pinyin": "wǔ dāng shān miào huì liú xíng yú hú běi shí yàn",
+          "id": "Perayaan Kuil Gunung Wudang berkembang di Shiyan, Hubei."
+        },
+        {
+          "hanzi": "信众上山进香朝拜。",
+          "pinyin": "xìn zhòng shàng shān jìn xiāng cháo bài",
+          "id": "Para penganut mendaki gunung untuk berziarah dan mempersembahkan dupa."
+        },
+        {
+          "hanzi": "庙会期间还有武术表演。",
+          "pinyin": "miào huì qī jiān hái yǒu wǔ shù biǎo yǎn",
+          "id": "Selama perayaan juga ada pertunjukan seni bela diri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "朝山进香",
+          "pinyin": "cháo shān jìn xiāng",
+          "id": "Ziarah ke gunung suci sambil mempersembahkan dupa."
+        },
+        {
+          "hanzi": "斋醮",
+          "pinyin": "zhāi jiào",
+          "id": "Ritual Tao yang mencakup persembahan dan doa."
+        },
+        {
+          "hanzi": "真武祖师",
+          "pinyin": "zhēn wǔ zǔ shī",
+          "id": "Sebutan kehormatan bagi figur Zhenwu dalam tradisi Tao."
+        }
+      ],
+      "tema": [
+        "perjalanan",
+        "budaya_tradisi",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi Hubei menyebut dua periode dalam siklus dua tahunan: 腊月二十三至次年三月十六 dan 九月初一至九月初十. Karena periode melintasi tahun lunar dan tidak berlangsung setiap tahun, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "湖北省非物质文化遗产网, 武当山庙会: https://wlt.hubei.gov.cn/hbsfwzwhycw/wszt/ms/202005/t20200519_2278227.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "",
+      "tanggal_masehi_kira_kira": "Siklus dua tahunan: tanggal 23 bulan kedua belas lunar hingga tanggal 16 bulan ketiga tahun berikutnya, serta tanggal 1–10 bulan kesembilan lunar.",
+      "asal_usul_legenda": "Tradisi Wudang mengaitkan gunung dan kuilnya dengan pemujaan Zhenwu. Kisah Zhenwu merupakan narasi keagamaan Tao, bukan klaim supernatural yang dinyatakan sebagai fakta.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah mendaki jalur gunung dan mempersembahkan dupa di kompleks kuil.",
+          "daerah": "Gunung Wudang, Shiyan, Hubei"
+        },
+        {
+          "kegiatan": "Ritual Tao dan upacara斋醮 dilakukan menurut tata keagamaan setempat.",
+          "daerah": "Kuil-kuil Tao di Gunung Wudang"
+        },
+        {
+          "kegiatan": "Kegiatan utama lebih ramai pada tanggal 3 bulan ketiga dan tanggal 9 bulan kesembilan lunar.",
+          "daerah": "Kompleks kuil Gunung Wudang, Shiyan"
+        },
+        {
+          "kegiatan": "Program masyarakat dapat mencakup pertunjukan rakyat dan demonstrasi seni bela diri.",
+          "daerah": "Kawasan Gunung Wudang, Hubei"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "武当道茶",
+          "pinyin": "wǔ dāng dào chá",
+          "id": "Teh yang diproduksi di kawasan Wudang.",
+          "daerah": "Gunung Wudang, Shiyan, Hubei"
+        },
+        {
+          "hanzi": "房县小花菇",
+          "pinyin": "fáng xiàn xiǎo huā gū",
+          "id": "Jamur shiitake kecil khas Kabupaten Fang.",
+          "daerah": "Fang County, Shiyan, Hubei"
+        },
+        {
+          "hanzi": "郧阳三合汤",
+          "pinyin": "yún yáng sān hé tāng",
+          "id": "Sup khas Yunyang yang dikenal dalam kuliner setempat.",
+          "daerah": "Yunyang, Shiyan, Hubei"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara lanskap gunung, ziarah, disiplin keagamaan, dan kehidupan komunitas.",
+      "variasi_daerah": "Entri ini hanya membahas庙会 di Gunung Wudang, Shiyan, Hubei; gunung suci lain memiliki kalender dan tata upacara berbeda."
+    },
+    {
+      "id": "FT-149",
+      "kategori": "FT",
+      "hanzi": "秦淮灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "qín huái dēng huì",
+      "arti_harfiah": "Perayaan Lampion Qinhuai",
+      "makna": "Perayaan lampion tradisional di Nanjing, Jiangsu, juga dikenal sebagai金陵灯会. Kegiatan utamanya berlangsung pada musim Tahun Baru Imlek hingga Festival Lentera, dengan pembuatan dan pameran lampion serta kegiatan rakyat di kawasan Sungai Qinhuai.",
+      "asal_usul": "Catatan sejarah menyebut tradisi lampion Nanjing telah dikenal sejak masa Dinasti Selatan. Pada awal Ming, Kaisar Hongwu mendorong perayaan lampion sehingga Nanjing terkenal dengan tradisi ini. Tradisi mengalami pasang surut dan berkembang kembali pada era modern.",
+      "contoh": [
+        {
+          "hanzi": "秦淮灯会是南京的传统节庆。",
+          "pinyin": "qín huái dēng huì shì nán jīng de chuán tǒng jié qìng",
+          "id": "Perayaan Lampion Qinhuai merupakan perayaan tradisional Nanjing."
+        },
+        {
+          "hanzi": "春节期间人们喜欢看花灯。",
+          "pinyin": "chūn jié qī jiān rén men xǐ huan kàn huā dēng",
+          "id": "Selama Tahun Baru Imlek, masyarakat senang melihat lampion."
+        },
+        {
+          "hanzi": "灯会展示了精美的民间艺术。",
+          "pinyin": "dēng huì zhǎn shì le jīng měi de mín jiān yì shù",
+          "id": "Perayaan lampion menampilkan seni rakyat yang indah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "金陵灯会",
+          "pinyin": "jīn líng dēng huì",
+          "id": "Nama lain Perayaan Lampion Qinhuai; Jinling adalah nama historis Nanjing."
+        },
+        {
+          "hanzi": "灯彩",
+          "pinyin": "dēng cǎi",
+          "id": "Seni membuat lampion hias."
+        },
+        {
+          "hanzi": "夫子庙",
+          "pinyin": "fū zǐ miào",
+          "id": "Kuil Konfusius di Nanjing, salah satu pusat kawasan perayaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan umumnya berlangsung dari Tahun Baru Imlek hingga Festival Lentera, sekitar正月初一 sampai正月十五, tetapi tanggal pembukaan, penutupan, dan lokasi pameran modern dapat diperluas atau berubah. Karena durasi tradisi dan jadwal kontemporer tidak selalu identik, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 秦淮灯会: https://www.ihchina.cn/ccr_detail/15014/ ; 江苏非物质文化遗产网: https://www.jsstb.gov.cn/whyc/201301/t20130122_3570042.htm ; 南京市政府: https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/index.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "",
+      "tanggal_masehi_kira_kira": "Umumnya pada periode Tahun Baru Imlek hingga Festival Lentera; jadwal Gregorian diumumkan panitia tiap tahun.",
+      "asal_usul_legenda": "Tradisi ini berkembang sebagai kegiatan masyarakat menyambut tahun baru dan Festival Lentera, bukan berasal dari satu legenda tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pengrajin membuat dan memamerkan lampion dengan bentuk dan tema beragam.",
+          "daerah": "Kawasan Qinhuai, Nanjing, Jiangsu"
+        },
+        {
+          "kegiatan": "Pengunjung berjalan menyusuri area lampion di tepi sungai.",
+          "daerah": "Sungai Qinhuai dan夫子庙, Nanjing"
+        },
+        {
+          "kegiatan": "Pameran lampion berlangsung di beberapa titik taman dan kawasan bersejarah.",
+          "daerah": "夫子庙, 瞻园, 白鹭洲公园, Nanjing"
+        },
+        {
+          "kegiatan": "Program modern dapat memadukan lampion tradisional dengan teknologi pencahayaan.",
+          "daerah": "Zona pameran秦淮灯会 di Nanjing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鸭血粉丝汤",
+          "pinyin": "yā xuè fěn sī tāng",
+          "id": "Sup bihun dengan darah bebek, kuliner Nanjing; bukan makanan wajib festival.",
+          "daerah": "Nanjing, Jiangsu"
+        },
+        {
+          "hanzi": "盐水鸭",
+          "pinyin": "yán shuǐ yā",
+          "id": "Bebek asin khas Nanjing.",
+          "daerah": "Nanjing, Jiangsu"
+        },
+        {
+          "hanzi": "桂花糖芋苗",
+          "pinyin": "guì huā táng yù miáo",
+          "id": "Hidangan manis talas dengan aroma osmanthus.",
+          "daerah": "Nanjing, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Lampion menjadi simbol harapan dan suasana menyambut tahun baru. Perayaan menunjukkan kesinambungan kerajinan rakyat dan kemampuan tradisi beradaptasi dengan ruang kota modern.",
+      "variasi_daerah": "秦淮灯会 merujuk khusus pada tradisi Nanjing; perayaan lampion di Shanghai atau kota lain memiliki sejarah dan gaya berbeda."
+    },
+    {
+      "id": "FT-150",
+      "kategori": "FT",
+      "hanzi": "豫园灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "yù yuán dēng huì",
+      "arti_harfiah": "Perayaan Lampion Taman Yuyuan",
+      "makna": "Perayaan lampion Tahun Baru Imlek di Yuyuan, Distrik Huangpu, Shanghai. Lampion bertema budaya, zodiak, dan cerita tradisional menghiasi taman serta jalan kawasan Yuyuan sebagai ruang berkumpul masyarakat.",
+      "asal_usul": "Catatan terbitan abad ke-19 telah menggambarkan lampion malam Festival Lentera di Yuyuan. Setelah meredup pada abad ke-20, perayaan diadakan kembali pada 1979 dan sejak 1995 rutin diselenggarakan setiap Tahun Baru Imlek. Pada 2011,豫园灯会 masuk daftar warisan budaya takbenda nasional.",
+      "contoh": [
+        {
+          "hanzi": "豫园灯会每年吸引许多游客。",
+          "pinyin": "yù yuán dēng huì měi nián xī yǐn xǔ duō yóu kè",
+          "id": "Perayaan Lampion Yuyuan menarik banyak pengunjung setiap tahun."
+        },
+        {
+          "hanzi": "灯会以生肖为主题设计花灯。",
+          "pinyin": "dēng huì yǐ shēng xiào wéi zhǔ tí shè jì huā dēng",
+          "id": "Perayaan lampion merancang lampion dengan tema shio."
+        },
+        {
+          "hanzi": "人们在九曲桥上欣赏灯光。",
+          "pinyin": "rén men zài jiǔ qū qiáo shàng xīn shǎng dēng guāng",
+          "id": "Masyarakat menikmati cahaya lampion di Jembatan Sembilan Kelokan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "豫园",
+          "pinyin": "yù yuán",
+          "id": "Taman klasik di kawasan Huangpu, Shanghai."
+        },
+        {
+          "hanzi": "生肖",
+          "pinyin": "shēng xiào",
+          "id": "Siklus dua belas hewan untuk menandai tahun."
+        },
+        {
+          "hanzi": "九曲桥",
+          "pinyin": "jiǔ qū qiáo",
+          "id": "Jembatan Sembilan Kelokan, titik ikonik kawasan Yuyuan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "waktu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah daerah mencatat penyelenggaraan tahunan tanggal 1–18 bulan pertama lunar (正月初一至正月十八), dengan tanggal 13 sebagai上灯日 (hari menyalakan lampion). Jadwal aktual dapat berubah menurut edisi; tanggal ini merupakan pola tradisi yang didokumentasikan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "上海市政府, 黄浦非遗—豫园灯会: https://www.shanghai.gov.cn/hpfy/index.html ; 上海市政府新闻办公室, sejarah豫园灯会: https://www.shio.gov.cn/TrueCMS/shxwbgs/wxdtt/content/579e7495-4ee9-4191-8be6-a5e4551b3ccd.htm ; 中国非遗数字博物馆: https://www.ihchina.cn/project.html?tid=10",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初一至正月十八",
+      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah tiap tahun mengikuti kalender lunar; perayaan berlangsung pada awal bulan pertama lunar.",
+      "asal_usul_legenda": "Tema lampion modern mengambil inspirasi dari zodiak, mitologi, dan cerita klasik. Tema tersebut merupakan pilihan kuratorial setiap edisi, bukan satu legenda asal-usul tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Lampion bertema shio dan kisah budaya dipasang di taman serta jalan kawasan Yuyuan.",
+          "daerah": "豫园商城, Distrik Huangpu, Shanghai"
+        },
+        {
+          "kegiatan": "Tradisi menyalakan lampion dimulai pada tanggal 13 bulan pertama lunar.",
+          "daerah": "Kawasan Yuyuan, Shanghai"
+        },
+        {
+          "kegiatan": "Pengunjung berjalan melintasi九曲桥 dan menikmati lampion malam.",
+          "daerah": "九曲桥 dan kolam taman Yuyuan, Shanghai"
+        },
+        {
+          "kegiatan": "Edisi modern dapat menambahkan teknologi pencahayaan dan pasar budaya.",
+          "daerah": "Yuyuan dan zona tambahan yang ditetapkan penyelenggara, Shanghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南翔小笼包",
+          "pinyin": "nán xiáng xiǎo lóng bāo",
+          "id": "Pangsit kukus berkuah yang terkenal dari Nanxiang.",
+          "daerah": "Nanxiang, Jiading, Shanghai"
+        },
+        {
+          "hanzi": "上海生煎包",
+          "pinyin": "shàng hǎi shēng jiān bāo",
+          "id": "Roti berisi daging yang dipanggang di wajan, kuliner Shanghai.",
+          "daerah": "Shanghai"
+        },
+        {
+          "hanzi": "八宝饭",
+          "pinyin": "bā bǎo fàn",
+          "id": "Nasi ketan manis yang sering hadir dalam jamuan perayaan di Shanghai dan Jiangnan.",
+          "daerah": "Shanghai dan Jiangnan"
+        }
+      ],
+      "makna_filosofis": "Lampion menyimbolkan harapan baik dan suasana meriah pada pergantian tahun. Tema zodiak menghubungkan kalender tradisional dengan identitas visual perayaan.",
+      "variasi_daerah": "Entri ini khusus membahas灯会 di Yuyuan, Shanghai; jangan samakan jadwal dan bentuknya dengan秦淮灯会 atau灯会 daerah lain."
+    }
+  ]
+}
