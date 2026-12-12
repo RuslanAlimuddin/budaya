@@ -51,12 +51,12 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Di Ding'an, kegiatan berlangsung menurut jadwal masing-masing 境、峒 dari bulan pertama hingga awal bulan ketiga lunar, dengan puncak sekitar tanggal 6 bulan kedua sampai tanggal 3 bulan ketiga. Di Haikou, jadwal dan bentuknya berbeda; jangan menyatukan kalender seluruh desa menjadi satu tanggal.",
+      "catatan": "Di Ding'an, kegiatan berlangsung menurut jadwal masing-masing 境、峒 dari bulan pertama hingga awal bulan ketiga lunar, dengan puncak sekitar tanggal 6 bulan kedua sampai tanggal 3 bulan ketiga. Jadwal berbeda menurut wilayah. Di Ding'an, kegiatan berlangsung bergiliran menurut 境 dan 峒 sejak bulan pertama hingga awal bulan ketiga lunar; di Haikou, 会期 tradisional berlangsung pada tanggal 6–12 bulan kedua lunar.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（冼夫人信俗）》定安 https://www.ihchina.cn/project_details/15170.html；海口 https://www.ihchina.cn/project_details/15169.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "海南各地日期不同；定安各境峒自农历正月至三月初轮流举行，海口传统会期为农历二月初六至十二日",
+      "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Cerita rakyat tentang Lady Xian dan ekspedisi militer menjadi bagian ingatan komunitas. Penjelasan ritual ini tidak menganggap seluruh kisah lisan sebagai bukti sejarah yang setara dengan catatan dokumenter.",
       "adat_dan_kegiatan": [
@@ -395,7 +395,6 @@
       ],
       "tema": [
         "alam",
-        "hewan",
         "musik_lagu",
         "budaya_tradisi"
       ],
@@ -405,7 +404,7 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（钦州跳岭头）》https://www.ihchina.cn/project_details/15168.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "农历八月至十月，各村寨轮流举行",
+      "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Sumber resmi mengutip catatan 《钦州志》 masa Jiajing tentang pertunjukan di bukit pada bulan kedelapan. Kemiripan gerak dengan seni tari kuno Yue merupakan interpretasi budaya, bukan bukti asal-usul tunggal yang pasti.",
       "adat_dan_kegiatan": [
