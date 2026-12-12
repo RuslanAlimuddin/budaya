@@ -86,3 +86,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Klarifikasi skema yang disarankan: izinkan `kitab_sumber: null` bila sumber tidak diketahui; tetapkan tipe `jawaban` TK sebagai objek/null secara eksplisit; perjelas format `tanggal_lunar` FT.
 - Prinsip hak cipta: teks klasik domain publik tidak membuat terjemahan modern otomatis bebas hak cipta; terjemahan Indonesia harus dibuat sendiri.
 - Tidak ada file batch yang dibuat dan tidak ada prompt resmi yang diedit. Langkah berikutnya: minta revisi/klarifikasi prompt dari penyusun sebelum membuat batch uji TK/FL/SM/FT. Repo `mandarin_app` tidak disentuh.
+
+
+## 2026-12-13 — Konsolidasi blueprint dan koreksi cakupan audit FT
+- Menetapkan `docs/BLUEPRINT_INDUK.md` sebagai peta jangka panjang proyek, mencakup tujuan, 16 kategori, tahapan 0–7, gerbang mutu, posisi kategori, prioritas pendek, dan aturan memilih pekerjaan.
+- Memperbarui status proyek agar mencerminkan alur kerja mandiri ChatGPT setelah Claude tidak lagi terlibat. Hasil evaluasi Claude sebelumnya tetap dipertahankan sebagai catatan historis.
+- Memastikan branch aktif `audit-bagian3-v1.6-penanggalan-festival`; tidak menyentuh `main` atau repo `mandarin_app`.
+- Menemukan ketidaksesuaian metadata audit FT: daftar `reviewed_ids` berisi 340 ID unik dan `reviewed_id_count=340`, tetapi salah satu limitation lama masih menyatakan 262 diperiksa dan 78 belum diperiksa.
+- Koreksi membedakan dua cakupan: pemeriksaan relasi/duplikasi terarah mencakup 340/340 ID; verifikasi fakta setiap klaim terhadap sumber primer bukan audit menyeluruh dan tetap harus dilakukan secara selektif saat ada kebutuhan.
+- Register master FT diselaraskan agar langkah berikutnya tidak lagi menunggu laporan/keputusan Claude.
+- Tidak ada batch historis yang diubah, tidak ada prompt resmi yang diubah, dan tidak ada perubahan pada `mandarin_app`.
