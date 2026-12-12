@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "b58cd4d65fab4291cc3f8c9b8b4f2b19d8293a1e"
+    "sha": "a441eed71be3d1b30e89e1ea83dc5c48d5badb98"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -878,6 +878,21 @@
         "confidence": "high",
         "rationale": "FT-012 火把节 adalah festival musiman dengan tradisi obor dan api yang berkembang di beberapa komunitas, terutama Yi, dengan kegiatan agraris, sosial, dan ritual yang bervariasi. FT-042 古伦木沓节 dan FT-115 火神节 merupakan tradisi komunitas Oroqen dan Ewenki yang mencakup penghormatan api; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; FT-191 berpusat pada祝融 di Huogongdian, Changsha. Kesamaan simbol api tidak menunjukkan kesamaan identitas, tokoh, kalender, maupun rangkaian upacara.",
         "recommendation": "Pertahankan kelima entri sebagai tradisi berbeda. Hubungkan hanya melalui tema api; jangan menyebut火把节 sebagai varian lokal dari祭火 atau menyamakan figur阏伯 dan祝融."
+      },
+      {
+        "relation_id": "SEM-038",
+        "ids": [
+          "FT-144",
+          "FT-145"
+        ],
+        "names": [
+          "妙峰山庙会",
+          "丫髻山庙会"
+        ],
+        "classification": "shared_deity_and_mountain_pilgrimage_distinct_local_temple_fairs",
+        "confidence": "high",
+        "rationale": "Kedua perayaan di Beijing berpusat pada penghormatan kepada 碧霞元君 dan tradisi ziarah mendaki gunung ke kompleks kuil. Namun lokasi (Mentougou dan Pinggu), sejarah, kalender, organisasi 香会/花会, dan susunan kegiatan berbeda. Kesamaan figur yang dihormati dan praktik ziarah cukup spesifik untuk relasi tematik, tetapi tidak menjadikan keduanya satu perayaan.",
+        "recommendation": "Hubungkan sebagai perayaan kuil pegunungan yang sama-sama menghormati 碧霞元君; pertahankan keduanya sebagai tradisi lokal terpisah dan jangan menyamakan tanggal atau kelompok ritualnya."
       }
     ],
     "parent_or_local_relations": [
@@ -972,8 +987,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 228,
-    "semantic_review_status": "targeted_semantic_review_extended_through_FT-139_with_gaps"
+    "reviewed_id_count": 232,
+    "semantic_review_status": "targeted_semantic_review_extended_through_FT-145_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -983,6 +998,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 228 dari 340 ID telah diperiksa satu per satu secara terarah; 112 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-141; periksa status ID pada audit utama sebelum membaca batch terkait."
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan individual dari FT-146; periksa status ID pada audit utama sebelum membaca batch terkait."
 }
