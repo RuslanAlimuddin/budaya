@@ -123,3 +123,9 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-313: `tanggal_lunar` diubah menjadi `二月十三`, yaitu hari utama/正诞 波罗诞; catatan tetap menjelaskan rangkaian pekan kuil berlangsung tanggal 11–13 bulan kedua.
 - FT-311, FT-314, dan FT-315 tidak diubah. Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
 - Commit koreksi data: `b9b8067f8189362d6241042c884468f7c62a9cfe`.
+
+## 2026-12-13 — Koreksi Batch 65 (FT-321–FT-325)
+- Atas persetujuan pengguna, diterapkan satu koreksi pada `FT/batch_65_hasil.json`.
+- FT-323: `tanggal_lunar` diubah menjadi `null` karena tanggal prosesi 迎春绕境 di Anxi ditetapkan secara lokal melalui 筊杯投卜, bukan satu tanggal lunar universal. Catatan diperjelas bahwa prosesi berlangsung tiga hari pada awal musim semi sekitar Tahun Baru Imlek dan jadwal dapat berbeda menurut komunitas/penyelenggara.
+- FT-321, FT-322, FT-324, dan FT-325 tidak diubah. Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
+- Commit koreksi data: `88a023a6e5c50bf2f3042acfde4f7203ff8739bc`.
