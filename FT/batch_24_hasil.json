@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-116",
+      "kategori": "FT",
+      "hanzi": "畲族招兵节",
+      "hanzi_tradisional": null,
+      "pinyin": "shē zú zhāo bīng jié",
+      "arti_harfiah": "Festival Memanggil Pasukan masyarakat She.",
+      "makna": "Ritual tradisional masyarakat She di sebagian wilayah Guangdong untuk mengenang leluhur Panhu dan memohon perlindungan para dewa atau pasukan pelindung. Perayaan ini tidak berlangsung setiap tahun secara seragam; beberapa komunitas melaksanakannya dengan siklus beberapa tahun sekali.",
+      "asal_usul": "Sumber China Civilization Network mencatat legenda Panhu yang pergi mengambil kepala raja musuh dan dalam perjalanan pulang memperoleh pertolongan pasukan gaib. 招兵节 berkembang sebagai upacara mengenang leluhur dan berterima kasih kepada pasukan pelindung. Bentuk, frekuensi, dan tanggalnya berbeda antarkomunitas She.",
+      "contoh": [
+        {
+          "hanzi": "招兵节是畲族的传统祭祀节日。",
+          "pinyin": "zhāo bīng jié shì shē zú de chuán tǒng jì sì jié rì",
+          "id": "Festival Memanggil Pasukan merupakan perayaan ritual tradisional masyarakat She."
+        },
+        {
+          "hanzi": "人们举行仪式，纪念祖先。",
+          "pinyin": "rén men jǔ xíng yí shì jì niàn zǔ xiān",
+          "id": "Orang-orang mengadakan upacara untuk mengenang leluhur."
+        },
+        {
+          "hanzi": "村民祈求平安和丰收。",
+          "pinyin": "cūn mín qí qiú píng ān hé fēng shōu",
+          "id": "Warga desa memohon keselamatan dan hasil panen yang baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "招兵",
+          "pinyin": "zhāo bīng",
+          "id": "memanggil pasukan pelindung dalam ritual"
+        },
+        {
+          "hanzi": "盘瓠",
+          "pinyin": "pán hù",
+          "id": "leluhur mitologis dalam tradisi She"
+        },
+        {
+          "hanzi": "祭祀",
+          "pinyin": "jì sì",
+          "id": "upacara penghormatan atau persembahan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada tanggal tahunan tunggal. Sumber mencatat beberapa pola lokal: sebagian komunitas melaksanakan ritual setiap tiga sampai lima tahun, sedangkan waktu di desa tertentu ditentukan menurut hari baik. Karena variasi ini, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Civilization Network, 畲族招兵节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_sz/201108/t20110826_96139.html; Min Dong She Culture Research Institute, 畲族风采集锦——岁时节日民俗: https://szyjs.ndnu.edu.cn/info/1045/1156.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tidak tetap; di sejumlah komunitas berlangsung setiap 3–5 tahun pada hari baik yang ditentukan secara lokal.",
+      "asal_usul_legenda": "Legenda yang dicatat mengisahkan Panhu melakukan perjalanan berbahaya untuk mengambil kepala raja musuh. Dalam perjalanan pulang ia dikejar pasukan lawan dan ditolong oleh pasukan gaib. Upacara招兵 kemudian dipahami sebagai penghormatan dan ungkapan terima kasih kepada leluhur serta pasukan pelindung; kisah ini merupakan legenda tradisional.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Tetua dan warga bermusyawarah menentukan waktu penyelenggaraan serta menyiapkan upacara.",
+          "daerah": "Komunitas She di Fengping, Fengshun, Guangdong"
+        },
+        {
+          "kegiatan": "Seorang ahli ritual atau pemimpin upacara memimpin persembahan dan doa.",
+          "daerah": "Wilayah She di Fenghuangshan, Chaozhou, Guangdong"
+        },
+        {
+          "kegiatan": "Warga berkumpul di balai leluhur untuk menjalankan rangkaian ritual yang dapat berlangsung beberapa hari.",
+          "daerah": "Desa-desa She di Guangdong timur"
+        },
+        {
+          "kegiatan": "Komunitas memohon keselamatan, ketenteraman, dan hasil pertanian yang baik.",
+          "daerah": "Komunitas She di Jiulianshan, Guangdong timur laut"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌米饭",
+          "pinyin": "wū mǐ fàn",
+          "id": "nasi ketan hitam yang dikenal dalam tradisi kuliner dan perayaan masyarakat She; bukan hidangan khusus 招兵节 yang dipastikan sumber.",
+          "daerah": "Komunitas She di Guangdong dan Fujian"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dikenal dalam jamuan masyarakat She; penyajiannya bergantung keluarga dan daerah.",
+          "daerah": "Wilayah permukiman masyarakat She di Guangdong"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang dikenal dalam jamuan tradisional; tidak dinyatakan sebagai persembahan wajib 招兵节.",
+          "daerah": "Komunitas She di Guangdong timur"
+        }
+      ],
+      "makna_filosofis": "招兵节 menegaskan ingatan kolektif terhadap leluhur dan rasa terima kasih atas perlindungan yang diyakini menjaga komunitas. Musyawarah dan pelaksanaan bersama juga memperkuat solidaritas antarkeluarga.",
+      "variasi_daerah": "Sumber membedakan praktik Fengping di Fengshun, Shiguping di Chaozhou, dan komunitas Jiulianshan. Frekuensi, hari pelaksanaan, serta pembagian ritual请兵 dan送兵 tidak seragam."
+    },
+    {
+      "id": "FT-117",
+      "kategori": "FT",
+      "hanzi": "仡佬族灯杆节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú dēng gān jié",
+      "arti_harfiah": "Festival Tiang Lentera masyarakat Gelao.",
+      "makna": "Perayaan tradisional masyarakat Gelao yang ditandai dengan pemasangan banyak lentera pada tiang atau batang tinggi. Keluarga berkumpul di sekitar tiang yang diterangi lampu, menikmati minuman tradisional, dan memainkan permainan rakyat.",
+      "asal_usul": "Kalender tradisi rakyat yang diterbitkan China Intangible Cultural Heritage Network mencatat 灯杆节 sebagai perayaan Gelao pada hari pertama dan kelima belas bulan pertama kalender lunar. Tradisi memasang lentera pada tiang menjadi pusat kegiatan malam dan pertemuan warga.",
+      "contoh": [
+        {
+          "hanzi": "灯杆节是仡佬族的传统节日。",
+          "pinyin": "dēng gān jié shì gē lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Tiang Lentera merupakan perayaan tradisional masyarakat Gelao."
+        },
+        {
+          "hanzi": "人们把灯笼挂在高高的杆子上。",
+          "pinyin": "rén men bǎ dēng long guà zài gāo gāo de gān zi shàng",
+          "id": "Orang-orang menggantung lentera pada tiang yang tinggi."
+        },
+        {
+          "hanzi": "大家在灯光下玩传统游戏。",
+          "pinyin": "dà jiā zài dēng guāng xià wán chuán tǒng yóu xì",
+          "id": "Semua orang memainkan permainan tradisional di bawah cahaya lentera."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灯杆",
+          "pinyin": "dēng gān",
+          "id": "tiang lentera"
+        },
+        {
+          "hanzi": "灯笼",
+          "pinyin": "dēng long",
+          "id": "lentera"
+        },
+        {
+          "hanzi": "坛坛酒",
+          "pinyin": "tán tán jiǔ",
+          "id": "minuman fermentasi tradisional yang disimpan dalam tempayan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Sumber kalender tradisi rakyat mencatat tanggal 农历正月初一 dan 正月十五. Praktik lokal dapat berbeda dan tidak boleh dianggap identik di seluruh komunitas Gelao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Intangible Cultural Heritage Network, 2019年民俗年历: https://www.ihchina.cn/news_1_details/18325.html",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": "正月初一、正月十五",
+      "tanggal_masehi_kira_kira": "Hari pertama dan kelima belas bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber yang tersedia menjelaskan bentuk perayaan dan tanggalnya, tetapi tidak memberikan satu legenda asal-usul yang dapat diverifikasi. Entri ini tidak menambahkan cerita pendirian yang spekulatif.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga memasang lentera yang diikat dengan tali pada tiang tinggi.",
+          "daerah": "Komunitas Gelao yang mempertahankan 灯杆节"
+        },
+        {
+          "kegiatan": "Warga berkumpul dan menikmati jamuan di sekitar tiang lentera.",
+          "daerah": "Desa-desa Gelao yang merayakan pada正月初一 dan正月十五"
+        },
+        {
+          "kegiatan": "Warga memainkan permainan tradisional di bawah penerangan lentera.",
+          "daerah": "Komunitas Gelao di wilayah Guizhou"
+        },
+        {
+          "kegiatan": "Tetangga dan kerabat saling mengunjungi selama rangkaian perayaan Tahun Baru.",
+          "daerah": "Permukiman masyarakat Gelao"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坛坛酒",
+          "pinyin": "tán tán jiǔ",
+          "id": "minuman fermentasi tradisional yang menurut catatan festival diminum warga saat berkumpul di bawah tiang lentera.",
+          "daerah": "Komunitas Gelao yang melaksanakan灯杆节"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang dikenal dalam jamuan masyarakat Gelao; tidak dinyatakan sebagai hidangan wajib festival.",
+          "daerah": "Komunitas Gelao di Guizhou"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging awetan yang dikenal dalam kuliner rumah tangga pegunungan Guizhou; dicatat sebagai pangan regional.",
+          "daerah": "Wilayah permukiman Gelao di Guizhou"
+        }
+      ],
+      "makna_filosofis": "Cahaya lentera menjadi ruang berkumpul yang menandai pergantian waktu dan mempererat hubungan keluarga serta tetangga. Permainan dan jamuan menghidupkan suasana kebersamaan.",
+      "variasi_daerah": "Catatan kalender menyebut perayaan Gelao pada dua tanggal lunar. Rincian desa, bentuk tiang, dan jenis permainan tidak cukup terperinci untuk digeneralisasi ke semua komunitas Gelao."
+    },
+    {
+      "id": "FT-118",
+      "kategori": "FT",
+      "hanzi": "门巴族十二月新年",
+      "hanzi_tradisional": null,
+      "pinyin": "mén bā zú shí èr yuè xīn nián",
+      "arti_harfiah": "Tahun Baru bulan kedua belas masyarakat Monpa.",
+      "makna": "Perayaan pergantian tahun masyarakat Monpa di wilayah Mêdog, Tibet, yang menggunakan bulan kedua belas dalam kalender Tibet sebagai awal tahun. Rangkaian perayaan berlangsung beberapa hari, mencakup persiapan rumah, jamuan keluarga, kunjungan, dan kegiatan bersama warga desa.",
+      "asal_usul": "Komisi Urusan Etnis Nasional mencatat bahwa masyarakat Monpa di Mêdog menetapkan bulan kedua belas sebagai awal tahun. Persiapan dimulai sejak bulan kesebelas kalender Tibet; tahun baru dimulai pada hari pertama bulan kedua belas dan berlangsung sekitar sepuluh hingga lima belas hari.",
+      "contoh": [
+        {
+          "hanzi": "门巴族有自己的十二月新年。",
+          "pinyin": "mén bā zú yǒu zì jǐ de shí èr yuè xīn nián",
+          "id": "Masyarakat Monpa memiliki perayaan Tahun Baru bulan kedua belas sendiri."
+        },
+        {
+          "hanzi": "节日前，家家户户打扫房屋。",
+          "pinyin": "jié rì qián jiā jiā hù hù dǎ sǎo fáng wū",
+          "id": "Sebelum festival, setiap keluarga membersihkan rumah."
+        },
+        {
+          "hanzi": "村民轮流到各家聚餐。",
+          "pinyin": "cūn mín lún liú dào gè jiā jù cān",
+          "id": "Warga desa bergiliran berkumpul untuk makan di rumah-rumah keluarga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "岁首",
+          "pinyin": "suì shǒu",
+          "id": "awal tahun"
+        },
+        {
+          "hanzi": "藏历",
+          "pinyin": "zàng lì",
+          "id": "kalender Tibet"
+        },
+        {
+          "hanzi": "聚餐",
+          "pinyin": "jù cān",
+          "id": "makan bersama"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal mengikuti kalender Tibet dan tidak dapat langsung disamakan dengan bulan kedua belas kalender lunar Tiongkok. Sumber menyebut perayaan dimulai pada tanggal pertama bulan kedua belas kalender Tibet dan berlangsung sekitar 10–15 hari; tanggal_lunar diisi null agar tidak terjadi penyamaan kalender.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission, 门巴族风俗习惯: https://www.neac.gov.cn/seac/ztzl/mbz/fsxg.shtml; China Intangible Cultural Heritage Network, 2019年民俗年历: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Mulai tanggal pertama bulan kedua belas kalender Tibet; berlangsung sekitar 10–15 hari. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber resmi menjelaskan perbedaan sistem tahun baru Monpa di Mêdog dan wilayah Menyu, tetapi tidak menyebut satu legenda pendirian khusus untuk tahun baru bulan kedua belas. Tradisi dijelaskan berdasarkan kalender lokal dan adat pergantian tahun.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga mulai menyiapkan perayaan sejak bulan kesebelas kalender Tibet.",
+          "daerah": "Komunitas Monpa di Mêdog, Tibet"
+        },
+        {
+          "kegiatan": "Pada hari pertama tahun baru, keluarga mengenakan pakaian baru dan saling menyampaikan ucapan serta doa.",
+          "daerah": "Desa-desa Monpa di Mêdog"
+        },
+        {
+          "kegiatan": "Mulai hari kedua, warga desa berkumpul dan bergiliran mengadakan jamuan di rumah-rumah penduduk.",
+          "daerah": "Komunitas Monpa di Mêdog"
+        },
+        {
+          "kegiatan": "Warga menyelenggarakan nyanyian, tarian, panahan, angkat batu, lompat tinggi, dan tarik tambang.",
+          "daerah": "Permukiman Monpa di Mêdog"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "邦羌",
+          "pinyin": "bāng qiāng",
+          "id": "minuman tradisional yang dicatat sebagai bagian dari minuman tahun baru bersama mentega yak, keju, dan telur; transliterasi mengikuti sumber.",
+          "daerah": "Komunitas Monpa di Mêdog"
+        },
+        {
+          "hanzi": "酥油奶酪饮料",
+          "pinyin": "sū yóu nǎi lào yǐn liào",
+          "id": "minuman hangat yang dimasak dengan mentega yak, keju, 邦羌, dan telur pada pagi tahun baru.",
+          "daerah": "Mêdog, Tibet"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang dikenal dalam pangan masyarakat Tibet dan Monpa; tidak diklaim sebagai hidangan wajib pada semua rumah.",
+          "daerah": "Mêdog dan wilayah Monpa di Tibet"
+        }
+      ],
+      "makna_filosofis": "Perayaan menegaskan bahwa kalender dan identitas lokal dapat berbeda antarkomunitas yang berdekatan. Jamuan bergiliran dan kegiatan bersama memperkuat rasa saling bergantung, keramahan, serta kesinambungan keluarga.",
+      "variasi_daerah": "Masyarakat Monpa di Mêdog merayakan tahun baru pada bulan kedua belas kalender Tibet, sedangkan komunitas Monpa di Menyu merayakan tahun baru pada tanggal pertama hingga kelima belas bulan pertama kalender Tibet. Kedua praktik tidak boleh disatukan sebagai satu tanggal universal."
+    },
+    {
+      "id": "FT-119",
+      "kategori": "FT",
+      "hanzi": "侗族斗牛节",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú dòu niú jié",
+      "arti_harfiah": "Festival Adu Banteng masyarakat Dong.",
+      "makna": "Perayaan dan pertandingan tradisional masyarakat Dong di sejumlah wilayah Guizhou, yang menjadikan adu banteng sebagai kegiatan utama. Desa memelihara banteng khusus pertandingan dan mengundang desa lain untuk bertanding; musik lusheng dan ritual persiapan juga menjadi bagian dari rangkaian acara.",
+      "asal_usul": "Catatan China Civilization Network menyebut斗牛 sebagai hiburan yang sangat digemari masyarakat Dong dan tersebar di Liping, Rongjiang, Congjiang, serta Jinping. Pertandingan diselenggarakan pada hari Hai dalam bulan kedua dan kedelapan kalender lunar. Banteng pertandingan dirawat khusus dan dipersiapkan sebelum bertanding.",
+      "contoh": [
+        {
+          "hanzi": "斗牛节是侗族的传统活动。",
+          "pinyin": "dòu niú jié shì dòng zú de chuán tǒng huó dòng",
+          "id": "Festival Adu Banteng merupakan kegiatan tradisional masyarakat Dong."
+        },
+        {
+          "hanzi": "村寨邀请其他村寨参加比赛。",
+          "pinyin": "cūn zhài yāo qǐng qí tā cūn zhài cān jiā bǐ sài",
+          "id": "Desa mengundang desa lain untuk mengikuti pertandingan."
+        },
+        {
+          "hanzi": "比赛前，人们吹芦笙祭牛。",
+          "pinyin": "bǐ sài qián rén men chuī lú shēng jì niú",
+          "id": "Sebelum pertandingan, orang-orang memainkan lusheng dan melakukan ritual untuk banteng."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "斗牛",
+          "pinyin": "dòu niú",
+          "id": "adu banteng"
+        },
+        {
+          "hanzi": "水牛王",
+          "pinyin": "shuǐ niú wáng",
+          "id": "sebutan bagi banteng unggulan pertandingan"
+        },
+        {
+          "hanzi": "芦笙",
+          "pinyin": "lú shēng",
+          "id": "alat musik tiup tradisional"
+        }
+      ],
+      "tema": [
+        "hewan",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber mencatat hari 亥 pada bulan kedua dan kedelapan kalender lunar, bukan tanggal angka yang tetap. Tradisi ini dilaporkan untuk beberapa wilayah Dong di Guizhou dan bentuk penyelenggaraannya dapat berbeda antardesa. Entri mendokumentasikan praktik budaya, bukan menganjurkan perlakuan yang membahayakan hewan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Civilization Network, 侗族斗牛节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_dongz/201108/t20110825_95060.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Hari Hai pada bulan kedua dan kedelapan kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber yang digunakan menjelaskan popularitas pertandingan dan tata persiapannya, tetapi tidak memberikan satu legenda asal-usul yang terverifikasi. Karena itu entri tidak mengarang cerita pendirian festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Desa memelihara banteng khusus pertandingan yang dirawat oleh penjaga khusus.",
+          "daerah": "Liping, Rongjiang, Congjiang, dan Jinping, Guizhou"
+        },
+        {
+          "kegiatan": "Pemuda memainkan 芦笙 untuk mengundang desa lain dan menyampaikan tantangan pertandingan.",
+          "daerah": "Desa-desa Dong di Guizhou tenggara"
+        },
+        {
+          "kegiatan": "Banteng dibawa ke arena di lembah, lapangan, atau arena khusus untuk pertandingan.",
+          "daerah": "Komunitas Dong di Liping dan kabupaten sekitarnya"
+        },
+        {
+          "kegiatan": "Sebelum pertandingan, warga melakukan penghormatan dan persiapan terhadap banteng selama beberapa hari.",
+          "daerah": "Desa penyelenggara斗牛节 di Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang lazim dalam jamuan masyarakat Dong; bukan menu wajib yang ditentukan sumber festival.",
+          "daerah": "Komunitas Dong di Guizhou tenggara"
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi asam yang dikenal dalam kuliner masyarakat Dong.",
+          "daerah": "Liping, Rongjiang, dan wilayah Dong di Guizhou"
+        },
+        {
+          "hanzi": "酸肉",
+          "pinyin": "suān ròu",
+          "id": "daging fermentasi asam yang dikenal dalam tradisi pangan masyarakat Dong.",
+          "daerah": "Komunitas Dong di Guizhou"
+        }
+      ],
+      "makna_filosofis": "Pertandingan menjadi ruang pertemuan antardesa, pertunjukan keterampilan, dan penguatan identitas komunitas. Perawatan banteng juga memperlihatkan investasi sosial dan ekonomi yang diberikan warga pada tradisi tersebut.",
+      "variasi_daerah": "Sumber menyebut Liping, Rongjiang, Congjiang, dan Jinping. Bentuk arena, waktu hari pertandingan, serta peran musik dan upacara dapat berbeda menurut desa."
+    },
+    {
+      "id": "FT-120",
+      "kategori": "FT",
+      "hanzi": "仡佬族拜树节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú bài shù jié",
+      "arti_harfiah": "Festival Penghormatan Pohon masyarakat Gelao.",
+      "makna": "Tradisi masyarakat Gelao di Longlin, Guangxi, yang menghormati pepohonan sebagai bagian dari ingatan leluhur dan perlindungan lingkungan. Perayaan dilakukan dua kali dalam setahun dengan skala berbeda: penghormatan pohon keluarga dan penghormatan pohon leluhur bersama.",
+      "asal_usul": "Catatan pemerintah daerah Guangxi menjelaskan bahwa sebagian masyarakat Gelao yang bermigrasi dari Guizhou ke Longlin mengaitkan pohon qinggang tua dengan tempat penyimpanan arwah leluhur. Pohon itu kemudian dihormati sebagai 祖宗树. Tradisi拜树节 berkembang sebagai penghormatan leluhur sekaligus doa untuk kelestarian hutan dan hasil panen.",
+      "contoh": [
+        {
+          "hanzi": "拜树节是仡佬族的传统节日。",
+          "pinyin": "bài shù jié shì gē lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Penghormatan Pohon merupakan perayaan tradisional masyarakat Gelao."
+        },
+        {
+          "hanzi": "人们向祖宗树献上供品。",
+          "pinyin": "rén men xiàng zǔ zōng shù xiàn shàng gòng pǐn",
+          "id": "Orang-orang mempersembahkan sesaji kepada pohon leluhur."
+        },
+        {
+          "hanzi": "祭拜以后，大家给树培土除草。",
+          "pinyin": "jì bài yǐ hòu dà jiā gěi shù péi tǔ chú cǎo",
+          "id": "Setelah ritual, semua orang menimbun tanah dan membersihkan rumput di sekitar pohon."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拜树",
+          "pinyin": "bài shù",
+          "id": "menghormati atau memberi persembahan kepada pohon"
+        },
+        {
+          "hanzi": "祖宗树",
+          "pinyin": "zǔ zōng shù",
+          "id": "pohon leluhur"
+        },
+        {
+          "hanzi": "青冈树",
+          "pinyin": "qīng gāng shù",
+          "id": "pohon qinggang, jenis ek yang dihormati dalam tradisi setempat"
+        }
+      ],
+      "tema": [
+        "alam",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Longlin, penghormatan pohon dilakukan pada tanggal lunar pertama bulan pertama dan tanggal lima belas bulan kedelapan. Kegiatan pertama umumnya dilakukan per keluarga untuk pohon alam dan pohon buah; kegiatan kedua dilakukan secara kolektif untuk pohon leluhur. Ini adalah tradisi lokal Gelao Longlin, bukan praktik universal semua komunitas Gelao.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Guangxi Daily / Guangxi Cloud, 隆林仡佬族拜树节: https://sub.gxnews.com.cn/subject/2021/2021asfy/article.php?id=21822717; Guangxi Zhuang Autonomous Region Government, 民俗活动: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw/ftrq/t1003600.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十四、八月十五",
+      "tanggal_masehi_kira_kira": "Hari ke-14 bulan pertama dan hari ke-15 bulan kedelapan kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kisah asal-usul lokal menceritakan leluhur Gelao yang bermigrasi dari Guizhou ke Longlin. Pemimpin rombongan membawa papan arwah leluhur dan kemudian menemukan pohon qinggang tua yang kokoh untuk menyimpannya. Sejak itu pohon tersebut dipandang sebagai pohon leluhur. Kisah ini dicatat sebagai tradisi asal-usul komunitas Longlin.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membawa nasi ketan, arak beras, daging matang, kertas merah, dan petasan untuk menghormati pohon di sekitar rumah dan desa.",
+          "daerah": "Longlin, Guangxi, pada正月十四"
+        },
+        {
+          "kegiatan": "Warga memberi persembahan pada pohon buah dan pohon besar, lalu membersihkan rumput serta menambah tanah di sekitarnya.",
+          "daerah": "Rumah dan desa komunitas Gelao di Longlin"
+        },
+        {
+          "kegiatan": "Perwakilan keluarga berkumpul di pohon qinggang yang dihormati sebagai pohon leluhur.",
+          "daerah": "Mojicun, Dashuijing, Longlin, Guangxi, pada八月十五"
+        },
+        {
+          "kegiatan": "Tetua atau pemimpin ritual memimpin penghormatan leluhur dan mengingatkan warga menjaga hutan.",
+          "daerah": "Komunitas Gelao di Longlin, Guangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang dibawa sebagai salah satu persembahan dalam ritual拜树.",
+          "daerah": "Komunitas Gelao di Longlin, Guangxi"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras yang digunakan sebagai bagian dari persembahan pada pohon.",
+          "daerah": "Longlin, Guangxi"
+        },
+        {
+          "hanzi": "熟肉",
+          "pinyin": "shú ròu",
+          "id": "daging matang yang dibawa sebagai persembahan dalam rangkaian penghormatan pohon.",
+          "daerah": "Desa-desa Gelao di Longlin"
+        }
+      ],
+      "makna_filosofis": "Pohon leluhur menghubungkan penghormatan kepada orang terdahulu dengan perlindungan alam. Kegiatan membersihkan dan merawat pohon mengubah penghormatan simbolis menjadi tindakan nyata menjaga lingkungan dan ruang hidup bersama.",
+      "variasi_daerah": "Sumber utama membahas tradisi Gelao di Longlin, Guangxi. Tanggal dan tata cara berbeda dari praktik penghormatan pohon yang mungkin dijumpai pada komunitas lain; jangan menyamakan semua祭树 atau拜树 menjadi satu festival."
+    }
+  ]
+}
