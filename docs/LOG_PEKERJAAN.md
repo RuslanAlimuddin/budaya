@@ -222,3 +222,31 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan data: dd5133800368803526c2efe2130568fe77345ce6. Blob batch: 762f5457cbf6c7d0daf0ec1a7819e5cfabf1e5c9.
 - Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch main, atau repo mandarin_app.
 - Status: Batch 72 berhasil dibuat dan lolos validasi teknis dasar. Audit isi lanjutan hanya dilakukan bila ditemukan bukti baru atau isu faktual konkret.
+
+
+## 2026-12-13 — Pembuatan Batch 73 (FT-361–FT-365)
+- Setelah persetujuan pengguna, dibuat lima entri baru:
+  - FT-361 普米族拈达则封山仪式 — Ninglang, Yunnan.
+  - FT-362 矻扎扎节 — komunitas Hani di Yuanyang, Yunnan.
+  - FT-363 三多节 — komunitas Naxi di Yulong, Lijiang, Yunnan.
+  - FT-364 土族纳顿节 — kawasan Sanchuan, Minhe, Qinghai.
+  - FT-365 大理三月街 — Dali, Yunnan.
+- Kandidat 特懋克节 dikeluarkan sebelum produksi karena sudah tercatat sebagai duplikasi FT-037 dan FT-271. Lima kandidat final tidak ditemukan sebagai nama identik dalam register relasi FT-001–340 maupun batch FT-341–360.
+- Sumber utama seluruh entri adalah dokumentasi proyek pada 中国非物质文化遗产网:
+  - FT-361: https://www.ihchina.cn/art/detail/id/23615.html
+  - FT-362: https://www.ihchina.cn/art/detail/id/23612.html
+  - FT-363: https://www.ihchina.cn/project_details/23614/
+  - FT-364: https://www.ihchina.cn/art/detail/id/14972.html
+  - FT-365: https://www.ihchina.cn/art/detail/id/15246.html
+- Penanggalan:
+  - FT-361: tanggal ritual berada pada bulan lunar ketiga selama tiga hari, tetapi sumber tidak menetapkan tanggal-hari tetap; tanggal_lunar = null. Masa penutupan gunung berlanjut sampai 八月十五.
+  - FT-362: bulan lunar keenam; tiap desa memilih hari baik menurut siklus padi dan kalender shio; tanggal_lunar = null.
+  - FT-363: 二月初八.
+  - FT-364: rangkaian regional dari 七月十二 sampai 九月十五, tetapi pelaksanaan bergilir menurut urutan panen desa; tanggal_lunar = null.
+  - FT-365: 三月十五 sampai 三月二十一 (tujuh hari).
+- makanan_khas dibiarkan kosong pada kelima entri. Sumber utama yang digunakan tidak menyebut hidangan spesifik yang dapat dipastikan sebagai makanan khas festival tersebut; penyebutan jamuan atau pasar makanan tanpa nama hidangan tidak dijadikan alasan untuk menebak.
+- Pemeriksaan teknis pasca-unggah: JSON berhasil diparse; ID FT-361–FT-365 berurutan; masing-masing memiliki 3 contoh, 3 kata kunci, dan 5 kegiatan beserta daerah; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama entri, semua contoh, dan kata kunci; tema menggunakan 1–3 nilai. Tidak ditemukan mismatch pada pemeriksaan tersebut.
+- File: FT/batch_73_hasil.json. Commit data: bd1df4ffff6bc03869e5600c208515d186b3b6ba.
+- Blob file batch terverifikasi: f2c2ad925e270a5ac78b97a54cc48e1fbad96dd1.
+- Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch main, atau repo mandarin_app.
+- Status: Batch 73 telah dibuat dan lolos pemeriksaan teknis dasar; ini bukan klaim bahwa seluruh rincian budaya telah menjalani audit isi independen.
