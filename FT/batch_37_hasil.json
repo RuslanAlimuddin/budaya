@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-181",
+      "kategori": "FT",
+      "hanzi": "赶茶场",
+      "hanzi_tradisional": null,
+      "pinyin": "gǎn chá chǎng",
+      "arti_harfiah": "赶茶场",
+      "makna": "赶茶场 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Yushan, Pan'an, Zhejiang.",
+      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. 春社 ditetapkan 正月十五. Sumber resmi menyebut 秋社 十月十五, sementara sumber daerah lain menyebut 十月十六; perbedaan ini perlu dipertahankan.",
+      "contoh": [
+        {
+          "hanzi": "春社",
+          "pinyin": "chūn shè",
+          "id": "茶农穿着盛装祭拜茶神。"
+        },
+        {
+          "hanzi": "chā nóng chuān zhuó shèng zhuāng jì bài chá shén",
+          "pinyin": "Petani teh menghormati Dewa Teh.",
+          "id": "春社举行社戏、挂灯笼和迎龙灯。"
+        },
+        {
+          "hanzi": "chūn shè jǔ xíng shè xì guà dēng lóng hé yíng lóng dēng",
+          "pinyin": "Pertemuan musim semi mengadakan opera rakyat dan arak-arakan lampion.",
+          "id": "秋社期间茶农与商人到古茶场交易。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春社",
+          "pinyin": "chūn shè",
+          "id": "Pertemuan musim semi pada Festival Lentera."
+        },
+        {
+          "hanzi": "秋社",
+          "pinyin": "qiū shè",
+          "id": "Pertemuan musim gugur untuk pasar dan kegiatan warga."
+        },
+        {
+          "hanzi": "玉山古茶场",
+          "pinyin": "yù shān gǔ chá chǎng",
+          "id": "Kompleks pasar teh bersejarah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "春社 ditetapkan 正月十五. Sumber resmi menyebut 秋社 十月十五, sementara sumber daerah lain menyebut 十月十六; perbedaan ini perlu dipertahankan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "https://www.ihchina.cn/project_details/15123/ ; https://www.ihchina.cn/art/detail/id/26231.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "茶农穿着盛装祭拜茶神。",
+          "daerah": "Yushan, Pan'an, Zhejiang"
+        },
+        {
+          "kegiatan": "春社举行社戏、挂灯笼和迎龙灯。",
+          "daerah": "Yushan, Pan'an, Zhejiang"
+        },
+        {
+          "kegiatan": "秋社期间茶农与商人到古茶场交易。",
+          "daerah": "Yushan, Pan'an, Zhejiang"
+        },
+        {
+          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 赶茶场.",
+          "daerah": "Yushan, Pan'an, Zhejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "qiū shè qī jiān chá nóng yǔ shāng rén dào gǔ chá chǎng jiāo yì",
+          "pinyin": "Petani dan pedagang datang ke pasar teh saat pertemuan musim gugur.",
+          "id": "磐安云峰茶",
+          "daerah": "pán ān yún fēng chá"
+        },
+        {
+          "hanzi": "Teh hijau khas Pan'an.",
+          "pinyin": "Pan'an, Zhejiang",
+          "id": "金华酥饼",
+          "daerah": "jīn huá sū bǐng"
+        },
+        {
+          "hanzi": "Kue panggang berlapis khas Jinhua.",
+          "pinyin": "Jinhua, Zhejiang",
+          "id": "磐安药膳",
+          "daerah": "pán ān yào shàn"
+        }
+      ],
+      "makna_filosofis": "Tradisi 赶茶场 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
+      "variasi_daerah": "Praktik ini khusus terkait Yushan, Pan'an, Zhejiang; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+    },
+    {
+      "id": "FT-182",
+      "kategori": "FT",
+      "hanzi": "前童元宵行会",
+      "hanzi_tradisional": null,
+      "pinyin": "qián tóng yuán xiāo háng huì",
+      "arti_harfiah": "前童元宵行会",
+      "makna": "前童元宵行会 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Qiantong, Ninghai, Zhejiang.",
+      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. Rangkaian berlangsung bulan pertama lunar. Rapat persiapan 正月初十, penghormatan leluhur dan prosesi utama 正月十四; Festival Lentera umum 正月十五. Karena rangkaian multi-hari, tanggal_lunar null.",
+      "contoh": [
+        {
+          "hanzi": "前童元宵行会",
+          "pinyin": "qián tóng yuán xiāo háng huì",
+          "id": "Prosesi Qiantong berlangsung selama masa Festival Lentera."
+        },
+        {
+          "hanzi": "村民举行祭祖仪式。",
+          "pinyin": "cūn mín jǔ xíng jì zǔ yí shì",
+          "id": "Warga desa mengadakan penghormatan leluhur."
+        },
+        {
+          "hanzi": "鼓亭和抬阁在街上巡游。",
+          "pinyin": "gǔ tíng hé tái gé zài jiē shàng xún yóu",
+          "id": "Panggung genderang dan tandu panggung berarak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "鼓亭",
+          "pinyin": "gǔ tíng",
+          "id": "Panggung hias yang dibawa dalam prosesi."
+        },
+        {
+          "hanzi": "抬阁",
+          "pinyin": "tái gé",
+          "id": "Panggung atau figur hias yang diusung."
+        },
+        {
+          "hanzi": "童濠",
+          "pinyin": "tóng háo",
+          "id": "Leluhur marga Tong yang dikenang karena pembangunan irigasi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian berlangsung bulan pertama lunar. Rapat persiapan 正月初十, penghormatan leluhur dan prosesi utama 正月十四; Festival Lentera umum 正月十五. Karena rangkaian multi-hari, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "https://www.ihchina.cn/project_details/15086 ; https://www.ihchina.cn/project_details/9680",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Prosesi Qiantong berlangsung selama masa Festival Lentera.",
+          "daerah": "Qiantong, Ninghai, Zhejiang"
+        },
+        {
+          "kegiatan": "Warga desa mengadakan penghormatan leluhur.",
+          "daerah": "Qiantong, Ninghai, Zhejiang"
+        },
+        {
+          "kegiatan": "Panggung genderang dan tandu panggung berarak.",
+          "daerah": "Qiantong, Ninghai, Zhejiang"
+        },
+        {
+          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 前童元宵行会.",
+          "daerah": "Qiantong, Ninghai, Zhejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "宁海汤包",
+          "pinyin": "níng hǎi tāng bāo",
+          "id": "Pangsit kukus berisi kuah dan daging.",
+          "daerah": "Ninghai, Zhejiang"
+        },
+        {
+          "hanzi": "麦饼筒",
+          "pinyin": "mài bǐng tǒng",
+          "id": "Kulit tipis tepung yang digulung dengan aneka isian.",
+          "daerah": "Ninghai dan Taizhou, Zhejiang"
+        },
+        {
+          "hanzi": "宁海蛏子",
+          "pinyin": "níng hǎi chēng zi",
+          "id": "Kerang pisau hasil laut setempat.",
+          "daerah": "Pesisir Ninghai, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "Tradisi 前童元宵行会 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
+      "variasi_daerah": "Praktik ini khusus terkait Qiantong, Ninghai, Zhejiang; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+    },
+    {
+      "id": "FT-183",
+      "kategori": "FT",
+      "hanzi": "柳林盘子会",
+      "hanzi_tradisional": null,
+      "pinyin": "liǔ lín pán zi huì",
+      "arti_harfiah": "柳林盘子会",
+      "makna": "柳林盘子会 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Liulin dan Mucun, Shanxi.",
+      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. Berlangsung 正月十三至正月廿六 dan mencapai puncak 正月十五. Karena periode panjang, tanggal_lunar null.",
+      "contoh": [
+        {
+          "hanzi": "柳林盘子会",
+          "pinyin": "liǔ lín pán zi huì",
+          "id": "Panzihui Liulin adalah adat Festival Lentera penting."
+        },
+        {
+          "hanzi": "街巷里挂满了彩灯。",
+          "pinyin": "jiē xiàng lǐ guà mǎn le cǎi dēng",
+          "id": "Jalan dan gang dipenuhi lampion."
+        },
+        {
+          "hanzi": "人们表演秧歌和社火。",
+          "pinyin": "rén men biǎo yǎn yāng ge hé shè huǒ",
+          "id": "Masyarakat menampilkan Yangge dan pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "盘子",
+          "pinyin": "pán zi",
+          "id": "Bangunan miniatur kayu bertingkat dengan relung figur."
+        },
+        {
+          "hanzi": "天官会会",
+          "pinyin": "tiān guān huì huì",
+          "id": "Nama lain tradisi Liulin Panzihui."
+        },
+        {
+          "hanzi": "转九曲",
+          "pinyin": "zhuǎn jiǔ qū",
+          "id": "Prosesi melalui susunan jalur berliku."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berlangsung 正月十三至正月廿六 dan mencapai puncak 正月十五. Karena periode panjang, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "https://www.ihchina.cn/art/detail/id/15073.html ; https://www.ihchina.cn/art/detail/id/10125.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Panzihui Liulin adalah adat Festival Lentera penting.",
+          "daerah": "Liulin dan Mucun, Shanxi"
+        },
+        {
+          "kegiatan": "Jalan dan gang dipenuhi lampion.",
+          "daerah": "Liulin dan Mucun, Shanxi"
+        },
+        {
+          "kegiatan": "Masyarakat menampilkan Yangge dan pertunjukan rakyat.",
+          "daerah": "Liulin dan Mucun, Shanxi"
+        },
+        {
+          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 柳林盘子会.",
+          "daerah": "Liulin dan Mucun, Shanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "碗团",
+          "pinyin": "wǎn tuán",
+          "id": "Makanan tepung soba khas Lüliang.",
+          "daerah": "Liulin dan Lüliang, Shanxi"
+        },
+        {
+          "hanzi": "柳林芝麻饼",
+          "pinyin": "liǔ lín zhī ma bǐng",
+          "id": "Kue pipih wijen khas Liulin.",
+          "daerah": "Liulin, Shanxi"
+        },
+        {
+          "hanzi": "莜面栲栳栳",
+          "pinyin": "yóu miàn kǎo lǎo lao",
+          "id": "Makanan oat berbentuk gulungan kecil.",
+          "daerah": "Shanxi"
+        }
+      ],
+      "makna_filosofis": "Tradisi 柳林盘子会 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
+      "variasi_daerah": "Praktik ini khusus terkait Liulin dan Mucun, Shanxi; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+    },
+    {
+      "id": "FT-184",
+      "kategori": "FT",
+      "hanzi": "石城灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "shí chéng dēng huì",
+      "arti_harfiah": "石城灯会",
+      "makna": "石城灯会 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Shicheng, Gannan, Jiangxi.",
+      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. Rangkaian dimulai 正月初一 dan berakhir 元宵节 正月十五; tanggal_lunar null karena berupa periode.",
+      "contoh": [
+        {
+          "hanzi": "石城灯会具有鲜明的客家特色。",
+          "pinyin": "shí chéng dēng huì jù yǒu xiān míng de kè jiā tè sè",
+          "id": "Festival Lampion Shicheng memiliki ciri khas Hakka."
+        },
+        {
+          "hanzi": "人们从正月初一开始舞灯。",
+          "pinyin": "rén men cóng zhēng yuè chū yī kāi shǐ wǔ dēng",
+          "id": "Masyarakat mulai menari lampion sejak hari pertama lunar."
+        },
+        {
+          "hanzi": "各种灯彩在村里巡游。",
+          "pinyin": "gè zhǒng dēng cǎi zài cūn lǐ xún yóu",
+          "id": "Berbagai lampion berarak di desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灯彩",
+          "pinyin": "dēng cǎi",
+          "id": "Lampion atau ornamen cahaya."
+        },
+        {
+          "hanzi": "谢灯",
+          "pinyin": "xiè dēng",
+          "id": "Penutupan rangkaian menari lampion."
+        },
+        {
+          "hanzi": "茶篮灯",
+          "pinyin": "chá lán dēng",
+          "id": "Lampion berbentuk keranjang teh."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian dimulai 正月初一 dan berakhir 元宵节 正月十五; tanggal_lunar null karena berupa periode.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "https://www.ihchina.cn/project_details/15109.html ; https://www.shicheng.gov.cn/scxzf/c114481/201810/ef2218011bc3411b82659c73c7151a1c.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Festival Lampion Shicheng memiliki ciri khas Hakka.",
+          "daerah": "Shicheng, Gannan, Jiangxi"
+        },
+        {
+          "kegiatan": "Masyarakat mulai menari lampion sejak hari pertama lunar.",
+          "daerah": "Shicheng, Gannan, Jiangxi"
+        },
+        {
+          "kegiatan": "Berbagai lampion berarak di desa.",
+          "daerah": "Shicheng, Gannan, Jiangxi"
+        },
+        {
+          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 石城灯会.",
+          "daerah": "Shicheng, Gannan, Jiangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "石城肉丸",
+          "pinyin": "shí chéng ròu wán",
+          "id": "Bola daging khas Shicheng.",
+          "daerah": "Shicheng, Jiangxi"
+        },
+        {
+          "hanzi": "客家米酒",
+          "pinyin": "kè jiā mǐ jiǔ",
+          "id": "Minuman fermentasi beras Hakka; dicatat sebagai produk kuliner, bukan anjuran konsumsi.",
+          "daerah": "Shicheng, Jiangxi"
+        },
+        {
+          "hanzi": "薯粉饺",
+          "pinyin": "shǔ fěn jiǎo",
+          "id": "Pangsit dengan kulit berbahan pati umbi.",
+          "daerah": "Shicheng, Jiangxi"
+        }
+      ],
+      "makna_filosofis": "Tradisi 石城灯会 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
+      "variasi_daerah": "Praktik ini khusus terkait Shicheng, Gannan, Jiangxi; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+    },
+    {
+      "id": "FT-185",
+      "kategori": "FT",
+      "hanzi": "渔灯节",
+      "hanzi_tradisional": null,
+      "pinyin": "yú dēng jié",
+      "arti_harfiah": "渔灯节",
+      "makna": "渔灯节 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Desa 山后初家、芦洋、八角 di Yantai, Shandong.",
+      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. Ritual utama dilakukan sore hari 正月十三 dan 正月十四; jadwal dapat berbeda menurut desa nelayan.",
+      "contoh": [
+        {
+          "hanzi": "渔灯节是烟台沿海渔民的传统节日。",
+          "pinyin": "yú dēng jié shì yān tái yán hǎi yú mín de chuán tǒng jié rì",
+          "id": "Festival Lampion Nelayan adalah perayaan tradisional nelayan pesisir Yantai."
+        },
+        {
+          "hanzi": "渔民向海神祈求平安。",
+          "pinyin": "yú mín xiàng hǎi shén qí qiú píng ān",
+          "id": "Nelayan memohon keselamatan kepada Dewa Laut."
+        },
+        {
+          "hanzi": "祭海以后，人们到海边放灯。",
+          "pinyin": "jì hǎi yǐ hòu rén men dào hǎi biān fàng dēng",
+          "id": "Setelah ritual laut, masyarakat melepas lampion di pantai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祭船",
+          "pinyin": "jì chuán",
+          "id": "Ritual penghormatan simbolik kepada perahu."
+        },
+        {
+          "hanzi": "祭海",
+          "pinyin": "jì hǎi",
+          "id": "Upacara tradisional menghormati laut."
+        },
+        {
+          "hanzi": "海神娘娘",
+          "pinyin": "hǎi shén niáng niáng",
+          "id": "Figur perempuan pelindung laut dalam kepercayaan rakyat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual utama dilakukan sore hari 正月十三 dan 正月十四; jadwal dapat berbeda menurut desa nelayan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "https://www.ihchina.cn/project_details/15110.html ; https://www.yantai.gov.cn/module/download/downfile.jsp?classid=0&filename=a8662f55cd764bceaf27d7d1dfd72c65.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Festival Lampion Nelayan adalah perayaan tradisional nelayan pesisir Yantai.",
+          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+        },
+        {
+          "kegiatan": "Nelayan memohon keselamatan kepada Dewa Laut.",
+          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+        },
+        {
+          "kegiatan": "Setelah ritual laut, masyarakat melepas lampion di pantai.",
+          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+        },
+        {
+          "kegiatan": "Warga menjaga dan meneruskan kegiatan tradisi 渔灯节.",
+          "daerah": "Desa 山后初家、芦洋、八角 di Yantai, Shandong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "烟台鲅鱼水饺",
+          "pinyin": "yān tái bà yú shuǐ jiǎo",
+          "id": "Pangsit ikan Spanish mackerel khas Yantai.",
+          "daerah": "Yantai, Shandong"
+        },
+        {
+          "hanzi": "海菜包子",
+          "pinyin": "hǎi cài bāo zi",
+          "id": "Roti kukus berisi rumput laut atau sayuran laut.",
+          "daerah": "Pesisir Yantai, Shandong"
+        },
+        {
+          "hanzi": "蓬莱小面",
+          "pinyin": "péng lái xiǎo miàn",
+          "id": "Mi kuah khas Penglai dengan kaldu dan hasil laut.",
+          "daerah": "Penglai, Yantai, Shandong"
+        }
+      ],
+      "makna_filosofis": "Tradisi 渔灯节 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
+      "variasi_daerah": "Praktik ini khusus terkait Desa 山后初家、芦洋、八角 di Yantai, Shandong; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+    }
+  ]
+}
