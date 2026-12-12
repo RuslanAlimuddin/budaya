@@ -199,8 +199,8 @@
     "Daftar ini merupakan audit awal terhadap pasangan yang telah terindikasi, bukan sertifikasi bahwa seluruh kemungkinan duplikasi FT-001–FT-340 sudah ditemukan."
   ],
   "next_steps": [
-    "Lanjutkan penyisiran FT-001–FT-300 yang belum tercatat dalam reviewed_ids, terutama hubungan tokoh pelindung, leluhur, kuil, dan tradisi lokal.",
-    "Gunakan daftar relasi sebagai alat pembanding; kesamaan tema atau unsur pertunjukan tidak membuktikan identitas festival yang sama."
+    "继续逐项检查尚未登记的 FT-001–FT-340 ID，优先核对祖先、守护神、神庙、圣地和地方仪式关系。",
+    "主题相似仅用于建立导航关系，不作为合并身份的依据。"
   ],
   "inventory_scan": {
     "status": "initial_full_batch_name_scan_completed",
@@ -374,7 +374,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_expanded_through_cross_batch_comparison",
+    "status": "targeted_semantic_review_extended_through_FT-063",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -392,6 +392,11 @@
       "FT-014",
       "FT-015",
       "FT-016",
+      "FT-017",
+      "FT-018",
+      "FT-019",
+      "FT-020",
+      "FT-021",
       "FT-022",
       "FT-023",
       "FT-024",
@@ -413,8 +418,27 @@
       "FT-040",
       "FT-041",
       "FT-042",
+      "FT-043",
+      "FT-044",
+      "FT-045",
+      "FT-046",
+      "FT-047",
+      "FT-048",
+      "FT-049",
+      "FT-050",
+      "FT-051",
+      "FT-052",
       "FT-053",
+      "FT-054",
+      "FT-055",
+      "FT-056",
       "FT-057",
+      "FT-058",
+      "FT-059",
+      "FT-060",
+      "FT-061",
+      "FT-062",
+      "FT-063",
       "FT-064",
       "FT-065",
       "FT-072",
@@ -525,12 +549,7 @@
       "FT-337",
       "FT-338",
       "FT-339",
-      "FT-340",
-      "FT-017",
-      "FT-018",
-      "FT-019",
-      "FT-020",
-      "FT-021"
+      "FT-340"
     ],
     "cases": [
       {
@@ -855,17 +874,19 @@
       {
         "relation_id": "SEM-020",
         "ids": [
+          "FT-044",
           "FT-072",
           "FT-073"
         ],
         "names": [
+          "鄂温克族瑟宾节",
           "蒙古族祭敖包",
           "达斡尔族沃其贝节"
         ],
         "classification": "shared_ovoo_ritual_type_distinct_ethnic_local_traditions",
         "confidence": "high",
-        "rationale": "FT-073 menjelaskan 沃其贝 sebagai istilah Daur untuk 祭敖包 dan mencatat praktik komunitas Daur di A'Xi'er, Tacheng. FT-072 mendokumentasikan kerangka ritual ovoo dalam komunitas Mongol. Kesamaan bentuk penghormatan kepada ovoo tidak menjadikan kedua tradisi satu identitas; komunitas, lokasi, sejarah perpindahan, dan tata lokal berbeda.",
-        "recommendation": "Pertahankan keduanya. Hubungkan sebagai tradisi penghormatan ovoo yang memiliki bentuk lintas komunitas, bukan sebagai duplikasi festival."
+        "rationale": "FT-044 的一项核心仪式是向山神或敖包致敬；FT-072 与 FT-073 则分别记录蒙古族和达斡尔族的敖包祭祀传统。三者存在共同的敖包/圣地祭祀形式，但族群、节庆名称、历史背景和仪式细节不同。FT-044 还包含表演、体育、聚餐和篝火等节庆活动，不能据此视为同一节日。",
+        "recommendation": "保留三个独立条目，仅以敖包或山地圣地祭祀形式建立主题关联；不得合并节日身份。"
       },
       {
         "relation_id": "SEM-021",
@@ -1109,19 +1130,21 @@
       {
         "relation_id": "SEM-036",
         "ids": [
+          "FT-046",
           "FT-302",
           "FT-313",
           "FT-314"
         ],
         "names": [
+          "京族哈节",
           "祭祀兄弟公出海仪式",
           "波罗诞",
           "潮神祭祀"
         ],
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
-        "rationale": "Ketiganya berkaitan dengan keselamatan laut atau penghormatan kekuatan laut, tetapi FT-302 adalah ritual produksi nelayan Tanmen yang menghormati 兄弟公 dan dilakukan di kuil, kapal, serta wilayah tangkap; FT-313 adalah perayaan kuil 南海神 di Guangzhou; FT-314 adalah penghormatan 潮神 terkait pasang Sungai Qiantang di Haining. Figur, lokasi, komunitas, kalender, dan fungsi ritual berbeda.",
-        "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Catat hubungan tematik maritim tanpa menyamakan 兄弟公, 南海神, dan 潮神."
+        "rationale": "FT-046 的哈节包含向海洋保护神和村落祖先举行祭祀；FT-302、FT-313、FT-314 分别记录其他海上保护、南海神和潮神相关仪式。它们可通过海洋保护与海神信仰主题建立关联，但地域、祭祀对象、节期和仪式组织均不同。",
+        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。"
       },
       {
         "relation_id": "SEM-037",
@@ -1161,5 +1184,6 @@
       "Batch 61–68, yaitu FT-301–FT-340, telah diperiksa secara terarah pada identitas, lokasi, objek penghormatan, tanggal, dan rangkaian kegiatan. Pemeriksaan ini tidak menggantikan verifikasi sumber primer untuk setiap detail historis.",
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu."
     ]
-  }
+  },
+  "coverage_note": "已定向检查 174 个 ID（共 340 个）；本轮逐项检查 FT-043–FT-063 中此前未登记的 19 个 ID。此覆盖记录不代表全部 340 项已完成审计。"
 }
