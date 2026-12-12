@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "592c93c67e506df07cde08b03330b68975f3b51d"
+    "sha": "c7c3d6d226a1bc7481d31fc454dd571798652ff7"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -394,17 +394,19 @@
           "FT-014",
           "FT-058",
           "FT-090",
-          "FT-254"
+          "FT-254",
+          "FT-068"
         ],
         "names": [
           "三月三",
           "畲族三月三",
           "黎族三月三节",
-          "仡佬族祭婆王节"
+          "仡佬族祭婆王节",
+          "侗族花炮节"
         ],
         "classification": "shared_calendar_date_distinct_communities_and_rituals",
         "confidence": "tinggi",
-        "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas."
+        "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas. Sertakan FT-068 sebagai tradisi Dong yang berlangsung pada tanggal yang sama, tanpa menyatukan identitas festival."
       },
       {
         "id": "SEM-012",
@@ -792,17 +794,19 @@
           "FT-046",
           "FT-302",
           "FT-313",
-          "FT-314"
+          "FT-314",
+          "FT-080"
         ],
         "names": [
           "京族哈节",
           "祭祀兄弟公出海仪式",
           "波罗诞",
-          "潮神祭祀"
+          "潮神祭祀",
+          "渔民开洋谢洋节"
         ],
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
-        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。"
+        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。 FT-080 tetap menjadi tradisi pesisir tersendiri; jangan menyamakannya dengan ritual Nanhai atau 潮神."
       },
       {
         "id": "SEM-037",
@@ -917,8 +921,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 174,
-    "semantic_review_status": "targeted_review_extended_through_FT-063"
+    "reviewed_id_count": 184,
+    "semantic_review_status": "targeted_review_extended_through_FT-080_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -928,6 +932,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 37 relasi semantik terarah; 174 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan FT-043–FT-063 pada ID yang sebelumnya belum ditinjau telah diselesaikan. Ini bukan sertifikasi audit menyeluruh.",
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 184 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan tambahan mencakup FT-066–FT-071 dan FT-077–FT-080; FT-072–FT-076 telah diperiksa sebelumnya. Ini bukan sertifikasi audit menyeluruh.",
   "next_step": "Lanjutkan pemeriksaan satu per satu terhadap ID yang belum tercatat dalam reviewed_ids, terutama hubungan leluhur, dewa pelindung, kuil, tempat suci, dan ritual lokal."
 }
