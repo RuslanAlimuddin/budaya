@@ -893,6 +893,23 @@
         "confidence": "high",
         "rationale": "Kedua perayaan di Beijing berpusat pada penghormatan kepada 碧霞元君 dan tradisi ziarah mendaki gunung ke kompleks kuil. Namun lokasi (Mentougou dan Pinggu), sejarah, kalender, organisasi 香会/花会, dan susunan kegiatan berbeda. Kesamaan figur yang dihormati dan praktik ziarah cukup spesifik untuk relasi tematik, tetapi tidak menjadikan keduanya satu perayaan.",
         "recommendation": "Hubungkan sebagai perayaan kuil pegunungan yang sama-sama menghormati 碧霞元君; pertahankan keduanya sebagai tradisi lokal terpisah dan jangan menyamakan tanggal atau kelompok ritualnya."
+      },
+      {
+        "relation_id": "SEM-039",
+        "ids": [
+          "FT-144",
+          "FT-145",
+          "FT-155"
+        ],
+        "names": [
+          "妙峰山庙会",
+          "丫髻山庙会",
+          "浚县正月古庙会"
+        ],
+        "classification": "shared_bixia_yuanjun_veneration_distinct_regional_temple_fairs",
+        "confidence": "high",
+        "rationale": "FT-144 妙峰山庙会 dan FT-145 丫髻山庙会 berpusat pada penghormatan kepada 碧霞元君 di kawasan pegunungan Beijing. FT-155 浚县正月古庙会 mencakup kompleks kuil di 大伾山 dan 浮丘山, dengan 碧霞宫 sebagai salah satu pusat pemujaan 碧霞元君. Kesamaan figur yang dihormati cukup spesifik untuk hubungan tematik, tetapi FT-155 merupakan pekan kuil besar dengan rentang kalender panjang dan beragam pusat ritual, termasuk tradisi Yu Wang; lokasi, komunitas, organisasi, sejarah, dan rangkaian kegiatan tetap berbeda.",
+        "recommendation": "Hubungkan FT-155 dengan FT-144 dan FT-145 hanya melalui penghormatan kepada 碧霞元君. Pertahankan ketiga perayaan sebagai tradisi regional mandiri; jangan menyamakan identitas, kalender, atau organisasi ritualnya."
       }
     ],
     "parent_or_local_relations": [
@@ -987,7 +1004,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 235,
+    "reviewed_id_count": 239,
     "semantic_review_status": "targeted_semantic_review_extended_through_FT-145_with_gaps",
     "reviewed_ids": [
       "FT-001",
@@ -1140,7 +1157,11 @@
       "FT-148",
       "FT-149",
       "FT-150",
+      "FT-151",
       "FT-152",
+      "FT-153",
+      "FT-154",
+      "FT-155",
       "FT-163",
       "FT-167",
       "FT-168",
@@ -1236,6 +1257,6 @@
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
   "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-151; periksa daftar reviewed_ids terlebih dahulu karena terdapat celah FT-149/150 yang sudah ditinjau sebelumnya.",
-  "semantic_review_status": "targeted_review_extended_through_FT-148_with_gaps"
+  "next_step": "Lanjutkan pemeriksaan individual dari FT-156; periksa reviewed_ids terlebih dahulu dan jangan menganggap ID yang terlewat telah ditinjau.",
+  "semantic_review_status": "targeted_review_extended_through_FT-155_with_gaps"
 }
