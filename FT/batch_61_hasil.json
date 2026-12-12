@@ -51,39 +51,41 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dilaksanakan pada bulan ketiga selama tiga hari; masa封山 berlangsung hingga 农历八月十五. Larangan terutama mencakup penebangan kayu besar dan perburuan; pengecualian tradisional tertentu dicatat sumber. Jangan menyebutnya larangan total semua aktivitas hutan.",
+      "catatan": "Ritual 拈达则 berlangsung selama tiga hari pada bulan ketiga lunar. Masa 封山 merupakan periode larangan tersendiri yang berlanjut hingga tanggal 15 bulan kedelapan lunar. Larangan terutama mencakup penebangan pohon besar dan perburuan; jangan mencampur durasi ritual dengan durasi penutupan gunung atau menyebutnya larangan total semua aktivitas hutan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《普米族拈达则封山仪式》https://www.ihchina.cn/project_details/23615/；云南非物质文化遗产保护网《第五批国家级非物质文化遗产代表性项目名录》https://www.ynich.cn/rule/guide/2972.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "农历三月举行，活动历时三天；封山期至农历八月十五",
+      "tanggal_lunar": "农历三月举行，仪式历时三天；封山期持续至农历八月十五",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Cerita perpindahan leluhur Pumi dari Qinghai dan Gansu ke Sichuan serta Yunnan menjadi bagian penuturan tradisi. Cerita itu tidak diperlakukan sebagai bukti tunggal asal-usul ritual.",
       "adat_dan_kegiatan": [
-        "竖立拈达树并布置祭坛（mendirikan pohon ritual dan menyiapkan altar）",
-        "焚香祭龙神、诵念拈达经（membakar dupa, menghormati dewa naga, dan melafalkan kitab ritual）",
-        "制作面偶并举行传统祈福仪式（membuat figur adonan dan mengadakan doa tradisional）",
-        "煮制草药汤并洒向参与者（merebus ramuan dan memercikkannya kepada peserta）",
-        "举行种树、放生等赎还仪式（melakukan penanaman pohon dan pelepasan satwa sebagai ritual penebusan）",
-        "宣布封山期并遵守村寨禁伐禁猎约定（menjalankan kesepakatan desa tentang larangan menebang dan berburu）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "荞麦饼",
-          "pinyin": "qiáo mài bǐng",
-          "id": "Kue soba yang dikenal dalam makanan kawasan pegunungan Yunnan; bukan sajian wajib ritual."
+          "kegiatan": "竖立拈达树并布置祭坛",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "hanzi": "酥油茶",
-          "pinyin": "sū yóu chá",
-          "id": "Teh mentega yang dikenal di sejumlah komunitas dataran tinggi; tidak dinyatakan sebagai hidangan wajib."
+          "kegiatan": "焚香祭龙神、诵念拈达经",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "hanzi": "粑粑",
-          "pinyin": "bā ba",
-          "id": "Olahan tepung atau beras yang dikenal di kawasan barat laut Yunnan; bukan menu ritual yang dipastikan."
+          "kegiatan": "制作面偶并举行传统祈福仪式",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
+        },
+        {
+          "kegiatan": "煮制草药汤并洒向参与者",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
+        },
+        {
+          "kegiatan": "举行种树、放生等赎还仪式",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
+        },
+        {
+          "kegiatan": "宣布封山期并遵守村寨禁伐禁猎约定",
+          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual menyatukan doa keselamatan dengan aturan sosial yang membatasi eksploitasi alam. Penutupan gunung mengingatkan masyarakat bahwa kelangsungan hidup manusia bergantung pada hutan, air, satwa, dan tanah.",
       "variasi_daerah": "Terdokumentasi pada masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan. Tata ritual dan partisipasi komunitas dapat berbeda; sumber resmi menempatkan Ninglang sebagai wilayah pewarisan utama."
     },
@@ -94,7 +96,7 @@
       "hanzi_tradisional": null,
       "pinyin": "jì sì xiōng dì gōng chū hǎi yí shì",
       "arti_harfiah": "Ritual menghormati Saudara Gong sebelum melaut",
-      "makna": "Tradisi kepercayaan nelayan Hainan yang terutama terdokumentasi di Tanmen, Qionghai. Sejak masa Ming, nelayan yang berlayar jauh ke Laut Tiongkok Selatan melakukan penghormatan kepada 兄弟公 untuk memohon keselamatan. Ritual dapat berlangsung di kuil, di kapal sebelum berangkat, di wilayah penangkapan ikan, dan ketika menghadapi bahaya di laut.",
+      "makna": "Tradisi kepercayaan yang berakar pada kegiatan produksi dan pelayaran nelayan Hainan, terutama terdokumentasi di Tanmen, Qionghai. Sumber resmi menjelaskan bahwa ritual ini pada awalnya merupakan ritual produksi yang terutama dilakukan kaum laki-laki nelayan sebelum melaut, kemudian berkembang menjadi tradisi kepercayaan masyarakat yang lebih luas. Penghormatan kepada 兄弟公 dilakukan di kuil, kapal, wilayah penangkapan ikan, dan ketika menghadapi bahaya di laut.",
       "asal_usul": "Sumber warisan budaya mencatat ritual ini tumbuh bersama kegiatan penangkapan ikan dan perdagangan jarak jauh nelayan Hainan sejak Dinasti Ming. Kisah asal-usul 108 bersaudara dan perlindungan di laut merupakan legenda kepercayaan lokal dengan beberapa versi, bukan catatan sejarah yang seluruh rinciannya dapat dipastikan.",
       "contoh": [
         {
@@ -137,7 +139,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Ritual tercatat di komunitas nelayan Qionghai, terutama Tanmen. Bentuknya tidak hanya satu upacara sebelum berangkat: sumber mencatat penghormatan di kuil, kapal, wilayah tangkap, dan saat bahaya. Jangan menganggap seluruh nelayan Hainan menjalankan tata ritual identik.",
+      "catatan": "Sumber resmi mencatat bahwa ritual ini pada awalnya merupakan ritual produksi yang terutama dilakukan kaum laki-laki nelayan, lalu berkembang menjadi tradisi kepercayaan masyarakat yang lebih luas. Bentuknya tidak hanya satu upacara sebelum berangkat: penghormatan dapat dilakukan di kuil, kapal, wilayah tangkap, dan saat bahaya. Jangan menganggap seluruh nelayan Hainan menjalankan tata ritual identik.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《祭祀兄弟公出海仪式》https://www.ihchina.cn/project_details/23618/",
@@ -146,30 +148,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Legenda setempat mengenal 兄弟公 sebagai kelompok 108 saudara atau sosok pelindung yang membantu pelaut. Sumber resmi menyebut beberapa versi cerita asal-usul, termasuk kisah nelayan bersumpah persaudaraan melawan perompak dan kisah perdagangan laut; tidak ada satu versi yang dipastikan sebagai fakta sejarah.",
       "adat_dan_kegiatan": [
-        "出海前到兄弟公庙举行庙祭（bersembahyang di kuil Saudara Gong sebelum melaut）",
-        "船长在开船前举行船祭（kapten melakukan ritual di kapal sebelum berangkat）",
-        "到达西沙、南沙等生产海域后再次祭拜（menghormati Saudara Gong saat tiba di wilayah penangkapan ikan）",
-        "登上第一个岛屿时先祭拜岛上的兄弟公（mengadakan penghormatan ketika mendarat di pulau pertama）",
-        "海上遇险时祈求兄弟公护佑（memohon perlindungan ketika menghadapi bahaya di laut）",
-        "部分社区在中元节举行相关祭祀和民俗活动（sebagian komunitas mengadakan ritual terkait pada Festival Zhongyuan）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "海鲜",
-          "pinyin": "hǎi xiān",
-          "id": "Hasil laut yang lazim dalam kuliner pesisir Hainan; bukan persembahan wajib yang ditetapkan sumber."
+          "kegiatan": "出海前到兄弟公庙举行庙祭",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
         },
         {
-          "hanzi": "鱼汤",
-          "pinyin": "yú tāng",
-          "id": "Sup ikan dalam kuliner pesisir; tidak dinyatakan sebagai hidangan ritual khusus."
+          "kegiatan": "船长在开船前举行船祭",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
         },
         {
-          "hanzi": "海南粉",
-          "pinyin": "hǎi nán fěn",
-          "id": "Hidangan mi beras lokal Hainan; dicantumkan sebagai makanan daerah, bukan menu wajib upacara."
+          "kegiatan": "到达西沙、南沙等生产海域后再次祭拜",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
+        },
+        {
+          "kegiatan": "登上第一个岛屿时先祭拜岛上的兄弟公",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
+        },
+        {
+          "kegiatan": "海上遇险时祈求兄弟公护佑",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
+        },
+        {
+          "kegiatan": "部分社区在中元节举行相关祭祀和民俗活动",
+          "daerah": "Komunitas nelayan Tanmen, Qionghai, Hainan; kemudian meluas ke masyarakat setempat dan komunitas Hainan perantauan."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual mencerminkan ketergantungan nelayan pada laut dan solidaritas awak kapal. Penghormatan kepada pelindung laut menjadi sarana menghadapi risiko, menjaga ingatan komunitas, dan memperkuat ikatan keluarga nelayan.",
       "variasi_daerah": "Pusat pewarisan yang didokumentasikan berada di Tanmen, Qionghai, Hainan. Ritual庙祭、船祭 dan岛祭 dapat memiliki bentuk berbeda menurut keluarga, kapal, dan komunitas."
     },
@@ -231,30 +235,32 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "腊月二十三召开会议并选举灯官（mengadakan rapat dan memilih pejabat lampion）",
-        "村民集资搭牌楼、制作灯笼并准备马匹（warga bergotong royong membangun gerbang, membuat lampion, dan menyiapkan kuda）",
-        "正月十四至十五接官印、行香并查灯（mengambil simbol jabatan, bersembahyang, dan memeriksa lampion）",
-        "正月十六在青石古街举行跑马（mengadakan pacuan kuda di jalan batu tua）",
-        "跑马后举行迎火、对打等社火表演（mengadakan pertunjukan Shehuo setelah pacuan kuda）",
-        "正月十八交还神位和印玺，二月初二结束活动（mengembalikan simbol ritual dan mengakhiri rangkaian pada tanggal dua bulan kedua）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "饺子",
-          "pinyin": "jiǎo zi",
-          "id": "Pangsit yang umum dimakan saat Tahun Baru di banyak wilayah Tiongkok; bukan hidangan khusus ritual Niangziguan."
+          "kegiatan": "腊月二十三召开会议并选举灯官",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
         },
         {
-          "hanzi": "面食",
-          "pinyin": "miàn shí",
-          "id": "Aneka makanan berbahan tepung yang dikenal di Shanxi; bukan menu wajib kegiatan."
+          "kegiatan": "村民集资搭牌楼、制作灯笼并准备马匹",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
         },
         {
-          "hanzi": "炒菜",
-          "pinyin": "chǎo cài",
-          "id": "Hidangan tumis untuk jamuan keluarga atau tamu; tidak dinyatakan sebagai sajian wajib festival."
+          "kegiatan": "正月十四至十五接官印、行香并查灯",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
+        },
+        {
+          "kegiatan": "正月十六在青石古街举行跑马",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
+        },
+        {
+          "kegiatan": "跑马后举行迎火、对打等社火表演",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
+        },
+        {
+          "kegiatan": "正月十八交还神位和印玺，二月初二结束活动",
+          "daerah": "Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Gotong royong membiayai dan menyiapkan kegiatan memperkuat solidaritas desa. Pemeriksaan lampion dan penilaian sengketa warga juga menunjukkan fungsi sosial adat sebagai ruang musyawarah dan penataan hubungan antarwarga.",
       "variasi_daerah": "Berpusat di Desa Xia Dongzhai, Kota Niangziguan, Kabupaten Pingding, Yangquan, Shanxi. Unsur pacuan kuda dan tata 灯官 tidak mewakili semua perayaan Tahun Baru di wilayah Shanxi."
     },
@@ -313,33 +319,32 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《春节（六盘山区春官送福）》https://www.ihchina.cn/project_details/23861.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "春节期间，具体活动随当地社火和春节安排",
+      "tanggal_lunar": "春节期间（具体日期随当地社火安排）",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "春官装扮后走村入户（Chun Guan mengenakan kostum dan berkeliling desa）",
-        "向村民说唱春官词，送上吉祥祝福（melantunkan syair dan menyampaikan doa keberuntungan）",
-        "报送二十四节气信息并劝勉农事（menyampaikan informasi 24 istilah musim dan nasihat pertanian）",
-        "在社火活动中表演春官词（membawakan syair Chun Guan dalam pertunjukan Shehuo）",
-        "使用地方方言、押韵和幽默表达（menggunakan dialek, rima, dan ungkapan humor）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "荞麦饸饹",
-          "pinyin": "qiáo mài hé le",
-          "id": "Mi soba yang dikenal dalam kuliner Ningxia selatan; bukan hidangan wajib 春官送福."
+          "kegiatan": "春官装扮后走村入户",
+          "daerah": "Kawasan Pegunungan Liupan, terutama Xiji, Longde, Pengyang, dan Yuanzhou, Guyuan, Ningxia."
         },
         {
-          "hanzi": "羊肉",
-          "pinyin": "yáng ròu",
-          "id": "Daging kambing atau domba yang umum dalam jamuan kawasan Ningxia; tidak khusus untuk ritual ini."
+          "kegiatan": "向村民说唱春官词，送上吉祥祝福",
+          "daerah": "Kawasan Pegunungan Liupan, terutama Xiji, Longde, Pengyang, dan Yuanzhou, Guyuan, Ningxia."
         },
         {
-          "hanzi": "洋芋",
-          "pinyin": "yáng yù",
-          "id": "Kentang yang banyak digunakan dalam masakan daerah; bukan sajian wajib tradisi."
+          "kegiatan": "报送二十四节气信息并劝勉农事",
+          "daerah": "Kawasan Pegunungan Liupan, terutama Xiji, Longde, Pengyang, dan Yuanzhou, Guyuan, Ningxia."
+        },
+        {
+          "kegiatan": "在社火活动中表演春官词",
+          "daerah": "Kawasan Pegunungan Liupan, terutama Xiji, Longde, Pengyang, dan Yuanzhou, Guyuan, Ningxia."
+        },
+        {
+          "kegiatan": "使用地方方言、押韵和幽默表达",
+          "daerah": "Kawasan Pegunungan Liupan, terutama Xiji, Longde, Pengyang, dan Yuanzhou, Guyuan, Ningxia."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Syair Chun Guan menyatukan harapan akan tahun yang baik dengan pengetahuan musim, pertanian, etika, dan humor. Tradisi lisan ini memberi ruang bagi seniman rakyat untuk menghubungkan hiburan dengan pendidikan sosial.",
       "variasi_daerah": "Tersebar di kawasan Liupan, Ningxia selatan, terutama Xiji, Longde, Pengyang, dan Yuanzhou di Guyuan. Syair dan dialek berbeda menurut desa; syair Xiji dikenal memiliki ciri khas yang kuat."
     },
@@ -402,29 +407,28 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "在指定街区和场所逛迎春花市（mengunjungi pasar bunga di kawasan yang ditentukan）",
-        "购买枝头花、鲜切花、盆桔和盆花（membeli bunga ranting, bunga potong, kumquat pot, dan tanaman hias）",
-        "与亲友结伴赏花、游览和联谊（menikmati bunga dan berkumpul bersama kerabat serta teman）",
-        "在花档选购年花并讨价还价（memilih bunga Tahun Baru dan menawar harga）",
-        "欣赏灯饰、楹联和民间文艺展示（menikmati lampu hias, kaligrafi pasangan, dan pertunjukan seni rakyat）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "年糕",
-          "pinyin": "nián gāo",
-          "id": "Kue Tahun Baru yang dikenal luas dalam perayaan Tionghoa; bukan makanan wajib 行花街."
+          "kegiatan": "在指定街区和场所逛迎春花市",
+          "daerah": "Guangzhou dan kawasan budaya Guangfu di Delta Sungai Mutiara, termasuk Hong Kong, Makau, serta komunitas perantauan."
         },
         {
-          "hanzi": "萝卜糕",
-          "pinyin": "luó bo gāo",
-          "id": "Kue lobak yang dikenal dalam kuliner Kanton; bukan sajian khusus pasar bunga."
+          "kegiatan": "购买枝头花、鲜切花、盆桔和盆花",
+          "daerah": "Guangzhou dan kawasan budaya Guangfu di Delta Sungai Mutiara, termasuk Hong Kong, Makau, serta komunitas perantauan."
         },
         {
-          "hanzi": "糖冬瓜",
-          "pinyin": "táng dōng guā",
-          "id": "Manisan kundur yang dikenal sebagai kudapan Kanton; dicantumkan sebagai makanan daerah, bukan menu wajib festival."
+          "kegiatan": "与亲友结伴赏花、游览和联谊",
+          "daerah": "Guangzhou dan kawasan budaya Guangfu di Delta Sungai Mutiara, termasuk Hong Kong, Makau, serta komunitas perantauan."
+        },
+        {
+          "kegiatan": "在花档选购年花并讨价还价",
+          "daerah": "Guangzhou dan kawasan budaya Guangfu di Delta Sungai Mutiara, termasuk Hong Kong, Makau, serta komunitas perantauan."
+        },
+        {
+          "kegiatan": "欣赏灯饰、楹联和民间文艺展示",
+          "daerah": "Guangzhou dan kawasan budaya Guangfu di Delta Sungai Mutiara, termasuk Hong Kong, Makau, serta komunitas perantauan."
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Membeli dan memajang bunga menjadi cara menyambut pergantian tahun dengan harapan baik. Pasar bunga juga memperlihatkan hubungan antara alam, perdagangan, estetika, dan kebersamaan masyarakat kota.",
       "variasi_daerah": "Berawal di Guangzhou dan berkembang di wilayah Guangfu, Delta Sungai Mutiara, Hong Kong, Makau, serta komunitas perantauan. Jenis bunga, lokasi pasar, dan jadwal penyelenggaraan dapat berubah menurut kota dan tahun."
     }
