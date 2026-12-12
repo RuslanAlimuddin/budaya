@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "ce0b48fd2b3cb80122cd63cc2692949827bea5af"
+    "sha": "1c28348eaaf2891bd9076b2e2c0b1c3aee2a95c2"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -935,12 +935,14 @@
           "FT-001",
           "FT-303",
           "FT-304",
-          "FT-305"
+          "FT-305",
+          "FT-160",
+          "FT-170"
         ],
         "parent_name": "春节",
         "classification": "parent_festival_and_local_customs",
-        "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri.",
-        "recommendation": "Pertahankan sebagai tradisi lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis."
+        "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum.",
+        "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, dan FT-170 厂甸庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya."
       },
       {
         "ids": [
@@ -1021,8 +1023,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 247,
-    "semantic_review_status": "targeted_semantic_review_extended_through_FT-145_with_gaps",
+    "reviewed_id_count": 250,
+    "semantic_review_status": "targeted_review_extended_through_FT-170_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -1185,12 +1187,15 @@
       "FT-159",
       "FT-160",
       "FT-161",
+      "FT-162",
       "FT-163",
       "FT-164",
       "FT-165",
+      "FT-166",
       "FT-167",
       "FT-168",
       "FT-169",
+      "FT-170",
       "FT-174",
       "FT-177",
       "FT-180",
@@ -1282,6 +1287,6 @@
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
   "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-156? Periksa reviewed_ids; ID berikutnya yang belum ditinjau setelah FT-160 adalah FT-161.",
-  "semantic_review_status": "targeted_semantic_review_extended_through_FT-165_with_gaps"
+  "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-171; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
+  "semantic_review_status": "targeted_review_extended_through_FT-170_with_gaps"
 }
