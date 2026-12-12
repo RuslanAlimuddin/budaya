@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-171",
+      "kategori": "FT",
+      "hanzi": "当阳关陵庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "dāng yáng guān líng miào huì",
+      "arti_harfiah": "Pekan Kuil Guanling di Dangyang",
+      "makna": "Pekan kuil di Guanling, Dangyang, yang berpusat pada penghormatan kepada Guan Yu. Rangkaian kegiatan mencakup upacara peringatan, pementasan kisah Guan Yu, kegiatan hiburan rakyat, permohonan dan pelunasan nazar, serta pasar kuil.",
+      "asal_usul": "Tradisi berkembang di sekitar makam dan kuil Guan Yu di Dangyang. Catatan lokal menyebut masyarakat telah melakukan ziarah makam secara berkala; pada masa Qing, kuil resmi dibangun di lokasi makam untuk menyelenggarakan penghormatan. Tradisi kemudian menjadi ruang pertemuan masyarakat dan peziarah dari berbagai daerah.",
+      "contoh": [
+        {
+          "hanzi": "当阳关陵庙会是当地重要的民俗活动。",
+          "pinyin": "dāng yáng guān líng miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Tradisi ini merupakan kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加巡游和传统表演。",
+          "pinyin": "rén men cān jiā xún yóu hé chuán tǒng biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起祈福。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qí fú",
+          "id": "Selama perayaan, masyarakat bersama-sama memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "关陵",
+          "pinyin": "guān líng",
+          "id": "Kompleks makam dan kuil Guan Yu di Dangyang."
+        },
+        {
+          "hanzi": "关公",
+          "pinyin": "guān gōng",
+          "id": "Sebutan kehormatan bagi Guan Yu dalam tradisi rakyat."
+        },
+        {
+          "hanzi": "当阳杀故事",
+          "pinyin": "dāng yáng shā gù shì",
+          "id": "Pementasan cerita rakyat yang berkaitan dengan kisah kematian Guan Yu."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi hanya menyebut musim semi atau musim gugur dan tidak menetapkan satu tanggal lunar baku. Karena itu tanggal_lunar bernilai null; jangan mengarang tanggal tunggal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 当阳关陵庙会: https://www.ihchina.cn/project_details/15135",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Diselenggarakan pada musim semi atau musim gugur; tanggal tepatnya mengikuti pengaturan lokal tiap tahun.",
+      "asal_usul_legenda": "Guan Yu dihormati dalam tradisi rakyat sebagai figur kesetiaan dan keberanian. Kisah-kisah kesaktiannya merupakan bagian dari tradisi keagamaan dan sastra, bukan klaim sejarah yang seluruhnya dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Upacara penghormatan dan peringatan dilakukan di kompleks Guanling.",
+          "daerah": "Guanling, Dangyang, Hubei"
+        },
+        {
+          "kegiatan": "Pementasan 当阳杀故事, drama rakyat yang mengangkat kisah kematian Guan Yu.",
+          "daerah": "Panggung dan area pekan kuil Guanling"
+        },
+        {
+          "kegiatan": "Warga melaksanakan permohonan dan pelunasan nazar sebagai bagian dari praktik kepercayaan setempat.",
+          "daerah": "Kompleks Guanling, Dangyang"
+        },
+        {
+          "kegiatan": "Pasar kuil dan hiburan rakyat menyertai pertemuan peziarah dari daerah sekitar dan luar provinsi.",
+          "daerah": "Kawasan Guanling, Dangyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼糕",
+          "pinyin": "yú gāo",
+          "id": "Kue ikan kukus khas wilayah Jingzhou dan sekitarnya; bukan sajian ritual wajib Guanling.",
+          "daerah": "Jingzhou dan kawasan barat Hubei"
+        },
+        {
+          "hanzi": "沔阳三蒸",
+          "pinyin": "miǎn yáng sān zhēng",
+          "id": "Hidangan kukus khas Xiantao yang memakai bahan seperti ikan, daging, atau sayuran.",
+          "daerah": "Xiantao, Hubei"
+        },
+        {
+          "hanzi": "热干面",
+          "pinyin": "rè gān miàn",
+          "id": "Mi kering dengan saus wijen yang terkenal di Wuhan; contoh kuliner provinsi, bukan makanan khusus pekan kuil.",
+          "daerah": "Wuhan, Hubei"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
+      "variasi_daerah": "Praktik ini khusus terkait Dangyang, Yichang, Hubei. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+    },
+    {
+      "id": "FT-172",
+      "kategori": "FT",
+      "hanzi": "汉阳归元庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "hàn yáng guī yuán miào huì",
+      "arti_harfiah": "Pekan Kuil Guiyuan Hanyang",
+      "makna": "Tradisi pertemuan rakyat dan peziarahan di Guiyuan Temple, Hanyang, Wuhan. Ciri khasnya adalah kunjungan untuk berdoa pada awal tahun, dengan puncak kunjungan pada hari kesembilan bulan pertama lunar; kegiatan keagamaan berpadu dengan kehidupan sosial Tahun Baru.",
+      "asal_usul": "Guiyuan Temple didirikan pada 1658 pada masa Dinasti Qing. Pada pertengahan masa Qing, pekan kuil Hanyang telah dikenal luas. Setiap Tahun Baru Imlek, banyak peziarah datang untuk berdoa; tradisi ini bertahan sebagai bagian dari kehidupan rakyat Wuhan.",
+      "contoh": [
+        {
+          "hanzi": "汉阳归元庙会是当地重要的民俗活动。",
+          "pinyin": "hàn yáng guī yuán miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Tradisi ini merupakan kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加巡游和传统表演。",
+          "pinyin": "rén men cān jiā xún yóu hé chuán tǒng biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起祈福。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qí fú",
+          "id": "Selama perayaan, masyarakat bersama-sama memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "归元寺",
+          "pinyin": "guī yuán sì",
+          "id": "Nama kuil Buddhis yang menjadi pusat tradisi pekan kuil Hanyang."
+        },
+        {
+          "hanzi": "进香",
+          "pinyin": "jìn xiāng",
+          "id": "Kunjungan ke tempat ibadah untuk mempersembahkan dupa."
+        },
+        {
+          "hanzi": "正月初九",
+          "pinyin": "zhēng yuè chū jiǔ",
+          "id": "Hari kesembilan bulan pertama kalender lunar Tiongkok."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut kunjungan peziarah berlangsung sekitar Tahun Baru Imlek dan mencapai puncak pada 正月初九. Tanggal ini adalah hari puncak, bukan berarti seluruh kegiatan hanya berlangsung sehari.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 汉阳归元庙会: https://www.ihchina.cn/project_details/15134.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初九",
+      "tanggal_masehi_kira_kira": "Tanggal 9 bulan pertama kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kegiatan ini berakar pada praktik Buddhis di Guiyuan Temple. Harapan memperoleh ketenteraman dan keberkahan pada awal tahun dijelaskan sebagai keyakinan pengunjung, bukan jaminan hasil tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah mengunjungi Guiyuan Temple untuk berdoa dan menyampaikan harapan pada awal tahun.",
+          "daerah": "Guiyuan Temple, Hanyang, Wuhan"
+        },
+        {
+          "kegiatan": "Kunjungan mencapai puncak pada hari kesembilan bulan pertama lunar.",
+          "daerah": "Guiyuan Temple, Hanyang"
+        },
+        {
+          "kegiatan": "Kegiatan keagamaan dan adat Tahun Baru berlangsung berdampingan dengan kunjungan keluarga.",
+          "daerah": "Hanyang, Wuhan"
+        },
+        {
+          "kegiatan": "Kawasan sekitar kuil menjadi ruang pertemuan warga dan pengunjung selama musim perayaan.",
+          "daerah": "Hanyang, Wuhan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "热干面",
+          "pinyin": "rè gān miàn",
+          "id": "Mi kering saus wijen yang menjadi ikon kuliner Wuhan; bukan hidangan ritual kuil.",
+          "daerah": "Wuhan, Hubei"
+        },
+        {
+          "hanzi": "三鲜豆皮",
+          "pinyin": "sān xiān dòu pí",
+          "id": "Kulit tahu atau lapisan tepung beras berisi nasi ketan dan isian gurih, populer di Wuhan.",
+          "daerah": "Wuhan, Hubei"
+        },
+        {
+          "hanzi": "糊汤粉",
+          "pinyin": "hú tāng fěn",
+          "id": "Sup kental ikan yang disajikan dengan bihun atau mi beras, dikenal dalam sarapan Wuhan.",
+          "daerah": "Wuhan, Hubei"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
+      "variasi_daerah": "Praktik ini khusus terkait Hanyang, Wuhan, Hubei. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+    },
+    {
+      "id": "FT-173",
+      "kategori": "FT",
+      "hanzi": "西山万寿宫庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "xī shān wàn shòu gōng miào huì",
+      "arti_harfiah": "Pekan Kuil Istana Wanshou Xishan",
+      "makna": "Pekan kuil di Wanshou Palace, Xishan, Jiangxi, yang berpusat pada penghormatan kepada Xu Xun, leluhur aliran Jingming Dao. Masa perayaan dikenal sebagai 香期, yaitu periode ziarah ketika para peziarah mendaki gunung, membawa panji, genderang, dan persembahan; pada malam hari juga digelar pertunjukan opera rakyat.",
+      "asal_usul": "Xu Xun (239–374), tokoh pada masa Jin Timur, dihormati sebagai leluhur tradisi Jingming Dao. Pada 1112, istana kekaisaran memberi gelar kehormatan kepada Xu Xun dan menetapkan nama Yulong Wanshou Palace bagi kuil di Xishan. Dari kegiatan penghormatan berkala berkembang pekan kuil dan masa ziarah tahunan.",
+      "contoh": [
+        {
+          "hanzi": "西山万寿宫庙会是当地重要的民俗活动。",
+          "pinyin": "xī shān wàn shòu gōng miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Tradisi ini merupakan kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加巡游和传统表演。",
+          "pinyin": "rén men cān jiā xún yóu hé chuán tǒng biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起祈福。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qí fú",
+          "id": "Selama perayaan, masyarakat bersama-sama memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "万寿宫",
+          "pinyin": "wàn shòu gōng",
+          "id": "Nama istana atau kuil yang menjadi pusat perayaan di Xishan."
+        },
+        {
+          "hanzi": "许逊",
+          "pinyin": "xǔ xùn",
+          "id": "Tokoh sejarah yang dihormati sebagai leluhur Jingming Dao."
+        },
+        {
+          "hanzi": "香期",
+          "pinyin": "xiāng qī",
+          "id": "Masa khusus ketika peziarah datang beribadah dan mempersembahkan dupa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rentang tradisional adalah 七月二十至九月初一, bukan satu tanggal tunggal. Pembukaan utama berlangsung pada pagi hari pertama bulan kedelapan lunar. Karena skema tanggal_lunar mengharuskan satu tanggal baku, nilainya null dan rentang dijelaskan di sini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 西山万寿宫庙会: https://www.ihchina.cn/project_details/15133.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Masa pekan kuil tradisional berlangsung dari tanggal 20 bulan ketujuh hingga hari pertama bulan kesembilan lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi keagamaan menyebut tanggal 15 bulan kedelapan lunar sebagai hari Xu Zhenjun mencapai keabadian. Cerita ini merupakan keyakinan Daois setempat; periode ziarah yang tercatat secara historis lebih luas, yakni dari bulan ketujuh hingga awal bulan kesembilan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah melakukan perjalanan ke Wanshou Palace selama masa 香期.",
+          "daerah": "Xishan, Xinjian, Nanchang"
+        },
+        {
+          "kegiatan": "Pada pagi hari pertama bulan kedelapan lunar, upacara pembukaan dilaksanakan di kuil.",
+          "daerah": "Wanshou Palace, Xishan"
+        },
+        {
+          "kegiatan": "Rombongan membawa panji bertuliskan 万寿进香 dengan iringan genderang dan terompet.",
+          "daerah": "Jalur ziarah menuju Wanshou Palace"
+        },
+        {
+          "kegiatan": "Persembahan disiapkan dan kelompok opera rakyat mengadakan pertunjukan pada malam hari.",
+          "daerah": "Wanshou Palace dan kawasan sekitarnya, Xishan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南昌拌粉",
+          "pinyin": "nán chāng bàn fěn",
+          "id": "Mi beras yang dicampur saus, minyak, dan bumbu; makanan populer Nanchang, bukan hidangan ritual.",
+          "daerah": "Nanchang, Jiangxi"
+        },
+        {
+          "hanzi": "瓦罐汤",
+          "pinyin": "wǎ guàn tāng",
+          "id": "Sup yang dimasak perlahan dalam periuk tanah liat, dikenal di Nanchang.",
+          "daerah": "Nanchang, Jiangxi"
+        },
+        {
+          "hanzi": "白糖糕",
+          "pinyin": "bái táng gāo",
+          "id": "Kue goreng manis berbahan tepung beras yang populer sebagai kudapan Jiangxi.",
+          "daerah": "Nanchang dan Jiangxi"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
+      "variasi_daerah": "Praktik ini khusus terkait Xishan, Xinjian, Nanchang, Jiangxi. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+    },
+    {
+      "id": "FT-174",
+      "kategori": "FT",
+      "hanzi": "张山寨七七会",
+      "hanzi_tradisional": null,
+      "pinyin": "zhāng shān zhài qī qī huì",
+      "arti_harfiah": "Pertemuan Qiqi di Benteng Zhangshan",
+      "makna": "Pertemuan keagamaan dan seni rakyat yang diselenggarakan di Kuil Xianshan, Benteng Zhangshan, Jinyun, Zhejiang. Tradisi ini berpusat pada penghormatan kepada Chen Shisi Niangniang dan mencakup prosesi tandu, doa, pertunjukan opera, ronda malam, serta penampilan seni tradisional.",
+      "asal_usul": "Tradisi bermula pada awal masa Wanli Dinasti Ming. Kuil Xianshan di Benteng Zhangshan menjadi tempat pemujaan Chen Shisi Niangniang, figur dewi lokal yang dihormati di wilayah Zhejiang selatan dan Fujian. Pengelolaan acara mempertahankan sistem giliran antardesa yang memimpin persiapan dan pelaksanaan.",
+      "contoh": [
+        {
+          "hanzi": "张山寨七七会是当地重要的民俗活动。",
+          "pinyin": "zhāng shān zhài qī qī huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Tradisi ini merupakan kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加巡游和传统表演。",
+          "pinyin": "rén men cān jiā xún yóu hé chuán tǒng biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起祈福。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qí fú",
+          "id": "Selama perayaan, masyarakat bersama-sama memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "七七会",
+          "pinyin": "qī qī huì",
+          "id": "Nama pertemuan rakyat yang diselenggarakan pada tanggal tujuh bulan ketujuh lunar."
+        },
+        {
+          "hanzi": "陈十四娘娘",
+          "pinyin": "chén shí sì niáng niáng",
+          "id": "Figur dewi lokal yang dihormati dalam kepercayaan rakyat Zhejiang selatan dan Fujian."
+        },
+        {
+          "hanzi": "迎轿",
+          "pinyin": "yíng jiào",
+          "id": "Prosesi menyambut tandu arca atau simbol dewa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Diselenggarakan pada 七月初七 (Qixi). Sumber mengaitkan tanggal tersebut dengan hari kelahiran Chen Shisi Niangniang menurut kepercayaan setempat. Tanggal ini adalah tanggal tradisional, bukan konversi Gregorian tetap.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 张山寨七七会: https://www.ihchina.cn/project_details/15131/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": "Tanggal 7 bulan ketujuh kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dalam kepercayaan populer setempat, tanggal 7 bulan ketujuh lunar dipandang sebagai hari kelahiran Chen Shisi Niangniang. Narasi tentang kesaktian dan perlindungannya merupakan bagian dari tradisi rakyat, bukan fakta sejarah yang dapat dipastikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga menyiapkan 案坛, altar atau meja upacara untuk rangkaian penghormatan.",
+          "daerah": "Kuil Xianshan, Benteng Zhangshan"
+        },
+        {
+          "kegiatan": "Rombongan menyambut tandu dan melakukan prosesi naik ke benteng untuk memohon berkah.",
+          "daerah": "Zhaoxu Village, Huyuan, Jinyun"
+        },
+        {
+          "kegiatan": "Pertunjukan opera dan seni rakyat digelar sebagai bagian dari rangkaian perayaan.",
+          "daerah": "Benteng Zhangshan, Jinyun"
+        },
+        {
+          "kegiatan": "Peserta mengikuti kegiatan berjaga malam dan penampilan kelompok seni dalam pekan perayaan.",
+          "daerah": "Zhangshan, Jinyun County"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "缙云烧饼",
+          "pinyin": "jìn yún shāo bǐng",
+          "id": "Roti panggang berisi daging atau sayuran yang terkenal dari Jinyun; bukan makanan ritual wajib.",
+          "daerah": "Jinyun, Zhejiang"
+        },
+        {
+          "hanzi": "敲肉羹",
+          "pinyin": "qiāo ròu gēng",
+          "id": "Sup kental khas Jinyun yang dibuat dari daging cincang atau iris tipis dan pati.",
+          "daerah": "Jinyun, Zhejiang"
+        },
+        {
+          "hanzi": "麻糍",
+          "pinyin": "má cí",
+          "id": "Kudapan ketan tumbuk yang dikenal di banyak wilayah Zhejiang; penyajiannya bervariasi menurut komunitas.",
+          "daerah": "Jinyun dan Zhejiang"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
+      "variasi_daerah": "Praktik ini khusus terkait Zhaoxu Village, Huyuan Township, Jinyun County, Zhejiang. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+    },
+    {
+      "id": "FT-175",
+      "kategori": "FT",
+      "hanzi": "方岩庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "fāng yán miào huì",
+      "arti_harfiah": "Pekan Kuil Fangyan",
+      "makna": "Pekan kuil di Kuil Hugong, Gunung Fangyan, Yongkang, Zhejiang, yang menghormati Hu Ze, pejabat Dinasti Song Utara yang dipuja masyarakat sebagai Hugong Dadi. Ciri utamanya adalah 迎案, prosesi mengarak tandu atau tempat duduk simbolik Hu Gong, diikuti kelompok Luohan yang menampilkan seni bela diri dan akrobat.",
+      "asal_usul": "Gunung Fangyan memiliki Guangci Temple yang didirikan pada 850. Kuil Hugong dibangun kemudian untuk mengenang Hu Ze (963–1039), pejabat Dinasti Song Utara yang dipuji karena pelayanan kepada masyarakat. Penghormatan rakyat berkembang menjadi pekan kuil dengan organisasi kelompok Hu Gong Hui dan rombongan seni dari berbagai desa.",
+      "contoh": [
+        {
+          "hanzi": "方岩庙会是当地重要的民俗活动。",
+          "pinyin": "fāng yán miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Tradisi ini merupakan kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加巡游和传统表演。",
+          "pinyin": "rén men cān jiā xún yóu hé chuán tǒng biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起祈福。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qí fú",
+          "id": "Selama perayaan, masyarakat bersama-sama memohon berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "胡公大帝",
+          "pinyin": "hú gōng dà dì",
+          "id": "Sebutan kehormatan bagi Hu Ze dalam tradisi pemujaan rakyat."
+        },
+        {
+          "hanzi": "迎案",
+          "pinyin": "yíng àn",
+          "id": "Prosesi mengarak tandu atau tempat duduk simbolik tokoh yang dihormati."
+        },
+        {
+          "hanzi": "罗汉班",
+          "pinyin": "luó hàn bān",
+          "id": "Kelompok peserta prosesi yang menampilkan seni bela diri dan akrobat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "usaha_ketekunan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pekan kuil memiliki rentang panjang, 八月初至九月重阳, dengan dua puncak sekitar tanggal 13 bulan kedelapan dan sekitar Chongyang. Karena bukan satu hari tunggal, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 方岩庙会: https://www.ihchina.cn/project_details/15130.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Berlangsung dari awal bulan kedelapan hingga Festival Chongyang (tanggal 9 bulan kesembilan lunar), lebih dari 50 hari; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Hu Ze dipandang masyarakat sebagai pelindung karena reputasinya sebagai pejabat yang mengutamakan kesejahteraan rakyat. Gelar dan kisah penghormatan berkembang dalam sejarah kepercayaan lokal; unsur kesakralan dijelaskan sebagai keyakinan masyarakat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Rangkaian pekan kuil dimulai pada awal bulan kedelapan lunar dan berlangsung hingga sekitar Chongyang.",
+          "daerah": "Gunung Fangyan, Yongkang"
+        },
+        {
+          "kegiatan": "Prosesi 迎案 membawa tandu atau tempat duduk simbolik Hu Gong dengan iringan barisan kehormatan.",
+          "daerah": "Kuil Hugong, Gunung Fangyan"
+        },
+        {
+          "kegiatan": "Kelompok 罗汉班 menampilkan seni bela diri dan akrobat setelah rombongan prosesi.",
+          "daerah": "Gunung Fangyan dan desa-desa sepanjang rute"
+        },
+        {
+          "kegiatan": "Kelompok tari 十八蝴蝶 dan barongsai 九狮图 tampil sebagai seni rakyat yang dikenal dalam perayaan.",
+          "daerah": "Fangyan, Yongkang, Zhejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "永康肉麦饼",
+          "pinyin": "yǒng kāng ròu mài bǐng",
+          "id": "Roti pipih gandum berisi daging yang dikenal sebagai makanan khas Yongkang.",
+          "daerah": "Yongkang, Zhejiang"
+        },
+        {
+          "hanzi": "金华火腿",
+          "pinyin": "jīn huá huǒ tuǐ",
+          "id": "Ham awetan khas Jinhua yang digunakan dalam masakan Zhejiang; bukan sajian ritual wajib.",
+          "daerah": "Jinhua, Zhejiang"
+        },
+        {
+          "hanzi": "永康豆腐皮",
+          "pinyin": "yǒng kāng dòu fu pí",
+          "id": "Lembaran kulit tahu yang diproduksi dan dikonsumsi di kawasan Yongkang.",
+          "daerah": "Yongkang, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
+      "variasi_daerah": "Praktik ini khusus terkait Fangyan, Yongkang, Jinhua, Zhejiang. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+    }
+  ]
+}
