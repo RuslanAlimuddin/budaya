@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-131",
+      "kategori": "FT",
+      "hanzi": "彝族赛装节",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú sài zhuāng jié",
+      "arti_harfiah": "Festival Perlombaan Busana masyarakat Yi.",
+      "makna": "Perayaan masyarakat Yi di Zhiju, Yongren, Yunnan, yang menampilkan pakaian tradisional, sulaman, musik, tarian, dan berbagai perlombaan. Festival ini menjadi ruang untuk memperlihatkan keterampilan tekstil, identitas komunitas, serta pergaulan kaum muda.",
+      "asal_usul": "Tradisi赛装节 di Zhiju berhubungan dengan perubahan kehidupan masyarakat Yi dari berburu dan berpindah menuju pertanian menetap. Sumber pemerintah setempat mengaitkan bentuk awal perayaan dengan ritual pergantian pemimpin kelompok, penghormatan kepada dewa tanah, serta pertemuan masyarakat pada hari raya.",
+      "contoh": [
+        {
+          "hanzi": "彝族赛装节在正月十五举行。",
+          "pinyin": "yí zú sài zhuāng jié zài zhēng yuè shí wǔ jǔ xíng",
+          "id": "Festival Busana masyarakat Yi diadakan pada tanggal lima belas bulan pertama lunar."
+        },
+        {
+          "hanzi": "姑娘们穿上自己绣制的节日盛装。",
+          "pinyin": "gū niang men chuān shàng zì jǐ xiù zhì de jié rì shèng zhuāng",
+          "id": "Para perempuan mengenakan pakaian perayaan yang mereka sulam sendiri."
+        },
+        {
+          "hanzi": "人们通过歌舞展示民族服饰文化。",
+          "pinyin": "rén men tōng guò gē wǔ zhǎn shì mín zú fú shì wén huà",
+          "id": "Masyarakat menampilkan budaya busana etnis melalui nyanyian dan tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赛装",
+          "pinyin": "sài zhuāng",
+          "id": "peragaan atau perlombaan busana"
+        },
+        {
+          "hanzi": "彝绣",
+          "pinyin": "yí xiù",
+          "id": "sulaman tradisional masyarakat Yi"
+        },
+        {
+          "hanzi": "直苴",
+          "pinyin": "zhí jū",
+          "id": "desa Zhiju, lokasi tradisi yang terdokumentasi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bentuk yang dicatat secara rinci adalah tradisi masyarakat Yi di Zhiju, Yongren, Yunnan. Tanggal tradisionalnya 正月十五; kegiatan di sekitar lokasi dapat berlangsung beberapa hari.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Yongren County Government, 赛装节: https://yr.gov.cn/info/1049/30318.htm; Yongren County Government, 千年赛装源起直苴: https://yr.gov.cn/info/1040/263776.htm; Yunnan Provincial Ethnic and Religious Affairs Commission, 七彩云南民族赛装文化节: https://mzzj.yn.gov.cn/html/2018/difangdongtai_0306/27710.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Tanggal 15 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun. Perayaan dan kegiatan terkait dapat berlangsung sekitar tanggal 14–16.",
+      "asal_usul_legenda": "Sumber pemerintah setempat menyebut tradisi ini tumbuh dari peralihan masyarakat Yi menuju kehidupan pertanian menetap dan kegiatan pertemuan pada hari raya. Kisah tentang pemuda pemburu dan pemilihan pasangan disampaikan sebagai tradisi lisan setempat, bukan fakta sejarah yang telah dibuktikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Perempuan, laki-laki, anak-anak, dan kelompok usia lanjut mengenakan busana tradisional hasil tenun serta sulaman keluarga.",
+          "daerah": "Desa Zhiju, Zhonghe, Yongren, Chuxiong, Yunnan"
+        },
+        {
+          "kegiatan": "Peserta memperagakan pakaian dan sulaman Yi dalam kelompok atau barisan peragaan.",
+          "daerah": "Lapangan赛装 di Zhiju"
+        },
+        {
+          "kegiatan": "Warga mengadakan打跳, nyanyian, permainan musik, dan pertemuan sosial.",
+          "daerah": "Zhiju dan desa-desa sekitar Yongren"
+        },
+        {
+          "kegiatan": "Kegiatan pendamping dapat mencakup lomba menyulam, memanah, tarik tambang, serta keterampilan pertanian tradisional.",
+          "daerah": "Perayaan赛装节 di Yongren"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "potongan daging rebus khas Yi yang dapat disajikan dalam jamuan; bukan hidangan wajib festival.",
+          "daerah": "Yongren dan wilayah Yi di Yunnan"
+        },
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā ba",
+          "id": "kue pipih berbahan tepung soba yang dikenal dalam kuliner masyarakat Yi.",
+          "daerah": "Wilayah Yi di Chuxiong, Yunnan"
+        },
+        {
+          "hanzi": "苦荞茶",
+          "pinyin": "kǔ qiáo chá",
+          "id": "minuman seduhan soba pahit yang umum dijumpai di wilayah Yunnan.",
+          "daerah": "Yongren dan Chuxiong, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Busana menjadi media untuk mewariskan keterampilan, ingatan keluarga, dan identitas budaya. Perayaan juga memperkuat hubungan sosial antardesa dan memberi ruang bagi generasi muda untuk mengenal warisan tekstil.",
+      "variasi_daerah": "赛装节 yang dimasukkan di sini secara khusus merujuk pada tradisi Zhiju di Yongren. Jangan menggeneralisasi tanggal, bentuk peragaan, atau adat pergaulan setempat ke seluruh masyarakat Yi."
+    },
+    {
+      "id": "FT-132",
+      "kategori": "FT",
+      "hanzi": "彝族密枝节",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú mì zhī jié",
+      "arti_harfiah": "Festival Cabang Rahasia masyarakat Yi.",
+      "makna": "Ritual dan perayaan tahunan masyarakat Yi Sani di sejumlah desa Yunnan yang berpusat pada penghormatan terhadap密枝神 dan密枝林, yaitu kawasan hutan keramat yang diyakini melindungi desa. Tradisi ini menggabungkan doa untuk keselamatan, kesuburan ternak dan hasil panen, serta aturan menjaga hutan.",
+      "asal_usul": "密枝节 dikenal di komunitas Yi Sani, antara lain di Qiu bei dan Shilin. Dalam tradisi setempat,密枝林 dianggap sebagai ruang suci dan tempat bersemayamnya kekuatan pelindung desa. Rangkaian upacara dipimpin oleh毕摩, pemuka ritual tradisional.",
+      "contoh": [
+        {
+          "hanzi": "密枝节是撒尼人的重要传统节日。",
+          "pinyin": "mì zhī jié shì sā ní rén de zhòng yào chuán tǒng jié rì",
+          "id": "Festival Mizhi merupakan perayaan tradisional penting masyarakat Sani."
+        },
+        {
+          "hanzi": "村民在密枝林举行祭祀仪式。",
+          "pinyin": "cūn mín zài mì zhī lín jǔ xíng jì sì yí shì",
+          "id": "Warga mengadakan upacara persembahan di hutan keramat Mizhi."
+        },
+        {
+          "hanzi": "人们祈求村寨平安和五谷丰登。",
+          "pinyin": "rén men qí qiú cūn zhài píng ān hé wǔ gǔ fēng dēng",
+          "id": "Masyarakat memohon keselamatan desa dan hasil panen yang melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "密枝林",
+          "pinyin": "mì zhī lín",
+          "id": "hutan keramat Mizhi"
+        },
+        {
+          "hanzi": "毕摩",
+          "pinyin": "bǐ mó",
+          "id": "pemuka atau ahli ritual tradisional Yi"
+        },
+        {
+          "hanzi": "密枝神",
+          "pinyin": "mì zhī shén",
+          "id": "roh atau dewa pelindung yang dihormati dalam tradisi Mizhi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "nasihat_hidup"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "Waktu perayaan berbeda menurut desa dan tradisi kalender setempat. Di sebagian desa Qiu bei, sumber lokal menyebut awal hari Tikus pada bulan kesebelas lunar; karena hari ditentukan melalui siklus hari dan tidak tetap, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Yunnan Provincial Ethnic and Religious Affairs Commission, 丘北：乡愁浓郁的“密枝节”: https://mzzj.yn.gov.cn/html/2023/mzwh_1225/51934.html; Qiu bei Puzhehei Tourism and Wetland Park, 彝族文化: https://www.qbpzh.net/management_detail/c-_detailId%3D1846819522279342080.html; Yunnan Intangible Cultural Heritage Protection Network, 杨明福（密枝节传承人）: https://www.ynich.cn/men/686.html",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Di sebagian desa Sani, perayaan dimulai pada hari Tikus pertama sekitar bulan kesebelas kalender lunar; tanggal persis berubah menurut siklus hari dan adat desa.",
+      "asal_usul_legenda": "Cerita asal-usul berbeda menurut desa. Sebagian tradisi lisan mengisahkan roh atau pasangan yang meninggal di hutan dan kemudian dihormati sebagai pelindung. Entri ini tidak mengangkat satu cerita tersebut sebagai asal-usul universal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pemuka ritual毕摩 memimpin doa dan persembahan kepada密枝神 di kawasan hutan suci.",
+          "daerah": "Desa-desa Yi Sani di Qiu bei, Wenshan, Yunnan"
+        },
+        {
+          "kegiatan": "Dalam sejumlah komunitas, simbol pelindung desa yang disebut石娃娃 dikeluarkan dari tempat penyimpanan, dibersihkan, diberi persembahan, lalu dikembalikan.",
+          "daerah": "Sebagian desa Sani di Qiu bei dan Shilin"
+        },
+        {
+          "kegiatan": "Warga menjaga密枝林 dan mematuhi larangan merusak pohon, tumbuhan, atau satwa di kawasan keramat.",
+          "daerah": "Desa Sani yang mempertahankan kawasan hutan Mizhi"
+        },
+        {
+          "kegiatan": "Di beberapa lokasi, perayaan masa kini dilengkapi arak-arakan, nyanyian, tarian, tarik tambang, gulat, dan lomba olahraga.",
+          "daerah": "Desa Xianrendong, Shuanglongying, Qiu bei"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā ba",
+          "id": "kue soba yang dikenal dalam kuliner masyarakat Yi; bukan persembahan wajib yang berlaku di semua desa.",
+          "daerah": "Wilayah Yi di Yunnan"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yáng ròu",
+          "id": "daging kambing atau domba yang digunakan sebagai persembahan dalam sejumlah ritual lokal.",
+          "daerah": "Sebagian desa Sani di Qiu bei"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐ fàn",
+          "id": "nasi yang dapat disiapkan untuk jamuan atau persembahan keluarga.",
+          "daerah": "Desa-desa Yi di Yunnan"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan leluhur, perlindungan komunitas, dan pemeliharaan lingkungan. Larangan merusak hutan suci berfungsi sebagai norma adat yang menjaga ruang alam bersama.",
+      "variasi_daerah": "Tanggal, susunan ritual, dan simbol pelindung berbeda antardesa. Bentuk di Qiu bei dan Shilin tidak boleh dianggap identik; beberapa rincian ritual bersifat sakral dan tidak selalu dibuka untuk publik."
+    },
+    {
+      "id": "FT-133",
+      "kategori": "FT",
+      "hanzi": "朝鲜族百种节",
+      "hanzi_tradisional": null,
+      "pinyin": "cháo xiǎn zú bǎi zhòng jié",
+      "arti_harfiah": "Festival Seratus Jenis Benih masyarakat Korea Tiongkok.",
+      "makna": "Perayaan tradisional petani Korea Tiongkok setelah masa kerja pertanian yang padat. Kegiatannya meliputi doa untuk panen, penghargaan kepada petani teladan, permainan tradisional, olahraga, tarian nongak, dan pasar sementara yang menjadi tempat bertukar barang serta bersosialisasi.",
+      "asal_usul": "百种节 berkaitan dengan penghormatan kepada dewa yang dipercaya mengurus benih dan hasil pertanian. Perayaan ini berkembang sebagai pertemuan masyarakat petani pada masa senggang setelah pekerjaan pertanian, terutama di komunitas Korea Tiongkok di wilayah Yanbian, Jilin.",
+      "contoh": [
+        {
+          "hanzi": "百种节是朝鲜族的传统农事节日。",
+          "pinyin": "bǎi zhòng jié shì cháo xiǎn zú de chuán tǒng nóng shì jié rì",
+          "id": "Festival Baizhong merupakan perayaan pertanian tradisional masyarakat Korea Tiongkok."
+        },
+        {
+          "hanzi": "农民在节日期间举行祈丰祭。",
+          "pinyin": "nóng mín zài jié rì qī jiān jǔ xíng qí fēng jì",
+          "id": "Para petani mengadakan upacara memohon hasil panen yang baik selama festival."
+        },
+        {
+          "hanzi": "百种场上有集市和农乐表演。",
+          "pinyin": "bǎi zhòng chǎng shàng yǒu jí shì hé nóng yuè biǎo yǎn",
+          "id": "Di pasar Baizhong terdapat pasar rakyat dan pertunjukan musik petani."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "百种节",
+          "pinyin": "bǎi zhòng jié",
+          "id": "Festival Baizhong"
+        },
+        {
+          "hanzi": "农乐舞",
+          "pinyin": "nóng yuè wǔ",
+          "id": "tarian musik petani Korea"
+        },
+        {
+          "hanzi": "百种场",
+          "pinyin": "bǎi zhòng chǎng",
+          "id": "pasar sementara yang dibuka selama festival"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Secara tradisional diperingati pada tanggal 15 bulan ketujuh kalender lunar. Di sejumlah daerah nama modern 农夫节 digunakan untuk perayaan yang dikembangkan dari tradisi 百种节; keduanya berkaitan tetapi konteks penamaan lokal perlu diperhatikan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 朝鲜族百种节: https://www.ihchina.cn/art/detail/id/23608.html; Jilin Provincial Government, 中国朝鲜族农夫节发布会: https://www.jl.gov.cn/szfzt/xwfb/xwfbh/2019/2016sejesschy_158680/; Longjing City Library Intangible Cultural Heritage Resource Database, 朝鲜族百种节: https://www.lj-lib.com/index.php?a=show&c=index&catid=74&id=853&m=content",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十五",
+      "tanggal_masehi_kira_kira": "Tanggal 15 bulan ketujuh kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Nama百种 merujuk pada dewa yang dipercaya mengurus berbagai benih tanaman. Sumber resmi menggambarkan festival sebagai perayaan petani untuk berdoa memohon panen dan berkumpul pada masa senggang; tidak ada satu legenda pendirian khusus yang perlu ditambahkan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengadakan祈丰祭 untuk memohon panen baik dan keselamatan.",
+          "daerah": "Komunitas Korea Tiongkok di Longjing, Yanbian, Jilin"
+        },
+        {
+          "kegiatan": "Petani teladan atau农夫状元 diberi penghargaan sebagai pengakuan atas keterampilan dan kerja pertanian.",
+          "daerah": "Perayaan百种节 di Yanbian"
+        },
+        {
+          "kegiatan": "Masyarakat mengadakan洗锄戏, gulat, permainan, dan pertandingan农乐舞.",
+          "daerah": "Longjing dan komunitas Korea Tiongkok di Yanbian"
+        },
+        {
+          "kegiatan": "Pasar sementara百种场 dibuka untuk pertukaran barang, perdagangan, dan hiburan.",
+          "daerah": "Lokasi perayaan百种节 di Yanbian"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "打糕",
+          "pinyin": "dǎ gāo",
+          "id": "kue beras ketan yang ditumbuk, dikenal luas dalam jamuan masyarakat Korea Tiongkok.",
+          "daerah": "Yanbian, Jilin"
+        },
+        {
+          "hanzi": "冷面",
+          "pinyin": "lěng miàn",
+          "id": "mi kuah dingin khas Korea yang populer di wilayah Yanbian; bukan hidangan khusus yang wajib pada festival.",
+          "daerah": "Yanbian, Jilin"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang dapat disajikan dalam jamuan keluarga.",
+          "daerah": "Komunitas Korea Tiongkok di Jilin"
+        }
+      ],
+      "makna_filosofis": "Perayaan menempatkan pertanian sebagai dasar kesejahteraan bersama, menghormati kerja petani, dan memperkuat solidaritas melalui ritual, hiburan, serta perdagangan.",
+      "variasi_daerah": "Tradisi tersebar di komunitas Korea di sekitar Sungai Yalu dan Tumen, tetapi praktik yang terdokumentasi paling kuat berada di Yanbian. Nama农夫节 digunakan dalam penyelenggaraan modern di Longjing dan tidak selalu menggantikan semua pemakaian nama lama."
+    },
+    {
+      "id": "FT-134",
+      "kategori": "FT",
+      "hanzi": "布朗族桑康节",
+      "hanzi_tradisional": null,
+      "pinyin": "bù lǎng zú sāng kāng jié",
+      "arti_harfiah": "Festival Tahun Baru Sang Kang masyarakat Blang.",
+      "makna": "Perayaan tahun baru masyarakat Blang di wilayah Xishuangbanna, Yunnan, yang memadukan tradisi setempat dengan pengaruh Buddhisme Theravada. Kegiatannya dapat mencakup membersihkan rumah dan desa, kunjungan ke vihara, persembahan, penghormatan kepada orang tua, jamuan keluarga, nyanyian, tarian, dan percikan air sebagai lambang harapan baik.",
+      "asal_usul": "桑康节 atau桑堪新年 merupakan bentuk perayaan tahun baru masyarakat Blang yang berhubungan dengan kalender tradisional setempat dan budaya Buddhisme Theravada di kawasan Xishuangbanna. Lembaga kebudayaan nasional menyebutnya sebagai salah satu perayaan terpenting masyarakat Blang dan menjelaskan kedekatannya dengan perayaan tahun baru kelompok-kelompok Theravada di Yunnan.",
+      "contoh": [
+        {
+          "hanzi": "桑康节是布朗族的重要节日。",
+          "pinyin": "sāng kāng jié shì bù lǎng zú de zhòng yào jié rì",
+          "id": "Festival Sang Kang merupakan perayaan penting masyarakat Blang."
+        },
+        {
+          "hanzi": "人们打扫村寨，迎接新年。",
+          "pinyin": "rén men dǎ sǎo cūn zhài yíng jiē xīn nián",
+          "id": "Masyarakat membersihkan desa untuk menyambut tahun baru."
+        },
+        {
+          "hanzi": "节日期间，大家互相祝福。",
+          "pinyin": "jié rì qī jiān dà jiā hù xiāng zhù fú",
+          "id": "Selama festival, semua orang saling menyampaikan doa dan harapan baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "桑康节",
+          "pinyin": "sāng kāng jié",
+          "id": "Festival Sang Kang"
+        },
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "ritual memandikan atau membersihkan rupang Buddha"
+        },
+        {
+          "hanzi": "堆沙",
+          "pinyin": "duī shā",
+          "id": "membuat susunan pasir sebagai bagian dari tradisi tahun baru di sejumlah daerah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber pemerintah Yunnan menyebut perayaan pada pertengahan April dan salah satu daftar tradisi mencatat tanggal sekitar 11 April. Waktu dapat mengikuti kalender lokal dan kegiatan resmi tahunan; jangan menyamakan tanggal ini dengan kalender lunar Tiongkok.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Ministry of Culture and Tourism Center for Ethnic and Folk Literature and Art Development, 桑衎新年: https://cefla.org.cn/detail/special?id=161; National Ethnic Affairs Commission, 布朗族风俗习惯: https://www.neac.gov.cn/seac/ztzl/blz/fsxg.shtml; Yunnan Provincial Ethnic and Religious Affairs Commission, 云南勐海：布朗族同胞欢度新年——桑康节: https://mzzj.yn.gov.cn/html/2023/shenghuohao_0412/47523.html",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Umumnya sekitar pertengahan April; beberapa daftar tradisi mencatat sekitar 11 April. Hari pelaksanaan aktual mengikuti kalender lokal dan penyelenggaraan komunitas.",
+      "asal_usul_legenda": "Sumber budaya menjelaskan hubungan festival dengan tradisi tahun baru masyarakat Blang dan Buddhisme Theravada. Tidak ditemukan legenda tunggal yang dapat dipastikan sebagai asal-usul semua komunitas Blang.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Keluarga membersihkan rumah, pakaian, peralatan, dan lingkungan desa untuk menyambut tahun baru.",
+          "daerah": "Komunitas Blang di Xishuangbanna, Yunnan"
+        },
+        {
+          "kegiatan": "Umat mengunjungi vihara untuk berdoa dan mengikuti ritual浴佛 sesuai tradisi setempat.",
+          "daerah": "Wilayah Blang di Menghai, Xishuangbanna"
+        },
+        {
+          "kegiatan": "Anggota keluarga menghormati orang tua dan pemimpin keluarga melalui pemberian doa serta ritual air simbolis.",
+          "daerah": "Sejumlah komunitas Blang di Yunnan"
+        },
+        {
+          "kegiatan": "Warga mengadakan jamuan, pertunjukan lagu dan tari, serta kegiatan sosial bersama.",
+          "daerah": "Blangshan dan desa-desa sekitar Menghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā ba",
+          "id": "kue ketan yang disiapkan untuk jamuan keluarga dan tamu.",
+          "daerah": "Komunitas Blang di Yunnan"
+        },
+        {
+          "hanzi": "糯米黄花饭",
+          "pinyin": "nuò mǐ huáng huā fàn",
+          "id": "nasi ketan berwarna kuning yang disebut dalam deskripsi tradisi tahun baru Blang di sejumlah wilayah.",
+          "daerah": "Sebagian komunitas Blang di Yunnan"
+        },
+        {
+          "hanzi": "竹筒饭",
+          "pinyin": "zhú tǒng fàn",
+          "id": "nasi yang dimasak dalam bambu dan dikenal dalam kuliner regional Yunnan; bukan hidangan wajib ritual.",
+          "daerah": "Xishuangbanna, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Tahun baru menegaskan pembaruan, penghormatan kepada orang tua, hubungan antarkeluarga, dan keselarasan antara tradisi lokal dengan praktik keagamaan.",
+      "variasi_daerah": "Tradisi Blang di Xishuangbanna, Lincang, dan wilayah lain tidak sepenuhnya sama. Di Xishuangbanna unsur Buddhisme Theravada lebih menonjol, sedangkan di Lincang beberapa komunitas mengenal tradisi堆沙 atau插花 sebagai bagian dari perayaan tahun baru."
+    },
+    {
+      "id": "FT-135",
+      "kategori": "FT",
+      "hanzi": "彝族花脸节",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú huā liǎn jié",
+      "arti_harfiah": "Festival Wajah Berhias masyarakat Yi.",
+      "makna": "Perayaan masyarakat Yi di Qiu bei, Wenshan, Yunnan, yang dikenal dengan tradisi saling mengoleskan jelaga atau bahan hitam pada wajah. Tradisi ini berhubungan dengan harapan mengusir kesialan dan membawa keberuntungan; dalam bentuk masa kini juga menjadi ruang pergaulan, nyanyian, tarian, dan pertemuan kaum muda.",
+      "asal_usul": "花脸节 merupakan tradisi lokal masyarakat Yi di Qiu bei yang memiliki beberapa versi penjelasan asal-usul. Sumber lokal mengaitkan pengolesan wajah dengan tindakan mengusir roh jahat atau kesialan; cerita serta waktu pelaksanaan berbeda menurut desa.",
+      "contoh": [
+        {
+          "hanzi": "花脸节是丘北彝族的传统节日。",
+          "pinyin": "huā liǎn jié shì qiū běi yí zú de chuán tǒng jié rì",
+          "id": "Festival Wajah Berhias merupakan perayaan tradisional masyarakat Yi di Qiu bei."
+        },
+        {
+          "hanzi": "人们用锅烟把脸涂黑。",
+          "pinyin": "rén men yòng guō yān bǎ liǎn tú hēi",
+          "id": "Masyarakat mengoleskan jelaga pada wajah hingga menjadi hitam."
+        },
+        {
+          "hanzi": "年轻人唱歌跳舞，互相祝福。",
+          "pinyin": "nián qīng rén chàng gē tiào wǔ hù xiāng zhù fú",
+          "id": "Kaum muda bernyanyi, menari, dan saling menyampaikan harapan baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花脸节",
+          "pinyin": "huā liǎn jié",
+          "id": "Festival Wajah Berhias"
+        },
+        {
+          "hanzi": "锅烟",
+          "pinyin": "guō yān",
+          "id": "jelaga dari asap atau dasar periuk"
+        },
+        {
+          "hanzi": "弦子舞",
+          "pinyin": "xián zi wǔ",
+          "id": "tarian tradisional yang diiringi alat musik弦子"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "emosi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Qiu bei, sumber lokal menyebut festival berlangsung pada hari pertama yang bershio Ular atau Babi dalam bulan keenam kalender lunar. Karena tanggal dipilih menurut siklus hari dan tidak sama setiap tahun, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Qiu bei Puzhehei Tourism and Wetland Park, 彝族文化（花脸节）: https://www.qbpzh.net/management_detail/c-_detailId%3D1846819522279342080.html; Yunnan Provincial Ethnic and Religious Affairs Commission, 云南省25个世居少数民族主要传统节日有哪些: https://mzzj.yn.gov.cn/html/2022/changjianwenti_0729/43319.html; Yunnan Provincial Ethnic and Religious Affairs Commission, 云南省25个世居少数民族主要传统节日一览表: https://mzzj.yn.gov.cn/html/2015/dashiji_0702/9773.html",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Di Qiu bei, hari pertama bershio Ular atau Babi pada bulan keenam kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber pariwisata lokal menghubungkan nama花脸节 dengan kebiasaan leluhur mengoleskan jelaga pada wajah untuk mengusir roh jahat. Kisah ini dicatat sebagai penjelasan tradisional setempat, bukan asal-usul historis yang telah dibuktikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dan pengunjung saling mengoleskan jelaga atau bahan hitam pada wajah sebagai simbol keberuntungan dan perlindungan.",
+          "daerah": "Komunitas Yi di Qiu bei, Wenshan, Yunnan"
+        },
+        {
+          "kegiatan": "Keluarga menyiapkan hidangan dan menjamu kerabat serta tamu yang datang.",
+          "daerah": "Desa-desa Yi di Qiu bei"
+        },
+        {
+          "kegiatan": "Warga mengadakan摔跤, nyanyian rakyat, dan pertunjukan弦子舞.",
+          "daerah": "Qiu bei, Wenshan"
+        },
+        {
+          "kegiatan": "Kaum muda berkumpul di sekitar desa atau sungai untuk bernyanyi, menari, dan berinteraksi.",
+          "daerah": "Sejumlah desa Yi di Qiu bei"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "坨坨肉",
+          "pinyin": "tuó tuó ròu",
+          "id": "potongan daging rebus yang dikenal dalam jamuan masyarakat Yi.",
+          "daerah": "Qiu bei dan wilayah Yi di Yunnan"
+        },
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā ba",
+          "id": "kue soba yang lazim dalam kuliner masyarakat Yi.",
+          "daerah": "Wenshan, Yunnan"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "minuman fermentasi beras yang dapat disajikan dalam jamuan; bukan minuman wajib festival.",
+          "daerah": "Komunitas Yi di Qiu bei"
+        }
+      ],
+      "makna_filosofis": "Warna hitam dalam tradisi lokal ini dikaitkan dengan perlindungan, keberuntungan, dan keindahan. Perayaan juga memperkuat hubungan sosial melalui permainan, jamuan, serta pertemuan lintas keluarga.",
+      "variasi_daerah": "Nama dan pelaksanaan花脸节 terutama terdokumentasi di Qiu bei. Jangan menyamakan tradisi ini dengan节庆抹黑脸 pada kelompok etnis lain; tanggal, bahan, dan makna simbolisnya dapat berbeda."
+    }
+  ]
+}
