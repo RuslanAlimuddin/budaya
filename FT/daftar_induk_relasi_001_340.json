@@ -1532,8 +1532,8 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Daftar reviewed_ids berisi 340 ID unik. Cakupan ini menyatakan peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah. SEM-046 mencatat penyerapan historis sebagian adat 寒食节 ke dalam 清明节; kedua entri tetap terpisah. SEM-047 mencatat hubungan kalender 立春–春社日; keduanya tetap terpisah.",
-  "next_step": "Tahap audit relasi 001–340 selesai. Tidak perlu mengulang pemeriksaan individual. Gunakan daftar induk ini sebagai acuan konsolidasi dan serahkan laporan keputusan kepada Claude untuk menentukan tahap koreksi berikutnya.",
+  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini adalah peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah. SEM-046 mencatat penyerapan historis sebagian adat 寒食节 ke dalam 清明节; kedua entri tetap terpisah. SEM-047 mencatat hubungan kalender 立春–春社日; keduanya tetap terpisah.",
+  "next_step": "Tahap pemeriksaan relasi/duplikasi FT-001–FT-340 selesai. Jangan mengulang pemeriksaan individual tanpa temuan baru. Gunakan register ini untuk memeriksa kandidat baru, menyelesaikan koreksi faktual spesifik yang masih terbuka, dan menyusun inventaris aktif tanpa menghapus ID historis. Pekerjaan dilanjutkan ChatGPT secara mandiri; tidak menunggu Claude.",
   "semantic_review_status": "complete",
   "related_but_not_automatically_duplicate": [
     {
