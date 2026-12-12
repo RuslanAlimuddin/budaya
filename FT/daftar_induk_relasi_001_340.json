@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "7f23e65b180a1cf1a6d22bff67790d4a6c263644"
+    "sha": "5f86be4ca52b27f1c7f9b0777da272ab7a2d9f8c"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -972,6 +972,21 @@
         "confidence": "high",
         "rationale": "Ketiga tradisi lokal memiliki hubungan kalender yang langsung dengan 元宵节, tetapi bentuk dan komunitasnya berbeda. FT-182 前童元宵行会 mengadakan persiapan 正月初十 dan prosesi utama 正月十四, sehari sebelum 元宵节 正月十五; FT-183 柳林盘子会 berlangsung 正月十三至正月廿六 dengan puncak 正月十五; FT-184 石城灯会 berlangsung 正月初一 hingga 正月十五 dan melakukan 谢灯 pada 元宵节. Qiantong menonjolkan prosesi dan penghormatan leluhur, Liulin pada 彩盘/灯彩 dan pertunjukan rakyat, sedangkan Shicheng pada parade berbagai灯彩. Ketiganya adalah tradisi lokal mandiri yang terhubung oleh kalender Yuanxiao, bukan satu perayaan yang sama. FT-190 赣南客家唱船习俗 memiliki rangkaian panjang dari 腊月廿七/廿八 hingga 正月十六. Sumber ICH mencantumkannya dalam konteks 元宵节（赣南客家唱船习俗）, dan penutupan pada 正月十六 berada tepat sesudah hari inti 元宵节 正月十五. Hubungan ini adalah konteks kalender dan pengelompokan dokumentasi, bukan klaim bahwa seluruh rangkaian唱船 hanya berlangsung pada malam Yuanxiao.",
         "recommendation": "Pertahankan FT-182, FT-183, dan FT-184 sebagai tradisi lokal terpisah yang berlangsung dalam rangkaian 元宵节. Jangan menyamakan prosesi Qiantong, perayaan panji/piring Liulin, dan parade lampion Shicheng atau menggabungkannya dengan festival Yuanxiao umum. FT-190 tetap dipertahankan sebagai tradisi Hakka Gannan yang mandiri dengan siklus Tahun Baru yang panjang; hubungkan ke 元宵节 sebagai konteks dokumentasi dan penutupan rangkaian pada 正月十六, bukan sebagai identitas yang sama."
+      },
+      {
+        "relation_id": "SEM-042",
+        "ids": [
+          "FT-189",
+          "FT-211"
+        ],
+        "names": [
+          "瑷珲上元节",
+          "下元节"
+        ],
+        "classification": "shared_sanyuan_festival_system_distinct_regional_observances",
+        "confidence": "menengah-tinggi",
+        "rationale": "FT-211 下元节 secara eksplisit merupakan salah satu 三元节 dalam sistem kepercayaan 三官: 上元 dikaitkan dengan 天官, 中元 dengan 地官, dan 下元 dengan 水官. FT-189 瑷珲上元节 adalah perayaan lokal 上元 yang berada pada fase pertama sistem kalender/kepercayaan tersebut. Hubungan ini adalah hubungan sistem keagamaan dan kalender 三元, bukan identitas ritual yang sama: FT-189 merupakan tradisi regional Aihui dengan percampuran budaya lokal, sedangkan FT-211 merangkum praktik 下元 pada 农历十月十五 dengan variasi kuil dan keluarga di berbagai daerah.",
+        "recommendation": "Pertahankan FT-189 dan FT-211 sebagai observansi berbeda pada fase 上元 dan 下元 dalam sistem 三元节. Jangan menggabungkan keduanya atau menyamakan lokasi, objek persembahan, dan tata ritual."
       }
     ],
     "parent_or_local_relations": [
@@ -1069,7 +1084,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 275,
+    "reviewed_id_count": 280,
     "semantic_review_status": "ongoing_targeted_review",
     "reviewed_ids": [
       "FT-001",
@@ -1282,6 +1297,11 @@
       "FT-208",
       "FT-209",
       "FT-210",
+      "FT-211",
+      "FT-212",
+      "FT-213",
+      "FT-214",
+      "FT-215",
       "FT-221",
       "FT-223",
       "FT-225",
@@ -1357,7 +1377,103 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至.",
+  "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh. Pembaruan audit batch 38: FT-186, FT-187, dan FT-190 telah diperiksa; relasi SEM-035 dan SEM-041 diperbarui sesuai bukti yang tersedia. Pemeriksaan batch 39–40: FT-195–FT-199 telah diperiksa; FT-196–FT-199 ditambahkan ke SEM-019, sedangkan FT-195 tidak ditautkan karena tidak ada hubungan ritual yang cukup spesifik dengan relasi perahu naga atau maritim yang ada. Pemeriksaan batch 42: FT-206–FT-210 telah ditelaah. FT-207 ditautkan ke SEM-002, FT-208 ke SEM-012, dan FT-209–FT-210 ke SEM-013; FT-206 dikonfirmasi terkait DUP-006 dan 冬至. Pemeriksaan batch 43: FT-211–FT-215 telah ditelaah; SEM-042 menghubungkan FT-189 dan FT-211 dalam sistem 三元节, serta FT-215 ditambahkan sebagai adat menjelang 春节.",
   "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
-  "semantic_review_status": "ongoing_targeted_review"
+  "semantic_review_status": "ongoing_targeted_review",
+  "related_but_not_automatically_duplicate": [
+    {
+      "ids": [
+        "FT-001",
+        "FT-303",
+        "FT-304",
+        "FT-305",
+        "FT-160",
+        "FT-170",
+        "FT-172",
+        "FT-215"
+      ],
+      "parent_name": "春节",
+      "classification": "parent_festival_and_local_customs",
+      "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-160 白云观庙会 merupakan pekan kuil lokal yang berlangsung dalam periode 春节, secara tradisional dari 正月初一 hingga 正月十九. Ia dihubungkan sebagai praktik lokal dalam payung kalender Tahun Baru Imlek, tetapi pusat ritual, organisasi kuil, dan adat khas Baiyun Temple tetap mandiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum. FT-172 汉阳归元庙会 merupakan tradisi ziarah lokal di Guiyuan Temple yang mencapai puncak kunjungan pada 正月初九, dalam periode 春节. Hubungan dicatat sebagai konteks kalender Tahun Baru, bukan identitas yang sama dengan pekan kuil lain. FT-215 小年祭灶节 berlangsung menjelang 春节, umumnya pada 腊月二十三或二十四 menurut kebiasaan daerah (sebagian komunitas mencatat tanggal lain). Hubungan yang dicatat adalah rangkaian kalender persiapan Tahun Baru; penghormatan kepada 灶神, 送灶, dan variasi regional Xiaonian tetap memiliki identitas ritual tersendiri.",
+      "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, FT-170 厂甸庙会, dan FT-172 汉阳归元庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya. FT-215 小年祭灶节 dihubungkan sebagai adat menjelang 春节, bukan dianggap sebagai festival yang identik dengan 春节 atau diseragamkan tanggalnya."
+    },
+    {
+      "ids": [
+        "FT-006",
+        "FT-312"
+      ],
+      "parent_name": "元宵节",
+      "classification": "parent_festival_and_local_custom",
+      "rationale": "FT-312 adalah praktik 黄河阵 di Zhulu Ke, Liaoxi, yang berlangsung dalam konteks 元宵节. Perlu diperlakukan sebagai adat lokal yang terhubung dengan festival induk.",
+      "recommendation": "Hubungkan ke 元宵节 dan pertahankan detail lokal jika dokumentasinya menunjukkan tradisi tersendiri."
+    },
+    {
+      "ids": [
+        "FT-007",
+        "FT-298",
+        "FT-299"
+      ],
+      "parent_name": "重阳节",
+      "classification": "parent_festival_and_local_customs",
+      "rationale": "FT-298 dan FT-299 mencatat adat lokal perayaan 重阳 di lokasi berbeda. Kesamaan hari raya induk tidak membuktikan kedua tradisi lokal itu duplikat satu sama lain.",
+      "recommendation": "Pertahankan sebagai praktik lokal dan tautkan ke festival induk 重阳节."
+    },
+    {
+      "ids": [
+        "FT-009",
+        "FT-206",
+        "FT-273"
+      ],
+      "parent_name": "冬至",
+      "classification": "solar_term_and_local_ritual",
+      "rationale": "FT-206 dan FT-273 merupakan satu tradisi lokal 三门祭冬 yang dilakukan saat 冬至. FT-009 冬至 adalah penanda musim/istilah matahari dan perayaan umum, bukan entri yang otomatis menggantikan ritual lokal Sanmen.",
+      "recommendation": "Konsolidasikan FT-206 dan FT-273 sebagai satu identitas lokal; tautkan ke 冬至 sebagai konteks kalender."
+    },
+    {
+      "ids": [
+        "FT-014",
+        "FT-058",
+        "FT-220",
+        "FT-090"
+      ],
+      "parent_name": "三月三",
+      "classification": "shared_calendar_date_distinct_communities",
+      "rationale": "FT-014 mencatat 三月三 secara umum, sedangkan FT-058/FT-220 mencatat perayaan masyarakat She dan FT-090 mencatat tradisi masyarakat Li. Kesamaan tanggal tidak cukup untuk menyatukan tradisi lintas komunitas.",
+      "recommendation": "Periksa identitas dan dokumentasi masing-masing. Pertahankan tradisi etnis yang mandiri dan tautkan sebagai tradisi yang berlangsung pada tanggal 三月三."
+    },
+    {
+      "ids": [
+        "FT-003",
+        "FT-286",
+        "FT-287",
+        "FT-288",
+        "FT-289"
+      ],
+      "parent_name": "端午节",
+      "classification": "parent_festival_and_local_dragon_boat_customs",
+      "rationale": "FT-286 西塞神舟会、FT-287 罗店划龙船习俗、FT-288 安海嗦啰嗹习俗, dan FT-289 蒋村龙舟胜会 adalah tradisi lokal yang berkaitan dengan perahu naga atau ritual air pada periode budaya端午. Masing-masing memiliki lokasi, bentuk prosesi, komunitas, dan identitas dokumentasi sendiri.",
+      "recommendation": "Pertahankan setiap tradisi lokal; tautkan ke FT-003 sebagai konteks festival kalender bila tanggal dan sumber entri mendukung."
+    },
+    {
+      "ids": [
+        "FT-004",
+        "FT-296",
+        "FT-297"
+      ],
+      "parent_name": "中秋节",
+      "classification": "parent_festival_and_local_mid_autumn_customs",
+      "rationale": "FT-296 中秋博饼 adalah permainan khas Xiamen/Minnan yang berlangsung saat Mid-Autumn, sedangkan FT-297 佛山秋色 adalah perayaan arak-arakan lokal Foshan pada periode musim gugur sekitar Mid-Autumn. Keduanya merupakan praktik regional berbeda, bukan duplikasi FT-004 atau satu sama lain.",
+      "recommendation": "Pertahankan tradisi lokal dan hubungkan ke FT-004 sebagai festival induk."
+    },
+    {
+      "ids": [
+        "FT-006",
+        "FT-290"
+      ],
+      "parent_name": "元宵节",
+      "classification": "parent_festival_and_regional_hakka_customs",
+      "rationale": "FT-290 闽西客家元宵节庆 adalah rangkaian perayaan Yuanxiao masyarakat Hakka di Fujian barat, dengan prosesi dan bentuk lokal yang beragam. Ia merupakan cakupan regional yang lebih terperinci dari konteks 元宵节.",
+      "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
+    }
+  ]
 }
