@@ -139,3 +139,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-330: `tanggal_lunar` diseragamkan menjadi `四月廿七`; catatan diperbarui mengikuti keterangan sumber resmi pemerintah daerah mengenai pelaksanaan tahunan.
 - FT-326 tidak diubah. Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
 - Commit koreksi data: `5a61ce942888bf2b927b43bf5fe214be15a3ae74`.
+
+## 2026-12-13 — Koreksi Batch 67 (FT-331–FT-335)
+- Atas persetujuan pengguna, diterapkan koreksi terbatas pada `FT/batch_67_hasil.json`.
+- Kelima kolom `asal_usul_legenda` diawali penanda `Versi populer: ` sesuai ketentuan prompt.
+- FT-333: catatan disederhanakan pada keterangan yang didukung sumber resmi, yaitu peserta perempuan berusia minimal 16 tahun; klaim perbedaan batas usia 18 tahun dihapus karena rujukan pemerintah daerah yang dicantumkan tidak mendukung klaim tersebut.
+- Rujukan perencanaan penghijauan Kabupaten Xichou yang tidak relevan dihapus dari `sumber_ref` FT-333; sumber resmi warisan budaya tetap dipertahankan.
+- FT-331–FT-335, tanggal lunar, daftar makanan, dan bagian lain tidak diubah. Tidak ada penambahan makanan tanpa bukti.
+- Tidak ada perubahan pada prompt, batch lain, `main`, atau repo `mandarin_app`.
+- Commit koreksi data: `d80ce592b7913f6f74ff04ac597c73a0807c8e8a`.
