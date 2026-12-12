@@ -428,7 +428,21 @@
       "FT-202",
       "FT-203",
       "FT-204",
-      "FT-205"
+      "FT-205",
+      "FT-072",
+      "FT-073",
+      "FT-074",
+      "FT-075",
+      "FT-285",
+      "FT-292",
+      "FT-294",
+      "FT-033",
+      "FT-248",
+      "FT-293",
+      "FT-092",
+      "FT-132",
+      "FT-097",
+      "FT-114"
     ],
     "cases": [
       {
@@ -747,19 +761,127 @@
         "confidence": "high",
         "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai.",
         "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
+      },
+      {
+        "relation_id": "SEM-020",
+        "ids": [
+          "FT-072",
+          "FT-073"
+        ],
+        "names": [
+          "蒙古族祭敖包",
+          "达斡尔族沃其贝节"
+        ],
+        "classification": "shared_ovoo_ritual_type_distinct_ethnic_local_traditions",
+        "confidence": "high",
+        "rationale": "FT-073 menjelaskan 沃其贝 sebagai istilah Daur untuk 祭敖包 dan mencatat praktik komunitas Daur di A'Xi'er, Tacheng. FT-072 mendokumentasikan kerangka ritual ovoo dalam komunitas Mongol. Kesamaan bentuk penghormatan kepada ovoo tidak menjadikan kedua tradisi satu identitas; komunitas, lokasi, sejarah perpindahan, dan tata lokal berbeda.",
+        "recommendation": "Pertahankan keduanya. Hubungkan sebagai tradisi penghormatan ovoo yang memiliki bentuk lintas komunitas, bukan sebagai duplikasi festival."
+      },
+      {
+        "relation_id": "SEM-021",
+        "ids": [
+          "FT-074",
+          "FT-075"
+        ],
+        "names": [
+          "青海老爷山花儿会",
+          "甘肃莲花山花儿会"
+        ],
+        "classification": "shared_huaer_song_genre_distinct_regional_gatherings",
+        "confidence": "high",
+        "rationale": "Keduanya merupakan pertemuan nyanyian 花儿 di kawasan pegunungan yang berbeda: Gunung Laoye di Datong, Qinghai, dan Gunung Lianhua di Kangle, Gansu. Genre nyanyian dan fungsi pertemuan sejenis, tetapi lokasi, jalur ziarah, komunitas peserta, serta rangkaian acaranya berbeda.",
+        "recommendation": "Pertahankan sebagai dua pertemuan regional; catat hubungan melalui genre lagu 花儿."
+      },
+      {
+        "relation_id": "SEM-022",
+        "ids": [
+          "FT-076",
+          "FT-285"
+        ],
+        "names": [
+          "禾丰布依族六月六歌节",
+          "石宝山歌会"
+        ],
+        "classification": "similar_song_gathering_distinct_ethnic_traditions",
+        "confidence": "medium",
+        "rationale": "Keduanya menjadikan nyanyian berbalasan dan pertemuan masyarakat sebagai unsur penting. FT-076 adalah perayaan lokal Buyei pada tanggal enam bulan keenam lunar di Hefeng, Kaiyang; FT-285 adalah pertemuan nyanyian Bai di Gunung Shibao, Jianchuan. Komunitas, kalender, bahasa lagu, dan konteks tradisinya berbeda.",
+        "recommendation": "Jangan gabungkan. Hubungkan hanya sebagai tradisi pertemuan nyanyian rakyat."
+      },
+      {
+        "relation_id": "SEM-023",
+        "ids": [
+          "FT-292",
+          "FT-294"
+        ],
+        "names": [
+          "连南排瑶开耕节",
+          "连南排瑶开唱节"
+        ],
+        "classification": "complementary_phases_of_one_local_agricultural_song_cycle",
+        "confidence": "high",
+        "rationale": "Kedua entri berasal dari komunitas Pai Yao Liannan dan sumber menjelaskan hubungan langsung: 开耕节 menandai dimulainya masa kerja pertanian dan penghentian sementara kegiatan bernyanyi, sedangkan 开唱节 menandai berakhirnya masa sibuk dan dibukanya kembali kegiatan bernyanyi. Keduanya merupakan fase berbeda dalam satu siklus kalender sosial-agraris.",
+        "recommendation": "Pertahankan sebagai dua kegiatan berbeda, tetapi tautkan sebagai pasangan pembuka dan penutup masa kerja pertanian. Jangan satukan menjadi satu entri."
+      },
+      {
+        "relation_id": "SEM-024",
+        "ids": [
+          "FT-033",
+          "FT-248",
+          "FT-293"
+        ],
+        "names": [
+          "佤族新米节",
+          "苗族新禾节",
+          "连南瑶族尝新节"
+        ],
+        "classification": "shared_new_harvest_theme_distinct_ethnic_local_customs",
+        "confidence": "high",
+        "rationale": "Ketiganya berhubungan dengan padi atau hasil baru, tetapi masing-masing milik komunitas Wa, Miao di Rongshui, dan Yao di Liannan. Waktu, tahap tanaman, bentuk persembahan, serta kegiatan lokal berbeda; 新米节 menyambut beras panen baru, 新禾节 menandai padi tumbuh atau mulai berbulir, sedangkan 尝新节 berpusat pada mencicipi hasil baru dan penghormatan leluhur.",
+        "recommendation": "Pertahankan sebagai tradisi berbeda. Gunakan hubungan tematik panen baru untuk navigasi, bukan deduplikasi."
+      },
+      {
+        "relation_id": "SEM-025",
+        "ids": [
+          "FT-092",
+          "FT-132"
+        ],
+        "names": [
+          "祭寨神林",
+          "彝族密枝节"
+        ],
+        "classification": "sacred_forest_ritual_theme_distinct_ethnic_traditions",
+        "confidence": "high",
+        "rationale": "FT-092 adalah ritual Hani di Yunnan untuk menghormati hutan keramat pelindung desa menjelang musim pertanian. FT-132 adalah ritual Yi Sani yang berpusat pada 密枝神 dan 密枝林. Keduanya memperlihatkan hubungan antara hutan sakral, perlindungan komunitas, dan kesuburan, tetapi komunitas, objek kepercayaan, dan tata ritual berbeda.",
+        "recommendation": "Pertahankan sebagai dua tradisi etnis yang berbeda; hubungkan pada tema hutan keramat dan perlindungan desa."
+      },
+      {
+        "relation_id": "SEM-026",
+        "ids": [
+          "FT-097",
+          "FT-114"
+        ],
+        "names": [
+          "羌族夬儒节",
+          "仡佬族祭山节"
+        ],
+        "classification": "mountain_veneration_theme_distinct_ethnic_rites",
+        "confidence": "high",
+        "rationale": "FT-097 merupakan 祭山会 masyarakat Qiang di Puxi, Li County, Sichuan; FT-114 merupakan ritual penghormatan dewa gunung masyarakat Gelao di berbagai komunitas, umumnya pada hari ketiga bulan ketiga lunar. Keduanya berbagi tema penghormatan gunung dan doa keselamatan/panen, tetapi berbeda etnis, lokasi, nama, dan kalender lokal.",
+        "recommendation": "Pertahankan sebagai dua tradisi berbeda; catat kesamaan tema tanpa menyatukan identitas."
       }
     ],
     "conclusion": {
       "additional_high_confidence_duplicates_confirmed": 0,
       "parent_or_local_variant_relations": 5,
-      "similar_but_distinct_relations": 14,
-      "note": "Audit semantik bertahap tidak menemukan duplikasi identitas baru pada kelompok yang baru diperiksa. Hubungan tambahan terutama berupa pekan kuil lokal dengan figur penghormatan sama, tradisi lampion pada kalender yang sama, serta satu hubungan figur 陈靖姑/陈十四娘娘 yang perlu ditautkan tanpa menyatukan cakupan ritual."
+      "similar_but_distinct_relations": 21,
+      "note": "Penyisiran lanjutan pada tradisi penghormatan ovoo, pertemuan lagu rakyat, kalender agraris Pai Yao, panen baru, hutan keramat, dan penghormatan gunung tidak menghasilkan duplikasi identitas baru. Beberapa hubungan merupakan pasangan fase dalam satu siklus lokal atau kesamaan tema lintas etnis; semuanya dipertahankan sebagai entri terpisah dengan relasi yang jelas."
     },
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
       "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
       "Kelompok yang belum diperiksa mendalam tetap harus dibandingkan saat kandidat baru ditemukan.",
-      "Hubungan identitas figur keagamaan dapat memiliki variasi penamaan dan tradisi lokal; catatan relasi tidak berarti semua ritual atau festival merupakan satu peristiwa yang sama."
+      "Hubungan identitas figur keagamaan dapat memiliki variasi penamaan dan tradisi lokal; catatan relasi tidak berarti semua ritual atau festival merupakan satu peristiwa yang sama.",
+      "Hubungan tematik seperti panen baru, hutan keramat, penghormatan gunung, dan pertemuan nyanyian menunjukkan kesamaan fungsi budaya, bukan bukti bahwa tradisi tersebut memiliki asal-usul atau identitas yang sama."
     ]
   }
 }
