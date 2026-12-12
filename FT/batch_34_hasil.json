@@ -1,0 +1,491 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-166",
+      "kategori": "FT",
+      "hanzi": "贵德六月庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "guì dé liù yuè miào huì",
+      "arti_harfiah": "Pekan Kuil Bulan Keenam Guide",
+      "makna": "Perayaan rakyat di Kabupaten Guide, Prefektur Otonom Tibet Hainan, Qinghai, yang mempertemukan tradisi penghormatan kepada Erlang Shen dan Wenchang Shen. Dua komunitas desa membawa arca dalam arak-arakan menuju tempat pertemuan bersama; kegiatan juga mencakup pertunjukan, perdagangan, dan nyanyian rakyat.",
+      "asal_usul": "Tradisi ini berkembang sejak masa Dinasti Ming setelah komunitas pendatang dari Hezhou menetap di Guide dan membangun kuil untuk dewa-dewa yang mereka bawa. Dalam perjalanan waktu, masyarakat Tibet setempat turut menerima dan mengembangkan penghormatan terhadap figur-figur tersebut. Catatan warisan budaya takbenda Tiongkok menjelaskan proses percampuran budaya ini.",
+      "contoh": [
+        {
+          "hanzi": "贵德六月庙会是当地重要的民俗活动。",
+          "pinyin": "guì dé liù yuè miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Ini adalah kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加传统的巡游和表演。",
+          "pinyin": "rén men cān jiā chuán tǒng de xún yóu hé biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起庆祝。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qìng zhù",
+          "id": "Selama perayaan, masyarakat merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "六月庙会",
+          "pinyin": "liù yuè miào huì",
+          "id": "Pekan kuil yang diselenggarakan pada bulan keenam lunar."
+        },
+        {
+          "hanzi": "神轿",
+          "pinyin": "shén jiào",
+          "id": "Tandu yang membawa arca atau simbol dewa dalam prosesi."
+        },
+        {
+          "hanzi": "拉伊",
+          "pinyin": "lā yī",
+          "id": "Genre nyanyian rakyat yang dikenal di Qinghai."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan merupakan rentang tetap, bukan satu hari tunggal: 六月十九至六月二十五. Kegiatan utama melibatkan Zhou Tun di Changmu dan Liu Tun di Hexi, Kabupaten Guide. Karena merupakan rentang beberapa hari, tanggal_lunar dibiarkan null; jangan mereduksinya menjadi satu tanggal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（贵德六月庙会）: https://www.ihchina.cn/project_details/23886.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Setiap tahun pada tanggal 19–25 bulan keenam kalender lunar Tiongkok.",
+      "asal_usul_legenda": "Kepercayaan lokal mengaitkan perayaan dengan perlindungan Erlang Shen dan Wenchang Shen. Penjelasan ini menggambarkan keyakinan komunitas, bukan pernyataan tentang keberadaan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Arca Erlang Shen dan Wenchang Shen dikeluarkan dari kuil masing-masing untuk memulai rangkaian upacara.",
+          "daerah": "Zhou Tun dan Liu Tun, Kabupaten Guide, Qinghai"
+        },
+        {
+          "kegiatan": "Rombongan membawa tandu, panji, payung kuning, serta alat musik dalam prosesi antarkuil.",
+          "daerah": "Jalur desa Zhou Tun dan Liu Tun"
+        },
+        {
+          "kegiatan": "Kedua rombongan bertemu di lokasi utama dan melakukan pertunjukan serta penghormatan bersama.",
+          "daerah": "Taman tepi sungai Guide, Qinghai"
+        },
+        {
+          "kegiatan": "Selama pekan perayaan berlangsung pasar rakyat, pertunjukan drama dewa, dan nyanyian La Yi serta Hua'er.",
+          "daerah": "Kabupaten Guide, Qinghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "狗浇尿",
+          "pinyin": "gǒu jiāo niào",
+          "id": "Roti pipih goreng khas Qinghai; nama lokalnya unik dan tidak berarti bahan makanan tersebut berkaitan dengan anjing.",
+          "daerah": "Qinghai"
+        },
+        {
+          "hanzi": "青海酿皮",
+          "pinyin": "qīng hǎi niàng pí",
+          "id": "Makanan berbahan tepung dengan tekstur kenyal, disajikan bersama saus cuka dan cabai.",
+          "daerah": "Qinghai"
+        },
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "Daging kambing atau domba rebus yang disantap dengan tangan; populer di wilayah Qinghai dan sekitarnya.",
+          "daerah": "Qinghai dan kawasan barat laut Tiongkok"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini memperlihatkan bagaimana tradisi keagamaan yang dibawa pendatang dapat berinteraksi dengan komunitas setempat dan membentuk kebudayaan bersama. Prosesi kolektif juga memperkuat hubungan antardesa.",
+      "variasi_daerah": "Khusus Guide, Qinghai. Perpaduan tradisi Han dan Tibet di sini tidak boleh dianggap mewakili semua komunitas Tibet atau semua pekan kuil di Qinghai."
+    },
+    {
+      "id": "FT-167",
+      "kategori": "FT",
+      "hanzi": "茶园游会",
+      "hanzi_tradisional": null,
+      "pinyin": "chá yuán yóu huì",
+      "arti_harfiah": "Pawai Perayaan Chayuan",
+      "makna": "Perayaan rakyat di Kota Chashan, Dongguan, Guangdong, yang juga dikenal sebagai Chashan Dongyue Temple Fair. Kegiatan utamanya adalah arak-arakan dewa dan kelompok seni rakyat, dengan prosesi yang menampilkan tokoh cerita, barisan musik, barongsai, serta ritual komunitas.",
+      "asal_usul": "Catatan lokal menyebut perayaan ini sebagai 三月赛会 (pertemuan perayaan bulan ketiga). Tradisi berpusat pada penghormatan kepada Dongyue Dadi dan berkembang sebagai kegiatan bersama antarkampung di kawasan Chashan. Sumber warisan budaya takbenda menguraikan rangkaian prosesi dan kelompok peserta.",
+      "contoh": [
+        {
+          "hanzi": "茶园游会是当地重要的民俗活动。",
+          "pinyin": "chá shān yóu huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Ini adalah kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加传统的巡游和表演。",
+          "pinyin": "rén men cān jiā chuán tǒng de xún yóu hé biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起庆祝。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qìng zhù",
+          "id": "Selama perayaan, masyarakat merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "游会",
+          "pinyin": "yóu huì",
+          "id": "Perayaan rakyat yang berbentuk prosesi atau pawai."
+        },
+        {
+          "hanzi": "扮会",
+          "pinyin": "bàn huì",
+          "id": "Bagian prosesi ketika peserta memerankan tokoh atau cerita."
+        },
+        {
+          "hanzi": "走菩萨",
+          "pinyin": "zǒu pú sà",
+          "id": "Prosesi membawa arca atau tandu dewa melewati komunitas."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Masa perayaan tradisional berlangsung empat hari, dari 三月二十五 sampai 三月二十八. Ini adalah rentang tanggal lunar, bukan satu tanggal tunggal. Prosesi dan kelompok peserta berasal dari kawasan Chashan, Dongguan; jangan digeneralisasi ke seluruh Guangdong.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（茶园游会）: https://www.ihchina.cn/search_result/startdate/order.html/order/0/p/816.html ; 中国非物质文化遗产网, 国家级非遗项目相关名录: https://www.ihchina.cn/project_details/15120/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十五至三月二十八",
+      "tanggal_masehi_kira_kira": "Tanggal 25–28 bulan ketiga kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kepercayaan setempat menempatkan Dongyue Dadi sebagai figur utama penghormatan. Kisah keagamaan yang menyertainya merupakan bagian dari tradisi masyarakat, bukan fakta sejarah yang dapat diverifikasi secara literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Panitia menyusun urutan rombongan dan perlengkapan prosesi di depan balai marga Lin.",
+          "daerah": "Shangbu, Kota Chashan, Dongguan"
+        },
+        {
+          "kegiatan": "Anak-anak dan remaja mengenakan kostum untuk memerankan tokoh cerita dalam barisan prosesi.",
+          "daerah": "Desa-desa di Chashan, Dongguan"
+        },
+        {
+          "kegiatan": "Rombongan dewa, barisan sipil dan militer, naga, singa, serta kelompok cerita berjalan melewati komunitas.",
+          "daerah": "Kawasan Chashan, Dongguan"
+        },
+        {
+          "kegiatan": "Sebagian peserta membawa tandu arca dalam prosesi lari yang menjadi salah satu ciri khas perayaan.",
+          "daerah": "Rute pawai di Chashan, Dongguan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "烧鹅",
+          "pinyin": "shāo é",
+          "id": "Angsa panggang gaya Kanton yang populer di Guangdong; bukan sajian ritual wajib perayaan.",
+          "daerah": "Dongguan dan Guangdong"
+        },
+        {
+          "hanzi": "腊味饭",
+          "pinyin": "là wèi fàn",
+          "id": "Nasi dengan daging awetan gaya Kanton, lazim dijumpai dalam kuliner setempat.",
+          "daerah": "Dongguan dan Guangdong"
+        },
+        {
+          "hanzi": "糖不甩",
+          "pinyin": "táng bù shuǎi",
+          "id": "Kudapan bola ketan dengan sirup gula dan taburan kacang; dikenal di wilayah Guangdong.",
+          "daerah": "Dongguan, Guangdong"
+        }
+      ],
+      "makna_filosofis": "Prosesi menghubungkan penghormatan keagamaan, identitas kampung, seni pertunjukan, dan partisipasi lintas generasi. Pembagian peran antarrombongan menunjukkan pentingnya organisasi komunitas dalam menjaga tradisi.",
+      "variasi_daerah": "茶园游会 adalah tradisi khusus Chashan, Dongguan. Jangan menyamakannya dengan 泰山东岳庙会 di Shandong atau 东岳庙庙会 di Beijing."
+    },
+    {
+      "id": "FT-168",
+      "kategori": "FT",
+      "hanzi": "圣堂庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "shèng táng miào huì",
+      "arti_harfiah": "Pekan Kuil Shengtang",
+      "makna": "Tradisi pekan kuil di kawasan Danau Yangcheng, Distrik Xiangcheng, Suzhou, Jiangsu, yang berpusat pada penghormatan kepada Dongyue Dadi. Kuil-kuil dari desa sekitar mengirimkan kontribusi dan rombongan untuk perayaan bersama, yang mencakup prosesi, upacara penghormatan, dan hiburan rakyat.",
+      "asal_usul": "Menurut catatan lokal《相城小志》, kebiasaan ini telah berlangsung sejak awal masa Jiajing pada Dinasti Ming. Kuil-kuil di sekitar Suzhou, Kunshan, Changshu, Shanghai, dan Wuxi kemudian ikut merespons perayaan di Kuil Shengtang. Kegiatan tersebut dikenal sebagai 春会 dan berlangsung selama tiga hari.",
+      "contoh": [
+        {
+          "hanzi": "圣堂庙会是当地重要的民俗活动。",
+          "pinyin": "shèng táng miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Ini adalah kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加传统的巡游和表演。",
+          "pinyin": "rén men cān jiā chuán tǒng de xún yóu hé biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起庆祝。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qìng zhù",
+          "id": "Selama perayaan, masyarakat merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春会",
+          "pinyin": "chūn huì",
+          "id": "Pertemuan atau perayaan musim semi."
+        },
+        {
+          "hanzi": "会班",
+          "pinyin": "huì bān",
+          "id": "Kelompok terorganisasi yang menyelenggarakan pertunjukan atau prosesi."
+        },
+        {
+          "hanzi": "东岳大帝",
+          "pinyin": "dōng yuè dà dì",
+          "id": "Figur dewa yang dihormati dalam tradisi Dongyue."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Catatan sumber menyebut kegiatan dimulai pada sore hari 三月二十七 dan berlanjut hingga pagi 三月二十八; keseluruhan pekan kuil berlangsung sekitar tiga hari. Tanggal lunar menunjukkan rentang kegiatan yang terdokumentasi, bukan klaim bahwa semua aktivitas hanya berlangsung dua hari.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（圣堂庙会）: https://www.ihchina.cn/search_result/order/1/p/1910.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月二十七至三月二十八",
+      "tanggal_masehi_kira_kira": "Puncak kegiatan berlangsung pada malam tanggal 27 hingga pagi tanggal 28 bulan ketiga lunar; rentang Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Penghormatan kepada Dongyue Dadi merupakan inti kepercayaan komunitas. Cerita religius terkait figur tersebut disajikan sebagai tradisi lokal, bukan sebagai fakta empiris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Kelompok dari kuil-kuil desa mengirimkan kontribusi dan rombongan untuk merayakan hari Dongyue Dadi.",
+          "daerah": "Kawasan Danau Yangcheng, Distrik Xiangcheng, Suzhou"
+        },
+        {
+          "kegiatan": "Kelompok seni atau 会班 melakukan prosesi dan pertunjukan terorganisasi.",
+          "daerah": "Kuil Shengtang dan desa-desa sekitar, Suzhou"
+        },
+        {
+          "kegiatan": "Warga mengikuti upacara penghormatan dan kegiatan sosial selama rangkaian perayaan.",
+          "daerah": "Kuil Shengtang, Suzhou"
+        },
+        {
+          "kegiatan": "Pertemuan rakyat menyediakan hiburan dan kesempatan berkumpul bagi komunitas lintas desa.",
+          "daerah": "Kawasan Danau Yangcheng, Suzhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "苏式糕团",
+          "pinyin": "sū shì gāo tuán",
+          "id": "Aneka kudapan tepung beras khas Suzhou; jenis dan penyajiannya mengikuti musim.",
+          "daerah": "Suzhou, Jiangsu"
+        },
+        {
+          "hanzi": "阳澄湖大闸蟹",
+          "pinyin": "yáng chéng hú dà zhá xiè",
+          "id": "Kepiting berbulu dari Danau Yangcheng yang terkenal; bukan makanan wajib pekan kuil.",
+          "daerah": "Danau Yangcheng, Suzhou"
+        },
+        {
+          "hanzi": "松鼠桂鱼",
+          "pinyin": "sōng shǔ guì yú",
+          "id": "Hidangan ikan berbentuk khas dengan saus asam manis, terkenal dalam kuliner Suzhou.",
+          "daerah": "Suzhou, Jiangsu"
+        }
+      ],
+      "makna_filosofis": "Pekan kuil ini memperlihatkan jaringan hubungan antarkomunitas yang terbentuk melalui ritual bersama. Pertukaran antardesa dan partisipasi publik menjadikan tradisi sebagai ruang solidaritas regional.",
+      "variasi_daerah": "Khusus Kuil Shengtang di kawasan Danau Yangcheng, Suzhou. Sumber menempatkannya dalam jejaring kuil di wilayah Jiangnan; jadwal dan praktiknya tidak otomatis sama dengan pekan kuil lain."
+    },
+    {
+      "id": "FT-169",
+      "kategori": "FT",
+      "hanzi": "天成观庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "tiān chéng guàn miào huì",
+      "arti_harfiah": "Pekan Kuil Tianchengguan",
+      "makna": "Perayaan rakyat di Tianchengguan, Chaoyang, Liaoning, yang berawal dari penghormatan kepada Sun Simiao, tokoh yang dihormati sebagai Yaowang atau Raja Obat. Dalam perkembangannya, kegiatan meluas menjadi perayaan yang memadukan musik, tari, seni rupa, olahraga rakyat, dan akrobat.",
+      "asal_usul": "Tradisi ini bermula pada awal Dinasti Qing sebagai perayaan yang berkaitan dengan hari kelahiran Sun Simiao. Sumber warisan budaya takbenda mencatat perubahan jadwal dan bentuk kegiatan: dari pertemuan sekitar tanggal 28 bulan keempat lunar menjadi kegiatan yang kini sering dikaitkan dengan Festival Lentera.",
+      "contoh": [
+        {
+          "hanzi": "天成观庙会是当地重要的民俗活动。",
+          "pinyin": "tiān chéng guàn miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Ini adalah kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加传统的巡游和表演。",
+          "pinyin": "rén men cān jiā chuán tǒng de xún yóu hé biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起庆祝。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qìng zhù",
+          "id": "Selama perayaan, masyarakat merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "天成观",
+          "pinyin": "tiān chéng guàn",
+          "id": "Nama kuil yang menjadi pusat tradisi di Chaoyang."
+        },
+        {
+          "hanzi": "药王",
+          "pinyin": "yào wáng",
+          "id": "Sebutan kehormatan bagi figur yang dihormati sebagai pelindung pengobatan."
+        },
+        {
+          "hanzi": "孙思邈",
+          "pinyin": "sūn sī miǎo",
+          "id": "Tokoh sejarah Tiongkok yang dihormati dalam tradisi pengobatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber mencatat dua tahap penanggalan: dahulu sekitar 四月二十八, kemudian berkembang menjadi perayaan sekitar 正月十五. Karena praktik berubah menurut periode dan jadwal modern perlu dikonfirmasi untuk tiap edisi, tanggal_lunar diisi null agar tidak memberi satu tanggal tetap yang menyesatkan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（天成观庙会）: https://www.ihchina.cn/search_result/startdate/order.html/order/0/p/816.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Secara historis sekitar tanggal 28 bulan keempat lunar; dalam perkembangan modern kegiatan bergeser dan dapat diselenggarakan sekitar Festival Lentera (tanggal 15 bulan pertama lunar).",
+      "asal_usul_legenda": "Sun Simiao dihormati dalam tradisi rakyat sebagai Yaowang. Hubungan antara figur tersebut dan perlindungan kesehatan merupakan keyakinan keagamaan serta folklor, bukan pengganti penjelasan medis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Masyarakat mengadakan penghormatan kepada Yaowang sebagai pusat tradisi kuil.",
+          "daerah": "Tianchengguan, Chaoyang, Liaoning"
+        },
+        {
+          "kegiatan": "Kelompok musik rakyat memainkan musik tradisional selama kegiatan.",
+          "daerah": "Kawasan pekan kuil Tianchengguan, Chaoyang"
+        },
+        {
+          "kegiatan": "Pertunjukan tari, seni rupa, dan permainan atau kompetisi rakyat diselenggarakan bagi pengunjung.",
+          "daerah": "Chaoyang, Liaoning"
+        },
+        {
+          "kegiatan": "Akrobat dan pertunjukan rakyat menjadi bagian dari perkembangan pekan kuil sebagai perayaan publik.",
+          "daerah": "Tianchengguan dan kawasan sekitarnya, Chaoyang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "喀左陈醋",
+          "pinyin": "kā zuǒ chén cù",
+          "id": "Cuka tua khas wilayah Kazuo yang digunakan sebagai bumbu; bukan bagian ritual kuil.",
+          "daerah": "Kazuo, Chaoyang, Liaoning"
+        },
+        {
+          "hanzi": "凌源豆腐丝",
+          "pinyin": "líng yuán dòu fu sī",
+          "id": "Olahan tahu berbentuk irisan tipis yang dikenal di kawasan Chaoyang.",
+          "daerah": "Lingyuan, Chaoyang, Liaoning"
+        },
+        {
+          "hanzi": "小米粥",
+          "pinyin": "xiǎo mǐ zhōu",
+          "id": "Bubur millet yang umum dalam tradisi makan wilayah timur laut Tiongkok.",
+          "daerah": "Liaoning dan timur laut Tiongkok"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menunjukkan bagaimana pusat penghormatan keagamaan dapat berkembang menjadi ruang seni dan pertemuan masyarakat. Figur Yaowang menghubungkan tradisi rakyat dengan harapan akan kesehatan, sementara kegiatan publik memperluas fungsi sosialnya.",
+      "variasi_daerah": "Khusus Tianchengguan di Chaoyang, Liaoning. Pergeseran waktu dan bentuk kegiatan harus dibaca sebagai sejarah lokal, bukan pola umum semua pekan kuil di Tiongkok."
+    },
+    {
+      "id": "FT-170",
+      "kategori": "FT",
+      "hanzi": "厂甸庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "chǎng diàn miào huì",
+      "arti_harfiah": "Pekan Kuil Changdian",
+      "makna": "Pekan rakyat Tahun Baru Imlek di kawasan Liulichang, Beijing, yang berkembang dari kegiatan pemujaan dan pasar kuil menjadi pertemuan budaya dan perdagangan. Ciri khasnya adalah 文市, yakni pasar budaya yang menampilkan buku, kaligrafi, lukisan, alat tulis, kerajinan, serta kegiatan rakyat bernuansa Beijing.",
+      "asal_usul": "Tradisi ini bermula pada masa Jiajing Dinasti Ming, berkembang pesat pada masa Kangxi dan Qianlong Dinasti Qing. Pada 1918, jadwalnya ditetapkan pada tanggal 1–15 bulan pertama lunar. Perayaan sempat beberapa kali terhenti dan dipulihkan kembali pada 2001 setelah jeda panjang.",
+      "contoh": [
+        {
+          "hanzi": "厂甸庙会是当地重要的民俗活动。",
+          "pinyin": "chǎng diàn miào huì shì dāng dì zhòng yào de mín sú huó dòng",
+          "id": "Ini adalah kegiatan adat penting di daerah setempat."
+        },
+        {
+          "hanzi": "人们参加传统的巡游和表演。",
+          "pinyin": "rén men cān jiā chuán tǒng de xún yóu hé biǎo yǎn",
+          "id": "Masyarakat mengikuti prosesi dan pertunjukan tradisional."
+        },
+        {
+          "hanzi": "节日期间大家一起庆祝。",
+          "pinyin": "jié rì qī jiān dà jiā yì qǐ qìng zhù",
+          "id": "Selama perayaan, masyarakat merayakannya bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "厂甸",
+          "pinyin": "chǎng diàn",
+          "id": "Nama kawasan bersejarah di Beijing yang menjadi pusat pekan kuil."
+        },
+        {
+          "hanzi": "文市",
+          "pinyin": "wén shì",
+          "id": "Pasar budaya yang berfokus pada buku, seni, dan benda budaya."
+        },
+        {
+          "hanzi": "琉璃厂",
+          "pinyin": "liú lí chǎng",
+          "id": "Kawasan bersejarah perdagangan buku dan seni di Beijing."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Periode tradisionalnya adalah 正月初一至正月十五. Bentuk modern tidak selalu memakai seluruh periode atau semua lokasi historis; jadwal dan area kegiatan harus diperiksa per edisi. Jangan menganggap durasi historis otomatis berlaku setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 厂甸庙会: https://www.ihchina.cn/project_details/15000/ ; 中国非物质文化遗产网, 细说春节传统习俗: https://www.ihchina.cn/project_details/10144.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初一至正月十五",
+      "tanggal_masehi_kira_kira": "Tanggal 1–15 bulan pertama kalender lunar Tiongkok; penyelenggaraan modern dapat membatasi lokasi dan hari kegiatan.",
+      "asal_usul_legenda": "Tidak ada satu legenda pendiri yang perlu diperlakukan sebagai fakta. Identitas pekan kuil ini terutama terbentuk melalui sejarah pasar, kegiatan keagamaan, perdagangan buku, dan budaya perkotaan Beijing.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengunjungi kawasan pasar untuk berbelanja dan menikmati suasana Tahun Baru Imlek.",
+          "daerah": "Liulichang, Distrik Xicheng, Beijing"
+        },
+        {
+          "kegiatan": "Pedagang dan toko budaya memamerkan buku, kaligrafi, lukisan, serta benda seni tradisional.",
+          "daerah": "Jalan Timur dan Barat Liulichang, Beijing"
+        },
+        {
+          "kegiatan": "Pameran dan demonstrasi seni rakyat memperkenalkan kerajinan serta warisan budaya dari berbagai daerah.",
+          "daerah": "Kawasan Changdian dan Liulichang, Beijing"
+        },
+        {
+          "kegiatan": "Kegiatan budaya dan pasar barang tahun baru menjadi ruang pertemuan keluarga serta pengunjung kota.",
+          "daerah": "Kawasan bersejarah Xicheng, Beijing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京糖葫芦",
+          "pinyin": "běi jīng táng hú lu",
+          "id": "Buah yang dilapisi gula karamel, jajanan jalanan yang dikenal di Beijing.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "驴打滚",
+          "pinyin": "lǘ dǎ gǔn",
+          "id": "Kudapan tepung ketan berisi pasta kacang merah dan dilapisi tepung kedelai.",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "豌豆黄",
+          "pinyin": "wān dòu huáng",
+          "id": "Penganan manis berbahan kacang polong kuning yang dikenal dalam kuliner Beijing.",
+          "daerah": "Beijing"
+        }
+      ],
+      "makna_filosofis": "Changdian memperlihatkan pergeseran fungsi pekan kuil dari ruang ritual dan pasar menjadi ruang pertukaran pengetahuan serta kebudayaan. Perpaduan kegiatan komersial dan seni memperlihatkan karakter kota Beijing yang menggabungkan kehidupan sehari-hari dengan tradisi.",
+      "variasi_daerah": "Khusus kawasan Changdian–Liulichang di Beijing. Pekan kuil lain di Beijing, seperti 妙峰山庙会, memiliki pusat ritual, sejarah, dan bentuk kegiatan yang berbeda."
+    }
+  ]
+}
