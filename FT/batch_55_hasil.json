@@ -10,7 +10,7 @@
       "pinyin": "tè mào kè jié",
       "arti_harfiah": "Festival Besar Pandai Besi",
       "makna": "特懋克 adalah perayaan terpenting masyarakat Jino di Xishuangbanna, Yunnan. Nama ini dijelaskan sebagai “festival pandai besi besar” dan memperingati arti penting pengetahuan serta penggunaan perkakas besi dalam kehidupan masyarakat. Perayaan juga menandai pergantian tahun dan datangnya musim persiapan pertanian.",
-      "asal_usul": "Menurut dokumentasi warisan budaya takbenda Tiongkok, dahulu tanggal festival ditentukan tiap desa berdasarkan keadaan alam oleh tetua yang disebut 卓巴. Tradisi tiga hari berpusat pada penghormatan terhadap genderang besar, rumah pandai besi, dan persiapan bercocok tanam. Pemerintah daerah kemudian menetapkan 6–8 Februari sebagai tanggal perayaan modern.",
+      "asal_usul": "Menurut dokumentasi warisan budaya takbenda Tiongkok, dahulu tanggal festival ditentukan tiap desa berdasarkan keadaan alam oleh tetua yang disebut 卓巴. Tradisi tiga hari berpusat pada penghormatan terhadap genderang besar, bengkel dan dewa pandai besi, serta persiapan bercocok tanam. Pemerintah daerah kemudian menetapkan 6–8 Februari sebagai tanggal perayaan modern.",
       "contoh": [
         {
           "hanzi": "特懋克节是基诺族最重要的传统节日。",
@@ -51,37 +51,33 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Rincian tiga hari: hari pertama祭鼓, hari kedua祭铁房, hari ketiga备耕. Tanggal tradisional dahulu tidak seragam; 6–8 Februari adalah penetapan modern. Upacara penyembelihan hewan disebut dalam sebagian dokumentasi lama, tetapi tidak dijadikan gambaran universal semua desa masa kini.",
+      "catatan": "Rangkaian tradisional tiga hari meliputi 祭大鼓, 祭铁匠房和铁匠神, serta 备耕. Tanggal tradisional dahulu dipilih tiap desa berdasarkan keadaan alam; 6–8 Februari merupakan jadwal perayaan modern. Penyebutan penyembelihan hewan dalam sebagian dokumentasi lama tidak boleh dianggap sebagai praktik wajib semua desa masa kini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网《特懋克节》https://www.ihchina.cn/project_details/26013.html；云南省民族宗教事务委员会《西双版纳州各族同胞欢庆“特懋克”节》https://mzzj.yn.gov.cn/html/2026/difangdongtai_0209/4062660.html；国家民委《基诺族风俗习惯》https://www.neac.gov.cn/seac/ztzl/jnz/fsxg.shtml",
+      "sumber_ref": "中国非物质文化遗产网《特懋克节》https://www.ihchina.cn/project_details/23613/；云南省民族宗教事务委员会《西双版纳州各族同胞欢庆“特懋克”节》https://mzzj.yn.gov.cn/html/2026/difangdongtai_0209/4062660.html；国家民委《基诺族风俗习惯》https://www.neac.gov.cn/seac/ztzl/jnz/fsxg.shtml",
       "keyakinan": "yakin",
-      "tanggal_lunar": "传统上按村寨物候择日；现代通常为公历2月6日至8日",
-      "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Perayaan modern biasanya 6–8 Februari; tanggal tradisional dipilih tiap desa berdasarkan keadaan alam dan dapat berbeda.",
+      "asal_usul_legenda": "Dalam tradisi kepercayaan masyarakat Jino, 列捏 dikaitkan dengan figur dewa pandai besi yang dihormati dalam rangkaian 特懋克. Kisah ini dicatat sebagai tradisi kepercayaan setempat, bukan fakta sejarah yang telah dibuktikan secara independen.",
       "adat_dan_kegiatan": [
-        "第一天举行祭大鼓仪式（hari pertama mengadakan ritual penghormatan genderang besar）",
-        "第二天祭祀铁匠房和铁匠神（hari kedua memberi penghormatan kepada bengkel dan dewa pandai besi）",
-        "第三天举行备耕仪式，祈求丰收（hari ketiga mengadakan ritual persiapan pertanian dan memohon panen baik）",
-        "举行大鼓舞、打铁舞等传统歌舞（menampilkan tarian genderang besar dan tarian pandai besi）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "糯米饭",
-          "pinyin": "nuò mǐ fàn",
-          "id": "Nasi ketan sebagai makanan yang dikenal dalam perjamuan masyarakat setempat; bukan hidangan wajib yang dibuktikan untuk setiap desa."
+          "kegiatan": "祭大鼓：举行敬鼓仪式，体现木鼓在社区生活中的重要地位。",
+          "daerah": "基诺族社区；云南省西双版纳州"
         },
         {
-          "hanzi": "牛肉",
-          "pinyin": "niú ròu",
-          "id": "Daging sapi yang disebut dalam beberapa catatan perayaan; bentuk penyajiannya dapat berbeda."
+          "kegiatan": "祭铁匠房和铁匠神：向铁匠房及铁匠神表达敬意。",
+          "daerah": "基诺族社区；云南省西双版纳州"
         },
         {
-          "hanzi": "竹笋",
-          "pinyin": "zhú sǔn",
-          "id": "Rebung, salah satu hasil pangan lokal yang juga dijual dalam kegiatan festival masa kini."
+          "kegiatan": "备耕：举行与春耕准备和祈求丰收有关的活动。",
+          "daerah": "基诺族社区；云南省西双版纳州"
+        },
+        {
+          "kegiatan": "举行大鼓舞、打铁舞等传统歌舞。",
+          "daerah": "基诺族社区；云南省西双版纳州"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Festival ini mengingatkan masyarakat pada keterampilan teknologi yang mengubah kehidupan sehari-hari, sekaligus menghubungkan penghormatan terhadap leluhur dengan persiapan kerja pertanian.",
       "variasi_daerah": "Berpusat pada masyarakat Jino di Jinuoshan, Jinghong, Prefektur Otonom Dai Xishuangbanna, Yunnan. Pelaksanaan dan tanggal historis berbeda antardesa; perayaan modern cenderung dipusatkan pada 6–8 Februari."
     },
@@ -93,12 +89,12 @@
       "pinyin": "pàn cūn dēng huì",
       "arti_harfiah": "Festival Lampion Pan Village",
       "makna": "泮村灯会 adalah tradisi arak-arakan lampion di Desa Pan, Kota Shuikou, Kaiping, Guangdong. Tiga lampion bunga besar diarak mengelilingi puluhan desa dengan iringan barongsai, liong, genderang, dan bendera. Festival ini menjadi sarana doa keselamatan dan kemakmuran serta memperkuat ikatan antardesa.",
-      "asal_usul": "Menurut catatan pemerintah Kaiping, tradisi ini bermula pada masa Dinasti Ming dan pertama kali diselenggarakan pada 1464. Kisah tentang lampion dan suara gaduh untuk membangunkan singa penjaga desa merupakan legenda asal-usul yang menjelaskan makna simbolis perayaan, bukan fakta sejarah yang dapat diverifikasi secara independen. Festival ini masuk daftar warisan budaya takbenda nasional pada 2008.",
+      "asal_usul": "Menurut catatan pemerintah Kaiping, tradisi ini telah berlangsung sejak masa Dinasti Ming dan catatan setempat mengaitkan penyelenggaraannya dengan tahun 1464. Festival ini masuk daftar warisan budaya takbenda nasional pada 2008. Jadwal tanggal tradisional 正月十三 dibedakan dari pola penyelenggaraan kegiatan besar 舞灯 yang menurut dokumentasi pemerintah berlangsung setiap tiga tahun.",
       "contoh": [
         {
-          "hanzi": "泮村灯会每年在正月十三举行。",
-          "pinyin": "pàn cūn dēng huì měi nián zài zhēng yuè shí sān jǔ xíng",
-          "id": "Festival Lampion Pan Village diadakan setiap tanggal tiga belas bulan pertama lunar."
+          "hanzi": "泮村灯会的大型舞灯活动每三年举办一次。",
+          "pinyin": "pàn cūn dēng huì de dà xíng wǔ dēng huó dòng měi sān nián jǔ bàn yí cì",
+          "id": "Kegiatan arak-arakan lampion berskala besar dalam Festival Lampion Pan Village diselenggarakan sekali setiap tiga tahun."
         },
         {
           "hanzi": "村民抬着花灯巡游村庄。",
@@ -134,38 +130,37 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Urutan upacara yang dicatat pemerintah setempat meliputi 扎灯, 送灯, 起灯, 舞灯, dan 打灯. Kisah lima gunung hewan dan singa yang tertidur harus dipahami sebagai legenda setempat. Tanggal tradisional adalah 正月十三.",
+      "catatan": "Urutan upacara yang dicatat pemerintah setempat meliputi 扎灯, 送灯, 起灯, 舞灯, dan 打灯. Tanggal tradisional adalah 正月十三. Sejak pertengahan 2000-an, kegiatan besar 舞灯 didokumentasikan berlangsung setiap tiga tahun; sumber pemerintah berbeda dalam menyebut tahun awal perubahan pola tersebut. Kisah lima gunung hewan dan singa yang tertidur merupakan legenda setempat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "开平市人民政府《泮村灯会》https://www.kaiping.gov.cn/kpszfw/xwdt/ttxw/content/post_2790435.html；中国非物质文化遗产网《灯会（泮村灯会）》https://www.ihchina.cn/project_details/15111.html；开平市图书馆《泮村灯会》https://www.kaiping.gov.cn/kpswhgdlytyj/kptsg/btwh/kpfwzwhyc/content/post_2334557.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十三",
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
+      "asal_usul_legenda": "Menurut legenda setempat, kisah lampion dan suara gaduh yang membangunkan singa penjaga desa menjelaskan makna simbolis arak-arakan. Kisah ini merupakan legenda masyarakat, bukan catatan sejarah yang dapat diverifikasi secara independen.",
       "adat_dan_kegiatan": [
-        "扎制三个大型花灯（membuat tiga lampion bunga berukuran besar）",
-        "正月十二将花灯送至祖祠供奉（pada tanggal dua belas bulan pertama lunar, mengantar lampion ke balai leluhur）",
-        "正月十三举行起灯仪式并祭拜祖先（pada tanggal tiga belas mengadakan upacara mengangkat lampion dan menghormati leluhur）",
-        "由龙狮队伍陪同花灯巡游四十多个村庄（arak-arakan lampion mengunjungi lebih dari empat puluh desa dengan iringan liong dan barongsai）",
-        "巡游结束后举行打灯仪式，分取灯材寓意吉祥（setelah parade, bahan lampion dibagikan sebagai simbol keberuntungan）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "年糕",
-          "pinyin": "nián gāo",
-          "id": "Kue beras ketan yang lazim pada perayaan Tahun Baru di Tiongkok selatan; tidak dipastikan sebagai sajian khusus festival ini."
+          "kegiatan": "扎灯：制作三个大型花灯。",
+          "daerah": "泮村及开平市水口镇"
         },
         {
-          "hanzi": "糖果",
-          "pinyin": "táng guǒ",
-          "id": "Permen yang umum disajikan kepada tamu pada perayaan."
+          "kegiatan": "送灯：正月十二将花灯送至祖祠供奉。",
+          "daerah": "泮村及开平市水口镇"
         },
         {
-          "hanzi": "茶",
-          "pinyin": "chá",
-          "id": "Teh untuk menjamu tamu dan peserta; bukan makanan ritual khusus."
+          "kegiatan": "起灯：正月十三举行起灯仪式并祭拜祖先。",
+          "daerah": "泮村及开平市水口镇"
+        },
+        {
+          "kegiatan": "舞灯：由龙狮队伍陪同花灯巡游周边村庄。",
+          "daerah": "泮村及开平市水口镇"
+        },
+        {
+          "kegiatan": "打灯：巡游结束后举行打灯仪式，并按传统分取灯材以寓吉祥。",
+          "daerah": "泮村及开平市水口镇"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Arak-arakan lampion menjadi lambang doa keselamatan dan kesejahteraan. Kegiatan bersama dari persiapan hingga parade mempererat kerja sama antardesa dan menjaga kesinambungan tradisi.",
       "variasi_daerah": "Berpusat di Pan Village, Shuikou, Kaiping, Jiangmen, Guangdong. Tiga lampion besar dan rute parade dapat disesuaikan menurut pengaturan komunitas dan penyelenggara."
     },
@@ -223,30 +218,33 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "浙江省地方志《品读三门——民俗三门》https://dfz.zj.gov.cn/zlyz/ossfs/h5/DQ-K-331000-2021-001-0503/files/basic-html/page15.html；浙江省社会科学界联合会《寻味二十四节气·冬至》https://www.zjskw.gov.cn/art/2024/8/15/art_1229516293_60162.html；台州市委党史研究室《三门亭旁镇杨家村入选省级民俗村》https://tzsz.zjtz.gov.cn/art/2023/6/21/art_1229142710_58905354.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "冬至（冬季至日；公历通常为12月21日至23日之间）",
-      "tanggal_masehi_kira_kira": null,
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "冬至，通常在公历12月21日至23日之间，具体日期随年份变化。",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "冬至前一天到山中取长流水（sehari sebelum Dongzhi mengambil air yang mengalir terus dari mata air pegunungan）",
-        "举行祷天、祭祖和祝寿仪式（mengadakan doa kepada langit, penghormatan leluhur, dan upacara ulang tahun）",
-        "举行敬老礼并设老人宴（memberi penghormatan kepada orang lanjut usia dan mengadakan jamuan khusus tetua）",
-        "安排祝寿戏及相关民俗表演（menyelenggarakan pertunjukan tradisional untuk memeriahkan penghormatan）"
+        {
+          "kegiatan": "冬至前一天到山中取长流水，带回用于祭祀。",
+          "daerah": "浙江省台州市三门县相关村落"
+        },
+        {
+          "kegiatan": "举行祷天、祭祖等仪式。",
+          "daerah": "浙江省台州市三门县相关村落"
+        },
+        {
+          "kegiatan": "举行敬老礼并设老人宴，向长者表达敬意。",
+          "daerah": "浙江省台州市三门县相关村落"
+        },
+        {
+          "kegiatan": "安排祝寿戏及相关民俗表演。",
+          "daerah": "浙江省台州市三门县相关村落"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "冬至圆",
           "pinyin": "dōng zhì yuán",
-          "id": "Bola atau kue bulat dari tepung beras ketan yang disantap saat Dongzhi."
-        },
-        {
-          "hanzi": "年糕",
-          "pinyin": "nián gāo",
-          "id": "Kue beras ketan yang dikenal dalam tradisi musim dingin setempat."
-        },
-        {
-          "hanzi": "鱼",
-          "pinyin": "yú",
-          "id": "Ikan sebagai bagian dari hidangan persembahan atau jamuan di sejumlah komunitas; jenisnya dapat berbeda."
+          "id": "Bola atau kue bulat dari tepung beras ketan yang disantap dalam tradisi jamuan Dongzhi.",
+          "daerah": "三门县，浙江省"
         }
       ],
       "makna_filosofis": "Ritual ini menyatukan rasa syukur kepada alam, penghormatan kepada leluhur, dan kepedulian terhadap generasi tua. Pengambilan air yang mengalir terus menjadi lambang kesinambungan keluarga.",
@@ -306,32 +304,28 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》https://www.ihchina.cn/project_details/18325.html；中国非物质文化遗产网《木鼓舞（沧源佤族木鼓舞）》https://www.ihchina.cn/project_details/12965.html",
       "keyakinan": "cukup yakin",
-      "tanggal_lunar": "佤历“格瑞月”（约相当于公历12月；具体活动依社区习惯）",
-      "tanggal_masehi_kira_kira": null,
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "约为公历12月，按佤历格瑞月及各地社区传统安排，具体日期并非统一固定。",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "在村寨中举行拉木鼓活动（mengadakan kegiatan menarik atau membawa genderang kayu di desa）",
-        "将木鼓安置或供奉于木鼓房（menempatkan dan menghormati genderang kayu di rumah genderang）",
-        "敲击木鼓并举行祭祀仪式（memukul genderang kayu dan mengadakan ritual penghormatan）",
-        "村民围绕木鼓歌场唱歌跳舞（warga bernyanyi dan menari di arena genderang kayu）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "稀饭",
-          "pinyin": "xī fàn",
-          "id": "Bubur sebagai makanan sederhana dalam jamuan komunitas; tidak dipastikan sebagai hidangan khusus festival."
+          "kegiatan": "在村寨中举行拉木鼓或共同搬运木鼓的活动。",
+          "daerah": "云南省沧源等佤族社区；各村寨做法可能不同"
         },
         {
-          "hanzi": "米饭",
-          "pinyin": "mǐ fàn",
-          "id": "Nasi sebagai makanan pokok masyarakat setempat."
+          "kegiatan": "将木鼓安置或供奉于木鼓房。",
+          "daerah": "云南省佤族社区"
         },
         {
-          "hanzi": "鸡肉",
-          "pinyin": "jī ròu",
-          "id": "Daging ayam yang umum dalam jamuan masyarakat; tidak dinyatakan sebagai persembahan wajib."
+          "kegiatan": "敲击木鼓并用于传统祭祀、传递信号或召集村民。",
+          "daerah": "云南省佤族社区"
+        },
+        {
+          "kegiatan": "围绕木鼓举行歌舞等社区活动；具体形式因村寨而异。",
+          "daerah": "云南省佤族社区"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Genderang kayu menyatukan fungsi spiritual dan sosial: menghubungkan masyarakat dengan leluhur menurut kepercayaan setempat, sekaligus menjadi sarana komunikasi dan pengumpulan warga.",
       "variasi_daerah": "Terdapat pada komunitas Wa di Yunnan, khususnya dokumentasi budaya Cangyuan. Sumber kalender budaya menyebut tradisi 木鼓节 secara umum; bentuk pertunjukan dan ritual genderang kayu bervariasi antardesa."
     },
