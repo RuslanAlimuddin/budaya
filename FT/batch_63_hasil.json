@@ -1,0 +1,536 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-311",
+      "kategori": "FT",
+      "hanzi": "泰伯庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "tài bó miào huì",
+      "arti_harfiah": "Pekan kuil Tai Bo",
+      "makna": "庙会 tahunan di Meicun, Wuxi, yang berpusat pada penghormatan kepada 泰伯 dan kegiatan pasar rakyat. Tradisi ini memadukan upacara祭祀, pertunjukan seni rakyat, pertemuan kerabat keturunan, dan aktivitas perdagangan.",
+      "asal_usul": "Tradisi berhubungan dengan kisah 泰伯 yang menurut tradisi sejarah Tiongkok mengalah dan berpindah ke Meili, lalu dikaitkan dengan pembentukan negara kuno Wu. Catatan warisan budaya menyebut kuil didirikan di bekas kediamannya pada 154 M; kegiatan penghormatan kemudian berpadu dengan pasar desa.",
+      "contoh": [
+        {
+          "hanzi": "泰伯庙会每年在梅村举行。",
+          "pinyin": "tài bó miào huì měi nián zài méi cūn jǔ xíng",
+          "id": "Pekan Kuil Taibo diadakan setiap tahun di Meicun."
+        },
+        {
+          "hanzi": "祭祀仪式是庙会的核心。",
+          "pinyin": "jì sì yí shì shì miào huì de hé xīn",
+          "id": "Upacara penghormatan merupakan inti pekan kuil."
+        },
+        {
+          "hanzi": "许多游客来这里欣赏民俗表演。",
+          "pinyin": "xǔ duō yóu kè lái zhè lǐ xīn shǎng mín sú biǎo yǎn",
+          "id": "Banyak pengunjung datang untuk menyaksikan pertunjukan tradisi rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "泰伯",
+          "pinyin": "tài bó",
+          "id": "Tokoh leluhur yang dihormati dalam tradisi Wu."
+        },
+        {
+          "hanzi": "祭祀",
+          "pinyin": "jì sì",
+          "id": "Upacara penghormatan atau persembahan."
+        },
+        {
+          "hanzi": "庙会",
+          "pinyin": "miào huì",
+          "id": "Perayaan dan pasar rakyat yang berpusat di sekitar kuil."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisionalnya tetap pada hari kesembilan bulan pertama lunar, bertepatan dengan hari kelahiran 泰伯 menurut tradisi setempat. Kegiatan modern dapat dijadwalkan menyesuaikan kalender penyelenggaraan; jangan menyamakan seluruh program kontemporer dengan susunan ritual historis.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《庙会（泰伯庙会）》https://www.ihchina.cn/project_details/15137.html；无锡市委统战部《在泰伯庙会感受中华传统文化的海内外传承》https://tzb.wuxi.gov.cn/doc/2024/02/21/4181114.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初九",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer mengisahkan 泰伯 menyerahkan hak pewarisan kepada adiknya dan berpindah ke wilayah Wu. Detail narasi tersebut perlu dibaca sebagai tradisi sejarah dan ingatan budaya; tidak semua unsur kisah pendirian negara Wu dapat dipastikan sebagai fakta arkeologis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行祭鼓三通、舞乐迎神、主祭上香等祭祀程序（mengadakan tabuhan genderang, musik penyambutan, dan persembahan dupa）",
+          "daerah": "无锡市新吴区梅村"
+        },
+        {
+          "kegiatan": "由主祭者诵读祭文并举行三献礼（pemimpin upacara membacakan teks penghormatan dan melakukan persembahan tiga tahap）",
+          "daerah": "无锡市新吴区梅村"
+        },
+        {
+          "kegiatan": "举行舞乐送神仪式（mengadakan musik dan tari untuk mengantar roh leluhur secara ritual）",
+          "daerah": "无锡市新吴区梅村"
+        },
+        {
+          "kegiatan": "举办传统集市，展示吴地风物和商品（mengadakan pasar tradisional yang menampilkan produk dan budaya Wu）",
+          "daerah": "无锡市新吴区梅村"
+        },
+        {
+          "kegiatan": "组织舞龙舞狮、腰鼓和民俗巡游（mengadakan barongsai, tari naga, genderang pinggang, dan parade rakyat）",
+          "daerah": "无锡市新吴区梅村"
+        },
+        {
+          "kegiatan": "海内外至德宗亲组团参加祭祖活动（kerabat keturunan dari dalam dan luar negeri datang mengikuti penghormatan leluhur）",
+          "daerah": "梅村及海内外宗亲社群"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "梅里水生面",
+          "pinyin": "méi lǐ shuǐ shēng miàn",
+          "id": "Mi khas Meili yang dijumpai di pasar lokal; bukan hidangan wajib ritual.",
+          "daerah": "无锡市梅村"
+        },
+        {
+          "hanzi": "钱氏古法酒酿",
+          "pinyin": "qián shì gǔ fǎ jiǔ niàng",
+          "id": "Olahan fermentasi beras tradisional yang dipasarkan sebagai kuliner setempat; bukan persembahan wajib.",
+          "daerah": "无锡市梅村"
+        },
+        {
+          "hanzi": "茅塘桥猪头肉",
+          "pinyin": "máo táng qiáo zhū tóu ròu",
+          "id": "Olahan kepala babi khas lokal yang disebut dalam liputan pasar庙会; bukan menu ritual wajib.",
+          "daerah": "无锡市梅村"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menekankan penghormatan terhadap leluhur, nilai mengutamakan kepentingan bersama yang dilekatkan pada 泰伯, serta ikatan keluarga dan komunitas lintas generasi.",
+      "variasi_daerah": "Berpusat di Meicun dan kawasan Hongshan, Wuxi. Bentuk prosesi, partisipasi kerabat, pasar, dan pertunjukan dapat berubah menurut penyelenggaraan tahunan."
+    },
+    {
+      "id": "FT-312",
+      "kategori": "FT",
+      "hanzi": "元宵节（辽西朱碌科黄河阵）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié liáo xī zhū lù kē huáng hé zhèn",
+      "arti_harfiah": "Festival Lentera: formasi Huanghe di Zhulu ke, Liaoxi",
+      "makna": "Tradisi perayaan Yuanxiao di wilayah Zhulu ke, Jianping, Liaoning, yang dikenal sebagai 跑黄河. Warga memasuki dan mengitari formasi lampu berliku yang disusun menyerupai 九曲黄河阵. Kegiatan memadukan permainan rakyat, lampion, musik, tarian, dan doa keselamatan.",
+      "asal_usul": "Tradisi ini berkembang dari praktik formasi 九曲黄河阵 dan menurut sumber warisan budaya diperkenalkan ke Zhulu ke oleh 蔺玺臣 pada masa Jiaqing Dinasti Qing. Selama lebih dari dua abad, tradisi tersebut berkembang dengan ciri khas masyarakat Liaoxi.",
+      "contoh": [
+        {
+          "hanzi": "元宵节期间，人们来到黄河阵。",
+          "pinyin": "yuán xiāo jié qī jiān rén men lái dào huáng hé zhèn",
+          "id": "Selama Festival Lentera, orang-orang datang ke formasi Huanghe."
+        },
+        {
+          "hanzi": "大家按照路线绕阵而行。",
+          "pinyin": "dà jiā àn zhào lù xiàn rào zhèn ér xíng",
+          "id": "Semua orang berjalan mengitari formasi sesuai rutenya."
+        },
+        {
+          "hanzi": "秧歌队在阵前表演。",
+          "pinyin": "yāng ge duì zài zhèn qián biǎo yǎn",
+          "id": "Rombongan tari Yangge tampil di depan formasi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "跑黄河",
+          "pinyin": "pǎo huáng hé",
+          "id": "Berjalan atau berlari mengitari formasi Huanghe sebagai tradisi rakyat."
+        },
+        {
+          "hanzi": "九曲黄河阵",
+          "pinyin": "jiǔ qū huáng hé zhèn",
+          "id": "Formasi berliku yang menjadi dasar susunan lampu."
+        },
+        {
+          "hanzi": "偷灯求子",
+          "pinyin": "tōu dēng qiú zǐ",
+          "id": "Ritual simbolis mengambil lampu untuk memohon keturunan menurut kepercayaan setempat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan berlangsung dalam rentang tanggal 14–16 bulan pertama lunar, bukan satu hari tunggal; karena itu tanggal_lunar diisi null. Persiapan formasi dimulai lebih awal pada bulan pertama. Praktik dan keyakinan tentang menghindari penyakit atau memohon keturunan dijelaskan sebagai makna ritual masyarakat, bukan hasil medis.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（辽西朱碌科黄河阵）》https://www.ihchina.cn/project_details/23871.html；辽宁省文化和旅游厅《非遗绝活 朱碌科黄河阵：黄河阵里跑掉百病祈来福》https://whly.ln.gov.cn/whly/mtjj/2EE13EE0645747B9800DC50AAD50FC1E/index.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Februari (tanggal lunar 14–16 bulan pertama)",
+      "asal_usul_legenda": "Versi populer menghubungkan formasi dengan tradisi militer kuno 九曲黄河阵 dan kisah-kisah keagamaan tentang 三霄娘娘. Penjelasan tersebut merupakan latar kepercayaan dan tradisi, bukan bukti bahwa formasi berasal langsung dari satu peristiwa militer tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月初八前后开始筹备并按阵谱布置灯阵（mulai menyiapkan dan menyusun formasi lampu menurut pola tradisional）",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇"
+        },
+        {
+          "kegiatan": "正月十四下午到弥陀寺迎请三霄娘娘（mengundang patung atau simbol Tiga Dewi dari Kuil Mituo ke area formasi）",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇"
+        },
+        {
+          "kegiatan": "正月十四至十六举行跑黄河活动（warga mengitari formasi pada tanggal 14–16 bulan pertama lunar）",
+          "daerah": "朱碌科镇及周边村镇"
+        },
+        {
+          "kegiatan": "参与者依照规定路线入阵、绕行并出阵（peserta masuk, mengitari, lalu keluar melalui jalur yang ditentukan）",
+          "daerah": "朱碌科镇"
+        },
+        {
+          "kegiatan": "部分参与者进行偷灯求子、还灯等仪式（sebagian peserta melakukan ritual mengambil lampu dan mengembalikannya setelah permohonan terkabul menurut kepercayaan）",
+          "daerah": "朱碌科镇"
+        },
+        {
+          "kegiatan": "正月十五秧歌队举着五谷丰登横幅绕阵表演（rombongan Yangge berparade mengelilingi formasi dengan spanduk panen melimpah）",
+          "daerah": "朱碌科镇及周边村镇"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "Pangsit yang lazim disantap saat perayaan Tahun Baru dan Festival Lentera di banyak wilayah utara; bukan sajian khusus wajib formasi.",
+          "daerah": "辽宁省及中国北方"
+        },
+        {
+          "hanzi": "元宵",
+          "pinyin": "yuán xiāo",
+          "id": "Bola ketan manis yang menjadi makanan khas Festival Lentera; bukan persembahan yang dipastikan dalam ritual ini.",
+          "daerah": "中国北方"
+        },
+        {
+          "hanzi": "粘豆包",
+          "pinyin": "nián dòu bāo",
+          "id": "Roti kukus ketan berisi kacang yang dikenal di wilayah timur laut; makanan regional, bukan menu wajib acara.",
+          "daerah": "辽宁省及东北地区"
+        }
+      ],
+      "makna_filosofis": "Mengitari formasi melambangkan harapan melewati kesulitan dan memasuki tahun baru dengan selamat. Tradisi ini juga menjadi ruang kebersamaan dan pewarisan seni rakyat Liaoxi.",
+      "variasi_daerah": "Pusat tradisi berada di Zhulu ke, Kabupaten Jianping, dengan pengaruh di beberapa wilayah sekitar Chaoyang dan Liaoxi. Susunan dan pelaksanaan di tempat lain yang juga memiliki 九曲灯阵 tidak otomatis sama dengan versi Zhulu ke."
+    },
+    {
+      "id": "FT-313",
+      "kategori": "FT",
+      "hanzi": "波罗诞",
+      "hanzi_tradisional": null,
+      "pinyin": "bō luó dàn",
+      "arti_harfiah": "Perayaan kelahiran Dewa Nanhai (Polo)",
+      "makna": "Perayaan keagamaan dan pekan rakyat di Kuil Nanhai Shen, Huangpu, Guangzhou, untuk menghormati 南海神. Acara ini menggabungkan ritual laut, kunjungan ke kuil, kegiatan budaya, pertemuan warga, dan pasar rakyat.",
+      "asal_usul": "Kuil Nanhai Shen dibangun pada 594 M pada masa Dinasti Sui. Nama 波罗庙 berkaitan dengan pohon 波罗 yang tumbuh di lingkungan kuil. Perayaan masyarakat berkembang dari penghormatan kepada dewa laut dan dikenal pula sebagai 南海神诞.",
+      "contoh": [
+        {
+          "hanzi": "波罗诞在南海神庙举行。",
+          "pinyin": "bō luó dàn zài nán hǎi shén miào jǔ xíng",
+          "id": "Polo Dan diselenggarakan di Kuil Dewa Laut Selatan."
+        },
+        {
+          "hanzi": "许多市民前来烧香祈福。",
+          "pinyin": "xǔ duō shì mín qián lái shāo xiāng qí fú",
+          "id": "Banyak warga datang untuk membakar dupa dan memohon berkah."
+        },
+        {
+          "hanzi": "庙会期间有丰富的民俗表演。",
+          "pinyin": "miào huì qī jiān yǒu fēng fù de mín sú biǎo yǎn",
+          "id": "Selama pekan kuil terdapat beragam pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "南海神",
+          "pinyin": "nán hǎi shén",
+          "id": "Dewa Laut Selatan yang dihormati dalam tradisi."
+        },
+        {
+          "hanzi": "祭海",
+          "pinyin": "jì hǎi",
+          "id": "Ritual penghormatan atau persembahan kepada laut."
+        },
+        {
+          "hanzi": "五子朝王",
+          "pinyin": "wǔ zǐ cháo wáng",
+          "id": "Kegiatan tradisional yang termasuk rangkaian acara Polo Dan."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan tradisional berlangsung mulai tanggal 11 hingga 13 bulan kedua lunar; tanggal 13 dipandang sebagai hari utama. Tanggal ini adalah kalender lunar, sehingga tanggal Masehi berubah setiap tahun. Asal-usul nama 波罗庙 dikaitkan dengan pohon 波罗 di area kuil.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（波罗诞）》https://www.ihchina.cn/project_details/15158/；广州市黄埔区人民政府《波罗诞》https://www.hp.gov.cn/zjhp/msfq/content/post_8997771.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Maret–April (bulan kedua lunar, tanggal 11–13)",
+      "asal_usul_legenda": "Versi populer mengaitkan nama 波罗庙 dengan pohon 波罗 di halaman kuil. Cerita rakyat tentang kuasa 南海神 merupakan bagian dari keyakinan setempat, bukan klaim empiris tentang kekuatan supernatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行祭海仪式，向南海神表达敬意（mengadakan ritual penghormatan kepada Dewa Laut Selatan）",
+          "daerah": "广州市黄埔区南海神庙"
+        },
+        {
+          "kegiatan": "农历二月十一日至十三日举行庙会（mengadakan pekan kuil selama tanggal 11–13 bulan kedua lunar）",
+          "daerah": "广州市黄埔区南海神庙"
+        },
+        {
+          "kegiatan": "举行五子朝王等传统仪式活动（mengadakan kegiatan tradisional Wuzichaowang）",
+          "daerah": "广州市黄埔区南海神庙"
+        },
+        {
+          "kegiatan": "举办花朝节、章丘诗会等文化活动（mengadakan kegiatan Huachao dan pertemuan puisi Zhangqiu）",
+          "daerah": "广州市黄埔区南海神庙"
+        },
+        {
+          "kegiatan": "举行岭南民俗表演并组织民间游会（menampilkan kesenian rakyat Lingnan dan arak-arakan）",
+          "daerah": "广州市黄埔区及周边社区"
+        },
+        {
+          "kegiatan": "民众到庙中进香、游览和参加集市（warga berkunjung, berdoa, dan mendatangi pasar rakyat）",
+          "daerah": "南海神庙周边"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "波罗粽",
+          "pinyin": "bō luó zòng",
+          "id": "Kue beras ketan yang dikaitkan dengan tradisi Polo Dan; rincian resep dapat berbeda antar keluarga.",
+          "daerah": "广州市黄埔区"
+        },
+        {
+          "hanzi": "广州粽子",
+          "pinyin": "guǎng zhōu zòng zi",
+          "id": "Kue ketan khas Guangzhou yang dijumpai pada musim perayaan; tidak semua jenis merupakan sajian ritual.",
+          "daerah": "广州市"
+        },
+        {
+          "hanzi": "萝卜糕",
+          "pinyin": "luó bo gāo",
+          "id": "Kue lobak yang dikenal dalam kuliner Kanton dan dapat dijumpai di pasar setempat; bukan makanan wajib upacara.",
+          "daerah": "广东省广州市"
+        }
+      ],
+      "makna_filosofis": "Perayaan mencerminkan penghormatan masyarakat pesisir terhadap laut dan harapan akan keselamatan pelayaran serta kehidupan yang tenteram. Pasar dan pertemuan warga juga memperkuat hubungan sosial dan identitas budaya Lingnan.",
+      "variasi_daerah": "Berpusat di Kuil Nanhai Shen, Huangpu, Guangzhou. Tradisi utama terkait kuil ini; perayaan penghormatan dewa laut di daerah lain memiliki sejarah dan tata upacara tersendiri."
+    },
+    {
+      "id": "FT-314",
+      "kategori": "FT",
+      "hanzi": "潮神祭祀",
+      "hanzi_tradisional": null,
+      "pinyin": "cháo shén jì sì",
+      "arti_harfiah": "Ritual penghormatan kepada Dewa Pasang",
+      "makna": "Tradisi kepercayaan di Haining, Zhejiang, yang menghormati 潮神 atau dewa yang dikaitkan dengan gelombang pasang Sungai Qiantang. Praktiknya memiliki bentuk upacara resmi dan persembahan rakyat di kuil, tanggul, atau rumah.",
+      "asal_usul": "Kepercayaan kepada 潮神 berkembang seiring kehidupan masyarakat di sekitar Sungai Qiantang dan kebutuhan menghadapi pasang serta kerusakan tanggul. Salah satu tokoh yang paling dikenal sebagai 潮神 ialah 伍子胥. Catatan tertulis mengenai persembahan di Haining telah ditemukan dalam karya 程珌 dari masa Song Selatan.",
+      "conto例": [
+        {
+          "hanzi": "海宁有祭祀潮神的传统。",
+          "pinyin": "hǎi níng yǒu jì sì cháo shén de chuán tǒng",
+          "id": "Haining memiliki tradisi menghormati Dewa Pasang."
+        },
+        {
+          "hanzi": "人们在海神庙举行祭典。",
+          "pinyin": "rén men zài hǎi shén miào jǔ xíng jì diǎn",
+          "id": "Masyarakat mengadakan upacara di Kuil Dewa Laut."
+        },
+        {
+          "hanzi": "渔民和船工也会举行民间祭祀。",
+          "pinyin": "yú mín hé chuán gōng yě huì jǔ xíng mín jiān jì sì",
+          "id": "Nelayan dan pekerja perahu juga mengadakan persembahan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "潮神",
+          "pinyin": "cháo shén",
+          "id": "Dewa yang dikaitkan dengan gelombang pasang."
+        },
+        {
+          "hanzi": "海神庙",
+          "pinyin": "hǎi shén miào",
+          "id": "Kuil untuk menghormati dewa laut."
+        },
+        {
+          "hanzi": "塘祭",
+          "pinyin": "táng jì",
+          "id": "Persembahan yang dilakukan di tanggul."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "kehati_hatian"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara tahunan yang dipulihkan pemerintah Haining sejak 1994 dilaksanakan pada tanggal 18 bulan kedelapan lunar di Kuil Haishen, Yanguan. Selain itu terdapat祭祀 rakyat yang waktunya dapat mengikuti hari kelahiran/wafat tokoh yang dihormati, musim perayaan, bencana, atau kebutuhan komunitas; jangan menganggap semua bentuk memiliki tanggal yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（潮神祭祀）》https://www.ihchina.cn/project_details/15163.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer menghubungkan 潮神 dengan tokoh 伍子胥 dari masa Chunqiu. Penghormatan kepada tokoh tersebut merupakan bagian dari tradisi kepercayaan; identifikasi tokoh sebagai penguasa gelombang pasang bukan fakta ilmiah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在盐官海神庙举行年度潮神祭祀仪式（mengadakan upacara tahunan di Kuil Dewa Laut Yanguan）",
+          "daerah": "浙江省海宁市盐官镇"
+        },
+        {
+          "kegiatan": "举行官方小祭、中祭或大祭等不同规格仪式（mengadakan upacara resmi dengan tingkatan kecil, menengah, atau besar）",
+          "daerah": "浙江省海宁市"
+        },
+        {
+          "kegiatan": "船民、渔民和塘工按需要举行民间祭祀（nelayan, awak perahu, dan pekerja tanggul melakukan persembahan sesuai kebutuhan komunitas）",
+          "daerah": "钱塘江海宁段"
+        },
+        {
+          "kegiatan": "在海塘边设坛举行塘祭（mengadakan persembahan di area tanggul sungai）",
+          "daerah": "钱塘江海宁段"
+        },
+        {
+          "kegiatan": "在家中过年或节庆时举行家祭（mengadakan persembahan keluarga pada Tahun Baru atau hari perayaan）",
+          "daerah": "海宁市相关社区"
+        },
+        {
+          "kegiatan": "到海神庙向所奉潮神行礼祈愿（mengunjungi kuil dan menyampaikan doa kepada para dewa pasang yang dihormati）",
+          "daerah": "浙江省海宁市盐官镇"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "海宁缸肉",
+          "pinyin": "hǎi níng gāng ròu",
+          "id": "Olahan daging babi khas Haining; makanan lokal, bukan hidangan ritual yang ditetapkan.",
+          "daerah": "浙江省海宁市"
+        },
+        {
+          "hanzi": "斜桥榨菜",
+          "pinyin": "xié qiáo zhà cài",
+          "id": "Sayuran mustard fermentasi yang dikenal dari Xieqiao; bukan persembahan wajib.",
+          "daerah": "浙江省海宁市斜桥镇"
+        },
+        {
+          "hanzi": "杭白菊",
+          "pinyin": "háng bái jú",
+          "id": "Krisan putih yang dikenal di kawasan Hangzhou dan sekitarnya; dapat menjadi produk lokal, bukan makanan upacara.",
+          "daerah": "浙江省杭州市及海宁周边"
+        }
+      ],
+      "makna_filosofis": "Ritual merekam hubungan erat masyarakat pesisir dengan kekuatan alam yang sulit dikendalikan. Tradisi ini juga menjadi ungkapan harapan atas keselamatan warga, perahu, nelayan, dan tanggul.",
+      "variasi_daerah": "Tradisi terdokumentasi di Haining, khususnya Yanguan. Bentuk resmi, persembahan rumah, persembahan di tanggul, dan persembahan komunitas nelayan memiliki tata cara dan konteks berbeda."
+    },
+    {
+      "id": "FT-315",
+      "kategori": "FT",
+      "hanzi": "贵屿双忠信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "guì yǔ shuāng zhōng xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan Dua Zhong dari Guiyu",
+      "makna": "Tradisi kepercayaan dan perayaan rakyat di Guiyu, Chaoyang, Shantou, Guangdong, yang menghormati 张巡 dan 许远, dua tokoh yang dikenang karena kesetiaan dan perlawanan mereka pada masa Dinasti Tang. Rangkaian acara mencakup upacara di kuil, persembahan di jalan, arak-arakan, serta pertunjukan rakyat.",
+      "asal_usul": "Tradisi ini berkaitan dengan pendirian kuil untuk mengenang 张巡 dan 许远 pada masa Song. Menurut catatan sejarah lokal, tempat pemujaan di Guiyu mulai dibangun pada 1077. Sejak masa Jiajing Dinasti Ming, ritual penghormatan berkembang dan berpadu dengan kebiasaan 街路棚 serta perayaan keliling komunitas.",
+      "contoh": [
+        {
+          "hanzi": "贵屿双忠信俗流传于潮阳。",
+          "pinyin": "guì yǔ shuāng zhōng xìn sú liú chuán yú cháo yáng",
+          "id": "Tradisi kepercayaan Shuangzhong Guiyu diwariskan di Chaoyang."
+        },
+        {
+          "hanzi": "村民举行双忠祭典和巡游。",
+          "pinyin": "cūn mín jǔ xíng shuāng zhōng jì diǎn hé xún yóu",
+          "id": "Warga mengadakan upacara Shuangzhong dan arak-arakan."
+        },
+        {
+          "hanzi": "各村共同参与传统赛会。",
+          "pinyin": "gè cūn gòng tóng cān yù chuán tǒng sài huì",
+          "id": "Berbagai desa bersama-sama mengikuti perayaan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "双忠",
+          "pinyin": "shuāng zhōng",
+          "id": "Sebutan bagi dua tokoh yang dihormati, 张巡 dan 许远."
+        },
+        {
+          "hanzi": "游神",
+          "pinyin": "yóu shén",
+          "id": "Prosesi mengarak simbol atau patung dewa dalam tradisi rakyat."
+        },
+        {
+          "hanzi": "路祭",
+          "pinyin": "lù jì",
+          "id": "Persembahan atau penghormatan yang dilakukan di sepanjang jalan."
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berlangsung pada bulan kedua lunar selama tiga hari tiga malam. Hari pelaksanaan dipilih setelah penentuan tanggal pada hari keenam belas bulan pertama lunar; oleh karena itu tidak ada satu tanggal lunar tetap untuk seluruh tahun. Catatan ini merujuk pada tradisi Guiyu, bukan seluruh praktik Shuangzhong di wilayah lain.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（贵屿双忠信俗）》https://www.ihchina.cn/project_details/15166",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Maret–April (hari dipilih pada bulan kedua lunar)",
+      "asal_usul_legenda": "Versi populer menuturkan kisah kesetiaan 张巡 dan 许远 ketika mempertahankan Suiyang pada masa pemberontakan An Lushan. Penghormatan sebagai pelindung spiritual masyarakat merupakan perkembangan kepercayaan rakyat, bukan klaim bahwa tokoh tersebut memiliki kekuatan supernatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "农历正月十六日择定祭会日期并张贴告示（menentukan tanggal perayaan pada hari keenam belas bulan pertama lunar dan memasang pengumuman）",
+          "daerah": "广东省汕头市潮阳区贵屿镇"
+        },
+        {
+          "kegiatan": "在双忠祠和双忠行祠举行祭典（mengadakan upacara di Kuil Shuangzhong dan kuil cabangnya）",
+          "daerah": "贵屿镇"
+        },
+        {
+          "kegiatan": "举行神厂拜祭及路祭（melakukan persembahan di tempat ritual dan di sepanjang jalan）",
+          "daerah": "贵屿镇"
+        },
+        {
+          "kegiatan": "组织双忠神像巡游（mengadakan arak-arakan simbol atau patung Shuangzhong）",
+          "daerah": "贵屿镇及各相关村落"
+        },
+        {
+          "kegiatan": "举办游艺赛会和民间表演（mengadakan permainan, perlombaan, dan pertunjukan rakyat）",
+          "daerah": "贵屿镇"
+        },
+        {
+          "kegiatan": "各村街路棚参与筹备和集体活动（kelompok jalan dan komunitas desa ikut menyiapkan serta menjalankan acara bersama）",
+          "daerah": "华美、南安、佳安、北林、玉窖、后望、新厝等村"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潮汕粿品",
+          "pinyin": "cháo shàn guǒ pǐn",
+          "id": "Aneka kue beras tradisional Chaoshan yang umum dalam pertemuan dan perayaan; tidak semua jenis merupakan persembahan wajib.",
+          "daerah": "广东省潮汕地区"
+        },
+        {
+          "hanzi": "红桃粿",
+          "pinyin": "hóng táo guǒ",
+          "id": "Kue beras merah berbentuk persik yang sering dikaitkan dengan doa keberuntungan dalam budaya Chaoshan; penyajian ritual dapat berbeda.",
+          "daerah": "广东省潮阳区及潮汕地区"
+        },
+        {
+          "hanzi": "鼠壳粿",
+          "pinyin": "shǔ ké guǒ",
+          "id": "Kue tradisional Chaoshan berbahan daun鼠壳草; makanan daerah, bukan menu wajib perayaan Shuangzhong.",
+          "daerah": "广东省潮汕地区"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menekankan penghormatan kepada kesetiaan dan pengorbanan, sekaligus memperkuat kerja sama dan identitas komunitas. Keterlibatan banyak desa menjadikan perayaan sebagai ruang mempererat hubungan sosial.",
+      "variasi_daerah": "Berpusat di Guiyu, Distrik Chaoyang, Shantou. Kepercayaan Shuangzhong juga dikenal di berbagai wilayah Tiongkok, tetapi rangkaian tiga hari tiga malam dan perpaduan dengan 街路棚 merupakan ciri khusus Guiyu."
+    }
+  ]
+}
