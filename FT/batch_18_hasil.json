@@ -1,0 +1,499 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-086",
+      "kategori": "FT",
+      "hanzi": "塔吉克族引水节和播种节",
+      "hanzi_tradisional": null,
+      "pinyin": "tǎ jí kè zú yǐn shuǐ jié hé bō zhǒng jié",
+      "arti_harfiah": "Festival pengaliran air dan penaburan benih masyarakat Tajik.",
+      "makna": "Dua perayaan agraris masyarakat Tajik di Taxkorgan, Xinjiang: 孜瓦尔 (引水节) menandai kerja bersama membuka dan mengalirkan air untuk lahan, sedangkan 哈莫孜瓦斯特 (播种节) menandai dimulainya penaburan benih. Keduanya memperlihatkan hubungan erat antara kehidupan pertanian, kerja kolektif, dan kondisi alam Dataran Tinggi Pamir.",
+      "asal_usul": "Tradisi ini berkembang dari kebutuhan praktis pertanian di Taxkorgan yang berada di Dataran Tinggi Pamir. Pada musim semi, air harus dialirkan ke lahan dan benih ditabur setelah kondisi memungkinkan. Catatan warisan budaya takbenda nasional menjelaskan rangkaian kegiatan desa, pembagian benih, dan simbolisasi pembajakan.",
+      "contoh": [
+        {
+          "hanzi": "塔吉克族引水节和播种节与春耕有关。",
+          "pinyin": "tǎ jí kè zú yǐn shuǐ jié hé bō zhǒng jié yǔ chūn gēng yǒu guān",
+          "id": "Festival pengaliran air dan penaburan benih masyarakat Tajik berkaitan dengan awal pertanian musim semi."
+        },
+        {
+          "hanzi": "村民一起修渠引水。",
+          "pinyin": "cūn mín yì qǐ xiū qú yǐn shuǐ",
+          "id": "Warga desa bersama-sama memperbaiki saluran dan mengalirkan air."
+        },
+        {
+          "hanzi": "长者把麦种撒向田地。",
+          "pinyin": "zhǎng zhě bǎ mài zhǒng sǎ xiàng tián dì",
+          "id": "Tetua menaburkan benih gandum ke lahan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "孜瓦尔",
+          "pinyin": "zī wǎ ěr",
+          "id": "nama Tajik untuk tradisi festival pengaliran air"
+        },
+        {
+          "hanzi": "哈莫孜瓦斯特",
+          "pinyin": "hā mò zī wǎ sī tè",
+          "id": "nama Tajik untuk festival penaburan benih"
+        },
+        {
+          "hanzi": "春播",
+          "pinyin": "chūn bō",
+          "id": "penaburan benih pada musim semi"
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menyebut waktu kedua perayaan sebagai hari pertama dimulainya penaburan musim semi, bukan tanggal lunar Tiongkok yang tetap. Karena tanggalnya mengikuti kondisi dan kalender kerja pertanian lokal di Taxkorgan, tanggal_lunar diisi null. Jangan menyamakan hari pelaksanaan di semua desa atau tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 塔吉克族引水节和播种节: https://www.ihchina.cn/project_details/14971.html; Shaanxi Normal University, 塔吉克族: https://www.xsc.snnu.edu.cn/info/1030/8275.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Musim semi, pada awal kegiatan pengairan dan penaburan; tidak ada tanggal Gregorian tetap yang dapat dipastikan dari sumber ICH.",
+      "asal_usul_legenda": "Tidak ada legenda asal-usul khusus yang diperlukan untuk menjelaskan inti tradisi dalam sumber ICH yang digunakan. Penjelasan utama bersumber pada praktik pertanian masyarakat Tajik di Taxkorgan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga berkumpul untuk membuka atau memperbaiki saluran dan mengalirkan air ke lahan pertanian setelah musim dingin.",
+          "daerah": "Taxkorgan Tajik Autonomous County, Xinjiang"
+        },
+        {
+          "kegiatan": "Keluarga membawa sedikit benih gandum untuk dikumpulkan; warga memilih tetua yang dihormati untuk menaburkan benih secara simbolis.",
+          "daerah": "Desa-desa masyarakat Tajik di Taxkorgan, Xinjiang"
+        },
+        {
+          "kegiatan": "Seekor sapi pekerja dibawa ke lahan untuk melakukan beberapa gerakan membajak sebagai tanda dimulainya musim tanam.",
+          "daerah": "Lahan pertanian komunitas Tajik di Taxkorgan, Xinjiang"
+        },
+        {
+          "kegiatan": "Pada tradisi播种节, tuan rumah dapat menyiram tamu yang berpamitan sebagai ungkapan penghormatan dan harapan baik.",
+          "daerah": "Rumah tangga masyarakat Tajik di Taxkorgan, Xinjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "馕",
+          "pinyin": "náng",
+          "id": "roti pipih panggang yang menjadi pangan penting di kawasan Xinjiang",
+          "daerah": "Pangan setempat di Taxkorgan; sumber ICH menyebut makanan berbentuk roti untuk memberi penghargaan kepada sapi, bukan menetapkan馕 sebagai hidangan wajib festival."
+        },
+        {
+          "hanzi": "牛头形面食",
+          "pinyin": "niú tóu xíng miàn shí",
+          "id": "penganan dari adonan berbentuk kepala sapi untuk simbol penghargaan kepada hewan pekerja",
+          "daerah": "Ritual播种节 masyarakat Tajik di Taxkorgan, Xinjiang"
+        },
+        {
+          "hanzi": "犁铧形面食",
+          "pinyin": "lí huá xíng miàn shí",
+          "id": "penganan dari adonan berbentuk mata bajak",
+          "daerah": "Ritual播种节 masyarakat Tajik di Taxkorgan, Xinjiang"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menonjolkan saling membantu dalam pengelolaan air dan persiapan tanam. Penaburan benih oleh tetua serta pemberian penganan kepada sapi pekerja menampilkan penghargaan terhadap pengetahuan antargenerasi, kerja pertanian, dan hewan yang membantu produksi.",
+      "variasi_daerah": "Uraian ini secara khusus merujuk pada komunitas Tajik di Taxkorgan, Xinjiang. Waktu dan tata cara lokal dapat berubah mengikuti kondisi air, cuaca, serta kesiapan lahan; tidak boleh digeneralisasi untuk seluruh masyarakat Tajik di negara lain."
+    },
+    {
+      "id": "FT-087",
+      "kategori": "FT",
+      "hanzi": "热贡六月会",
+      "hanzi_tradisional": null,
+      "pinyin": "rè gòng liù yuè huì",
+      "arti_harfiah": "Perayaan bulan keenam di kawasan Regong.",
+      "makna": "Perayaan ritual dan pertunjukan masyarakat Tibet dan Tu di wilayah Tongren, Prefektur Huangnan, Qinghai. Kegiatan berpusat pada penghormatan kepada dewa pelindung gunung dan wilayah, doa keselamatan serta panen, dan pertunjukan tari ritual yang berbeda-beda menurut desa.",
+      "asal_usul": "Sumber warisan budaya takbenda mencatat dua kisah asal-usul yang hidup dalam tradisi setempat: satu menghubungkannya dengan perayaan perdamaian pada masa hubungan Tang–Tubo, dan satu lagi dengan kelompok tentara yang menetap dan bertani setelah menerima penataan politik pada akhir Yuan-awal Ming. Keduanya harus dipahami sebagai kisah penjelas yang diwariskan, bukan fakta sejarah tunggal yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "热贡六月会在青海省同仁地区举行。",
+          "pinyin": "rè gòng liù yuè huì zài qīng hǎi shěng tóng rén dì qū jǔ xíng",
+          "id": "Festival Bulan Keenam Regong diselenggarakan di wilayah Tongren, Provinsi Qinghai."
+        },
+        {
+          "hanzi": "村民通过歌舞举行祭祀活动。",
+          "pinyin": "cūn mín tōng guò gē wǔ jǔ xíng jì sì huó dòng",
+          "id": "Warga desa mengadakan ritual penghormatan melalui nyanyian dan tarian."
+        },
+        {
+          "hanzi": "不同村庄的仪式各有特色。",
+          "pinyin": "bù tóng cūn zhuāng de yí shì gè yǒu tè sè",
+          "id": "Ritual di desa-desa yang berbeda memiliki ciri khas masing-masing."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "热贡",
+          "pinyin": "rè gòng",
+          "id": "nama kawasan budaya Regong di Tongren, Qinghai"
+        },
+        {
+          "hanzi": "煨桑",
+          "pinyin": "wēi sāng",
+          "id": "ritual membakar persembahan aromatik"
+        },
+        {
+          "hanzi": "神舞",
+          "pinyin": "shén wǔ",
+          "id": "tarian ritual yang dipersembahkan kepada dewa pelindung"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber ICH menetapkan rentang tradisional setiap tahun pada 农历六月十七日至六月二十五日. Tanggal_lunar diisi null karena rentang ini adalah periode sembilan hari, bukan satu hari tertentu; tanggal periode ditulis secara eksplisit di sini. Kegiatan berlangsung di puluhan desa dan durasi acara tiap desa dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 热贡六月会: https://www.ihchina.cn/project_details/15001.html; Qinghai Normal University, 热贡六月会: https://dmqh.qhnu.edu.cn/html/travel/treasureHuangnanzhou/ExhibitionHall/zt1.html; China ICH, 六月会――热贡的“巫风舞祭”: https://www.ihchina.cn/project_details/11054.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Biasanya pada periode lunar bulan keenam; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dua kisah asal-usul yang dicatat dalam tradisi setempat mengaitkan perayaan dengan syukur atas perdamaian dan penetapan kehidupan menetap. Keduanya adalah penuturan tradisional, bukan bukti bahwa satu peristiwa sejarah tertentu merupakan asal tunggal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Rangkaian kegiatan dibuka di desa Sihéjí (四合吉), kemudian berlanjut ke desa-desa lain di sepanjang lembah Sungai Longwu.",
+          "daerah": "Sihéjí dan desa-desa di lembah Sungai Longwu, Tongren, Huangnan, Qinghai"
+        },
+        {
+          "kegiatan": "Warga melakukan 煨桑 (membakar persembahan aromatik), mengundang dewa pelindung, dan menyelenggarakan ritual di tempat pemujaan desa.",
+          "daerah": "Desa-desa Tibet dan Tu di kawasan Regong, Tongren, Qinghai"
+        },
+        {
+          "kegiatan": "Pertunjukan mencakup 拉什则 (tarian dewa), 勒什则 (tarian naga), dan 莫合则 (tarian militer); susunan serta penekanannya berbeda antardesa.",
+          "daerah": "Komunitas penyelenggara di Tongren, Huangnan, Qinghai"
+        },
+        {
+          "kegiatan": "Sejumlah desa mengadakan pertunjukan genderang naga, nyanyian rakyat, tari, dan permainan rakyat sebagai bagian dari rangkaian perayaan.",
+          "daerah": "Desa-desa penyelenggara Festival Bulan Keenam di Tongren, Qinghai"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "供品",
+          "pinyin": "gòng pǐn",
+          "id": "persembahan ritual; jenis dan susunannya mengikuti tata cara desa, bukan satu menu umum",
+          "daerah": "Tempat pemujaan desa di kawasan Regong, Tongren, Qinghai"
+        },
+        {
+          "hanzi": "青稞",
+          "pinyin": "qīng kē",
+          "id": "jelai dataran tinggi yang menjadi bahan pangan penting di wilayah Tibet-Qinghai",
+          "daerah": "Pangan lokal masyarakat Tibet di Qinghai; bukan klaim bahwa semua desa menyajikannya sebagai menu wajib festival"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yang dikenal dalam tradisi pangan Tibet",
+          "daerah": "Pangan rumah tangga masyarakat Tibet di Qinghai; dicatat sebagai konteks regional, bukan hidangan ritual wajib六月会"
+        }
+      ],
+      "makna_filosofis": "Festival ini memperlihatkan hubungan komunitas dengan lanskap gunung dan sungai, serta cara desa menjaga identitas melalui ritual dan seni pertunjukan. Penafsiran tentang dewa pelindung merupakan bagian dari sistem kepercayaan masyarakat setempat dan disampaikan secara deskriptif.",
+      "variasi_daerah": "Festival tercatat di lebih dari lima puluh desa di Tongren. Desa-desa berbeda dalam lama perayaan, urutan ritual, dan bentuk tarian; uraian dari satu desa tidak otomatis berlaku bagi seluruh kawasan Regong."
+    },
+    {
+      "id": "FT-088",
+      "kategori": "FT",
+      "hanzi": "瑶族耍歌堂",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú shuǎ gē táng",
+      "arti_harfiah": "Perayaan aula nyanyian masyarakat Yao.",
+      "makna": "Perayaan besar masyarakat Pai Yao di Kabupaten Otonom Yao Liannan, Qingyuan, Guangdong. Perayaan menggabungkan penghormatan leluhur, ingatan sejarah, syukur atas panen, pertunjukan tari dan nyanyian, serta pertemuan sosial antarkeluarga dan kaum muda.",
+      "asal_usul": "Catatan sejarah yang dikutip dalam dokumentasi warisan budaya menyebut bentuk lengkap 耍歌堂 telah ada pada masa Hongwu Dinasti Ming. Tradisi ini diwariskan di desa-desa Pai Yao Liannan dan menjadi sarana mengingat leluhur, sejarah komunitas, serta merayakan hasil panen. Tanggalnya berkaitan dengan peringatan 盘古王婆 pada bulan lunar kesepuluh.",
+      "conto例": [
+        {
+          "hanzi": "瑶族耍歌堂是连南排瑶的重要传统活动。",
+          "pinyin": "yáo zú shuǎ gē táng shì lián nán pái yáo de zhòng yào chuán tǒng huó dòng",
+          "id": "Festival nyanyian Yao merupakan tradisi penting masyarakat Pai Yao di Liannan."
+        },
+        {
+          "hanzi": "人们在歌堂里唱瑶歌、跳长鼓舞。",
+          "pinyin": "rén men zài gē táng lǐ chàng yáo gē tiào cháng gǔ wǔ",
+          "id": "Orang-orang menyanyikan lagu Yao dan menarikan tari genderang panjang di tempat perayaan."
+        },
+        {
+          "hanzi": "年轻人借节日交流感情。",
+          "pinyin": "nián qīng rén jiè jié rì jiāo liú gǎn qíng",
+          "id": "Kaum muda menggunakan perayaan untuk menjalin hubungan dan berinteraksi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "排瑶",
+          "pinyin": "pái yáo",
+          "id": "kelompok Yao yang tinggal di kawasan Liannan"
+        },
+        {
+          "hanzi": "长鼓舞",
+          "pinyin": "cháng gǔ wǔ",
+          "id": "tari genderang panjang khas masyarakat Yao"
+        },
+        {
+          "hanzi": "歌堂坪",
+          "pinyin": "gē táng píng",
+          "id": "lapangan atau tempat terbuka untuk perayaan nyanyian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dokumentasi ICH menyebut tanggal utama sebagai 农历十月十六, hari ulang tahun Pangu Wang Po menurut kepercayaan setempat. Namun hari pelaksanaan di komunitas tertentu dapat dimajukan atau diundur beberapa hari bila pertimbangan kalender tradisional setempat mengharuskannya. Karena tanggal aktual tidak selalu seragam, tanggal_lunar diisi null dan tanggal tradisional acuannya dijelaskan di sini. Festival besar dan kecil juga memiliki frekuensi serta durasi berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 瑶族耍歌堂: https://www.ihchina.cn/project_details/15003.html; China ICH, 走进广东非物质文化遗产：瑶族耍歌堂: https://www.ihchina.cn/project_details/11152; Pemerintah Kabupaten Liannan, 瑶族文化（连南）生态保护实验区: https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sekitar bulan lunar kesepuluh; hari penyelenggaraan dapat bergeser beberapa hari menurut penetapan lokal.",
+      "asal_usul_legenda": "Perayaan berkaitan dengan penghormatan kepada Pangu Wang dan leluhur Pai Yao. Tanggal lunar kesepuluh tanggal enam belas dipahami dalam tradisi setempat sebagai hari penting Pangu Wang Po; penjelasan ini merupakan kepercayaan dan kalender ritual komunitas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Hari pertama pada bentuk besar diisi ritual penghormatan leluhur dan prosesi membawa patung atau lambang ritual ke tempat sementara di desa.",
+          "daerah": "Desa-desa Pai Yao di Liannan, khususnya wilayah Sanpai, Nangang, Woshui, Daping, Xiangping, dan Sanjiang"
+        },
+        {
+          "kegiatan": "Hari kedua memberi ruang bagi pemuda dan pemudi yang belum menikah untuk berkumpul dan saling menyanyikan lagu Yao.",
+          "daerah": "歌堂坪 di desa-desa Pai Yao, Liannan, Guangdong"
+        },
+        {
+          "kegiatan": "Rangkaian tari mencakup 过州舞 dan 长鼓舞, disertai nyanyian tunggal maupun berbalas.",
+          "daerah": "Komunitas Pai Yao di enam wilayah kota kecil Liannan"
+        },
+        {
+          "kegiatan": "Pada penutupan bentuk besar, warga mengantar kembali patung atau lambang ritual ke tempatnya; musik dan genderang mengiringi akhir perayaan.",
+          "daerah": "Desa-desa penyelenggara 耍歌堂 di Liannan, Guangdong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dikenal dalam tradisi pangan lokal kawasan selatan Tiongkok",
+          "daerah": "Pangan tradisional di komunitas setempat Guangdong; tidak dinyatakan sebagai sajian wajib 耍歌堂"
+        },
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "minuman atau hidangan teh gurih yang dikenal di sejumlah komunitas Yao dan wilayah Guangxi-Guangdong",
+          "daerah": "Tradisi pangan beberapa komunitas Yao di kawasan Lingnan; tidak boleh dianggap menu seragam seluruh desa Liannan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang umum sebagai pangan perayaan di berbagai komunitas Tiongkok selatan",
+          "daerah": "Pangan perayaan lokal di Guangdong; sumber ICH耍歌堂 tidak menetapkannya sebagai makanan wajib festival"
+        }
+      ],
+      "makna_filosofis": "耍歌堂 menyatukan ingatan leluhur, sejarah kelompok, rasa syukur atas panen, pewarisan lagu, dan hubungan sosial. Pertemuan pemuda melalui nyanyian merupakan fungsi sosial yang tercatat, bukan satu-satunya tujuan perayaan.",
+      "variasi_daerah": "Tradisi yang dimaksud adalah Pai Yao di Liannan, Qingyuan, Guangdong, terutama enam wilayah Sanpai, Woshui, Daping, Xiangping, Sanjiang, dan kawasan Nangang. Bentuk besar dan kecil berbeda durasi serta frekuensi; jadwal desa dapat berbeda."
+    },
+    {
+      "id": "FT-089",
+      "kategori": "FT",
+      "hanzi": "苗族系列坡会群",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú xì liè pō huì qún",
+      "arti_harfiah": "Rangkaian pertemuan festival lereng masyarakat Miao.",
+      "makna": "Serangkaian perayaan desa yang berlangsung bergiliran di wilayah otonom Miao Rongshui, Guangxi. Setiap desa mengadakan 坡会 di tempat terbuka seperti lereng, tepi sawah, atau tepian sungai. Kegiatan menjadi ruang berkumpul, mengenang leluhur dan tokoh setempat, berdoa menurut tradisi lokal, berkenalan, bernyanyi, menari, dan bertukar hasil maupun informasi.",
+      "asal_usul": "Festival ini tumbuh dari kebiasaan masyarakat desa di Rongshui mengadakan pertemuan berkala pada awal tahun lunar. Dokumentasi warisan budaya nasional menggambarkan rangkaian pertemuan yang saling berurutan dari tanggal lunar pertama bulan pertama tanggal tiga hingga tujuh belas, dengan satu atau lebih desa menyelenggarakan pertemuan pada hari-hari yang berbeda.",
+      "contoh": [
+        {
+          "hanzi": "苗族系列坡会群在融水各地依次举行。",
+          "pinyin": "miáo zú xì liè pō huì qún zài róng shuǐ gè dì yī cì jǔ xíng",
+          "id": "Rangkaian festival lereng masyarakat Miao berlangsung bergiliran di berbagai tempat di Rongshui."
+        },
+        {
+          "hanzi": "人们在坡会上吹芦笙、跳舞。",
+          "pinyin": "rén men zài pō huì shàng chuī lú shēng tiào wǔ",
+          "id": "Orang-orang memainkan lusheng dan menari di pertemuan festival lereng."
+        },
+        {
+          "hanzi": "各村按照自己的安排举办活动。",
+          "pinyin": "gè cūn àn zhào zì jǐ de ān pái jǔ bàn huó dòng",
+          "id": "Setiap desa menyelenggarakan kegiatan sesuai pengaturan masing-masing."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "坡会",
+          "pinyin": "pō huì",
+          "id": "pertemuan atau perayaan komunitas yang diadakan di lereng atau tempat terbuka"
+        },
+        {
+          "hanzi": "芦笙",
+          "pinyin": "lú shēng",
+          "id": "alat musik tiup tradisional dari rumpun alat musik lidah bebas"
+        },
+        {
+          "hanzi": "踩堂",
+          "pinyin": "cǎi táng",
+          "id": "tarian kelompok atau gerak tari bersama di lapangan pertemuan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "China ICH menetapkan rentang tradisional sebagai 农历正月初三至十七. Karena ini merupakan rangkaian beberapa belas hari dengan lokasi penyelenggara yang bergiliran, bukan satu hari festival tunggal, tanggal_lunar diisi null. Rentang lunar dan lokasi Rongshui dijelaskan secara eksplisit. Jadwal setiap desa tidak identik.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 苗族系列坡会群: https://www.ihchina.cn/project_details/15005/; China ICH, 苗族系列坡会群 search record: https://www.ihchina.cn/search_result/p/1326.html; Pemerintah Rongshui, 国家非物质文化遗产-“苗族系列坡会群”文化研究: https://twdcxt.glut.edu.cn/cxcy/CXCY/GLUT/Item/Detail/e9010511-2c26-4c95-8d3e-312755512799",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Awal tahun lunar, pada rentang 正月初三 sampai 正月十七; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dokumentasi ICH menjelaskan fungsi pertemuan sebagai mengenang para pendahulu, berdoa untuk perlindungan, memperkuat semangat, dan menjalin hubungan sosial. Tidak ditemukan satu legenda asal-usul tunggal yang dapat dipastikan; karena itu asal-usul dijelaskan sebagai perkembangan kebiasaan pertemuan desa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Desa-desa menyelenggarakan 坡会 secara berurutan selama rentang festival sehingga warga dapat menghadiri pertemuan di desa lain pada hari berbeda.",
+          "daerah": "Berbagai desa dan township di Rongshui Miao Autonomous County, Guangxi"
+        },
+        {
+          "kegiatan": "Kelompok pemain memainkan 芦笙 dan warga melakukan tarian bersama di lapangan pertemuan.",
+          "daerah": "Lokasi 坡会 di desa-desa Miao Rongshui, Guangxi"
+        },
+        {
+          "kegiatan": "Sebagian pertemuan menyelenggarakan nyanyian berbalas, permainan tradisional, atau kegiatan sosial antarkelompok; susunannya tidak sama di setiap desa.",
+          "daerah": "Beberapa lokasi 坡会 di Rongshui; kegiatan bervariasi menurut desa"
+        },
+        {
+          "kegiatan": "Warga menggunakan pertemuan untuk berkenalan, bertukar kabar, memperlihatkan keterampilan, dan melakukan transaksi atau perdagangan lokal.",
+          "daerah": "Komunitas desa Miao dan kelompok lain yang ikut serta di Rongshui, Guangxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang menjadi salah satu pangan perayaan di wilayah Guangxi",
+          "daerah": "Pangan lokal Guangxi; bukan menu wajib yang ditetapkan untuk seluruh坡会"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan tumbuk yang dikenal dalam tradisi pangan masyarakat Miao dan kelompok di Guangxi",
+          "daerah": "Pangan komunitas di Guangxi; penyajiannya bergantung pada desa dan keluarga"
+        },
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan fermentasi asam yang dikenal dalam tradisi pangan beberapa komunitas Dong dan Miao di kawasan Guangxi-Guizhou",
+          "daerah": "Pangan regional sebagian komunitas di kawasan perbatasan Guangxi-Guizhou; tidak diklaim sebagai hidangan resmi 坡会"
+        }
+      ],
+      "makna_filosofis": "Pola pertemuan bergiliran menghubungkan banyak desa dalam satu kalender sosial. Musik, tari, perkenalan, dan perdagangan memperkuat jaringan antarkomunitas; kegiatan ini lebih tepat dipahami sebagai kumpulan perayaan lokal daripada satu pertunjukan seragam.",
+      "variasi_daerah": "Rujukan utama adalah Rongshui Miao Autonomous County, Guangxi. Setiap desa memiliki lokasi, kelompok pengundang, dan program sendiri; beberapa tempat menekankan芦笙 dan踩堂, sedangkan tempat lain dapat menambahkan ritual, nyanyian, atau kegiatan olahraga."
+    },
+    {
+      "id": "FT-090",
+      "kategori": "FT",
+      "hanzi": "黎族三月三节",
+      "hanzi_tradisional": null,
+      "pinyin": "lí zú sān yuè sān jié",
+      "arti_harfiah": "Festival tanggal tiga bulan ketiga masyarakat Li.",
+      "makna": "Festival tradisional masyarakat Li di Hainan untuk mengenang leluhur dan mengekspresikan harapan akan kebahagiaan serta hubungan kasih. Perayaan berlangsung pada tanggal tiga bulan ketiga kalender lunar dan mencakup ritual leluhur, nyanyian berbalas, tari, musik tradisional, serta pertemuan kaum muda.",
+      "asal_usul": "Dokumentasi ICH mencatat dua versi cerita populer. Satu kisah menghubungkan perayaan dengan sepasang saudara yang menjadi leluhur setelah banjir besar dan berjanji bertemu pada hari ketiga bulan ketiga. Kisah lain menghubungkannya dengan pasangan A Gui dan E Niang yang dikenang melalui nyanyian. Kedua cerita dicatat sebagai legenda setempat, bukan sejarah literal yang dapat diverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "黎族三月三是海南黎族的传统节日。",
+          "pinyin": "lí zú sān yuè sān shì hǎi nán lí zú de chuán tǒng jié rì",
+          "id": "Festival tanggal tiga bulan ketiga merupakan perayaan tradisional masyarakat Li di Hainan."
+        },
+        {
+          "hanzi": "青年男女在节日里对歌。",
+          "pinyin": "qīng nián nán nǚ zài jié rì lǐ duì gē",
+          "id": "Pemuda dan pemudi saling berbalas nyanyian selama festival."
+        },
+        {
+          "hanzi": "人们穿上节日盛装，祭拜祖先。",
+          "pinyin": "rén men chuān shàng jié rì shèng zhuāng jì bài zǔ xiān",
+          "id": "Orang-orang mengenakan pakaian perayaan dan menghormati leluhur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黎族",
+          "pinyin": "lí zú",
+          "id": "kelompok etnis Li di Hainan"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "tradisi saling berbalas nyanyian"
+        },
+        {
+          "hanzi": "竹筒香饭",
+          "pinyin": "zhú tǒng xiāng fàn",
+          "id": "nasi beraroma yang dimasak di dalam tabung bambu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cinta",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tetap festival ini adalah 农历三月初三, sehingga tanggal_lunar diisi persis dengan 三月初三. Jangan mencampurkannya dengan tanggal acara panggung modern yang diumumkan pemerintah daerah, karena kegiatan publik kontemporer dapat berlangsung beberapa hari dan memiliki jadwal sipil tersendiri.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 黎族三月三节: https://www.ihchina.cn/project_details/14950.html; China ICH, 多民族传统节日“三月三”: https://www.ihchina.cn/project_details/10045; Hainan Tropical Rainforest National Park, 黎族三月三节: https://www.hntrnp.com/news/list-306.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Maret atau April; tanggal Gregorian berubah mengikuti kalender lunar.",
+      "asal_usul_legenda": "Versi populer pertama mengisahkan banjir besar dan dua saudara, Tianfei dan Nanyin, yang menjadi leluhur dan berjanji bertemu setiap tanggal tiga bulan ketiga. Versi populer kedua mengenang E Niang dan A Gui melalui tradisi bernyanyi di kawasan E Xian Dong. Kedua cerita adalah legenda komunitas yang menjelaskan makna peringatan dan pertemuan, bukan rekonstruksi sejarah yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peserta mengenakan pakaian tradisional dan membawa persembahan seperti arak beras gunung serta makanan ketan untuk menghormati leluhur.",
+          "daerah": "Komunitas Li di Hainan; praktik yang dicatat pada kelompok-kelompok di wilayah Wuzhishan dan sekitarnya"
+        },
+        {
+          "kegiatan": "Pemuda dan pemudi berkumpul untuk saling menyanyikan lagu, berkenalan, dan mengekspresikan perasaan melalui nyanyian.",
+          "daerah": "Lokasi pertemuan komunitas Li di Hainan, termasuk kawasan E Xian Ling di Changjiang menurut tradisi setempat"
+        },
+        {
+          "kegiatan": "Masyarakat menampilkan tari tradisional seperti 打柴舞, memainkan alat musik bambu, dan mengadakan pertunjukan nyanyian rakyat.",
+          "daerah": "Wilayah Li di Wuzhishan, Baoting, Qiongzhong, Baisha, dan daerah Li lain di Hainan; bentuk pertunjukan berbeda menurut lokasi"
+        },
+        {
+          "kegiatan": "Di sebagian komunitas, perayaan disertai persembahan leluhur dan kegiatan adat keluarga; bentuk ritual berbeda menurut kelompok dan daerah.",
+          "daerah": "Sebagian komunitas Li di selatan Hainan, termasuk kawasan Sanya dan Wuzhishan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "竹筒香饭",
+          "pinyin": "zhú tǒng xiāng fàn",
+          "id": "nasi beraroma yang dimasak di dalam bambu",
+          "daerah": "Hidangan tradisional yang dibawa komunitas Li ke pertemuan 三月三 di Hainan"
+        },
+        {
+          "hanzi": "山兰酒",
+          "pinyin": "shān lán jiǔ",
+          "id": "arak hasil fermentasi beras gunung yang dikenal dalam tradisi Li",
+          "daerah": "Komunitas Li di Hainan; disebut sebagai bekal perayaan dalam dokumentasi ICH"
+        },
+        {
+          "hanzi": "三色饭",
+          "pinyin": "sān sè fàn",
+          "id": "nasi tiga warna yang disajikan sebagai hidangan perayaan di Hainan",
+          "daerah": "Jamuan dan kegiatan budaya di Wuzhishan, Hainan; bentuk penyajian modern dapat berbeda dari kebiasaan desa"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini menghubungkan penghormatan leluhur dengan harapan akan kebahagiaan, cinta, dan keberlanjutan komunitas. Nyanyian berbalas memberi ruang bagi kaum muda untuk berinteraksi, sementara pakaian, musik, dan makanan menjaga ingatan budaya Li.",
+      "variasi_daerah": "Tradisi 三月三 dirayakan oleh komunitas Li di berbagai wilayah Hainan. Sumber ICH mencatat praktik dan cerita dari beberapa tempat, sedangkan Wuzhishan menjadi lokasi penyelenggaraan publik modern. Ritual leluhur, alat musik, makanan, dan pertunjukan dapat berbeda antara komunitas di Changjiang, Wuzhishan, Sanya, Baoting, Qiongzhong, dan Baisha."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-090",
+  "catatan_batch": "Batch 18; FT-086–FT-090. Disusun mengikuti PROMPT_BUDAYA_Bagian3_v2_0.md. Tanggal kalender dibedakan antara tanggal tetap, rentang lunar, dan kalender pertanian lokal. Pangan regional yang tidak ditetapkan sebagai menu wajib diberi penjelasan pembatas."
+}
