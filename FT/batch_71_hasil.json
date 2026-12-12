@@ -177,23 +177,6 @@
       "arti_harfiah": "Festival Lentera (Perayaan Shangyuan Aihui).",
       "makna": "Perayaan Festival Lentera khas Aihui, Heihe, Heilongjiang, yang memadukan tradisi masyarakat Han, Manchu, Daur, Evenki, dan Oroqen. Ciri khasnya antara lain pengangkatan pejabat lentera simbolis, arak-arakan Yangge, teka-teki, prosesi barisan, serta tradisi berguling di atas es yang secara simbolis dimaknai sebagai membuang penyakit.",
       "asal_usul": "Situs Warisan Budaya Takbenda Tiongkok mencatat 瑷珲上元节 berkembang sejak masa Kaisar Kangxi pada Dinasti Qing dan diwariskan di Kota Aihui. Suasana perayaannya juga direkam dalam puisi 《艾河元夕竹枝词》 karya Yang Xiheng, seorang pejabat sekretariat kekaisaran pada masa Qing. Tradisi ini tumbuh dari pertemuan kebiasaan berbagai kelompok etnis yang hidup di tepi Sungai Heilongjiang.",
-      "conto例": [
-        {
-          "hanzi": "瑷珲上元节融合了多个民族的节庆文化。",
-          "pinyin": "ài huī shàng yuán jié róng hé le duō gè mín zú de jié qìng wén huà",
-          "id": "Perayaan Shangyuan Aihui memadukan budaya festival dari berbagai kelompok etnis."
-        },
-        {
-          "hanzi": "正月十五晚上，秧歌队在街巷中表演。",
-          "pinyin": "zhēng yuè shí wǔ wǎn shàng yāng gē duì zài jiē xiàng zhōng biǎo yǎn",
-          "id": "Pada malam tanggal lima belas bulan pertama lunar, kelompok Yangge tampil di jalan dan gang."
-        },
-        {
-          "hanzi": "滚冰卖病寓意把疾病留在过去的一年。",
-          "pinyin": "gǔn bīng mài bìng yù yì bǎ jí bìng liú zài guò qù de yì nián",
-          "id": "Tradisi berguling di atas es dan 'menjual penyakit' melambangkan meninggalkan penyakit pada tahun sebelumnya."
-        }
-      ],
       "kata_kunci": [
         {
           "hanzi": "立灯官",
@@ -252,8 +235,25 @@
         }
       ],
       "makanan_khas": [],
-      "makna_filosofis": "节庆通过灯官、灯彩和秧歌表达对新年顺遂、五谷丰登的期盼；滚冰卖病则以象征性仪式表达辞旧迎新、祈愿健康的愿望。多民族共同参与体现了边疆社区长期交往形成的文化包容性。",
-      "variasi_daerah": "Tradisi khusus ini berpusat di Aihui, Heihe, Heilongjiang, dan tidak boleh digeneralisasi sebagai bentuk Festival Lentera di seluruh Tiongkok. Unsur multietnisnya mencerminkan sejarah interaksi Han, Manchu, Daur, Evenki, dan Oroqen di kawasan tersebut."
+      "makna_filosofis": "Perayaan ini mengekspresikan harapan akan tahun baru yang lancar dan panen berlimpah melalui lampion, arak-arakan, dan pertunjukan Yangge. Tradisi berguling di atas es melambangkan keinginan meninggalkan penyakit dan kesialan pada tahun sebelumnya; kegiatan multietnisnya mencerminkan sejarah perjumpaan masyarakat di perbatasan.",
+      "variasi_daerah": "Tradisi khusus ini berpusat di Aihui, Heihe, Heilongjiang, dan tidak boleh digeneralisasi sebagai bentuk Festival Lentera di seluruh Tiongkok. Unsur multietnisnya mencerminkan sejarah interaksi Han, Manchu, Daur, Evenki, dan Oroqen di kawasan tersebut.",
+      "contoh": [
+        {
+          "hanzi": "瑷珲上元节融合了多个民族的节庆文化。",
+          "pinyin": "ài huī shàng yuán jié róng hé le duō gè mín zú de jié qìng wén huà",
+          "id": "Perayaan Shangyuan Aihui memadukan budaya festival dari berbagai kelompok etnis."
+        },
+        {
+          "hanzi": "正月十五晚上，秧歌队在街巷中表演。",
+          "pinyin": "zhēng yuè shí wǔ wǎn shàng yāng gē duì zài jiē xiàng zhōng biǎo yǎn",
+          "id": "Pada malam tanggal lima belas bulan pertama lunar, kelompok Yangge tampil di jalan dan gang."
+        },
+        {
+          "hanzi": "滚冰卖病寓意把疾病留在过去的一年。",
+          "pinyin": "gǔn bīng mài bìng yù yì bǎ jí bìng liú zài guò qù de yì nián",
+          "id": "Tradisi berguling di atas es dan 'menjual penyakit' melambangkan meninggalkan penyakit pada tahun sebelumnya."
+        }
+      ]
     },
     {
       "id": "FT-354",
