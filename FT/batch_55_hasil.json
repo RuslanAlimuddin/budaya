@@ -379,35 +379,38 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber Komisi Urusan Etnis Nasional secara khusus menempatkan tradisi ini di lembah Sungai Morgele dan pada bulan kelima. Jangan menyamakan 米阔勒节 dengan perayaan lain masyarakat Ewenki yang memakai nama atau tujuan berbeda.",
+      "catatan": "国家民族事务委员会资料将米阔勒节记载为农历五月举行，但没有给出统一的具体日期，因此本条只记录月份，不推定某一天。该节日主要见于莫尔格勒河流域的鄂温克族牧民社区，不应与鄂温克族其他地区名称或目的不同的节庆混为一谈。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "国家民族事务委员会《鄂温克族风俗习惯》https://www.neac.gov.cn/seac/ztzl/ewkz/fsxg.shtml",
       "keyakinan": "cukup yakin",
-      "tanggal_lunar": "农历五月（sumber menyebut bulan kelima, tanpa menetapkan tanggal tunggal）",
+      "tanggal_lunar": "农历五月",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "在牧场举行牲畜管理和标记活动（melakukan pengelolaan dan pemberian tanda pada ternak di padang penggembalaan）",
-        "为羊羔等幼畜进行标记和照料（memberi tanda dan merawat anak ternak seperti anak domba）",
-        "牧民展示骑马、套马等牧业技能（penggembala memperlihatkan keterampilan berkuda dan menangkap kuda dengan laso）",
-        "各家准备食品，招待共同劳动的亲友（keluarga menyiapkan makanan untuk menjamu kerabat dan peserta kerja bersama）"
+        {
+          "kegiatan": "在牧场对牲畜进行管理、清点和标记。",
+          "daerah": "内蒙古自治区莫尔格勒河流域的鄂温克族牧民社区"
+        },
+        {
+          "kegiatan": "为羊羔等幼畜进行标记并照料幼畜。",
+          "daerah": "内蒙古自治区莫尔格勒河流域的鄂温克族牧民社区"
+        },
+        {
+          "kegiatan": "牧民展示骑马、套马等传统畜牧技能。",
+          "daerah": "内蒙古自治区莫尔格勒河流域的鄂温克族牧民社区"
+        },
+        {
+          "kegiatan": "共同劳动后，家人和亲友聚集并举行宴席。",
+          "daerah": "内蒙古自治区莫尔格勒河流域的鄂温克族牧民社区"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "手把肉",
           "pinyin": "shǒu bǎ ròu",
-          "id": "Daging rebus yang dimakan dengan tangan, dikenal dalam tradisi pangan masyarakat penggembala Mongolia Dalam."
-        },
-        {
-          "hanzi": "奶茶",
-          "pinyin": "nǎi chá",
-          "id": "Teh susu yang umum dalam budaya pangan masyarakat penggembala."
-        },
-        {
-          "hanzi": "奶制品",
-          "pinyin": "nǎi zhì pǐn",
-          "id": "Produk olahan susu yang menjadi bagian dari pola makan peternak; bukan hidangan ritual khusus yang dipastikan."
+          "id": "以手拿食的煮肉，是当地牧民节日聚会和宴席中记载的肉食。",
+          "daerah": "内蒙古自治区莫尔格勒河流域的鄂温克族牧民社区"
         }
       ],
       "makna_filosofis": "Festival ini menegaskan hubungan antara kesejahteraan masyarakat penggembala dan kesehatan ternak. Kegiatan bersama memperlihatkan bahwa pekerjaan peternakan juga menjadi ruang solidaritas, pertukaran keterampilan, dan perayaan hasil kerja.",
