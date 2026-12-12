@@ -96,3 +96,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Koreksi membedakan dua cakupan: pemeriksaan relasi/duplikasi terarah mencakup 340/340 ID; verifikasi fakta setiap klaim terhadap sumber primer bukan audit menyeluruh dan tetap harus dilakukan secara selektif saat ada kebutuhan.
 - Register master FT diselaraskan agar langkah berikutnya tidak lagi menunggu laporan/keputusan Claude.
 - Tidak ada batch historis yang diubah, tidak ada prompt resmi yang diubah, dan tidak ada perubahan pada `mandarin_app`.
+
+
+## 2026-12-13 — Verifikasi persetujuan dan hasil koreksi FT Batch 61
+- Pengguna kembali menyetujui lima koreksi FT-301–FT-305. Pemeriksaan riwayat branch menunjukkan seluruh koreksi tersebut sebenarnya sudah diterapkan pada 2026-12-12 melalui commit `5555d89606a49304a07ecc594b65d7b44628f6fa` (`Koreksi Batch 61: struktur kegiatan, makanan, dan tanggal`).
+- Karena perubahan sudah ada pada file aktif, tidak dibuat penulisan ulang atau commit duplikat.
+- Verifikasi isi terkini `FT/batch_61_hasil.json`: lima ID tepat (FT-301–FT-305); `makanan_khas` kosong pada kelima entri; `adat_dan_kegiatan` berupa array objek dengan field `kegiatan` dan `daerah`, sesuai struktur Batch 60.
+- Jumlah kegiatan: FT-301=6, FT-302=6, FT-303=6, FT-304=5, FT-305=5.
+- Koreksi substantif yang terkonfirmasi: FT-301 memisahkan durasi ritual tiga hari dari masa 封山 hingga 农历八月十五; FT-302 menjelaskan bahwa ritual awalnya terutama dilakukan kaum laki-laki nelayan sebelum meluas; FT-303 mempertahankan rentang kegiatan lokal dari 腊月二十三 hingga 次年二月初二; FT-304 tidak memaksakan tanggal harian yang tidak tetap; FT-305 mempertahankan waktu tradisional 腊月二十八至除夕夜.
+- JSON berhasil diparse. Batch 60 hanya dibaca sebagai pembanding skema dan tidak diubah. Tidak ada batch lain, prompt, `main`, atau repo `mandarin_app` yang diubah dalam verifikasi ini.
+- Kesimpulan: **FT Batch 61 — lima koreksi telah diterapkan dan terverifikasi; tidak ada perubahan ulang yang diperlukan.**
