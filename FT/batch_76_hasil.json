@@ -1,0 +1,405 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-376",
+      "kategori": "FT",
+      "hanzi": "春节（六盘山区春官送福）",
+      "hanzi_tradisional": null,
+      "pinyin": "chūn jié ( liù pán shān qū chūn guān sòng fú )",
+      "arti_harfiah": "Festival Musim Semi (pejabat musim semi menyampaikan berkah di kawasan Pegunungan Liupan).",
+      "makna": "六盘山区春官送福 adalah kebiasaan Tahun Baru Imlek di kawasan Pegunungan Liupan, Ningxia. Tokoh yang disebut 春官 menyampaikan 春官词, yaitu syair lisan berisi ucapan selamat, harapan baik, nasihat moral, dan pengetahuan pertanian. Syair biasanya berbentuk empat baris tujuh karakter, memakai dialek lokal, berima, serta menggunakan humor dan kiasan.",
+      "asal_usul": "Istilah 春官 merujuk pada jabatan kuno yang berkaitan dengan urusan pertanian. Dalam perkembangan tradisi rakyat, pemain yang berdandan sebagai 春官 berkeliling desa, menyampaikan kalender dua puluh empat istilah matahari dan ucapan musim semi. Praktik ini kemudian menyatu dengan pertunjukan 社火 selama Tahun Baru Imlek. Dokumentasi resmi mencatat persebarannya terutama di Xiji, Longde, Pengyang, dan sebagian Yuanzhou.",
+      "contoh": [
+        {
+          "hanzi": "春官说春官词给乡亲们送祝福。",
+          "pinyin": "chūn guān shuō chūn guān cí gěi xiāng qīn men sòng zhù fú",
+          "id": "Tokoh Chun'guan membacakan syair Chun'guan untuk menyampaikan doa baik kepada warga."
+        },
+        {
+          "hanzi": "六盘山区的春官词常用方言押韵。",
+          "pinyin": "liù pán shān qū de chūn guān cí cháng yòng fāng yán yā yùn",
+          "id": "Syair Chun'guan di kawasan Pegunungan Liupan sering memakai dialek dan rima."
+        },
+        {
+          "hanzi": "社火表演中也有春官说唱。",
+          "pinyin": "shè huǒ biǎo yǎn zhōng yě yǒu chūn guān shuō chàng",
+          "id": "Pertunjukan Shehuo juga menampilkan pembacaan dan nyanyian Chun'guan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "春官词",
+          "pinyin": "chūn guān cí",
+          "id": "Syair lisan yang dibawakan tokoh Chun'guan untuk menyampaikan harapan dan nasihat."
+        },
+        {
+          "hanzi": "二十四节气",
+          "pinyin": "èr shí sì jié qì",
+          "id": "Dua puluh empat istilah matahari yang membagi siklus musim dalam kalender tradisional Tiongkok."
+        },
+        {
+          "hanzi": "社火",
+          "pinyin": "shè huǒ",
+          "id": "Rangkaian pertunjukan rakyat dan kegiatan perayaan komunitas, sering digelar saat Tahun Baru Imlek."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "bahasa_permainan_kata",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini dilakukan dalam konteks perayaan 春节, tetapi sumber utama tidak menetapkan satu tanggal lunar tunggal untuk pertunjukan 春官送福; tanggal_lunar diisi null. Persebaran yang terdokumentasi meliputi Xiji, Longde, Pengyang, dan sebagian wilayah Yuanzhou di Kota Guyuan, Ningxia. Jangan menganggap seluruh bentuk syair atau jadwalnya seragam di semua desa.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《春节（六盘山区春官送福）》 https://www.ihchina.cn/project_details/23861.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; dokumentasi menjelaskan perkembangan tradisi dari peran 春官 dan kegiatan agraris serta perayaan rakyat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由扮装春官的艺人走村串户，表演春官词并向居民送祝福",
+          "daerah": "宁夏回族自治区固原市西吉县、隆德县、彭阳县及原州区部分乡镇"
+        },
+        {
+          "kegiatan": "在春节社火活动中安排春官说唱，以方言吟诵押韵的四句七言春官词",
+          "daerah": "宁夏六盘山区，尤其是固原市西吉县"
+        },
+        {
+          "kegiatan": "整理、出版和传习《海原春官词》《西吉春官词》等地方口头文本",
+          "daerah": "宁夏回族自治区固原市及中卫市海原县"
+        },
+        {
+          "kegiatan": "在传统送春活动中传递二十四节气知识、农事提醒和礼仪道德劝诫",
+          "daerah": "宁夏南部六盘山区相关乡镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menghubungkan pergantian musim dengan kehidupan sosial dan pertanian. Syair yang jenaka dan mudah diingat menjadi sarana berbagi harapan, menyampaikan pengetahuan praktis, serta menguatkan norma dan hubungan antarwarga.",
+      "variasi_daerah": "Tradisi tersebar di beberapa wilayah Pegunungan Liupan, tetapi dokumentasi resmi menonjolkan syair Xiji sebagai bentuk yang memiliki pengaruh luas. Isi syair memakai dialek dan dapat berbeda menurut desa serta pelaku. Tidak ada satu teks baku yang mewakili seluruh kawasan."
+    },
+    {
+      "id": "FT-377",
+      "kategori": "FT",
+      "hanzi": "春节（娘子关跑马排春节习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "chūn jié ( niáng zǐ guān pǎo mǎ pái chūn jié xí sú )",
+      "arti_harfiah": "Festival Musim Semi (tradisi pacuan kuda dan rangkaian adat Pao Ma Pai di Niangziguan).",
+      "makna": "Tradisi Tahun Baru di Desa Xia Dongzhai, kawasan Niangziguan, Kabupaten Pingding, Kota Yangquan, Shanxi. Kegiatan memadukan persembahan ritual, tata adat, doa keberuntungan, pemeriksaan lampion, pacuan kuda di jalan batu kuno, dan pertunjukan 社火. Warga setempat menjadi penyelenggara utama.",
+      "asal_usul": "Menurut dokumentasi resmi, sejarah tradisi dapat ditelusuri ke masa Song–Yuan dan bentuk penyelenggaraannya berkembang menjadi pola yang relatif tetap pada masa pemerintahan Kaisar Kangxi dari Dinasti Qing. Tradisi tumbuh dari organisasi komunitas desa dan berkembang sebagai rangkaian panjang kegiatan Tahun Baru.",
+      "contoh": [
+        {
+          "hanzi": "娘子关的村民共同筹办春节活动。",
+          "pinyin": "niáng zǐ guān de cūn mín gòng tóng chóu bàn chūn jié huó dòng",
+          "id": "Warga Niangziguan bersama-sama menyiapkan kegiatan Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "正月十五晚上人们检查灯笼。",
+          "pinyin": "zhēng yuè shí wǔ wǎn shàng rén men jiǎn chá dēng lóng",
+          "id": "Pada malam tanggal lima belas bulan pertama lunar, orang-orang memeriksa lampion."
+        },
+        {
+          "hanzi": "跑马和社火表演吸引很多游客。",
+          "pinyin": "pǎo mǎ hé shè huǒ biǎo yǎn xī yǐn hěn duō yóu kè",
+          "id": "Pacuan kuda dan pertunjukan Shehuo menarik banyak pengunjung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灯官",
+          "pinyin": "dēng guān",
+          "id": "Pejabat adat simbolis yang dipilih warga untuk memimpin bagian tertentu dari rangkaian perayaan."
+        },
+        {
+          "hanzi": "跑马",
+          "pinyin": "pǎo mǎ",
+          "id": "Kegiatan berkuda atau pacuan kuda yang menjadi salah satu puncak perayaan."
+        },
+        {
+          "hanzi": "查灯",
+          "pinyin": "chá dēng",
+          "id": "Kegiatan memeriksa dan menilai lampion yang dipasang warga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian tradisi berlangsung dari 腊月二十三 hingga 二月初二, sekitar 40 hari, sehingga tidak memiliki satu tanggal-hari tunggal; tanggal_lunar diisi null. Tahapan penting meliputi pemilihan 灯官 pada 腊月二十三, kegiatan puncak 正月十四至十六, dan penutupan pada 二月初二. Wilayah yang dimaksud adalah 下董寨村 dan komunitas sekitarnya di 娘子关镇, 平定县, 山西省.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《春节（娘子关跑马排春节习俗）》 https://www.ihchina.cn/art/detail/id/23859.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; catatan resmi menekankan sejarah organisasi masyarakat desa dan perkembangan bentuk perayaan sejak masa Song–Yuan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在腊月二十三召开文委会会议，选举大官、二官等灯官",
+          "daerah": "山西省阳泉市平定县娘子关镇下董寨村"
+        },
+        {
+          "kegiatan": "正月十四至十五举行接官印、查灯、断案和到神庙行香等活动",
+          "daerah": "山西省阳泉市平定县娘子关镇下董寨村"
+        },
+        {
+          "kegiatan": "正月十六清晨在青石古街举行跑马，随后表演迎火、对打等社火节目",
+          "daerah": "山西省阳泉市平定县娘子关镇下董寨村"
+        },
+        {
+          "kegiatan": "正月十八归还神位、印玺和令旗，二月初二公布捐赠账目并结束春节活动",
+          "daerah": "山西省阳泉市平定县娘子关镇下董寨村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penyelenggaraan kolektif memperlihatkan gotong royong dan tata kelola komunitas. Pemeriksaan lampion dan penyelesaian pengaduan menjadi ruang simbolis untuk menata hubungan sosial, sedangkan pacuan kuda dimaknai dalam sumber sebagai pelepasan tekanan dan penguatan keberanian menyongsong tahun baru.",
+      "variasi_daerah": "Rincian yang dicatat khusus untuk 下董寨村 dan wilayah 娘子关 di Pingding. Jangan menggeneralisasi pemilihan 灯官, pacuan kuda, atau urutan kegiatan ini sebagai kebiasaan seluruh wilayah Shanxi."
+    },
+    {
+      "id": "FT-378",
+      "kategori": "FT",
+      "hanzi": "春节（怀仁旺火习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "chūn jié ( huái rén wàng huǒ xí sú )",
+      "arti_harfiah": "Festival Musim Semi (tradisi api kemakmuran Huairen).",
+      "makna": "怀仁旺火, juga disebut 拢火龙 atau 大旺火, adalah tradisi rakyat di Kabupaten/Kota Huairen, Shanxi. Bongkahan batu bara disusun menjadi menara atau bentuk pagoda, diberi kayu bakar di bagian dalam, lalu dinyalakan sebagai lambang harapan akan kemakmuran dan keberuntungan sepanjang tahun. Warga berkumpul menyaksikan api dan mengelilingi api besar untuk memohon 旺运 menurut kepercayaan setempat.",
+      "asal_usul": "Dokumentasi resmi menyebut tradisi pembakaran 旺火 telah terbentuk pada masa Qing. Catatan lokal dalam 《大同府志》 pada masa Kaisar Qianlong menggambarkan kebiasaan menumpuk arang menyala di depan rumah pada hari pertama tahun baru hingga menyerupai pagoda kecil. Tradisi ini memadukan unsur ritual 傩祭 dengan pertunjukan rakyat 社火.",
+      "contoh": [
+        {
+          "hanzi": "怀仁旺火是春节期间的民俗活动。",
+          "pinyin": "huái rén wàng huǒ shì chūn jié qī jiān de mín sú huó dòng",
+          "id": "Tradisi api kemakmuran Huairen merupakan kegiatan rakyat selama Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "人们用煤块搭成高大的火塔。",
+          "pinyin": "rén men yòng méi kuài dā chéng gāo dà de huǒ tǎ",
+          "id": "Orang-orang menyusun bongkahan batu bara menjadi menara api yang tinggi."
+        },
+        {
+          "hanzi": "大家围着旺火祈求新年兴旺。",
+          "pinyin": "dà jiā wéi zhe wàng huǒ qí qiú xīn nián xīng wàng",
+          "id": "Semua orang mengelilingi api kemakmuran untuk memohon tahun baru yang sejahtera."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "旺火",
+          "pinyin": "wàng huǒ",
+          "id": "Tumpukan batu bara berbentuk menara yang dinyalakan sebagai lambang kemakmuran."
+        },
+        {
+          "hanzi": "煤炭",
+          "pinyin": "méi tàn",
+          "id": "Batu bara yang menjadi bahan utama penyusunan 旺火."
+        },
+        {
+          "hanzi": "社火",
+          "pinyin": "shè huǒ",
+          "id": "Pertunjukan dan kegiatan rakyat yang menyertai perayaan tradisional."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi menyebut tradisi 旺火 berlangsung selama periode 春节 dan 元宵节, tetapi tidak menetapkan satu hari lunar khusus untuk bentuk tradisi secara keseluruhan; tanggal_lunar diisi null. Tradisi ini terdokumentasi di 怀仁县 (kini 怀仁市), 山西省. Makna keberuntungan dan kemakmuran ditulis sebagai kepercayaan budaya masyarakat, bukan klaim sebab-akibat faktual.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《春节（怀仁旺火习俗）》 https://www.ihchina.cn/project_details/14905.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; dokumentasi mengaitkan perkembangan kebiasaan ini dengan penggunaan batu bara setempat dan praktik menyambut tahun baru sejak masa Qing.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选用大块煤炭垒砌塔状旺火，并在内部放置柴火",
+          "daerah": "山西省朔州市怀仁市"
+        },
+        {
+          "kegiatan": "在旺火外部贴上写有吉祥语的红色纸条，如“旺气冲天”",
+          "daerah": "山西省朔州市怀仁市"
+        },
+        {
+          "kegiatan": "由熟练工匠制作规模较大、造型讲究的旺火",
+          "daerah": "山西省朔州市怀仁市"
+        },
+        {
+          "kegiatan": "春节和元宵节期间点燃旺火，居民围绕大型旺火祈求旺运",
+          "daerah": "山西省朔州市怀仁市"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Bentuk menara api dan nyala yang menjulang menjadi lambang harapan akan kehidupan yang makmur. Kegiatan berkumpul di sekitar 旺火 memperlihatkan fungsi ritual sebagai ruang kebersamaan dan ekspresi harapan kolektif.",
+      "variasi_daerah": "Dokumentasi resmi yang digunakan secara khusus membahas tradisi Huairen di Shanxi. Bentuk 旺火 di wilayah lain tidak otomatis identik dalam bahan, ukuran, atau tata pelaksanaannya."
+    },
+    {
+      "id": "FT-379",
+      "kategori": "FT",
+      "hanzi": "元宵节（蔚县拜灯山习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( yù xiàn bài dēng shān xí sú )",
+      "arti_harfiah": "Festival Lentera (tradisi memberi penghormatan kepada Gunung Lentera di Yu).",
+      "makna": "拜灯山 adalah tradisi 社火 di Desa Shang Su Zhuang, Kota Songjiazhuang, Kabupaten Yu, Hebei. Warga menyalakan lampu minyak dalam susunan gambar dan tulisan, melakukan prosesi penghormatan kepada 灯山, lalu mengadakan pertunjukan rakyat dan opera. Tradisi ini memiliki tata peran simbolis, termasuk seorang anak laki-laki yang berperan sebagai 灯官.",
+      "asal_usul": "Dokumentasi resmi menyebut tradisi ini muncul pada masa Jiajing Dinasti Ming dan mencapai bentuk yang mapan pada akhir Ming hingga awal Qing. Pada akhir Qing dan awal Republik, tradisi ini berpadu dengan opera rakyat dan pertunjukan 社火 sehingga bentuk acaranya semakin kaya.",
+      "contoh": [
+        {
+          "hanzi": "上苏庄村每年举行拜灯山活动。",
+          "pinyin": "shàng sū zhuāng cūn měi nián jǔ xíng bài dēng shān huó dòng",
+          "id": "Desa Shang Su Zhuang mengadakan kegiatan Bai Dengshan setiap tahun."
+        },
+        {
+          "hanzi": "正月十五晚上灯山楼前灯火通明。",
+          "pinyin": "zhēng yuè shí wǔ wǎn shàng dēng shān lóu qián dēng huǒ tōng míng",
+          "id": "Pada malam tanggal lima belas bulan pertama lunar, area di depan Gedung Gunung Lentera terang benderang."
+        },
+        {
+          "hanzi": "村民敲锣打鼓迎接灯官。",
+          "pinyin": "cūn mín qiāo luó dǎ gǔ yíng jiē dēng guān",
+          "id": "Warga memukul gong dan genderang untuk menyambut pejabat lentera."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拜灯山",
+          "pinyin": "bài dēng shān",
+          "id": "Prosesi penghormatan kepada susunan lampu dan bangunan 灯山."
+        },
+        {
+          "hanzi": "灯官",
+          "pinyin": "dēng guān",
+          "id": "Tokoh simbolis yang memerankan pejabat dalam prosesi tradisi."
+        },
+        {
+          "hanzi": "灯山楼",
+          "pinyin": "dēng shān lóu",
+          "id": "Bangunan yang menjadi pusat penyusunan dan prosesi Gunung Lentera."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Persiapan dimulai pada 正月十二, lampion dan tiang dipasang pada 正月十四, sedangkan acara inti 拜灯山 berlangsung pada malam 正月十五. Karena tanggal inti jelas ditetapkan pada kalender lunar Tiongkok, tanggal_lunar = 正月十五. Lokasi khusus yang terdokumentasi adalah 上苏庄村, 宋家庄镇, 蔚县, 河北省.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（蔚县拜灯山习俗）》 https://www.ihchina.cn/project_details/15072.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; catatan resmi menjelaskan sejarah perkembangan tradisi sejak masa Jiajing Dinasti Ming.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月十二清洁灯山楼和村中庙堂，准备祭祀供品、灯捻、灯盏和麻油",
+          "daerah": "河北省张家口市蔚县宋家庄镇上苏庄村"
+        },
+        {
+          "kegiatan": "正月十四竖立灯杆、供奉火神牌位，并悬挂排灯和写有吉语的过街纸",
+          "daerah": "河北省张家口市蔚县宋家庄镇上苏庄村"
+        },
+        {
+          "kegiatan": "正月十五夜点燃灯盏组成灯火图案，举行点灯山和拜灯山仪式",
+          "daerah": "河北省张家口市蔚县宋家庄镇上苏庄村"
+        },
+        {
+          "kegiatan": "由扮作灯官的男童乘独杆轿入堡，村民敲锣打鼓随行祭拜",
+          "daerah": "河北省张家口市蔚县宋家庄镇上苏庄村"
+        },
+        {
+          "kegiatan": "拜灯山后表演社火并由村中戏班演唱传统戏曲",
+          "daerah": "河北省张家口市蔚县宋家庄镇上苏庄村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Susunan lampu dan tulisan吉语 mengekspresikan harapan akan keselamatan, ketenteraman bulanan, dan cuaca yang mendukung. Prosesi bersama serta pertunjukan opera mengikat warga pada ruang desa dan ingatan budaya setempat.",
+      "variasi_daerah": "Bentuk yang dicatat adalah tradisi khusus 上苏庄村 di Kabupaten Yu, Hebei. Jadwal, susunan lampu, peran 灯官, dan urutan prosesi tidak boleh digeneralisasi untuk seluruh perayaan 元宵节 di Hebei atau Tiongkok."
+    },
+    {
+      "id": "FT-380",
+      "kategori": "FT",
+      "hanzi": "中元节（资源河灯节）",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng yuán jié ( zī yuán hé dēng jié )",
+      "arti_harfiah": "Festival Zhongyuan (Festival Lampion Sungai Ziyuan).",
+      "makna": "资源河灯节 adalah tradisi lokal yang berkembang dalam konteks 中元节 di kawasan Ziyuan, Guilin, Guangxi, terutama di Ziyuan, Zhongfeng, dan Meixi. Warga membuat lampion sungai dan menghanyutkannya di Sungai Zi untuk mengenang orang-orang yang meninggal di sungai, terutama pekerja sungai, pelaut, dan pengangkut rakit. Dalam kepercayaan setempat, lampion juga menjadi simbol penerang jalan bagi arwah dan doa agar masyarakat terhindar dari bencana.",
+      "asal_usul": "Sebelum jalur kereta Xiang-Gui dibuka, Sungai Zi merupakan jalur transportasi penting yang menghubungkan Guangxi utara dan Hunan. Pada masa itu, warga mengadakan ritual untuk mengenang orang yang meninggal di sungai dan menghanyutkan lampion. Pada 1852, pedagang Hunan membangun gedung perkumpulan Hunan di kawasan Hepu Jie; lembaga ini kemudian secara rutin mengundang pemuka agama untuk menyelenggarakan 水陆道场 selama pertengahan bulan ketujuh lunar. Kegiatan menghanyutkan lampion secara terorganisasi berkembang menjadi festival setempat.",
+      "contoh": [
+        {
+          "hanzi": "资源河灯节在农历七月十五举行。",
+          "pinyin": "zī yuán hé dēng jié zài nóng lì qī yuè shí wǔ jǔ xíng",
+          "id": "Festival Lampion Sungai Ziyuan diselenggarakan pada tanggal lima belas bulan ketujuh kalender lunar."
+        },
+        {
+          "hanzi": "人们制作莲花灯并放入资江。",
+          "pinyin": "rén men zhì zuò lián huā dēng bìng fàng rù zī jiāng",
+          "id": "Orang-orang membuat lampion teratai dan menghanyutkannya di Sungai Zi."
+        },
+        {
+          "hanzi": "河灯寄托了人们对逝者的思念。",
+          "pinyin": "hé dēng jì tuō le rén men duì shì zhě de sī niàn",
+          "id": "Lampion sungai menjadi ungkapan kerinduan masyarakat kepada orang yang telah meninggal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "河灯",
+          "pinyin": "hé dēng",
+          "id": "Lampion yang dihanyutkan di sungai dalam rangkaian ritual."
+        },
+        {
+          "hanzi": "资江",
+          "pinyin": "zī jiāng",
+          "id": "Sungai Zi yang menjadi jalur transportasi dan pusat tradisi lampion sungai."
+        },
+        {
+          "hanzi": "水陆道场",
+          "pinyin": "shuǐ lù dào chǎng",
+          "id": "Ritual keagamaan untuk mendoakan dan menyeberangkan arwah makhluk yang meninggal di darat maupun air."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival berlangsung pada 七月半, yakni tanggal 十五 bulan ketujuh kalender lunar Tiongkok; tanggal_lunar diisi 七月十五. Tradisi ini berkembang di 资源镇、中峰乡、梅溪乡, 资源县, 桂林市, 广西壮族自治区. Penjelasan mengenai arwah, perlindungan, dan keberuntungan merupakan makna kepercayaan masyarakat, bukan klaim faktual.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《中元节（资源河灯节）》 https://www.ihchina.cn/Article/Index/detail?id=15278",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda tunggal yang dapat dipastikan sebagai asal-usul festival. Sumber resmi mengaitkannya dengan sejarah pelayaran Sungai Zi, penghormatan kepada korban tenggelam, dan pelaksanaan ritual 水陆道场 oleh komunitas setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在农历七月半为葬身资江的亡者举行祭奠和超度仪式",
+          "daerah": "广西壮族自治区桂林市资源县资源镇、中峰乡、梅溪乡"
+        },
+        {
+          "kegiatan": "延请道士和僧人设坛诵经，举行水陆道场或盂兰盆会",
+          "daerah": "广西壮族自治区桂林市资源县合浦街湖南会馆及周边社区"
+        },
+        {
+          "kegiatan": "制作敬神灯、莲花灯和粽子灯等传统河灯",
+          "daerah": "广西壮族自治区桂林市资源县资江沿岸"
+        },
+        {
+          "kegiatan": "在中元之夜将河灯放入资江漂流，以寄托哀思并表达祈愿",
+          "daerah": "广西壮族自治区桂林市资源县资源镇、中峰乡、梅溪乡"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Lampion menjadi lambang penghormatan dan ingatan kepada mereka yang meninggal di sungai. Tradisi ini juga merekam hubungan historis antara transportasi air, perdagangan lintas wilayah, keselamatan pelayaran, dan kehidupan masyarakat di sepanjang Sungai Zi.",
+      "variasi_daerah": "Sumber resmi secara khusus mencatat tradisi di Ziyuan, Zhongfeng, dan Meixi, Kabupaten Ziyuan. Bentuk lampion yang disebutkan meliputi 敬神灯, 莲花灯, dan 粽子灯; 粽子灯 adalah bentuk lampion dari damar pinus yang dibentuk menyerupai zongzi, bukan bukti bahwa makanan zongzi merupakan hidangan khas festival."
+    }
+  ]
+}
