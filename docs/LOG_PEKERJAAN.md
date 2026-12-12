@@ -259,4 +259,4 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Makanan hanya diisi untuk FT-366 dengan 青稞酒 karena sumber menyebut penyajian minuman tersebut; entri lain dibiarkan kosong karena sumber utama tidak mendokumentasikan makanan khusus yang cukup kuat. Tidak ada makanan yang direka untuk memenuhi jumlah minimum prompt.
 - FT-367 menggunakan bentuk belajar 蚂拐 agar pinyin mǎ guǎi dan jumlah suku kata konsisten; ejaan resmi dengan karakter langka 蚂虫另 dicatat dalam `catatan` dan `sumber_ref`.
 - Validasi: JSON sah; 5 ID berurutan dan unik; 3 contoh serta 3 kata kunci per entri; 4 kegiatan per entri; tema sesuai daftar Bagian 3; jumlah Hanzi/pinyin pada contoh dan kata kunci cocok; sumber URL tersedia; seluruh tanggal lunar mengikuti aturan penetapan waktu. Tidak ada prompt, batch historis, register duplikasi, `main`, atau repo `mandarin_app` yang diubah.
-- Commit data terakhir: `b52152667acdb8f51bb89cc2408925a5d254abbc`.
+- Commit data terakhir: `ec255a568e1c7bdf1be57ee3f5d8018c05844a51`.
