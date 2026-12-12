@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-176",
+      "kategori": "FT",
+      "hanzi": "绍兴舜王庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "shào xīng shùn wáng miào huì",
+      "arti_harfiah": "Pekan Kuil Raja Shun di Shaoxing",
+      "makna": "Pekan tradisional di kawasan pegunungan Kuaiji, Shaoxing, yang menghormati Kaisar Shun. Rangkaian utamanya memadukan upacara penghormatan, prosesi antarkuil, pertunjukan seni rakyat, dan pasar musiman.",
+      "asal_usul": "Masyarakat Kuaiji menghubungkan Shun dengan perjalanan dan kegiatan pertanian di kawasan tersebut. Penghormatan berkembang di sekitar Kuil Shunwang di Shuangjiangxi, Wangtan; tradisi ini diwariskan melalui jaringan desa dan kuil yang berpartisipasi.",
+      "contoh": [
+        {
+          "hanzi": "绍兴舜王庙会在秋天举行。",
+          "pinyin": "shào xīng shùn wáng miào huì zài qiū tiān jǔ xíng",
+          "id": "Pekan Kuil Raja Shun di Shaoxing diselenggarakan pada musim gugur."
+        },
+        {
+          "hanzi": "人们到舜王庙祭拜。",
+          "pinyin": "rén men dào shùn wáng miào jì bài",
+          "id": "Masyarakat datang ke Kuil Raja Shun untuk bersembahyang."
+        },
+        {
+          "hanzi": "庙会期间还有戏曲和集市。",
+          "pinyin": "miào huì qī jiān hái yǒu xì qǔ hé jí shì",
+          "id": "Selama pekan kuil, ada pula opera dan pasar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "舜帝",
+          "pinyin": "shùn dì",
+          "id": "Kaisar Shun, tokoh leluhur yang dihormati dalam tradisi ini."
+        },
+        {
+          "hanzi": "巡会",
+          "pinyin": "xún huì",
+          "id": "Prosesi kunjungan atau arak-arakan yang menghubungkan kelompok kuil."
+        },
+        {
+          "hanzi": "座会",
+          "pinyin": "zuò huì",
+          "id": "Rangkaian upacara yang dilaksanakan di dalam kuil."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berkaitan dengan hari kelahiran Shun yang diperingati pada 九月廿七; rangkaian tradisional berlangsung sekitar 九月廿六至廿八. Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 绍兴舜王庙会: https://www.ihchina.cn/project_details/23882.html ; 绍兴市社会科学界联合会, 舜王庙会：绍兴人的舜王纪念: https://sxsk.sx.gov.cn/art/2025/1/23/art_1229811755_58722536.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "九月廿七",
+      "tanggal_masehi_kira_kira": "Hari ke-27 bulan kesembilan kalender lunar; rangkaian umumnya sekitar tanggal 26–28 lunar, sehingga tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Dalam tradisi setempat, Shun dikenang sebagai teladan kebajikan dan tokoh yang terkait dengan pertanian di kawasan Kuaiji. Hubungan tersebut merupakan ingatan budaya dan keyakinan lokal, bukan bukti bahwa setiap kisah legenda dapat diverifikasi sebagai sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga dari desa-desa sekitar datang ke Kuil Shunwang untuk memberikan penghormatan.",
+          "daerah": "Kuil Shunwang Shuangjiangxi, Wangtan, Keqiao, Shaoxing"
+        },
+        {
+          "kegiatan": "Kelompok desa menyelenggarakan 座会, rangkaian persembahan dan upacara di kuil.",
+          "daerah": "Wangtan dan kuil-kuil yang berafiliasi di kawasan Kuaiji"
+        },
+        {
+          "kegiatan": "Rombongan menjalankan 巡会 yang menghubungkan kuil-kuil dan komunitas.",
+          "daerah": "Kawasan pegunungan Kuaiji, Shaoxing"
+        },
+        {
+          "kegiatan": "Pertunjukan Shaoju, Yueju, seni rakyat, serta perdagangan pasar menyertai perayaan.",
+          "daerah": "Wangtan, Keqiao, Shaoxing"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "绍兴臭豆腐",
+          "pinyin": "shào xīng chòu dòu fu",
+          "id": "Tahu fermentasi yang digoreng atau dimasak dengan cara lokal; makanan khas Shaoxing, bukan persembahan wajib.",
+          "daerah": "Shaoxing, Zhejiang"
+        },
+        {
+          "hanzi": "绍兴黄酒",
+          "pinyin": "shào xīng huáng jiǔ",
+          "id": "Arak beras fermentasi yang terkenal dari Shaoxing; disebut sebagai produk kuliner daerah, bukan anjuran konsumsi.",
+          "daerah": "Shaoxing, Zhejiang"
+        },
+        {
+          "hanzi": "梅干菜扣肉",
+          "pinyin": "méi gān cài kòu ròu",
+          "id": "Hidangan daging babi kukus dengan sayuran asin kering yang dikenal di kawasan Shaoxing.",
+          "daerah": "Shaoxing, Zhejiang"
+        }
+      ],
+      "makna_filosofis": "Pekan ini memperlihatkan bagaimana penghormatan kepada figur leluhur membentuk kerja sama antardesa dan pemeliharaan ingatan kolektif. Nilai bakti dan kebajikan hadir sebagai tafsir budaya masyarakat terhadap Shun.",
+      "variasi_daerah": "Tradisi ini berpusat di Wangtan dan kawasan Kuaiji, Shaoxing. Tanggal, prosesi, dan organisasi desa tidak dapat digeneralisasi sebagai bentuk pekan kuil di seluruh Zhejiang."
+    },
+    {
+      "id": "FT-177",
+      "kategori": "FT",
+      "hanzi": "商丘火神台庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "shāng qiū huǒ shén tái miào huì",
+      "arti_harfiah": "Pekan Kuil Panggung Dewa Api Shangqiu",
+      "makna": "Perayaan rakyat di Huoshentai, Shangqiu, untuk menghormati 阏伯, tokoh leluhur Shang yang dipuja sebagai Dewa Api. Kegiatan mencakup ritual 朝台, prosesi persembahan, pertunjukan shehuo, opera daerah, dan pasar.",
+      "asal_usul": "Tradisi menghubungkan 阏伯 dengan tugas mengamati bintang 商星 serta mengatur waktu dan musim pertanian. Penghormatan makam dan pemujaan tokoh tersebut berkembang menjadi pekan kuil; tradisi tercatat berlanjut sejak sekitar masa Song dan berkembang pada Ming-Qing.",
+      "contoh": [
+        {
+          "hanzi": "商丘火神台庙会一年举行三次。",
+          "pinyin": "shāng qiū huǒ shén tái miào huì yì nián jǔ xíng sān cì",
+          "id": "Pekan Kuil Huoshentai Shangqiu diselenggarakan tiga kali dalam setahun."
+        },
+        {
+          "hanzi": "人们向火神阏伯祈福。",
+          "pinyin": "rén men xiàng huǒ shén è bó qí fú",
+          "id": "Masyarakat memohon berkah kepada Dewa Api Ebo."
+        },
+        {
+          "hanzi": "庙会上有舞龙和戏曲表演。",
+          "pinyin": "miào huì shàng yǒu wǔ lóng hé xì qǔ biǎo yǎn",
+          "id": "Di pekan kuil terdapat tari naga dan pertunjukan opera."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "阏伯",
+          "pinyin": "è bó",
+          "id": "Tokoh leluhur Shang yang dihormati sebagai Dewa Api."
+        },
+        {
+          "hanzi": "朝台",
+          "pinyin": "cháo tái",
+          "id": "Ritual kunjungan dan penghormatan di panggung atau kompleks Huoshentai."
+        },
+        {
+          "hanzi": "大火星",
+          "pinyin": "dà huǒ xīng",
+          "id": "Nama tradisional untuk bintang atau asterisme yang dikaitkan dengan pengamatan musim."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ada tiga pertemuan utama: 正月初七 (hari kelahiran Dewa Api dan perayaan terbesar), 四月初四 (penghormatan kepada bintang 大火), dan 六月廿三 (hari wafat 阏伯 menurut tradisi). Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 商丘火神台庙会: https://www.ihchina.cn/project_details/23883.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初七；四月初四；六月廿三",
+      "tanggal_masehi_kira_kira": "Tiga tanggal lunar tersebut berpindah dalam kalender Gregorian setiap tahun; pertemuan terbesar berlangsung pada hari ketujuh bulan pertama lunar.",
+      "asal_usul_legenda": "Menurut tradisi, 阏伯 adalah putra 帝喾 dan leluhur Shang yang mengurus api serta pengamatan bintang. Penokohan sebagai dewa pelindung merupakan bagian dari kepercayaan rakyat, bukan klaim faktual tentang kekuatan supranatural.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga datang ke Huoshentai untuk melakukan 朝台 dan memberi penghormatan kepada 阏伯.",
+          "daerah": "Huoshentai, Suiyang, Shangqiu, Henan"
+        },
+        {
+          "kegiatan": "Rombongan desa membawa persembahan, bunga, dan alat musik tiup dalam prosesi ritual.",
+          "daerah": "Huoshentai dan komunitas sekitar Shangqiu"
+        },
+        {
+          "kegiatan": "Kelompok seni menampilkan tari naga, tari api, dan bentuk shehuo setempat.",
+          "daerah": "Shangqiu, Henan"
+        },
+        {
+          "kegiatan": "Opera Henan, Henan Zhuizi, kerajinan, makanan, dan perdagangan barang kebutuhan hadir selama pertemuan.",
+          "daerah": "Kawasan pekan kuil Huoshentai, Shangqiu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "水激馍",
+          "pinyin": "shuǐ jī mó",
+          "id": "Roti atau kue goreng khas Shangqiu dengan tekstur berongga dan renyah.",
+          "daerah": "Shangqiu, Henan"
+        },
+        {
+          "hanzi": "垛子羊肉",
+          "pinyin": "duǒ zi yáng ròu",
+          "id": "Olahan daging kambing yang disusun dan dipotong tipis, dikenal di kawasan Shangqiu.",
+          "daerah": "Shangqiu, Henan"
+        },
+        {
+          "hanzi": "sa汤",
+          "pinyin": "shā tāng",
+          "id": "Sup sarapan gurih yang dikenal di wilayah Henan timur; ejaan dan resep bervariasi lokal.",
+          "daerah": "Shangqiu dan Henan timur"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menyatukan penghormatan leluhur, pengetahuan tradisional tentang musim, dan kehidupan pasar. Perayaan juga menunjukkan bagaimana simbol api dan bintang berperan dalam ingatan agraris masyarakat.",
+      "variasi_daerah": "Tiga jadwal dan bentuk ritual ini khusus terkait Huoshentai di Shangqiu. Jangan menyamakan kepercayaan kepada 阏伯 dengan tradisi Dewa Api di daerah Tiongkok lain."
+    },
+    {
+      "id": "FT-178",
+      "kategori": "FT",
+      "hanzi": "南岳庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "nán yuè miào huì",
+      "arti_harfiah": "Pekan Kuil Gunung Selatan",
+      "makna": "Rangkaian tradisi rakyat dan keagamaan di kawasan Hengshan, Hunan, yang berpusat pada penghormatan kepada 祝融 dan kepercayaan setempat terhadap dewa Gunung Heng. Tradisi ini memiliki tiga bentuk utama: pekan kuil Tahun Baru, 赶八月, dan pekan kuil Tianfu.",
+      "asal_usul": "Tradisi berakar pada penghormatan leluhur dan gunung, serta kepercayaan kosmologis setempat. Bentuknya telah berkembang paling lambat sejak masa Song Selatan, mencapai masa ramai pada Ming-Qing, kemudian mengalami perubahan dan kembali berkembang sejak akhir abad ke-20.",
+      "contoh": [
+        {
+          "hanzi": "南岳庙会有不同的节庆活动。",
+          "pinyin": "nán yuè miào huì yǒu bù tóng de jié qìng huó dòng",
+          "id": "Pekan Kuil Nanyue memiliki berbagai kegiatan perayaan."
+        },
+        {
+          "hanzi": "人们到衡山进香祈福。",
+          "pinyin": "rén men dào héng shān jìn xiāng qí fú",
+          "id": "Masyarakat datang ke Gunung Heng untuk berziarah dan memohon berkah."
+        },
+        {
+          "hanzi": "节日期间有舞龙舞狮表演。",
+          "pinyin": "jié rì qī jiān yǒu wǔ lóng wǔ shī biǎo yǎn",
+          "id": "Selama perayaan terdapat pertunjukan tari naga dan barongsai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赶八月",
+          "pinyin": "gǎn bā yuè",
+          "id": "Rangkaian ziarah dan pekan kuil pada bulan ketujuh hingga kesembilan lunar, dengan puncak pada awal bulan kedelapan."
+        },
+        {
+          "hanzi": "天符庙会",
+          "pinyin": "tiān fú miào huì",
+          "id": "Pekan kuil yang berhubungan dengan penghormatan kepada Tianfu Dadi."
+        },
+        {
+          "hanzi": "祝融",
+          "pinyin": "zhù róng",
+          "id": "Tokoh mitologis yang dihormati sebagai figur api dan pelindung Gunung Heng."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ini bukan satu festival dengan satu tanggal. Pekan kuil Tahun Baru berlangsung 腊月初八至次年正月十五; 赶八月 berlangsung pada bulan ketujuh hingga kesembilan lunar dengan puncak 八月初一; 天符庙会 berlangsung 五月初十至十七. Karena memiliki beberapa periode, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 南岳庙会: https://www.ihchina.cn/project_details/23884.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Pekan Tahun Baru: hari ke-8 bulan ke-12 hingga hari ke-15 bulan pertama lunar berikutnya; 赶八月: bulan ke-7 sampai ke-9 lunar, puncak hari pertama bulan ke-8; 天符庙会: hari ke-10 sampai ke-17 bulan ke-5 lunar. Semua tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi setempat mengaitkan Hengshan dengan 祝融 sebagai figur api dan gunung. Kepercayaan tentang perlindungan, pengusiran bala, dan permohonan umur panjang harus dipahami sebagai keyakinan peserta, bukan kepastian objektif.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada pekan Tahun Baru, warga mengikuti doa, pembagian bubur, penyalaan lampu, serta prosesi lampion api.",
+          "daerah": "Nanyue Grand Temple dan kawasan Hengshan, Nanyue, Hengyang"
+        },
+        {
+          "kegiatan": "Pada 赶八月, peziarah dari Hunan dan provinsi sekitar mendaki untuk bersembahyang dan mempersembahkan dupa.",
+          "daerah": "Hengshan, Nanyue, Hengyang"
+        },
+        {
+          "kegiatan": "Pekan Tianfu mencakup upacara keagamaan, prosesi figur hakim, serta pemasangan daun mugwort dan kantong wewangian.",
+          "daerah": "Kuil Tianfu dan kawasan Nanyue, Hengyang"
+        },
+        {
+          "kegiatan": "Pertunjukan naga, barongsai, panggung rakyat, dan kegiatan keagamaan berlangsung sesuai kelompok penyelenggara.",
+          "daerah": "Nanyue Grand Temple, Zhurong Hall, Tianfu Temple, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南岳素斋",
+          "pinyin": "nán yuè sù zhāi",
+          "id": "Hidangan vegetarian yang disajikan di sekitar kompleks kuil; variasi mengikuti rumah makan setempat.",
+          "daerah": "Nanyue, Hengyang, Hunan"
+        },
+        {
+          "hanzi": "衡山云雾茶",
+          "pinyin": "héng shān yún wù chá",
+          "id": "Teh yang ditanam di kawasan pegunungan Hengshan, bukan sajian ritual yang wajib.",
+          "daerah": "Hengshan, Hunan"
+        },
+        {
+          "hanzi": "鱼粉",
+          "pinyin": "yú fěn",
+          "id": "Mi beras berkuah ikan yang populer di kawasan Hengyang.",
+          "daerah": "Hengyang, Hunan"
+        }
+      ],
+      "makna_filosofis": "Pekan ini mencerminkan pertemuan tradisi kepercayaan lokal, praktik Buddhis dan Daois, serta kehidupan sosial di kawasan pegunungan. Ragam acaranya menunjukkan bahwa satu kawasan dapat memiliki beberapa kalender ritual yang berbeda.",
+      "variasi_daerah": "南岳庙会 khusus berlangsung di kawasan Nanyue, Hengshan, Hunan. Tiga rangkaian memiliki waktu dan komunitas pewaris berbeda; jangan mereduksinya menjadi satu tanggal atau satu adat seragam."
+    },
+    {
+      "id": "FT-179",
+      "kategori": "FT",
+      "hanzi": "佛山祖庙庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "fó shān zǔ miào miào huì",
+      "arti_harfiah": "Pekan Kuil Leluhur Foshan",
+      "makna": "Perayaan rakyat di Foshan Zumiao yang berpusat pada penghormatan kepada 北帝. Puncak tradisionalnya adalah perayaan hari kelahiran Beidi, dengan ritual kuil, prosesi patung, pertunjukan opera, barongsai, dan kegiatan masyarakat.",
+      "asal_usul": "Foshan Zumiao menjadi pusat pemujaan Beidi dan kegiatan ritual masyarakat setempat. Catatan tradisi menyebut beberapa upacara tahunan, sementara perayaan hari ketiga bulan ketiga lunar merupakan kegiatan yang paling meriah.",
+      "contoh": [
+        {
+          "hanzi": "佛山祖庙庙会以北帝诞为中心。",
+          "pinyin": "fó shān zǔ miào miào huì yǐ běi dì dàn wéi zhōng xīn",
+          "id": "Pekan Kuil Leluhur Foshan berpusat pada perayaan hari kelahiran Beidi."
+        },
+        {
+          "hanzi": "人们参加北帝巡游。",
+          "pinyin": "rén men cān jiā běi dì xún yóu",
+          "id": "Masyarakat mengikuti prosesi Beidi."
+        },
+        {
+          "hanzi": "醒狮队在街上表演。",
+          "pinyin": "xǐng shī duì zài jiē shàng biǎo yǎn",
+          "id": "Kelompok barongsai tampil di jalan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "北帝诞",
+          "pinyin": "běi dì dàn",
+          "id": "Perayaan hari kelahiran Beidi pada tanggal tiga bulan ketiga lunar."
+        },
+        {
+          "hanzi": "北帝巡游",
+          "pinyin": "běi dì xún yóu",
+          "id": "Prosesi arak-arakan simbol atau patung Beidi."
+        },
+        {
+          "hanzi": "烧大爆",
+          "pinyin": "shāo dà bào",
+          "id": "Tradisi menyalakan petasan besar pada rangkaian perayaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Puncak 北帝诞 berlangsung pada 三月初三. Sumber juga mencatat kegiatan lain pada 正月初六, 二月十五, 八月十五, dan 九月初九; jangan menganggap semua tanggal tersebut sebagai satu hari festival yang sama. Tanggal Gregorian berubah setiap tahun.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "粤港澳文旅资讯网, 佛山祖庙庙会: https://www.prdculture.org.cn/ygawlzxw/fwzwhych/202512/4571ca4e2869414fbe3c9e3e91241e6d.shtml ; 国家级非物质文化遗产数字博物馆, 项目名录",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": "Hari ketiga bulan ketiga kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "北帝 atau Beidi dipahami dalam kepercayaan rakyat sebagai figur pelindung. Penghormatan dan ritualnya dijelaskan sebagai tradisi keagamaan masyarakat Foshan, bukan klaim bahwa doa atau ritual menjamin hasil tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengikuti ritual penghormatan dan upacara di kompleks Foshan Zumiao.",
+          "daerah": "Foshan Zumiao, Chancheng, Foshan, Guangdong"
+        },
+        {
+          "kegiatan": "Patung atau simbol Beidi diarak dalam prosesi dengan iringan genderang, panji, dan barongsai.",
+          "daerah": "Jalan-jalan di sekitar Foshan Zumiao, Foshan"
+        },
+        {
+          "kegiatan": "Pertunjukan opera dan seni rakyat dipersembahkan sebagai bagian dari 酬神, pertunjukan untuk menghormati dewa.",
+          "daerah": "Foshan Zumiao dan kawasan sekitarnya"
+        },
+        {
+          "kegiatan": "Pada hari setelah puncak perayaan, tradisi 烧大爆 dilakukan dengan petasan besar dan perebutan cincin simbolik menurut catatan lokal.",
+          "daerah": "Foshan, Guangdong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "盲公饼",
+          "pinyin": "máng gōng bǐng",
+          "id": "Kue tradisional Foshan yang dibuat dari tepung dan bahan manis gurih.",
+          "daerah": "Foshan, Guangdong"
+        },
+        {
+          "hanzi": "双皮奶",
+          "pinyin": "shuāng pí nǎi",
+          "id": "Puding susu berlapis khas kawasan Pearl River Delta, juga populer di Guangdong.",
+          "daerah": "Guangdong"
+        },
+        {
+          "hanzi": "扎蹄",
+          "pinyin": "zhā tí",
+          "id": "Olahan kaki babi yang diikat dan dimasak, dikenal sebagai makanan khas Foshan.",
+          "daerah": "Foshan, Guangdong"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara kepercayaan masyarakat, ruang kota, seni pertunjukan, dan identitas komunitas. Prosesi bersama juga menjadi cara warga meneruskan praktik budaya lintas generasi.",
+      "variasi_daerah": "Pekan ini terkait khusus dengan Foshan Zumiao dan tradisi Beidi di Foshan. Rincian prosesi serta jadwal tahunan tidak otomatis berlaku bagi kuil Beidi di daerah lain."
+    },
+    {
+      "id": "FT-180",
+      "kategori": "FT",
+      "hanzi": "药王山庙会",
+      "hanzi_tradisional": null,
+      "pinyin": "yào wáng shān miào huì",
+      "arti_harfiah": "Pekan Kuil Gunung Raja Obat",
+      "makna": "Kegiatan keagamaan dan adat rakyat di Yaowang Mountain, Tongchuan, untuk mengenang Sun Simiao, tabib terkenal yang dihormati sebagai Yaowang atau Raja Obat. Kegiatan utamanya berupa ziarah ke gunung dan pertunjukan seni rakyat.",
+      "asal_usul": "Sun Simiao dikenang dalam tradisi Tiongkok sebagai tabib yang berpengaruh. Penghormatan masyarakat Tongchuan terhadapnya berkembang menjadi kegiatan ziarah dan pekan kuil di kawasan Yaowang Mountain.",
+      "contoh": [
+        {
+          "hanzi": "药王山庙会纪念孙思邈。",
+          "pinyin": "yào wáng shān miào huì jì niàn sūn sī miǎo",
+          "id": "Pekan Kuil Gunung Raja Obat mengenang Sun Simiao."
+        },
+        {
+          "hanzi": "人们上山祭拜药王。",
+          "pinyin": "rén men shàng shān jì bài yào wáng",
+          "id": "Masyarakat mendaki gunung untuk memberi penghormatan kepada Raja Obat."
+        },
+        {
+          "hanzi": "庙会期间有锣鼓和舞龙表演。",
+          "pinyin": "miào huì qī jiān yǒu luó gǔ hé wǔ lóng biǎo yǎn",
+          "id": "Selama pekan kuil terdapat pertunjukan genderang dan tari naga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "孙思邈",
+          "pinyin": "sūn sī miǎo",
+          "id": "Tabib Tiongkok pada masa Dinasti Tang yang dihormati sebagai Yaowang."
+        },
+        {
+          "hanzi": "药王",
+          "pinyin": "yào wáng",
+          "id": "Gelar penghormatan rakyat bagi Sun Simiao sebagai tokoh pengobatan."
+        },
+        {
+          "hanzi": "朝山",
+          "pinyin": "cháo shān",
+          "id": "Perjalanan ziarah menuju gunung atau kompleks kuil."
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pekan kuil tradisional dimulai pada 二月初二. Tanggal ini merupakan tanggal lunar; tanggal Gregorian berubah setiap tahun. Kegiatan dan jadwal aktual dapat menyesuaikan pengelolaan lokal.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "非遗网, 药王山庙会（铜川市）: https://www.feiyiw.cn/index.php?act=view&app=article&article_id=19440 ; 国家级非遗项目资料, 药王山庙会",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": "Hari kedua bulan kedua kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sun Simiao dikenal dalam sejarah pengobatan Tiongkok dan kemudian dihormati masyarakat sebagai Yaowang. Kepercayaan bahwa penghormatan dapat membawa perlindungan atau kesehatan merupakan keyakinan populer, bukan pengganti perawatan medis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Peziarah melakukan 朝山, perjalanan mendaki menuju tempat penghormatan Yaowang.",
+          "daerah": "Yaowang Mountain, Yaozhou, Tongchuan, Shaanxi"
+        },
+        {
+          "kegiatan": "Warga memberikan penghormatan kepada Sun Simiao sebagai tokoh pengobatan.",
+          "daerah": "Kuil dan situs peringatan Sun Simiao, Yaowang Mountain"
+        },
+        {
+          "kegiatan": "Kelompok seni rakyat menampilkan genderang, barongsai, dan tari naga.",
+          "daerah": "Kawasan pekan kuil Yaowang Mountain, Tongchuan"
+        },
+        {
+          "kegiatan": "Pertunjukan rakyat dan kegiatan sosial berlangsung pada hari-hari utama pekan kuil.",
+          "daerah": "Yaozhou, Tongchuan, Shaanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "窝窝面",
+          "pinyin": "wō wo miàn",
+          "id": "Mi berbentuk kecil yang dikenal sebagai hidangan khas Tongchuan.",
+          "daerah": "Tongchuan, Shaanxi"
+        },
+        {
+          "hanzi": "咸汤面",
+          "pinyin": "xián tāng miàn",
+          "id": "Mi kuah asin pedas yang populer di Yaozhou.",
+          "daerah": "Yaozhou, Tongchuan, Shaanxi"
+        },
+        {
+          "hanzi": "耀州雪花糖",
+          "pinyin": "yào zhōu xuě huā táng",
+          "id": "Penganan manis tradisional dari Yaozhou.",
+          "daerah": "Yaozhou, Tongchuan, Shaanxi"
+        }
+      ],
+      "makna_filosofis": "Pekan kuil ini menghubungkan penghormatan terhadap tokoh pengobatan dengan identitas lokal dan tradisi ziarah. Narasi tentang Sun Simiao juga menjadi sarana masyarakat mengingat sejarah pengetahuan medis tradisional, tanpa menyamakan kepercayaan ritual dengan bukti efektivitas pengobatan.",
+      "variasi_daerah": "Tradisi ini berpusat di Yaowang Mountain, Yaozhou, Tongchuan, Shaanxi. Tanggal, bentuk ziarah, dan pertunjukan merupakan ciri setempat dan tidak mewakili seluruh perayaan untuk Sun Simiao."
+    }
+  ]
+}
