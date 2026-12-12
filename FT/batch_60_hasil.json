@@ -60,26 +60,29 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Kisah bahwa Zheng Chenggong menciptakan 博饼 untuk menghibur pasukan merupakan versi populer. Catatan resmi menyebut permainan telah berkembang di Xiamen dan wilayah Minnan, tetapi asal-usul paling awal belum dapat dipastikan.",
       "adat_dan_kegiatan": [
-        "以家庭或社团为单位组织博饼活动（keluarga atau kelompok masyarakat menyelenggarakan permainan）",
-        "参加者轮流将六个骰子掷入碗中（peserta bergiliran melempar enam dadu ke mangkuk）",
-        "按照骰子组合确定状元、榜眼等等级（kombinasi dadu menentukan peringkat hadiah）",
-        "按等级领取不同数量或规格的月饼（peserta menerima kue bulan sesuai peringkat; rincian mengikuti aturan kelompok）"
+        {
+          "kegiatan": "以家庭或社团为单位组织博饼活动",
+          "daerah": "Xiamen dan komunitas Minnan, Fujian; juga Kinmen"
+        },
+        {
+          "kegiatan": "参加者轮流将六个骰子掷入碗中",
+          "daerah": "Xiamen dan komunitas Minnan, Fujian; juga Kinmen"
+        },
+        {
+          "kegiatan": "按照骰子组合确定状元、榜眼等等级",
+          "daerah": "Xiamen dan komunitas Minnan, Fujian; juga Kinmen"
+        },
+        {
+          "kegiatan": "按等级领取不同数量或规格的月饼",
+          "daerah": "Xiamen dan komunitas Minnan, Fujian; juga Kinmen"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "月饼",
           "pinyin": "yuè bǐng",
-          "id": "Kue bulan, hadiah utama yang terkait langsung dengan permainan."
-        },
-        {
-          "hanzi": "茶",
-          "pinyin": "chá",
-          "id": "Teh yang lazim disajikan dalam pertemuan keluarga; bukan ketentuan wajib."
-        },
-        {
-          "hanzi": "柚子",
-          "pinyin": "yòu zi",
-          "id": "Pomelo yang umum dikonsumsi pada musim festival; bukan hadiah inti 博饼."
+          "id": "Kue bulan, hadiah utama yang terkait langsung dengan permainan.",
+          "daerah": "Xiamen dan komunitas Minnan, Fujian; juga Kinmen"
         }
       ],
       "makna_filosofis": "Permainan menggabungkan keberuntungan, kegembiraan, dan kebersamaan. Pembagian hadiah menjadi sarana mempererat hubungan keluarga dan komunitas.",
@@ -143,28 +146,24 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Versi lokal menyebut asal tradisi berhubungan dengan permainan anak-anak dan perayaan panen pada masa Jin. Ini diperlakukan sebagai cerita asal-usul yang diwariskan, bukan kepastian sejarah.",
       "adat_dan_kegiatan": [
-        "在中秋前后的月明之夜举行巡游（mengadakan parade pada malam terang sekitar Festival Pertengahan Musim Gugur）",
-        "展示民间工艺、美术装置和手工制作（memamerkan kerajinan rakyat dan karya seni）",
-        "组织民间故事、人物造型和文艺表演（menampilkan kisah rakyat, tokoh, dan pertunjukan seni）",
-        "以庆祝丰收为主题开展群众文化活动（mengadakan kegiatan budaya bertema syukur atas panen）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "月饼",
-          "pinyin": "yuè bǐng",
-          "id": "Kue bulan yang berkaitan dengan musim festival; bukan menu wajib parade."
+          "kegiatan": "在中秋前后的月明之夜举行巡游",
+          "daerah": "Foshan, Guangdong"
         },
         {
-          "hanzi": "柚子",
-          "pinyin": "yòu zi",
-          "id": "Pomelo yang umum dikonsumsi pada musim Festival Pertengahan Musim Gugur."
+          "kegiatan": "展示民间工艺、美术装置和手工制作",
+          "daerah": "Foshan, Guangdong"
         },
         {
-          "hanzi": "米糕",
-          "pinyin": "mǐ gāo",
-          "id": "Kue beras yang dikenal dalam kuliner Guangdong; tidak dinyatakan sebagai hidangan wajib."
+          "kegiatan": "组织民间故事、人物造型和文艺表演",
+          "daerah": "Foshan, Guangdong"
+        },
+        {
+          "kegiatan": "以庆祝丰收为主题开展群众文化活动",
+          "daerah": "Foshan, Guangdong"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi mengekspresikan rasa syukur atas panen sekaligus memperlihatkan kreativitas kerajinan dan seni masyarakat Foshan. Parade menjadi ruang partisipasi bersama dan pewarisan keterampilan lokal.",
       "variasi_daerah": "Khusus wilayah Foshan, Guangdong. Bentuk parade, tema dekorasi, dan pertunjukan berkembang mengikuti masa dan penyelenggara."
     },
@@ -226,28 +225,24 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "祭祖并向长辈表达敬意（menghormati leluhur dan menyampaikan penghormatan kepada orang tua）",
-        "登高望远、赏菊饮酒（mendaki tempat tinggi, menikmati bunga krisan, dan minum arak krisan）",
-        "吟诗唱词，开展民间文体活动（membaca puisi dan mengadakan kegiatan seni serta olahraga rakyat）",
-        "家庭成员看望老人、祝福长寿（anggota keluarga mengunjungi lansia dan mendoakan umur panjang）"
-      ],
-      "makanan_khas": [
         {
-          "hanzi": "菊花酒",
-          "pinyin": "jú huā jiǔ",
-          "id": "Arak krisan yang disebut dalam tradisi setempat."
+          "kegiatan": "祭祖并向长辈表达敬意",
+          "daerah": "Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi"
         },
         {
-          "hanzi": "重阳糕",
-          "pinyin": "chóng yáng gāo",
-          "id": "Kue Chongyang yang berkaitan dengan perayaan."
+          "kegiatan": "登高望远、赏菊饮酒",
+          "daerah": "Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi"
         },
         {
-          "hanzi": "素斋",
-          "pinyin": "sù zhāi",
-          "id": "Hidangan vegetarian yang sesuai dengan catatan bahwa sebagian keluarga Shangcai menghindari daging pada hari Chongyang."
+          "kegiatan": "吟诗唱词，开展民间文体活动",
+          "daerah": "Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi"
+        },
+        {
+          "kegiatan": "家庭成员看望老人、祝福长寿",
+          "daerah": "Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi"
         }
       ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi ini menegaskan penghormatan lintas generasi. Kunjungan keluarga dan penghormatan leluhur mengubah perayaan musiman menjadi pengingat tanggung jawab sosial.",
       "variasi_daerah": "Berpusat di Desa Huangcheng, Kabupaten Yangcheng, Jincheng, Shanxi. Bentuk kegiatan juga ditemukan di sejumlah wilayah sekitar, tetapi intensitas dan bentuknya tidak seragam."
     },
@@ -309,27 +304,45 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": "Legenda Huan Jing dalam《续齐谐记》mengisahkan pendakian dan penggunaan zhuyu untuk menghindari bencana. Ini cerita rakyat yang terkait Chongyang, bukan bukti bahwa seluruh adat Shangcai bermula dari satu peristiwa sejarah.",
       "adat_dan_kegiatan": [
-        "节前采摘菊花并酿酒，留作次年使用（memetik krisan dan membuat arak sebelum festival untuk disimpan hingga tahun berikutnya）",
-        "缝制并佩戴茱萸绛囊（menjahit dan mengenakan kantong wewangian berisi zhuyu）",
-        "重阳当天部分家庭忌荤食素（sebagian keluarga menghindari daging dan makan vegetarian pada hari festival）",
-        "清晨登高，中午饮菊花酒、吃重阳糕（mendaki pada pagi hari, lalu minum arak krisan dan makan kue Chongyang）",
-        "晚辈向高龄长辈敬酒或赠送枣山（generasi muda menghormati lansia dengan arak atau hadiah 枣山 menurut adat keluarga）"
+        {
+          "kegiatan": "节前采摘菊花并酿酒，留作次年使用",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
+        },
+        {
+          "kegiatan": "缝制并佩戴茱萸绛囊",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
+        },
+        {
+          "kegiatan": "重阳当天部分家庭忌荤食素",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
+        },
+        {
+          "kegiatan": "清晨登高，中午饮菊花酒、吃重阳糕",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
+        },
+        {
+          "kegiatan": "晚辈向高龄长辈敬酒或赠送枣山",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "菊花酒",
           "pinyin": "jú huā jiǔ",
-          "id": "Arak krisan yang dibuat menjelang Chongyang."
+          "id": "Arak krisan yang dibuat menjelang Chongyang.",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
         },
         {
           "hanzi": "重阳糕",
           "pinyin": "chóng yáng gāo",
-          "id": "Kue yang dimakan pada perayaan Chongyang."
+          "id": "Kue yang dimakan pada perayaan Chongyang.",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
         },
         {
           "hanzi": "枣山",
           "pinyin": "zǎo shān",
-          "id": "Susunan atau sajian berbentuk gunung dari kurma merah dalam adat penghormatan keluarga."
+          "id": "Susunan atau sajian berbentuk gunung dari kurma merah dalam adat penghormatan keluarga.",
+          "daerah": "Kabupaten Shangcai, Zhumadian, Henan"
         }
       ],
       "makna_filosofis": "Adat menggabungkan harapan keselamatan dan kesehatan dengan penghormatan kepada orang tua. Simbol zhuyu serta kegiatan mendaki mencerminkan kepercayaan tradisional, sementara jamuan kepada lansia menegaskan bakti keluarga.",
@@ -393,27 +406,33 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "庆小年，准备迎接新年（merayakan hari-hari menjelang tahun baru dan menyiapkan pergantian tahun）",
-        "除夕举行祭火仪式（mengadakan ritual api pada malam tahun baru）",
-        "除夕食用手把肉等传统食物（menyantap hidangan tradisional seperti daging 手把肉 pada malam tahun baru）",
-        "正月初一迎新年，亲友互相拜年（menyambut tahun baru pada hari pertama dan saling berkunjung）",
-        "正月十五举行节庆活动，至二月初二结束传统节期（mengadakan kegiatan pada hari kelima belas dan mengakhiri rangkaian pada tanggal dua bulan kedua lunar）"
+        {
+          "kegiatan": "庆小年，准备迎接新年",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
+        },
+        {
+          "kegiatan": "除夕举行祭火仪式",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
+        },
+        {
+          "kegiatan": "除夕食用手把肉等传统食物",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
+        },
+        {
+          "kegiatan": "正月初一迎新年，亲友互相拜年",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
+        },
+        {
+          "kegiatan": "正月十五举行节庆活动，至二月初二结束传统节期",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
+        }
       ],
       "makanan_khas": [
         {
           "hanzi": "手把肉",
           "pinyin": "shǒu bǎ ròu",
-          "id": "Daging rebus yang dimakan dengan tangan, disebut sebagai hidangan khas malam tahun baru setempat."
-        },
-        {
-          "hanzi": "奶茶",
-          "pinyin": "nǎi chá",
-          "id": "Teh susu yang dikenal dalam jamuan masyarakat Mongol; bukan hidangan wajib festival."
-        },
-        {
-          "hanzi": "奶食品",
-          "pinyin": "nǎi shí pǐn",
-          "id": "Olahan susu dalam kuliner Mongol; makanan terkait budaya setempat, bukan menu wajib."
+          "id": "Daging rebus yang dimakan dengan tangan, disebut sebagai hidangan khas malam tahun baru setempat.",
+          "daerah": "Kabupaten Otonom Mongol Qian Gorlos, Songyuan, Jilin"
         }
       ],
       "makna_filosofis": "Warna putih dipahami sebagai lambang kemurnian dan keberuntungan. Perayaan memperkuat ikatan keluarga melalui ritual api, jamuan, dan kunjungan Tahun Baru, sekaligus memperlihatkan perpaduan kalender Mongol dan Tiongkok.",
