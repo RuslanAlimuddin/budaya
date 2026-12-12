@@ -379,7 +379,7 @@
     }
   ],
   "semantic_review": {
-    "status": "targeted_semantic_review_extended_through_FT-230_with_gaps",
+    "status": "targeted_semantic_review_extended_through_FT-240_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -611,7 +611,16 @@
       "FT-228",
       "FT-229",
       "FT-230",
+      "FT-231",
+      "FT-232",
+      "FT-233",
+      "FT-234",
       "FT-235",
+      "FT-236",
+      "FT-237",
+      "FT-238",
+      "FT-239",
+      "FT-240",
       "FT-241",
       "FT-243",
       "FT-248",
@@ -1431,9 +1440,43 @@
         "confidence": "tinggi",
         "rationale": "FT-223 春社日 dan FT-224 秋社日 merupakan pasangan musiman dalam sistem ritual 社: 春社 berlangsung pada 戊日 kelima setelah 立春 dan menekankan permohonan kesuburan serta panen; 秋社 berlangsung pada 戊日 kelima setelah 立秋 dan menekankan syukur atas hasil panen. Keduanya mengacu pada penghormatan 社神 dan komunitas agraris, tetapi terjadi pada musim dan tujuan ritual yang berbeda. Ini adalah hubungan komplementer dalam satu siklus ritual tahunan, bukan identitas hari yang sama.",
         "recommendation": "Pertahankan 春社日 dan 秋社日 sebagai dua observansi berbeda dan hubungkan sebagai pasangan ritual musim semi-musim gugur. Jangan gabungkan tanggal, kegiatan, atau tujuan spesifik keduanya."
+      },
+      {
+        "relation_id": "SEM-044",
+        "ids": [
+          "FT-214",
+          "FT-233"
+        ],
+        "names": [
+          "河东劝耕节",
+          "二月二龙抬头"
+        ],
+        "classification": "shared_lunar_date_distinct_spring_agricultural_customs",
+        "confidence": "menengah-tinggi",
+        "rationale": "FT-214 河东劝耕节 dan FT-233 二月二龙抬头 sama-sama tercatat pada 农历二月初二. FT-214 mendokumentasikan tradisi Hedong berupa pejabat turun ke sawah dan mendorong dimulainya pekerjaan pertanian; FT-233 merupakan perayaan rakyat lebih luas yang melambangkan kebangkitan musim semi, hujan, dan aktivitas pertanian. Hubungan yang didukung adalah kesamaan tanggal dan konteks musim pertanian, bukan bukti bahwa keduanya satu festival atau memiliki ritual yang sama.",
+        "recommendation": "Pertahankan kedua identitas secara terpisah. Catat SEM-044 sebagai hubungan kalender dan konteks pertanian musim semi saja; jangan menyatukan ritual historis 劝耕 dengan keseluruhan adat 龙抬头."
+      },
+      {
+        "relation_id": "SEM-045",
+        "ids": [
+          "FT-236",
+          "FT-237",
+          "FT-238",
+          "FT-259"
+        ],
+        "names": [
+          "天贶节",
+          "土家族六月六晒龙袍节",
+          "满族虫王节",
+          "仡佬族六月初六敬秧苗土地"
+        ],
+        "classification": "shared_lunar_date_distinct_regional_observances",
+        "confidence": "tinggi",
+        "rationale": "Keempat entri secara eksplisit menempatkan observansi pada 六月初六. Namun FT-236 天贶节 berhubungan dengan penjemuran buku/barang dan tradisi 天贶; FT-237 adalah tradisi Tujia 晒龙袍 serta penghormatan 土王; FT-238 adalah ritual lokal Manchu memohon perlindungan tanaman dari hama; FT-259 adalah penghormatan Gelao kepada bibit padi dan dewa tanah. Kesamaan tanggal kalender tidak membuktikan kesamaan asal-usul, komunitas, atau ritual.",
+        "recommendation": "Hubungkan hanya sebagai kelompok observansi yang berbagi tanggal 六月初六. Pertahankan identitas, komunitas, objek penghormatan, dan praktik masing-masing; jangan menggabungkan ke satu festival."
       }
     ],
-    "conclusion": "[object Object] Pemeriksaan batch 38 menambahkan FT-186, FT-187, dan FT-190 ke daftar ID yang telah ditelaah; FT-186 memperluas relasi tematik penghormatan gunung suci pada SEM-035, sedangkan FT-190 memperluas hubungan kalender 元宵节 pada SEM-041. FT-187 tidak ditautkan karena belum ada bukti cukup spesifik untuk relasi yang sudah tercatat. Pemeriksaan batch 39–40 menambahkan FT-195–FT-199 sebagai ID yang telah dibaca dan dinilai. FT-196–FT-199 ditambahkan ke SEM-019 karena keterkaitan dokumentasi dan kalender dengan tradisi lampion/元宵节; FT-195 tidak ditautkan ke kelompok perahu naga atau perlindungan maritim karena fokus ritualnya adalah penghormatan kepada korban konflik pada 清明节. Pemeriksaan batch 42 menambahkan FT-206–FT-210 ke daftar ID yang telah dibaca. FT-206 dikonfirmasi sebagai identitas duplikat dengan FT-273 yang sudah tercatat di DUP-006 dan sebagai ritual 冬至 dalam relasi induk-lokal. FT-207 memperluas SEM-002, FT-208 memperluas SEM-012, dan FT-209–FT-210 memperluas SEM-013 berdasarkan hubungan tradisi dan kalender yang eksplisit. Pemeriksaan batch 43 menambahkan FT-211–FT-215 sebagai ID yang telah dibaca dan dinilai. FT-211 下元节 dihubungkan dengan FT-189 瑷珲上元节 melalui sistem 三元节/三官 sebagai SEM-042; FT-215 小年祭灶节 ditautkan ke 春节 sebagai adat menjelang Tahun Baru. FT-212–FT-214 tidak diberi relasi baru karena kemiripan tema pertanian atau waktu saja belum cukup untuk relasi yang spesifik. Pemeriksaan batch 44 menilai FT-216–FT-220. FT-216, FT-218, FT-219, dan FT-220 telah tercakup dalam pasangan duplikasi REL-001/DUP-003/DUP-001/DUP-002 serta relasi induk 三月三 yang sudah ada; tidak dibuat relasi semantik duplikat baru. FT-217 苗年 ditelaah terpisah; kesamaan umum sebagai perayaan tahun baru pascapanen dengan tradisi etnis lain tidak cukup spesifik untuk menambah relasi. Pemeriksaan batch 45–46 menilai FT-222, FT-224, dan FT-226–FT-230 (FT-223, FT-225 sudah tercatat diperiksa). SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan ritual 社 musim semi-musim gugur; FT-230 ditautkan ke konteks 春节. FT-222, FT-226, FT-227, FT-228, dan FT-229 tidak memperoleh relasi baru karena belum ada pasangan spesifik yang terbukti dalam inventaris yang ditinjau.",
+    "conclusion": "[object Object] Pemeriksaan batch 38 menambahkan FT-186, FT-187, dan FT-190 ke daftar ID yang telah ditelaah; FT-186 memperluas relasi tematik penghormatan gunung suci pada SEM-035, sedangkan FT-190 memperluas hubungan kalender 元宵节 pada SEM-041. FT-187 tidak ditautkan karena belum ada bukti cukup spesifik untuk relasi yang sudah tercatat. Pemeriksaan batch 39–40 menambahkan FT-195–FT-199 sebagai ID yang telah dibaca dan dinilai. FT-196–FT-199 ditambahkan ke SEM-019 karena keterkaitan dokumentasi dan kalender dengan tradisi lampion/元宵节; FT-195 tidak ditautkan ke kelompok perahu naga atau perlindungan maritim karena fokus ritualnya adalah penghormatan kepada korban konflik pada 清明节. Pemeriksaan batch 42 menambahkan FT-206–FT-210 ke daftar ID yang telah dibaca. FT-206 dikonfirmasi sebagai identitas duplikat dengan FT-273 yang sudah tercatat di DUP-006 dan sebagai ritual 冬至 dalam relasi induk-lokal. FT-207 memperluas SEM-002, FT-208 memperluas SEM-012, dan FT-209–FT-210 memperluas SEM-013 berdasarkan hubungan tradisi dan kalender yang eksplisit. Pemeriksaan batch 43 menambahkan FT-211–FT-215 sebagai ID yang telah dibaca dan dinilai. FT-211 下元节 dihubungkan dengan FT-189 瑷珲上元节 melalui sistem 三元节/三官 sebagai SEM-042; FT-215 小年祭灶节 ditautkan ke 春节 sebagai adat menjelang Tahun Baru. FT-212–FT-214 tidak diberi relasi baru karena kemiripan tema pertanian atau waktu saja belum cukup untuk relasi yang spesifik. Pemeriksaan batch 44 menilai FT-216–FT-220. FT-216, FT-218, FT-219, dan FT-220 telah tercakup dalam pasangan duplikasi REL-001/DUP-003/DUP-001/DUP-002 serta relasi induk 三月三 yang sudah ada; tidak dibuat relasi semantik duplikat baru. FT-217 苗年 ditelaah terpisah; kesamaan umum sebagai perayaan tahun baru pascapanen dengan tradisi etnis lain tidak cukup spesifik untuk menambah relasi. Pemeriksaan batch 45–46 menilai FT-222, FT-224, dan FT-226–FT-230 (FT-223, FT-225 sudah tercatat diperiksa). SEM-043 menghubungkan 春社日 dan 秋社日 sebagai pasangan ritual 社 musim semi-musim gugur; FT-230 ditautkan ke konteks 春节. FT-222, FT-226, FT-227, FT-228, dan FT-229 tidak memperoleh relasi baru karena belum ada pasangan spesifik yang terbukti dalam inventaris yang ditinjau. Pemeriksaan batch 47–48 menilai FT-231–FT-234 dan FT-236–FT-240 (FT-235 sudah ditinjau pada SEM-031). SEM-044 mencatat kesamaan tanggal 二月初二 antara 河东劝耕节 dan 二月二龙抬头 dengan konteks pertanian musim semi yang berbeda. SEM-045 mencatat empat tradisi yang sama-sama berlangsung pada 六月初六 tetapi berbeda komunitas dan ritual. FT-231, FT-232, FT-234, FT-239, dan FT-240 tidak memperoleh relasi baru berdasarkan data yang tersedia.",
     "limitations": [
       "Pemeriksaan semantik ini terarah pada kelompok nama dan tema yang tampak berpotensi berulang, bukan analisis linguistik otomatis atas seluruh uraian 340 entri.",
       "Kesimpulan bergantung pada mutu dan cakupan sumber yang tercantum pada setiap entri.",
@@ -1444,8 +1487,8 @@
       "Pemeriksaan batch 01–08 pada tahap ini mencakup FT-001–FT-016 dan FT-022–FT-040. FT-017–FT-021 belum dihitung sebagai diperiksa mendalam karena belum selesai ditelaah satu per satu.",
       "Per 2026-12-13, 262 ID telah diperiksa satu per satu secara terarah; 78 ID belum diperiksa. Ini bukan audit semantik menyeluruh."
     ],
-    "reviewed_id_count": 292,
+    "reviewed_id_count": 301,
     "semantic_review_status": "ongoing_targeted_review"
   },
-  "coverage_note": "Pemeriksaan semantik terarah mencakup ID yang tercantum dalam semantic_review.reviewed_ids sampai FT-165 dengan celah; ID lain belum otomatis dianggap diperiksa."
+  "coverage_note": "Pemeriksaan semantik terarah mencakup ID yang tercantum dalam semantic_review.reviewed_ids sampai FT-165 dengan celah; ID lain belum otomatis dianggap diperiksa. Catatan mutu data batch 47–48: beberapa nilai adat_dan_kegiatan berupa string Mandarin yang disisipi terjemahan Indonesia dalam tanda kurung, bukan objek {kegiatan, daerah} dengan Mandarin saja. Temuan ini dicatat sebagai isu struktur/kualitas data; file batch historis tidak diubah dalam audit relasi ini."
 }
