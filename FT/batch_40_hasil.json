@@ -1,0 +1,512 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-196",
+      "kategori": "FT",
+      "hanzi": "嵩山百节龙",
+      "hanzi_tradisional": null,
+      "pinyin": "sōng shān bǎi jié lóng",
+      "arti_harfiah": "Naga Seratus Ruas Songshan",
+      "makna": "Tradisi arak-arakan dan ritual lampion naga dari Desa Songshan, Ezhou. Naga utamanya memiliki 101 ruas dan panjang lebih dari 400 meter; kegiatan menggabungkan kerajinan, ritual, pertunjukan, dan kunjungan antarkampung.",
+      "asal_usul": "Tradisi diwariskan komunitas Desa Songshan selama lebih dari tiga abad. Bentuk naga panjang menjadi lambang kebersamaan warga dan hubungan kekerabatan.",
+      "contoh": [
+        {
+          "hanzi": "嵩山百节龙有一百零一节。",
+          "pinyin": "sōng shān bǎi jié lóng yǒu yì bǎi líng yī jié",
+          "id": "Naga Seratus Ruas Songshan memiliki 101 ruas."
+        },
+        {
+          "hanzi": "村民一起制作龙灯。",
+          "pinyin": "cūn mín yì qǐ zhì zuò lóng dēng",
+          "id": "Warga desa membuat lampion naga bersama."
+        },
+        {
+          "hanzi": "春节期间，龙灯到各村巡游。",
+          "pinyin": "chūn jié qī jiān lóng dēng dào gè cūn xún yóu",
+          "id": "Selama Imlek, lampion naga berkeliling ke berbagai desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "百节龙",
+          "pinyin": "bǎi jié lóng",
+          "id": "Naga lampion yang tersusun atas banyak ruas."
+        },
+        {
+          "hanzi": "斗灯",
+          "pinyin": "dòu dēng",
+          "id": "Ritual atau kegiatan pamer lampion."
+        },
+        {
+          "hanzi": "化灯",
+          "pinyin": "huà dēng",
+          "id": "Ritual penutup rangkaian lampion."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian berlangsung dari 腊月二十四 hingga 正月十八; naga tampil berkeliling terutama 正月初一至十五. Karena terdiri dari beberapa tahap, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（百节龙习俗）: https://www.ihchina.cn/project_details/23874.html ; 鄂州市人民政府: https://www.ezhou.gov.cn/gk/zdlyxxgk/whty/feiyi/202111/t20211104_438916.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Dimulai bulan lunar kedua belas dan berlanjut hingga hari ke-18 bulan pertama; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kepercayaan setempat mengaitkan ritual naga dengan doa keselamatan dan keberuntungan desa; ini merupakan makna budaya, bukan jaminan hasil.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga merakit naga dan perlengkapan lampion beberapa bulan sebelum perayaan.",
+          "daerah": "Desa Songshan, Kota Yanji, Ezhou, Hubei"
+        },
+        {
+          "kegiatan": "Pada 腊月二十四, warga mengadakan 斗灯 dan ritual pembukaan lampion.",
+          "daerah": "Desa Songshan, Ezhou"
+        },
+        {
+          "kegiatan": "Dari 正月初一 hingga 正月十五, rombongan membawa naga berkeliling.",
+          "daerah": "Desa Songshan dan desa sekitar Ezhou"
+        },
+        {
+          "kegiatan": "Pada 正月十八, warga mengadakan ritual penutup setelah menentukan waktu perayaan berikutnya.",
+          "daerah": "Desa Songshan, Ezhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "武昌鱼",
+          "pinyin": "wǔ chāng yú",
+          "id": "Ikan air tawar terkenal di kawasan Ezhou dan Wuhan; bukan makanan ritual wajib.",
+          "daerah": "Ezhou dan Hubei timur"
+        },
+        {
+          "hanzi": "鱼糕",
+          "pinyin": "yú gāo",
+          "id": "Olahan ikan kukus yang dikenal dalam kuliner Hubei.",
+          "daerah": "Hubei"
+        },
+        {
+          "hanzi": "豆皮",
+          "pinyin": "dòu pí",
+          "id": "Camilan berlapis berbahan kulit tahu dan isian nasi.",
+          "daerah": "Wuhan dan Hubei"
+        }
+      ],
+      "makna_filosofis": "Naga panjang melambangkan kerja bersama, kesinambungan antargenerasi, dan identitas desa. Kunjungan lintas kampung memperkuat ikatan kekerabatan.",
+      "variasi_daerah": "Jumlah 101 ruas dan ritual Songshan khas komunitas setempat, bukan bentuk seragam semua tradisi naga Hubei."
+    },
+    {
+      "id": "FT-197",
+      "kategori": "FT",
+      "hanzi": "德江炸龙习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "dé jiāng zhá lóng xí sú",
+      "arti_harfiah": "Tradisi Petasan Naga Dejiang",
+      "makna": "Tradisi Tahun Baru di Dejiang, Guizhou, yang menggabungkan pembuatan naga, arak-arakan, tari naga, dan penyalaan petasan di sekitar rombongan. Praktik ini berkembang dari tari naga untuk memohon hujan menjadi perayaan rakyat.",
+      "asal_usul": "Tradisi setempat menghubungkan tari naga awal dengan permohonan hujan. Kini kegiatan menjadi bagian perayaan Tahun Baru dan doa simbolis bagi cuaca baik serta hasil panen.",
+      "contoh": [
+        {
+          "hanzi": "德江炸龙在春节期间举行。",
+          "pinyin": "dé jiāng zhá lóng zài chūn jié qī jiān jǔ xíng",
+          "id": "Tradisi petasan naga Dejiang berlangsung selama Imlek."
+        },
+        {
+          "hanzi": "人们一起舞龙祈福。",
+          "pinyin": "rén men yì qǐ wǔ lóng qí fú",
+          "id": "Masyarakat menari naga bersama untuk memohon berkah."
+        },
+        {
+          "hanzi": "正月十五是炸龙的重要日子。",
+          "pinyin": "zhēng yuè shí wǔ shì zhá lóng de zhòng yào rì zi",
+          "id": "Tanggal 15 bulan pertama lunar merupakan hari penting tradisi ini."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "炸龙",
+          "pinyin": "zhá lóng",
+          "id": "Bagian perayaan ketika petasan dinyalakan di sekitar rombongan naga."
+        },
+        {
+          "hanzi": "起水",
+          "pinyin": "qǐ shuǐ",
+          "id": "Ritual membawa naga ke air sebagai simbol mengundang naga keluar."
+        },
+        {
+          "hanzi": "烧龙",
+          "pinyin": "shāo lóng",
+          "id": "Ritual penutup dengan membakar kerangka naga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian berlangsung selama Tahun Baru lunar. Puncak 炸龙 pada 正月十五; 正月初九 ada 起水, 正月十二出龙, dan 正月十六烧龙.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（德江炸龙习俗）: https://www.ihchina.cn/project_details/23875 ; 贵州法治报: https://szb.fzshb.cn/fzshb/20240417/html/content_20240417008001.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Tanggal 15 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Menurut tradisi setempat, tari naga dahulu dilakukan untuk memohon hujan. Makna pengusiran bala dan doa panen merupakan kepercayaan budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga merakit kepala, badan, dan ekor naga dari anyaman bambu dan kertas.",
+          "daerah": "Dejiang, Tongren, Guizhou"
+        },
+        {
+          "kegiatan": "Pada 正月初九, kelompok naga melakukan 起水 di sungai atau sumur.",
+          "daerah": "Kabupaten Dejiang"
+        },
+        {
+          "kegiatan": "Pada 正月十二, kelompok naga mengadakan 出龙 dan kunjungan.",
+          "daerah": "Kota Dejiang dan sekitarnya"
+        },
+        {
+          "kegiatan": "Pada 正月十四 dan 十五, rombongan berarak; puncak 炸龙 berlangsung malam 正月十五.",
+          "daerah": "Jalan utama Dejiang"
+        },
+        {
+          "kegiatan": "Pada 正月十六, kerangka naga dibawa kembali dan dibakar dalam 烧龙.",
+          "daerah": "Kabupaten Dejiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "德江米豆腐",
+          "pinyin": "dé jiāng mǐ dòu fu",
+          "id": "Olahan beras lembut yang dikenal dalam kuliner lokal; bukan hidangan wajib.",
+          "daerah": "Dejiang, Guizhou"
+        },
+        {
+          "hanzi": "社饭",
+          "pinyin": "shè fàn",
+          "id": "Nasi tradisional dengan sayuran dan bahan lokal.",
+          "daerah": "Tongren dan Guizhou timur"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang dapat disajikan sebagai kudapan.",
+          "daerah": "Dejiang dan Guizhou"
+        }
+      ],
+      "makna_filosofis": "Naga menjadi simbol doa kolektif untuk keselamatan, cuaca baik, dan panen. Kegiatan bersama memperlihatkan gotong royong dan keterampilan tradisional.",
+      "variasi_daerah": "Penyalaan petasan di sekitar naga merupakan ciri khas Dejiang dan tidak identik dengan semua tari naga."
+    },
+    {
+      "id": "FT-198",
+      "kategori": "FT",
+      "hanzi": "苗族舞龙嘘花习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú wǔ lóng xū huā xí sú",
+      "arti_harfiah": "Tradisi Tari Naga dan Kembang Api Miao",
+      "makna": "Tradisi Festival Lentera di Taijiang, Guizhou, yang memadukan tari naga, pembuatan lampion, pembuatan perangkat 嘘花, kunjungan rumah ke rumah, dan pertunjukan antardesa. Tradisi ini memiliki ciri budaya Miao setempat.",
+      "asal_usul": "Tradisi berawal dari permainan lampion naga yang diwariskan dan diolah masyarakat Miao di Qiandongnan. Keterampilan merakit naga dan membuat 嘘花 diwariskan melalui keluarga dan hubungan guru-murid.",
+      "contoh": [
+        {
+          "hanzi": "苗族舞龙嘘花是元宵节的活动。",
+          "pinyin": "miáo zú wǔ lóng xū huā shì yuán xiāo jié de huó dòng",
+          "id": "Tari naga dan 嘘花 Miao merupakan kegiatan Festival Lentera."
+        },
+        {
+          "hanzi": "村民从正月初五开始准备。",
+          "pinyin": "cūn mín cóng zhēng yuè chū wǔ kāi shǐ zhǔn bèi",
+          "id": "Warga mulai bersiap sejak hari kelima bulan pertama lunar."
+        },
+        {
+          "hanzi": "许多龙灯在台江县城相聚。",
+          "pinyin": "xǔ duō lóng dēng zài tái jiāng xiàn chéng xiāng jù",
+          "id": "Banyak lampion naga berkumpul di pusat Taijiang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "嘘花",
+          "pinyin": "xū huā",
+          "id": "Perangkat kembang api tradisional untuk pertunjukan."
+        },
+        {
+          "hanzi": "请龙出水",
+          "pinyin": "qǐng lóng chū shuǐ",
+          "id": "Ritual mengundang naga keluar dari air sebelum tari naga."
+        },
+        {
+          "hanzi": "化龙",
+          "pinyin": "huà lóng",
+          "id": "Ritual penutup yang menandai berakhirnya kegiatan naga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian berlangsung 正月初五至十七. Kegiatan meliputi ritual awal, kunjungan desa 正月初七 atau 初九, puncak tari naga dan 嘘花 正月十四至十五, serta 化龙 正月十七. Karena multi-hari, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（苗族舞龙嘘花习俗）: https://www.ihchina.cn/art/detail/id/23876.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Hari kelima hingga hari ketujuh belas bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Tradisi menempatkan naga sebagai lambang keberuntungan dan harapan hidup baik. Makna ini merupakan simbol budaya, bukan klaim kekuatan gaib.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada 正月初五, warga melakukan 请龙出水 sebelum merakit naga dan membuat 嘘花.",
+          "daerah": "Desa-desa Taijiang, Qiandongnan, Guizhou"
+        },
+        {
+          "kegiatan": "Perajin memakai bambu, kain, dan kertas untuk membentuk naga.",
+          "daerah": "Komunitas Miao di Taijiang"
+        },
+        {
+          "kegiatan": "Pada 正月初七 atau 初九, kelompok naga berkeliling dan mengunjungi rumah warga.",
+          "daerah": "Desa-desa Taijiang"
+        },
+        {
+          "kegiatan": "Pada 正月十四 dan 十五, kelompok desa berkumpul untuk menari naga dan menampilkan 嘘花.",
+          "daerah": "Pusat Kabupaten Taijiang"
+        },
+        {
+          "kegiatan": "Pada 正月十七, warga melaksanakan 化龙 sebagai penutup.",
+          "daerah": "Tepi sungai desa peserta, Taijiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "Kue ketan tumbuk yang umum dijumpai dalam perayaan Miao.",
+          "daerah": "Taijiang dan Qiandongnan"
+        },
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "Ikan berkuah asam khas Guizhou tenggara; bukan hidangan ritual wajib.",
+          "daerah": "Qiandongnan, Guizhou"
+        },
+        {
+          "hanzi": "腌鱼",
+          "pinyin": "yān yú",
+          "id": "Ikan yang diawetkan melalui fermentasi atau pengasinan lokal.",
+          "daerah": "Komunitas Miao di Guizhou tenggara"
+        }
+      ],
+      "makna_filosofis": "Tradisi menonjolkan kerja kolektif, pewarisan keterampilan, dan identitas komunitas Miao. Pertemuan kelompok desa memperkuat hubungan sosial.",
+      "variasi_daerah": "Bentuk yang didokumentasikan berpusat di Taijiang; tata cara dan jadwal tidak mewakili semua komunitas Miao."
+    },
+    {
+      "id": "FT-199",
+      "kategori": "FT",
+      "hanzi": "东山转灯",
+      "hanzi_tradisional": null,
+      "pinyin": "dōng shān zhuǎn dēng",
+      "arti_harfiah": "Tradisi Memutar Lampion Dongshan",
+      "makna": "Tradisi rakyat di Dongshan, Zhouqu, Gansu, yang memadukan ritual, pembuatan lampion, seni kertas, musik, tari, dan gerak berbaris di ladang. Ciri khasnya peserta membawa lampion dan membentuk pola atau aksara di tanah.",
+      "asal_usul": "Dokumentasi warisan budaya setempat menyebut tradisi ini diwariskan sejak masa Tang. Bentuk awal dikaitkan dengan ritual lampu dan obor untuk menghadapi bencana alam, lalu berkembang menjadi kegiatan seni dan ritual masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "东山转灯在正月举行。",
+          "pinyin": "dōng shān zhuǎn dēng zài zhēng yuè jǔ xíng",
+          "id": "Tradisi lampion Dongshan berlangsung pada bulan pertama lunar."
+        },
+        {
+          "hanzi": "参加者背着灯笼走进田野。",
+          "pinyin": "cān jiā zhě bēi zhe dēng long zǒu jìn tián yě",
+          "id": "Peserta membawa lampion di punggung menuju ladang."
+        },
+        {
+          "hanzi": "人们踩出吉祥的字样。",
+          "pinyin": "rén men cǎi chū jí xiáng de zì yàng",
+          "id": "Masyarakat membentuk aksara bermakna baik dengan langkah kaki."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "转灯",
+          "pinyin": "zhuǎn dēng",
+          "id": "Gerak berkeliling rombongan pembawa lampion."
+        },
+        {
+          "hanzi": "踩道",
+          "pinyin": "cǎi dào",
+          "id": "Gerakan kaki teratur untuk membentuk pola atau aksara di tanah."
+        },
+        {
+          "hanzi": "迎灯",
+          "pinyin": "yíng dēng",
+          "id": "Kegiatan menyambut rombongan lampion oleh warga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Persiapan dan kegiatan dimulai sejak 腊月 dan berakhir 正月十七. Tahapnya meliputi迎旗起灯, 转灯, 迎灯, 踩道, dan议事. Karena rangkaian panjang dan jadwal komunitas, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（东山转灯）: https://www.ihchina.cn/project_details/23877.html ; 舟曲县人民政府: https://www.zqx.gov.cn/info/1040/40418.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Persiapan dimulai bulan lunar kedua belas dan berakhir hari ke-17 bulan pertama; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kisah lokal mengaitkan asal tradisi dengan upaya menghadapi wabah belalang dan bencana alam; ini dicatat sebagai penjelasan tradisi setempat, bukan sebab sejarah yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Sejak 腊月, keluarga menyiapkan lampion, lilin, minuman, dan perlengkapan upacara.",
+          "daerah": "Dongshan, Kabupaten Zhouqu, Gansu"
+        },
+        {
+          "kegiatan": "Pada malam 正月十四, rombongan mengadakan 迎旗起灯.",
+          "daerah": "Desa-desa Dongshan, Zhouqu"
+        },
+        {
+          "kegiatan": "Peserta membawa lampion di punggung dan berjalan mengikuti pemimpin rombongan.",
+          "daerah": "Shijiashan, Hangou, dan desa inti Dongshan"
+        },
+        {
+          "kegiatan": "Rombongan memasuki ladang untuk 踩道 dan membentuk aksara atau pola simbolis.",
+          "daerah": "Ladang pertanian Dongshan, Zhouqu"
+        },
+        {
+          "kegiatan": "Pada 正月十七, pengurus dan warga mengadakan 议事 serta memilih pengurus berikutnya.",
+          "daerah": "Komunitas desa Dongshan, Zhouqu"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "蕨麻饭",
+          "pinyin": "jué má fàn",
+          "id": "Hidangan berbahan tanaman lokal yang dikenal di kawasan Gansu selatan.",
+          "daerah": "Gansu selatan"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "Olahan tepung jelai panggang yang dikenal di wilayah budaya Tibet.",
+          "daerah": "Gansu selatan dan kawasan Tibet"
+        },
+        {
+          "hanzi": "洋芋搅团",
+          "pinyin": "yáng yù jiǎo tuán",
+          "id": "Olahan kentang tumbuk dengan bumbu lokal.",
+          "daerah": "Gansu selatan"
+        }
+      ],
+      "makna_filosofis": "Pola aksara di ladang menyatakan harapan akan ketenteraman, panen, dan kehidupan bersama. Tradisi memperlihatkan hubungan simbolis masyarakat dengan tanah serta kerja kolektif.",
+      "variasi_daerah": "东山转灯 berpusat di desa-desa Dongshan, Zhouqu, dengan tata cara khusus yang tidak identik dengan tradisi lampion lain di Gansu."
+    },
+    {
+      "id": "FT-200",
+      "kategori": "FT",
+      "hanzi": "潜江灯会",
+      "hanzi_tradisional": null,
+      "pinyin": "qián jiāng dēng huì",
+      "arti_harfiah": "Festival Lampion Qianjiang",
+      "makna": "Perayaan rakyat di Qianjiang, Hubei, selama Tahun Baru Imlek dan Festival Lentera. Kegiatannya meliputi berdoa di kuil, memamerkan lampion, arak-arakan, pertunjukan, dan pasar rakyat.",
+      "asal_usul": "Dokumentasi warisan budaya menyebut tradisi ini dalam karya Dinasti Tang dan catatan lokal masa Qing. Kebiasaan masyarakat berkembang menjadi rangkaian dengan tata cara dari拜庙祈福 hingga还愿封灯.",
+      "contoh": [
+        {
+          "hanzi": "潜江灯会在春节和元宵节期间举行。",
+          "pinyin": "qián jiāng dēng huì zài chūn jié hé yuán xiāo jié qī jiān jǔ xíng",
+          "id": "Festival Lampion Qianjiang berlangsung selama Imlek dan Festival Lentera."
+        },
+        {
+          "hanzi": "正月十五是游灯日。",
+          "pinyin": "zhēng yuè shí wǔ shì yóu dēng rì",
+          "id": "Tanggal 15 bulan pertama lunar merupakan hari arak-arakan lampion."
+        },
+        {
+          "hanzi": "人们一起赏灯和赶集。",
+          "pinyin": "rén men yì qǐ shǎng dēng hé gǎn jí",
+          "id": "Masyarakat menikmati lampion dan mengunjungi pasar bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "上灯日",
+          "pinyin": "shàng dēng rì",
+          "id": "Hari pembukaan ketika keluarga menyalakan lampion dan berdoa."
+        },
+        {
+          "hanzi": "游灯日",
+          "pinyin": "yóu dēng rì",
+          "id": "Hari arak-arakan lampion, terutama 正月十五."
+        },
+        {
+          "hanzi": "燃灯日",
+          "pinyin": "rán dēng rì",
+          "id": "Hari penutupan ketika lampion dan perlengkapan tertentu dibakar melalui ritual."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi berlangsung selama Tahun Baru dan Festival Lentera. Tahap pentingnya 上灯日, 正月十五 sebagai 游灯日, dan 正月十六 sebagai 燃灯日. Karena terdiri dari beberapa hari khusus, tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（潜江灯会）: https://www.ihchina.cn/project_details/23878.html ; 潜江市人民政府: https://www.hbqj.gov.cn/swhhlyj/xwzx/gzdt/202602/t20260212_5876771.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Berlangsung selama Tahun Baru dan Festival Lentera; hari ke-15 dan ke-16 bulan pertama lunar merupakan tahap penting. Tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Kepercayaan masyarakat menghubungkan doa dan lampion dengan harapan keselamatan serta keberuntungan. Makna tersebut merupakan keyakinan populer, bukan jaminan hasil.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada 上灯日, keluarga membersihkan halaman, menyalakan lampion, dan拜庙祈福.",
+          "daerah": "Kota Yuanlin dan wilayah Qianjiang, Hubei"
+        },
+        {
+          "kegiatan": "Kelompok pertunjukan berkeliling desa mengikuti tata cara urutan lokal.",
+          "daerah": "Kota dan desa di Qianjiang"
+        },
+        {
+          "kegiatan": "Pada 正月十五, kelompok tari naga dan barongsai tampil; toko dan rumah memasang lampion.",
+          "daerah": "Kawasan perkotaan Qianjiang"
+        },
+        {
+          "kegiatan": "Warga desa sekitar datang melihat lampion, mengikuti pasar, dan bertukar hadiah.",
+          "daerah": "Pusat Qianjiang"
+        },
+        {
+          "kegiatan": "Pada 正月十六, lampion kertas dibawa ke tempat tertentu untuk 燃灯 dan 封灯.",
+          "daerah": "Kuil dan tempat ritual komunitas Qianjiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潜江小龙虾",
+          "pinyin": "qián jiāng xiǎo lóng xiā",
+          "id": "Udang karang air tawar terkenal Qianjiang; bukan hidangan ritual wajib.",
+          "daerah": "Qianjiang, Hubei"
+        },
+        {
+          "hanzi": "沔阳三蒸",
+          "pinyin": "miǎn yáng sān zhēng",
+          "id": "Hidangan kukus khas kawasan Mianyang dengan bahan ikan, daging, atau sayuran.",
+          "daerah": "Kawasan Jianghan, Hubei"
+        },
+        {
+          "hanzi": "米团子",
+          "pinyin": "mǐ tuán zi",
+          "id": "Kudapan berbahan beras yang dibentuk menjadi bola atau kue.",
+          "daerah": "Qianjiang dan kawasan Jianghan"
+        }
+      ],
+      "makna_filosofis": "Lampion melambangkan harapan, perayaan, dan kebersamaan. Pasar dan kunjungan warga mempertemukan fungsi ritual, hiburan, serta pertukaran sosial-ekonomi.",
+      "variasi_daerah": "潜江灯会 berpusat di Qianjiang. Pameran modern dapat memakai teknologi baru, tetapi tidak seluruhnya identik dengan bentuk tradisi lama."
+    }
+  ]
+}
