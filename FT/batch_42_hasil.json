@@ -146,7 +146,7 @@
       "tema": [
         "alam",
         "budaya_tradisi",
-        "perdagangan"
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "Waktu utama mengikuti 节气 春分 dan 春社, bukan tanggal lunar tetap. Kegiatan inti terpusat sekitar tiga hari sebelum dan sesudah 春分, sementara keseluruhan pasar serta kegiatan terkait dapat berlangsung hingga sekitar setengah bulan. Karena dasar penanggalannya mengikuti 春分/社日 dan rentang kegiatan, tanggal_lunar diisi null; tanggal Gregorian berubah setiap tahun.",
@@ -440,7 +440,7 @@
       "tema": [
         "budaya_tradisi",
         "keluarga",
-        "seni_pertunjukan"
+        "musik_lagu"
       ],
       "tingkat": "menengah",
       "catatan": "Kegiatan tradisional berlangsung selama tiga malam di sekitar Festival Pertengahan Musim Gugur, umumnya 八月十四至八月十六. Upacara pembukaan dilakukan pada malam pertama; pada malam terakhir terdapat prosesi penutup yang dikenal sebagai 龙归天. Karena berupa rentang beberapa tanggal lunar, tanggal_lunar diisi null dan rentang ditulis di sini.",
