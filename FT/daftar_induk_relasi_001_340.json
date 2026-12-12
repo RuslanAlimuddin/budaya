@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "694b00d073c86dab69379106c65c24222d7781c3"
+    "sha": "b58cd4d65fab4291cc3f8c9b8b4f2b19d8293a1e"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -247,7 +247,7 @@
     ],
     "semantic_relations": [
       {
-        "id": "SEM-001",
+        "relation_id": "SEM-001",
         "ids": [
           "FT-005",
           "FT-276"
@@ -258,10 +258,11 @@
         ],
         "classification": "parent_festival_and_regional_variant",
         "confidence": "high",
+        "rationale": "FT-276 secara eksplisit mencatat rangkaian 乞巧 khas Xihe, Gansu, yang berlangsung sampai malam 七月初七 dan berhubungan dengan tradisi Qixi. Ini merupakan bentuk regional yang sangat terperinci, bukan festival yang sepenuhnya terpisah dari konteks 七夕.",
         "recommendation": "Pertahankan FT-276 sebagai dokumentasi tradisi lokal Xihe dan tautkan ke FT-005 sebagai festival induk. Jangan menghapus salah satu."
       },
       {
-        "id": "SEM-002",
+        "relation_id": "SEM-002",
         "ids": [
           "FT-223",
           "FT-256"
@@ -272,10 +273,11 @@
         ],
         "classification": "general_observance_and_ethnic_local_form",
         "confidence": "menengah-tinggi",
+        "rationale": "Keduanya berkaitan dengan ritual 春社 dan penghormatan kepada 社神/社王 untuk kesuburan tanah. FT-256 merekam praktik komunitas Gelao dengan tanggal dan makanan persembahan lokal, sedangkan FT-223 menjelaskan kerangka tradisi umum.",
         "recommendation": "Hubungkan FT-256 sebagai bentuk lokal Gelao dari tradisi 春社; pertahankan rincian etnis dan lokalnya."
       },
       {
-        "id": "SEM-003",
+        "relation_id": "SEM-003",
         "ids": [
           "FT-021",
           "FT-064",
@@ -288,10 +290,11 @@
         ],
         "classification": "similar_ritual_theme_distinct_local_festivals",
         "confidence": "menengah-tinggi",
+        "rationale": "Ketiganya merupakan festival komunitas Miao yang menyediakan ruang pertemuan sosial, nyanyian, dan tarian, termasuk pergaulan kaum muda. Namun identitas ritual dan konteksnya berbeda: 姊妹节 di Taijiang berpusat pada 姊妹饭 dan tradisi pertemuan muda-mudi pada 三月十五至十七; 花山节 di Pingbian berpusat pada tiang bunga serta penghormatan leluhur pada 正月初三; 跳花节 di Anshun berpusat pada 花树 dan harapan kesuburan pada 正月初七. Kesamaan sosial-budaya tidak menjadikannya satu festival.",
         "recommendation": "Pertahankan ketiganya sebagai tradisi lokal yang berbeda. Hubungkan hanya sebagai festival Miao dengan unsur pertemuan, nyanyian, tarian, dan pergaulan sosial; jangan gabungkan identitas atau kalendernya."
       },
       {
-        "id": "SEM-004",
+        "relation_id": "SEM-004",
         "ids": [
           "FT-108",
           "FT-252"
@@ -302,10 +305,11 @@
         ],
         "classification": "similar_bird_veneration_distinct_communities",
         "confidence": "tinggi",
+        "rationale": "Keduanya berhubungan dengan penghormatan burung dan perlindungan tanaman, tetapi FT-108 adalah tradisi Yao sedangkan FT-252 adalah tradisi Gelao di Yaoshang, Shiqian. Komunitas, lokasi, cerita, dan dokumentasi berbeda.",
         "recommendation": "Pertahankan sebagai dua tradisi berbeda. Jangan menyatukan hanya karena sama-sama menghormati burung."
       },
       {
-        "id": "SEM-005",
+        "relation_id": "SEM-005",
         "ids": [
           "FT-121",
           "FT-122"
@@ -316,10 +320,11 @@
         ],
         "classification": "same_community_distinct_rituals",
         "confidence": "tinggi",
+        "rationale": "Keduanya merupakan tradisi Wa tetapi memiliki fungsi dan waktu berbeda. 新火节 menandai pembaruan api dan tahun baru; 播种节 menandai awal musim tanam serta ritual jiwa padi.",
         "recommendation": "Pertahankan keduanya sebagai festival/ritual terpisah."
       },
       {
-        "id": "SEM-006",
+        "relation_id": "SEM-006",
         "ids": [
           "FT-040",
           "FT-241"
@@ -330,10 +335,11 @@
         ],
         "classification": "shared_name_and_rain_ritual_distinct_communities",
         "confidence": "tinggi",
+        "rationale": "Keduanya menggunakan nama 分龙节 dan berhubungan dengan permohonan hujan, tetapi FT-040 adalah tradisi Maonan di Huanjiang, Guangxi, sedangkan FT-241 adalah tradisi She di wilayah Fujian. Waktu dan tata penentuan hari juga berbeda.",
         "recommendation": "Pertahankan sebagai tradisi etnis dan wilayah yang berbeda; tambahkan relasi nama serupa, bukan deduplikasi."
       },
       {
-        "id": "SEM-007",
+        "relation_id": "SEM-007",
         "ids": [
           "FT-022",
           "FT-243"
@@ -344,10 +350,11 @@
         ],
         "classification": "same_ethnic_group_distinct_calendar_festivals",
         "confidence": "tinggi",
+        "rationale": "Keduanya merupakan tradisi Shui dan sama-sama memiliki fungsi tahun baru atau syukuran panen, tetapi FT-243 secara eksplisit dibedakan dari 端节 oleh sumber dan catatan lokal. 额节 mengikuti hari 酉 atau 亥 dalam bulan pertama kalender Shui di kawasan Libo, sedangkan 端节 memiliki siklus dan praktik komunitas tersendiri.",
         "recommendation": "Pertahankan sebagai dua tradisi berbeda; jangan menggabungkan berdasarkan fungsi umum tahun baru/panen."
       },
       {
-        "id": "SEM-008",
+        "relation_id": "SEM-008",
         "ids": [
           "FT-041",
           "FT-107"
@@ -358,10 +365,11 @@
         ],
         "classification": "shared_new_harvest_ritual_distinct_communities",
         "confidence": "tinggi",
+        "rationale": "Keduanya menyambut hasil panen baru, tetapi FT-041 merupakan tradisi Gelao yang waktunya mengikuti kematangan tanaman di berbagai komunitas, sedangkan FT-107 merupakan tradisi Dong khusus Fuluo, Xinhuang, dengan penentuan hari Mao pertama bulan keenam lunar.",
         "recommendation": "Pertahankan sebagai tradisi berbeda; kesamaan fungsi panen baru bukan bukti duplikasi."
       },
       {
-        "id": "SEM-009",
+        "relation_id": "SEM-009",
         "ids": [
           "FT-258",
           "FT-259"
@@ -372,10 +380,11 @@
         ],
         "classification": "related_agricultural_rites_distinct_calendar_and_focus",
         "confidence": "menengah",
+        "rationale": "Keduanya adalah ritual perlindungan tanaman Gelao, tetapi sumber membedakan tanggal 六月初八 dan 六月初六, serta menyebut objek penghormatan 保苗神 dan 秧苗土地. Bukti yang tersedia belum menyatakan keduanya satu ritual.",
         "recommendation": "Pertahankan sementara sebagai dua catatan lokal. Tandai hubungan tema agraris; jangan gabungkan tanpa sumber primer yang menyatakan identitasnya sama."
       },
       {
-        "id": "SEM-010",
+        "relation_id": "SEM-010",
         "ids": [
           "FT-251",
           "FT-113",
@@ -388,10 +397,11 @@
         ],
         "classification": "similar_wording_distinct_rituals",
         "confidence": "tinggi",
+        "rationale": "Nama Indonesia atau terjemahan dapat sama-sama mengarah pada aktivitas membersihkan badan/lumpur, tetapi FT-251 adalah perayaan setelah musim tanam masyarakat Pingdi Yao di Jiangyong, Hunan; FT-113 adalah tradisi Shui yang berbeda komunitas, lokasi, dan konteks. FT-106 藏族沐浴节 juga menggunakan praktik mandi bersama sebagai inti perayaan, tetapi berbeda dari FT-113 yang berlangsung di mata air panas Yangchang pada 六月初六 dan dari FT-251 yang berakar pada berakhirnya kerja musim tanam masyarakat 勾蓝瑶. FT-106 berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, berkaitan dengan kemunculan bintang tertentu dan tradisi 嘎玛日吉. Kesamaan aktivitas membersihkan/mandi hanya menjadi relasi tematik; komunitas, kalender, lokasi, dan makna ritual tidak sama.",
         "recommendation": "Pertahankan FT-251, FT-113, dan FT-106 sebagai tradisi lokal yang berbeda. Hubungkan hanya melalui tema mandi atau pembersihan tubuh; jangan menyatukan identitas festival, kalender, komunitas, atau penjelasan khasiat air."
       },
       {
-        "id": "SEM-011",
+        "relation_id": "SEM-011",
         "ids": [
           "FT-014",
           "FT-058",
@@ -408,10 +418,11 @@
         ],
         "classification": "shared_calendar_date_distinct_communities_and_rituals",
         "confidence": "tinggi",
+        "rationale": "Hari ketiga bulan ketiga lunar menjadi tanggal berbagai tradisi. FT-058 adalah perayaan She, FT-090 tradisi Li, FT-254 ritual lokal Gelao untuk 婆王, dan FT-014 menjelaskan tradisi 三月三 secara umum. Kesamaan tanggal tidak membuktikan satu festival. FT-068 侗族花炮节 di Fulu, Sanjiang juga dicatat berlangsung pada 三月初三. Hubungan yang dicatat hanya kesamaan tanggal kalender; perebutan 花炮 dan tata perayaan Dong tetap berbeda dari tradisi She, Li, dan Gelao.",
         "recommendation": "Pertahankan tradisi etnis masing-masing. Hubungkan pada kalender 三月三 tanpa menyatukan identitas. Sertakan FT-068 sebagai tradisi Dong yang berlangsung pada tanggal yang sama, tanpa menyatukan identitas festival."
       },
       {
-        "id": "SEM-012",
+        "relation_id": "SEM-012",
         "ids": [
           "FT-003",
           "FT-286",
@@ -428,10 +439,11 @@
         ],
         "classification": "parent_festival_and_local_dragon_boat_customs",
         "confidence": "menengah-tinggi",
+        "rationale": "Keempat tradisi lokal berada dalam lingkup budaya perahu naga atau ritual air yang berkaitan dengan musim 端午, tetapi memiliki lokasi dan bentuk upacara tersendiri. Kesamaan musim dan tema tidak menjadikannya satu identitas.",
         "recommendation": "Pertahankan masing-masing tradisi dan tautkan ke FT-003 sebagai konteks kalender."
       },
       {
-        "id": "SEM-013",
+        "relation_id": "SEM-013",
         "ids": [
           "FT-004",
           "FT-296",
@@ -446,10 +458,11 @@
         ],
         "classification": "parent_festival_and_local_mid_autumn_customs",
         "confidence": "menengah-tinggi",
+        "rationale": "FT-296 adalah permainan regional Minnan saat Mid-Autumn; FT-297 adalah arak-arakan lokal Foshan pada periode festival musim gugur. Keduanya adalah praktik regional yang terkait kalender 中秋, bukan duplikasi satu sama lain. FT-083 走坡节 di Luocheng sejak 1983 ditetapkan pada 八月十五, bertepatan dengan 中秋节. Hubungan ini hanya konteks kalender; pertemuan sosial dan nyanyian antarpemuda Mulao memiliki identitas dan tata cara sendiri.",
         "recommendation": "Pertahankan rincian tradisi lokal dan tautkan ke FT-004. FT-083 dicatat sebagai tradisi lokal yang berlangsung pada tanggal 中秋, bukan sebagai duplikasi festival induk."
       },
       {
-        "id": "SEM-014",
+        "relation_id": "SEM-014",
         "ids": [
           "FT-006",
           "FT-290",
@@ -462,10 +475,11 @@
         ],
         "classification": "parent_festival_and_regional_variant",
         "confidence": "tinggi",
+        "rationale": "FT-290 mendokumentasikan bentuk perayaan Yuanxiao khas masyarakat Hakka di Fujian barat. Hubungannya adalah festival umum dan bentuk regional, bukan duplikasi yang perlu dihapus. FT-093 仡佬毛龙节 terutama aktif selama 元宵节 menurut sumber ICH. Hubungan dengan FT-006 adalah konteks kalender pertunjukan dan ritual naga lokal Shiqian, bukan identitas festival yang sama.",
         "recommendation": "Pertahankan FT-290 sebagai cakupan regional dan tautkan ke FT-006. Pertahankan FT-093 sebagai tradisi lokal Shiqian dan hubungkan ke 元宵节 sebagai konteks kalender."
       },
       {
-        "id": "SEM-015",
+        "relation_id": "SEM-015",
         "ids": [
           "FT-143",
           "FT-152"
@@ -476,10 +490,11 @@
         ],
         "classification": "same_deity_different_temple_fairs",
         "confidence": "high",
+        "rationale": "Keduanya berhubungan dengan penghormatan kepada 东岳大帝, tetapi satu berpusat di Dongyue Temple Beijing dan satu di kawasan Kuil Dongyue Gunung Tai, Tai'an. Lokasi, sejarah kuil, organisasi, dan rangkaian kegiatan berbeda.",
         "recommendation": "Pertahankan sebagai dua pekan kuil lokal yang berbeda; catat hubungan figur keagamaan yang sama."
       },
       {
-        "id": "SEM-016",
+        "relation_id": "SEM-016",
         "ids": [
           "FT-167",
           "FT-168"
@@ -490,10 +505,11 @@
         ],
         "classification": "same_deity_different_local_fairs",
         "confidence": "medium",
+        "rationale": "Kedua perayaan di kawasan Suzhou/Dongguan yang tercatat dalam batch berbeda sama-sama berpusat pada penghormatan kepada 东岳大帝, tetapi lokasi, jaringan desa, nama tradisi, dan tata prosesi berbeda.",
         "recommendation": "Jangan gabungkan tanpa bukti bahwa keduanya satu organisasi atau satu rangkaian perayaan; tautkan sebagai penghormatan kepada figur yang sama."
       },
       {
-        "id": "SEM-017",
+        "relation_id": "SEM-017",
         "ids": [
           "FT-169",
           "FT-180"
@@ -504,10 +520,11 @@
         ],
         "classification": "same_historical_figure_different_local_fairs",
         "confidence": "high",
+        "rationale": "Kedua tradisi menghormati 孙思邈 sebagai 药王, tetapi FT-169 berpusat di Tianchengguan, Chaoyang, Liaoning, sedangkan FT-180 di Yaowang Mountain, Tongchuan, Shaanxi. Masing-masing memiliki komunitas, lokasi, dan sejarah pekan kuil sendiri.",
         "recommendation": "Pertahankan sebagai dua tradisi lokal terpisah dan catat figur penghormatan yang sama."
       },
       {
-        "id": "SEM-018",
+        "relation_id": "SEM-018",
         "ids": [
           "FT-174",
           "FT-335",
@@ -520,10 +537,11 @@
         ],
         "classification": "shared_revered_figure_local_festival_and_broader_faith_custom",
         "confidence": "medium-high",
+        "rationale": "FT-174 dan FT-335 merupakan duplikasi entri festival lokal Zhangshanzhai yang sudah tercatat sebagai satu identitas. Keduanya menghormati 陈十四娘娘. FT-336 mendokumentasikan tradisi 陈靖姑信俗/临水夫人 yang berkaitan dengan figur Chen Jinggu, yang dalam tradisi lokal juga dikenal sebagai Chen Shisi Niangniang. Hubungan figur perlu dicatat, tetapi cakupan ritual dan wilayah dokumentasinya berbeda.",
         "recommendation": "Pertahankan FT-336 sebagai tradisi kepercayaan yang lebih luas; tautkan FT-174/FT-335 sebagai perayaan lokal yang berhubungan dengan figur tersebut. Jangan membuat duplikasi identitas festival."
       },
       {
-        "id": "SEM-019",
+        "relation_id": "SEM-019",
         "ids": [
           "FT-149",
           "FT-150",
@@ -552,10 +570,11 @@
         ],
         "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
         "confidence": "high",
+        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai.",
         "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
       },
       {
-        "id": "SEM-020",
+        "relation_id": "SEM-020",
         "ids": [
           "FT-044",
           "FT-072",
@@ -568,10 +587,11 @@
         ],
         "classification": "shared_ovoo_ritual_type_distinct_ethnic_local_traditions",
         "confidence": "high",
+        "rationale": "FT-044 的一项核心仪式是向山神或敖包致敬；FT-072 与 FT-073 则分别记录蒙古族和达斡尔族的敖包祭祀传统。三者存在共同的敖包/圣地祭祀形式，但族群、节庆名称、历史背景和仪式细节不同。FT-044 还包含表演、体育、聚餐和篝火等节庆活动，不能据此视为同一节日。",
         "recommendation": "保留三个独立条目，仅以敖包或山地圣地祭祀形式建立主题关联；不得合并节日身份。"
       },
       {
-        "id": "SEM-021",
+        "relation_id": "SEM-021",
         "ids": [
           "FT-074",
           "FT-075"
@@ -582,10 +602,11 @@
         ],
         "classification": "shared_huaer_song_genre_distinct_regional_gatherings",
         "confidence": "high",
+        "rationale": "Keduanya merupakan pertemuan nyanyian 花儿 di kawasan pegunungan yang berbeda: Gunung Laoye di Datong, Qinghai, dan Gunung Lianhua di Kangle, Gansu. Genre nyanyian dan fungsi pertemuan sejenis, tetapi lokasi, jalur ziarah, komunitas peserta, serta rangkaian acaranya berbeda.",
         "recommendation": "Pertahankan sebagai dua pertemuan regional; catat hubungan melalui genre lagu 花儿."
       },
       {
-        "id": "SEM-022",
+        "relation_id": "SEM-022",
         "ids": [
           "FT-076",
           "FT-285"
@@ -596,10 +617,11 @@
         ],
         "classification": "similar_song_gathering_distinct_ethnic_traditions",
         "confidence": "medium",
+        "rationale": "Keduanya menjadikan nyanyian berbalasan dan pertemuan masyarakat sebagai unsur penting. FT-076 adalah perayaan lokal Buyei pada tanggal enam bulan keenam lunar di Hefeng, Kaiyang; FT-285 adalah pertemuan nyanyian Bai di Gunung Shibao, Jianchuan. Komunitas, kalender, bahasa lagu, dan konteks tradisinya berbeda.",
         "recommendation": "Jangan gabungkan. Hubungkan hanya sebagai tradisi pertemuan nyanyian rakyat."
       },
       {
-        "id": "SEM-023",
+        "relation_id": "SEM-023",
         "ids": [
           "FT-292",
           "FT-294"
@@ -610,10 +632,11 @@
         ],
         "classification": "complementary_phases_of_one_local_agricultural_song_cycle",
         "confidence": "high",
+        "rationale": "Kedua entri berasal dari komunitas Pai Yao Liannan dan sumber menjelaskan hubungan langsung: 开耕节 menandai dimulainya masa kerja pertanian dan penghentian sementara kegiatan bernyanyi, sedangkan 开唱节 menandai berakhirnya masa sibuk dan dibukanya kembali kegiatan bernyanyi. Keduanya merupakan fase berbeda dalam satu siklus kalender sosial-agraris.",
         "recommendation": "Pertahankan sebagai dua kegiatan berbeda, tetapi tautkan sebagai pasangan pembuka dan penutup masa kerja pertanian. Jangan satukan menjadi satu entri."
       },
       {
-        "id": "SEM-024",
+        "relation_id": "SEM-024",
         "ids": [
           "FT-033",
           "FT-248",
@@ -626,10 +649,11 @@
         ],
         "classification": "shared_new_harvest_theme_distinct_ethnic_local_customs",
         "confidence": "high",
+        "rationale": "Ketiganya berhubungan dengan padi atau hasil baru, tetapi masing-masing milik komunitas Wa, Miao di Rongshui, dan Yao di Liannan. Waktu, tahap tanaman, bentuk persembahan, serta kegiatan lokal berbeda; 新米节 menyambut beras panen baru, 新禾节 menandai padi tumbuh atau mulai berbulir, sedangkan 尝新节 berpusat pada mencicipi hasil baru dan penghormatan leluhur.",
         "recommendation": "Pertahankan sebagai tradisi berbeda. Gunakan hubungan tematik panen baru untuk navigasi, bukan deduplikasi."
       },
       {
-        "id": "SEM-025",
+        "relation_id": "SEM-025",
         "ids": [
           "FT-092",
           "FT-132"
@@ -640,10 +664,11 @@
         ],
         "classification": "sacred_forest_ritual_theme_distinct_ethnic_traditions",
         "confidence": "high",
+        "rationale": "FT-092 adalah ritual Hani di Yunnan untuk menghormati hutan keramat pelindung desa menjelang musim pertanian. FT-132 adalah ritual Yi Sani yang berpusat pada 密枝神 dan 密枝林. Keduanya memperlihatkan hubungan antara hutan sakral, perlindungan komunitas, dan kesuburan, tetapi komunitas, objek kepercayaan, dan tata ritual berbeda.",
         "recommendation": "Pertahankan sebagai dua tradisi etnis yang berbeda; hubungkan pada tema hutan keramat dan perlindungan desa."
       },
       {
-        "id": "SEM-026",
+        "relation_id": "SEM-026",
         "ids": [
           "FT-097",
           "FT-114"
@@ -654,10 +679,11 @@
         ],
         "classification": "mountain_veneration_theme_distinct_ethnic_rites",
         "confidence": "high",
+        "rationale": "FT-097 merupakan 祭山会 masyarakat Qiang di Puxi, Li County, Sichuan; FT-114 merupakan ritual penghormatan dewa gunung masyarakat Gelao di berbagai komunitas, umumnya pada hari ketiga bulan ketiga lunar. Keduanya berbagi tema penghormatan gunung dan doa keselamatan/panen, tetapi berbeda etnis, lokasi, nama, dan kalender lokal.",
         "recommendation": "Pertahankan sebagai dua tradisi berbeda; catat kesamaan tema tanpa menyatukan identitas."
       },
       {
-        "id": "SEM-027",
+        "relation_id": "SEM-027",
         "ids": [
           "FT-011",
           "FT-053",
@@ -670,10 +696,11 @@
         ],
         "classification": "shared_water_ritual_and_new_year_theme_distinct_ethnic_traditions",
         "confidence": "high",
+        "rationale": "Ketiganya menggunakan air dalam konteks perayaan komunitas Buddhis Theravada di Yunnan, tetapi FT-011 adalah Tahun Baru Dai dengan saling menyiram air; FT-053 adalah浇花节 De'ang yang berpusat pada pemandian rupang Buddha, pengambilan air dan bunga; FT-134 adalah Tahun Baru Blang dengan kegiatan bersih desa, kunjungan vihara dan percikan air sebagai salah satu unsur. Komunitas, kalender, pusat ritual, dan rangkaian berbeda.",
         "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Hubungkan hanya melalui tema penggunaan air dalam perayaan dan pengaruh Buddhisme Theravada; jangan menyatukan identitas atau menganggap semua komunitas menjalankan Songkran yang sama."
       },
       {
-        "id": "SEM-028",
+        "relation_id": "SEM-028",
         "ids": [
           "FT-057",
           "FT-101"
@@ -684,10 +711,11 @@
         ],
         "classification": "shared_sacred_drum_theme_distinct_ethnic_rites",
         "confidence": "high",
+        "rationale": "Keduanya menempatkan genderang sebagai unsur penting dalam tradisi ritual dan komunitas, tetapi FT-057 adalah upacara leluhur Miao Dongliujiang dengan siklus sekitar tiga belas tahun dan rangkaian ritual genderang; FT-101 adalah tradisi Wa yang berkaitan dengan genderang kayu sakral di rumah genderang desa, kalender adat, dan fungsi sosial maupun ritual. Etnis, siklus, dan makna ritual berbeda.",
         "recommendation": "Pertahankan sebagai tradisi terpisah. Catat hubungan tematik genderang sakral tanpa menganggap satu berasal dari atau merupakan varian yang lain."
       },
       {
-        "id": "SEM-029",
+        "relation_id": "SEM-029",
         "ids": [
           "FT-042",
           "FT-115",
@@ -702,10 +730,11 @@
         ],
         "classification": "shared_fire_veneration_theme_distinct_local_traditions",
         "confidence": "high",
+        "rationale": "Keempat entri berkaitan dengan penghormatan api atau figur dewa api, tetapi FT-042 merupakan perayaan tradisional Oroqen dengan penghormatan api, sedangkan FT-115 adalah tradisi Ewenki di Solun; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; dan FT-191 berpusat pada祝融 di Huogongdian, Changsha. Figur, komunitas, lokasi, kalender, dan susunan ritual tidak sama.",
         "recommendation": "Pertahankan seluruh entri. Hubungkan melalui tema penghormatan api saja; jangan menyamakan 阏伯, 祝融, dan dewa api dalam tradisi Ewenki atau Oroqen."
       },
       {
-        "id": "SEM-030",
+        "relation_id": "SEM-030",
         "ids": [
           "FT-126",
           "FT-127"
@@ -716,10 +745,11 @@
         ],
         "classification": "complementary_phases_of_one_theravada_retreat_cycle",
         "confidence": "high",
+        "rationale": "Kedua entri merupakan dua penanda berurutan dalam siklus雨安居 masyarakat Dai: 关门节 menandai dimulainya masa menetap dan beribadah selama musim hujan, sedangkan 开门节 menandai berakhirnya masa tersebut dan kembalinya sejumlah kegiatan sosial. Keduanya bukan duplikasi karena fungsi kalender dan tahap ritualnya saling melengkapi.",
         "recommendation": "Pertahankan sebagai dua entri yang saling terhubung dalam satu siklus kalender Buddhis Theravada. Tandai 关门节 sebagai fase pembukaan dan 开门节 sebagai fase penutupan."
       },
       {
-        "id": "SEM-031",
+        "relation_id": "SEM-031",
         "ids": [
           "FT-163",
           "FT-235"
@@ -730,10 +760,11 @@
         ],
         "classification": "shared_guanyin_veneration_local_temple_fair_and_broader_observance",
         "confidence": "medium-high",
+        "rationale": "FT-163 adalah tradisi ziarah dan架香 di Baodingshan, Dazu, yang berpusat pada penghormatan Guanyin dan memiliki jadwal lokal tersendiri. FT-235 merangkum tanggal-tanggal peringatan Guanyin yang dikenal di sejumlah komunitas, termasuk catatan Huadu. Kesamaan figur yang dihormati tidak menjadikan kedua perayaan satu peristiwa atau satu organisasi.",
         "recommendation": "Pertahankan FT-163 sebagai tradisi ziarah lokal dan FT-235 sebagai catatan peringatan Guanyin yang lebih luas. Hubungkan melalui figur Guanyin, tetapi jangan gabungkan."
       },
       {
-        "id": "SEM-032",
+        "relation_id": "SEM-032",
         "ids": [
           "FT-140",
           "FT-225"
@@ -744,10 +775,11 @@
         ],
         "classification": "shared_nuwa_mythic_figure_distinct_ritual_traditions",
         "confidence": "medium-high",
+        "rationale": "FT-140 mendokumentasikan penghormatan kepada Nüwa di Wahuanggong, Shexian, Hebei; FT-225 adalah kebiasaan 天穿节 yang mengaitkan makanan atau tindakan simbolis dengan legenda Nüwa menambal langit. Keduanya berbagi figur mitologis, tetapi satu merupakan tradisi ritual di kompleks kuil dan satu lagi adat kalender rakyat dengan bentuk serta tanggal berbeda.",
         "recommendation": "Pertahankan sebagai dua tradisi. Catat hubungan melalui kisah Nüwa, bukan sebagai satu identitas festival."
       },
       {
-        "id": "SEM-033",
+        "relation_id": "SEM-033",
         "ids": [
           "FT-006",
           "FT-188"
@@ -758,10 +790,11 @@
         ],
         "classification": "parent_festival_and_local_lantern_day_custom",
         "confidence": "high",
+        "rationale": "FT-188 adalah tradisi makan bersama warga Yangshudi Xia, Huairou, pada hari keenam belas bulan pertama lunar, tepat dalam rangkaian perayaan Festival Lentera. Praktik mengumpulkan bahan pangan, memasak dan berbagi makanan memiliki identitas lokal sendiri, tetapi kalender dan konteks perayaannya terhubung dengan FT-006 元宵节.",
         "recommendation": "Pertahankan FT-188 sebagai adat lokal dan tautkan ke FT-006 sebagai konteks festival induk. Jangan menggantinya dengan uraian umum 元宵节."
       },
       {
-        "id": "SEM-034",
+        "relation_id": "SEM-034",
         "ids": [
           "FT-006",
           "FT-189"
@@ -772,10 +805,11 @@
         ],
         "classification": "parent_festival_and_regional_shangyuan_observance",
         "confidence": "high",
+        "rationale": "FT-189 mendokumentasikan perayaan 上元 di Aihui, Heihe, dengan tradisi lokal yang berkembang dari perjumpaan budaya Han, Manchu, Daur, Ewenki, dan Oroqen. Ia berlangsung dalam konteks kalender 元宵节, tetapi memiliki sejarah lokal, kelompok pewaris, dan bentuk kegiatan tersendiri.",
         "recommendation": "Pertahankan FT-189 sebagai dokumentasi regional dan hubungkan ke FT-006 sebagai festival kalender induk. Jangan menyatukan dengan semua festival lampion lain."
       },
       {
-        "id": "SEM-035",
+        "relation_id": "SEM-035",
         "ids": [
           "FT-308",
           "FT-321",
@@ -798,30 +832,34 @@
         ],
         "classification": "sacred_landscape_veneration_distinct_local_traditions",
         "confidence": "high",
+        "rationale": "Kelima entri berkaitan dengan penghormatan terhadap bentang alam atau unsur alam yang disakralkan, tetapi objek dan praktiknya berbeda: Kawagebo/梅里雪山 dalam tradisi Tibet; Gunung Yishan dalam tradisi ritual Shandong; kegiatan转山 di Gunung Paoma, Kangding; ritual 49敖包 di 巴音居日合乌拉; serta penghormatan kepada 60 pohon elm di Yushugou. Lokasi, komunitas pewaris, objek ritual, dan bentuk upacara tidak menunjukkan satu identitas festival. FT-087 热贡六月会 juga melibatkan penghormatan kepada dewa pelindung gunung dan wilayah serta ritual di tempat pemujaan desa. Kesamaannya terbatas pada tema penghormatan bentang alam/tempat suci; dewa, komunitas Tibet-Tu, kalender, dan rangkaian ritual Regong tetap khas. FT-096 普米族转山会 mencatat penghormatan kepada dewa gunung dan Dewi Gamu di Ninglang serta praktik lokal Lanping; FT-099 藏族桑祭插箭节 mencatat ritual 拉则/插箭 dan 煨桑 kepada dewa gunung di Ruoergai. Keduanya memperluas hubungan tematik bentang alam dan tempat suci, tetapi komunitas Pumi dan Tibet, objek penghormatan, kalender, serta tata ritual tetap berbeda.",
         "recommendation": "Pertahankan seluruh tradisi secara terpisah. Hubungkan hanya melalui tema penghormatan bentang alam/tempat suci; jangan menyatukan ritual gunung, ziarah mengelilingi gunung, ovoo, penghormatan pohon, ritual Pumi kepada Dewi Gamu, dan 拉则/插箭 Tibet."
       },
       {
-        "id": "SEM-036",
+        "relation_id": "SEM-036",
         "ids": [
           "FT-046",
           "FT-302",
           "FT-313",
           "FT-314",
-          "FT-080"
+          "FT-080",
+          "FT-138"
         ],
         "names": [
           "京族哈节",
           "祭祀兄弟公出海仪式",
           "波罗诞",
           "潮神祭祀",
-          "渔民开洋谢洋节"
+          "渔民开洋谢洋节",
+          "妈祖祭典"
         ],
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
-        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。 FT-080 tetap menjadi tradisi pesisir tersendiri; jangan menyamakannya dengan ritual Nanhai atau 潮神."
+        "rationale": "FT-046 的哈节包含向海洋保护神和村落祖先举行祭祀；FT-302、FT-313、FT-314 分别记录其他海上保护、南海神和潮神相关仪式。它们可通过海洋保护与海神信仰主题建立关联，但地域、祭祀对象、节期和仪式组织均不同。 FT-080 mencatat ritual 开洋 dan 谢洋 di komunitas nelayan Zhejiang dan Shandong untuk memohon keselamatan saat melaut serta bersyukur setelah kembali. Hubungannya bersifat tematik dengan perlindungan laut; pelabuhan, objek penghormatan, kalender, dan urutan ritual berbeda. FT-138 mencatat upacara Mazu di Meizhou, Fujian, yang secara langsung memohon keselamatan pelayaran dan menghormati Mazu sebagai pelindung pelaut dalam tradisi kepercayaan pesisir. Hubungannya dengan kasus ini kuat pada tema perlindungan maritim dan dewa laut, tetapi pusat ritual, figur yang dihormati, tanggal, dan tata persembahannya tetap berbeda.",
+        "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。 FT-080 tetap menjadi tradisi pesisir tersendiri; jangan menyamakannya dengan ritual Nanhai atau 潮神. FT-138 dipertahankan sebagai upacara Mazu Meizhou yang berdiri sendiri dan ditautkan hanya pada tema perlindungan maritim; jangan menyamakannya dengan ritual Nanhai atau 潮神."
       },
       {
-        "id": "SEM-037",
+        "relation_id": "SEM-037",
         "ids": [
           "FT-012",
           "FT-042",
@@ -838,6 +876,7 @@
         ],
         "classification": "shared_fire_symbolism_distinct_festival_and_veneration_traditions",
         "confidence": "high",
+        "rationale": "FT-012 火把节 adalah festival musiman dengan tradisi obor dan api yang berkembang di beberapa komunitas, terutama Yi, dengan kegiatan agraris, sosial, dan ritual yang bervariasi. FT-042 古伦木沓节 dan FT-115 火神节 merupakan tradisi komunitas Oroqen dan Ewenki yang mencakup penghormatan api; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; FT-191 berpusat pada祝融 di Huogongdian, Changsha. Kesamaan simbol api tidak menunjukkan kesamaan identitas, tokoh, kalender, maupun rangkaian upacara.",
         "recommendation": "Pertahankan kelima entri sebagai tradisi berbeda. Hubungkan hanya melalui tema api; jangan menyebut火把节 sebagai varian lokal dari祭火 atau menyamakan figur阏伯 dan祝融."
       }
     ],
@@ -933,8 +972,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 224,
-    "semantic_review_status": "targeted_semantic_review_extended_through_FT-135_with_gaps"
+    "reviewed_id_count": 228,
+    "semantic_review_status": "targeted_semantic_review_extended_through_FT-139_with_gaps"
   },
   "operating_rules": [
     "Jangan menghapus atau mengubah ID historis melalui register ini.",
@@ -944,6 +983,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Per 2026-12-13, 224 dari 340 ID telah diperiksa satu per satu secara terarah; 116 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual dari FT-136 dan periksa ulang status ID pada audit utama sebelum membaca batch terkait."
+  "coverage_note": "Per 2026-12-13, 228 dari 340 ID telah diperiksa satu per satu secara terarah; 112 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
+  "next_step": "Lanjutkan pemeriksaan individual dari FT-141; periksa status ID pada audit utama sebelum membaca batch terkait."
 }
