@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "1c28348eaaf2891bd9076b2e2c0b1c3aee2a95c2"
+    "sha": "036f9b45c1b5abc6990546f83187e8331a98cf77"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -555,7 +555,8 @@
           "FT-202",
           "FT-203",
           "FT-204",
-          "FT-205"
+          "FT-205",
+          "FT-184"
         ],
         "names": [
           "秦淮灯会",
@@ -568,11 +569,12 @@
           "南安英都拔拔灯",
           "泮村灯会",
           "胜芳灯会",
-          "河曲河灯会"
+          "河曲河灯会",
+          "石城灯会"
         ],
         "classification": "shared_lantern_festival_calendar_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai.",
+        "rationale": "Semua berada dalam cakupan budaya lampion atau Festival Lentera, tetapi berbeda lokasi, bentuk seni, kalender lokal, organisasi, dan praktik. Sebagian merupakan parade lampion, naga, lampu tebing, formasi lampu, atau lampion sungai. FT-184 石城灯会 di Shicheng, Gannan, juga merupakan tradisi灯会 lokal: kelompok berjalan dari desa ke desa sejak 正月初一 dengan berbagai bentuk灯彩, dan rangkaian berakhir pada 元宵节. Bentuk lampu, komunitas, dan rute lokalnya tetap berbeda dari entri lain dalam kelompok ini.",
         "recommendation": "Pertahankan sebagai tradisi lokal terpisah; hubungkan pada konteks 元宵节 atau 灯会 hanya bila tanggal dan sumber masing-masing mendukung."
       },
       {
@@ -722,17 +724,19 @@
           "FT-042",
           "FT-115",
           "FT-177",
-          "FT-191"
+          "FT-191",
+          "FT-178"
         ],
         "names": [
           "鄂伦春族古伦木沓节",
           "鄂温克族火神节",
           "商丘火神台庙会",
-          "火宫殿庙会"
+          "火宫殿庙会",
+          "南岳庙会"
         ],
         "classification": "shared_fire_veneration_theme_distinct_local_traditions",
         "confidence": "high",
-        "rationale": "Keempat entri berkaitan dengan penghormatan api atau figur dewa api, tetapi FT-042 merupakan perayaan tradisional Oroqen dengan penghormatan api, sedangkan FT-115 adalah tradisi Ewenki di Solun; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; dan FT-191 berpusat pada祝融 di Huogongdian, Changsha. Figur, komunitas, lokasi, kalender, dan susunan ritual tidak sama.",
+        "rationale": "Keempat entri berkaitan dengan penghormatan api atau figur dewa api, tetapi FT-042 merupakan perayaan tradisional Oroqen dengan penghormatan api, sedangkan FT-115 adalah tradisi Ewenki di Solun; FT-177 berpusat pada阏伯 di Huoshentai, Shangqiu; dan FT-191 berpusat pada祝融 di Huogongdian, Changsha. Figur, komunitas, lokasi, kalender, dan susunan ritual tidak sama. FT-178 南岳庙会 di Hengshan, Hunan, juga menghormati 祝融 sebagai figur api dan gunung. Hubungannya paling spesifik dengan FT-191 火宫殿庙会 yang juga berpusat pada 祝融; FT-178 tetap memiliki beberapa periode pekan kuil, pusat ziarah gunung, dan organisasi lokal yang berbeda. FT-177 阏伯, FT-115, dan FT-042 tidak disamakan dengan 祝融.",
         "recommendation": "Pertahankan seluruh entri. Hubungkan melalui tema penghormatan api saja; jangan menyamakan 阏伯, 祝融, dan dewa api dalam tradisi Ewenki atau Oroqen."
       },
       {
@@ -845,7 +849,8 @@
           "FT-313",
           "FT-314",
           "FT-080",
-          "FT-138"
+          "FT-138",
+          "FT-185"
         ],
         "names": [
           "京族哈节",
@@ -853,11 +858,12 @@
           "波罗诞",
           "潮神祭祀",
           "渔民开洋谢洋节",
-          "妈祖祭典"
+          "妈祖祭典",
+          "渔灯节"
         ],
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
-        "rationale": "FT-046 的哈节包含向海洋保护神和村落祖先举行祭祀；FT-302、FT-313、FT-314 分别记录其他海上保护、南海神和潮神相关仪式。它们可通过海洋保护与海神信仰主题建立关联，但地域、祭祀对象、节期和仪式组织均不同。 FT-080 mencatat ritual 开洋 dan 谢洋 di komunitas nelayan Zhejiang dan Shandong untuk memohon keselamatan saat melaut serta bersyukur setelah kembali. Hubungannya bersifat tematik dengan perlindungan laut; pelabuhan, objek penghormatan, kalender, dan urutan ritual berbeda. FT-138 mencatat upacara Mazu di Meizhou, Fujian, yang secara langsung memohon keselamatan pelayaran dan menghormati Mazu sebagai pelindung pelaut dalam tradisi kepercayaan pesisir. Hubungannya dengan kasus ini kuat pada tema perlindungan maritim dan dewa laut, tetapi pusat ritual, figur yang dihormati, tanggal, dan tata persembahannya tetap berbeda.",
+        "rationale": "FT-046 的哈节包含向海洋保护神和村落祖先举行祭祀；FT-302、FT-313、FT-314 分别记录其他海上保护、南海神和潮神相关仪式。它们可通过海洋保护与海神信仰主题建立关联，但地域、祭祀对象、节期和仪式组织均不同。 FT-080 mencatat ritual 开洋 dan 谢洋 di komunitas nelayan Zhejiang dan Shandong untuk memohon keselamatan saat melaut serta bersyukur setelah kembali. Hubungannya bersifat tematik dengan perlindungan laut; pelabuhan, objek penghormatan, kalender, dan urutan ritual berbeda. FT-138 mencatat upacara Mazu di Meizhou, Fujian, yang secara langsung memohon keselamatan pelayaran dan menghormati Mazu sebagai pelindung pelaut dalam tradisi kepercayaan pesisir. Hubungannya dengan kasus ini kuat pada tema perlindungan maritim dan dewa laut, tetapi pusat ritual, figur yang dihormati, tanggal, dan tata persembahannya tetap berbeda. FT-185 渔灯节 di desa-desa nelayan Yantai meliputi persembahan ke 龙王庙 atau 海神娘娘庙, ritual di kapal dan di laut, serta pelepasan lampu di pesisir untuk memohon keselamatan melaut. Hubungan ini bersifat tematik dengan perlindungan maritim; desa, kalender 正月十三至十四, dan tata ritual lokal tetap berbeda dari tradisi lain dalam kelompok.",
         "recommendation": "保留各自独立传统，仅建立海洋保护/海神信仰的主题关系；不得把京族哈节等同于南海神或潮神祭祀。 FT-080 tetap menjadi tradisi pesisir tersendiri; jangan menyamakannya dengan ritual Nanhai atau 潮神. FT-138 dipertahankan sebagai upacara Mazu Meizhou yang berdiri sendiri dan ditautkan hanya pada tema perlindungan maritim; jangan menyamakannya dengan ritual Nanhai atau 潮神."
       },
       {
@@ -927,6 +933,25 @@
         "confidence": "high",
         "rationale": "FT-165 千军台庄户幡会 berlangsung pada 正月十五 dan 正月十六, dengan persiapan pada malam 正月十四, sehingga kalender dan konteksnya secara langsung berada dalam rangkaian 元宵节. Namun prosesi panji, pertukaran kunjungan antara Qianjuntai dan Zhuanghu, urutan ritual, serta organisasi dua desa memiliki identitas lokal tersendiri.",
         "recommendation": "Pertahankan FT-165 sebagai tradisi lokal yang terhubung dengan FT-006 元宵节. Jangan menganggapnya duplikasi dari festival lampion umum atau menyamakan bentuk prosesi panji dengan tradisi 元宵节 lain."
+      },
+      {
+        "relation_id": "SEM-041",
+        "ids": [
+          "FT-006",
+          "FT-182",
+          "FT-183",
+          "FT-184"
+        ],
+        "names": [
+          "元宵节",
+          "前童元宵行会",
+          "柳林盘子会",
+          "石城灯会"
+        ],
+        "classification": "parent_festival_and_local_yuanxiao_customs",
+        "confidence": "high",
+        "rationale": "Ketiga tradisi lokal memiliki hubungan kalender yang langsung dengan 元宵节, tetapi bentuk dan komunitasnya berbeda. FT-182 前童元宵行会 mengadakan persiapan 正月初十 dan prosesi utama 正月十四, sehari sebelum 元宵节 正月十五; FT-183 柳林盘子会 berlangsung 正月十三至正月廿六 dengan puncak 正月十五; FT-184 石城灯会 berlangsung 正月初一 hingga 正月十五 dan melakukan 谢灯 pada 元宵节. Qiantong menonjolkan prosesi dan penghormatan leluhur, Liulin pada 彩盘/灯彩 dan pertunjukan rakyat, sedangkan Shicheng pada parade berbagai灯彩. Ketiganya adalah tradisi lokal mandiri yang terhubung oleh kalender Yuanxiao, bukan satu perayaan yang sama.",
+        "recommendation": "Pertahankan FT-182, FT-183, dan FT-184 sebagai tradisi lokal terpisah yang berlangsung dalam rangkaian 元宵节. Jangan menyamakan prosesi Qiantong, perayaan panji/piring Liulin, dan parade lampion Shicheng atau menggabungkannya dengan festival Yuanxiao umum."
       }
     ],
     "parent_or_local_relations": [
@@ -937,12 +962,13 @@
           "FT-304",
           "FT-305",
           "FT-160",
-          "FT-170"
+          "FT-170",
+          "FT-172"
         ],
         "parent_name": "春节",
         "classification": "parent_festival_and_local_customs",
-        "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum.",
-        "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, dan FT-170 厂甸庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya."
+        "rationale": "FT-303 hingga FT-305 menjelaskan adat lokal yang dilakukan dalam periode Tahun Baru Imlek. Hubungan kalender dan payung perayaannya sama, tetapi lokasi dan praktik spesifiknya dapat memiliki identitas dokumentasi tersendiri. FT-160 白云观庙会 merupakan pekan kuil lokal yang berlangsung dalam periode 春节, secara tradisional dari 正月初一 hingga 正月十九. Ia dihubungkan sebagai praktik lokal dalam payung kalender Tahun Baru Imlek, tetapi pusat ritual, organisasi kuil, dan adat khas Baiyun Temple tetap mandiri. FT-170 厂甸庙会 juga berlangsung dalam periode 春节, secara tradisional 正月初一至正月十五. Pekan kuil Changdian–Liulichang memiliki fokus pasar budaya 文市, perdagangan buku/seni, dan kegiatan lokal Beijing; hubungan yang dicatat hanya konteks kalender Tahun Baru Imlek, bukan identitas yang sama dengan FT-160 atau festival umum. FT-172 汉阳归元庙会 merupakan tradisi ziarah lokal di Guiyuan Temple yang mencapai puncak kunjungan pada 正月初九, dalam periode 春节. Hubungan dicatat sebagai konteks kalender Tahun Baru, bukan identitas yang sama dengan pekan kuil lain.",
+        "recommendation": "Pertahankan FT-303 hingga FT-305, FT-160 白云观庙会, FT-170 厂甸庙会, dan FT-172 汉阳归元庙会 sebagai tradisi/adat lokal yang terhubung ke 春节; jangan hitung sebagai duplikasi otomatis atau menyamakan pusat ritual, sejarah, dan bentuk kegiatannya."
       },
       {
         "ids": [
@@ -1023,8 +1049,8 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 250,
-    "semantic_review_status": "targeted_review_extended_through_FT-170_with_gaps",
+    "reviewed_id_count": 262,
+    "semantic_review_status": "targeted_review_extended_through_FT-185_with_gaps",
     "reviewed_ids": [
       "FT-001",
       "FT-002",
@@ -1196,9 +1222,21 @@
       "FT-168",
       "FT-169",
       "FT-170",
+      "FT-171",
+      "FT-172",
+      "FT-173",
       "FT-174",
+      "FT-175",
+      "FT-176",
       "FT-177",
+      "FT-178",
+      "FT-179",
       "FT-180",
+      "FT-181",
+      "FT-182",
+      "FT-183",
+      "FT-184",
+      "FT-185",
       "FT-188",
       "FT-189",
       "FT-191",
@@ -1287,6 +1325,6 @@
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
   "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
-  "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-171; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
-  "semantic_review_status": "targeted_review_extended_through_FT-170_with_gaps"
+  "next_step": "Lanjutkan pemeriksaan individual pada ID yang belum tercatat, dimulai dari FT-186; periksa daftar reviewed_ids aktual sebelum memilih batch berikutnya.",
+  "semantic_review_status": "targeted_review_extended_through_FT-185_with_gaps"
 }
