@@ -61,27 +61,27 @@
       "asal_usul_legenda": "Versi populer mengisahkan 泰伯 menyerahkan hak pewarisan kepada adiknya dan berpindah ke wilayah Wu. Detail narasi tersebut perlu dibaca sebagai tradisi sejarah dan ingatan budaya; tidak semua unsur kisah pendirian negara Wu dapat dipastikan sebagai fakta arkeologis.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行祭鼓三通、舞乐迎神、主祭上香等祭祀程序（mengadakan tabuhan genderang, musik penyambutan, dan persembahan dupa）",
+          "kegiatan": "举行祭鼓三通、舞乐迎神、主祭上香等祭祀程序",
           "daerah": "无锡市新吴区梅村"
         },
         {
-          "kegiatan": "由主祭者诵读祭文并举行三献礼（pemimpin upacara membacakan teks penghormatan dan melakukan persembahan tiga tahap）",
+          "kegiatan": "由主祭者诵读祭文并举行三献礼",
           "daerah": "无锡市新吴区梅村"
         },
         {
-          "kegiatan": "举行舞乐送神仪式（mengadakan musik dan tari untuk mengantar roh leluhur secara ritual）",
+          "kegiatan": "举行舞乐送神仪式",
           "daerah": "无锡市新吴区梅村"
         },
         {
-          "kegiatan": "举办传统集市，展示吴地风物和商品（mengadakan pasar tradisional yang menampilkan produk dan budaya Wu）",
+          "kegiatan": "举办传统集市，展示吴地风物和商品",
           "daerah": "无锡市新吴区梅村"
         },
         {
-          "kegiatan": "组织舞龙舞狮、腰鼓和民俗巡游（mengadakan barongsai, tari naga, genderang pinggang, dan parade rakyat）",
+          "kegiatan": "组织舞龙舞狮、腰鼓和民俗巡游",
           "daerah": "无锡市新吴区梅村"
         },
         {
-          "kegiatan": "海内外至德宗亲组团参加祭祖活动（kerabat keturunan dari dalam dan luar negeri datang mengikuti penghormatan leluhur）",
+          "kegiatan": "海内外至德宗亲组团参加祭祖活动",
           "daerah": "梅村及海内外宗亲社群"
         }
       ],
@@ -162,55 +162,36 @@
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《元宵节（辽西朱碌科黄河阵）》https://www.ihchina.cn/project_details/23871.html；辽宁省文化和旅游厅《非遗绝活 朱碌科黄河阵：黄河阵里跑掉百病祈来福》https://whly.ln.gov.cn/whly/mtjj/2EE13EE0645747B9800DC50AAD50FC1E/index.shtml",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
+      "tanggal_lunar": "农历正月十四日至十六日",
       "tanggal_masehi_kira_kira": "sekitar Februari (tanggal lunar 14–16 bulan pertama)",
       "asal_usul_legenda": "Versi populer menghubungkan formasi dengan tradisi militer kuno 九曲黄河阵 dan kisah-kisah keagamaan tentang 三霄娘娘. Penjelasan tersebut merupakan latar kepercayaan dan tradisi, bukan bukti bahwa formasi berasal langsung dari satu peristiwa militer tertentu.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "正月初八前后开始筹备并按阵谱布置灯阵（mulai menyiapkan dan menyusun formasi lampu menurut pola tradisional）",
+          "kegiatan": "正月初八前后开始筹备并按阵谱布置灯阵",
           "daerah": "辽宁省朝阳市建平县朱碌科镇"
         },
         {
-          "kegiatan": "正月十四下午到弥陀寺迎请三霄娘娘（mengundang patung atau simbol Tiga Dewi dari Kuil Mituo ke area formasi）",
+          "kegiatan": "正月十四下午到弥陀寺迎请三霄娘娘",
           "daerah": "辽宁省朝阳市建平县朱碌科镇"
         },
         {
-          "kegiatan": "正月十四至十六举行跑黄河活动（warga mengitari formasi pada tanggal 14–16 bulan pertama lunar）",
+          "kegiatan": "正月十四至十六举行跑黄河活动",
           "daerah": "朱碌科镇及周边村镇"
         },
         {
-          "kegiatan": "参与者依照规定路线入阵、绕行并出阵（peserta masuk, mengitari, lalu keluar melalui jalur yang ditentukan）",
+          "kegiatan": "参与者依照规定路线入阵、绕行并出阵",
           "daerah": "朱碌科镇"
         },
         {
-          "kegiatan": "部分参与者进行偷灯求子、还灯等仪式（sebagian peserta melakukan ritual mengambil lampu dan mengembalikannya setelah permohonan terkabul menurut kepercayaan）",
+          "kegiatan": "部分参与者进行偷灯求子、还灯等仪式",
           "daerah": "朱碌科镇"
         },
         {
-          "kegiatan": "正月十五秧歌队举着五谷丰登横幅绕阵表演（rombongan Yangge berparade mengelilingi formasi dengan spanduk panen melimpah）",
+          "kegiatan": "正月十五秧歌队举着五谷丰登横幅绕阵表演",
           "daerah": "朱碌科镇及周边村镇"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "饺子",
-          "pinyin": "jiǎo zi",
-          "id": "Pangsit yang lazim disantap saat perayaan Tahun Baru dan Festival Lentera di banyak wilayah utara; bukan sajian khusus wajib formasi.",
-          "daerah": "辽宁省及中国北方"
-        },
-        {
-          "hanzi": "元宵",
-          "pinyin": "yuán xiāo",
-          "id": "Bola ketan manis yang menjadi makanan khas Festival Lentera; bukan persembahan yang dipastikan dalam ritual ini.",
-          "daerah": "中国北方"
-        },
-        {
-          "hanzi": "粘豆包",
-          "pinyin": "nián dòu bāo",
-          "id": "Roti kukus ketan berisi kacang yang dikenal di wilayah timur laut; makanan regional, bukan menu wajib acara.",
-          "daerah": "辽宁省及东北地区"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Mengitari formasi melambangkan harapan melewati kesulitan dan memasuki tahun baru dengan selamat. Tradisi ini juga menjadi ruang kebersamaan dan pewarisan seni rakyat Liaoxi.",
       "variasi_daerah": "Pusat tradisi berada di Zhulu ke, Kabupaten Jianping, dengan pengaruh di beberapa wilayah sekitar Chaoyang dan Liaoxi. Susunan dan pelaksanaan di tempat lain yang juga memiliki 九曲灯阵 tidak otomatis sama dengan versi Zhulu ke."
     },
@@ -273,27 +254,27 @@
       "asal_usul_legenda": "Versi populer mengaitkan nama 波罗庙 dengan pohon 波罗 di halaman kuil. Cerita rakyat tentang kuasa 南海神 merupakan bagian dari keyakinan setempat, bukan klaim empiris tentang kekuatan supernatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行祭海仪式，向南海神表达敬意（mengadakan ritual penghormatan kepada Dewa Laut Selatan）",
+          "kegiatan": "举行祭海仪式，向南海神表达敬意",
           "daerah": "广州市黄埔区南海神庙"
         },
         {
-          "kegiatan": "农历二月十一日至十三日举行庙会（mengadakan pekan kuil selama tanggal 11–13 bulan kedua lunar）",
+          "kegiatan": "农历二月十一日至十三日举行庙会",
           "daerah": "广州市黄埔区南海神庙"
         },
         {
-          "kegiatan": "举行五子朝王等传统仪式活动（mengadakan kegiatan tradisional Wuzichaowang）",
+          "kegiatan": "举行五子朝王等传统仪式活动",
           "daerah": "广州市黄埔区南海神庙"
         },
         {
-          "kegiatan": "举办花朝节、章丘诗会等文化活动（mengadakan kegiatan Huachao dan pertemuan puisi Zhangqiu）",
+          "kegiatan": "举办花朝节、章丘诗会等文化活动",
           "daerah": "广州市黄埔区南海神庙"
         },
         {
-          "kegiatan": "举行岭南民俗表演并组织民间游会（menampilkan kesenian rakyat Lingnan dan arak-arakan）",
+          "kegiatan": "举行岭南民俗表演并组织民间游会",
           "daerah": "广州市黄埔区及周边社区"
         },
         {
-          "kegiatan": "民众到庙中进香、游览和参加集市（warga berkunjung, berdoa, dan mendatangi pasar rakyat）",
+          "kegiatan": "民众到庙中进香、游览和参加集市",
           "daerah": "南海神庙周边"
         }
       ],
@@ -303,18 +284,6 @@
           "pinyin": "bō luó zòng",
           "id": "Kue beras ketan yang dikaitkan dengan tradisi Polo Dan; rincian resep dapat berbeda antar keluarga.",
           "daerah": "广州市黄埔区"
-        },
-        {
-          "hanzi": "广州粽子",
-          "pinyin": "guǎng zhōu zòng zi",
-          "id": "Kue ketan khas Guangzhou yang dijumpai pada musim perayaan; tidak semua jenis merupakan sajian ritual.",
-          "daerah": "广州市"
-        },
-        {
-          "hanzi": "萝卜糕",
-          "pinyin": "luó bo gāo",
-          "id": "Kue lobak yang dikenal dalam kuliner Kanton dan dapat dijumpai di pasar setempat; bukan makanan wajib upacara.",
-          "daerah": "广东省广州市"
         }
       ],
       "makna_filosofis": "Perayaan mencerminkan penghormatan masyarakat pesisir terhadap laut dan harapan akan keselamatan pelayaran serta kehidupan yang tenteram. Pasar dan pertemuan warga juga memperkuat hubungan sosial dan identitas budaya Lingnan.",
@@ -362,50 +331,31 @@
       "asal_usul_legenda": "Versi populer menghubungkan 潮神 dengan tokoh 伍子胥 dari masa Chunqiu. Penghormatan kepada tokoh tersebut merupakan bagian dari tradisi kepercayaan; identifikasi tokoh sebagai penguasa gelombang pasang bukan fakta ilmiah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "在盐官海神庙举行年度潮神祭祀仪式（mengadakan upacara tahunan di Kuil Dewa Laut Yanguan）",
+          "kegiatan": "在盐官海神庙举行年度潮神祭祀仪式",
           "daerah": "浙江省海宁市盐官镇"
         },
         {
-          "kegiatan": "举行官方小祭、中祭或大祭等不同规格仪式（mengadakan upacara resmi dengan tingkatan kecil, menengah, atau besar）",
+          "kegiatan": "举行官方小祭、中祭或大祭等不同规格仪式",
           "daerah": "浙江省海宁市"
         },
         {
-          "kegiatan": "船民、渔民和塘工按需要举行民间祭祀（nelayan, awak perahu, dan pekerja tanggul melakukan persembahan sesuai kebutuhan komunitas）",
+          "kegiatan": "船民、渔民和塘工按需要举行民间祭祀",
           "daerah": "钱塘江海宁段"
         },
         {
-          "kegiatan": "在海塘边设坛举行塘祭（mengadakan persembahan di area tanggul sungai）",
+          "kegiatan": "在海塘边设坛举行塘祭",
           "daerah": "钱塘江海宁段"
         },
         {
-          "kegiatan": "在家中过年或节庆时举行家祭（mengadakan persembahan keluarga pada Tahun Baru atau hari perayaan）",
+          "kegiatan": "在家中过年或节庆时举行家祭",
           "daerah": "海宁市相关社区"
         },
         {
-          "kegiatan": "到海神庙向所奉潮神行礼祈愿（mengunjungi kuil dan menyampaikan doa kepada para dewa pasang yang dihormati）",
+          "kegiatan": "到海神庙向所奉潮神行礼祈愿",
           "daerah": "浙江省海宁市盐官镇"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "海宁缸肉",
-          "pinyin": "hǎi níng gāng ròu",
-          "id": "Olahan daging babi khas Haining; makanan lokal, bukan hidangan ritual yang ditetapkan.",
-          "daerah": "浙江省海宁市"
-        },
-        {
-          "hanzi": "斜桥榨菜",
-          "pinyin": "xié qiáo zhà cài",
-          "id": "Sayuran mustard fermentasi yang dikenal dari Xieqiao; bukan persembahan wajib.",
-          "daerah": "浙江省海宁市斜桥镇"
-        },
-        {
-          "hanzi": "杭白菊",
-          "pinyin": "háng bái jú",
-          "id": "Krisan putih yang dikenal di kawasan Hangzhou dan sekitarnya; dapat menjadi produk lokal, bukan makanan upacara.",
-          "daerah": "浙江省杭州市及海宁周边"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Ritual merekam hubungan erat masyarakat pesisir dengan kekuatan alam yang sulit dikendalikan. Tradisi ini juga menjadi ungkapan harapan atas keselamatan warga, perahu, nelayan, dan tanggul.",
       "variasi_daerah": "Tradisi terdokumentasi di Haining, khususnya Yanguan. Bentuk resmi, persembahan rumah, persembahan di tanggul, dan persembahan komunitas nelayan memiliki tata cara dan konteks berbeda.",
       "contoh": [
@@ -485,50 +435,31 @@
       "asal_usul_legenda": "Versi populer menuturkan kisah kesetiaan 张巡 dan 许远 ketika mempertahankan Suiyang pada masa pemberontakan An Lushan. Penghormatan sebagai pelindung spiritual masyarakat merupakan perkembangan kepercayaan rakyat, bukan klaim bahwa tokoh tersebut memiliki kekuatan supernatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历正月十六日择定祭会日期并张贴告示（menentukan tanggal perayaan pada hari keenam belas bulan pertama lunar dan memasang pengumuman）",
+          "kegiatan": "农历正月十六日择定祭会日期并张贴告示",
           "daerah": "广东省汕头市潮阳区贵屿镇"
         },
         {
-          "kegiatan": "在双忠祠和双忠行祠举行祭典（mengadakan upacara di Kuil Shuangzhong dan kuil cabangnya）",
+          "kegiatan": "在双忠祠和双忠行祠举行祭典",
           "daerah": "贵屿镇"
         },
         {
-          "kegiatan": "举行神厂拜祭及路祭（melakukan persembahan di tempat ritual dan di sepanjang jalan）",
+          "kegiatan": "举行神厂拜祭及路祭",
           "daerah": "贵屿镇"
         },
         {
-          "kegiatan": "组织双忠神像巡游（mengadakan arak-arakan simbol atau patung Shuangzhong）",
+          "kegiatan": "组织双忠神像巡游",
           "daerah": "贵屿镇及各相关村落"
         },
         {
-          "kegiatan": "举办游艺赛会和民间表演（mengadakan permainan, perlombaan, dan pertunjukan rakyat）",
+          "kegiatan": "举办游艺赛会和民间表演",
           "daerah": "贵屿镇"
         },
         {
-          "kegiatan": "各村街路棚参与筹备和集体活动（kelompok jalan dan komunitas desa ikut menyiapkan serta menjalankan acara bersama）",
+          "kegiatan": "各村街路棚参与筹备和集体活动",
           "daerah": "华美、南安、佳安、北林、玉窖、后望、新厝等村"
         }
       ],
-      "makanan_khas": [
-        {
-          "hanzi": "潮汕粿品",
-          "pinyin": "cháo shàn guǒ pǐn",
-          "id": "Aneka kue beras tradisional Chaoshan yang umum dalam pertemuan dan perayaan; tidak semua jenis merupakan persembahan wajib.",
-          "daerah": "广东省潮汕地区"
-        },
-        {
-          "hanzi": "红桃粿",
-          "pinyin": "hóng táo guǒ",
-          "id": "Kue beras merah berbentuk persik yang sering dikaitkan dengan doa keberuntungan dalam budaya Chaoshan; penyajian ritual dapat berbeda.",
-          "daerah": "广东省潮阳区及潮汕地区"
-        },
-        {
-          "hanzi": "鼠壳粿",
-          "pinyin": "shǔ ké guǒ",
-          "id": "Kue tradisional Chaoshan berbahan daun鼠壳草; makanan daerah, bukan menu wajib perayaan Shuangzhong.",
-          "daerah": "广东省潮汕地区"
-        }
-      ],
+      "makanan_khas": [],
       "makna_filosofis": "Tradisi ini menekankan penghormatan kepada kesetiaan dan pengorbanan, sekaligus memperkuat kerja sama dan identitas komunitas. Keterlibatan banyak desa menjadikan perayaan sebagai ruang mempererat hubungan sosial.",
       "variasi_daerah": "Berpusat di Guiyu, Distrik Chaoyang, Shantou. Kepercayaan Shuangzhong juga dikenal di berbagai wilayah Tiongkok, tetapi rangkaian tiga hari tiga malam dan perpaduan dengan 街路棚 merupakan ciri khusus Guiyu."
     }
