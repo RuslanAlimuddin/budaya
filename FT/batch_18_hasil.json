@@ -1,6 +1,6 @@
 {
   "kategori": "FT",
-  "mode": "produksi",
+  "mode": "ISI",
   "entri": [
     {
       "id": "FT-086",
@@ -230,13 +230,13 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Dokumentasi ICH menyebut tanggal utama sebagai 农历十月十六, hari ulang tahun Pangu Wang Po menurut kepercayaan setempat. Namun hari pelaksanaan di komunitas tertentu dapat dimajukan atau diundur beberapa hari bila pertimbangan kalender tradisional setempat mengharuskannya. Karena tanggal aktual tidak selalu seragam, tanggal_lunar diisi null dan tanggal tradisional acuannya dijelaskan di sini. Festival besar dan kecil juga memiliki frekuensi serta durasi berbeda.",
+      "catatan": "Dokumentasi China ICH menyebut tanggal perayaan pada 农历十月十六, hari ulang tahun 盘古王婆 menurut kepercayaan setempat. Bentuk besar dan kecil berbeda dalam durasi serta frekuensi penyelenggaraan, tetapi tanggal acuan tradisional yang dicatat sumber ICH tetap 十月十六. Jadwal kegiatan publik kontemporer dapat disesuaikan oleh penyelenggara.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 瑶族耍歌堂: https://www.ihchina.cn/project_details/15003.html; China ICH, 走进广东非物质文化遗产：瑶族耍歌堂: https://www.ihchina.cn/project_details/11152; Pemerintah Kabupaten Liannan, 瑶族文化（连南）生态保护实验区: https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Sekitar bulan lunar kesepuluh; hari penyelenggaraan dapat bergeser beberapa hari menurut penetapan lokal.",
+      "tanggal_lunar": "十月十六",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Oktober–November; tanggal Gregorian berubah mengikuti kalender lunar.",
       "asal_usul_legenda": "Perayaan berkaitan dengan penghormatan kepada Pangu Wang dan leluhur Pai Yao. Tanggal lunar kesepuluh tanggal enam belas dipahami dalam tradisi setempat sebagai hari penting Pangu Wang Po; penjelasan ini merupakan kepercayaan dan kalender ritual komunitas.",
       "adat_dan_kegiatan": [
         {
