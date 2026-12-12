@@ -155,3 +155,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Empat entri lain tidak diubah. Tidak ada penambahan makanan tanpa bukti.
 - Tidak ada perubahan pada prompt, batch lain, main, atau repo mandarin_app.
 - Commit koreksi data: 373dfc8ab3d03933d19322fd9ae93d1b9cfcd1cb.
+
+## 2026-12-13 — FT batch 69 dibuat dan divalidasi
+- Setelah persetujuan pengguna, menyusun FT/batch_69_hasil.json untuk FT-341–345: 祭祀兄弟公出海仪式, 龙神赛会, 炼火, 壮族会鼓习俗, dan 大安校水柜习俗.
+- Seluruh lima entri dipilih setelah pemeriksaan nama terhadap 340 entri sebelumnya; tidak mengulang lima kandidat awal yang ternyata sudah ada pada batch terdahulu.
+- Sumber utama berasal dari 中国非物质文化遗产网 dan pemerintah Kabupaten Lintan. Penanggalan dibedakan menurut bukti: FT-342 memakai 五月初五 sebagai hari pembukaan dengan rangkaian tiga hari; FT-345 memakai 八月二十; FT-341 dan FT-343 bernilai null karena mengikuti kegiatan pelayaran atau jadwal lokal; FT-344 bernilai null karena berlangsung dalam rentang perayaan Tahun Baru Imlek.
+- makanan_khas dibiarkan kosong pada kelima entri karena sumber yang diperiksa tidak menghubungkan hidangan tertentu secara cukup kuat dengan masing-masing tradisi. Tidak menambahkan makanan berdasarkan dugaan daerah.
+- Validasi pasca-unggah: JSON dapat diparse; lima ID berurutan FT-341–345; pinyin nama dan 15 contoh sesuai jumlah karakter Hanzi; setiap entri memiliki minimal tiga contoh dan 3–6 kegiatan dengan daerah; struktur field penanggalan dan legenda tersedia. Tidak ada kesalahan validasi mesin yang ditemukan.
+- File dibuat pada commit 5feb6e04fe9815bfbaafe2044b0fbd0cd779d155, kemudian koreksi redaksi Indonesia dan tema FT-344 pada commit ebc427b8c55d3ced2b250996a4ab375b07e01ee4. Blob batch terakhir: 68124648fd6f644a30b186f35581272d2a822d8f.
+- Status: batch tersedia untuk pemeriksaan isi lanjutan. Validasi mesin tidak menggantikan pemeriksaan fakta dan kualitas budaya per entri.
