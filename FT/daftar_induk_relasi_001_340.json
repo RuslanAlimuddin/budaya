@@ -482,16 +482,18 @@
         "relation_id": "SEM-015",
         "ids": [
           "FT-143",
-          "FT-152"
+          "FT-152",
+          "FT-161"
         ],
         "names": [
           "东岳庙庙会",
-          "泰山东岳庙会"
+          "泰山东岳庙会",
+          "蒲县朝山会"
         ],
         "classification": "same_deity_different_temple_fairs",
         "confidence": "high",
-        "rationale": "Keduanya berhubungan dengan penghormatan kepada 东岳大帝, tetapi satu berpusat di Dongyue Temple Beijing dan satu di kawasan Kuil Dongyue Gunung Tai, Tai'an. Lokasi, sejarah kuil, organisasi, dan rangkaian kegiatan berbeda.",
-        "recommendation": "Pertahankan sebagai dua pekan kuil lokal yang berbeda; catat hubungan figur keagamaan yang sama."
+        "rationale": "Keduanya berhubungan dengan penghormatan kepada 东岳大帝, tetapi satu berpusat di Dongyue Temple Beijing dan satu di kawasan Kuil Dongyue Gunung Tai, Tai'an. Lokasi, sejarah kuil, organisasi, dan rangkaian kegiatan berbeda. FT-161 蒲县朝山会 di Kabupaten Pu, Shanxi, juga secara eksplisit menghormati 东岳大帝 dan berziarah ke kuil di 东神山. Hubungan ini spesifik pada figur yang dihormati; lokasi, sejarah, komunitas, tanggal 三月二十八, dan bentuk prosesi Puxian tetap berbeda dari dua pekan kuil sebelumnya.",
+        "recommendation": "Pertahankan ketiga tradisi sebagai perayaan/ziarah lokal yang berbeda dan hubungkan hanya melalui penghormatan kepada 东岳大帝; jangan gabungkan identitas, kalender, atau organisasi ritual."
       },
       {
         "relation_id": "SEM-016",
@@ -910,6 +912,21 @@
         "confidence": "high",
         "rationale": "FT-144 妙峰山庙会 dan FT-145 丫髻山庙会 berpusat pada penghormatan kepada 碧霞元君 di kawasan pegunungan Beijing. FT-155 浚县正月古庙会 mencakup kompleks kuil di 大伾山 dan 浮丘山, dengan 碧霞宫 sebagai salah satu pusat pemujaan 碧霞元君. Kesamaan figur yang dihormati cukup spesifik untuk hubungan tematik, tetapi FT-155 merupakan pekan kuil besar dengan rentang kalender panjang dan beragam pusat ritual, termasuk tradisi Yu Wang; lokasi, komunitas, organisasi, sejarah, dan rangkaian kegiatan tetap berbeda.",
         "recommendation": "Hubungkan FT-155 dengan FT-144 dan FT-145 hanya melalui penghormatan kepada 碧霞元君. Pertahankan ketiga perayaan sebagai tradisi regional mandiri; jangan menyamakan identitas, kalender, atau organisasi ritualnya."
+      },
+      {
+        "relation_id": "SEM-040",
+        "ids": [
+          "FT-006",
+          "FT-165"
+        ],
+        "names": [
+          "元宵节",
+          "千军台庄户幡会"
+        ],
+        "classification": "parent_festival_and_local_lantern_ritual",
+        "confidence": "high",
+        "rationale": "FT-165 千军台庄户幡会 berlangsung pada 正月十五 dan 正月十六, dengan persiapan pada malam 正月十四, sehingga kalender dan konteksnya secara langsung berada dalam rangkaian 元宵节. Namun prosesi panji, pertukaran kunjungan antara Qianjuntai dan Zhuanghu, urutan ritual, serta organisasi dua desa memiliki identitas lokal tersendiri.",
+        "recommendation": "Pertahankan FT-165 sebagai tradisi lokal yang terhubung dengan FT-006 元宵节. Jangan menganggapnya duplikasi dari festival lampion umum atau menyamakan bentuk prosesi panji dengan tradisi 元宵节 lain."
       }
     ],
     "parent_or_local_relations": [
@@ -1004,7 +1021,7 @@
         "recommendation": "Pertahankan sebagai dokumentasi regional dan tautkan ke FT-006; jangan menghapus karena FT-006 sudah mencatat festival umum."
       }
     ],
-    "reviewed_id_count": 244,
+    "reviewed_id_count": 247,
     "semantic_review_status": "targeted_semantic_review_extended_through_FT-145_with_gaps",
     "reviewed_ids": [
       "FT-001",
@@ -1167,7 +1184,10 @@
       "FT-158",
       "FT-159",
       "FT-160",
+      "FT-161",
       "FT-163",
+      "FT-164",
+      "FT-165",
       "FT-167",
       "FT-168",
       "FT-169",
@@ -1263,5 +1283,5 @@
   ],
   "coverage_note": "Per 2026-12-13, 232 dari 340 ID telah diperiksa satu per satu secara terarah; 108 ID belum diperiksa. Pemeriksaan ini bukan audit semantik menyeluruh.",
   "next_step": "Lanjutkan pemeriksaan individual dari FT-156? Periksa reviewed_ids; ID berikutnya yang belum ditinjau setelah FT-160 adalah FT-161.",
-  "semantic_review_status": "targeted_review_extended_through_FT-160_with_gaps"
+  "semantic_review_status": "targeted_semantic_review_extended_through_FT-165_with_gaps"
 }
