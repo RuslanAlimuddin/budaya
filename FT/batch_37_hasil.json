@@ -13,19 +13,19 @@
       "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. 春社 ditetapkan 正月十五. Sumber resmi menyebut 秋社 十月十五, sementara sumber daerah lain menyebut 十月十六; perbedaan ini perlu dipertahankan.",
       "contoh": [
         {
-          "hanzi": "春社",
-          "pinyin": "chūn shè",
-          "id": "茶农穿着盛装祭拜茶神。"
+          "hanzi": "赶茶场是磐安的传统庙会。",
+          "pinyin": "gǎn chá chǎng shì pán ān de chuán tǒng miào huì",
+          "id": "Gan Chachang adalah pekan kuil tradisional di Pan'an."
         },
         {
-          "hanzi": "chā nóng chuān zhuó shèng zhuāng jì bài chá shén",
-          "pinyin": "Petani teh menghormati Dewa Teh.",
-          "id": "春社举行社戏、挂灯笼和迎龙灯。"
+          "hanzi": "春社时茶农祭拜茶神。",
+          "pinyin": "chūn shè shí chá nóng jì bài chá shén",
+          "id": "Pada pertemuan musim semi, petani teh menghormati Dewa Teh."
         },
         {
-          "hanzi": "chūn shè jǔ xíng shè xì guà dēng lóng hé yíng lóng dēng",
-          "pinyin": "Pertemuan musim semi mengadakan opera rakyat dan arak-arakan lampion.",
-          "id": "秋社期间茶农与商人到古茶场交易。"
+          "hanzi": "秋社期间古茶场十分热闹。",
+          "pinyin": "qiū shè qī jiān gǔ chá chǎng shí fēn rè nào",
+          "id": "Selama pertemuan musim gugur, pasar teh kuno sangat ramai."
         }
       ],
       "kata_kunci": [
@@ -51,50 +51,50 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "春社 ditetapkan 正月十五. Sumber resmi menyebut 秋社 十月十五, sementara sumber daerah lain menyebut 十月十六; perbedaan ini perlu dipertahankan.",
+      "catatan": "春社固定于正月十五。秋社也在农历十月举行，但来源对具体日期存在差异：中国非遗网记载十月十五，部分地方资料记载十月十六。保留这一差异，不将其强行统一。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15123/ ; https://www.ihchina.cn/art/detail/id/26231.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
-      "tanggal_masehi_kira_kira": "春社 berlangsung pada tanggal 15 bulan pertama lunar. 秋社 berada pada bulan kesepuluh lunar; sumber berbeda antara tanggal 15 dan 16.",
+      "tanggal_masehi_kira_kira": "春社在正月十五举行。秋社在农历十月；中国非遗网资料记为十月十五，浙江地方资料另有十月十六的记载。",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "春社时茶农穿着盛装到茶场祭拜茶神。",
-          "daerah": "Yushan, Pan'an, Zhejiang"
+          "daerah": "玉山古茶场, Pan'an, Zhejiang"
         },
         {
           "kegiatan": "茶场举行社戏、挂灯笼和迎龙灯等活动。",
-          "daerah": "Yushan, Pan'an, Zhejiang"
+          "daerah": "玉山古茶场, Pan'an, Zhejiang"
         },
         {
           "kegiatan": "秋社期间茶农与商人携带茶叶和货物到古茶场赶集。",
-          "daerah": "Yushan, Pan'an, Zhejiang"
+          "daerah": "玉山古茶场, Pan'an, Zhejiang"
         },
         {
           "kegiatan": "民间艺人表演三十六行、叠罗汉和抬八仙等节目。",
-          "daerah": "Yushan, Pan'an, Zhejiang"
+          "daerah": "玉山古茶场, Pan'an, Zhejiang"
         }
       ],
       "makanan_khas": [
         {
-          "hanzi": "qiū shè qī jiān chá nóng yǔ shāng rén dào gǔ chá chǎng jiāo yì",
-          "pinyin": "Petani dan pedagang datang ke pasar teh saat pertemuan musim gugur.",
-          "id": "磐安云峰茶",
-          "daerah": "pán ān yún fēng chá"
+          "hanzi": "磐安云峰茶",
+          "pinyin": "pán ān yún fēng chá",
+          "id": "Teh hijau khas Pan'an; produk daerah, bukan persembahan wajib.",
+          "daerah": "Pan'an, Zhejiang"
         },
         {
-          "hanzi": "Teh hijau khas Pan'an.",
-          "pinyin": "Pan'an, Zhejiang",
-          "id": "金华酥饼",
-          "daerah": "jīn huá sū bǐng"
+          "hanzi": "金华酥饼",
+          "pinyin": "jīn huá sū bǐng",
+          "id": "Kue panggang berlapis dengan isian gurih khas Jinhua.",
+          "daerah": "Jinhua, Zhejiang"
         },
         {
-          "hanzi": "Kue panggang berlapis khas Jinhua.",
-          "pinyin": "Jinhua, Zhejiang",
-          "id": "磐安药膳",
-          "daerah": "pán ān yào shàn"
+          "hanzi": "磐安药膳",
+          "pinyin": "pán ān yào shàn",
+          "id": "Masakan lokal berbahan pangan dan tanaman herbal.",
+          "daerah": "Pan'an, Zhejiang"
         }
       ],
       "makna_filosofis": "Tradisi 赶茶场 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
