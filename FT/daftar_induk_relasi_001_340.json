@@ -13,7 +13,7 @@
   "purpose": "Register anti-duplikasi dan hubungan festival induk/tradisi lokal untuk pemeriksaan kandidat baru. Batch sumber tetap menjadi sumber utama uraian dan bukti.",
   "source_audit": {
     "path": "FT/audit_duplikasi_001_340.json",
-    "sha": "fbc5b18c2f27a4bac7a9e89ba78f606d64a9143c"
+    "sha": "ae324e5cfbaa906c34b087013575a3db74c62b40"
   },
   "status": "relational_master_register_initial",
   "inventory": {
@@ -797,6 +797,26 @@
         "classification": "maritime_protection_and_sea_deity_theme_distinct_local_rites",
         "confidence": "high",
         "recommendation": "Pertahankan sebagai tiga tradisi terpisah. Catat hubungan tematik maritim tanpa menyamakan 兄弟公, 南海神, dan 潮神."
+      },
+      {
+        "id": "SEM-037",
+        "ids": [
+          "FT-012",
+          "FT-042",
+          "FT-115",
+          "FT-177",
+          "FT-191"
+        ],
+        "names": [
+          "火把节",
+          "鄂伦春族古伦木沓节",
+          "鄂温克族火神节",
+          "商丘火神台庙会",
+          "火宫殿庙会"
+        ],
+        "classification": "shared_fire_symbolism_distinct_festival_and_veneration_traditions",
+        "confidence": "high",
+        "recommendation": "Pertahankan kelima entri sebagai tradisi berbeda. Hubungkan hanya melalui tema api; jangan menyebut火把节 sebagai varian lokal dari祭火 atau menyamakan figur阏伯 dan祝融."
       }
     ],
     "parent_or_local_relations": [
@@ -902,6 +922,6 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "Register mencakup 36 relasi semantik terarah; 122 dari 340 ID tercatat telah diperiksa secara terarah. Batch FT-301–FT-340 telah diperiksa. Ini bukan sertifikasi audit menyeluruh atas seluruh 340 entri.",
-  "next_step": "Lanjutkan pemeriksaan terarah terhadap ID FT-001–FT-300 yang belum tercatat dalam reviewed_ids."
+  "coverage_note": "Register mencakup 37 relasi semantik terarah; 150 dari 340 ID tercatat telah diperiksa secara terarah. Pemeriksaan FT-001–FT-016 dan FT-022–FT-040 dicatat; FT-017–FT-021 belum dihitung. Ini bukan sertifikasi audit menyeluruh.",
+  "next_step": "Selesaikan pemeriksaan FT-017–FT-021, lalu lanjutkan penyisiran ID yang belum masuk reviewed_ids."
 }
