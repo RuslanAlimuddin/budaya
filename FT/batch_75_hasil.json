@@ -104,7 +104,7 @@
         },
         {
           "hanzi": "家人一起分享古里契蛋糕。",
-          "pinyin": "jiā rén yì qǐ fēn xiǎng gǔ lǐ qì dàngāo",
+          "pinyin": "jiā rén yì qǐ fēn xiǎng gǔ lǐ qì dàn gāo",
           "id": "Keluarga berbagi kue kulich bersama."
         }
       ],
@@ -311,8 +311,8 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "perjalanan",
-        "olahraga"
+        "musik_lagu",
+        "alam"
       ],
       "tingkat": "menengah",
       "catatan": "Tanggal festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber resmi mencatat rentang 藏历四月初十至二十八. Karena tanggal ini berasal dari kalender Tibet, bukan tanggal lunar Tiongkok, tanggal_lunar diisi null. Pada catatan sejarah tahun 1408, kegiatan ritual berlangsung hingga tanggal 27 dan hiburan dimulai pada tanggal 28.",
