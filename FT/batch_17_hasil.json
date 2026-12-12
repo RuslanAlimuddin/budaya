@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-081",
+      "kategori": "FT",
+      "hanzi": "羌族瓦尔俄足节",
+      "hanzi_tradisional": null,
+      "pinyin": "qiāng zú wǎ ěr é zú jié",
+      "arti_harfiah": "Festival Waer'ezu masyarakat Qiang.",
+      "makna": "Tradisi ritual dan seni pertunjukan masyarakat Qiang yang berpusat pada perempuan, terutama di Xihu Village dan Hexi Village, Qugu Township, Maoxian, Sichuan. Festival ini menghormati dewi nyanyian dan tari Shalang Jie serta menjadi ruang pewarisan nyanyian, tarian, dan pengetahuan sosial antargenerasi.",
+      "asal_usul": "Menurut tradisi lisan setempat, kegiatan ini diselenggarakan untuk menghormati Shalang Jie, sosok dewi nyanyian dan tari. Dokumentasi warisan budaya takbenda mencatat praktik ini telah diwariskan turun-temurun di desa-desa Qiang bagian utara Maoxian. Kisah dewi merupakan bagian dari kepercayaan dan tradisi lokal, bukan catatan sejarah literal.",
+      "contoh": [
+        {
+          "hanzi": "瓦尔俄足节是羌族的传统节日。",
+          "pinyin": "wǎ ěr é zú jié shì qiāng zú de chuán tǒng jié rì",
+          "id": "Festival Waer'ezu merupakan perayaan tradisional masyarakat Qiang."
+        },
+        {
+          "hanzi": "妇女们祭祀歌舞女神。",
+          "pinyin": "fù nǚ men jì sì gē wǔ nǚ shén",
+          "id": "Para perempuan mengadakan penghormatan kepada dewi nyanyian dan tari."
+        },
+        {
+          "hanzi": "老一辈把萨朗舞传给年轻人。",
+          "pinyin": "lǎo yí bèi bǎ sà lǎng wǔ chuán gěi nián qīng rén",
+          "id": "Generasi tua mewariskan tarian Salang kepada kaum muda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "羌族",
+          "pinyin": "qiāng zú",
+          "id": "kelompok etnis Qiang"
+        },
+        {
+          "hanzi": "萨朗",
+          "pinyin": "sà lǎng",
+          "id": "nyanyian dan tarian tradisional Qiang"
+        },
+        {
+          "hanzi": "领歌",
+          "pinyin": "lǐng gē",
+          "id": "memimpin atau mengawali nyanyian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "anak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Menurut dokumentasi China ICH, tradisi di Xihu Village dan Hexi Village, Qugu Township, Maoxian, diselenggarakan setiap 农历五月初五. Tanggal ini adalah tanggal lunar tradisional, bukan tanggal sipil modern untuk pertunjukan wisata. Acara publik modern dapat dijadwalkan pada hari yang berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 羌族瓦尔俄足节: https://www.ihchina.cn/project_details/14959/; Maoxian County Government, 国家级非遗——瓦尔俄足: https://www.maoxian.gov.cn/mxrmzf/c100135/201504/297237f135a2438e98028dd002e7a73d.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Mei atau Juni; tanggal Gregorian berubah mengikuti kalender lunar.",
+      "asal_usul_legenda": "Versi tradisi setempat menghubungkan festival dengan Shalang Jie, dewi nyanyian dan tari. Para perempuan menghormatinya melalui persembahan, nyanyian, dan tarian. Ini dicatat sebagai tradisi kepercayaan Qiang di Maoxian, bukan sebagai fakta sejarah yang dapat diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Pada malam sebelum festival, perempuan berkumpul di sekitar perapian untuk menyiapkan persembahan berbentuk matahari, bulan, dan gunung.",
+          "daerah": "Xihu Village dan Hexi Village, Qugu Township, Maoxian, Sichuan"
+        },
+        {
+          "kegiatan": "Paman dari pihak ibu memimpin pembukaan ritual, doa, dan penyusunan persembahan.",
+          "daerah": "Komunitas Qiang di Qugu Township, Maoxian"
+        },
+        {
+          "kegiatan": "Peserta menuju bukit atau tempat pemujaan Shalang Jie untuk memberikan persembahan dan melakukan ritual komunitas.",
+          "daerah": "Daerah 女神梁子 di sekitar Xihu Village, Maoxian"
+        },
+        {
+          "kegiatan": "Perempuan senior memimpin nyanyian dan tarian Salang serta mewariskan gerak dan nyanyian kepada generasi muda.",
+          "daerah": "Xihu Village dan Hexi Village, Maoxian"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "太阳馍馍",
+          "pinyin": "tài yáng mó mó",
+          "id": "roti kukus atau penganan berbentuk matahari untuk persembahan",
+          "daerah": "Persembahan ritual Waer'ezu di desa Qiang Qugu, Maoxian"
+        },
+        {
+          "hanzi": "月亮馍馍",
+          "pinyin": "yuè liàng mó mó",
+          "id": "penganan persembahan berbentuk bulan",
+          "daerah": "Persembahan ritual Waer'ezu di desa Qiang Qugu, Maoxian"
+        },
+        {
+          "hanzi": "腊肉",
+          "pinyin": "là ròu",
+          "id": "daging yang diawetkan atau diasap",
+          "daerah": "Hidangan jamuan keluarga Qiang di Maoxian; tidak dinyatakan sebagai persembahan wajib"
+        }
+      ],
+      "makna_filosofis": "Festival ini menonjolkan peran perempuan dalam menjaga ingatan budaya dan mewariskan seni. Keterlibatan paman dari pihak ibu dalam ritual juga memperlihatkan struktur kekerabatan yang disebut dalam dokumentasi tradisi setempat.",
+      "variasi_daerah": "Uraian ritual utama merujuk pada Xihu Village dan Hexi Village di Qugu Township, Maoxian. Pertunjukan panggung modern di pusat kebudayaan Maoxian dapat memperluas peserta dan bentuk acara, tetapi tidak boleh disamakan sepenuhnya dengan ritual desa."
+    },
+    {
+      "id": "FT-082",
+      "kategori": "FT",
+      "hanzi": "壮族霜降节",
+      "hanzi_tradisional": null,
+      "pinyin": "zhuàng zú shuāng jiàng jié",
+      "arti_harfiah": "Festival Embun Beku masyarakat Zhuang.",
+      "makna": "Perayaan musim panen masyarakat Zhuang yang terutama dikenal di Tiandeng, Daxin, Debao, Jingxi, dan Napo, Guangxi. Tradisi ini berkaitan dengan selesainya panen padi akhir musim, rasa syukur kepada alam, penghormatan terhadap tokoh sejarah lokal, perdagangan, nyanyian rakyat, dan pertunjukan seni.",
+      "asal_usul": "Tradisi ini tumbuh dari kebudayaan padi masyarakat Zhuang sebagai ungkapan syukur setelah panen dan harapan akan hasil pertanian yang baik. Pada masa Dinasti Ming, unsur penghormatan kepada pahlawan perempuan Wa Shi turut berkembang. Bentuk festival kemudian mencakup kegiatan ritual, perdagangan, dan pertunjukan masyarakat.",
+      "contoh": [
+        {
+          "hanzi": "壮族霜降节在霜降期间举行。",
+          "pinyin": "zhuàng zú shuāng jiàng jié zài shuāng jiàng qī jiān jǔ xíng",
+          "id": "Festival Shuangjiang masyarakat Zhuang diselenggarakan pada masa istilah matahari Shuangjiang."
+        },
+        {
+          "hanzi": "人们用新糯米制作节日食品。",
+          "pinyin": "rén men yòng xīn nuò mǐ zhì zuò jié rì shí pǐn",
+          "id": "Orang-orang membuat makanan perayaan dari beras ketan baru."
+        },
+        {
+          "hanzi": "山歌对唱是节日活动之一。",
+          "pinyin": "shān gē duì chàng shì jié rì huó dòng zhī yī",
+          "id": "Nyanyian rakyat berbalasan merupakan salah satu kegiatan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "霜降",
+          "pinyin": "shuāng jiàng",
+          "id": "istilah matahari ke-18 yang menandai turunnya embun beku"
+        },
+        {
+          "hanzi": "晚稻",
+          "pinyin": "wǎn dào",
+          "id": "padi yang dipanen pada akhir musim"
+        },
+        {
+          "hanzi": "对歌",
+          "pinyin": "duì gē",
+          "id": "nyanyian berbalasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ini mengikuti istilah matahari 霜降, bukan tanggal lunar tertentu. Menurut China ICH, kegiatan berlangsung dalam sembilan hari setelah 霜降. Karena itu tanggal_lunar wajib null. Periode Gregorian umumnya sekitar akhir Oktober hingga awal November, tetapi waktu tepatnya mengikuti tahun dan penjadwalan daerah.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 农历二十四节气（壮族霜降节）: https://www.ihchina.cn/project_details/15066.html; China ICH, 壮族霜降节: https://www.ihchina.cn/project_details/6995/; China ICH, 二十四节气专题展之“壮族霜降节”: https://www.ihchina.cn/news_1_details/9791.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Sembilan hari setelah istilah matahari 霜降; umumnya akhir Oktober hingga awal November.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Mengadakan ritual syukur kepada alam setelah panen padi akhir musim dan memohon hasil pertanian yang baik.",
+          "daerah": "Tiandeng, Daxin, Debao, Jingxi, dan Napo, Guangxi; Tiandeng menjadi pusat yang paling dikenal"
+        },
+        {
+          "kegiatan": "Mengenang Wa Shi, tokoh perempuan yang dihormati dalam perkembangan tradisi festival.",
+          "daerah": "Komunitas Zhuang di Tiandeng, Guangxi"
+        },
+        {
+          "kegiatan": "Mengadakan nyanyian gunung berbalasan, pertunjukan opera atau drama rakyat, dan kunjungan antarkerabat.",
+          "daerah": "Tiandeng dan kabupaten Zhuang sekitarnya di Guangxi"
+        },
+        {
+          "kegiatan": "Membuka pasar musiman untuk menjual hasil pertanian dan membeli kebutuhan rumah tangga serta pertanian.",
+          "daerah": "Pasar festival di Tiandeng dan wilayah sekitar"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糍那",
+          "pinyin": "cí nà",
+          "id": "penganan ketan baru yang dikenal dalam tradisi festival",
+          "daerah": "Komunitas Zhuang di Tiandeng dan wilayah Guangxi barat daya"
+        },
+        {
+          "hanzi": "迎霜粽",
+          "pinyin": "yíng shuāng zòng",
+          "id": "bakcang atau penganan beras ketan untuk menyambut musim Shuangjiang",
+          "daerah": "Tradisi makanan festival di sejumlah komunitas Zhuang Guangxi"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Hidangan berbahan hasil panen ketan di komunitas Zhuang; variasi resep mengikuti desa"
+        }
+      ],
+      "makna_filosofis": "Perayaan menghubungkan hasil kerja pertanian dengan rasa syukur terhadap alam. Penghormatan kepada Wa Shi menambahkan dimensi ingatan sejarah dan identitas komunitas, sedangkan pasar serta nyanyian memperkuat hubungan sosial.",
+      "variasi_daerah": "Festival terutama dikenal di Tiandeng, Daxin, Debao, Jingxi, dan Napo, Guangxi, serta memiliki pengaruh lintas wilayah. Tiandeng menjadi contoh utama; isi ritual, makanan, dan kegiatan tambahan tidak identik di semua kabupaten."
+    },
+    {
+      "id": "FT-083",
+      "kategori": "FT",
+      "hanzi": "仫佬族走坡节",
+      "hanzi_tradisional": null,
+      "pinyin": "mù lǎo zú zǒu pō jié",
+      "arti_harfiah": "Festival Berjalan di Lereng masyarakat Mulao.",
+      "makna": "Perayaan sosial tradisional masyarakat Mulao, terutama di Luocheng, Guangxi, ketika kaum muda berkumpul di lereng, tepi sungai, atau tempat terbuka untuk menyanyikan lagu rakyat secara berbalasan, berkenalan, dan membangun hubungan sosial. Tradisi ini juga dikenal sebagai 后生节, yaitu festival kaum muda.",
+      "asal_usul": "Tradisi走坡 telah berlangsung sejak masa Qing menurut catatan lokal. Dahulu pertemuan dapat berlangsung pada bulan lunar pertama dan kedelapan selama beberapa hari. Setelah pembentukan Kabupaten Otonom Mulao Luocheng pada 1983, tanggal perayaan bersama ditetapkan pada Festival Pertengahan Musim Gugur, yaitu hari kelima belas bulan kedelapan lunar.",
+      "contoh": [
+        {
+          "hanzi": "仫佬族走坡节在中秋节举行。",
+          "pinyin": "mù lǎo zú zǒu pō jié zài zhōng qiū jié jǔ xíng",
+          "id": "Festival Zoupō masyarakat Mulao diselenggarakan pada perayaan Pertengahan Musim Gugur."
+        },
+        {
+          "hanzi": "年轻人在山坡上对唱山歌。",
+          "pinyin": "nián qīng rén zài shān pō shàng duì chàng shān gē",
+          "id": "Kaum muda saling menyanyikan lagu rakyat di lereng bukit."
+        },
+        {
+          "hanzi": "他们通过歌声结交朋友。",
+          "pinyin": "tā men tōng guò gē shēng jié jiāo péng yǒu",
+          "id": "Mereka menjalin persahabatan melalui nyanyian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "走坡",
+          "pinyin": "zǒu pō",
+          "id": "tradisi pertemuan sosial dan nyanyian di lereng"
+        },
+        {
+          "hanzi": "后生节",
+          "pinyin": "hòu shēng jié",
+          "id": "festival kaum muda"
+        },
+        {
+          "hanzi": "山歌",
+          "pinyin": "shān gē",
+          "id": "lagu rakyat pegunungan"
+        }
+      ],
+      "tema": [
+        "persahabatan",
+        "cinta",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Di Luocheng, Guangxi, sejak 1983 tanggal bersama 走坡节 ditetapkan pada 农历八月十五, bertepatan dengan Festival Pertengahan Musim Gugur. Secara historis, kegiatan di beberapa komunitas berlangsung pada bulan lunar pertama dan kedelapan serta dapat mengikuti hari pasar setempat. Data tanggal pada entri ini merujuk pada penetapan Luocheng, bukan seluruh komunitas Mulao di luar wilayah tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Guangxi Zhuang Autonomous Region Government, 民俗活动: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw/ftrq/t1003600.shtml; Minzu Language Resources Monitoring and Research Center, 仫佬族习俗: https://nmlr.muc.edu.cn/info/1120/1334.htm; Guangxi Library, 仫佬族走坡节: https://bgym.gxlib.org.cn/audioDetail.do?catalogId=7823&forthCatalogId=7823&resourceId=6762&secondCatalogId=7830&thirdCatalogId=7848",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十五",
+      "tanggal_masehi_kira_kira": "Sekitar September atau Oktober, bertepatan dengan Festival Pertengahan Musim Gugur.",
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Kaum muda berkumpul di lereng hijau, kawasan berhutan, atau tepian sungai untuk mengikuti pertemuan sosial.",
+          "daerah": "Luocheng dan wilayah Mulao di Guangxi"
+        },
+        {
+          "kegiatan": "Laki-laki dan perempuan saling menyanyikan lagu rakyat sebagai cara berkenalan dan menyampaikan perasaan.",
+          "daerah": "坡场 tradisional di Luocheng, termasuk kawasan Huayuan Cave"
+        },
+        {
+          "kegiatan": "Peserta mengenakan pakaian rapi atau pakaian tradisional dan datang berkelompok dari desa masing-masing.",
+          "daerah": "Desa-desa Mulao di Luocheng"
+        },
+        {
+          "kegiatan": "Dalam acara modern, pemerintah setempat dapat mengadakan panggung lagu, lomba nyanyian, dan pertunjukan rakyat.",
+          "daerah": "Pusat kegiatan publik di Kabupaten Otonom Mulao Luocheng"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "月饼",
+          "pinyin": "yuè bǐng",
+          "id": "kue bulan yang dikaitkan dengan perayaan Pertengahan Musim Gugur",
+          "daerah": "Luocheng, Guangxi; sumber etnografi mencatat pertukaran kue bulan dalam kebiasaan pergaulan festival"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan",
+          "daerah": "Makanan rumah tangga dan jamuan masyarakat Mulao di Luocheng"
+        },
+        {
+          "hanzi": "酸荞头",
+          "pinyin": "suān qiáo tóu",
+          "id": "bawang kecil atau umbi bawang yang diasamkan",
+          "daerah": "Lauk pendamping masyarakat Mulao di Guangxi; bukan makanan khusus wajib走坡节"
+        }
+      ],
+      "makna_filosofis": "Nyanyian berbalasan menjadi cara kaum muda berkomunikasi dan membangun relasi di ruang publik. Tradisi ini memperlihatkan fungsi seni lisan sebagai sarana pergaulan dan pewarisan identitas komunitas.",
+      "variasi_daerah": "Tanggal 15 bulan kedelapan merupakan penetapan bersama di Luocheng sejak 1983. Komunitas Mulao di wilayah lain, termasuk Guizhou, dapat memiliki waktu dan bentuk kegiatan berbeda. Kebiasaan hadiah atau permainan tidak boleh dianggap berlaku bagi seluruh komunitas."
+    },
+    {
+      "id": "FT-084",
+      "kategori": "FT",
+      "hanzi": "土家年",
+      "hanzi_tradisional": null,
+      "pinyin": "tǔ jiā nián",
+      "arti_harfiah": "Tahun Baru masyarakat Tujia.",
+      "makna": "Perayaan tahun baru tradisional masyarakat Tujia yang umumnya mendahului perayaan Tahun Baru masyarakat Han. Perayaan ini merupakan salah satu hari raya terpenting dalam tradisi Tujia, dengan persiapan makanan, makan bersama keluarga, kunjungan antarkerabat, penghormatan leluhur, dan pertunjukan seperti 摆手舞.",
+      "asal_usul": "Catatan lokal dari masa Guangxu dalam 《永顺府龙山县志》 menyebut masyarakat Tujia merayakan pergantian tahun pada tanggal dua puluh sembilan bulan kedua belas ketika bulan lunar itu berumur besar, atau tanggal dua puluh delapan ketika berumur kecil. Penjelasan rakyat menyebut perayaan lebih awal dilakukan karena keesokan harinya leluhur harus berangkat berperang; kisah tersebut dicatat sebagai penjelasan tradisional, bukan fakta sejarah yang dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "土家年是土家族的重要节日。",
+          "pinyin": "tǔ jiā nián shì tǔ jiā zú de zhòng yào jié rì",
+          "id": "Tujia Nian merupakan perayaan penting masyarakat Tujia."
+        },
+        {
+          "hanzi": "家人一起吃团年饭。",
+          "pinyin": "jiā rén yì qǐ chī tuán nián fàn",
+          "id": "Keluarga makan bersama dalam jamuan akhir tahun."
+        },
+        {
+          "hanzi": "村民跳摆手舞庆祝新年。",
+          "pinyin": "cūn mín tiào bǎi shǒu wǔ qìng zhù xīn nián",
+          "id": "Warga desa menarikan Baishou untuk merayakan tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "土家年",
+          "pinyin": "tǔ jiā nián",
+          "id": "Tahun Baru tradisional masyarakat Tujia"
+        },
+        {
+          "hanzi": "团年饭",
+          "pinyin": "tuán nián fàn",
+          "id": "jamuan makan bersama keluarga pada pergantian tahun"
+        },
+        {
+          "hanzi": "摆手舞",
+          "pinyin": "bǎi shǒu wǔ",
+          "id": "tarian tradisional Baishou"
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan mengikuti kebiasaan Tujia untuk merayakan satu hari sebelum Tahun Baru lunar Han: 腊月廿九 pada bulan kedua belas yang berumur 30 hari, atau 腊月廿八 pada bulan yang berumur 29 hari. Karena tanggal-hari berubah menurut panjang bulan lunar, tanggal_lunar diisi null dan kedua kemungkinan dijelaskan di sini. Praktik berbeda menurut komunitas dan garis keturunan.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 土家年: https://www.ihchina.cn/project_details/15286/; Hunan Provincial Government, 土家三过年: https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685353.html; China ICH, 2019年民俗年历: https://www.ihchina.cn/project_details/18325.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Satu hari sebelum Tahun Baru lunar Han; biasanya akhir Januari atau Februari, bergantung tahun.",
+      "asal_usul_legenda": "Versi populer menjelaskan bahwa masyarakat Tujia merayakan tahun baru lebih awal karena para leluhur harus berangkat berperang keesokan harinya. Penjelasan ini merupakan cerita rakyat mengenai asal kebiasaan, sedangkan catatan sejarah yang dikutip China ICH mengonfirmasi pola tanggal lebih awal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Membeli bahan makanan dan menyiapkan hidangan jamuan tahun baru bersama keluarga.",
+          "daerah": "Komunitas Tujia di Yongshun, Hunan; tradisi juga tersebar di kawasan Wuling Hunan, Hubei, Chongqing, dan Guizhou"
+        },
+        {
+          "kegiatan": "Mengadakan makan bersama keluarga lebih dahulu daripada perayaan Tahun Baru Han.",
+          "daerah": "Yongshun dan wilayah Tujia di Xiangxi, Hunan"
+        },
+        {
+          "kegiatan": "Berkunjung kepada kerabat dan saling menyampaikan ucapan tahun baru.",
+          "daerah": "Desa-desa Tujia di kawasan Wuling"
+        },
+        {
+          "kegiatan": "Mengadakan 摆手活动, termasuk penghormatan leluhur, nyanyian Tima, tarian Baishou, dan pertunjukan Maogusi; jadwal dan skala berbeda antardesa.",
+          "daerah": "Desa Tujia di Yongshun, Xiangxi, Hunan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "合菜",
+          "pinyin": "hé cài",
+          "id": "hidangan campuran sayur, tahu, bihun, dan daging yang dimasak bersama",
+          "daerah": "Jamuan tahun baru di sejumlah komunitas Tujia, terutama tradisi lokal Xiushan dan Xiangxi"
+        },
+        {
+          "hanzi": "绿豆粉",
+          "pinyin": "lǜ dòu fěn",
+          "id": "penganan atau mi lembaran berbahan kacang hijau",
+          "daerah": "Kuliner perayaan masyarakat Tujia di Xiangxi"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "penganan ketan tumbuk",
+          "daerah": "Makanan perayaan masyarakat Tujia di kawasan Wuling; resep dan penyajian bervariasi"
+        }
+      ],
+      "makna_filosofis": "Perayaan lebih awal menegaskan identitas kalender dan kebersamaan masyarakat Tujia. Jamuan keluarga, penghormatan leluhur, dan pertunjukan desa menghubungkan generasi sekarang dengan sejarah serta tradisi komunitas.",
+      "variasi_daerah": "China ICH mencatat pengajuan dan dokumentasi utama dari Yongshun, Hunan, serta penyebaran luas di kawasan lima punggung pegunungan Wuling. Di beberapa daerah Chongqing, tanggal dapat berbeda menurut marga, cabang keluarga, atau wilayah; karena itu tidak ada satu tanggal-hari yang boleh dipaksakan untuk semua Tujia."
+    },
+    {
+      "id": "FT-085",
+      "kategori": "FT",
+      "hanzi": "仡佬族吃虫节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo zú chī chóng jié",
+      "arti_harfiah": "Festival Makan Serangga masyarakat Gelao.",
+      "makna": "Tradisi pertanian masyarakat Gelao yang menggabungkan pengendalian hama, makanan musiman, penghormatan kepada tokoh perempuan dalam cerita lokal, dan kegiatan bersama warga. Serangga yang dianggap hama tanaman dikumpulkan dan diolah sebagai makanan; praktik ini mencerminkan pengetahuan lokal tentang lingkungan pertanian.",
+      "asal_usul": "Versi populer mengisahkan seorang perempuan bernama Jianiang yang menemukan bahwa belalang dan serangga yang ditangkap di sawah dapat diolah menjadi makanan. Cerita menyebut cara itu kemudian ditiru masyarakat untuk mengurangi hama tanaman. Kisah Jianiang merupakan legenda asal-usul yang diwariskan dalam penuturan lokal, bukan laporan sejarah yang dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "吃虫节是仡佬族的传统节日。",
+          "pinyin": "chī chóng jié shì gē lǎo zú de chuán tǒng jié rì",
+          "id": "Festival Makan Serangga merupakan perayaan tradisional masyarakat Gelao."
+        },
+        {
+          "hanzi": "人们到田里捕捉害虫。",
+          "pinyin": "rén men dào tián lǐ bǔ zhuō hài chóng",
+          "id": "Orang-orang pergi ke sawah untuk menangkap serangga hama."
+        },
+        {
+          "hanzi": "大家把昆虫做成节日食品。",
+          "pinyin": "dà jiā bǎ kūn chóng zuò chéng jié rì shí pǐn",
+          "id": "Masyarakat mengolah serangga menjadi makanan perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "吃虫节",
+          "pinyin": "chī chóng jié",
+          "id": "festival makan serangga"
+        },
+        {
+          "hanzi": "驱虫保苗",
+          "pinyin": "qū chóng bǎo miáo",
+          "id": "mengendalikan serangga hama dan melindungi bibit tanaman"
+        },
+        {
+          "hanzi": "甲娘",
+          "pinyin": "jiǎ niáng",
+          "id": "tokoh perempuan dalam legenda asal-usul festival"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "alam",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sejumlah sumber etnografi dan pendidikan mencatat 吃虫节 pada 农历六月初二 dan mengaitkannya dengan masyarakat Gelao; sumber lain juga mendokumentasikan tradisi serupa pada komunitas Mulao di Guangxi. Entri ini dibatasi pada tradisi Gelao sebagaimana dilaporkan sumber yang menyebut 仡佬族, dan tidak menganggap semua komunitas Gelao merayakannya. Bukti yang tersedia tidak cukup untuk menyatakan praktik ini masih berlangsung merata saat ini.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China Traditional Culture Network, 仡佬族的吃虫节: https://minwang.com.cn/mzwhzyk/674771/682393/682395/752040/index.html; Shaanxi Normal University, 仡佬族: https://www.xsc.snnu.edu.cn/info/1030/8257.htm; Southwest University, 仫佬族习俗: https://epc.swu.edu.cn/info/1078/4009.htm",
+      "keyakinan": "perlu_dicek",
+      "tanggal_lunar": "六月初二",
+      "tanggal_masehi_kira_kira": "Biasanya sekitar Juli; tanggal Gregorian berubah mengikuti kalender lunar.",
+      "asal_usul_legenda": "Versi populer menceritakan Jianiang yang membawa serangga hasil tangkapan anak-anak dari sawah untuk diolah menjadi makanan saat mengunjungi keluarga. Masyarakat kemudian meniru cara itu untuk mengurangi hama dan mengenangnya melalui festival. Variasi nama tokoh dan rincian cerita muncul dalam sumber yang berbeda, sehingga legenda tidak diperlakukan sebagai satu versi sejarah yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengumpulkan serangga yang dianggap hama dari sawah dan lahan pertanian.",
+          "daerah": "Komunitas Gelao yang terdokumentasi dalam sumber etnografi; lokasi spesifik perlu verifikasi lapangan lebih lanjut"
+        },
+        {
+          "kegiatan": "Keluarga mengolah serangga menjadi hidangan musiman untuk dimakan bersama.",
+          "daerah": "Komunitas Gelao yang melestarikan tradisi 吃虫节"
+        },
+        {
+          "kegiatan": "Dalam penuturan tradisi, perempuan yang telah menikah pulang ke rumah orang tua dan dapat membawa serangga yang ditangkap di perjalanan.",
+          "daerah": "Sejumlah komunitas Gelao yang tercatat dalam deskripsi etnografi"
+        },
+        {
+          "kegiatan": "Sebagian catatan menyebut warga berkumpul di tempat pemujaan atau 吃虫庙, kemudian melakukan kegiatan bersama dan mengingat tokoh Jianiang.",
+          "daerah": "Lokasi tradisi 吃虫节 dalam sumber etnografi; tidak dapat digeneralisasi ke semua desa Gelao"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "油炸蝗虫",
+          "pinyin": "yóu zhá huáng chóng",
+          "id": "belalang yang digoreng",
+          "daerah": "Hidangan yang disebut dalam deskripsi makanan tradisi 吃虫节; praktik lokal tidak merata"
+        },
+        {
+          "hanzi": "酸蚂蚱",
+          "pinyin": "suān mà zhà",
+          "id": "belalang yang diasamkan",
+          "daerah": "Hidangan musiman yang tercatat dalam uraian etnografi tentang tradisi makan serangga"
+        },
+        {
+          "hanzi": "糖炒蝶蛹",
+          "pinyin": "táng chǎo dié yǒng",
+          "id": "kepompong kupu-kupu yang dimasak dengan gula",
+          "daerah": "Hidangan yang disebut dalam beberapa deskripsi tradisi 吃虫节; bukan makanan harian seluruh masyarakat Gelao"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara pengetahuan pangan lokal dan pengelolaan hama pertanian. Nilai simbolisnya terletak pada kerja bersama menghadapi ancaman terhadap panen; kisah Jianiang menjadi narasi penghargaan terhadap kecerdikan dan kontribusi perempuan.",
+      "variasi_daerah": "Sumber yang tersedia mengaitkan tradisi makan serangga dengan komunitas Gelao dan Mulao di wilayah berbeda. Karena ada kemungkinan pertukaran budaya dan atribusi yang bercampur dalam sumber populer, entri ini diberi status keyakinan perlu_dicek dan tidak mengklaim satu tata cara universal."
+    }
+  ]
+}
