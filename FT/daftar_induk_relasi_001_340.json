@@ -1066,6 +1066,22 @@
         "rationale": "寒食节 (FT-222) dan 清明节 (FT-002) memiliki identitas historis berbeda dan tidak boleh dideduplikasi. Sumber China Intangible Cultural Heritage mengenai 清明节（介休寒食清明习俗） serta kajian sejarah Zhejiang menjelaskan proses pertautan tradisi Hanshi dan Qingming; larangan api/makanan dingin dan sejumlah kebiasaan Hanshi berangsur menyatu atau diserap ke dalam perayaan Qingming. Hubungan yang dicatat adalah peleburan historis dan penyerapan adat, bukan kesamaan identitas sejak awal.",
         "recommendation": "Pertahankan FT-002 清明节 dan FT-222 寒食节 sebagai dua catatan historis berbeda. Hubungkan melalui proses historis penyerapan sebagian adat Hanshi ke dalam Qingming; jangan menggabungkan ID atau menghapus rincian khas Hanshi.",
         "source_basis": "China Intangible Cultural Heritage (清明节（介休寒食清明习俗） dan uraian sejarah hubungan 寒食–清明); Zhejiang Provincial Federation of Social Sciences (kajian proses penggabungan 清明、寒食、上巳)."
+      },
+      {
+        "relation_id": "SEM-047",
+        "ids": [
+          "FT-232",
+          "FT-223"
+        ],
+        "names": [
+          "立春",
+          "春社日"
+        ],
+        "classification": "solar_term_and_seasonal_rite_calendar_anchor",
+        "confidence": "high",
+        "rationale": "立春 adalah salah satu dari 24 jieqi dan menjadi patokan kalender bagi penentuan 春社. Dalam tradisi yang didokumentasikan, 春社 diselenggarakan pada hari 戊 kelima setelah 立春. Hubungan ini bersifat penanda kalender dan penjadwalan ritual; 立春 dan 春社日 tetap merupakan observansi yang berbeda.",
+        "recommendation": "Hubungkan FT-232 立春 dan FT-223 春社日 sebagai hubungan kalender yang eksplisit. Pertahankan keduanya sebagai entri berbeda; jangan menggabungkan identitas atau praktiknya.",
+        "source_basis": "China Intangible Cultural Heritage, 二十四节气之立春 (menjelaskan 立春 serta penentuan 春社 pada hari 戊 kelima setelah 立春)."
       }
     ],
     "parent_or_local_relations": [
@@ -1516,7 +1532,7 @@
     "Kesamaan tanggal, tema, komunitas, atau fungsi tidak cukup untuk menyatakan duplikasi.",
     "Setiap kandidat baru wajib diperiksa terhadap nama, variasi nama, komunitas, lokasi, kalender, inti ritual, dan sumber."
   ],
-  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 46 relasi semantik, dan 8 kelompok relasi induk/lokal. Daftar reviewed_ids berisi 340 ID unik. Cakupan ini menyatakan peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah. SEM-046 mencatat penyerapan historis sebagian adat 寒食节 ke dalam 清明节; kedua entri tetap terpisah.",
+  "coverage_note": "STATUS AKHIR: pemeriksaan relasi dan duplikasi mencakup 340/340 ID unik (FT-001–FT-340), tanpa ID terlewat. Inventaris memuat 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Daftar reviewed_ids berisi 340 ID unik. Cakupan ini menyatakan peninjauan relasi/duplikasi, bukan verifikasi ulang seluruh fakta terhadap sumber primer. Batch historis tidak diubah. SEM-046 mencatat penyerapan historis sebagian adat 寒食节 ke dalam 清明节; kedua entri tetap terpisah. SEM-047 mencatat hubungan kalender 立春–春社日; keduanya tetap terpisah.",
   "next_step": "Tahap audit relasi 001–340 selesai. Tidak perlu mengulang pemeriksaan individual. Gunakan daftar induk ini sebagai acuan konsolidasi dan serahkan laporan keputusan kepada Claude untuk menentukan tahap koreksi berikutnya.",
   "semantic_review_status": "complete",
   "related_but_not_automatically_duplicate": [
