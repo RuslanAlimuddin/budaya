@@ -1,0 +1,496 @@
+{
+  "kategori": "FT",
+  "mode": "ISI",
+  "entri": [
+    {
+      "id": "FT-121",
+      "kategori": "FT",
+      "hanzi": "佤族新火节",
+      "hanzi_tradisional": null,
+      "pinyin": "wǎ zú xīn huǒ jié",
+      "arti_harfiah": "Festival Api Baru masyarakat Wa.",
+      "makna": "Perayaan tahun baru masyarakat Wa yang menandai berakhirnya masa lama dan dimulainya kehidupan baru melalui pengambilan api baru. Api dari tungku dipahami sebagai lambang kehangatan, makanan, kesehatan, dan keberlangsungan rumah tangga.",
+      "asal_usul": "Komisi Urusan Etnis Nasional mencatat bahwa masyarakat Wa mengadakan新火节 pada bulan kedua belas kalender lunar atau bulan pertama tahun berikutnya. Setiap rumah memadamkan api lama, lalu tetua memimpin pengambilan api baru dengan cara menggosok kayu di gunung keramat. Api baru dibawa ke rumah tetua dan dibagikan ke rumah tangga.",
+      "contoh": [
+        {
+          "hanzi": "新火节是佤族的重要年节。",
+          "pinyin": "xīn huǒ jié shì wǎ zú de zhòng yào nián jié",
+          "id": "Festival Api Baru merupakan perayaan tahun baru penting masyarakat Wa."
+        },
+        {
+          "hanzi": "长者带领大家迎接新火。",
+          "pinyin": "zhǎng zhě dài lǐng dà jiā yíng jiē xīn huǒ",
+          "id": "Tetua memimpin semua orang menyambut api baru."
+        },
+        {
+          "hanzi": "每家每户把新火带回家。",
+          "pinyin": "měi jiā měi hù bǎ xīn huǒ dài huí jiā",
+          "id": "Setiap keluarga membawa api baru pulang ke rumah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "新火",
+          "pinyin": "xīn huǒ",
+          "id": "api baru"
+        },
+        {
+          "hanzi": "火塘",
+          "pinyin": "huǒ táng",
+          "id": "tungku api rumah"
+        },
+        {
+          "hanzi": "钻木取火",
+          "pinyin": "zuān mù qǔ huǒ",
+          "id": "membuat api dengan menggosok kayu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "alam"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Waktu disebut sebagai bulan kedua belas kalender lunar atau bulan pertama tahun berikutnya. Karena sumber menyajikan dua rentang bulan, bukan tanggal tunggal, tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission, 佤族风俗习惯: https://www.neac.gov.cn/seac/ztzl/wz/fsxg.shtml; People's Daily Overseas Edition, 佤族传统节日: https://paper.people.com.cn/rmrbhwb/html/2017-06/17/content_1783474.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan kedua belas kalender lunar atau bulan pertama tahun berikutnya; tidak memiliki tanggal Gregorian tetap.",
+      "asal_usul_legenda": "Sumber yang digunakan menerangkan tata cara dan makna pembaruan api, tetapi tidak menyampaikan satu legenda pendirian festival yang dapat dipastikan. Entri ini tidak menambahkan legenda yang tidak bersumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Di bawah arahan tetua, rumah-rumah memadamkan api tungku lama sebagai simbol mengakhiri masa sebelumnya.",
+          "daerah": "Desa-desa masyarakat Wa di Yunnan barat daya"
+        },
+        {
+          "kegiatan": "Warga pergi ke gunung yang dianggap sakral untuk mengambil api baru dengan teknik menggosok kayu.",
+          "daerah": "Komunitas Wa di Cangyuan dan Ximeng, Yunnan"
+        },
+        {
+          "kegiatan": "Api baru dibawa ke rumah tetua dan dinyalakan menjadi api utama.",
+          "daerah": "Desa penyelenggara新火节 di wilayah Wa"
+        },
+        {
+          "kegiatan": "Setiap rumah tangga membawa pulang api baru untuk menyalakan tungku rumah masing-masing.",
+          "daerah": "Rumah tangga masyarakat Wa di Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "minuman fermentasi beras yang dikenal dalam jamuan tradisional masyarakat Wa; sumber festival tidak menyatakan sebagai persembahan wajib pada新火节.",
+          "daerah": "Komunitas Wa di Yunnan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang umum dalam jamuan masyarakat Wa; dicatat sebagai pangan regional, bukan menu wajib festival.",
+          "daerah": "Cangyuan dan Ximeng, Yunnan"
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "daging ayam yang dikenal dalam jamuan dan persembahan sejumlah tradisi Wa; tidak dipastikan sebagai hidangan khusus新火节.",
+          "daerah": "Komunitas Wa di Yunnan"
+        }
+      ],
+      "makna_filosofis": "Api baru melambangkan pemulihan, kesehatan, kehangatan, dan harapan akan kecukupan pangan. Pembagian api dari rumah tetua ke seluruh rumah tangga menekankan ikatan antarkeluarga dan kesatuan desa.",
+      "variasi_daerah": "Sumber nasional menjelaskan praktik umum masyarakat Wa, tetapi tidak merinci seluruh variasi desa. Kalender Wa tradisional juga dapat berbeda dari kalender lunar Tiongkok; rentang bulan dalam sumber dipertahankan tanpa dipaksakan menjadi satu tanggal."
+    },
+    {
+      "id": "FT-122",
+      "kategori": "FT",
+      "hanzi": "佤族播种节",
+      "hanzi_tradisional": null,
+      "pinyin": "wǎ zú bō zhǒng jié",
+      "arti_harfiah": "Festival Menanam Benih masyarakat Wa.",
+      "makna": "Perayaan agraris masyarakat Wa yang mengawali kegiatan menanam padi dan memohon kelancaran musim tanam. Tetua desa menentukan hari baik, melakukan ritual untuk roh atau jiwa padi, lalu keluarga mulai menanam dan berkumpul untuk makan, minum, bernyanyi, serta menari.",
+      "asal_usul": "National Ethnic Affairs Commission mencatat播种节 berlangsung sekitar tanggal 15 bulan ketiga kalender lunar. Sebelum menanam, kepala adat mengumpulkan tetua, melakukan pembacaan pertanda melalui ayam, memilih hari baik, dan mengadakan persembahan kepada jiwa padi. Malamnya warga berkumpul di sekitar tungku dan lapangan desa.",
+      "contoh": [
+        {
+          "hanzi": "播种节是佤族的农事节日。",
+          "pinyin": "bō zhǒng jié shì wǎ zú de nóng shì jié rì",
+          "id": "Festival Menanam Benih merupakan perayaan pertanian masyarakat Wa."
+        },
+        {
+          "hanzi": "长者先选择播种的吉日。",
+          "pinyin": "zhǎng zhě xiān xuǎn zé bō zhǒng de jí rì",
+          "id": "Tetua terlebih dahulu memilih hari baik untuk menanam."
+        },
+        {
+          "hanzi": "村民祈祷庄稼丰收。",
+          "pinyin": "cūn mín qí dǎo zhuāng jia fēng shōu",
+          "id": "Warga desa berdoa agar hasil panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "播种",
+          "pinyin": "bō zhǒng",
+          "id": "menabur benih atau mulai menanam"
+        },
+        {
+          "hanzi": "谷魂",
+          "pinyin": "gǔ hún",
+          "id": "jiwa atau roh padi-padian dalam kepercayaan tradisional"
+        },
+        {
+          "hanzi": "丰收",
+          "pinyin": "fēng shōu",
+          "id": "panen melimpah"
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Tanggal perkiraan adalah sekitar农历三月十五, tetapi hari pelaksanaan aktual dipilih oleh kepala adat berdasarkan pertanda dan hari baik setempat.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission, 佤族风俗习惯: https://www.neac.gov.cn/seac/ztzl/wz/fsxg.shtml; People's Daily Overseas Edition, 佤族传统节日: https://paper.people.com.cn/rmrbhwb/html/2017-06/17/content_1783474.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月十五日前后",
+      "tanggal_masehi_kira_kira": "Sekitar tanggal 15 bulan ketiga kalender lunar; tanggal aktual dipilih secara lokal dan tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber menjelaskan kepercayaan kepada谷魂 dan ritual pertanian, tetapi tidak mengaitkannya dengan satu tokoh atau legenda pendirian tertentu. Asal-usul festival dijelaskan sebagai tradisi agraris yang tumbuh dari siklus tanam masyarakat Wa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Kepala adat mengumpulkan tetua desa untuk menentukan waktu tanam melalui pembacaan pertanda dari ayam.",
+          "daerah": "Desa-desa Wa di Yunnan barat daya"
+        },
+        {
+          "kegiatan": "Komunitas mengadakan persembahan kepada谷魂 sebelum memulai penanaman.",
+          "daerah": "Komunitas Wa di Cangyuan dan Ximeng"
+        },
+        {
+          "kegiatan": "Keluarga mulai menanam benih di lahan pertanian setelah hari baik ditentukan.",
+          "daerah": "Lahan pertanian desa-desa Wa di Yunnan"
+        },
+        {
+          "kegiatan": "Malam hari warga makan di sekitar tungku, minum水酒, lalu bernyanyi berbalas lagu di lapangan desa.",
+          "daerah": "Permukiman masyarakat Wa di Yunnan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "水酒",
+          "pinyin": "shuǐ jiǔ",
+          "id": "minuman fermentasi beras yang disebut dalam jamuan malam播种节.",
+          "daerah": "Komunitas Wa di Yunnan"
+        },
+        {
+          "hanzi": "鸡肉",
+          "pinyin": "jī ròu",
+          "id": "daging ayam yang digunakan dalam kegiatan membaca pertanda dan persembahan sebelum tanam; bukan menu tunggal wajib.",
+          "daerah": "Desa-desa Wa di Yunnan"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan sebagai pangan regional dan hidangan jamuan masyarakat Wa; sumber tidak menyatakan wajib untuk播种节.",
+          "daerah": "Cangyuan dan Ximeng, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Ritual menghubungkan pengetahuan musim, keputusan bersama, dan rasa hormat terhadap sumber pangan. Perayaan menegaskan ketergantungan kehidupan desa pada tanah, air, kerja kolektif, dan keberhasilan panen.",
+      "variasi_daerah": "Sumber menjelaskan praktik masyarakat Wa secara umum dan menyebut hari sekitar tanggal 15 bulan ketiga. Penentuan hari baik dapat menyebabkan tanggal aktual berbeda antarwilayah."
+    },
+    {
+      "id": "FT-123",
+      "kategori": "FT",
+      "hanzi": "纳西族祭天节",
+      "hanzi_tradisional": null,
+      "pinyin": "nà xī zú jì tiān jié",
+      "arti_harfiah": "Ritual Festival Persembahan kepada Langit masyarakat Naxi.",
+      "makna": "Upacara tradisional masyarakat Naxi yang menghormati langit, alam, dan leluhur. Ritual ini merupakan salah satu perayaan rakyat paling penting dalam tradisi Dongba, dan pada komunitas yang mempertahankannya menjadi sarana memperkuat hubungan manusia dengan alam serta ingatan tentang asal-usul kelompok.",
+      "asal_usul": "National Ethnic Affairs Commission menjelaskan bahwa祭天 berawal dari pemujaan alam pada masa awal masyarakat Naxi, kemudian berkaitan dengan penghormatan kepada leluhur dari garis ibu dan ayah. Upacara berlangsung pada bulan pertama kalender lunar, meskipun kelompok desa dan tempat pelaksanaan dapat berbeda.",
+      "contoh": [
+        {
+          "hanzi": "祭天是纳西族的重要传统仪式。",
+          "pinyin": "jì tiān shì nà xī zú de zhòng yào chuán tǒng yí shì",
+          "id": "Ritual persembahan kepada Langit merupakan upacara tradisional penting masyarakat Naxi."
+        },
+        {
+          "hanzi": "东巴主持祭天仪式。",
+          "pinyin": "dōng bā zhǔ chí jì tiān yí shì",
+          "id": "Dongba memimpin upacara persembahan kepada Langit."
+        },
+        {
+          "hanzi": "人们感谢自然和祖先。",
+          "pinyin": "rén men gǎn xiè zì rán hé zǔ xiān",
+          "id": "Orang-orang berterima kasih kepada alam dan leluhur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "祭天",
+          "pinyin": "jì tiān",
+          "id": "ritual persembahan kepada Langit"
+        },
+        {
+          "hanzi": "东巴",
+          "pinyin": "dōng bā",
+          "id": "pemimpin atau ahli ritual tradisi Dongba"
+        },
+        {
+          "hanzi": "祖先",
+          "pinyin": "zǔ xiān",
+          "id": "leluhur"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual berlangsung pada bulan pertama kalender lunar, tetapi kelompok祭天 yang berbeda dapat menentukan hari dan lokasi masing-masing. Tidak ada satu tanggal angka yang berlaku untuk semua desa; tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission, 纳西族风俗习惯: https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml; Yunnan Library Agricultural Culture Platform, 纳西族时令与节日习俗: https://www.ynscsp.cn/nd.jsp?id=29410; China.com, 纳西祭天大: https://caifang.china.com.cn/2017-02/06/content_9319135.htm",
+      "keyakinan": "cukup_yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Bulan pertama kalender lunar; tanggal rinci ditentukan oleh kelompok ritual dan desa masing-masing.",
+      "asal_usul_legenda": "Sumber resmi menghubungkan ritual dengan pemujaan alam kuno dan penghormatan leluhur maternal serta paternal. Tidak ada satu legenda pendirian tunggal yang diklaim sebagai asal universal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Kelompok ritual menyiapkan tempat upacara dan perlengkapan persembahan sebelum hari pelaksanaan.",
+          "daerah": "Desa-desa Naxi di kawasan Lijiang, Yunnan"
+        },
+        {
+          "kegiatan": "Dongba atau pemimpin ritual memimpin persembahan kepada langit dan alam.",
+          "daerah": "Komunitas Naxi yang mempertahankan tradisi祭天 di Lijiang"
+        },
+        {
+          "kegiatan": "Keluarga berkontribusi bahan pangan seperti gandum atau jelai untuk membuat minuman dan makanan upacara.",
+          "daerah": "Kelompok祭天 Naxi di wilayah pegunungan Lijiang"
+        },
+        {
+          "kegiatan": "Setelah upacara utama, kelompok keluarga dapat melanjutkan ritual skala rumah tangga.",
+          "daerah": "Desa-desa Naxi yang menyelenggarakan祭天 pada bulan pertama"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "饵块",
+          "pinyin": "ěr kuài",
+          "id": "kue atau olahan beras yang disebut dalam catatan persiapan persembahan祭天.",
+          "daerah": "Komunitas Naxi di Lijiang, Yunnan"
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "daging babi dari hewan persembahan dalam beberapa upacara祭天 yang didokumentasikan.",
+          "daerah": "Kelompok ritual Naxi di Lijiang"
+        },
+        {
+          "hanzi": "大麦酒",
+          "pinyin": "dà mài jiǔ",
+          "id": "minuman fermentasi berbahan jelai yang disiapkan untuk upacara menurut catatan tradisi lokal.",
+          "daerah": "Wilayah Naxi di Lijiang, Yunnan"
+        }
+      ],
+      "makna_filosofis": "祭天 menautkan rasa hormat terhadap alam dengan penghormatan kepada leluhur dan aturan hidup bersama. Upacara kolektif menjadi cara mewariskan ingatan, kewajiban sosial, dan hubungan manusia dengan lingkungan.",
+      "variasi_daerah": "Tradisi祭天 masih dipertahankan di sejumlah desa pegunungan, sementara di tempat lain berkurang atau mengalami pemulihan. Kelompok upacara memiliki lokasi dan jadwal masing-masing sehingga tidak dapat diberi satu tanggal seragam."
+    },
+    {
+      "id": "FT-124",
+      "kategori": "FT",
+      "hanzi": "纳西族棒棒会",
+      "hanzi_tradisional": null,
+      "pinyin": "nà xī zú bàng bàng huì",
+      "arti_harfiah": "Pertemuan Pasar Alat Bertangkai masyarakat Naxi.",
+      "makna": "Pasar tradisional masyarakat Naxi di Lijiang yang berlangsung pada hari kelima belas bulan pertama kalender lunar. Pasar ini mempertemukan petani dan pedagang untuk bertukar alat pertanian, bibit pohon buah, bunga, serta barang rumah tangga, sekaligus menandai berakhirnya rangkaian Tahun Baru dan dimulainya persiapan musim tanam.",
+      "asal_usul": "National Ethnic Affairs Commission mencatat棒棒会 berlangsung pada正月十五 di Lijiang. Awalnya pasar ini dikenal sebagai pertemuan untuk memperdagangkan alat pertanian dari bambu, kayu, dan besi serta bibit pohon buah. Kegiatan tersebut menjadi penanda peralihan dari perayaan Tahun Baru menuju persiapan pertanian.",
+      "contoh": [
+        {
+          "hanzi": "棒棒会在农历正月十五举行。",
+          "pinyin": "bàng bàng huì zài nóng lì zhēng yuè shí wǔ jǔ xíng",
+          "id": "Pasar Bangbang diadakan pada hari kelima belas bulan pertama kalender lunar."
+        },
+        {
+          "hanzi": "农民购买春耕需要的农具。",
+          "pinyin": "nóng mín gòu mǎi chūn gēng xū yào de nóng jù",
+          "id": "Petani membeli peralatan yang diperlukan untuk mengolah lahan pada musim semi."
+        },
+        {
+          "hanzi": "市场上也有花卉和果树苗。",
+          "pinyin": "shì chǎng shàng yě yǒu huā huì hé guǒ shù miáo",
+          "id": "Di pasar juga terdapat bunga dan bibit pohon buah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "农具",
+          "pinyin": "nóng jù",
+          "id": "alat pertanian"
+        },
+        {
+          "hanzi": "果树苗",
+          "pinyin": "guǒ shù miáo",
+          "id": "bibit pohon buah"
+        },
+        {
+          "hanzi": "春耕",
+          "pinyin": "chūn gēng",
+          "id": "pengolahan lahan pada musim semi"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "usaha_ketekunan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Tanggal utama adalah农历正月十五. Lokasi pasar telah bergeser dari kawasan kota lama ke lokasi sekitar kota Lijiang; deskripsi tidak menyiratkan bahwa semua kegiatan berlangsung di tempat historis yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "National Ethnic Affairs Commission, 纳西族风俗习惯: https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml; Yunnan Airport Group, 棒棒会: https://km.ynairport.com/ssmzjr.jhtml; China.com, 纳西族春节的那些事儿: https://caifang.china.com.cn/2017-02/06/content_9319135.htm",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": "Hari kelima belas bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Sumber lokal menyebut pasar ini berkembang dari pertemuan kuil dan kemudian menjadi pasar alat pertanian, bukan dari legenda mitologis. Perubahan fungsi pasar merupakan bagian dari sejarah sosial Lijiang.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Petani dari daerah sekitar datang ke Lijiang untuk membeli dan menukar alat pertanian.",
+          "daerah": "Lijiang, Yunnan, terutama kawasan kota Lijiang"
+        },
+        {
+          "kegiatan": "Pedagang menjajakan alat bambu, kayu, dan besi seperti cangkul, sabit, serta keranjang.",
+          "daerah": "Pasar棒棒会 di Lijiang"
+        },
+        {
+          "kegiatan": "Bibit pohon buah, bunga, dan tanaman hias turut diperdagangkan.",
+          "daerah": "Lijiang, Yunnan"
+        },
+        {
+          "kegiatan": "Keluarga dan petani mempersiapkan kebutuhan musim tanam setelah rangkaian Tahun Baru berakhir.",
+          "daerah": "Desa-desa Naxi di sekitar Lijiang"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米粑粑",
+          "pinyin": "nuò mǐ bā bā",
+          "id": "kue ketan yang dikenal dalam jamuan dan kebiasaan pangan Naxi saat masa Tahun Baru; bukan makanan khusus pasar棒棒会.",
+          "daerah": "Komunitas Naxi di Lijiang"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega yang dikenal di wilayah barat laut Yunnan dan dapat dijumpai dalam jamuan lokal; bukan sajian wajib pasar.",
+          "daerah": "Lijiang dan kawasan pegunungan sekitarnya"
+        },
+        {
+          "hanzi": "鸡豆凉粉",
+          "pinyin": "jī dòu liáng fěn",
+          "id": "hidangan dingin dari tepung kacang chickpea yang menjadi pangan khas Lijiang; dicatat sebagai makanan regional.",
+          "daerah": "Kota Lijiang, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Pasar memperlihatkan hubungan antara kalender sosial dan siklus produksi. Berakhirnya perayaan Tahun Baru sekaligus menjadi awal persiapan kerja pertanian, pertukaran barang, dan kerja sama antardesa.",
+      "variasi_daerah": "棒棒会 terutama dikenal di kota Lijiang. Lokasi penyelenggaraan dan jenis barang dagangan berkembang dari waktu ke waktu; desa lain dapat memiliki pasar musim semi dengan nama dan jadwal berbeda."
+    },
+    {
+      "id": "FT-125",
+      "kategori": "FT",
+      "hanzi": "彝族插花节",
+      "hanzi_tradisional": null,
+      "pinyin": "yí zú chā huā jié",
+      "arti_harfiah": "Festival Menyematkan Bunga masyarakat Yi.",
+      "makna": "Perayaan masyarakat Yi di Chuxiong, Yunnan, yang berkaitan dengan bunga azalea merah (马缨花), penghormatan leluhur, doa bagi panen, ternak, kesehatan, dan kebahagiaan. Warga menghias rumah, ladang, hewan, dan pakaian dengan bunga serta mengadakan nyanyian dan tarian.",
+      "asal_usul": "Sumber pemerintah daerah Chuxiong dan China Civilization Network mencatat festival pada hari kedelapan bulan kedua kalender lunar. Tradisi setempat menghubungkan perayaan dengan kisah Miyi Luo, seorang perempuan Yi yang menurut legenda mengorbankan diri untuk melawan kepala wilayah yang kejam. Bunga azalea merah kemudian menjadi simbol keberanian dan keberuntungan dalam cerita lokal.",
+      "contoh": [
+        {
+          "hanzi": "插花节是彝族的传统节日。",
+          "pinyin": "chā huā jié shì yí zú de chuán tǒng jié rì",
+          "id": "Festival Menyematkan Bunga merupakan perayaan tradisional masyarakat Yi."
+        },
+        {
+          "hanzi": "人们把马缨花插在门上。",
+          "pinyin": "rén men bǎ mǎ yīng huā chā zài mén shàng",
+          "id": "Orang-orang menyematkan bunga azalea pada pintu."
+        },
+        {
+          "hanzi": "年轻人唱歌跳舞庆祝节日。",
+          "pinyin": "nián qīng rén chàng gē tiào wǔ qìng zhù jié rì",
+          "id": "Kaum muda bernyanyi dan menari untuk merayakan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "插花",
+          "pinyin": "chā huā",
+          "id": "menyematkan atau memasang bunga"
+        },
+        {
+          "hanzi": "马缨花",
+          "pinyin": "mǎ yīng huā",
+          "id": "bunga azalea merah yang menjadi simbol festival"
+        },
+        {
+          "hanzi": "五谷丰登",
+          "pinyin": "wǔ gǔ fēng dēng",
+          "id": "hasil panen lima jenis tanaman pangan yang melimpah"
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "dasar",
+      "catatan": "Tanggal utama di Chuxiong adalah农历二月初八. Nama 马缨花节 juga digunakan untuk festival yang sama atau varian lokalnya. Entri ini tidak menganggap semua komunitas Yi merayakannya dengan cara yang identik.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "Chuxiong City Government, 彝族马缨花节: https://www.cxs.gov.cn/info/20855/512338.htm; China Civilization Network, 插花节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_yiz/201108/t20110829_96916.html; China Nationalities Culture Resource Library, 插花节的传说: https://m.k3sys.com/mzwhzyk/674771/689918/689921/752636/index.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初八",
+      "tanggal_masehi_kira_kira": "Hari kedelapan bulan kedua kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "asal_usul_legenda": "Legenda Miyi Luo menceritakan seorang perempuan Yi yang menghadapi kepala wilayah yang menindas masyarakat dan mengorbankan dirinya untuk menghentikan kejahatan tersebut. Kisah ini merupakan legenda lokal, bukan peristiwa sejarah yang telah dibuktikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Warga mengenakan pakaian terbaik, menyematkan bunga azalea pada rambut, dan saling memberi bunga.",
+          "daerah": "Dayaо dan komunitas Yi di Chuxiong, Yunnan"
+        },
+        {
+          "kegiatan": "Bunga dipasang pada pintu rumah sebagai doa bagi keselamatan keluarga dan kelangsungan keturunan.",
+          "daerah": "Desa-desa Yi di Chuxiong"
+        },
+        {
+          "kegiatan": "Bunga dipasang di tepi ladang dan kandang ternak sebagai doa untuk panen dan kesehatan hewan.",
+          "daerah": "Wilayah pertanian Yi di Dayaо, Chuxiong"
+        },
+        {
+          "kegiatan": "Warga mengadakan pertunjukan seni, bernyanyi, menari, dan berkumpul di kawasan bunga yang bermekaran.",
+          "daerah": "Zixi Mountain dan komunitas Yi di Chuxiong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "arak beras yang dibawa dalam jamuan dan pertemuan warga saat festival menurut catatan tradisi lokal.",
+          "daerah": "Komunitas Yi di Chuxiong, Yunnan"
+        },
+        {
+          "hanzi": "羊肉",
+          "pinyin": "yáng ròu",
+          "id": "daging domba yang dikenal dalam jamuan perayaan dan pasar lokal; sumber festival tidak menyatakan satu resep wajib.",
+          "daerah": "Chuxiong dan kawasan pegunungan Yi di Yunnan"
+        },
+        {
+          "hanzi": "荞粑粑",
+          "pinyin": "qiáo bā bā",
+          "id": "kue soba yang dikenal dalam kuliner masyarakat Yi di Yunnan; dicatat sebagai pangan regional, bukan hidangan wajib festival.",
+          "daerah": "Chuxiong, Yunnan"
+        }
+      ],
+      "makna_filosofis": "Bunga menjadi lambang kehidupan, keberanian, cinta, dan harapan. Tindakan menyematkan bunga pada orang, rumah, ladang, dan hewan menghubungkan kebahagiaan pribadi dengan kesejahteraan keluarga serta keberhasilan pertanian.",
+      "variasi_daerah": "Festival terutama terdokumentasi di Dayaо dan kawasan Chuxiong. Legenda, kegiatan pasar, dan bentuk hiburan dapat berbeda antardesa; istilah插花节 dan马缨花节 dipakai untuk tradisi yang berhubungan erat."
+    }
+  ]
+}
