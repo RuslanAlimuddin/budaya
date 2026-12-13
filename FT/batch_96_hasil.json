@@ -1,0 +1,461 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-476",
+      "kategori": "FT",
+      "hanzi": "阿尼嘎萨",
+      "hanzi_tradisional": "阿尼嘎薩",
+      "pinyin": "ā ní gā sà",
+      "arti_harfiah": "Nama tradisi lisan yang dikenal sebagai Ani Gasa.",
+      "makna": "阿尼嘎萨 adalah tradisi penuturan epik Gesar oleh masyarakat Qiang di wilayah Xiaoxing, Kabupaten Songpan, Prefektur Aba, Sichuan. Bentuk pewarisannya mencakup cerita lisan, nyanyian epik berirama, dan teks pembacaan ritual. Siklus kisah yang dilaporkan meliputi kelahiran tokoh, pengembaraan, kepulangan, penyelamatan istri, dan pertempuran melawan Edi Buji. Bagian nyanyian dapat memakai pola pemimpin dan sahutan, dengan dua kelompok suara laki-laki dan perempuan, serta pada kesempatan tertentu empat bagian suara.",
+      "asal_usul": "Tradisi ini diwariskan secara lisan dalam komunitas Qiang di Xiaoxing, Songpan. Kajian dan laporan kebudayaan yang lebih baru mengidentifikasikannya sebagai bagian dari tradisi epik Gesar, khususnya episode penaklukan setan dari utara. Identifikasi ini penting karena penafsiran awal pernah menghubungkannya secara lebih umum dengan nyanyian penciptaan Qiang; uraian entri ini mengikuti identifikasi yang lebih terperinci dan tidak menyamakan keduanya.",
+      "contoh": [
+        {
+          "hanzi": "老人讲述阿尼嘎萨的故事。",
+          "pinyin": "lǎo rén jiǎng shù ā ní gā sà de gù shi",
+          "arti": "Orang tua itu menuturkan kisah Ani Gasa."
+        },
+        {
+          "hanzi": "歌手们用不同声部演唱史诗。",
+          "pinyin": "gē shǒu men yòng bù tóng shēng bù yǎn chàng shǐ shī",
+          "arti": "Para penyanyi melantunkan epik dengan bagian suara yang berbeda."
+        },
+        {
+          "hanzi": "年轻人跟着长辈学习唱法。",
+          "pinyin": "nián qīng rén gēn zhe zhǎng bèi xué xí chàng fǎ",
+          "arti": "Anak muda belajar cara bernyanyi dengan mengikuti generasi tua."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "口头叙事",
+          "pinyin": "kǒu tóu xù shì",
+          "arti": "penuturan lisan"
+        },
+        {
+          "hanzi": "多声部",
+          "pinyin": "duō shēng bù",
+          "arti": "beberapa bagian suara"
+        },
+        {
+          "hanzi": "格萨尔史诗",
+          "pinyin": "gé sà ěr shǐ shī",
+          "arti": "epik Gesar"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "阿尼嘎萨 bukan satu lagu tunggal. Sumber menggambarkan gabungan penuturan prosa, nyanyian epik, dan pembacaan teks ritual. Pola dua atau empat bagian suara merujuk pada bentuk yang dilaporkan, bukan ketentuan mutlak setiap pertunjukan. Istilah epik Gesar merujuk pada tradisi naratif kepahlawanan yang tersebar di sejumlah komunitas Tibet dan wilayah sekitarnya; hubungan spesifik dengan tradisi Qiang di sini mengikuti penelitian/laporan lokal.",
+      "catatan_bunyi": "阿尼嘎萨 adalah transkripsi nama tradisi: ā, ní, gā, sà. Nada masing-masing adalah 1, 2, 1, 4.",
+      "sumber": [
+        "https://www.neac.gov.cn/seac/xwzx/202607/1192505.shtml",
+        "https://sip.scpo.cn/home/d/13055",
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf"
+      ],
+      "sumber_ref": [
+        "Komisi Urusan Etnis Nasional Tiongkok, laporan tentang pewarisan dan pengajaran tradisi 阿尼嘎萨; mengutip sumber otoritas urusan etnis Sichuan dan China Nationalities.",
+        "Sichuan Pictorial, uraian bentuk penuturan dan ciri musikal 阿尼嘎萨.",
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; pengakuan proyek 阿尼嘎萨."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah-kisah kepahlawanan merupakan bagian dari materi epik yang dituturkan. Peristiwa dalam epik dicatat sebagai isi tradisi naratif, bukan sebagai laporan sejarah faktual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "口头讲述",
+          "daerah": "Komunitas Qiang di Xiaoxing, Kabupaten Songpan, Prefektur Aba, Sichuan — penutur menyampaikan bagian cerita secara lisan."
+        },
+        {
+          "kegiatan": "史诗演唱",
+          "daerah": "Xiaoxing, Songpan, Aba — penyanyi membawakan bagian epik dengan pola melodi dan suara yang diwariskan."
+        },
+        {
+          "kegiatan": "领唱与应和",
+          "daerah": "Xiaoxing, Songpan, Aba — seorang pemimpin nyanyian memulai bagian, lalu kelompok lain menyahut."
+        },
+        {
+          "kegiatan": "分声部合唱",
+          "daerah": "Xiaoxing, Songpan, Aba — kelompok penyanyi membagi suara menjadi dua bagian dan dalam beberapa bentuk menjadi empat."
+        },
+        {
+          "kegiatan": "传习教学",
+          "daerah": "Xiaoxing, Songpan, Aba — pewaris mengajarkan tradisi kepada murid dan generasi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pewarisan tradisi ini memperlihatkan peran ingatan kolektif, keberanian tokoh epik, dan kerja sama dalam pertunjukan. Penafsiran nilai tersebut merupakan pembacaan budaya, bukan pernyataan bahwa semua komunitas memberi makna yang sama.",
+      "variasi_daerah": "Entri ini khusus merujuk pada bentuk 阿尼嘎萨 yang didokumentasikan di Xiaoxing, Songpan. Tradisi Gesar di wilayah lain memiliki ragam bahasa, episode, dan cara pertunjukan yang tidak otomatis sama."
+    },
+    {
+      "id": "FT-477",
+      "kategori": "FT",
+      "hanzi": "青川小曲",
+      "hanzi_tradisional": "青川小曲",
+      "pinyin": "qīng chuān xiǎo qǔ",
+      "arti_harfiah": "Nyanyian kecil Qingchuan.",
+      "makna": "青川小曲 adalah tradisi musik rakyat yang diwariskan di Kabupaten Qingchuan, Kota Guangyuan, Sichuan. Bentuk penyajiannya mencakup nyanyian solo, duet bersahutan, dan nyanyian kelompok. Iringan yang dilaporkan meliputi gong dan genderang, erhu, seruling bambu, serta benda sehari-hari seperti baskom porselen dan mangkuk tembaga. Liriknya berkaitan dengan pekerjaan, kisah kasih, dan kebiasaan masyarakat setempat.",
+      "asal_usul": "Tradisi ini tumbuh dan diwariskan di lingkungan masyarakat Qingchuan. Sumber kebudayaan lokal menggambarkan repertoar dan praktik pertunjukan, tetapi tidak menetapkan satu pencipta atau satu tanggal asal yang dapat dipastikan. Karena itu, asal-usulnya dijelaskan sebagai tradisi musik rakyat turun-temurun, bukan karya seorang komponis tertentu.",
+      "contoh": [
+        {
+          "hanzi": "她会唱青川小曲。",
+          "pinyin": "tā huì chàng qīng chuān xiǎo qǔ",
+          "arti": "Dia bisa menyanyikan lagu rakyat Qingchuan."
+        },
+        {
+          "hanzi": "这首小曲讲的是劳动生活。",
+          "pinyin": "zhè shǒu xiǎo qǔ jiǎng de shì láo dòng shēng huó",
+          "arti": "Lagu pendek ini bercerita tentang kehidupan kerja."
+        },
+        {
+          "hanzi": "他们一问一答地唱歌。",
+          "pinyin": "tā men yī wèn yī dá de chàng gē",
+          "arti": "Mereka bernyanyi secara bersahutan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "民间小调",
+          "pinyin": "mín jiān xiǎo diào",
+          "arti": "lagu pendek rakyat"
+        },
+        {
+          "hanzi": "对唱",
+          "pinyin": "duì chàng",
+          "arti": "nyanyian berbalasan"
+        },
+        {
+          "hanzi": "锣鼓",
+          "pinyin": "luó gǔ",
+          "arti": "gong dan genderang"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "青川小曲 merupakan nama tradisi/repertoar, bukan satu lagu dengan lirik baku tunggal. Daftar alat musik dan bentuk penyajian dalam entri ini mengikuti laporan kebudayaan lokal; tidak berarti semua alat digunakan bersamaan pada setiap kesempatan.",
+      "catatan_bunyi": "小曲 xiǎo qǔ: 曲 dibaca qǔ dalam makna lagu atau komposisi; jangan tertukar dengan qū pada makna melengkung.",
+      "sumber": [
+        "https://www.sohu.com/a/970195026_121106884",
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf"
+      ],
+      "sumber_ref": [
+        "Laporan kebudayaan lokal Guangyuan tentang 青川小曲; menguraikan bentuk nyanyian, iringan, dan tema lirik.",
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; mencatat 青川小曲 di Kabupaten Qingchuan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul yang dapat diverifikasi dari sumber yang digunakan. Entri ini membatasi uraian pada tradisi musik dan praktik pewarisannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "独唱",
+          "daerah": "Kabupaten Qingchuan, Kota Guangyuan, Sichuan — penyanyi membawakan lagu secara solo."
+        },
+        {
+          "kegiatan": "男女对唱",
+          "daerah": "Kabupaten Qingchuan, Guangyuan — dua penyanyi atau kelompok saling menyahut dalam nyanyian."
+        },
+        {
+          "kegiatan": "集体合唱",
+          "daerah": "Kabupaten Qingchuan, Guangyuan — warga menyanyikan lagu secara berkelompok."
+        },
+        {
+          "kegiatan": "锣鼓伴奏",
+          "daerah": "Kabupaten Qingchuan, Guangyuan — gong dan genderang digunakan sebagai iringan."
+        },
+        {
+          "kegiatan": "器乐伴奏",
+          "daerah": "Kabupaten Qingchuan, Guangyuan — erhu, seruling bambu, atau benda seperti baskom porselen dan mangkuk tembaga dapat menjadi sumber bunyi pengiring."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Lagu-lagu yang merekam pekerjaan dan hubungan sosial dapat menjadi media ingatan bersama serta hiburan komunitas. Ini adalah interpretasi atas fungsi sosial musik rakyat, bukan rumusan filosofi resmi.",
+      "variasi_daerah": "Ciri yang dijelaskan di sini merujuk pada Qingchuan, Guangyuan. Jangan menganggapnya identik dengan semua 小曲 atau lagu rakyat dari daerah lain di Sichuan."
+    },
+    {
+      "id": "FT-478",
+      "kategori": "FT",
+      "hanzi": "德勒布",
+      "hanzi_tradisional": "德勒布",
+      "pinyin": "dé lè bù",
+      "arti_harfiah": "Nama tari tradisional Jiarong yang ditranskripsikan sebagai Delebu.",
+      "makna": "德勒布 adalah tari tradisional masyarakat Tibet Jiarong di Kabupaten Xiaojin, Prefektur Aba, Sichuan. Tari ini juga disebut 出征舞, yakni tari keberangkatan menuju peperangan, dan kerap digambarkan sebagai tari senjata. Dalam pertunjukan yang dilaporkan di kawasan padang rumput dekat Gergé, para penari dari sejumlah desa di Mupo menampilkan gerak dengan genderang serta gestur membawa busur, anak panah, dan pedang pendek.",
+      "asal_usul": "Sebuah laporan budaya mengaitkan asal-usul tari ini dengan kisah para pejuang Jiarong pada abad ke-18 yang menghadapi serangan pasukan Gorkha, kemudian pulang dan memohon keselamatan serta kemakmuran masyarakat. Hubungan tersebut harus dipahami sebagai narasi asal-usul yang diwariskan dalam penjelasan tradisi; sumber yang digunakan tidak cukup untuk membuktikan setiap detailnya sebagai fakta sejarah.",
+      "contoh": [
+        {
+          "hanzi": "他们跳起德勒布。",
+          "pinyin": "tā men tiào qǐ dé lè bù",
+          "arti": "Mereka mulai menarikan Delebu."
+        },
+        {
+          "hanzi": "鼓声伴随着舞步。",
+          "pinyin": "gǔ shēng bàn suí zhe wǔ bù",
+          "arti": "Suara genderang mengiringi langkah tari."
+        },
+        {
+          "hanzi": "这个舞蹈表现出征的场面。",
+          "pinyin": "zhè ge wǔ dǎo biǎo xiàn chū zhēng de chǎng miàn",
+          "arti": "Tarian ini menggambarkan suasana keberangkatan menuju peperangan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "出征舞",
+          "pinyin": "chū zhēng wǔ",
+          "arti": "tari keberangkatan berperang"
+        },
+        {
+          "hanzi": "嘉绒藏族",
+          "pinyin": "jiā róng zàng zú",
+          "arti": "masyarakat Tibet Jiarong"
+        },
+        {
+          "hanzi": "鼓乐",
+          "pinyin": "gǔ yuè",
+          "arti": "musik genderang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perang_strategi",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "德勒布 adalah nama tari yang tercantum dalam daftar proyek warisan budaya takbenda Sichuan. Kisah tentang konflik dengan pasukan Gorkha dan kepulangan para pejuang adalah narasi asal-usul yang disampaikan dalam laporan budaya, bukan kesimpulan sejarah yang diverifikasi secara mandiri. Nama 德勒布 ditulis dengan pinyin Mandarin sebagai dé lè bù; ini bukan klaim bahwa tiga suku kata tersebut merekam secara tepat pelafalan asli dalam bahasa Jiarong.",
+      "catatan_bunyi": "Pinyin Mandarin untuk transkripsi hanzi 德勒布 adalah dé lè bù. Pelafalan bahasa Jiarong dapat berbeda dan tidak ditetapkan oleh sumber yang tersedia.",
+      "sumber": [
+        "https://www.sohu.com/a/196728579_467532",
+        "https://abazhou.gov.cn/abazhou/c109487/202208/af2ac4cee8634b85ae4533559c5de1e5.shtml",
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf"
+      ],
+      "sumber_ref": [
+        "Laporan budaya perjalanan tentang pertunjukan 德勒布 di kawasan Mupo; memuat deskripsi gerak dan narasi asal-usul.",
+        "Pemerintah Prefektur Aba, kunjungan ke ruang pameran Delebu di Desa Dengchun, Kecamatan Mupo; mendokumentasikan perlindungan dan pewarisan.",
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; mencatat 德勒布 di Kabupaten Xiaojin."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Menurut narasi asal-usul yang dicatat dalam laporan budaya, tari ini berkaitan dengan ingatan tentang para pejuang Jiarong yang berangkat menghadapi pasukan Gorkha pada abad ke-18. Kisah tersebut disajikan sebagai tradisi penuturan asal-usul, bukan kronologi sejarah yang telah dibuktikan sepenuhnya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "击鼓起舞",
+          "daerah": "Kawasan Mupo, Kabupaten Xiaojin, Prefektur Aba, Sichuan — genderang mengawali atau mengiringi gerak tari."
+        },
+        {
+          "kegiatan": "持弓表演",
+          "daerah": "Mupo, Xiaojin, Aba — penari memperagakan gestur membawa dan menarik busur."
+        },
+        {
+          "kegiatan": "挥舞短刀",
+          "daerah": "Mupo, Xiaojin, Aba — gerak tari menampilkan penggunaan pedang pendek sebagai properti atau gestur simbolis."
+        },
+        {
+          "kegiatan": "集体舞蹈",
+          "daerah": "Mupo, Xiaojin, Aba — penari dari beberapa desa tampil bersama dalam pertemuan budaya Jiarong."
+        },
+        {
+          "kegiatan": "传承展示",
+          "daerah": "Desa Dengchun dan Kecamatan Mupo, Kabupaten Xiaojin — tradisi diperkenalkan melalui kegiatan perlindungan dan pewarisan budaya."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Gerak tari dapat dibaca sebagai pengungkapan keberanian, solidaritas, dan harapan akan keselamatan komunitas. Penafsiran ini tidak boleh dianggap sebagai satu-satunya makna yang dianut semua pewaris.",
+      "variasi_daerah": "Uraian ini merujuk pada tradisi 德勒布 di wilayah Mupo, Kabupaten Xiaojin. Jangan menggeneralisasikannya ke seluruh tari Jiarong atau semua komunitas Tibet di Aba."
+    },
+    {
+      "id": "FT-479",
+      "kategori": "FT",
+      "hanzi": "四渡赤水红军故事",
+      "hanzi_tradisional": "四渡赤水紅軍故事",
+      "pinyin": "sì dù chì shuǐ hóng jūn gù shi",
+      "arti_harfiah": "Kisah Tentara Merah tentang empat kali menyeberangi Sungai Chishui.",
+      "makna": "四渡赤水红军故事 adalah tradisi penuturan dan pendidikan sejarah lokal yang berpusat pada pengalaman Tentara Merah dalam operasi penyeberangan Sungai Chishui selama Long March, dengan titik dokumentasi di Kabupaten Gulin, Kota Luzhou, Sichuan. Kisah-kisah disampaikan melalui penuturan warga lanjut usia, relawan pencerita, kegiatan museum, dan pembelajaran kepada masyarakat maupun pelajar. Entri ini membahas praktik penceritaan sejarah, bukan menganggap setiap detail cerita lisan sebagai fakta yang terverifikasi.",
+      "asal_usul": "Peristiwa militer yang dikenal sebagai empat kali penyeberangan Chishui merupakan bagian dari sejarah Long March. Di Gulin, memori lokal tentang Tentara Merah diwariskan melalui narasi warga dan kegiatan edukasi sejarah. Sumber yang tersedia mendokumentasikan kegiatan penceritaan oleh relawan lanjut usia serta peran museum lokal, tetapi tidak memberikan katalog lengkap seluruh cerita lisan yang termasuk dalam proyek ini.",
+      "contoh": [
+        {
+          "hanzi": "老人给学生讲红军故事。",
+          "pinyin": "lǎo rén gěi xué shēng jiǎng hóng jūn gù shi",
+          "arti": "Orang tua itu menceritakan kisah Tentara Merah kepada para siswa."
+        },
+        {
+          "hanzi": "博物馆介绍四渡赤水的历史。",
+          "pinyin": "bó wù guǎn jiè shào sì dù chì shuǐ de lì shǐ",
+          "arti": "Museum memperkenalkan sejarah empat kali penyeberangan Chishui."
+        },
+        {
+          "hanzi": "我们要区分史实和口述记忆。",
+          "pinyin": "wǒ men yào qū fēn shǐ shí hé kǒu shù jì yì",
+          "arti": "Kita perlu membedakan fakta sejarah dan ingatan lisan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "红军长征",
+          "pinyin": "hóng jūn cháng zhēng",
+          "arti": "Long March Tentara Merah"
+        },
+        {
+          "hanzi": "口述历史",
+          "pinyin": "kǒu shù lì shǐ",
+          "arti": "sejarah lisan"
+        },
+        {
+          "hanzi": "纪念馆",
+          "pinyin": "jì niàn guǎn",
+          "arti": "museum atau balai peringatan"
+        }
+      ],
+      "tema": [
+        "politik_sejarah",
+        "cerita_rakyat",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama proyek resmi dalam daftar Sichuan adalah 四渡赤水红军故事 dan wilayahnya Kabupaten Gulin. Peristiwa Four Crossings of Chishui adalah peristiwa sejarah; cerita lisan, ingatan keluarga, dan narasi edukasi yang berkembang kemudian harus diperlakukan sebagai lapisan sumber yang berbeda. Karena sumber yang digunakan belum menyajikan daftar cerita individual secara lengkap, entri ini tidak menciptakan anekdot atau dialog tertentu.",
+      "catatan_bunyi": "赤水 Chìshuǐ adalah nama Sungai Chishui. 红军 hóngjūn berarti Tentara Merah; 四渡 sì dù merujuk pada empat kali penyeberangan.",
+      "sumber": [
+        "https://sc.people.com.cn/n2/2025/0108/c407319-41102060.html",
+        "https://www.81.mil.cn/yljnt_208627/lsda_208656/16451606.html",
+        "https://www.dzrm.cn/cms/a/475038752/content",
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf"
+      ],
+      "sumber_ref": [
+        "People's Daily Online Sichuan, laporan 8 Januari 2025 tentang relawan pencerita senior di Gulin yang menyampaikan kisah lokal dan memberi ceramah kepada pelajar serta warga.",
+        "China Military Online, artikel 27 Maret 2026 mengenai konteks sejarah Four Crossings of Chishui dan penyajian museum.",
+        "Berita lokal yang mencatat Museum Four Crossings of Chishui Long March di Gulin sebagai unit perlindungan proyek.",
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; mencatat proyek di Kabupaten Gulin."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda asal-usul yang diklaim. Materi proyek berkaitan dengan peristiwa sejarah dan memori lokal; cerita lisan tertentu perlu diverifikasi satu per satu sebelum diringkas sebagai kisah faktual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "老人讲红军故事",
+          "daerah": "Kabupaten Gulin, Kota Luzhou, Sichuan — warga senior menuturkan kisah tentang Tentara Merah kepada masyarakat."
+        },
+        {
+          "kegiatan": "志愿者宣讲",
+          "daerah": "Kabupaten Gulin, Luzhou — relawan pencerita menyampaikan kisah sejarah kepada pelajar dan komunitas."
+        },
+        {
+          "kegiatan": "参观纪念馆",
+          "daerah": "Kabupaten Gulin, Luzhou — pengunjung mempelajari sejarah melalui pameran museum/peringatan lokal."
+        },
+        {
+          "kegiatan": "学校主题教育",
+          "daerah": "Sekolah-sekolah di Kabupaten Gulin — kisah Long March digunakan dalam kegiatan pendidikan sejarah."
+        },
+        {
+          "kegiatan": "整理地方记忆",
+          "daerah": "Kabupaten Gulin, Luzhou — ingatan warga dan cerita lokal dihimpun untuk kegiatan pelestarian dan edukasi."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penceritaan sejarah dapat membantu generasi muda memahami pengalaman masyarakat pada masa perang, ketahanan, dan ingatan kolektif. Penilaian terhadap peristiwa tetap perlu berpijak pada bukti sejarah, bukan hanya daya emosional sebuah cerita.",
+      "variasi_daerah": "Entri ini secara khusus berfokus pada proyek di Gulin, Sichuan. Kisah Four Crossings of Chishui juga diceritakan dan diperingati di wilayah lain sepanjang kawasan Chishui; bentuk narasi lokalnya dapat berbeda."
+    },
+    {
+      "id": "FT-480",
+      "kategori": "FT",
+      "hanzi": "峨眉山民间传说",
+      "hanzi_tradisional": "峨眉山民間傳說",
+      "pinyin": "é méi shān mín jiān chuán shuō",
+      "arti_harfiah": "Legenda rakyat Gunung Emei.",
+      "makna": "峨眉山民间传说 adalah himpunan cerita rakyat yang diwariskan di kawasan Gunung Emei, Kota Emeishan, Kota Leshan, Sichuan. Proyek ini merupakan kumpulan tradisi cerita, bukan satu legenda tunggal dengan alur dan tokoh yang seragam. Publikasi lokal yang tercatat sejak awal 1980-an menunjukkan adanya upaya mengumpulkan cerita dan legenda Gunung Emei. Karena sumber yang digunakan belum memverifikasi satu cerita tertentu secara memadai, uraian ini tidak mengarang ringkasan legenda individual.",
+      "asal_usul": "Cerita-cerita Gunung Emei dihimpun dan diwariskan melalui tradisi lisan serta kegiatan pengumpulan kebudayaan lokal. Daftar nominasi warisan budaya takbenda Sichuan mencantumkan proyek 峨眉山民间传说 dengan Emeishan Culture Center sebagai unit perlindungan. Catatan bibliografis daerah juga menyebut penerbitan kumpulan cerita rakyat Gunung Emei pada 1981 dan kumpulan legenda pada 1982.",
+      "conto例": [
+        {
+          "hanzi": "这本书收集了峨眉山的民间传说。",
+          "pinyin": "zhè běn shū shōu jí le é méi shān de mín jiān chuán shuō",
+          "arti": "Buku ini menghimpun legenda rakyat Gunung Emei."
+        },
+        {
+          "hanzi": "这些故事由当地人一代代讲述。",
+          "pinyin": "zhè xiē gù shi yóu dāng dì rén yī dài dài jiǎng shù",
+          "arti": "Kisah-kisah ini dituturkan turun-temurun oleh penduduk setempat."
+        },
+        {
+          "hanzi": "不同版本可能有不同细节。",
+          "pinyin": "bù tóng bǎn běn kě néng yǒu bù tóng xì jié",
+          "arti": "Versi yang berbeda mungkin memiliki rincian yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "民间故事",
+          "pinyin": "mín jiān gù shi",
+          "arti": "cerita rakyat"
+        },
+        {
+          "hanzi": "口头传承",
+          "pinyin": "kǒu tóu chuán chéng",
+          "arti": "pewarisan lisan"
+        },
+        {
+          "hanzi": "地方文献",
+          "pinyin": "dì fāng wén xiàn",
+          "arti": "dokumen atau pustaka daerah"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama proyek pada daftar provinsi Sichuan adalah 峨眉山民间传说. Sumber lokal juga menggunakan istilah 峨眉山民间传说故事 dalam daftar nominasi. Karena proyek ini merupakan kumpulan cerita, jangan menganggap semua cerita memiliki asal-usul, tokoh, atau versi yang sama. Publikasi tahun 1981 dan 1982 membuktikan adanya kegiatan penghimpunan cerita, tetapi tidak dengan sendirinya membuktikan usia atau keaslian setiap cerita di dalamnya.",
+      "catatan_bunyi": "峨眉山 Éméishān adalah nama Gunung Emei. 民间 mínjiān berarti rakyat atau masyarakat; 传说 chuánshuō berarti legenda atau cerita yang dituturkan.",
+      "sumber": [
+        "https://www.leshan.gov.cn/lsswszf/bmdt/92337818/40d4120bd9734f5595d3085289849fee.html",
+        "https://www.scsqw.cn/upload/main/contentmanage/article/file/201701102024251280.pdf#page=40",
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf"
+      ],
+      "sumber_ref": [
+        "Biro Kebudayaan, Radio, Televisi dan Pariwisata Kota Leshan, pemberitahuan nominasi proyek warisan budaya takbenda provinsi; mencatat nama, wilayah, dan unit perlindungan.",
+        "Gazetteer Sichuan, catatan bibliografis mengenai publikasi 峨眉山民间故事 (1981) dan 峨眉山的传说 (1982).",
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; mencatat 峨眉山民间传说 di Kota Emeishan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu kisah asal-usul tunggal yang ditetapkan dalam entri ini. Kumpulan legenda dapat memuat cerita yang berbeda-beda; setiap kisah spesifik memerlukan pemeriksaan sumber dan versi tersendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "口头讲述",
+          "daerah": "Kota Emeishan, Kota Leshan, Sichuan — penduduk dan penutur lokal menyampaikan cerita yang dikenal di lingkungan mereka."
+        },
+        {
+          "kegiatan": "搜集民间故事",
+          "daerah": "Kota Emeishan, Leshan — lembaga kebudayaan menghimpun cerita rakyat untuk dokumentasi."
+        },
+        {
+          "kegiatan": "编印故事集",
+          "daerah": "Kota Emeishan, Leshan — cerita dikumpulkan dan diterbitkan dalam buku atau kumpulan lokal."
+        },
+        {
+          "kegiatan": "讲述山川传说",
+          "daerah": "Kawasan Gunung Emei, Kota Emeishan — cerita setempat dikaitkan dengan lanskap dan ingatan budaya kawasan."
+        },
+        {
+          "kegiatan": "开展文化保护",
+          "daerah": "Kota Emeishan, Leshan — pusat kebudayaan setempat menjalankan fungsi perlindungan dan pewarisan proyek."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Cerita rakyat dapat menyimpan cara masyarakat memberi makna pada lanskap, sejarah lokal, dan hubungan antargenerasi. Makna tiap cerita berbeda dan perlu ditafsirkan berdasarkan versi serta komunitas penuturnya.",
+      "variasi_daerah": "Uraian ini terbatas pada proyek cerita rakyat Gunung Emei di Kota Emeishan, Leshan. Versi cerita dapat berbeda antardesa, keluarga, penerbitan, atau penutur; jangan menyatukan variasi tersebut tanpa dokumentasi."
+    }
+  ]
+}
