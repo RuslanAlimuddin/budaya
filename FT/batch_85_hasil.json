@@ -1,0 +1,457 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-421",
+      "kategori": "FT",
+      "hanzi": "庙会（方岩庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì fāng yán miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Fangyan).",
+      "makna": "方岩庙会 adalah ruang budaya dan rangkaian kegiatan rakyat yang berpusat pada胡公祠 di Gunung Fangyan, Kota Yongkang, Provinsi Zhejiang. Tradisi ini menghormati胡则, pejabat Dinasti Song Utara yang dalam kepercayaan rakyat setempat dihormati sebagai胡公大帝. Rangkaian berlangsung lebih dari lima puluh hari, dengan kegiatan utama迎案, prosesi tempat duduk simbolis Hu Gong, pertunjukan kelompok罗汉班, seni bela diri, akrobat, tari十八蝴蝶, dan tari singa九狮图.",
+      "asal_usul": "Dokumentasi resmi menyebut广慈寺 di puncak Fangyan didirikan pada tahun 850, sedangkan胡公祠 dibangun kemudian untuk mengenang胡则 (963–1039). Karena masyarakat menilai胡则 berjasa bagi wilayah yang pernah dipimpinnya, ia dihormati sebagai胡公大帝 dan dibangun tempat pemujaan. Pekan kuil berkembang sebagai kegiatan penghormatan dan pertemuan masyarakat di sekitar kuil.",
+      "contoh": [
+        {
+          "hanzi": "方岩庙会在浙江永康举行。",
+          "pinyin": "fāng yán miào huì zài zhè jiāng yǒng kāng jǔ xíng",
+          "id": "Pekan Kuil Fangyan diselenggarakan di Yongkang, Zhejiang."
+        },
+        {
+          "hanzi": "人们举行迎案和拜胡公仪式。",
+          "pinyin": "rén men jǔ xíng yíng àn hé bài hú gōng yí shì",
+          "id": "Masyarakat mengadakan prosesi迎案 dan ritual penghormatan kepada Hu Gong."
+        },
+        {
+          "hanzi": "罗汉班表演武术和杂耍。",
+          "pinyin": "luó hàn bān biǎo yǎn wǔ shù hé zá shuǎ",
+          "id": "Kelompok Luohan menampilkan seni bela diri dan akrobat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "胡公大帝",
+          "pinyin": "hú gōng dà dì",
+          "id": "Sebutan penghormatan rakyat kepada胡则."
+        },
+        {
+          "hanzi": "迎罗汉",
+          "pinyin": "yíng luó hàn",
+          "id": "Prosesi penyambutan kelompok pertunjukan Luohan."
+        },
+        {
+          "hanzi": "十八蝴蝶",
+          "pinyin": "shí bā hú dié",
+          "id": "Tari rakyat tradisional yang menjadi salah satu pertunjukan khas pekan kuil."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menetapkan rentang tradisional dari农历八月初 hingga重阳节 pada bulan kesembilan, lebih dari 50 hari. Karena sumber tidak memberikan satu hari lunar tunggal untuk keseluruhan pekan kuil, tanggal_lunar diisi null. Dua puncak keramaian disebut sekitar八月十三 dan sekitar重阳节. Lokasi inti adalah胡公祠 di方岩山,永康市,浙江省.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（方岩庙会）》 https://www.ihchina.cn/project_details/15130.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian khusus yang dijadikan dasar uraian ini. Sumber menjelaskan penghormatan kepada胡则 melalui reputasinya sebagai pejabat yang dianggap berjasa bagi masyarakat. Status胡公大帝 merupakan bentuk penghormatan dan kepercayaan rakyat, bukan klaim bahwa胡则 adalah dewa dalam pengertian sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行迎案仪式，由胡公神座巡游并有卤簿仪仗随行",
+          "daerah": "浙江省金华市永康市方岩山及胡公祠周边"
+        },
+        {
+          "kegiatan": "罗汉班随行巡游，表演武术和杂耍",
+          "daerah": "浙江省永康市方岩山及沿途村庄"
+        },
+        {
+          "kegiatan": "民间歌舞队参加庙会巡演",
+          "daerah": "浙江省永康市方岩庙会活动区域"
+        },
+        {
+          "kegiatan": "表演民间舞蹈十八蝴蝶",
+          "daerah": "浙江省永康市方岩庙会会场"
+        },
+        {
+          "kegiatan": "表演传统舞狮九狮图",
+          "daerah": "浙江省永康市方岩庙会会场"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghormatan kepada胡则 mencerminkan ingatan kolektif masyarakat terhadap figur yang dianggap memberi manfaat bagi wilayahnya. Pertemuan berbagai kelompok罗汉会 dan rombongan seni juga memperkuat kerja sama antarkomunitas serta pewarisan seni pertunjukan lokal.",
+      "variasi_daerah": "Tradisi ini secara khusus berpusat pada胡公祠 di方岩山,永康市. Sumber menyebut puluhan hingga ratusan anggota罗汉班 dan ratusan rombongan yang berasal dari 72胡公会. Bentuk dan kalender ini tidak digeneralisasi sebagai pola semua庙会 di Zhejiang."
+    },
+    {
+      "id": "FT-422",
+      "kategori": "FT",
+      "hanzi": "庙会（金村庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì jīn cūn miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Jincun).",
+      "makna": "金村庙会, juga disebut永昌庙会, adalah tradisi pekan kuil di Desa Jincun, Kota Tangqiao, Zhangjiagang, Jiangsu. Pusatnya adalah永昌寺 dan hari utama perayaan jatuh pada tanggal delapan bulan keempat lunar. Tradisi ini memadukan浴佛, yaitu ritual memandikan rupang Buddha, dengan penghormatan kepada金七, tokoh lokal yang dikenang karena gugur dalam perlawanan terhadap perompak Jepang pada masa Ming. Prosesi出会, pertunjukan rakyat, dan pasar menjadi bagian penting kegiatan.",
+      "asal_usul": "Sumber resmi menyatakan永昌寺 telah berdiri sejak masa Dinasti Selatan dan pekan kuil bermula pada masa Song, awalnya berpusat pada perayaan kelahiran Buddha melalui ritual浴佛. Pada masa Jiajing Dinasti Ming, masyarakat mulai memperingati金七 yang gugur dalam pertempuran melawan perompak Jepang pada tanggal lunar yang sama. Penghormatan kepada金七 dan prosesi arak-arakan rupangnya kemudian berkembang menjadi inti utama pekan kuil.",
+      "contoh": [
+        {
+          "hanzi": "金村庙会也叫永昌庙会。",
+          "pinyin": "jīn cūn miào huì yě jiào yǒng chāng miào huì",
+          "id": "Pekan Kuil Jincun juga disebut Pekan Kuil Yongchang."
+        },
+        {
+          "hanzi": "村民在寺院举行浴佛仪式。",
+          "pinyin": "cūn mín zài sì yuàn jǔ xíng yù fó yí shì",
+          "id": "Warga desa mengadakan ritual memandikan rupang Buddha di kuil."
+        },
+        {
+          "hanzi": "人们抬着金七总管神像出会。",
+          "pinyin": "rén men tái zhe jīn qī zǒng guǎn shén xiàng chū huì",
+          "id": "Masyarakat mengarak rupang Jin Qi Zongguan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "永昌寺",
+          "pinyin": "yǒng chāng sì",
+          "id": "Kuil utama yang menjadi pusat penyelenggaraan pekan kuil."
+        },
+        {
+          "hanzi": "浴佛",
+          "pinyin": "yù fó",
+          "id": "Ritual memandikan rupang Buddha dalam peringatan kelahiran Buddha."
+        },
+        {
+          "hanzi": "金七总管",
+          "pinyin": "jīn qī zǒng guǎn",
+          "id": "Figur yang dihormati dalam tradisi lokal Jincun."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal正会 adalah农历四月初八, dengan rangkaian sekitar tiga hari. Persiapan keseluruhan dapat berlangsung hampir setengah tahun, tetapi itu bukan durasi perayaan utama. Sumber menyebut warga membuat面条 dan汤圆 untuk dibagikan gratis kepada peziarah; keduanya dicatat sebagai makanan dalam konteks kegiatan pekan kuil, bukan klaim bahwa hanya makanan tersebut yang dikonsumsi.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（金村庙会）》 https://www.ihchina.cn/project_details/15139.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber mengaitkan penghormatan kepada金七 dengan peristiwa perlawanan terhadap perompak Jepang pada masa Jiajing Dinasti Ming. Uraian ini mengikuti dokumentasi resmi dan tidak menambahkan rincian legenda yang tidak dicantumkan sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行浴佛、拜佛等佛教仪式",
+          "daerah": "江苏省张家港市塘桥镇金村永昌寺"
+        },
+        {
+          "kegiatan": "祭祀金七并抬金七总管神像出会巡游",
+          "daerah": "江苏省张家港市塘桥镇金村及周边街巷"
+        },
+        {
+          "kegiatan": "村民在巡游路线设置香案迎接队伍",
+          "daerah": "江苏省张家港市塘桥镇金村各街巷"
+        },
+        {
+          "kegiatan": "举行锣鼓、舞龙、高跷、挑花篮等民间表演",
+          "daerah": "江苏省张家港市塘桥镇金村庙会会场及巡游路线"
+        },
+        {
+          "kegiatan": "演奏江南丝竹并举办民间集市",
+          "daerah": "江苏省张家港市塘桥镇金村永昌寺周边"
+        },
+        {
+          "kegiatan": "村民制作面条和汤圆供香客免费食用",
+          "daerah": "江苏省张家港市塘桥镇金村永昌寺"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "面条",
+          "pinyin": "miàn tiáo",
+          "id": "Mi yang dibuat warga dan dibagikan kepada peziarah selama pekan kuil.",
+          "daerah": "江苏省张家港市塘桥镇金村永昌寺"
+        },
+        {
+          "hanzi": "汤圆",
+          "pinyin": "tāng yuán",
+          "id": "Bola-bola tepung beras yang dibuat warga dan dibagikan kepada peziarah.",
+          "daerah": "江苏省张家港市塘桥镇金村永昌寺"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan hidup berdampingannya praktik Buddha dan penghormatan kepada tokoh lokal. Pembiayaan dan penyelenggaraan secara swadaya, jamuan bagi peziarah, serta partisipasi kelompok seni memperkuat solidaritas dan ingatan sejarah masyarakat desa.",
+      "variasi_daerah": "Pekan kuil ini khusus berpusat di永昌寺,金村,塘桥镇,张家港市. Ciri khasnya adalah perpaduan浴佛 dengan penghormatan kepada金七. Ia tidak disamakan dengan庙会 lain yang kebetulan berlangsung pada tanggal lunar yang sama."
+    },
+    {
+      "id": "FT-423",
+      "kategori": "FT",
+      "hanzi": "端午节（泽林旱龙舟）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié zé lín hàn lóng zhōu",
+      "arti_harfiah": "Festival Duanwu (Perahu Naga Darat Zelin).",
+      "makna": "泽林旱龙舟 adalah tradisi Duanwu masyarakat Desa Zelin, Ezhou, Hubei. Berbeda dari lomba perahu naga yang bergerak di air, tradisi ini menggunakan perahu naga darat bertingkat yang diarak melalui desa. Kegiatan berpusat pada ritual驱瘟祈愿, yaitu doa dan tindakan simbolis untuk mengusir wabah serta memohon keselamatan. Perahu dihias dengan 72 figur dewa dan menjadi pusat prosesi kuil serta pertunjukan masyarakat.",
+      "asal_usul": "Sumber resmi menjelaskan bahwa kawasan Zelin dahulu menghadapi masalah penyakit dan gangguan kesehatan menjelang musim hujan. Masyarakat membuat perahu dari jerami dan bahan tanaman lalu menghanyutkannya sebagai tindakan simbolis送瘟神, mengusir wabah. Menurut catatan lokal yang dikutip sumber, praktik membuat perahu jerami kemudian berubah pada masa Qianlong menjadi pembuatan旱龙舟 dan prosesi darat berbentuk庙会 yang disebut太平船会. 兴隆寺 yang dibangun pada 1779 menjadi pusat ritual.",
+      "contoh": [
+        {
+          "hanzi": "泽林旱龙舟在端午节期间举行。",
+          "pinyin": "zé lín hàn lóng zhōu zài duān wǔ jié qī jiān jǔ xíng",
+          "id": "Tradisi Perahu Naga Darat Zelin diselenggarakan selama Festival Duanwu."
+        },
+        {
+          "hanzi": "村民抬着旱龙舟巡游。",
+          "pinyin": "cūn mín tái zhe hàn lóng zhōu xún yóu",
+          "id": "Warga mengarak perahu naga darat."
+        },
+        {
+          "hanzi": "仪式表达了驱瘟祈安的愿望。",
+          "pinyin": "yí shì biǎo dá le qū wēn qí ān de yuàn wàng",
+          "id": "Ritual tersebut mengungkapkan harapan untuk mengusir wabah dan memohon keselamatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "旱龙舟",
+          "pinyin": "hàn lóng zhōu",
+          "id": "Perahu naga yang diarak di darat, bukan perahu yang digunakan untuk berlomba di air."
+        },
+        {
+          "hanzi": "送瘟神",
+          "pinyin": "sòng wēn shén",
+          "id": "Ritual simbolis untuk mengusir wabah atau penyakit."
+        },
+        {
+          "hanzi": "太平船会",
+          "pinyin": "tài píng chuán huì",
+          "id": "Nama lain pekan kuil yang berpusat pada prosesi perahu Zelin."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival mengikuti periode端午节 dan rangkaian ritual utama dilaksanakan pada农历五月十五至五月十八. Karena tanggal tradisionalnya berada pada rentang beberapa hari, tanggal_lunar diisi null; periode spesifik dicantumkan di sini. Pembuatan perahu berlangsung pada bulan kedua hingga keempat lunar. Jangan menyamakan旱龙舟 ini dengan lomba龙舟 di sungai atau danau.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（泽林旱龙舟）》 https://www.ihchina.cn/project_details/14925.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyajikan asal-usulnya melalui penjelasan sejarah lokal tentang penyakit musiman dan kebiasaan membuat perahu untuk送瘟. Ini merupakan penjelasan tradisi yang dicatat dalam dokumentasi resmi; tidak dimaknai sebagai bukti medis bahwa ritual dapat mencegah atau menyembuhkan penyakit.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "传承人按照传统规格扎制三层梯形旱龙舟，并塑造船上神祇形象",
+          "daerah": "湖北省鄂州市泽林镇泽林村"
+        },
+        {
+          "kegiatan": "举行插标、开光、打醮、朝舟和祭舟等仪式",
+          "daerah": "湖北省鄂州市泽林村兴隆寺及周边祭祀空间"
+        },
+        {
+          "kegiatan": "道士占卦择日后举行旱龙舟出游仪式",
+          "daerah": "湖北省鄂州市泽林村兴隆寺"
+        },
+        {
+          "kegiatan": "村民抬着旱龙舟沿村落道路巡游，锣鼓和旗幡随行",
+          "daerah": "湖北省鄂州市泽林村及泽林旱龙舟巡游路线"
+        },
+        {
+          "kegiatan": "举办唱会戏、传统书画展示和锣鼓表演",
+          "daerah": "湖北省鄂州市泽林村庙会活动区域"
+        },
+        {
+          "kegiatan": "在泽林咀河边举行焚烧饯舟仪式",
+          "daerah": "湖北省鄂州市泽林村泽林咀河边"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perahu naga darat menjadi lambang ikhtiar kolektif menghadapi ancaman penyakit dan ketidakpastian alam. Pembuatan perahu, ritual bersama, dan prosesi desa memperlihatkan kerja sama warga serta harapan akan kehidupan yang aman dan tenteram.",
+      "variasi_daerah": "Tradisi ini secara khusus diwariskan di泽林村,鄂州市,湖北省. Ciri pembeda utamanya adalah perahu naga bertingkat yang diarak di darat dan ritual penutup berupa pembakaran perahu di tepi sungai. Tidak digeneralisasi sebagai bentuk umum semua perayaan端午节."
+    },
+    {
+      "id": "FT-424",
+      "kategori": "FT",
+      "hanzi": "端午节（道州龙船习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié dào zhōu lóng chuán xí sú",
+      "arti_harfiah": "Festival Duanwu (Kebiasaan Perahu Naga Daozhou).",
+      "makna": "道州龙船习俗 adalah rangkaian tradisi masyarakat Kabupaten Dao, Yongzhou, Hunan, yang berlangsung di sekitar Festival Duanwu. Desa dan kelompok marga menjadi pelaku utama. Rangkaian tidak terbatas pada perlombaan perahu: ia mencakup pencarian kayu lunas, pembuatan dan penghiasan kepala naga, pemberkatan, perahu naga darat, ritual malam di air, serta perlombaan perahu. Bentuk kepala perahu—naga, harimau, phoenix, dan qilin—menjadi penanda identitas desa dan kelompok marga.",
+      "asal_usul": "Dokumentasi resmi menggambarkan tradisi ini sebagai kebiasaan masyarakat yang diwariskan lintas generasi dan tersebar di lebih dari 40 desa administratif di sekitar lima kota kecil dan lima wilayah pedesaan Kabupaten Dao. Sumber menghubungkan bentuk-bentuk kepala perahu, kuil leluhur, cerita lokal, serta penghormatan kepada tokoh seperti Qu Yuan dan Zhou Dunyi. Karena uraian tersebut merangkum beberapa lapisan tradisi, tidak ditetapkan satu legenda pendirian tunggal.",
+      "contoh": [
+        {
+          "hanzi": "道州龙船习俗流传于湖南道县。",
+          "pinyin": "dào zhōu lóng chuán xí sú liú chuán yú hú nán dào xiàn",
+          "id": "Tradisi perahu naga Daozhou diwariskan di Kabupaten Dao, Hunan."
+        },
+        {
+          "hanzi": "村民在端午节前制作龙头。",
+          "pinyin": "cūn mín zài duān wǔ jié qián zhì zuò lóng tóu",
+          "id": "Warga membuat kepala naga sebelum Festival Duanwu."
+        },
+        {
+          "hanzi": "龙船竞渡需要村民共同合作。",
+          "pinyin": "lóng chuán jìng dù xū yào cūn mín gòng tóng hé zuò",
+          "id": "Perlombaan perahu naga membutuhkan kerja sama warga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "偷龙骨树",
+          "pinyin": "tōu lóng gǔ shù",
+          "id": "Tahap ritual pengambilan kayu yang akan digunakan sebagai lunas perahu naga."
+        },
+        {
+          "hanzi": "开光点睛",
+          "pinyin": "kāi guāng diǎn jīng",
+          "id": "Ritual pemberkatan dan pemberian titik mata pada kepala atau figur naga."
+        },
+        {
+          "hanzi": "划阴龙船",
+          "pinyin": "huá yīn lóng chuán",
+          "id": "Ritual mengayuh perahu pada malam hari yang dikaitkan sumber dengan penghormatan kepada Qu Yuan dan doa keselamatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian perahu naga biasanya dimulai sekitar satu bulan sebelum端午节 dan berakhir setelah perlombaan. Karena tanggal mulai bergantung pada komunitas dan tidak dinyatakan sebagai satu tanggal lunar tetap, tanggal_lunar diisi null. Lokasi yang terdokumentasi adalah Kabupaten Dao, Kota Yongzhou, Provinsi Hunan. Istilah“五镇五乡” mengikuti pembagian wilayah yang disebut sumber, bukan angka perkiraan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（道州龙船习俗）》 https://www.ihchina.cn/art/detail/id/23862.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut penghormatan kepada屈原,周敦颐,舜帝, dan水神 sebagai bagian dari lapisan tradisi setempat. Nama tokoh dan kaitan ritual dicatat sebagai konteks kepercayaan serta ingatan budaya masyarakat, bukan sebagai bukti bahwa seluruh desa memiliki satu cerita asal-usul yang sama.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行偷龙骨树、架马和倒马等造船准备仪式",
+          "daerah": "湖南省永州市道县各传承村落"
+        },
+        {
+          "kegiatan": "雕刻龙头并举行乐龙、开光点睛和安太岁仪式",
+          "daerah": "湖南省永州市道县各村落及宗族祠庙"
+        },
+        {
+          "kegiatan": "举行点俊，即划旱龙船的活动",
+          "daerah": "湖南省永州市道县相关村落"
+        },
+        {
+          "kegiatan": "举行打犁头火和送瘟等民间仪式",
+          "daerah": "湖南省永州市道县各传承村落"
+        },
+        {
+          "kegiatan": "夜间划阴龙船，祭屈原并祈求平安",
+          "daerah": "湖南省永州市道县相关河道及村落水域"
+        },
+        {
+          "kegiatan": "举行龙船下水、试水和端午竞渡",
+          "daerah": "湖南省永州市道县县城周边及五镇五乡40多个行政村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menghubungkan identitas desa dan marga dengan kerja kolektif. Pembuatan perahu, gotong royong antardesa, ritual air, dan perlombaan membangun hubungan sosial serta mempertahankan pengetahuan kerajinan dan olahraga tradisional.",
+      "variasi_daerah": "Sumber menyebut bentuk kepala perahu dibedakan menjadi龙、虎、凤、麒麟, dengan variasi lebih lanjut berdasarkan warna dan bentuk. Hubungan antara kepala perahu, kuil, gerbang, dan cerita lokal berbeda antardesa dan marga di Kabupaten Dao; rincian tersebut tidak disamaratakan."
+    },
+    {
+      "id": "FT-425",
+      "kategori": "FT",
+      "hanzi": "清明节（介休寒食清明习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "qīng míng jié jiè xiū hán shí qīng míng xí sú",
+      "arti_harfiah": "Festival Qingming (Tradisi Hanshi-Qingming Jiexiu).",
+      "makna": "介休寒食清明习俗 adalah rangkaian adat musim Qingming yang diwariskan di Kota Jiexiu dan kawasan Jinzhong, Shanxi. Tradisi ini berpusat pada penghormatan leluhur, ziarah makam, dan kegiatan musim semi. Praktiknya mencakup larangan menyalakan api pada konteks tradisional tertentu, menyantap makanan dingin, menyisipkan ranting willow, berjalan-jalan pada musim semi, bermain cuju, mengayun, menerbangkan layang-layang, membuat bentuk adonan, serta pertunjukan opera rakyat.",
+      "asal_usul": "Dokumentasi resmi mencatat bahwa Jiexiu memiliki hubungan kuat dalam ingatan rakyat dengan Jie Zitui, tokoh yang dikaitkan dengan kisah masa Jin. Menurut tradisi yang populer, Jie Zitui wafat sehari sebelum Qingming dan Adipati Wen dari Jin memerintahkan larangan api serta makan dingin sebagai bentuk berkabung. Sejak masa Tang, kisah Hanshi, ritual penyucian Shangsi, dan adat Qingming berbaur menjadi tradisi lokal yang berpusat pada penghormatan leluhur. Kisah Jie Zitui harus dipahami sebagai tradisi/legenda yang diwariskan, bukan dipastikan sebagai fakta sejarah tanpa kualifikasi.",
+      "contoh": [
+        {
+          "hanzi": "介休寒食清明习俗流传已久。",
+          "pinyin": "jiè xiū hán shí qīng míng xí sú liú chuán yǐ jiǔ",
+          "id": "Tradisi Hanshi-Qingming Jiexiu telah diwariskan sejak lama."
+        },
+        {
+          "hanzi": "清明时节，人们祭祖扫墓。",
+          "pinyin": "qīng míng shí jié rén men jì zǔ sǎo mù",
+          "id": "Pada musim Qingming, masyarakat menghormati leluhur dan membersihkan makam."
+        },
+        {
+          "hanzi": "孩子们在春天放风筝。",
+          "pinyin": "hái zi men zài chūn tiān fàng fēng zheng",
+          "id": "Anak-anak menerbangkan layang-layang pada musim semi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "寒食节",
+          "pinyin": "hán shí jié",
+          "id": "Perayaan tradisional yang dikaitkan dengan kebiasaan tidak menyalakan api dan menyantap makanan dingin."
+        },
+        {
+          "hanzi": "插柳",
+          "pinyin": "chā liǔ",
+          "id": "Kebiasaan menyisipkan atau memasang ranting willow dalam rangkaian adat Qingming."
+        },
+        {
+          "hanzi": "蹴鞠",
+          "pinyin": "cù jū",
+          "id": "Permainan bola tradisional yang dimainkan dengan kaki."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "清明节 ditentukan oleh istilah matahari清明 dalam kalender matahari, bukan tanggal lunar tetap. Karena itu tanggal_lunar wajib null. Perkiraan tanggal sipilnya sekitar 4–6 April setiap tahun, dengan pergeseran kecil menurut tahun. Sumber resmi menyebut tradisi ini diwariskan di介休市 dan kawasan晋中. Ragam adat yang disebut tidak berarti setiap keluarga menjalankan seluruh praktik pada masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《清明节（介休寒食清明习俗）》 https://www.ihchina.cn/project_details/14909/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 4–6 April",
+      "asal_usul_legenda": "Versi populer: Jie Zitui dikisahkan wafat menjelang Qingming, lalu Adipati Wen dari Jin memerintahkan rakyat tidak menyalakan api dan menyantap makanan dingin sebagai bentuk penghormatan. Kisah ini menjadi penjelasan tradisional bagi hubungan寒食节 dan Qingming. Sumber menyajikannya sebagai cerita yang diwariskan; entri ini tidak menyatakan seluruh detail legenda sebagai fakta sejarah yang terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "禁烟火并食用冷食",
+          "daerah": "山西省介休市及晋中地区"
+        },
+        {
+          "kegiatan": "举行祭祖和扫墓活动",
+          "daerah": "山西省介休市及晋中广大地区"
+        },
+        {
+          "kegiatan": "在门庭或身上插戴柳枝、佩戴柳圈",
+          "daerah": "山西省介休市传统清明活动区域"
+        },
+        {
+          "kegiatan": "踏春、荡秋千、放风筝和斗鸡",
+          "daerah": "山西省介休市及晋中地区"
+        },
+        {
+          "kegiatan": "踢蹴鞠、赏花和咏诗",
+          "daerah": "山西省介休市传统清明活动区域"
+        },
+        {
+          "kegiatan": "制作面塑、发黑豆芽、采柳芽并举行戏曲演出",
+          "daerah": "山西省介休市及晋中地区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "冷食",
+          "pinyin": "lěng shí",
+          "id": "Makanan yang disantap tanpa dimasak dengan api pada masa pelaksanaan adat寒食.",
+          "daerah": "山西省介休市及晋中地区"
+        }
+      ],
+      "makna_filosofis": "Ziarah dan penghormatan leluhur menegaskan kesinambungan hubungan keluarga lintas generasi. Perpaduan ritual berkabung dengan kegiatan musim semi memperlihatkan bahwa Qingming di Jiexiu memuat suasana mengenang, mempererat keluarga, dan menyambut perubahan alam.",
+      "variasi_daerah": "Dokumentasi mengacu pada adat yang diwariskan di Jiexiu dan kawasan Jinzhong. Tidak semua praktik—misalnya larangan api, permainan tradisional, atau pertunjukan opera—harus dianggap berlangsung seragam di setiap desa atau keluarga. Entri ini mencatat ragam yang dinyatakan sumber untuk wilayah tersebut."
+    }
+  ]
+}
