@@ -530,3 +530,30 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: keterangan sejarah dan kepercayaan diatribusikan kepada sumber resmi; legenda yang tidak diperlukan tidak ditambahkan. Validasi struktur tidak menggantikan penilaian ahli budaya independen.
 
+
+
+## 2026-12-13 — FT Batch 88 (FT-436–FT-440)
+- Setelah persetujuan pengguna, dibuat `FT/batch_88_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-436 民间信俗（长洲太平清醮） — Pulau Cheung Chau, Hong Kong; tradisi Tai Ping Ching Jiu, 包山, 飘色巡游, dan 平安包.
+  - FT-437 民间信俗（鱼行醉龙节） — komunitas pedagang ikan Makau; 醉龙, 舞醒狮, dan makan bersama 龙船头长寿饭.
+  - FT-438 民间信俗（悦城龙母诞） — 悦城龙母祖庙, Yuecheng, Deqing, Guangdong; dua periode perayaan 龙母生辰诞 dan 龙母得道诞.
+  - FT-439 民间信俗（孝子祭） — 太太殿/周王庙 dan desa-desa terkait di Fuyang, Zhejiang; penghormatan kepada 周雄 dan prosesi lintas desa.
+  - FT-440 民间信俗（清水祖师信俗） — 清水岩, Anxi, Quanzhou, Fujian; 迎春绕境 dan 请三忠火.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-436: https://www.ihchina.cn/project_details/15160/
+  - FT-437: https://www.ihchina.cn/project_details/15161.html
+  - FT-438: https://www.ihchina.cn/project_details/15159/
+  - FT-439: https://www.ihchina.cn/project_details/15162.html
+  - FT-440: https://www.ihchina.cn/project_details/15156.html
+- Penanggalan:
+  - FT-436 memakai tanggal_lunar null karena sumber hanya menetapkan bulan keempat lunar, tanpa satu hari baku; perebutan包山 biasanya berlangsung pada malam terakhir.
+  - FT-437 memakai 四月初八 sebagai hari utama; makan龙船头长寿饭 berlangsung pada malam sebelumnya, 四月初七.
+  - FT-438 memakai tanggal_lunar null karena ada dua rentang: 五月初一至初八 dan 八月初一至初八.
+  - FT-439 memakai tanggal_lunar null karena terdapat dua tanggal tahunan, 三月初三 dan 九月初九.
+  - FT-440 memakai tanggal_lunar null karena sumber hanya menetapkan kegiatan selama Festival Musim Semi selama tiga hari tanpa tanggal lunar tetap.
+- Makanan hanya dicatat bila disebut eksplisit oleh sumber primer: FT-436 mencatat莲蓉包（平安包）; FT-437 mencatat龙船头长寿饭. FT-438–FT-440 memakai daftar makanan kosong. Persembahan ritual seperti 三牲、五谷、果蔬 pada FT-439 tidak otomatis diklasifikasikan sebagai makanan khas; teh persembahan FT-440 juga tidak dianggap hidangan.
+- Batas identitas dan anti-duplikasi: pencocokan nama kandidat dilakukan terhadap daftar induk relasi FT-001–FT-340 dan file batch 69–87; tidak ditemukan kecocokan nama persis. Daftar induk adalah indeks relasi, bukan salinan penuh seluruh entri FT-001–FT-340, sehingga pencocokan ini tidak membuktikan ketiadaan semua kemungkinan kemiripan semantik. Kelima entri dibatasi pada lokasi, komunitas, objek penghormatan, dan rangkaian kegiatan yang dinyatakan sumber primer.
+- Validasi final setelah unggah: JSON berhasil diparse; tepat lima ID berurutan FT-436–FT-440; setiap entri memiliki tiga contoh dan tiga kata kunci; 5–6 kegiatan dengan lokasi; 1–3 tema dari taksonomi yang diizinkan; seluruh entri memiliki URL sumber primer. Jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, kata kunci, dan nama makanan. Aturan khusus bahwa tema `lainnya` hanya boleh digunakan sendirian juga diperiksa; tidak ada pelanggaran.
+- Commit pembuatan batch: 5954a6f958c71180b2479? (catatan: file kemudian dikoreksi untuk menyesuaikan tema yang diizinkan; commit final batch adalah e868c198ae9a6c11b2475beaa91fc08e0f9f5f01). Blob final terverifikasi: 7f53d671fcc12c1106c5ae896dbf9d07c082f0c2.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: narasi kepercayaan dan legenda ditandai sebagai keyakinan atau keterangan sumber, bukan fakta empiris yang diverifikasi terpisah. Tidak ada tanggal, makanan, atau detail ritual yang ditambahkan berdasarkan dugaan.
