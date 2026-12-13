@@ -1,0 +1,413 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-381",
+      "kategori": "FT",
+      "hanzi": "元宵节（辽西朱碌科黄河阵）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( liáo xī zhū lù kē huáng hé zhèn )",
+      "arti_harfiah": "Festival Lentera (Formasi Sungai Kuning Huanghe Zhen di Zhuluk ke, Liaoxi).",
+      "makna": "辽西朱碌科黄河阵, juga disebut 黄河会 atau 跑黄河, adalah kegiatan rakyat Festival Lentera yang berpusat di Zhuluk ke, Jianping, Kota Chaoyang, Liaoning. Tradisi ini memakai formasi 16 kota persegi yang dikembangkan dari 九曲黄河阵, disusun menurut gagasan 九宫八卦 dan pola sambung 富贵不断头. Warga berjalan mengitari jalur berliku di dalam formasi; rangkaian juga mencakup musik, tari rakyat, pertunjukan kembang api, dan ritual setempat.",
+      "asal_usul": "Sumber resmi menyebut tradisi ini diperkenalkan dari wilayah dalam Tiongkok ke Zhuluk ke pada masa Kaisar Jiaqing Dinasti Qing oleh 蔺玺臣. Sejak itu, pola formasi dan keterampilan pembuatannya diwariskan dari guru kepada murid setiap tahun. Catatan 《建平县志》 menggambarkan kebiasaan menyalakan lampion berbentuk formasi Huanghe dan berjalan mengitarinya pada Shangyuan. Klaim asal-usul kuno formasi perang merupakan penjelasan tradisional yang disebut dalam dokumentasi, bukan bukti bahwa susunan ritual sekarang identik dengan formasi militer historis.",
+      "contoh": [
+        {
+          "hanzi": "正月十四，村民开始跑黄河阵。",
+          "pinyin": "zhēng yuè shí sì ， cūn mín kāi shǐ pǎo huáng hé zhèn",
+          "id": "Pada hari keempat belas bulan pertama lunar, warga mulai berjalan melewati formasi Huanghe."
+        },
+        {
+          "hanzi": "人们绕着灯阵祈求平安。",
+          "pinyin": "rén men rào zhe dēng zhèn qí qiú píng ān",
+          "id": "Orang-orang mengitari formasi lampion untuk memohon keselamatan."
+        },
+        {
+          "hanzi": "秧歌队举着五谷丰登的横幅表演。",
+          "pinyin": "yāng ge duì jǔ zhe wǔ gǔ fēng dēng de héng fú biǎo yǎn",
+          "id": "Kelompok tari Yangge tampil sambil membawa spanduk panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "跑黄河",
+          "pinyin": "pǎo huáng hé",
+          "id": "Berjalan mengikuti jalur berliku dalam formasi lampion Huanghe."
+        },
+        {
+          "hanzi": "九宫八卦",
+          "pinyin": "jiǔ gōng bā guà",
+          "id": "Susunan sembilan istana dan delapan trigram dalam kosmologi tradisional Tiongkok."
+        },
+        {
+          "hanzi": "三霄娘娘",
+          "pinyin": "sān xiāo niáng niáng",
+          "id": "Tiga dewi yang dihormati dalam kepercayaan rakyat dan ditempatkan sebagai pelindung simbolis formasi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kesehatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kegiatan utama 跑黄河 berlangsung 正月十四、十五、十六, bukan satu hari lunar tunggal; tanggal_lunar diisi null. Persiapan formasi dimulai 正月初八. Tradisi ini terutama terdokumentasi di 朱碌科镇 dan wilayah Jianping, Chaoyang, Liaoning, serta beberapa wilayah sekitarnya di Liaoxi dan Mongolia Dalam bagian timur. Harapan akan keselamatan, kesehatan, dan keturunan ditulis sebagai makna/kepercayaan masyarakat, bukan klaim faktual.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（辽西朱碌科黄河阵）》 https://www.ihchina.cn/art/detail/id/23871.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus yang dapat dipastikan. Dokumentasi resmi mengaitkan tradisi dengan pengenalan formasi oleh 蔺玺臣 pada masa 嘉庆 dan pewarisan keterampilan dari guru kepada murid.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "从正月初八开始按阵谱筹备和搭建十六方城式黄河阵",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇"
+        },
+        {
+          "kegiatan": "正月十四下午前往弥陀寺迎请三霄娘娘入阵，晚间举行跑黄河活动",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇"
+        },
+        {
+          "kegiatan": "参与者依次进入阵门、沿规定路线绕行，以跑黄河表达消灾祈安的愿望",
+          "daerah": "辽宁省朝阳市建平县及周边辽西地区"
+        },
+        {
+          "kegiatan": "正月十五由各村秧歌队举五谷丰登横幅，绕阵表演",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇及周边村庄"
+        },
+        {
+          "kegiatan": "部分求子者依照地方习俗取灯回家供奉，来年再以还灯或灯油方式还愿",
+          "daerah": "辽宁省朝阳市建平县朱碌科镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Jalur yang berliku dapat dipahami sebagai lambang menghadapi kesulitan dan melanjutkan perjalanan bersama. Kegiatan kolektif ini juga memperlihatkan pewarisan pengetahuan, kerja bersama, dan ikatan antardesa. Makna keberuntungan serta permohonan keturunan merupakan bagian dari kepercayaan lokal.",
+      "variasi_daerah": "Pola 16 kota persegi dan rangkaian 跑黄河 secara khusus dikaitkan dengan Zhuluk ke di Jianping. Wilayah Liaoxi yang lebih luas memiliki praktik lampion dan tari rakyat lain; rincian formasi ini tidak boleh digeneralisasi ke semua tradisi Festival Lentera di Liaoning."
+    },
+    {
+      "id": "FT-382",
+      "kategori": "FT",
+      "hanzi": "元宵节（抡花）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( lūn huā )",
+      "arti_harfiah": "Festival Lentera (pertunjukan memutar bunga api).",
+      "makna": "抡花 adalah pertunjukan rakyat Festival Lentera yang diwariskan di Desa Dadianzi, Kecamatan Huodoushan, Kabupaten Luanping, Hebei. Pelaku memutar perangkat pertunjukan berisi arang dan serpihan besi sehingga menghasilkan pancaran cahaya dan percikan api yang membentuk pola seperti lingkaran bercahaya. Tradisi ini memerlukan keterampilan membuat wadah, menyiapkan bahan, serta mengatur irama dan kecepatan gerakan.",
+      "asal_usul": "Menurut dokumentasi resmi, tradisi ini bermula pada masa Kaisar Kangxi Dinasti Qing. Leluhur keluarga Liang yang bermigrasi dari Shandong ke wilayah tersebut memulai penghormatan kepada 火神 (dewa api) dan mempelajari pertunjukan 抡花 dengan harapan panen baik serta terhindar dari kebakaran. Praktik itu diwariskan dalam keluarga Liang selama lebih dari tiga abad menurut catatan warisan budaya.",
+      "contoh": [
+        {
+          "hanzi": "元宵节晚上，村里举行抡花表演。",
+          "pinyin": "yuán xiāo jié wǎn shang ， cūn lǐ jǔ xíng lūn huā biǎo yǎn",
+          "id": "Pada malam Festival Lentera, desa mengadakan pertunjukan Lunhua."
+        },
+        {
+          "hanzi": "表演者熟练地转动花架。",
+          "pinyin": "biǎo yǎn zhě shú liàn de zhuǎn dòng huā jià",
+          "id": "Para pemain memutar rangka pertunjukan dengan terampil."
+        },
+        {
+          "hanzi": "火星在夜空中形成美丽的光环。",
+          "pinyin": "huǒ xīng zài yè kōng zhōng xíng chéng měi lì de guāng huán",
+          "id": "Percikan api membentuk lingkaran cahaya yang indah di langit malam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "抡花",
+          "pinyin": "lūn huā",
+          "id": "Pertunjukan memutar perangkat berisi bahan yang menghasilkan percikan cahaya."
+        },
+        {
+          "hanzi": "花筒",
+          "pinyin": "huā tǒng",
+          "id": "Wadah berbentuk tabung yang digunakan dalam perangkat pertunjukan."
+        },
+        {
+          "hanzi": "花架",
+          "pinyin": "huā jià",
+          "id": "Rangka kayu yang digunakan pemain untuk menggerakkan perangkat pertunjukan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pertunjukan resmi diadakan setiap 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Wilayah utama yang terdokumentasi adalah 大店子村 dan daerah sekitarnya di 火斗山乡, 滦平县, 河北省. Tradisi ini melibatkan percikan api; uraian ini bersifat dokumenter dan bukan petunjuk untuk membuat atau melakukan pertunjukan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（抡花）》 https://www.ihchina.cn/project_details/15084.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Dokumentasi resmi mencatat kisah keluarga Liang yang memulai tradisi pada masa Kangxi. Kisah ini disajikan sebagai riwayat tradisi yang tercatat dalam berkas warisan budaya, bukan legenda supernatural yang diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在正月十五举行抡花表演",
+          "daerah": "河北省承德市滦平县火斗山乡大店子村"
+        },
+        {
+          "kegiatan": "按传统工艺准备锅铁碎片、木炭、花筒和花架等表演器具",
+          "daerah": "河北省滦平县大店子村"
+        },
+        {
+          "kegiatan": "由传承者掌握装填材料的层次与比例，并控制抡花时的节奏和速度",
+          "daerah": "河北省滦平县大店子村梁氏家族传承群体"
+        },
+        {
+          "kegiatan": "以火神祭祀和节庆表演延续祈愿风调雨顺、五谷丰登的地方传统",
+          "daerah": "河北省滦平县火斗山乡及周边地区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pertunjukan ini menggabungkan keterampilan teknis, ekspresi artistik, dan harapan masyarakat agraris. Pewarisan antargenerasi memperlihatkan bagaimana pengetahuan kerajinan dan ritual lokal dipertahankan melalui praktik bersama.",
+      "variasi_daerah": "Sumber resmi mengaitkan 抡花 secara khusus dengan Desa Dadianzi dan komunitas keluarga Liang di Luanping. Ia bukan nama umum bagi semua pertunjukan api pada Festival Lentera di Hebei."
+    },
+    {
+      "id": "FT-383",
+      "kategori": "FT",
+      "hanzi": "元宵节（上坂关公灯）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( shàng bǎn guān gōng dēng )",
+      "arti_harfiah": "Festival Lentera (lampion Guan Gong dari Shangban).",
+      "makna": "上坂关公灯 adalah tradisi Festival Lentera di Desa Shangban, Kecamatan Luoting, Distrik Wanli, Nanchang, Jiangxi. Bentuk utamanya adalah 板凳龙 atau naga bangku: lampion dipasang pada papan-papan kayu yang disambungkan hingga membentuk naga bercahaya. Versi setempat memiliki kepala berbentuk karakter 丰, ekor lampion, dan beberapa lampion pada setiap papan. Warga mengarak naga itu berkeliling rumah-rumah dengan iringan musik.",
+      "asal_usul": "Dokumentasi resmi mengutip 《南昌县志》 edisi Guangxu yang mencatat tradisi lampion papan di pedesaan. Penamaan 关公灯 atau 关公龙 dikaitkan dengan cerita keluarga Cao yang menghubungkan pembuatan lampion dengan kisah Guan Yu dalam novel 《三国演义》. Hubungan dengan kisah novel merupakan penjelasan tradisional keluarga, bukan bukti sejarah bahwa peristiwa novel tersebut benar-benar menjadi asal praktik.",
+      "contoh": [
+        {
+          "hanzi": "上坂村的村民一起制作关公灯。",
+          "pinyin": "shàng bǎn cūn de cūn mín yì qǐ zhì zuò guān gōng dēng",
+          "id": "Warga Desa Shangban bersama-sama membuat lampion Guan Gong."
+        },
+        {
+          "hanzi": "板凳一节一节连接起来，像一条长龙。",
+          "pinyin": "bǎn dèng yì jié yì jié lián jiē qǐ lái ， xiàng yì tiáo cháng lóng",
+          "id": "Bangku-bangku disambungkan satu demi satu hingga menyerupai naga panjang."
+        },
+        {
+          "hanzi": "关公灯伴着鼓乐挨家挨户拜年。",
+          "pinyin": "guān gōng dēng bàn zhe gǔ yuè āi jiā āi hù bài nián",
+          "id": "Lampion Guan Gong diarak dengan iringan genderang dan musik untuk mengunjungi rumah-rumah dan menyampaikan ucapan Tahun Baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "板凳龙",
+          "pinyin": "bǎn dèng lóng",
+          "id": "Naga lampion yang tubuhnya tersusun dari papan atau bangku yang saling disambungkan."
+        },
+        {
+          "hanzi": "关公龙",
+          "pinyin": "guān gōng lóng",
+          "id": "Sebutan lokal untuk naga lampion Guan Gong dari Shangban."
+        },
+        {
+          "hanzi": "曹氏家族",
+          "pinyin": "cáo shì jiā zú",
+          "id": "Keluarga Cao yang secara turun-temurun terlibat dalam tradisi lampion setempat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini dilakukan pada 元宵节, yaitu 正月十五; tanggal_lunar ditulis 正月十五. Lokasi yang terdokumentasi adalah 上坂村曹家自然村, 罗亭镇, 湾里区, 南昌市, 江西省. Kisah Guan Yu dari 《三国演义》 harus dipahami sebagai narasi tradisional yang dikaitkan dengan penamaan, bukan sejarah faktual.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（上坂关公灯）》 https://www.ihchina.cn/project_details/15082.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer yang dicatat dalam dokumentasi menyebut keturunan keluarga Cao mengaitkan pembuatan 板灯 dengan kisah Guan Yu dalam 《三国演义》, lalu menamainya 关公灯. Ini merupakan kisah penjelas tradisional; sumber juga menunjukkan bahwa praktik 板灯 telah dikenal lebih luas dalam catatan lokal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由曹氏家族各户出资制作板凳龙，各户负责自己认领的一桥",
+          "daerah": "江西省南昌市湾里区罗亭镇上坂村曹家自然村"
+        },
+        {
+          "kegiatan": "制作形如丰字的灯头、灯尾，并在每块板凳上安装多棱角灯笼",
+          "daerah": "江西省南昌市湾里区罗亭镇上坂村"
+        },
+        {
+          "kegiatan": "元宵节出灯时由村中长者或有威望者撑持龙头龙尾，青年负责护灯",
+          "daerah": "江西省南昌市湾里区罗亭镇上坂村"
+        },
+        {
+          "kegiatan": "在鼓乐伴奏下轮流到村民家中拜年祈福",
+          "daerah": "江西省南昌市湾里区罗亭镇上坂村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Setiap rumah tangga ikut menanggung bagian dari naga lampion, sehingga bentuk fisik tradisi mencerminkan tanggung jawab bersama. Arak-arakan dari rumah ke rumah juga memperkuat hubungan antarkeluarga dan harapan akan kehidupan desa yang rukun.",
+      "variasi_daerah": "Bentuk 上坂关公灯 merupakan varian khusus 板凳龙 di Desa Shangban. Tradisi naga bangku terdapat di berbagai tempat, tetapi bentuk kepala, susunan lampion, kepemilikan setiap bagian, dan tokoh yang dihormati berbeda menurut komunitas."
+    },
+    {
+      "id": "FT-384",
+      "kategori": "FT",
+      "hanzi": "元宵节（永昌县卍字灯俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( yǒng chāng xiàn wàn zì dēng sú )",
+      "arti_harfiah": "Festival Lentera (adat lampion pola 卍 dari Kabupaten Yongchang).",
+      "makna": "永昌县卍字灯俗 adalah tradisi lampion Festival Lentera yang terutama diwariskan di Desa Maobula, Kecamatan Hongshanyao, Kabupaten Yongchang, Gansu. Warga menancapkan 361 tiang lampion dalam susunan persegi 19 baris kali 19 baris. Sebuah tiang utama yang lebih tinggi ditempatkan di tengah; tali menghubungkan tiang-tiang mengikuti pola pada diagram, sehingga pengunjung harus berjalan melalui jalur berliku yang telah ditentukan. Di seberang area juga dibuat 灯山, susunan lampion yang membentuk tulisan harapan.",
+      "asal_usul": "Menurut 《永昌县志》 sebagaimana dikutip situs resmi, warga Maobula membawa tradisi 卍字灯 dari ibu kota ke Yongchang pada tahun Hongwu ketiga Dinasti Ming (1370). Catatan ini merupakan riwayat yang dikutip dalam berkas warisan budaya. Tradisi kemudian berkembang dengan diagram jalur, susunan tiang, lampion, dan pertunjukan rakyat setempat.",
+      "contoh": [
+        {
+          "hanzi": "毛卜喇村保留着传统的卍字灯俗。",
+          "pinyin": "máo bǔ lǎ cūn bǎo liú zhe chuán tǒng de wàn zì dēng sú",
+          "id": "Desa Maobula mempertahankan adat lampion pola 卍."
+        },
+        {
+          "hanzi": "观灯的人要按照灯谱规定的路线行走。",
+          "pinyin": "guān dēng de rén yào àn zhào dēng pǔ guī dìng de lù xiàn xíng zǒu",
+          "id": "Orang yang melihat lampion harus berjalan mengikuti rute yang ditentukan dalam diagram lampion."
+        },
+        {
+          "hanzi": "灯山上的花灯排成吉祥的字样。",
+          "pinyin": "dēng shān shàng de huā dēng pái chéng jí xiáng de zì yàng",
+          "id": "Lampion di bukit lampion disusun membentuk tulisan yang melambangkan harapan baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "卍字灯",
+          "pinyin": "wàn zì dēng",
+          "id": "Tradisi lampion Yongchang yang menggunakan pola jalur dan susunan lampion khas."
+        },
+        {
+          "hanzi": "灯谱",
+          "pinyin": "dēng pǔ",
+          "id": "Diagram atau pola yang menentukan letak tiang, lampion, serta jalur berjalan."
+        },
+        {
+          "hanzi": "灯山",
+          "pinyin": "dēng shān",
+          "id": "Susunan besar lampion yang membentuk pola atau tulisan harapan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "waktu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini merupakan bagian dari perayaan 元宵节 yang berpusat pada malam 正月十五; tanggal_lunar ditetapkan 正月十五. Sumber utama mengidentifikasi persebaran terutama di 毛卜喇村, 红山窑乡, 永昌县, 甘肃省. Angka 361 tiang dan simbolisasi 360 hari merupakan penjelasan yang tercantum dalam dokumentasi resmi; simbolisme tersebut tidak disamakan dengan hitungan kalender modern.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（永昌县卍字灯俗）》 https://www.ihchina.cn/project_details/15079.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda supernatural khusus. Asal-usul yang dicatat adalah riwayat pemindahan tradisi dari ibu kota ke Maobula pada 1370 menurut 《永昌县志》 yang dikutip dalam dokumentasi resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "按灯谱在村中心空地栽设横竖各十九排、共三百六十一根灯杆",
+          "daerah": "甘肃省金昌市永昌县红山窑乡毛卜喇村"
+        },
+        {
+          "kegiatan": "在中央主杆悬挂大型花灯，其余灯杆悬挂小型花灯，并以绳索按图谱连接",
+          "daerah": "甘肃省金昌市永昌县红山窑乡毛卜喇村"
+        },
+        {
+          "kegiatan": "观灯者按照规定路线左旋右转穿行灯阵，不可随意改变路线",
+          "daerah": "甘肃省金昌市永昌县红山窑乡毛卜喇村"
+        },
+        {
+          "kegiatan": "在灯场对面设置灯山，以花灯排列成不同的祝福字样",
+          "daerah": "甘肃省金昌市永昌县红山窑乡毛卜喇村"
+        },
+        {
+          "kegiatan": "灯会期间安排秧歌、舞龙、舞狮、旱船等地方表演",
+          "daerah": "甘肃省金昌市永昌县红山窑乡毛卜喇村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Jalur yang harus diikuti bersama mengubah ruang desa menjadi pengalaman kolektif yang menggabungkan keteraturan, permainan, dan perayaan. Susunan lampion dan tulisan harapan menjadi sarana visual untuk menyampaikan doa kesejahteraan masyarakat.",
+      "variasi_daerah": "Pola 19 kali 19 tiang dan diagram jalur ini secara khusus dicatat untuk Desa Maobula di Yongchang. Bentuk lampion dan permainan jalur di daerah lain tidak otomatis mengikuti ukuran atau tata letak yang sama."
+    },
+    {
+      "id": "FT-385",
+      "kategori": "FT",
+      "hanzi": "元宵节（闽台东石灯俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( mǐn tái dōng shí dēng sú )",
+      "arti_harfiah": "Festival Lentera (adat lampion Dongshi Fujian–Taiwan).",
+      "makna": "闽台东石灯俗 adalah tradisi Festival Lentera yang menghubungkan dua komunitas pesisir bernama Dongshi: 晋江东石 di Fujian dan 嘉义东石 di Taiwan. Dalam kegiatan 数宫灯, keluarga yang memiliki pengantin baru pada tahun sebelumnya menggantung lampion istana di 三公宫. Pada malam puncak, jumlah lampion dari kedua komunitas diumumkan bersama, lalu dilakukan ritual 卜灯 dengan melempar 茭杯 untuk menentukan siapa yang membawa pulang lampion merah utama. Tradisi ini memperlihatkan hubungan kekerabatan, migrasi, dan kesinambungan ritual lintas selat.",
+      "asal_usul": "Dokumentasi resmi menjelaskan bahwa warga Dongshi di Jinjiang telah bermigrasi ke Taiwan sebelum Dinasti Ming, dan jumlah migrasi meningkat pada masa Jiajing. Para pendatang menamai permukiman baru dengan nama kampung asal serta membawa pemujaan terhadap 三公爷 dari 嘉应庙. Seiring waktu, dua komunitas Dongshi mengembangkan tradisi saling mengabarkan jumlah lampion pernikahan pada Festival Lentera.",
+      "contoh": [
+        {
+          "hanzi": "闽台两地的东石共同传承数宫灯习俗。",
+          "pinyin": "mǐn tái liǎng dì de dōng shí gòng tóng chuán chéng shù gōng dēng xí sú",
+          "id": "Dongshi di Fujian dan Taiwan bersama-sama mewariskan tradisi menghitung lampion istana."
+        },
+        {
+          "hanzi": "新郎把新娘的宫灯挂在三公宫里。",
+          "pinyin": "xīn láng bǎ xīn niáng de gōng dēng guà zài sān gōng gōng lǐ",
+          "id": "Pengantin pria menggantung lampion istana milik pengantin wanita di Kuil Sangong."
+        },
+        {
+          "hanzi": "两地互报宫灯数，表达对家族兴旺的祝愿。",
+          "pinyin": "liǎng dì hù bào gōng dēng shù ， biǎo dá duì jiā zú xīng wàng de zhù yuàn",
+          "id": "Kedua komunitas saling menyampaikan jumlah lampion untuk mengungkapkan harapan agar keluarga berkembang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "数宫灯",
+          "pinyin": "shù gōng dēng",
+          "id": "Ritual menghitung dan saling mengabarkan jumlah lampion istana dari dua komunitas Dongshi."
+        },
+        {
+          "hanzi": "三公爷",
+          "pinyin": "sān gōng yé",
+          "id": "Sebutan dewa yang dihormati dalam tradisi lokal Dongshi."
+        },
+        {
+          "hanzi": "卜灯",
+          "pinyin": "bǔ dēng",
+          "id": "Ritual undian menggunakan keping atau cawan ramalan untuk menentukan penerima lampion utama."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian 数宫灯 dimulai 正月十三 dan berlangsung tiga hari; tanggal_lunar diisi null karena kegiatan mencakup beberapa hari, bukan hanya satu tanggal. Puncak ritual berlangsung pada tengah malam Festival Lentera, 正月十五. Lokasi yang terdokumentasi adalah 晋江市东石镇 di 福建省 dan 东石乡 di 嘉义县, 台湾. Uraian mengenai harapan keturunan dan keberuntungan merupakan makna kepercayaan tradisional.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（闽台东石灯俗）》 https://www.ihchina.cn/project_details/15077.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus. Sumber resmi mengaitkan perkembangan tradisi dengan migrasi warga Jinjiang ke Taiwan, pembentukan permukiman bernama Dongshi, dan pemindahan pemujaan 三公爷 dari 嘉应庙.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月十三开始举行数宫灯活动，连续三天进行相关仪式",
+          "daerah": "福建省泉州市晋江市东石镇与台湾嘉义县东石乡"
+        },
+        {
+          "kegiatan": "上一年新婚的新郎将新娘陪嫁的宫灯悬挂在三公宫内",
+          "daerah": "福建省晋江市东石镇及台湾嘉义县东石乡"
+        },
+        {
+          "kegiatan": "元宵午夜在三公宫集中公布台湾与当地的宫灯数量，并举行卜灯仪式",
+          "daerah": "福建省晋江市东石镇三公宫及台湾东石社区"
+        },
+        {
+          "kegiatan": "新郎在三公爷神位前掷茭杯，按仪式结果迎请红绣球灯回家",
+          "daerah": "福建省晋江市东石镇"
+        },
+        {
+          "kegiatan": "台湾东石乡亲派人回晋江祭祀三公爷、报送新婚宫灯数，再将两地统计结果互相传递",
+          "daerah": "福建省晋江市东石镇与台湾嘉义县东石乡"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghitungan lampion mengubah peristiwa keluarga—pernikahan dan pembentukan rumah tangga baru—menjadi informasi bersama yang dipertukarkan dua komunitas. Tradisi ini menegaskan ingatan akan kampung asal, hubungan kekerabatan lintas generasi, dan rasa keterhubungan meskipun dipisahkan laut.",
+      "variasi_daerah": "Tradisi ini secara khusus menghubungkan dua wilayah bernama Dongshi di Jinjiang, Fujian, dan Chiayi, Taiwan. Peran kedua komunitas dalam mengirimkan dan menghitung lampion saling melengkapi; jangan menggambarkannya sebagai ritual seragam di seluruh Fujian atau Taiwan."
+    }
+  ]
+}
