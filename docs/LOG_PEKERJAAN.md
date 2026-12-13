@@ -480,3 +480,26 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: 3b798d24516dac5fe66817f44ed0764a3282e30a. Blob final batch: 9026c666a7f56c577665e23f692702f6015f8498.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi struktur dan konsistensi bahasa tidak menggantikan evaluasi ahli budaya independen. Uraian ritual keagamaan dan kepercayaan ditulis secara deskriptif, tidak sebagai klaim khasiat atau fakta sejarah yang melampaui sumber.
+
+
+## 2026-12-13 — FT Batch 86 (FT-426–FT-430)
+- Setelah persetujuan pengguna, dibuat `FT/batch_86_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-426 祭祖习俗（徽州祠祭） — tradisi ritual leluhur Huizhou, dengan contoh praktik spesifik di Mashan dan Taoyuan, Qimen, Anhui.
+  - FT-427 庙会（丰都庙会） — 名山, Fengdu, Chongqing.
+  - FT-428 庙会（北山庙会） — Gunung Beishan, Kota Jilin, Jilin.
+  - FT-429 庙会（西山万寿宫庙会） — Istana Wanshou, Xishan, Xinjian, Nanchang, Jiangxi.
+  - FT-430 庙会（晋祠庙会） — Kompleks Jinci, Jinyuan, Taiyuan, Shanxi.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-426: https://www.ihchina.cn/art/detail/id/15225.html
+  - FT-427: https://www.ihchina.cn/project_details/15142.html
+  - FT-428: https://www.ihchina.cn/art/detail/id/15129.html
+  - FT-429: https://www.ihchina.cn/project_details/15133/
+  - FT-430: https://www.ihchina.cn/project_details/15120/
+- Penanggalan: seluruh entri memakai `tanggal_lunar: null` karena FT-426 memiliki beberapa musim dan hari ritual lokal; FT-427 tidak menetapkan tanggal tetap dan diselenggarakan tahunan/dua tahunan; FT-428 memiliki empat tanggal perayaan berbeda (四月初八、四月十八、四月二十八、五月十三); FT-429 merupakan masa ziarah 七月二十至九月初一 dengan pembukaan 八月初一; FT-430 dimulai 七月初一 dan hari utama 七月初二. Semua rincian tanggal dicantumkan dalam catatan masing-masing.
+- Makanan hanya dicatat jika sumber menyebut secara eksplisit: FT-426 mencatat米酒 di Mashan serta整羊 dan整猪 sebagai persembahan大祭 marga Chen di Taoyuan. FT-427–FT-430 menggunakan daftar makanan kosong.
+- Batas identitas: FT-426 adalah ritual leluhur klan Huizhou dengan variasi lokal yang ditunjukkan; FT-427 berpusat pada名山香会 Fengdu; FT-428 khusus kompleks kuil Gunung Beishan di Kota Jilin; FT-429 khusus Istana Wanshou Xishan dan tradisi penghormatan许逊; FT-430 khusus penghormatan邑姜 di圣母殿 dan opera di水镜台. Nama-nama yang sudah tercatat dalam inventaris atau batch sebelumnya tidak dipakai ulang.
+- Pemeriksaan anti-duplikasi dilakukan terhadap daftar induk relasi FT-001–FT-340 serta file batch 69–85. Pencocokan nama kandidat tidak menemukan kecocokan; batas pemeriksaan semantik tetap berlaku karena daftar induk merupakan indeks relasi, bukan pengganti audit budaya komparatif menyeluruh.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima ID berurutan FT-426–FT-430; setiap entri memiliki tiga contoh, tiga kata kunci, 4–6 kegiatan dengan lokasi, 1–3 tema, serta sumber primer. Pemeriksaan jumlah karakter Hanzi terhadap suku kata pinyin pada nama, contoh, dan kata kunci lulus untuk seluruh entri. Semua makanan memiliki daerah. Tidak ditemukan kesalahan struktur pada validasi ini.
+- Commit pembuatan file: `fbe621ddda680b3afb7d47c814636fa8aee49218`. Blob batch terverifikasi: `fd37636b3f3276fefaec35642c155e3deaffbae0`.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: penanggalan dan praktik dibatasi pada sumber resmi; legenda Tao tentang许逊 ditandai sebagai kepercayaan, bukan fakta sejarah. Daftar makanan tidak ditambah berdasarkan dugaan.
