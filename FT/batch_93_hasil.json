@@ -1,0 +1,449 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-461",
+      "kategori": "FT",
+      "hanzi": "扎崇节",
+      "hanzi_tradisional": null,
+      "pinyin": "zā chóng jié",
+      "arti_harfiah": "Festival pasar tembikar; 扎 berarti tembikar dan 崇 berarti pasar atau tempat perdagangan dalam penjelasan sumber setempat.",
+      "makna": "Perayaan perdagangan tradisional masyarakat Tibet di Kabupaten Aba, Sichuan, yang tumbuh dari pertemuan keagamaan dan pasar tembikar menjadi ruang perdagangan, pertukaran budaya, serta hiburan antardaerah.",
+      "asal_usul": "Menurut dokumentasi Balai Kebudayaan Kabupaten Aba, pada akhir masa Qianlong, pemimpin lokal 麦桑土官阿布萨 mengumpulkan masyarakat untuk membaca mantra. Pada bagian akhir pertemuan, berlangsung pacuan kuda, piknik, dan perdagangan. Pedagang tembikar dari wilayah sekitar kemudian memanfaatkan pertemuan itu untuk berdagang, sehingga berkembang menjadi 扎崇节. Uraian ini merupakan narasi sejarah lokal yang bersumber dari lembaga kebudayaan setempat.",
+      "contoh": [
+        {
+          "hanzi": "扎崇节是阿坝县传统商贸节日",
+          "pinyin": "zā chóng jié shì ā bà xiàn chuán tǒng shāng mào jié",
+          "id": "Zachong adalah festival perdagangan tradisional Kabupaten Aba."
+        },
+        {
+          "hanzi": "商人带着土陶来到市场",
+          "pinyin": "shāng rén dài zhe tǔ táo lái dào shì chǎng",
+          "id": "Para pedagang membawa tembikar ke pasar."
+        },
+        {
+          "hanzi": "节日期间人们举行赛马活动",
+          "pinyin": "jié rì qī jiān rén men jǔ xíng sài mǎ huó dòng",
+          "id": "Selama festival, masyarakat mengadakan pacuan kuda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "土陶",
+          "pinyin": "tǔ táo",
+          "id": "Tembikar atau keramik tanah liat."
+        },
+        {
+          "hanzi": "商贸",
+          "pinyin": "shāng mào",
+          "id": "Perdagangan dan kegiatan niaga."
+        },
+        {
+          "hanzi": "赛马会",
+          "pinyin": "sài mǎ huì",
+          "id": "Perlombaan atau pertemuan pacuan kuda."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berpusat di Kabupaten Aba, Prefektur Otonom Tibet dan Qiang Aba, Sichuan. Sumber sejarah lokal menyebut pertemuan awal berkaitan dengan bulan keempat hingga kelima kalender lunar Tibet, sedangkan tanggal pelaksanaan modern berubah-ubah: pernah diselenggarakan pada Juli dan September, dan rangkaian budaya modern dapat berlangsung lebih panjang. Karena tidak ada satu tanggal-hari lunar yang tetap untuk bentuk festival modern, tanggal_lunar diisi null. Jangan menyamakan kalender tradisional dengan jadwal pariwisata kontemporer.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "阿坝县文化馆《〖阿坝非遗〗扎崇节》 https://www.abxwhg.com/col.jsp?id=106；阿坝藏族羌族自治州人民政府《阿坝县扎崇文化旅游季启动 将持续到12月》 https://abazhou.gov.cn/abazhou/c101955/202306/ed656d0b39df456bae09e1749603e859.shtml；四川省非物质文化遗产名录项目公示 https://www.ihchina.cn/Uploads/File/2025/12/29/u6952094d15a0c.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber Balai Kebudayaan Kabupaten Aba mengaitkan awal pertemuan dengan kegiatan pembacaan mantra oleh masyarakat yang dihimpun pemimpin lokal. Cerita ini dicatat sebagai narasi sejarah lokal, bukan legenda yang telah dibuktikan secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行嘛呢经诵念和祈福活动",
+          "daerah": "四川省阿坝藏族羌族自治州阿坝县"
+        },
+        {
+          "kegiatan": "开展土陶器皿及其他商品交易",
+          "daerah": "四川省阿坝县"
+        },
+        {
+          "kegiatan": "举办赛马活动",
+          "daerah": "四川省阿坝县"
+        },
+        {
+          "kegiatan": "举行野餐和群众聚会",
+          "daerah": "四川省阿坝县"
+        },
+        {
+          "kegiatan": "开展摔跤、锅庄舞等民俗娱乐活动",
+          "daerah": "四川省阿坝县"
+        },
+        {
+          "kegiatan": "举办川甘青地区商贸交流和文化展示",
+          "daerah": "四川省阿坝县及川甘青交界地区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "扎崇节 memperlihatkan bagaimana pertemuan keagamaan, perdagangan, dan pergaulan lintas wilayah dapat berkembang bersama. Pasar bukan hanya tempat pertukaran barang, tetapi juga ruang pertemuan komunitas dari Sichuan, Gansu, dan Qinghai.",
+      "variasi_daerah": "Entri ini khusus membahas 扎崇节 di Kabupaten Aba, Sichuan. Jadwal dan bentuk acara modern dapat berubah mengikuti penyelenggaraan lokal; tidak digeneralisasikan sebagai festival seluruh masyarakat Tibet."
+    },
+    {
+      "id": "FT-462",
+      "kategori": "FT",
+      "hanzi": "若木纽节",
+      "hanzi_tradisional": null,
+      "pinyin": "ruò mù niǔ jié",
+      "arti_harfiah": "Festival Ruomuniu; istilah Jiarong yang dijelaskan sumber sebagai berkumpul dan makan bersama untuk merayakan hasil panen.",
+      "makna": "Perayaan panen tradisional masyarakat Tibet Jiarong di kawasan Miyaluo, Kabupaten Li, Sichuan. Festival menjadi kesempatan untuk bersyukur kepada gunung, mengenang kerja pertanian, memohon keselamatan dan panen baik, serta memperkuat hubungan antardesa.",
+      "asal_usul": "Sumber pemerintah Kabupaten Li mencatat若木纽 sebagai pertemuan tradisional masyarakat Jiarong yang berlangsung dua kali dalam setahun. Bentuk musim semi dikenal sebagai 仁古若木纽 atau festival melihat bunga, sedangkan bentuk musim gugur dikenal sebagai 党日若木纽. Waktu dan kegiatan rinci berbeda menurut desa dan kesibukan pertanian.",
+      "kata_kunci": [
+        {
+          "hanzi": "嘉绒藏族",
+          "pinyin": "jiā róng zàng zú",
+          "id": "Masyarakat Tibet Jiarong di kawasan Sichuan barat."
+        },
+        {
+          "hanzi": "敬山",
+          "pinyin": "jìng shān",
+          "id": "Ritual penghormatan kepada gunung."
+        },
+        {
+          "hanzi": "锅庄",
+          "pinyin": "guō zhuāng",
+          "id": "Tarian dan nyanyian komunal masyarakat Tibet."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi lokal di Miyaluo, Kabupaten Li, Prefektur Aba, Sichuan. Terdapat dua perayaan: 仁古若木纽 pada bulan kelima kalender lunar, biasanya pada musim bunga, dan 党日若木纽 pada bulan kesembilan atau kesepuluh kalender lunar, berkaitan dengan panen. Tanggal-hari ditentukan secara lokal dan dapat mengikuti kesibukan pertanian; karena itu tanggal_lunar diisi null. Jadwal festival pariwisata modern pada November tidak boleh dianggap sebagai tanggal tradisional yang berlaku universal.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "理县人民政府《历史上米亚罗地区的民族传统盛会》 https://www.ablixian.gov.cn/lxrmzf/c100135/202209/fbab4c7706984ba886b3b05e360ca70c.shtml；理县人民政府《红叶满山 藏乡欢歌——理县米亚罗镇若木纽节现场见闻》 https://www.ablixian.gov.cn/lxrmzf/c100050/202611/adcf8b1c6e1d45f081bc82cc066a3279.shtml；四川省非物质文化遗产名录项目公示 https://www.ihchina.cn/Uploads/File/2025/12/29/u6952094d15a0c.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi menjelaskan若木纽 sebagai tradisi perayaan panen dan penghormatan kepada gunung yang diwariskan masyarakat Jiarong. Tidak ditemukan satu legenda pendiri yang dapat dipastikan; karena itu entri tidak mengarang tokoh atau peristiwa asal-usul.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行敬山祈福仪式",
+          "daerah": "四川省阿坝州理县米亚罗镇及周边嘉绒藏族村寨"
+        },
+        {
+          "kegiatan": "举行赛马活动",
+          "daerah": "四川省理县米亚罗地区"
+        },
+        {
+          "kegiatan": "跳嘉绒锅庄舞",
+          "daerah": "四川省理县米亚罗地区"
+        },
+        {
+          "kegiatan": "演唱嘉绒藏族山歌",
+          "daerah": "四川省理县米亚罗地区"
+        },
+        {
+          "kegiatan": "村民与宾客共同庆祝丰收",
+          "daerah": "四川省理县米亚罗镇斯博果村等村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perayaan menghubungkan rasa syukur atas hasil kerja pertanian dengan penghormatan terhadap gunung dan alam. Kegiatan bersama juga memperkuat solidaritas desa dan pewarisan budaya Jiarong.",
+      "variasi_daerah": "Di kawasan Miyaluo terdapat bentuk musim semi 仁古若木纽 dan bentuk musim gugur 党日若木纽. Lama pertemuan, lokasi, dan tanggal tepat dapat berbeda antardesa. Acara modern yang digabungkan dengan festival daun merah atau wisata musim dingin merupakan penyelenggaraan kontemporer.",
+      "contoh": [
+        {
+          "hanzi": "若木纽节是嘉绒藏族的传统节庆",
+          "pinyin": "ruò mù niǔ jié shì jiā róng zàng zú de chuán tǒng jié qìng",
+          "id": "Festival Ruomuniu merupakan perayaan tradisional masyarakat Tibet Jiarong."
+        },
+        {
+          "hanzi": "村民在节日里祈求丰收",
+          "pinyin": "cūn mín zài jié rì lǐ qí qiú fēng shōu",
+          "id": "Warga desa memohon hasil panen yang baik selama festival."
+        },
+        {
+          "hanzi": "大家围在一起跳锅庄",
+          "pinyin": "dà jiā wéi zài yì qǐ tiào guō zhuāng",
+          "id": "Semua orang berkumpul dan menari Guozhuang."
+        }
+      ]
+    },
+    {
+      "id": "FT-463",
+      "kategori": "FT",
+      "hanzi": "藏族春耕仪式",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú chūn gēng yí shì",
+      "arti_harfiah": "Ritual musim semi masyarakat Tibet untuk memulai pembajakan dan penaburan benih.",
+      "makna": "Rangkaian adat pertanian masyarakat Tibet Jiarong di Prefektur Aba, Sichuan, yang mengatur kerja kolektif, urutan pembukaan lahan, doa, pemilihan pelaku utama, dan penaburan benih agar musim tanam berlangsung baik.",
+      "asal_usul": "Kantor Sejarah Daerah Prefektur Aba mendokumentasikan ritual春耕播种 masyarakat Jiarong. Persiapan dilakukan oleh kelompok satu desa alami; urutan keluarga yang mulai menabur mengikuti aturan turun-temurun. Keluarga pertama memilih hari baik melalui ramalan dan mengadakan pembacaan doa. Sumber yang tersedia menjelaskan praktik setempat, bukan satu asal-usul tunggal untuk seluruh masyarakat Tibet.",
+      "kata_kunci": [
+        {
+          "hanzi": "春耕",
+          "pinyin": "chūn gēng",
+          "id": "Pekerjaan pertanian pada awal musim semi."
+        },
+        {
+          "hanzi": "撒种人",
+          "pinyin": "sǎ zhǒng rén",
+          "id": "Orang yang mendapat tugas menabur benih."
+        },
+        {
+          "hanzi": "祈年",
+          "pinyin": "qí nián",
+          "id": "Ritual doa untuk memohon tahun pertanian yang baik."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber pemerintah daerah menjelaskan praktik 嘉绒藏族春耕仪式 terutama di kawasan budaya Jiarong, dengan contoh rinci dari Maerkang; daftar proyek warisan budaya takbenda Provinsi Sichuan juga mencatat 藏族春耕仪式 untuk Kabupaten Xiaojin. Keduanya tidak boleh dianggap sebagai satu tata ritual seragam. Waktu pelaksanaan mengikuti kesiapan musim tanam dan penentuan hari baik lokal, bukan tanggal kalender lunar yang tetap; tanggal_lunar diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "阿坝藏族羌族自治州地方志办公室《嘉绒藏族春耕仪式》 https://dfzb.abazhou.gov.cn/abzdfsbgs/c104048/202112/f3898c4340604db784082edddee4ec92.shtml；阿坝州人民政府《阿坝州文化体育和旅游局关于推荐申报第六批省级非物质文化遗产名录项目的公示》 https://abazhou.gov.cn/abazhou/c109755/202206/c213f4b76bb54609bc2c23acde24fdb3.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber sejarah daerah mengaitkan masuknya unsur ritual Buddhis Tibet dengan penyebaran agama Buddha di kawasan Jiarong sejak abad kedelapan hingga periode perkembangan berikutnya. Ini menjelaskan lapisan sejarah keagamaan dalam praktik pertanian, bukan bukti bahwa seluruh unsur ritual bermula pada satu tanggal tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由自然村组成协作单位并按传统顺序安排播种",
+          "daerah": "四川省阿坝州嘉绒藏族地区，地方志详述马尔康一带"
+        },
+        {
+          "kegiatan": "首户择吉日并举行诵经祈年仪式",
+          "daerah": "四川省阿坝州嘉绒藏族村寨"
+        },
+        {
+          "kegiatan": "在种子簸箕上绘制日月星辰、万字格和寿字等吉祥图案",
+          "daerah": "四川省阿坝州嘉绒藏族村寨"
+        },
+        {
+          "kegiatan": "由撒种人、耕地者、牵牛人和背种子者分工完成播种",
+          "daerah": "四川省阿坝州嘉绒藏族村寨"
+        },
+        {
+          "kegiatan": "完成播种后诵念下种经和耕种吉祥词",
+          "daerah": "四川省阿坝州嘉绒藏族村寨"
+        },
+        {
+          "kegiatan": "参与者撒糌粑等物并举行祈求丰收的仪式",
+          "daerah": "四川省阿坝州嘉绒藏族村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual memperlihatkan bahwa pertanian dipahami sebagai kerja bersama yang membutuhkan keteraturan, pembagian tanggung jawab, pengetahuan lokal, dan harapan kolektif. Unsur doa dan simbol keberuntungan menyatukan hubungan manusia, tanah, hewan pekerja, dan komunitas.",
+      "variasi_daerah": "Praktik yang terdokumentasi berasal dari masyarakat Jiarong di Prefektur Aba dan tidak mewakili seluruh kelompok Tibet. Sumber sejarah daerah memberi uraian rinci untuk Maerkang; wilayah Jiarong lebih luas mencakup Maerkang, Li, Xiaojin, Jinchuan, Danba, dan kawasan terkait, tetapi rincian ritual dapat berbeda.",
+      "contoh": [
+        {
+          "hanzi": "春耕仪式按照村寨传统举行",
+          "pinyin": "chūn gēng yí shì àn zhào cūn zhài chuán tǒng jǔ xíng",
+          "id": "Ritual musim tanam dilaksanakan menurut tradisi desa."
+        },
+        {
+          "hanzi": "撒种人负责播下第一批种子",
+          "pinyin": "sǎ zhǒng rén fù zé bō xià dì yī pī zhǒng zi",
+          "id": "Penabur benih bertugas menaburkan kelompok benih pertama."
+        },
+        {
+          "hanzi": "村民共同祈求五谷丰登",
+          "pinyin": "cūn mín gòng tóng qí qiú wǔ gǔ fēng dēng",
+          "id": "Warga desa bersama-sama memohon hasil panen melimpah."
+        }
+      ]
+    },
+    {
+      "id": "FT-464",
+      "kategori": "FT",
+      "hanzi": "四姑娘山朝山会",
+      "hanzi_tradisional": null,
+      "pinyin": "sì gū niáng shān cháo shān huì",
+      "arti_harfiah": "Pertemuan ziarah dan penghormatan kepada Gunung Empat Gadis.",
+      "makna": "Perayaan tahunan masyarakat Tibet Jiarong di Kabupaten Xiaojin, Sichuan, yang berpusat pada penghormatan terhadap gunung suci Sigula (斯古拉), doa keselamatan, dan kesejahteraan desa.",
+      "asal_usul": "Menurut tradisi lisan setempat yang dicatat pengelola kawasan dan pemerintah Kabupaten Xiaojin, empat puncak gunung dikaitkan dengan kisah empat perempuan yang berubah menjadi gunung ketika menahan banjir. Kisah tersebut merupakan legenda lokal. Upacara朝山会 menjadi bentuk penghormatan kepada gunung suci dan permohonan agar desa aman serta hasil pertanian baik.",
+      "kata_kunci": [
+        {
+          "hanzi": "朝山会",
+          "pinyin": "cháo shān huì",
+          "id": "Pertemuan ziarah atau upacara penghormatan kepada gunung."
+        },
+        {
+          "hanzi": "朝山坪",
+          "pinyin": "cháo shān píng",
+          "id": "Padang terbuka tempat upacara ziarah gunung berlangsung."
+        },
+        {
+          "hanzi": "煨桑",
+          "pinyin": "wēi sāng",
+          "id": "Ritual membakar ranting atau bahan harum sebagai persembahan doa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Diselenggarakan di 朝山坪 dalam kawasan Gunung Siguniang, Kabupaten Xiaojin, Prefektur Aba, Sichuan. Tanggal tradisionalnya 正月? no: 五月初四 (hari keempat bulan kelima kalender lunar Tiongkok). Beberapa program wisata modern dapat berlangsung lebih dari satu hari, tetapi tanggal inti yang tercatat adalah 五月初四.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "四姑娘山地质公园官方网站《公园文化资源》 https://www.sgnsgeopark.cn/resource/culture；四姑娘山地质公园官方网站《文旅盛宴！四姑娘山朝山会今日举行！》 https://www.sgnsgeopark.cn/trends/news/335-2023-06-21-17-38-22；小金县人民政府《四川阿坝“端午祭”系活动列启幕 小金传统朝山会引游客关注》 https://xiaojin.gov.cn/xjxrmzf/c100133/201705/37054f16ad3646fdb95599edbb759b23.shtml",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初四",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda setempat mengisahkan empat perempuan yang mengorbankan diri untuk menahan banjir dan kemudian berubah menjadi empat puncak gunung. Ini dicatat sebagai tradisi lisan masyarakat, bukan sejarah geologis atau peristiwa yang dapat diverifikasi secara literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "藏族群众身着节日盛装前往朝山坪",
+          "daerah": "四川省阿坝州小金县四姑娘山朝山坪"
+        },
+        {
+          "kegiatan": "举行煨桑、诵经和祭拜斯古拉神山仪式",
+          "daerah": "四川省阿坝州小金县四姑娘山朝山坪"
+        },
+        {
+          "kegiatan": "向神山敬献哈达并撒放龙达祈福",
+          "daerah": "四川省阿坝州小金县四姑娘山朝山坪"
+        },
+        {
+          "kegiatan": "群众绕山祈福并祈求风调雨顺",
+          "daerah": "四川省阿坝州小金县四姑娘山地区"
+        },
+        {
+          "kegiatan": "举行嘉绒锅庄歌舞展演",
+          "daerah": "四川省阿坝州小金县四姑娘山朝山坪"
+        },
+        {
+          "kegiatan": "开展赛马、摔跤等民间体育活动",
+          "daerah": "四川省阿坝州小金县四姑娘山地区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "青稞酒",
+          "pinyin": "qīng kē jiǔ",
+          "id": "Minuman fermentasi jelai dataran tinggi yang dibawa sebagai bekal atau konsumsi perayaan.",
+          "daerah": "四川省阿坝州小金县四姑娘山地区"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "Makanan tepung jelai panggang yang disebut dalam uraian kegiatan setempat.",
+          "daerah": "四川省阿坝州小金县四姑娘山地区"
+        }
+      ],
+      "makna_filosofis": "Gunung diperlakukan sebagai pusat spiritual dan pelindung komunitas. Ziarah bersama menegaskan rasa syukur, penghormatan kepada alam, serta harapan akan keselamatan desa dan keberlanjutan kehidupan.",
+      "variasi_daerah": "Entri ini khusus pada tradisi朝山会 masyarakat Jiarong di Gunung Siguniang, Xiaojin. Jangan disamakan dengan upacara ziarah gunung lain di kawasan Tibet yang memiliki tanggal, legenda, dan tata ritual berbeda.",
+      "contoh": [
+        {
+          "hanzi": "每年五月初四举行朝山会",
+          "pinyin": "měi nián wǔ yuè chū sì jǔ xíng cháo shān huì",
+          "id": "Pertemuan ziarah gunung diselenggarakan setiap tanggal empat bulan kelima kalender lunar."
+        },
+        {
+          "hanzi": "村民来到朝山坪祭拜神山",
+          "pinyin": "cūn mín lái dào cháo shān píng jì bài shén shān",
+          "id": "Warga desa datang ke Padang Ziarah untuk menghormati gunung suci."
+        },
+        {
+          "hanzi": "大家祈求村寨平安和丰收",
+          "pinyin": "dà jiā qí qiú cūn zhài píng ān hé fēng shōu",
+          "id": "Semua orang memohon keselamatan desa dan hasil panen yang baik."
+        }
+      ]
+    },
+    {
+      "id": "FT-465",
+      "kategori": "FT",
+      "hanzi": "合江开秧门习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "hé jiāng kāi yāng mén xí sú",
+      "arti_harfiah": "Adat membuka pintu bibit padi di Hejiang, yaitu penanda dimulainya pemindahan bibit dan pekerjaan tanam padi.",
+      "makna": "Tradisi pertanian masyarakat Kabupaten Hejiang, Luzhou, Sichuan, yang menandai dimulainya musim pemindahan bibit padi melalui seruan pembukaan, pengangkutan bibit, nyanyian, dan gerakan simbolis memulai penanaman.",
+      "asal_usul": "Tradisi开秧门 tumbuh dari siklus pertanian padi di Hejiang, daerah yang dikenal memulai penanaman relatif awal di Sichuan. Kegiatan ini menandai dimulainya pekerjaan pemindahan bibit secara kolektif. Sumber kontemporer mendokumentasikan pelaksanaan dan pengakuannya sebagai proyek warisan budaya takbenda tingkat provinsi, tetapi tidak menetapkan satu tokoh atau tahun pendirian.",
+      "kata_kunci": [
+        {
+          "hanzi": "开秧门",
+          "pinyin": "kāi yāng mén",
+          "id": "Ritual atau penanda dimulainya pemindahan bibit padi."
+        },
+        {
+          "hanzi": "秧苗",
+          "pinyin": "yāng miáo",
+          "id": "Bibit padi yang telah disemai dan siap dipindahkan."
+        },
+        {
+          "hanzi": "插秧",
+          "pinyin": "chā yāng",
+          "id": "Kegiatan menanam bibit padi di sawah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berasal dari Kabupaten Hejiang, Kota Luzhou, Sichuan; salah satu pelaksanaan yang terdokumentasi berlangsung di Desa Douli, Kota Baimi. Tradisi mengikuti kalender kerja pertanian dan umumnya berlangsung sekitar 春分 (ekuinoks musim semi), bukan tanggal lunar tertentu. Kegiatan pemerintah modern dapat dijadwalkan pada tanggal sipil tertentu; tanggal_lunar diisi null agar tanggal acara kontemporer tidak dianggap sebagai tanggal tradisional tetap.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "四川文明网《泸州合江“开秧门”习俗！“天府粮仓”拉开水稻生产序幕》 https://www.scwmw.cn/zbsc/lz/202603/t20260318_1390876.htm；四川在线《合江开秧门！“天府粮仓”拉开水稻生产序幕》 https://sichuan.scol.com.cn/ggxw/202603/83223864.html；四川省非物质文化遗产名录项目公示 https://www.ihchina.cn/Uploads/File/2025/12/29/u6952094d15a0c.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "约3月中下旬（春分前后）",
+      "asal_usul_legenda": "Tidak ditemukan legenda pendiri atau kisah asal-usul tunggal dalam sumber resmi yang diperiksa. Entri membatasi uraian pada fungsi tradisi dalam siklus pertanian padi dan dokumentasi pelaksanaannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "以吆喝声宣布开秧门并启动水稻移栽",
+          "daerah": "四川省泸州市合江县白米镇"
+        },
+        {
+          "kegiatan": "村民肩挑秧苗进入田间",
+          "daerah": "四川省泸州市合江县白米镇斗笠村"
+        },
+        {
+          "kegiatan": "传承人演唱开秧门民俗歌谣和高腔山歌",
+          "daerah": "四川省泸州市合江县"
+        },
+        {
+          "kegiatan": "干部群众共同举行抛秧头仪式",
+          "daerah": "四川省泸州市合江县白米镇斗笠村"
+        },
+        {
+          "kegiatan": "开展人工插秧、机插秧和农技比赛",
+          "daerah": "四川省泸州市合江县"
+        },
+        {
+          "kegiatan": "举行摸鱼捉鸭、农谚猜谜等农趣活动",
+          "daerah": "四川省泸州市合江县"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "开秧门 menandai peralihan dari persiapan menuju kerja tanam yang sesungguhnya. Seruan, nyanyian, dan kerja bersama mengubah pekerjaan pertanian menjadi peristiwa komunal yang menyatukan pengetahuan lokal, harapan panen, dan solidaritas warga.",
+      "variasi_daerah": "Entri ini khusus pada kebiasaan Hejiang di Luzhou, Sichuan. Bentuk acara publik kontemporer dapat menambahkan perlombaan pertanian dan kegiatan wisata, tetapi unsur tersebut tidak otomatis menjadi bagian dari ritual tradisional di semua desa.",
+      "contoh": [
+        {
+          "hanzi": "合江每年春分前后开秧门",
+          "pinyin": "hé jiāng měi nián chūn fēn qián hòu kāi yāng mén",
+          "id": "Hejiang membuka musim pemindahan bibit padi setiap tahun sekitar ekuinoks musim semi."
+        },
+        {
+          "hanzi": "村民挑着秧苗走进田间",
+          "pinyin": "cūn mín tiāo zhe yāng miáo zǒu jìn tián jiān",
+          "id": "Warga desa memikul bibit padi menuju sawah."
+        },
+        {
+          "hanzi": "大家唱着山歌祈求丰收",
+          "pinyin": "dà jiā chàng zhe shān gē qí qiú fēng shōu",
+          "id": "Semua orang menyanyikan lagu pegunungan sambil memohon panen yang baik."
+        }
+      ]
+    }
+  ]
+}
