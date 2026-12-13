@@ -624,3 +624,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan batch: 03d36eacd07a17e050221a856b79f8d0c2e5127d. Blob final terverifikasi setelah fetch ulang: 427d2d8e64a3c266f5c7a9fc7259c6e2c7aa81dc.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Catatan mutu: narasi legenda dan kepercayaan diatribusikan kepada sumber; klaim sejarah dibatasi pada uraian sumber resmi. Validasi teknis tidak menggantikan penilaian ahli budaya independen.
+
+## 2026-12-13 — FT Batch 92 dibuat dan diverifikasi
+- Setelah pengguna menyetujui lima kandidat, dibuat `FT/batch_92_hasil.json` dengan ID FT-456–FT-460: 小榄菊花会, 蚂拐节 (nama proyek resmi: 壮族蚂虫另节), 苗族系列坡会群, 洛阳牡丹花会, dan 瑶族盘王节还盘王愿.
+- Sumber utama seluruh entri berasal dari portal resmi 中国非物质文化遗产网. FT-460 memakai halaman khusus Zixing, Hunan, bukan uraian umum Festival Panwang dari daerah lain.
+- Penanggalan konservatif: 小榄菊花会 tidak memiliki tanggal tetap; 蚂拐节 dan 苗族系列坡会群 memakai rentang hari lunar sehingga `tanggal_lunar:null`; 洛阳牡丹花会 mengikuti rentang 15–25 April sekitar 谷雨 sehingga `tanggal_lunar:null`; FT-460 memakai tanggal tetap 农历十月十六.
+- Tidak ada makanan khas yang dimasukkan karena halaman sumber yang dipakai tidak secara eksplisit menetapkan makanan festival sebagai makanan khas. Semua lima entri memiliki enam kegiatan berlokasi, tiga contoh, dan tiga kata kunci.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima ID FT-456–FT-460; seluruh contoh/kata kunci berjumlah tiga; seluruh kegiatan berjumlah enam; jumlah karakter Hanzi dan suku kata pinyin cocok pada judul, contoh, dan kata kunci; tema diperiksa terhadap taksonomi yang disetujui.
+- File dibuat pada commit `4f048f4a56a7a2e48064bef8c47cd51607c232a0`, kemudian tema diselaraskan pada commit `a8c7a6c1eaedd386b14c5f599ab18bb29959f380`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch terdahulu, atau repo `mandarin_app`.
+- Status: **Batch 92 selesai di cabang kerja dan menunggu pemeriksaan isi/evaluasi berikutnya.**
