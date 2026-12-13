@@ -425,3 +425,25 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan data: ec9964f61493812548c4d54f08cf4ca11f915d82. Commit koreksi tema: 754543f301226f23f10a9ee112d8d4a6e9cb3bbd. Blob final batch: 497ee39fd69015369298b7b005a0ead991bcd46c.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Narasi mengenai tokoh, tradisi dan kepercayaan dibatasi pada keterangan sumber resmi; pandangan tradisi setempat tidak disajikan sebagai fakta historis yang melampaui bukti.
+
+
+## 2026-12-13 — FT Batch 84 (FT-416–FT-420)
+- Setelah persetujuan pengguna, dibuat `FT/batch_84_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-416 庙会（丫髻山庙会） — Gunung Yaji, Liujiadian, Pinggu, Beijing.
+  - FT-417 庙会（圣堂庙会） — Kuil Shengtang dan kawasan Danau Yangcheng, Xiangcheng, Suzhou, Jiangsu.
+  - FT-418 民间信俗（六十棵榆树祭） — 榆树壕, Bayan Xili Gacha, Chengchuan, Otog Qian Banner, Ordos, Mongolia Dalam.
+  - FT-419 民间信俗（小白龙信俗） — Lüxiang, Jinshan, Shanghai.
+  - FT-420 庙会（上海龙华庙会） — Kuil Longhua, Xuhui, Shanghai.
+- Sumber primer seluruh entri adalah laman proyek resmi 中国非物质文化遗产网:
+  - FT-416: https://www.ihchina.cn/project_details/23879.html
+  - FT-417: https://www.ihchina.cn/project_details/23881.html
+  - FT-418: https://www.ihchina.cn/project_details/23888.html
+  - FT-419: https://www.ihchina.cn/project_details/23889.html
+  - FT-420: https://www.ihchina.cn/project_details/15122.html
+- Penanggalan: FT-416 null karena sumber mencatat perubahan jadwal historis (Ming: 四月十八 sebagai hari utama; awal Qing: 四月初一至二十); FT-417 null karena puncak arak-arakan disebut 三月廿七至廿八 sedangkan keseluruhan会期 tiga hari; FT-418 五月初三; FT-419 三月初三; FT-420 null karena tanggal tradisional berubah dari 三月初三 menjadi 三月十五 pada masa Qing dan pelaksanaan modern umumnya 清明前后.
+- Makanan hanya dicatat bila sumber resmi menyebut nama yang jelas: FT-418 mencatat 羊背子、奶食品、饼子 sebagai persembahan; FT-419 白龙糕; FT-420 龙华羊肉、龙华五香豆、龙华豆腐干、龙华素斋. FT-416 dan FT-417 memakai daftar makanan kosong karena sumber tidak menetapkan nama makanan khas tertentu.
+- Batas cakupan anti-duplikasi: FT-416 berfokus pada Gunung Yaji dan信仰碧霞元君, tidak digabung dengan妙峰山庙会; FT-417 berpusat pada东岳大帝 dan jaringan desa Danau Yangcheng, berbeda dari FT-415 绍兴舜王庙会; FT-418 adalah ritual kelompok pohon elm 榆树壕, bukan ritual penghormatan alam secara umum; FT-419 dibatasi pada komunitas吕巷 dan legenda小白龙, bukan festival naga umum; FT-420 adalah tradisi perkotaan Kuil Longhua, dengan perpaduan upacara Buddha, perdagangan musim semi, kuliner, dan hiburan.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-416–FT-420; setiap entri memiliki tiga contoh, tiga kata kunci, 4–6 kegiatan dengan lokasi; jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, dan kata kunci; setiap makanan memiliki daerah; semua entri memiliki URL sumber resmi; jumlah tema per entri 1–3. Validasi teknis lulus.
+- Commit pembuatan file: `6bddb11e8f35745e53002a5fa4148cc305f42d19`. Blob final: `28526a936c535eb5f11f0123b6b4836b4f59f7fd`.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: legenda pohon elm dan naga putih ditandai sebagai versi populer/tradisi lokal, bukan fakta sejarah yang telah dibuktikan. Untuk FT-416 dan FT-420, tanggal historis tidak dipaksakan menjadi satu tanggal lunar tetap.
