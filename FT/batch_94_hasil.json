@@ -1,0 +1,412 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-466",
+      "kategori": "FT",
+      "hanzi": "武侯祠成都大庙会",
+      "hanzi_tradicional": null,
+      "pinyin": "wǔ hóu cí chéng dū dà miào huì",
+      "arti_harfiah": "Pekan raya besar Tahun Baru di Kuil Wuhou, Chengdu.",
+      "makna": "Pekan budaya Tahun Baru yang berpusat di 武侯祠. Tradisi 游喜神方, yakni mengunjungi tempat yang dipercaya membawa keberuntungan pada awal tahun, menjadi salah satu akar budayanya.",
+      "asal_usul": "Museum Kuil Wuhou mencatat kebiasaan masyarakat Chengdu mengunjungi 武侯祠 pada hari pertama Tahun Baru Imlek untuk 游喜神方. Kegiatan kontemporer berkembang menjadi pekan raya dengan pameran, pertunjukan, dan pasar tematik; program modern dapat berubah tiap tahun.",
+      "contoh": [
+        {
+          "hanzi": "春节期间武侯祠举办大庙会",
+          "pinyin": "chūn jié qī jiān wǔ hóu cí jǔ bàn dà miào huì",
+          "id": "Selama Tahun Baru Imlek, Kuil Wuhou menyelenggarakan pekan raya besar."
+        },
+        {
+          "hanzi": "许多游客来这里感受成都年味",
+          "pinyin": "xǔ duō yóu kè lái zhè lǐ gǎn shòu chéng dū nián wèi",
+          "id": "Banyak pengunjung datang merasakan suasana Tahun Baru khas Chengdu."
+        },
+        {
+          "hanzi": "庙会期间有传统文化展演",
+          "pinyin": "miào huì qī jiān yǒu chuán tǒng wén huà zhǎn yǎn",
+          "id": "Selama pekan raya ada pementasan budaya tradisional。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "游喜神方",
+          "pinyin": "yóu xǐ shén fāng",
+          "id": "Kebiasaan mengunjungi tempat yang dipercaya membawa keberuntungan."
+        },
+        {
+          "hanzi": "春节",
+          "pinyin": "chūn jié",
+          "id": "Tahun Baru Imlek."
+        },
+        {
+          "hanzi": "庙会",
+          "pinyin": "miào huì",
+          "id": "Keramaian atau pekan raya yang berkaitan dengan kuil."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "waktu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berlokasi di 武侯祠, Chengdu, Sichuan. Jadwal modern mengikuti kalender acara Tahun Baru Imlek dan tidak selalu identik dengan satu hari tradisional; tanggal_lunar null. Jangan samakan jadwal program tahunan dengan tanggal asal 游喜神方.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "成都武侯祠博物馆《武侯祠春节文化活动/游喜神方》 https://www.wuhouci.net.cn/about-events/655678359333769216；四川在线 https://sichuan.scol.com.cn/ggxw/202501/82891816.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "游喜神方 merupakan tradisi rakyat mengunjungi tempat yang diasosiasikan dengan 喜神 pada awal tahun. Ini catatan kepercayaan masyarakat, bukan klaim bahwa keberuntungan dapat dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月初一前往武侯祠游喜神方",
+          "daerah": "四川省成都市武侯祠"
+        },
+        {
+          "kegiatan": "参观三国历史文化展览",
+          "daerah": "四川省成都市武侯祠"
+        },
+        {
+          "kegiatan": "观看传统艺术和民俗表演",
+          "daerah": "四川省成都市武侯祠"
+        },
+        {
+          "kegiatan": "参加新春主题文化体验",
+          "daerah": "四川省成都市武侯祠"
+        },
+        {
+          "kegiatan": "逛新春主题市集",
+          "daerah": "四川省成都市武侯祠"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kunjungan awal tahun mencerminkan harapan akan keselamatan, keberuntungan, dan kebersamaan. Pekan raya modern memperluasnya menjadi ruang belajar sejarah dan merayakan identitas kota.",
+      "variasi_daerah": "Khusus pekan raya Tahun Baru di 武侯祠, Chengdu; program kontemporer berubah tiap tahun dan tidak mewakili semua 庙会 di Sichuan."
+    },
+    {
+      "id": "FT-467",
+      "kategori": "FT",
+      "hanzi": "米易傈僳族敬树祈福习俗",
+      "hanzi_tradicional": null,
+      "pinyin": "mǐ yì lì sù zú jìng shù qí fú xí sú",
+      "arti_harfiah": "Adat masyarakat Lisu di Miyi untuk menghormati pohon dan memohon berkah.",
+      "makna": "Praktik tradisional masyarakat Lisu di Kabupaten Miyi, Panzhihua, yang menempatkan pohon tertentu sebagai bagian penting kepercayaan setempat dan mengadakan penghormatan serta doa bagi keselamatan dan kesejahteraan.",
+      "asal_usul": "Daftar proyek warisan budaya takbenda provinsi Sichuan mencantumkan 米易傈僳族敬树祈福习俗. Uraian publik menyebut penghormatan terhadap roh pohon dan upacara pada hari baik yang dipilih pemimpin ritual. Karena dokumentasi primer terperinci belum ditemukan, rincian tata upacara dan mitologi tidak direka.",
+      "contoh": [
+        {
+          "hanzi": "米易傈僳族保留敬树祈福的传统",
+          "pinyin": "mǐ yì lì sù zú bǎo liú jìng shù qí fú de chuán tǒng",
+          "id": "Masyarakat Lisu di Miyi mempertahankan tradisi menghormati pohon dan memohon berkah."
+        },
+        {
+          "hanzi": "举行仪式的日期由当地择定",
+          "pinyin": "jǔ xíng yí shì de rì qī yóu dāng dì zé dìng",
+          "id": "Tanggal upacara ditentukan secara lokal."
+        },
+        {
+          "hanzi": "人们通过祈福表达敬畏自然",
+          "pinyin": "rén men tōng guò qí fú biǎo dá jìng wèi zì rán",
+          "id": "Masyarakat mengungkapkan rasa hormat kepada alam melalui doa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敬树",
+          "pinyin": "jìng shù",
+          "id": "Menghormati pohon."
+        },
+        {
+          "hanzi": "祈福",
+          "pinyin": "qí fú",
+          "id": "Memohon berkah atau keselamatan."
+        },
+        {
+          "hanzi": "傈僳族",
+          "pinyin": "lì sù zú",
+          "id": "Kelompok etnis Lisu."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berkaitan dengan komunitas Lisu di Kabupaten Miyi, Panzhihua, Sichuan. Pelaksanaan disebut mengikuti hari baik pilihan lokal, bukan tanggal lunar tetap. Keyakinan sedang karena rincian yang tersedia masih bertumpu pada sumber sekunder.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "《四川省第七批省级非物质文化遗产代表性项目名录》 https://www.ihchina.cn/Uploads/File/2025/12/29/u6952094d15a0c.pdf；Sohu·四川城市报道, 2026-01-20 https://www.sohu.com/a/976635321_122554784",
+      "keyakinan": "sedang",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber sekunder menyebut kepercayaan terhadap roh pohon. Belum ditemukan sumber primer yang cukup untuk menelusuri narasi asal-usul atau tokoh pendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择具有象征意义的树木加以敬奉",
+          "daerah": "四川省攀枝花市米易县傈僳族社区"
+        },
+        {
+          "kegiatan": "由当地仪式主持者择定吉日",
+          "daerah": "四川省攀枝花市米易县傈僳族社区"
+        },
+        {
+          "kegiatan": "举行敬树和祈福仪式",
+          "daerah": "四川省攀枝花市米易县傈僳族社区"
+        },
+        {
+          "kegiatan": "表达对自然和生命的敬重",
+          "daerah": "四川省攀枝花市米易县傈僳族社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Praktik ini memperlihatkan hubungan simbolis komunitas dengan lingkungan alam. Makna penghormatan terhadap pohon dapat dijelaskan sebagai ekspresi rasa hormat dan harapan kesejahteraan, tanpa menggeneralisasikannya kepada seluruh masyarakat Lisu.",
+      "variasi_daerah": "Terbatas pada tradisi Lisu di Miyi; sumber yang tersedia belum cukup membandingkan variasi antardesa."
+    },
+    {
+      "id": "FT-468",
+      "kategori": "FT",
+      "hanzi": "木雅婚俗",
+      "hanzi_tradicional": null,
+      "pinyin": "mù yǎ hūn sú",
+      "arti_harfiah": "Adat perkawinan masyarakat Muya.",
+      "makna": "Rangkaian adat perkawinan masyarakat Muya di kawasan Yajiang, Ganzi, Sichuan, yang melibatkan penjajakan pasangan, konsultasi keluarga, pertimbangan kecocokan menurut adat, dan upacara dengan unsur berkuda serta lantunan syair atau tuturan panjang.",
+      "asal_usul": "Dokumentasi 方志四川 dari Sichuan Provincial Gazetteer Office menguraikan tata perkawinan masyarakat Muya di tepian timur Sungai Yalong. Ringkasan ini tidak menganggap semua komunitas Muya menjalankan setiap tahap dengan bentuk seragam.",
+      "contoh": [
+        {
+          "hanzi": "木雅婚俗体现了当地的文化传统",
+          "pinyin": "mù yǎ hūn sú tǐ xiàn le dāng dì de wén huà chuán tǒng",
+          "id": "Adat perkawinan Muya mencerminkan tradisi budaya setempat."
+        },
+        {
+          "hanzi": "婚事通常需要双方家庭商议",
+          "pinyin": "hūn shì tōng cháng xū yào shuāng fāng jiā tíng shāng yì",
+          "id": "Urusan perkawinan biasanya memerlukan pembicaraan kedua keluarga."
+        },
+        {
+          "hanzi": "婚礼中保留了传统歌辞",
+          "pinyin": "hūn lǐ zhōng bǎo liú le chuán tǒng gē cí",
+          "id": "Upacara perkawinan mempertahankan syair tradisional。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "婚俗",
+          "pinyin": "hūn sú",
+          "id": "Adat dan kebiasaan perkawinan."
+        },
+        {
+          "hanzi": "说亲",
+          "pinyin": "shuō qīn",
+          "id": "Proses menjajaki atau membicarakan lamaran."
+        },
+        {
+          "hanzi": "婚礼",
+          "pinyin": "hūn lǐ",
+          "id": "Upacara perkawinan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Merujuk pada komunitas Muya di Kabupaten Yajiang, Prefektur Ganzi, Sichuan, terutama tepian timur Sungai Yalong. Ini adat perkawinan, bukan festival bertanggal; tanggal diisi null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "方志四川（四川省地方志工作办公室）《木雅人的婚俗》 https://m.thepaper.cn/newsDetail_forward_9355610；雅江县政府文化资料 https://www.yajiang.gov.cn/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menjelaskan praktik perkawinan sebagai adat komunitas, bukan legenda asal-usul. Tidak ditambahkan cerita pendirian yang tidak terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "通过亲友和家庭开展说亲与择偶",
+          "daerah": "四川省甘孜州雅江县木雅社区"
+        },
+        {
+          "kegiatan": "双方家庭商议婚事和相关礼节",
+          "daerah": "四川省甘孜州雅江县木雅社区"
+        },
+        {
+          "kegiatan": "依照地方习俗考察婚配是否合适",
+          "daerah": "四川省甘孜州雅江县木雅社区"
+        },
+        {
+          "kegiatan": "迎亲队伍骑马前往迎接新娘",
+          "daerah": "四川省甘孜州雅江县木雅社区"
+        },
+        {
+          "kegiatan": "婚礼中吟诵传统歌辞和长篇祝词",
+          "daerah": "四川省甘孜州雅江县木雅社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perkawinan bukan hanya hubungan dua individu, tetapi juga perundingan dan ikatan antarkeluarga. Syair dan prosesi tradisional menjaga ingatan budaya komunitas.",
+      "variasi_daerah": "Tata cara berbeda menurut keluarga dan komunitas; unsur berkuda dan lantunan syair bukan kewajiban universal."
+    },
+    {
+      "id": "FT-469",
+      "kategori": "FT",
+      "hanzi": "川兴大蜡会",
+      "hanzi_tradicional": null,
+      "pinyin": "chuān xīng dà là huì",
+      "arti_harfiah": "Perayaan lilin besar di Chuanxing.",
+      "makna": "Perayaan rakyat di Chuanxing, Xichang, Liangshan, Sichuan, yang dikenal melalui arak-arakan lilin besar berhias, kegiatan doa, dan pertunjukan rakyat pada awal tahun lunar.",
+      "asal_usul": "Gazetteer Sichuan mencatat perayaan 川兴大蜡会 pada hari kedelapan bulan pertama lunar, termasuk arak-arakan lilin dan kunjungan ke Dongshan Temple. Sumber lokal kontemporer juga mendokumentasikan prosesi dan doa. Klaim usia tradisi yang sangat panjang tidak dipastikan tanpa bukti sejarah yang memadai.",
+      "contoh": [
+        {
+          "hanzi": "川兴大蜡会在正月初八举行",
+          "pinyin": "chuān xīng dà là huì zài zhēng yuè chū bā jǔ xíng",
+          "id": "Perayaan Lilin Besar Chuanxing diselenggarakan pada hari kedelapan bulan pertama lunar."
+        },
+        {
+          "hanzi": "人们抬着装饰精美的大蜡游行",
+          "pinyin": "rén men tái zhe zhuāng shì jīng měi de dà là yóu xíng",
+          "id": "Masyarakat mengarak lilin besar yang dihias indah."
+        },
+        {
+          "hanzi": "节日期间还有舞龙舞狮表演",
+          "pinyin": "jié rì qī jiān hái yǒu wǔ lóng wǔ shī biǎo yǎn",
+          "id": "Selama perayaan ada pertunjukan tarian naga dan barongsai。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "大蜡",
+          "pinyin": "dà là",
+          "id": "Lilin besar yang menjadi unsur utama perayaan."
+        },
+        {
+          "hanzi": "正月初八",
+          "pinyin": "zhēng yuè chū bā",
+          "id": "Hari kedelapan bulan pertama lunar."
+        },
+        {
+          "hanzi": "舞龙",
+          "pinyin": "wǔ lóng",
+          "id": "Tarian naga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "waktu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berpusat di 川兴镇, Xichang, Liangshan, Sichuan. Tanggal tradisional 正月初八. Nama yang dipakai 川兴大蜡会; bentuk 川兴大蛤会 merupakan salah baca/OCR.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "四川省地方志资料《西昌市志》 https://www.scdfz.org.cn/upload/main/contentmanage/article/file/201701161613102946.pdf#page=44；四川在线 https://liangshan.scol.com.cn/xc/202602/83206880.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Gazetteer mendokumentasikan kebiasaan dan lokasi, tetapi tidak cukup untuk menetapkan legenda pendiri. Tidak ditambahkan asal-usul legendaris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作并装饰大型节庆蜡烛",
+          "daerah": "四川省凉山州西昌市川兴镇"
+        },
+        {
+          "kegiatan": "正月初八举行大蜡巡游",
+          "daerah": "四川省凉山州西昌市川兴镇"
+        },
+        {
+          "kegiatan": "前往东山寺开展祈福活动",
+          "daerah": "四川省凉山州西昌市川兴镇东山寺"
+        },
+        {
+          "kegiatan": "举行舞龙舞狮和锣鼓表演",
+          "daerah": "四川省凉山州西昌市川兴镇"
+        },
+        {
+          "kegiatan": "组织民间音乐和节庆集会",
+          "daerah": "四川省凉山州西昌市川兴镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Lilin besar dan prosesi bersama menjadi lambang harapan, doa, dan kebersamaan pada awal tahun. Kegiatan kolektif memperkuat hubungan sosial warga.",
+      "variasi_daerah": "Merujuk pada perayaan di Chuanxing, Xichang; tidak dicampur dengan festival lilin di wilayah lain."
+    },
+    {
+      "id": "FT-470",
+      "kategori": "FT",
+      "hanzi": "成都茶馆习俗",
+      "hanzi_tradicional": null,
+      "pinyin": "chéng dū chá guǎn xí sú",
+      "arti_harfiah": "Kebiasaan dan tradisi rumah teh Chengdu.",
+      "makna": "Praktik sosial sehari-hari di Chengdu, Sichuan, yang berpusat pada minum teh—sering disajikan dalam gaiwan—serta berbincang, bertukar kabar, bersantai, dan menikmati hiburan. 摆龙门阵 (mengobrol panjang dan santai) merupakan salah satu cirinya.",
+      "asal_usul": "Gazetteer Sichuan mendokumentasikan peran rumah teh Chengdu sebagai tempat berkumpul, berbincang, bertukar informasi, dan menikmati pertunjukan. Tradisi ini tumbuh dalam kehidupan perkotaan dan tidak dibatasi pada satu hari perayaan.",
+      "contoh": [
+        {
+          "hanzi": "成都人喜欢在茶馆里喝茶聊天",
+          "pinyin": "chéng dū rén xǐ huān zài chá guǎn lǐ hē chá liáo tiān",
+          "id": "Warga Chengdu suka minum teh dan mengobrol di rumah teh."
+        },
+        {
+          "hanzi": "老朋友常常约在茶馆见面",
+          "pinyin": "lǎo péng you cháng cháng yuē zài chá guǎn jiàn miàn",
+          "id": "Teman lama sering berjanji bertemu di rumah teh."
+        },
+        {
+          "hanzi": "摆龙门阵是茶馆生活的一部分",
+          "pinyin": "bǎi lóng mén zhèn shì chá guǎn shēng huó de yí bù fèn",
+          "id": "Mengobrol santai merupakan bagian dari kehidupan rumah teh."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "茶馆",
+          "pinyin": "chá guǎn",
+          "id": "Rumah teh atau kedai teh."
+        },
+        {
+          "hanzi": "盖碗茶",
+          "pinyin": "gài wǎn chá",
+          "id": "Teh yang disajikan dalam mangkuk bertutup."
+        },
+        {
+          "hanzi": "摆龙门阵",
+          "pinyin": "bǎi lóng mén zhèn",
+          "id": "Mengobrol panjang dan santai dalam gaya tutur Sichuan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Merujuk pada tradisi rumah teh di Kota Chengdu, Sichuan. Ini praktik sosial sehari-hari, bukan festival bertanggal; kedua kolom tanggal null. Gaiwan adalah mangkuk teh bertutup yang lazim digunakan dalam penyajian teh Tiongkok.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "四川省地方志资料《四川省志·民俗志》 https://www.scdfz.org.cn/upload/main/contentmanage/article/file/201701161555421063.pdf#page=45；四川省非遗名录（成都茶馆习俗 SC-X-130） https://www.ihchina.cn/Uploads/File/2025/12/29/u6952094d15a0c.pdf",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendiri dalam sumber gazetteer. Tradisi dijelaskan sebagai praktik sosial yang tumbuh bersama kehidupan kota Chengdu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "使用盖碗冲泡和饮用茶水",
+          "daerah": "四川省成都市传统茶馆"
+        },
+        {
+          "kegiatan": "与朋友和熟人摆龙门阵",
+          "daerah": "四川省成都市传统茶馆"
+        },
+        {
+          "kegiatan": "在茶馆交换消息和日常见闻",
+          "daerah": "四川省成都市传统茶馆"
+        },
+        {
+          "kegiatan": "观看评书等传统曲艺表演",
+          "daerah": "四川省成都市部分茶馆"
+        },
+        {
+          "kegiatan": "以茶馆作为会友和休闲场所",
+          "daerah": "四川省成都市社区及老街茶馆"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Rumah teh berfungsi sebagai ruang publik yang mempertemukan berbagai lapisan masyarakat. Nilainya terletak pada keramahan, komunikasi, pertukaran informasi, dan kebersamaan.",
+      "variasi_daerah": "Bentuk rumah teh berbeda menurut kawasan dan generasi; tidak semua tempat menyelenggarakan pertunjukan."
+    }
+  ]
+}
