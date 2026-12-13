@@ -1,0 +1,485 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-451",
+      "kategori": "FT",
+      "hanzi": "布依族查白歌节",
+      "hanzi_tradisional": null,
+      "pinyin": "bù yī zú zhā bái gē jié",
+      "arti_harfiah": "Festival Lagu Chabai masyarakat Buyi yang mengenang kisah Chalang dan Baimei, melestarikan nyanyian tradisional, serta menjadi ruang pertemuan sosial dan pergaulan kaum muda.",
+      "makna": "Festival Lagu Chabai masyarakat Buyi yang mengenang kisah Chalang dan Baimei, melestarikan nyanyian tradisional, serta menjadi ruang pertemuan sosial dan pergaulan kaum muda.",
+      "asal_usul": "Sumber resmi mengaitkan festival dengan cerita lisan《查郎与白妹》. Kisah penyelamatan, cinta, kematian, dan perubahan menjadi sepasang bangau putih adalah legenda asal-usul, bukan peristiwa sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "查白歌节每年农历六月二十一日举行",
+          "pinyin": "zhā bái gē jié měi nián nóng lì liù yuè èr shí yī rì jǔ xíng",
+          "id": "Festival Lagu Chabai diselenggarakan setiap tanggal dua puluh satu bulan keenam kalender lunar."
+        },
+        {
+          "hanzi": "人们在查白树下纪念查郎和白妹",
+          "pinyin": "rén men zài zhā bái shù xià jì niàn zhā láng hé bái mèi",
+          "id": "Masyarakat mengenang Chalang dan Baimei di bawah Pohon Chabai."
+        },
+        {
+          "hanzi": "青年男女在节日期间唱歌交友",
+          "pinyin": "qīng nián nán nǚ zài jié rì qī jiān chàng gē jiāo yǒu",
+          "id": "Para pemuda dan pemudi bernyanyi serta menjalin pertemanan selama festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "查白歌节",
+          "pinyin": "zhā bái gē jié",
+          "id": "Festival Lagu Chabai."
+        },
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "Nasi ketan lima warna yang disantap dalam perayaan."
+        },
+        {
+          "hanzi": "冤枉坨",
+          "pinyin": "yuān wang tuó",
+          "id": "Makanan tradisional yang disebut secara khusus oleh sumber festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cerita_rakyat",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Diselenggarakan setiap农历六月二十一 di查白村, 顶效镇, 兴义市, 贵州省. Sumber menyebut狗肉汤锅、五色糯米饭 dan冤枉坨. Cerita Chalang dan Baimei adalah legenda lisan. Aktivitas berlangsung di查白树、查白井、查白庙、查白桥 dan查白河.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《布依族查白歌节》 https://www.ihchina.cn/project_details/14963/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月二十一",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Menurut cerita lisan《查郎与白妹》, Chalang menyelamatkan Baimei dan keduanya saling mencintai. Setelah Chalang dibunuh oleh kepala desa yang ingin merebut Baimei, Baimei membalas dan kemudian mengakhiri hidupnya; keduanya dikisahkan berubah menjadi sepasang bangau putih dan menjadi歌仙. Ini adalah legenda penjelas nama查白 dan hari festival, bukan bukti sejarah literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "男女老少聚集在查白场共同庆祝节日",
+          "daerah": "贵州省黔西南州兴义市顶效镇查白村"
+        },
+        {
+          "kegiatan": "在查白树下悼念查郎和白妹，并以布依古歌演唱查白故事",
+          "daerah": "贵州省兴义市顶效镇查白村查白树"
+        },
+        {
+          "kegiatan": "到查白井取水净心",
+          "daerah": "贵州省兴义市顶效镇查白村查白井"
+        },
+        {
+          "kegiatan": "到查白庙敬香并由查姓村民邀请摩公、端公主持祭祀",
+          "daerah": "贵州省兴义市顶效镇查白村查白庙"
+        },
+        {
+          "kegiatan": "青年男女穿盛装到查白桥、查白河、松林坡和查白洞吹木叶、打花包、交友",
+          "daerah": "贵州省兴义市顶效镇查白村及周边查白桥、查白河、松林坡、查白洞"
+        },
+        {
+          "kegiatan": "亲友在农户家聚会，饮酒唱歌，次日青年男女互赠信物",
+          "daerah": "贵州省兴义市顶效镇查白村"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "狗肉汤锅",
+          "pinyin": "gǒu ròu tāng guō",
+          "id": "sup hot pot daging anjing",
+          "daerah": "贵州省兴义市顶效镇查白村"
+        },
+        {
+          "hanzi": "五色糯米饭",
+          "pinyin": "wǔ sè nuò mǐ fàn",
+          "id": "nasi ketan lima warna",
+          "daerah": "贵州省兴义市顶效镇查白村"
+        },
+        {
+          "hanzi": "冤枉坨",
+          "pinyin": "yuān wang tuó",
+          "id": "makanan tradisional bernama yuanwang tuo",
+          "daerah": "贵州省兴义市顶效镇查白村"
+        }
+      ],
+      "makna_filosofis": "Festival mengingatkan masyarakat pada kesetiaan pasangan dalam cerita rakyat, memperkuat identitas komunal melalui nyanyian dan ritual, serta menyediakan ruang pergaulan antargenerasi. Kisah asal-usul diperlakukan sebagai narasi budaya.",
+      "variasi_daerah": "Sumber resmi mengidentifikasi perayaan khususnya di查白村, 顶效镇, 兴义市, Guizhou. Adat dan makanan festival lokal ini tidak digeneralisasikan ke seluruh masyarakat Buyi."
+    },
+    {
+      "id": "FT-452",
+      "kategori": "FT",
+      "hanzi": "羌族瓦尔俄足节",
+      "hanzi_tradisional": null,
+      "pinyin": "qiāng zú wǎ ěr é zú jié",
+      "arti_harfiah": "Ritual festival masyarakat Qiang yang terutama melibatkan perempuan untuk menghormati莎朗姐, dewi lagu dan tari dalam kepercayaan lokal. Festival juga dikenal sebagai歌仙节 atau领歌节 dan secara lokal disebut妇女节.",
+      "makna": "Ritual festival masyarakat Qiang yang terutama melibatkan perempuan untuk menghormati莎朗姐, dewi lagu dan tari dalam kepercayaan lokal. Festival juga dikenal sebagai歌仙节 atau领歌节 dan secara lokal disebut妇女节.",
+      "asal_usul": "Sumber resmi menempatkan tradisi ini di西湖寨 dan河西村, 曲谷乡, 茂县. Penghormatan kepada歌舞女神莎朗姐 merupakan pusat ritual; penjelasan asal-usul mengikuti keterangan tradisi setempat.",
+      "contoh": [
+        {
+          "hanzi": "羌族妇女举行瓦尔俄足活动",
+          "pinyin": "qiāng zú fù nǚ jǔ xíng wǎ ěr é zú huó dòng",
+          "id": "Perempuan Qiang menyelenggarakan kegiatan Wal'er'ozu."
+        },
+        {
+          "hanzi": "人们前往女神梁子祭拜莎朗姐",
+          "pinyin": "rén men qián wǎng nǚ shén liáng zi jì bài shā lǎng jiě",
+          "id": "Masyarakat pergi ke Bukit Dewi untuk menghormati Shalang Jie."
+        },
+        {
+          "hanzi": "舅舅唱经并带领众人祈神",
+          "pinyin": "jiù jiu chàng jīng bìng dài lǐng zhòng rén qí shén",
+          "id": "Paman dari pihak ibu melantunkan doa dan memimpin peserta memohon kepada dewi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "瓦尔俄足",
+          "pinyin": "wǎ ěr é zú",
+          "id": "Nama tradisi ritual masyarakat Qiang."
+        },
+        {
+          "hanzi": "莎朗姐",
+          "pinyin": "shā lǎng jiě",
+          "id": "Dewi lagu dan tari dalam kepercayaan lokal."
+        },
+        {
+          "hanzi": "女神梁子",
+          "pinyin": "nǚ shén liáng zi",
+          "id": "Tempat ritual untuk memberi penghormatan kepada dewi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber proyek resmi menyebut kegiatan setiap农历五月初五 di西湖寨 dan河西村, 曲谷乡, 茂县, 四川省. Artikel pendukung lama menyebut siklus tiga tahunan dan rentang五月初三至初五; entri ini mengikuti halaman proyek resmi yang menyebut setiap tahun pada五月初五 dan mencatat perbedaan sumber. 馍馍 berbentuk matahari, bulan, dan gunung dibuat sebagai persembahan; tidak otomatis dikategorikan sebagai makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《羌族瓦尔俄足节》 https://www.ihchina.cn/project_details/14959.html；补充资料 https://www.ihchina.cn/project_details/8425/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi menyebut tradisi penghormatan kepada歌舞女神莎朗姐. Narasi kepercayaan mengenai dewi tersebut merupakan bagian dari tradisi spiritual masyarakat Qiang; tidak ditambahkan legenda yang tidak dijabarkan memadai dalam halaman proyek.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "节日前夜，寨中妇女围坐火塘制作太阳馍馍、月亮馍馍和山形馍馍作为祭品",
+          "daerah": "四川省阿坝州茂县曲谷乡西湖寨、河西村"
+        },
+        {
+          "kegiatan": "由舅舅开坛、祝词并协助准备祭祀供品",
+          "daerah": "四川省阿坝州茂县曲谷乡西湖寨、河西村"
+        },
+        {
+          "kegiatan": "妇女在舅舅带领下前往女神梁子祭拜",
+          "daerah": "四川省阿坝州茂县曲谷乡女神梁子"
+        },
+        {
+          "kegiatan": "举行敬献和祭杀山羊仪式，舅舅唱经、酬神、祈神",
+          "daerah": "四川省阿坝州茂县曲谷乡西湖寨、河西村及女神梁子"
+        },
+        {
+          "kegiatan": "由领歌者引领歌舞，村中长者讲述莎朗姐故事",
+          "daerah": "四川省阿坝州茂县曲谷乡西湖寨、河西村"
+        },
+        {
+          "kegiatan": "歌舞艺人回到山寨挨家挨户传送歌舞，男性在旁协助烹饪和服务",
+          "daerah": "四川省阿坝州茂县曲谷乡西湖寨、河西村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual memperlihatkan hubungan kekerabatan dari pihak ibu, peran perempuan dalam pewarisan tradisi, serta hubungan komunitas dengan figur spiritual dan seni pertunjukan. Tafsir unsur matrilineal mengikuti penjelasan sumber resmi dan tidak digeneralisasikan ke semua masyarakat Qiang.",
+      "variasi_daerah": "Halaman proyek resmi memusatkan praktik di西湖寨 dan河西村, 曲谷乡, 茂县. Sumber pendukung tentang tari羌族巴绒 menyebut pula河曲寨 dan perbedaan siklus pelaksanaan; rincian itu dipisahkan dari deskripsi utama."
+    },
+    {
+      "id": "FT-453",
+      "kategori": "FT",
+      "hanzi": "中和节（云丘山中和节）",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng hé jié yún qiū shān zhōng hé jié",
+      "arti_harfiah": "Perayaan tradisional di kawasan Gunung Yunqiu, Shanxi selatan, yang memadukan ziarah gunung, pertemuan desa, pertunjukan rakyat, ritual di kuil setempat, dan harapan panen serta kesejahteraan.",
+      "makna": "Perayaan tradisional di kawasan Gunung Yunqiu, Shanxi selatan, yang memadukan ziarah gunung, pertemuan desa, pertunjukan rakyat, ritual di kuil setempat, dan harapan panen serta kesejahteraan.",
+      "asal_usul": "Sumber resmi menyebut 中和文化 berkembang sejak masa awal Tiongkok dan mengaitkan praktik朝顶 di Gunung Yunqiu dengan tradisi persembahan setelah panen. Klaim asal-usul kuno diatribusikan kepada sumber proyek dan tidak diperluas sebagai bukti bahwa semua praktik masa kini tidak berubah sejak zaman Xia atau Zhou.",
+      "contoh": [
+        {
+          "hanzi": "云丘山中和节以农历二月十五为正日",
+          "pinyin": "yún qiū shān zhōng hé jié yǐ nóng lì èr yuè shí wǔ wéi zhèng rì",
+          "id": "Hari utama Festival Zhonghe Gunung Yunqiu jatuh pada tanggal lima belas bulan kedua kalender lunar."
+        },
+        {
+          "hanzi": "乡民登山朝顶并参加庙会",
+          "pinyin": "xiāng mín dēng shān cháo dǐng bìng cān jiā miào huì",
+          "id": "Warga desa mendaki gunung untuk berziarah ke puncak dan mengikuti perayaan kuil."
+        },
+        {
+          "hanzi": "人们食用枣花祈求吉祥",
+          "pinyin": "rén men shí yòng zǎo huā qí qiú jí xiáng",
+          "id": "Masyarakat menyantap zaohua sebagai lambang permohonan keberuntungan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "朝顶",
+          "pinyin": "cháo dǐng",
+          "id": "Ziarah atau pendakian menuju puncak yang dianggap suci."
+        },
+        {
+          "hanzi": "枣花",
+          "pinyin": "zǎo huā",
+          "id": "Panganan berbentuk bunga kurma yang dimakan sebagai lambang doa."
+        },
+        {
+          "hanzi": "腰鼓",
+          "pinyin": "yāo gǔ",
+          "id": "Genderang pinggang yang dimainkan dalam pertunjukan rakyat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama农历二月十五. Berakar di云丘山, 乡宁县, 山西省; kebiasaan terkait tersebar di乡宁、稷山、新绛、河津、万荣、襄汾、曲沃、运城、临汾 dan wilayah周边晋南, serta mencapai豫西北、陕东. Makanan eksplisit:麻花、杏仁饼、干馍片 dan枣花. Kegiatan bervariasi menurut desa.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《中和节（云丘山中和节）》 https://www.ihchina.cn/project_details/15280/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi menghubungkan tradisi朝顶 dengan narasi persembahan kepada dewa setelah panen pada masa awal sejarah Tiongkok. Tidak ada legenda tokoh tertentu yang diperlukan; uraian asal-usul mengikuti atribusi sumber dan bukan bukti arkeologis independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各村社举办自己的会儿并组织乡民聚集",
+          "daerah": "山西省乡宁县、稷山县、新绛县、河津市、万荣县、襄汾县、曲沃县及晋南其他县市"
+        },
+        {
+          "kegiatan": "乡民举红旗、打腰鼓、唱秧歌并抬驾楼前往土地庙祭祀",
+          "daerah": "山西省乡宁县云丘山及晋南各地村社"
+        },
+        {
+          "kegiatan": "农历二月十五登玉皇顶、祖师顶朝顶",
+          "daerah": "山西省临汾市乡宁县云丘山"
+        },
+        {
+          "kegiatan": "张贴葫芦符并在房屋周围撒白灰，以龙与驱邪象征表达祈愿",
+          "daerah": "山西省晋南乡宁、稷山、新绛、河津等地村落"
+        },
+        {
+          "kegiatan": "食用麻花、杏仁饼、干馍片及枣花等节令食品",
+          "daerah": "山西省乡宁县云丘山及晋南地区"
+        },
+        {
+          "kegiatan": "举行摸娃娃祈子、鞭杆挑花篮等地方性民俗活动",
+          "daerah": "山西省乡宁县云丘山及周边晋南村社"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "麻花",
+          "pinyin": "má huā",
+          "id": "kue goreng berbentuk pilin",
+          "daerah": "山西省乡宁县云丘山及晋南地区"
+        },
+        {
+          "hanzi": "杏仁饼",
+          "pinyin": "xìng rén bǐng",
+          "id": "kue almond",
+          "daerah": "山西省乡宁县云丘山及晋南地区"
+        },
+        {
+          "hanzi": "干馍片",
+          "pinyin": "gān mó piàn",
+          "id": "irisan roti pipih kering",
+          "daerah": "山西省乡宁县云丘山及晋南地区"
+        },
+        {
+          "hanzi": "枣花",
+          "pinyin": "zǎo huā",
+          "id": "panganan berbentuk bunga kurma untuk doa keberuntungan",
+          "daerah": "山西省乡宁县云丘山及晋南地区"
+        }
+      ],
+      "makna_filosofis": "Nama中和 menekankan keseimbangan dan keharmonisan. Ziarah, doa panen, pertemuan antardesa, dan makanan simbolis mengekspresikan harapan akan ketenteraman dan kesinambungan kehidupan komunitas.",
+      "variasi_daerah": "Pusat festival adalah Gunung Yunqiu di Xiangning. Sumber menyatakan kebiasaan 中和节 tersebar di kabupaten/kota Jin Selatan, dengan jangkauan budaya ke barat laut Henan dan timur Shaanxi; bentuk perayaan bervariasi menurut desa."
+    },
+    {
+      "id": "FT-454",
+      "kategori": "FT",
+      "hanzi": "锡伯族西迁节",
+      "hanzi_tradisional": null,
+      "pinyin": "xī bó zú xī qiān jié",
+      "arti_harfiah": "Festival tahunan masyarakat Xibe untuk mengenang perpindahan leluhur dari Shengjing menuju Ili di Xinjiang pada masa pemerintahan Qianlong. Ingatan kolektif dipelihara melalui lagu migrasi, musik, busana, permainan ketangkasan, dan pertemuan komunitas.",
+      "makna": "Festival tahunan masyarakat Xibe untuk mengenang perpindahan leluhur dari Shengjing menuju Ili di Xinjiang pada masa pemerintahan Qianlong. Ingatan kolektif dipelihara melalui lagu migrasi, musik, busana, permainan ketangkasan, dan pertemuan komunitas.",
+      "asal_usul": "Sumber resmi menyatakan bahwa pada tahun ke-29 pemerintahan Qianlong (1764), lebih dari empat ribu prajurit Xibe beserta keluarga berangkat dari Shengjing menuju Ili atas perintah kekaisaran untuk membuka lahan dan menjaga perbatasan. Rincian sejarah mengikuti sumber resmi.",
+      "contoh": [
+        {
+          "hanzi": "锡伯族西迁节在农历四月十八日举行",
+          "pinyin": "xī bó zú xī qiān jié zài nóng lì sì yuè shí bā rì jǔ xíng",
+          "id": "Festival Migrasi ke Barat masyarakat Xibe diselenggarakan pada tanggal delapan belas bulan keempat kalender lunar."
+        },
+        {
+          "hanzi": "人们唱西迁之歌纪念祖先",
+          "pinyin": "rén men chàng xī qiān zhī gē jì niàn zǔ xiān",
+          "id": "Masyarakat menyanyikan Lagu Migrasi ke Barat untuk mengenang leluhur."
+        },
+        {
+          "hanzi": "节日期间举行射箭和摔跤比赛",
+          "pinyin": "jié rì qī jiān jǔ xíng shè jiàn hé shuāi jiāo bǐ sài",
+          "id": "Selama festival diselenggarakan perlombaan memanah dan gulat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "西迁",
+          "pinyin": "xī qiān",
+          "id": "Perpindahan ke arah barat."
+        },
+        {
+          "hanzi": "东布尔",
+          "pinyin": "dōng bù ěr",
+          "id": "Alat musik petik tradisional Xibe yang dimainkan dalam festival."
+        },
+        {
+          "hanzi": "贝勒恩",
+          "pinyin": "bèi lè ēn",
+          "id": "Tarian tradisional Xibe yang ditampilkan dalam perayaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tetap农历四月十八, memperingati keberangkatan 1764. Pusat perlindungan berada di察布查尔锡伯自治县, 新疆维吾尔自治区. Kegiatan meliputi野炊、射箭、比武、唱歌、跳舞, lagu西迁之歌, alat musik东布尔, tiupan墨克调 dan tarian贝勒恩.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《锡伯族西迁节》 https://www.ihchina.cn/project_details/14945/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月十八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Festival berlandaskan ingatan sejarah migrasi masyarakat Xibe pada 1764, bukan legenda asal-usul. Perayaan masa kini merupakan bentuk peringatan dan pewarisan budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行野炊并在户外聚餐",
+          "daerah": "新疆维吾尔自治区察布查尔锡伯自治县及锡伯族聚居地"
+        },
+        {
+          "kegiatan": "开展射箭活动和传统武艺比赛",
+          "daerah": "新疆维吾尔自治区察布查尔锡伯自治县节庆活动场地"
+        },
+        {
+          "kegiatan": "演唱以西迁历程为主要内容的西迁之歌",
+          "daerah": "新疆维吾尔自治区察布查尔锡伯自治县锡伯族社区"
+        },
+        {
+          "kegiatan": "男女老少穿着民族盛装欢聚并演奏东布尔",
+          "daerah": "新疆维吾尔自治区察布查尔锡伯自治县"
+        },
+        {
+          "kegiatan": "吹奏墨克调并表演贝勒恩舞，展示抖肩和鸭步等动作",
+          "daerah": "新疆维吾尔自治区察布查尔锡伯自治县"
+        },
+        {
+          "kegiatan": "通过独唱、合唱及节庆聚会传承西迁歌谣和集体记忆",
+          "daerah": "新疆维吾尔自治区伊犁地区锡伯族聚居社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival menegaskan ingatan lintas generasi, ikatan dengan tanah leluhur, ketahanan komunitas dalam perpindahan, serta harapan hidup yang baik di tempat baru. Lagu dan tari menyampaikan sejarah serta emosi kolektif.",
+      "variasi_daerah": "Festival berakar pada komunitas Xibe di Xinjiang, terutama Qapqal Xibe Autonomous County. Rincian entri ini merujuk pada deskripsi resmi di wilayah Qapqal dan Ili."
+    },
+    {
+      "id": "FT-455",
+      "kategori": "FT",
+      "hanzi": "独龙族卡雀哇节",
+      "hanzi_tradisional": null,
+      "pinyin": "dú lóng zú kǎ què wā jié",
+      "arti_harfiah": "Perayaan tahun baru tradisional masyarakat Dulong di lembah Sungai Dulong, Gongshan, Yunnan. Festival menandai pergantian tahun dan memperkuat hubungan antardesa melalui pesan kayu berukir, tarian, kegiatan berburu simbolis, ritual, dan jamuan komunitas.",
+      "makna": "Perayaan tahun baru tradisional masyarakat Dulong di lembah Sungai Dulong, Gongshan, Yunnan. Festival menandai pergantian tahun dan memperkuat hubungan antardesa melalui pesan kayu berukir, tarian, kegiatan berburu simbolis, ritual, dan jamuan komunitas.",
+      "asal_usul": "Sumber resmi menerangkan festival diwariskan di desa-desa masyarakat Dulong di wilayah barat Lembah Dulong. Artikel resmi pendukung menyatakan tanggal tradisional dahulu dipilih tetua desa, umumnya pada akhir bulan kedua belas lunar atau awal bulan pertama tahun berikutnya. Penetapan 10 Januari pada 1991 adalah pengaturan modern, bukan tanggal lunar tradisional seragam.",
+      "contoh": [
+        {
+          "hanzi": "独龙族卡雀哇节在冬季举行",
+          "pinyin": "dú lóng zú kǎ què wā jié zài dōng jì jǔ xíng",
+          "id": "Festival Kaqewa masyarakat Dulong diselenggarakan pada musim dingin."
+        },
+        {
+          "hanzi": "村寨用木刻传递节日信息",
+          "pinyin": "cūn zhài yòng mù kè chuán dì jié rì xìn xī",
+          "id": "Desa-desa menyampaikan informasi festival menggunakan pesan kayu berukir."
+        },
+        {
+          "hanzi": "人们围着火塘跳锅庄",
+          "pinyin": "rén men wéi zhe huǒ táng tiào guō zhuāng",
+          "id": "Masyarakat menari Guozhuang mengelilingi perapian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木刻传信",
+          "pinyin": "mù kè chuán xìn",
+          "id": "Penyampaian pesan menggunakan kayu berukir."
+        },
+        {
+          "hanzi": "剽牛",
+          "pinyin": "piāo niú",
+          "id": "Ritual penyembelihan sapi dalam perayaan."
+        },
+        {
+          "hanzi": "木罗酒",
+          "pinyin": "mù luó jiǔ",
+          "id": "Minuman fermentasi tradisional yang disebut sumber."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Secara tradisional berlangsung pada农历腊月 atau awal正月, dengan hari dipilih lokal; `tanggal_lunar` null karena tidak ada satu tanggal-hari yang berlaku untuk semua desa. Pada 1991 pemerintah daerah menetapkan 10 Januari sebagai tanggal sipil modern. Desa-desa merayakan berurutan dan keseluruhan rangkaian di lembah dapat berlangsung sekitar satu bulan; tiap desa 3–9 hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《独龙族卡雀哇节》 https://www.ihchina.cn/project_details/14965/；补充资料 https://www.ihchina.cn/project_details/10130/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar Desember hingga Januari; tanggal sipil modern 10 Januari ditetapkan di Gongshan sejak 1991",
+      "asal_usul_legenda": "Tidak ditambahkan legenda asal-usul. Sumber menempatkan festival sebagai tahun baru tradisional masyarakat Dulong dan menjelaskan perubahan dari pemilihan tanggal oleh tetua desa menjadi penetapan tanggal sipil modern. Ritual dicatat sebagai praktik budaya masyarakat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "通过木刻传信在村寨之间传递节庆消息",
+          "daerah": "云南省怒江州贡山县独龙江流域各独龙族村寨"
+        },
+        {
+          "kegiatan": "围绕火塘烧松叶，表达祈求吉祥的愿望",
+          "daerah": "云南省贡山县独龙江流域各村寨家庭火塘"
+        },
+        {
+          "kegiatan": "举行跳锅庄和歌舞聚会",
+          "daerah": "云南省贡山县独龙江流域各独龙族村寨"
+        },
+        {
+          "kegiatan": "射击猎物模型，展示传统狩猎相关技能",
+          "daerah": "云南省贡山县独龙江流域节庆场地"
+        },
+        {
+          "kegiatan": "举行剽牛等节庆仪式",
+          "daerah": "云南省贡山县独龙江流域各村寨"
+        },
+        {
+          "kegiatan": "各村寨依次进入节期，上游先行，再延续至中游和下游",
+          "daerah": "云南省贡山县独龙江上游、中游和下游独龙族村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival memperlihatkan hubungan masyarakat Dulong dengan alam, sistem komunikasi antardesa, penghormatan terhadap tradisi leluhur, dan harapan agar kehidupan tahun baru berjalan baik. Rangkaian desa yang bergiliran menegaskan solidaritas sosial dalam satu lembah.",
+      "variasi_daerah": "Perayaan tersebar di desa-desa Dulong di wilayah barat Lembah Dulong, Gongshan. Desa tidak merayakan serentak; urutan bergerak dari hulu ke hilir. Pemilihan tanggal tradisional dan lama perayaan berbeda menurut desa."
+    }
+  ]
+}
