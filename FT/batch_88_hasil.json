@@ -1,0 +1,451 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-436",
+      "kategori": "FT",
+      "hanzi": "民间信俗（长洲太平清醮）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú cháng zhōu tài píng qīng jiào",
+      "arti_harfiah": "Kepercayaan rakyat: upacara perdamaian Tai Ping di Cheung Chau.",
+      "makna": "长洲太平清醮 adalah tradisi kepercayaan rakyat di Pulau Cheung Chau, Hong Kong, yang berpusat di Kuil Beidi dan menghormati 玄天上帝 (Xuantian Shangdi, figur dewa Tao). Upacara Tao berkembang menjadi kegiatan komunitas yang mencakup ritual, arak-arakan 飘色, dan perebutan 包山. Roti 莲蓉包 yang digantung pada menara bambu disebut 平安包 dan kemudian dibagikan kepada warga.",
+      "asal_usul": "Sumber resmi menggolongkannya sebagai tradisi kepercayaan rakyat yang berasal dari upacara Tao. Nama lain yang dicatat ialah 清醮、打醮 dan祈安清醮. Penjelasan asal-usul ini mengikuti uraian warisan budaya resmi, bukan rekonstruksi sejarah independen.",
+      "contoh": [
+        {
+          "hanzi": "长洲太平清醮在农历四月举行。",
+          "pinyin": "cháng zhōu tài píng qīng jiào zài nóng lì sì yuè jǔ xíng",
+          "id": "Upacara Tai Ping Cheung Chau diselenggarakan pada bulan keempat kalender lunar."
+        },
+        {
+          "hanzi": "居民参加飘色巡游。",
+          "pinyin": "jū mín cān jiā piāo sè xún yóu",
+          "id": "Warga mengikuti arak-arakan piaose."
+        },
+        {
+          "hanzi": "包山上挂着平安包。",
+          "pinyin": "bāo shān shàng guà zhe píng ān bāo",
+          "id": "Roti perdamaian digantung pada menara roti."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "抢包山",
+          "pinyin": "qiǎng bāo shān",
+          "id": "Tradisi memanjat menara bambu untuk mengambil roti."
+        },
+        {
+          "hanzi": "飘色巡游",
+          "pinyin": "piāo sè xún yóu",
+          "id": "Arak-arakan seni tradisional dengan figur yang ditata secara artistik."
+        },
+        {
+          "hanzi": "平安包",
+          "pinyin": "píng ān bāo",
+          "id": "Roti kukus yang dibagikan sebagai lambang doa keselamatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menetapkan penyelenggaraan pada bulan keempat kalender lunar, tetapi tidak memberi satu tanggal-hari tetap; karena itu tanggal_lunar null. Perebutan 包山 biasanya berlangsung pada malam terakhir. Kepercayaan bahwa jumlah roti yang diperoleh berkaitan dengan banyaknya keberuntungan merupakan kepercayaan populer, bukan fakta yang dapat diuji. Sumber menyebut roti 莲蓉包/平安包 secara eksplisit.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（长洲太平清醮）》 https://www.ihchina.cn/project_details/15160/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Entri ini tidak menambahkan legenda pendirian. Makna keberuntungan dari perebutan roti disampaikan sebagai kepercayaan populer yang dicatat sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在北帝庙举行太平清醮相关仪式",
+          "daerah": "香港特别行政区长洲岛北帝庙"
+        },
+        {
+          "kegiatan": "搭建三个竹棚包山并悬挂莲蓉包",
+          "daerah": "香港特别行政区长洲岛北帝庙前"
+        },
+        {
+          "kegiatan": "在太平清醮最后一晚举行抢包山",
+          "daerah": "香港特别行政区长洲岛北帝庙前包山"
+        },
+        {
+          "kegiatan": "举行飘色巡游",
+          "daerah": "香港特别行政区长洲岛各街道"
+        },
+        {
+          "kegiatan": "举行舞狮舞麟表演",
+          "daerah": "香港特别行政区长洲岛庆典区域"
+        },
+        {
+          "kegiatan": "将抢得的平安包分派给居民",
+          "daerah": "香港特别行政区长洲岛社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "莲蓉包（平安包）",
+          "pinyin": "lián róng bāo píng ān bāo",
+          "id": "Roti kukus berisi pasta biji teratai yang digantung pada 包山 dan dibagikan kepada warga.",
+          "daerah": "香港特别行政区长洲岛"
+        }
+      ],
+      "makna_filosofis": "Pembagian 平安包 memperlihatkan bahwa simbol keberuntungan dalam perayaan ini juga diwujudkan sebagai berbagi dengan komunitas. Arak-arakan dan ritual bersama memperkuat keterikatan warga.",
+      "variasi_daerah": "Entri ini khusus perayaan di Pulau Cheung Chau, Hong Kong. Nama dan rangkaian Tai Ping Qing Jiao di tempat lain tidak otomatis memiliki bentuk perebutan 包山 dan 飘色 yang sama."
+    },
+    {
+      "id": "FT-437",
+      "kategori": "FT",
+      "hanzi": "民间信俗（鱼行醉龙节）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú yú háng zuì lóng jié",
+      "arti_harfiah": "Kepercayaan rakyat: festival naga mabuk serikat pedagang ikan.",
+      "makna": "鱼行醉龙节 adalah perayaan tradisional komunitas pedagang ikan di Makau, juga disebut 澳门鱼行醉龙醒狮大会. Kegiatan utamanya mencakup makan bersama 龙船头长寿饭, tarian naga kayu yang disebut 醉龙, arak-arakan naga mabuk, pembagian nasi kepada masyarakat, dan pertunjukan barongsai.",
+      "asal_usul": "Sumber resmi menghubungkan bentuk tarian naga mabuk dengan tradisi di kawasan 香山县 lama (kini meliputi wilayah Zhongshan, Zhuhai, dan Makau) beberapa abad lalu, serta mengutip catatan《香山县志》masa Daoguang. Riwayat tersebut disajikan sebagai keterangan historis yang dikutip sumber, bukan verifikasi independen atas setiap detail.",
+      "contoh": [
+        {
+          "hanzi": "鱼行醉龙节在澳门举行。",
+          "pinyin": "yú háng zuì lóng jié zài ào mén jǔ xíng",
+          "id": "Festival Naga Mabuk Serikat Pedagang Ikan diselenggarakan di Makau."
+        },
+        {
+          "hanzi": "鱼贩一起吃龙船头长寿饭。",
+          "pinyin": "yú fàn yì qǐ chī lóng chuán tóu cháng shòu fàn",
+          "id": "Para pedagang ikan makan nasi panjang umur bersama."
+        },
+        {
+          "hanzi": "舞醉龙是节日的重要活动。",
+          "pinyin": "wǔ zuì lóng shì jié rì de zhòng yào huó dòng",
+          "id": "Tarian naga mabuk merupakan kegiatan penting festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "醉龙",
+          "pinyin": "zuì lóng",
+          "id": "Tarian dengan naga kayu yang digerakkan secara khas oleh para penari."
+        },
+        {
+          "hanzi": "鲜鱼行",
+          "pinyin": "xiān yú háng",
+          "id": "Perhimpunan atau serikat pedagang ikan segar."
+        },
+        {
+          "hanzi": "龙船头长寿饭",
+          "pinyin": "lóng chuán tóu cháng shòu fàn",
+          "id": "Hidangan nasi bersama yang menjadi tradisi komunitas pedagang ikan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama ditetapkan pada农历四月初八. Makan bersama 龙船头长寿饭 berlangsung pada malam农历四月初七; pada hari berikutnya berlangsung arak-arakan 醉龙 dan pembagian makanan. Sumber menyebut nasi tersebut secara eksplisit sebagai tradisi makan bersama komunitas, sehingga dicatat sebagai makanan khas kegiatan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（鱼行醉龙节）》 https://www.ihchina.cn/project_details/15161.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Keterangan tentang asal tarian 醉龙 dari kawasan 香山县 lama mengikuti catatan《香山县志》yang dikutip sumber. Tidak ditambahkan legenda lain.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "鱼行从业者在菜市场集合并围桌共进龙船头长寿饭",
+          "daerah": "澳门特别行政区澳门市区鲜鱼行及菜市场"
+        },
+        {
+          "kegiatan": "席间舞动香案上的木龙祈福",
+          "daerah": "澳门特别行政区鱼行聚餐场所"
+        },
+        {
+          "kegiatan": "举行舞醉龙巡游",
+          "daerah": "澳门特别行政区澳门市区街道"
+        },
+        {
+          "kegiatan": "向市民免费派送龙船头饭",
+          "daerah": "澳门特别行政区澳门市区"
+        },
+        {
+          "kegiatan": "举行舞醒狮表演",
+          "daerah": "澳门特别行政区鱼行醉龙节活动区域"
+        },
+        {
+          "kegiatan": "由鲜鱼行总会统筹组织节庆活动",
+          "daerah": "澳门特别行政区澳门鲜鱼行社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "龙船头长寿饭",
+          "pinyin": "lóng chuán tóu cháng shòu fàn",
+          "id": "Nasi perayaan yang disantap bersama oleh komunitas pedagang ikan dan dibagikan kepada masyarakat.",
+          "daerah": "澳门特别行政区澳门市区"
+        }
+      ],
+      "makna_filosofis": "Makan bersama dan partisipasi seluruh serikat menonjolkan solidaritas lintas anggota profesi. Pembagian makanan kepada warga memperluas perayaan dari kegiatan internal serikat menjadi kegiatan komunitas.",
+      "variasi_daerah": "Entri ini khusus tradisi 鲜鱼行 di Makau. Sumber menyebut akar tarian naga di wilayah 香山县 lama, tetapi bentuk perayaan, organisasi, dan tradisi nasi bersama yang didokumentasikan di sini adalah bentuk lokal Makau."
+    },
+    {
+      "id": "FT-438",
+      "kategori": "FT",
+      "hanzi": "民间信俗（悦城龙母诞）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú yuè chéng lóng mǔ dàn",
+      "arti_harfiah": "Kepercayaan rakyat: perayaan hari kelahiran Bunda Naga Yuecheng.",
+      "makna": "悦城龙母诞 adalah tradisi kepercayaan rakyat yang berpusat di Kuil Leluhur Longmu, Yuecheng, Deqing, Guangdong, untuk menghormati 龙母, figur ibu naga yang dipuja sebagai pelindung laut. Sumber mencatat dua rangkaian perayaan tahunan: hari kelahiran 龙母 dan hari 龙母得道. Kegiatan mencakup penghormatan massal, ritual memandikan dan mengganti pakaian patung, serta pelepasan makhluk hidup.",
+      "asal_usul": "Sumber resmi menyebut Kuil Leluhur Longmu didirikan pada masa Qin-Han dan bahwa pada masa Song, era Xining, Longmu dianugerahi gelar 永济夫人. Keterangan ini mengikuti uraian situs warisan budaya; kisah keagamaan tidak diperlakukan sebagai bukti independen tentang asal-usul tokoh.",
+      "contoh": [
+        {
+          "hanzi": "悦城龙母诞在德庆举行。",
+          "pinyin": "yuè chéng lóng mǔ dàn zài dé qìng jǔ xíng",
+          "id": "Perayaan Longmu Yuecheng diselenggarakan di Deqing."
+        },
+        {
+          "hanzi": "信众到龙母祖庙朝拜。",
+          "pinyin": "xìn zhòng dào lóng mǔ zǔ miào cháo bài",
+          "id": "Para penganut datang berziarah ke Kuil Leluhur Longmu."
+        },
+        {
+          "hanzi": "仪式包括龙母沐浴和更衣。",
+          "pinyin": "yí shì bāo kuò lóng mǔ mù yù hé gēng yī",
+          "id": "Ritual mencakup memandikan dan mengganti pakaian patung Longmu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙母祖庙",
+          "pinyin": "lóng mǔ zǔ miào",
+          "id": "Kuil Leluhur Longmu di Yuecheng."
+        },
+        {
+          "hanzi": "龙母沐浴",
+          "pinyin": "lóng mǔ mù yù",
+          "id": "Ritual memandikan patung Longmu."
+        },
+        {
+          "hanzi": "放生",
+          "pinyin": "fàng shēng",
+          "id": "Ritual melepaskan makhluk hidup sebagai tindakan keagamaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "lainnya"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menetapkan dua rentang, yaitu农历五月初一至初八 untuk 龙母生辰诞 dan农历八月初一至初八 untuk 龙母得道诞. Karena terdapat dua perayaan berbeda, tanggal_lunar null; kedua rentang dicantumkan di sini. Sumber tidak menyebut makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（悦城龙母诞）》 https://www.ihchina.cn/project_details/15159/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Keterangan mengenai 龙母 dan penghormatannya merupakan bagian dari kepercayaan rakyat setempat. Entri membedakan riwayat kuil yang dicatat sumber dari keyakinan keagamaan para penganut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行万民朝圣贺诞活动",
+          "daerah": "广东省肇庆市德庆县悦城镇悦城龙母祖庙"
+        },
+        {
+          "kegiatan": "举行龙母沐浴仪式",
+          "daerah": "广东省肇庆市德庆县悦城龙母祖庙"
+        },
+        {
+          "kegiatan": "举行龙母更衣仪式",
+          "daerah": "广东省肇庆市德庆县悦城龙母祖庙"
+        },
+        {
+          "kegiatan": "举行慈龙孝子祭母活动",
+          "daerah": "广东省肇庆市德庆县悦城龙母祖庙"
+        },
+        {
+          "kegiatan": "举行济物放生教化活动",
+          "daerah": "广东省肇庆市德庆县悦城龙母祖庙及相关活动区域"
+        },
+        {
+          "kegiatan": "信众瞻拜龙母圣迹",
+          "daerah": "广东省肇庆市德庆县悦城龙母祖庙"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini memperlihatkan penghormatan terhadap figur pelindung dan hubungan antara komunitas, tempat suci, serta identitas lokal. Makna perlindungan merupakan keyakinan penganut, bukan klaim empiris.",
+      "variasi_daerah": "Entri dibatasi pada perayaan di悦城龙母祖庙, Deqing, Guangdong. Sumber mencatat dua siklus perayaan yang berbeda dan tidak menggeneralisasikannya kepada semua tradisi penghormatan Longmu."
+    },
+    {
+      "id": "FT-439",
+      "kategori": "FT",
+      "hanzi": "民间信俗（孝子祭）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú xiào zǐ jì",
+      "arti_harfiah": "Kepercayaan rakyat: upacara penghormatan kepada putra berbakti.",
+      "makna": "孝子祭 adalah tradisi penghormatan kepada 周雄, tokoh dari Xin登 pada masa Song Selatan yang dikenang karena bakti kepada orang tua. Tradisi ini terkait dengan pekan kuil 太太殿 atau 周王庙 di Fuyang. Patung 周雄 diarak melewati desa-desa, lalu diadakan upacara persembahan, pembacaan teks ritual, dan pertunjukan rakyat.",
+      "asal_usul": "Menurut sumber resmi, 周雄 hidup pada 1188–1211 dan berasal dari 新登县, wilayah yang kini termasuk Fuyang, Zhejiang. Sumber menyebut masyarakat kemudian menghormatinya sebagai 周显灵王 dan membangun kuil di sepanjang kawasan Qiantang. Kisah bahwa ia memperoleh kemampuan melindungi wilayah setelah wafat merupakan kepercayaan masyarakat yang harus dibedakan dari data biografis.",
+      "contoh": [
+        {
+          "hanzi": "孝子祭是为了纪念周雄。",
+          "pinyin": "xiào zǐ jì shì wèi le jì niàn zhōu xióng",
+          "id": "Upacara Xiaoziji diadakan untuk mengenang Zhou Xiong."
+        },
+        {
+          "hanzi": "春秋两季举行庙会。",
+          "pinyin": "chūn qiū liǎng jì jǔ xíng miào huì",
+          "id": "Pekan kuil diselenggarakan pada musim semi dan musim gugur."
+        },
+        {
+          "hanzi": "巡游队伍经过各个村庄。",
+          "pinyin": "xún yóu duì wǔ jīng guò gè gè cūn zhuāng",
+          "id": "Rombongan arak-arakan melewati berbagai desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "周雄",
+          "pinyin": "zhōu xióng",
+          "id": "Tokoh yang dihormati dalam tradisi孝子祭."
+        },
+        {
+          "hanzi": "出巡",
+          "pinyin": "chū xún",
+          "id": "Prosesi arak-arakan mengunjungi desa-desa."
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "Teks yang dibacakan dalam upacara persembahan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "moral",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut dua pekan kuil setiap tahun, pada农历三月初三 dan农历九月初九. Karena ada dua tanggal perayaan, tanggal_lunar null. Rute arak-arakan dapat mencakup kunjungan dan bermalam di郎家村, kawasan bawah百丈山, yang menurut sumber merupakan lokasi rumah keluarga nenek 周雄. Sumber menyebut persembahan 三牲、五谷稻穗、果蔬鲜花; bahan persembahan ini tidak otomatis dicatat sebagai makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（孝子祭）》 https://www.ihchina.cn/project_details/15162.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber mencatat kisah 周雄 menolong masyarakat dan wafat karena tenggelam sebagai bagian dari narasi tradisi. Keyakinan bahwa ia kemudian menjadi pelindung wilayah dan dihormati sebagai水神 ditandai sebagai kepercayaan rakyat, bukan fakta sejarah yang diverifikasi secara terpisah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在太太殿（周王庙）举行春秋庙会",
+          "daerah": "浙江省杭州市富阳区新登镇太太殿（周王庙）"
+        },
+        {
+          "kegiatan": "抬着周雄真身塑像和神像到各村出巡",
+          "daerah": "浙江省杭州市富阳区及钱塘江沿线相关村落"
+        },
+        {
+          "kegiatan": "巡游队伍在百丈山下郎家村留宿一晚",
+          "daerah": "浙江省杭州市富阳区百丈山下郎家村"
+        },
+        {
+          "kegiatan": "举行奏乐、上香、献祭和恭读祭文仪式",
+          "daerah": "浙江省杭州市富阳区太太殿及相关巡游村落"
+        },
+        {
+          "kegiatan": "由族长和村长行三跪九叩首礼",
+          "daerah": "浙江省杭州市富阳区孝子祭仪式场所"
+        },
+        {
+          "kegiatan": "献演十番等民间表演",
+          "daerah": "浙江省杭州市富阳区太太殿庙会及沿途村落"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi menonjolkan nilai bakti kepada orang tua dan penghormatan kepada tokoh yang dipandang berjasa. Prosesi lintas desa juga memperkuat ingatan bersama dan ikatan komunitas.",
+      "variasi_daerah": "Entri ini berfokus pada tradisi周雄 di Fuyang, Zhejiang. Sumber menyebut pengaruh penghormatan 周雄 di sejumlah wilayah tenggara, tetapi praktik prosesi yang dijelaskan di sini secara khusus terkait 太太殿 dan desa-desa di Fuyang."
+    },
+    {
+      "id": "FT-440",
+      "kategori": "FT",
+      "hanzi": "民间信俗（清水祖师信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú qīng shuǐ zǔ shī xìn sú",
+      "arti_harfiah": "Kepercayaan rakyat: tradisi penghormatan kepada Guru Leluhur Qingshui.",
+      "makna": "清水祖师信俗 adalah tradisi kepercayaan rakyat yang berpusat di 清水岩, Anxi, Fujian, untuk menghormati 清水祖师, seorang biksu yang dikenal dengan nama法号普足. Pada masa Festival Musim Semi, kegiatan utama mencakup迎春绕境 selama tiga hari, persembahan bunga dan teh, serta ritual 请三忠火 yang mengunjungi Kuil Sanzhong untuk menghormati张巡、许远 dan岳飞.",
+      "asal_usul": "Sumber resmi menyebut 普足 sebagai biksu dari Anxi pada masa Song Utara, yang berlatih di 清水岩 dan kemudian dihormati sebagai 清水祖师. Sumber mengutip《福建通志》masa Qianlong tentang kisah tempat pertapaan dan doa hujan. Kisah tersebut dicatat sebagai tradisi keagamaan dan narasi sumber, bukan bukti independen tentang mukjizat.",
+      "contoh": [
+        {
+          "hanzi": "清水祖师信俗发源于福建安溪。",
+          "pinyin": "qīng shuǐ zǔ shī xìn sú fā yuán yú fú jiàn ān xī",
+          "id": "Tradisi penghormatan kepada Guru Leluhur Qingshui berasal dari Anxi, Fujian."
+        },
+        {
+          "hanzi": "春节期间举行迎春绕境。",
+          "pinyin": "chūn jié qī jiān jǔ xíng yíng chūn rào jìng",
+          "id": "Selama Festival Musim Semi diselenggarakan prosesi mengelilingi wilayah untuk menyambut musim semi."
+        },
+        {
+          "hanzi": "信众献花献茶。",
+          "pinyin": "xìn zhòng xiàn huā xiàn chá",
+          "id": "Para penganut mempersembahkan bunga dan teh."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "清水岩",
+          "pinyin": "qīng shuǐ yán",
+          "id": "Kompleks tempat suci di Anxi yang menjadi pusat tradisi."
+        },
+        {
+          "hanzi": "迎春绕境",
+          "pinyin": "yíng chūn rào jìng",
+          "id": "Prosesi mengelilingi wilayah untuk menyambut musim semi."
+        },
+        {
+          "hanzi": "请三忠火",
+          "pinyin": "qǐng sān zhōng huǒ",
+          "id": "Ritual mengunjungi Kuil Sanzhong dan menghormati tiga tokoh忠义."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "agama",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut迎春绕境 berlangsung setiap Festival Musim Semi dan berlangsung tiga hari, tetapi tidak menetapkan satu tanggal lunar tertentu. Karena itu tanggal_lunar null. Dalam ritual请三忠火, rombongan mengunjungi三忠庙 untuk menghormati张巡、许远 dan岳飞. Sumber menyebut persembahan bunga dan teh, tetapi tidak menyebut hidangan khas; teh persembahan tidak dicatat sebagai makanan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（清水祖师信俗）》 https://www.ihchina.cn/project_details/15156.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah 普足, praktik pertapaan, serta cerita doa hujan disampaikan menurut sumber dan tradisi keagamaan setempat. Cerita tersebut tidak dinyatakan sebagai fakta empiris yang telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "春节期间举行迎春绕境三天",
+          "daerah": "福建省泉州市安溪县清水岩及周边社区"
+        },
+        {
+          "kegiatan": "举行献花仪式",
+          "daerah": "福建省泉州市安溪县清水岩"
+        },
+        {
+          "kegiatan": "举行献茶仪式",
+          "daerah": "福建省泉州市安溪县清水岩"
+        },
+        {
+          "kegiatan": "举行请三忠火仪式并前往三忠庙拜祀",
+          "daerah": "福建省泉州市安溪县三忠庙"
+        },
+        {
+          "kegiatan": "以敬茶方式迎请清水祖师下山",
+          "daerah": "福建省泉州市安溪县清水岩及迎春绕境路线"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Persembahan dan prosesi bersama memperlihatkan hubungan antara penghormatan keagamaan, identitas lokal, dan solidaritas masyarakat. Peran 清水祖师 sebagai pelindung merupakan keyakinan penganut.",
+      "variasi_daerah": "Tradisi berpusat di清水岩, Anxi, Fujian, meskipun sumber menyebut penyebarannya ke berbagai wilayah Tiongkok dan komunitas diaspora. Entri ini hanya mendokumentasikan bentuk utama yang tercatat di Anxi."
+    }
+  ]
+}
