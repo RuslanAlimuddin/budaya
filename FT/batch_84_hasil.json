@@ -1,0 +1,472 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-416",
+      "kategori": "FT",
+      "hanzi": "庙会（丫髻山庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì yā jì shān miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Gunung Yaji).",
+      "makna": "丫髻山庙会 adalah kegiatan keagamaan dan sosial masyarakat yang berpusat pada kepercayaan kepada 碧霞元君 di Gunung Yaji, Kota Liujiadian, Distrik Pinggu, Beijing. Tradisi ini telah berlangsung hampir 500 tahun menurut dokumentasi warisan budaya resmi dan menarik peziarah terutama dari kawasan Beijing, Tianjin, dan Hebei. Kegiatannya mencakup ziarah, penghormatan di kuil, permohonan berkah, serta parade kelompok seni rakyat 花会.",
+      "asal_usul": "Sumber resmi menyebut Gunung Yaji sebagai situs Tao yang telah lama dihormati dan mencatat bahwa pekan kuil ini telah berlangsung sejak masa Dinasti Ming. Catatan《光绪顺天府志》menyebut hari utama ziarah pada tanggal delapan belas bulan keempat lunar dengan masa kegiatan lima hari pada masa Ming; pada awal Qing, waktunya berubah menjadi tanggal satu hingga dua puluh bulan keempat lunar. Karena sumber mencatat perubahan historis, tanggal tersebut tidak diperlakukan sebagai satu jadwal tetap masa kini.",
+      "contoh": [
+        {
+          "hanzi": "丫髻山庙会在北京平谷举行。",
+          "pinyin": "yā jì shān miào huì zài běi jīng píng gǔ jǔ xíng",
+          "id": "Pekan Kuil Gunung Yaji diselenggarakan di Pinggu, Beijing."
+        },
+        {
+          "hanzi": "许多香客上山敬香祈福。",
+          "pinyin": "xǔ duō xiāng kè shàng shān jìng xiāng qí fú",
+          "id": "Banyak peziarah mendaki gunung untuk bersembahyang dan memohon berkah."
+        },
+        {
+          "hanzi": "花会队伍表演舞狮和舞龙。",
+          "pinyin": "huā huì duì wǔ biǎo yǎn wǔ shī hé wǔ lóng",
+          "id": "Kelompok seni rakyat menampilkan barongsai dan tarian naga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "碧霞元君",
+          "pinyin": "bì xiá yuán jūn",
+          "id": "Dewi yang menjadi pusat kepercayaan dalam pekan kuil Gunung Yaji."
+        },
+        {
+          "hanzi": "花会",
+          "pinyin": "huā huì",
+          "id": "Kelompok atau pertunjukan seni rakyat dalam rangkaian pekan kuil."
+        },
+        {
+          "hanzi": "进香",
+          "pinyin": "jìn xiāng",
+          "id": "Kunjungan ke tempat suci untuk membakar dupa dan berdoa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber membedakan jadwal historis: pada masa Ming hari utama进香 adalah 农历四月十八 dan会期 lima hari; pada awal Qing berubah menjadi 农历四月初一至二十 dengan会期 dua puluh hari. Tidak tersedia satu tanggal baku masa kini yang dapat dipastikan dari uraian tersebut, sehingga tanggal_lunar diisi null. Lokasi inti berada di刘家店镇丫髻山,北京市平谷区.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（丫髻山庙会）》 https://www.ihchina.cn/project_details/23879.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut lebih dari 90 cerita lisan yang berkaitan dengan pekan kuil, tetapi tidak merinci satu versi legenda pendirian yang dapat dipastikan. Karena itu, legenda khusus tidak direkonstruksi di sini; riwayat yang dicatat dibatasi pada catatan sejarah dan tradisi keagamaan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "朝山敬香，向碧霞元君祈福",
+          "daerah": "北京市平谷区刘家店镇丫髻山"
+        },
+        {
+          "kegiatan": "善会和香会组织信众登山进香",
+          "daerah": "北京市平谷区丫髻山及京津冀相关信众社区"
+        },
+        {
+          "kegiatan": "举行花会巡游和民间艺术展演",
+          "daerah": "北京市平谷区丫髻山庙会会场"
+        },
+        {
+          "kegiatan": "表演舞狮、龙灯、武术和鼓舞",
+          "daerah": "北京市平谷区丫髻山庙会及万庄子、北店等花会队伍"
+        },
+        {
+          "kegiatan": "传讲庙会相关故事并延续香会碑刻所记录的地方记忆",
+          "daerah": "北京市平谷区丫髻山"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini mengekspresikan harapan akan keselamatan dan kehidupan yang baik melalui ziarah serta doa. Pewarisan kelompok香会 dan花会 juga memperkuat hubungan sosial lintas komunitas Beijing, Tianjin, dan Hebei.",
+      "variasi_daerah": "Jaringan peziarah mencakup Beijing, Tianjin, Hebei serta peserta dari Mongolia Dalam dan Liaoning. Bentuk lokal Gunung Yaji berpusat pada kepercayaan kepada碧霞元君 dan parade花会; jangan menyamakannya dengan妙峰山庙会 atau pekan kuil lain."
+    },
+    {
+      "id": "FT-417",
+      "kategori": "FT",
+      "hanzi": "庙会（圣堂庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì shèng táng miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Shengtang).",
+      "makna": "圣堂庙会 adalah kegiatan tradisional penghormatan kepada东岳大帝 yang berkembang di kawasan Danau Yangcheng, Distrik Xiangcheng, Suzhou, Jiangsu. Tradisi ini tercatat sejak awal masa Jiajing pada Dinasti Ming dan melibatkan kuil-kuil dewa tanah dari desa-desa sekitar. Rangkaian utamanya berupa arak-arakan kelompok desa, upacara ucapan selamat ulang tahun bagi dewa, penghormatan patung dewa tanah, pertunjukan rakyat, serta keramaian pasar.",
+      "asal_usul": "Menurut《相城小志》yang dirujuk sumber resmi, kebiasaan menyelenggarakan pekan kuil telah ada sejak awal masa Jiajing. Kuil-kuil di sekitar Yangchenghu kemudian mengirimkan persembahan atau kontribusi ke圣堂庙仁圣宝殿 untuk merayakan hari lahir东岳大帝. Kegiatan ini berlangsung lebih dari 500 tahun menurut dokumentasi resmi dan dikenal sebagai春会.",
+      "contoh": [
+        {
+          "hanzi": "圣堂庙会流传于阳澄湖流域。",
+          "pinyin": "shèng táng miào huì liú chuán yú yáng chéng hú liú yù",
+          "id": "Pekan Kuil Shengtang diwariskan di kawasan aliran Danau Yangcheng."
+        },
+        {
+          "hanzi": "各村队伍巡游后汇集到圣堂庙。",
+          "pinyin": "gè cūn duì wǔ xún yóu hòu huì jí dào shèng táng miào",
+          "id": "Rombongan dari berbagai desa berarak lalu berkumpul di Kuil Shengtang."
+        },
+        {
+          "hanzi": "人们表演舞龙和莲厢。",
+          "pinyin": "rén men biǎo yǎn wǔ lóng hé lián xiāng",
+          "id": "Masyarakat menampilkan tarian naga dan pertunjukan lianxiang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "东岳大帝",
+          "pinyin": "dōng yuè dà dì",
+          "id": "Dewa yang menjadi objek penghormatan utama dalam pekan kuil."
+        },
+        {
+          "hanzi": "上朝",
+          "pinyin": "shàng cháo",
+          "id": "Nama upacara penghormatan dan ucapan selamat ulang tahun kepada dewa di kuil."
+        },
+        {
+          "hanzi": "会班",
+          "pinyin": "huì bān",
+          "id": "Kelompok rombongan desa yang berkumpul untuk mengikuti arak-arakan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut rangkaian utama dimulai pada农历三月廿七 sore hingga廿八 pagi, sementara keseluruhan kegiatan庙会 berlangsung tiga hari. Karena tanggal puncak dan rentang kegiatan tidak sama, tanggal_lunar diisi null; kedua keterangan kalender dijelaskan di sini. Lokasi utamanya adalah阳澄湖流域、苏州市相城区 dan圣堂庙仁圣宝殿.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（圣堂庙会）》 https://www.ihchina.cn/project_details/23881.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber mengaitkan perkembangan tradisi dengan perayaan hari lahir东岳大帝. Tidak dicantumkan legenda pendirian khusus; uraian asal-usul dibatasi pada catatan lokal《相城小志》dan penjelasan sejarah dalam dokumentasi resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各村先在本村土地庙祭祀土地神，再组成会班巡游",
+          "daerah": "江苏省苏州市相城区阳澄湖流域各村"
+        },
+        {
+          "kegiatan": "数千村民组成队伍巡演并汇集到圣堂庙",
+          "daerah": "江苏省苏州市相城镇及圣堂庙"
+        },
+        {
+          "kegiatan": "在仁圣宝殿举行上朝祝寿仪式，各村土地神像向东岳帝行叩首礼",
+          "daerah": "江苏省苏州市相城区圣堂庙仁圣宝殿"
+        },
+        {
+          "kegiatan": "表演调龙灯、挑花篮、打莲厢和荡湖船",
+          "daerah": "江苏省苏州市相城区阳澄湖流域"
+        },
+        {
+          "kegiatan": "举行抬阁小轿、挑花担及戏曲渔歌等水乡民俗表演",
+          "daerah": "江苏省苏州市相城区圣堂庙会会场"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pekan kuil menghubungkan penghormatan keagamaan dengan solidaritas antardesa. Arak-arakan, ritual bersama, dan pertunjukan rakyat menjadi ruang pewarisan identitas masyarakat kawasan Danau Yangcheng.",
+      "variasi_daerah": "Kuil-kuil desa di sekitar Danau Yangcheng mengirimkan rombongan dan dewa tanah masing-masing. Bentuk khas圣堂庙会 adalah汇会 di仁圣宝殿 dan rangkaian表演水乡; tidak disamakan dengan庙会 di kota atau wilayah lain."
+    },
+    {
+      "id": "FT-418",
+      "kategori": "FT",
+      "hanzi": "民间信俗（六十棵榆树祭）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú liù shí kē yú shù jì",
+      "arti_harfiah": "Kepercayaan rakyat (Ritual Enam Puluh Pohon Elm).",
+      "makna": "六十棵榆树祭 adalah tradisi penghormatan kepada pohon elm tua di榆树壕, Desa Bayan Xili, Kota Chengchuan, Otog Qian Banner, Ordos, Mongolia Dalam. Ritual ini berpusat pada penghormatan terhadap pohon, rasa takzim kepada kehidupan, dan harapan akan keharmonisan manusia dengan alam. Setiap tahun pada tanggal tiga bulan kelima lunar, masyarakat berkumpul di sekitar kuil dan kelompok pohon elm tua untuk melakukan persembahan serta ritual penghormatan.",
+      "asal_usul": "Dokumentasi resmi menyatakan tradisi ini telah diwariskan setidaknya lebih dari 200 tahun. Sumber mencatat dua penjelasan asal-usul: legenda pasangan lanjut usia yang menanam biji elm setelah mengungsi akibat perang dan kekeringan, serta penjelasan bahwa para pedagang yang beristirahat di kawasan pepohonan tua kemudian membentuk kebiasaan penghormatan. Keduanya adalah versi tradisi yang dicatat, bukan fakta sejarah yang telah dibuktikan secara independen.",
+      "contoh": [
+        {
+          "hanzi": "六十棵榆树祭在内蒙古举行。",
+          "pinyin": "liù shí kē yú shù jì zài nèi méng gǔ jǔ xíng",
+          "id": "Ritual Enam Puluh Pohon Elm diselenggarakan di Mongolia Dalam."
+        },
+        {
+          "hanzi": "人们在古榆树上系彩绸。",
+          "pinyin": "rén men zài gǔ yú shù shàng jì cǎi chóu",
+          "id": "Masyarakat mengikat kain warna-warni pada pohon elm tua."
+        },
+        {
+          "hanzi": "祭祀表达了对自然的敬畏。",
+          "pinyin": "jì sì biǎo dá le duì zì rán de jìng wèi",
+          "id": "Ritual tersebut mengungkapkan rasa hormat kepada alam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "榆树壕",
+          "pinyin": "yú shù háo",
+          "id": "Kawasan pepohonan elm tua tempat ritual berlangsung."
+        },
+        {
+          "hanzi": "榆泉",
+          "pinyin": "yú quán",
+          "id": "Air yang menurut sumber muncul dari rongga pohon elm di kawasan tersebut."
+        },
+        {
+          "hanzi": "献畜",
+          "pinyin": "xiàn chù",
+          "id": "Persembahan hewan dalam rangkaian upacara."
+        }
+      ],
+      "tema": [
+        "alam",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisi yang dinyatakan sumber adalah农历五月初三. Sumber menyebut adanya榆泉 yang keluar dari rongga pohon pada hari tersebut; ini dicatat sebagai keterangan lokal dalam dokumentasi, bukan klaim ilmiah tentang asal air. Lokasi ritual berada di榆树壕 dan六十棵榆树庙,巴彦希里嘎查,城川镇,鄂托克前旗.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（六十棵榆树祭）》 https://www.ihchina.cn/project_details/23888.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: sepasang suami istri lanjut usia yang mengungsi akibat perang dan kekeringan menanam biji elm di kawasan itu; biji tersebut dipercaya tumbuh menjadi pohon keramat yang kemudian berkembang biak. Sumber juga mencatat versi lain yang menghubungkan ritual dengan para pedagang di jalur pos kuno yang berlindung di bawah pepohonan. Kedua kisah diperlakukan sebagai legenda/penjelasan tradisi, bukan kronik sejarah yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在榆树壕举行祭祀古榆树的仪式",
+          "daerah": "内蒙古自治区鄂尔多斯市鄂托克前旗城川镇巴彦希里嘎查榆树壕"
+        },
+        {
+          "kegiatan": "蒙古族主祭人员在古榆树上系彩绸并率众叩拜",
+          "daerah": "内蒙古自治区鄂尔多斯市榆树壕六十棵榆树庙周边"
+        },
+        {
+          "kegiatan": "诵经祝赞、熏香燃柏并向古榆树泼洒食物",
+          "daerah": "内蒙古自治区鄂尔多斯市鄂托克前旗榆树壕"
+        },
+        {
+          "kegiatan": "绕树洒酒并举行献畜领牲等仪式",
+          "daerah": "内蒙古自治区鄂尔多斯市榆树壕古榆树群"
+        },
+        {
+          "kegiatan": "农牧民携带羊背子、奶食品和饼子等供品前来还愿或布施",
+          "daerah": "内蒙古、陕西、宁夏等地前往鄂托克前旗榆树壕的信众"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "羊背子",
+          "pinyin": "yáng bèi zi",
+          "id": "Hidangan persembahan berupa bagian daging domba yang disajikan utuh menurut kebiasaan setempat.",
+          "daerah": "鄂尔多斯市鄂托克前旗榆树壕祭祀活动"
+        },
+        {
+          "hanzi": "奶食品",
+          "pinyin": "nǎi shí pǐn",
+          "id": "Produk olahan susu yang dibawa sebagai persembahan.",
+          "daerah": "鄂尔多斯市鄂托克前旗榆树壕祭祀活动"
+        },
+        {
+          "hanzi": "饼子",
+          "pinyin": "bǐng zi",
+          "id": "Roti pipih atau kue panggang yang dibawa sebagai persembahan.",
+          "daerah": "鄂尔多斯市鄂托克前旗榆树壕祭祀活动"
+        }
+      ],
+      "makna_filosofis": "Ritual ini mengekspresikan penghormatan terhadap daya hidup pohon dan alam, sekaligus gagasan hidup berdampingan secara harmonis dengan lingkungan. Persembahan dan doa menjadi cara masyarakat menyatakan rasa syukur serta harapan akan keselamatan.",
+      "variasi_daerah": "Tradisi ini berpusat pada kelompok pohon elm tua di榆树壕,鄂托克前旗. Peserta datang dari Mongolia Dalam, Shaanxi, dan Ningxia; variasi komunitas peserta tidak mengubah pusat ritual dan tanggal lokalnya."
+    },
+    {
+      "id": "FT-419",
+      "kategori": "FT",
+      "hanzi": "民间信俗（小白龙信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú xiǎo bái lóng xìn sú",
+      "arti_harfiah": "Kepercayaan rakyat (Tradisi Kepercayaan Naga Putih Kecil).",
+      "makna": "小白龙信俗 adalah tradisi kepercayaan rakyat di Kota Lüxiang, Distrik Jinshan, Shanghai, yang memohon cuaca baik, panen melimpah, keselamatan, dan kehidupan sejahtera. Pusat rangkaian ritual tahunan berlangsung pada tanggal tiga bulan ketiga lunar. Kegiatan meliputi pembuatan kue persembahan白龙糕, upacara mengundang 小白龙 dari白龙洞 di Gunung Qinwang, penghormatan di胥浦庙, arak-arakan patung naga, pengambilan air di jembatan kuno, dan kunjungan ke lahan pertanian.",
+      "asal_usul": "Sumber resmi merujuk catatan《金山县志》masa Qianlong yang merekam kisah penampakan naga putih pada masa Chenghua Dinasti Ming, serta kumpulan cerita rakyat wilayah Jinshan. Menurut legenda lokal, 小白龙 turun ke dunia pada tanggal tiga bulan ketiga lunar, berlatih di白龙洞 dan mengalahkan ular hitam untuk melindungi pertanian serta penduduk. Tradisi ritual berkembang sebagai penghormatan dan pengharapan masyarakat Lüxiang; kisah naga diperlakukan sebagai legenda setempat.",
+      "contoh": [
+        {
+          "hanzi": "小白龙信俗流传于上海吕巷。",
+          "pinyin": "xiǎo bái lóng xìn sú liú chuán yú shàng hǎi lǚ xiàng",
+          "id": "Tradisi kepercayaan Naga Putih Kecil diwariskan di Lüxiang, Shanghai."
+        },
+        {
+          "hanzi": "人们制作白龙糕作为祭品。",
+          "pinyin": "rén men zhì zuò bái lóng gāo zuò wéi jì pǐn",
+          "id": "Masyarakat membuat kue Naga Putih sebagai persembahan."
+        },
+        {
+          "hanzi": "巡游祈求风调雨顺和五谷丰登。",
+          "pinyin": "xún yóu qí qiú fēng tiáo yǔ shùn hé wǔ gǔ fēng dēng",
+          "id": "Arak-arakan memohon cuaca baik dan hasil panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白龙糕",
+          "pinyin": "bái lóng gāo",
+          "id": "Kue yang dibuat sebagai persembahan dalam ritual 小白龙."
+        },
+        {
+          "hanzi": "白龙洞",
+          "pinyin": "bái lóng dòng",
+          "id": "Gua di Gunung Qinwang yang dikaitkan dengan legenda 小白龙."
+        },
+        {
+          "hanzi": "胥浦庙",
+          "pinyin": "xū pǔ miào",
+          "id": "Kuil tempat berlangsungnya upacara penghormatan dan pengundangan 小白龙."
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal ritual utama yang dinyatakan sumber adalah农历三月初三. Rangkaian ritual mencakup秦望山白龙洞 dan胥浦庙, lalu巡游 di kawasan吕巷镇. Jangan menyamakan legenda setempat dengan fakta sejarah zoologis atau kejadian yang telah diverifikasi secara independen.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（小白龙信俗）》 https://www.ihchina.cn/project_details/23889.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: pada suatu tanggal三月初三, 小白龙 turun ke kawasan Jinshan dan berlatih di白龙洞. Ia kemudian bertarung melawan黑蛇精 dan dipercaya melindungi pertanian serta kehidupan penduduk sekitar. Legenda ini menjadi dasar simbolik bagi ritual penghormatan dan doa masyarakat Lüxiang.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作白龙糕等祭品，前往秦望山白龙洞举行迎请仪式",
+          "daerah": "上海市金山区吕巷镇秦望山白龙洞"
+        },
+        {
+          "kegiatan": "迎接队伍前往胥浦庙，举行祭祀并宣读祭文",
+          "daerah": "上海市金山区吕巷镇胥浦庙"
+        },
+        {
+          "kegiatan": "抬着小白龙神像出巡，走街串巷祈求平安",
+          "daerah": "上海市金山区吕巷镇老街及各行政村、社区"
+        },
+        {
+          "kegiatan": "在古桥取水，祈求风调雨顺",
+          "daerah": "上海市金山区吕巷镇相关古桥"
+        },
+        {
+          "kegiatan": "巡看农田，祈求农业丰收，并表演舞小白龙",
+          "daerah": "上海市金山区吕巷镇农田、吕巷水果公园及周边社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "白龙糕",
+          "pinyin": "bái lóng gāo",
+          "id": "Kue persembahan yang dibuat khusus dalam rangkaian ritual 小白龙.",
+          "daerah": "上海市金山区吕巷镇"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini mengungkapkan harapan masyarakat terhadap cuaca yang mendukung pertanian, hasil panen, keselamatan, dan kehidupan tenteram. Simbol 小白龙 juga menyampaikan nilai lokal tentang menyingkirkan kejahatan, menegakkan keadilan, dan bekerja bersama.",
+      "variasi_daerah": "Tradisi ini terutama diwariskan di desa-desa dan komunitas dalam wilayah吕巷镇, termasuk sekitar胥浦庙、吕巷老街 dan干巷社区. Ritual 三月初三 dan白龙糕 merupakan ciri lokal Lüxiang, bukan praktik umum seluruh Shanghai."
+    },
+    {
+      "id": "FT-420",
+      "kategori": "FT",
+      "hanzi": "庙会（上海龙华庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì shàng hǎi lóng huá miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Longhua Shanghai).",
+      "makna": "上海龙华庙会 adalah pekan kuil bersejarah di sekitar Kuil Longhua, Distrik Xuhui, Shanghai. Tradisi ini berkembang dari kegiatan keagamaan Buddha menjadi perayaan perkotaan yang memadukan perdagangan, makanan, rekreasi, dan pertunjukan rakyat. Sumber resmi menelusuri kemunculannya hingga masa Dinasti Tang; pada masa Ming kegiatan perdagangan dan hiburan semakin menyatu, sedangkan pada masa Qing kebiasaan menikmati bunga persik turut berkembang.",
+      "asal_usul": "Menurut dokumentasi resmi, Kuil Longhua dipercaya sebagai tempat suci yang berkaitan dengan弥勒菩萨. Upacara peringatan keagamaan di kuil berkembang menjadi pekan kuil yang lebih luas. Pada masa Qing, tanggal utama yang semula disebut农历三月初三 bergeser menjadi农历三月十五 seiring berkembangnya tradisi menikmati bunga persik. Pada abad ke-20, pekan kuil beralih dari kegiatan pedesaan menjadi kegiatan perkotaan; setelah berdirinya Republik Rakyat Tiongkok, penyelenggaraannya juga melibatkan pemerintah.",
+      "contoh": [
+        {
+          "hanzi": "上海龙华庙会具有悠久的历史。",
+          "pinyin": "shàng hǎi lóng huá miào huì jù yǒu yōu jiǔ de lì shǐ",
+          "id": "Pekan Kuil Longhua Shanghai memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "庙会期间，人们购买农具和种子。",
+          "pinyin": "miào huì qī jiān rén men gòu mǎi nóng jù hé zhǒng zi",
+          "id": "Selama pekan kuil, masyarakat membeli alat pertanian dan benih."
+        },
+        {
+          "hanzi": "游客可以赏桃花和看舞龙。",
+          "pinyin": "yóu kè kě yǐ shǎng táo huā hé kàn wǔ lóng",
+          "id": "Pengunjung dapat menikmati bunga persik dan menonton tarian naga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "龙华寺",
+          "pinyin": "lóng huá sì",
+          "id": "Kuil Longhua yang menjadi pusat kegiatan pekan kuil."
+        },
+        {
+          "hanzi": "赏桃花",
+          "pinyin": "shǎng táo huā",
+          "id": "Kebiasaan menikmati bunga persik yang berkembang dalam tradisi Longhua."
+        },
+        {
+          "hanzi": "荡湖船",
+          "pinyin": "dàng hú chuán",
+          "id": "Pertunjukan rakyat dengan perahu hias yang bergerak seperti berlayar di danau."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut tanggal tradisional berubah dalam sejarah: semula农历三月初三, kemudian pada masa Qing digeser menjadi农历三月十五. Pada masa kini pekan kuil umumnya berlangsung sekitar清明前后, yaitu mengikuti periode Qingming dan musim semi, bukan satu tanggal lunar yang tetap. Karena itu tanggal_lunar diisi null dan periode pelaksanaan dijelaskan di sini. Hidangan yang dicantumkan adalah makanan yang secara eksplisit disebut sumber sebagai makanan khas yang lazim di pekan kuil.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（上海龙华庙会）》 https://www.ihchina.cn/project_details/15122.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar awal April, pada periode Qingming",
+      "asal_usul_legenda": "Sumber menyebut kepercayaan bahwa Kuil Longhua merupakan道场弥勒菩萨 dan mengaitkan upacara peringatannya dengan sosok布袋和尚. Keterangan ini disajikan sebagai kepercayaan dan tradisi keagamaan yang dicatat sumber, bukan sebagai klaim sejarah tentang kehidupan tokoh religius tersebut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在龙华寺举行佛教纪念法会和水陆道场",
+          "daerah": "上海市徐汇区龙华寺"
+        },
+        {
+          "kegiatan": "开展农具、种子等春耕用品交易",
+          "daerah": "上海市徐汇区龙华寺周边龙华庙会市场"
+        },
+        {
+          "kegiatan": "踏青赏桃花，延续春季游赏习俗",
+          "daerah": "上海市徐汇区龙华寺及周边地区"
+        },
+        {
+          "kegiatan": "表演皮影戏、花鼓戏、舞龙舞狮和荡湖船",
+          "daerah": "上海市徐汇区龙华庙会活动场地"
+        },
+        {
+          "kegiatan": "经营龙华羊肉、五香豆、豆腐干和素斋等特色食品",
+          "daerah": "上海市徐汇区龙华庙会饮食摊市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "龙华羊肉",
+          "pinyin": "lóng huá yáng ròu",
+          "id": "Hidangan daging domba khas yang dijual dalam pekan kuil Longhua.",
+          "daerah": "上海市徐汇区龙华庙会"
+        },
+        {
+          "hanzi": "龙华五香豆",
+          "pinyin": "lóng huá wǔ xiāng dòu",
+          "id": "Kacang berbumbu lima rempah yang menjadi makanan khas pekan kuil.",
+          "daerah": "上海市徐汇区龙华庙会"
+        },
+        {
+          "hanzi": "龙华豆腐干",
+          "pinyin": "lóng huá dòu fu gān",
+          "id": "Tahu kering khas Longhua yang dijual dalam pekan kuil.",
+          "daerah": "上海市徐汇区龙华庙会"
+        },
+        {
+          "hanzi": "龙华素斋",
+          "pinyin": "lóng huá sù zhāi",
+          "id": "Hidangan vegetarian yang berkaitan dengan tradisi kuliner pekan kuil.",
+          "daerah": "上海市徐汇区龙华庙会"
+        }
+      ],
+      "makna_filosofis": "Pekan kuil Longhua mempertemukan praktik keagamaan dengan kebutuhan sosial dan ekonomi masyarakat perkotaan. Perdagangan musim semi, makanan lokal, dan hiburan rakyat menjadikan kuil sebagai ruang pertemuan budaya dan kehidupan sehari-hari.",
+      "variasi_daerah": "Ciri Longhua adalah perpaduan upacara Buddha, perdagangan kebutuhan pertanian, wisata bunga persik, makanan lokal, dan hiburan perkotaan di Xuhui. Sumber menempatkannya sebagai tradisi khusus Shanghai; tanggal dan bentuk kegiatan berubah mengikuti perkembangan sejarah."
+    }
+  ]
+}
