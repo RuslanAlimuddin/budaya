@@ -595,3 +595,32 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah: JSON berhasil diparse; tepat lima entri; masing-masing tiga contoh dan tiga kata kunci; setiap entri memiliki 6 kegiatan dengan lokasi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama, contoh, kata kunci, dan makanan; seluruh sumber merujuk domain resmi ihchina.cn. Hasil pemeriksaan otomatis: 0 kesalahan.
 - Commit pembuatan batch: `91e5d7f1232e681cf7f8bb3ad529c666c2699a2e`; blob batch terverifikasi setelah fetch ulang: `8d6122fed583d8c44851f881fbf6d9accc20333d`.
 - Tidak ada perubahan pada `main`, prompt resmi, inventaris relasi, batch terdahulu, atau repo `mandarin_app`.
+
+
+## 2026-12-13 — FT Batch 91 dibuat dan diverifikasi
+- Setelah persetujuan pengguna dan koreksi duplikasi, dibuat `FT/batch_91_hasil.json` berisi FT-451–FT-455:
+  - FT-451 布依族查白歌节 — 查白村, 顶效镇, 兴义市, Guizhou.
+  - FT-452 羌族瓦尔俄足节 — 西湖寨 dan 河西村, 曲谷乡, 茂县, Sichuan.
+  - FT-453 中和节（云丘山中和节） — Gunung Yunqiu, Xiangning, Shanxi.
+  - FT-454 锡伯族西迁节 — komunitas Xibe di Qapqal dan wilayah Ili, Xinjiang.
+  - FT-455 独龙族卡雀哇节 — desa-desa Dulong di Lembah Dulong, Gongshan, Yunnan.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-451: https://www.ihchina.cn/project_details/14963/
+  - FT-452: https://www.ihchina.cn/project_details/14959.html
+  - FT-453: https://www.ihchina.cn/project_details/15280/
+  - FT-454: https://www.ihchina.cn/project_details/14945/
+  - FT-455: https://www.ihchina.cn/project_details/14965/
+  - Sumber pendukung resmi untuk FT-452 mengenai tari/variasi siklus: https://www.ihchina.cn/project_details/8425/
+  - Sumber pendukung resmi untuk FT-455 mengenai pemilihan tanggal tradisional oleh tetua desa: https://www.ihchina.cn/project_details/10130/
+- Koreksi anti-duplikasi: kandidat 阔时节 yang sebelumnya telah disetujui untuk slot FT-452 ternyata sudah ada sebagai FT-408 pada Batch 82. Kandidat tersebut tidak dimasukkan. Sebagai gantinya, pengguna menyetujui 羌族瓦尔俄足节. Pemeriksaan nama pada batch 69–90 dan daftar induk relasi FT-001–FT-340 tidak menemukan kecocokan nama langsung untuk kelima entri final. Daftar induk relasi adalah indeks relasi, bukan salinan penuh seluruh entri; pemeriksaan ini tidak membuktikan ketiadaan semua kemiripan semantik.
+- Penanggalan:
+  - FT-451: 农历六月二十一.
+  - FT-452: halaman proyek utama menyebut setiap tahun pada 农历五月初五; artikel pendukung resmi yang lebih lama menyebut siklus tiga tahunan dan rentang 五月初三至初五. Perbedaan antarhalaman dicatat secara eksplisit dan tanggal entri mengikuti halaman proyek utama.
+  - FT-453: 农历二月十五.
+  - FT-454: 农历四月十八.
+  - FT-455: tanggal_lunar null karena tanggal tradisional dipilih lokal pada 腊月 atau awal 正月; tanggal sipil 10 Januari ditetapkan pemerintah daerah pada 1991 dan tidak disamakan dengan tanggal lunar tradisional.
+- Makanan dicatat hanya bila sumber resmi menyebut secara eksplisit: FT-451 mencatat 狗肉汤锅、五色糯米饭 dan 冤枉坨; FT-453 mencatat 麻花、杏仁饼、干馍片 dan 枣花. FT-452, FT-454, dan FT-455 memakai daftar makanan kosong; bahan persembahan atau minuman ritual tidak otomatis diklasifikasikan sebagai makanan khas.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima ID berurutan FT-451–FT-455; setiap entri memiliki tiga contoh, tiga kata kunci, dan enam kegiatan dengan lokasi; tema 1–3 nilai dari taksonomi yang diizinkan; seluruh entri memiliki sumber resmi. Pemeriksaan Hanzi terhadap jumlah suku kata pinyin lulus pada judul, contoh, kata kunci, dan makanan. Tidak ditemukan kesalahan pada pemeriksaan ini.
+- Commit pembuatan batch: 03d36eacd07a17e050221a856b79f8d0c2e5127d. Blob final terverifikasi setelah fetch ulang: 427d2d8e64a3c266f5c7a9fc7259c6e2c7aa81dc.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Catatan mutu: narasi legenda dan kepercayaan diatribusikan kepada sumber; klaim sejarah dibatasi pada uraian sumber resmi. Validasi teknis tidak menggantikan penilaian ahli budaya independen.
