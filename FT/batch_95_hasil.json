@@ -1,0 +1,450 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-471",
+      "kategori": "FT",
+      "hanzi": "新津灯谜",
+      "hanzi_tradisional": "新津燈謎",
+      "pinyin": "xīn jīn dēng mí",
+      "arti_harfiah": "Teka-teki lentera Xinjin.",
+      "makna": "Tradisi permainan teka-teki lokal di Xinjin, Chengdu. Petunjuk dapat memanfaatkan dialek, bunyi, pengetahuan setempat, serta unsur kehidupan dan budaya Bashu. Dalam kegiatan publik, peserta membaca teka-teki, menebak jawaban, lalu membahas penjelasannya. Tradisi teka-teki ini berkaitan secara historis dengan suasana Festival Lentera, tetapi bukan nama festival itu sendiri.",
+      "asal_usul": "Tercatat sebagai proyek warisan budaya takbenda tingkat provinsi Sichuan dengan wilayah pewarisan di Distrik Xinjin, Chengdu. Laporan Xinhua mendokumentasikan pemakaian teka-teki dialek dan budaya lokal dalam kegiatan rakyat pada masa Tahun Baru Imlek, termasuk kegiatan yang berlangsung hingga sekitar Festival Lentera.",
+      "contoh": [
+        {
+          "hanzi": "猜一猜",
+          "pinyin": "cāi yī cāi",
+          "arti": "Coba tebak."
+        },
+        {
+          "hanzi": "谜底是什么",
+          "pinyin": "mí dǐ shì shén me",
+          "arti": "Apa jawaban teka-tekinya?"
+        },
+        {
+          "hanzi": "这个谜语很有趣",
+          "pinyin": "zhè ge mí yǔ hěn yǒu qù",
+          "arti": "Teka-teki ini sangat menarik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "灯谜",
+          "pinyin": "dēng mí",
+          "arti": "teka-teki lentera"
+        },
+        {
+          "hanzi": "方言",
+          "pinyin": "fāng yán",
+          "arti": "dialek"
+        },
+        {
+          "hanzi": "猜谜",
+          "pinyin": "cāi mí",
+          "arti": "menebak teka-teki"
+        }
+      ],
+      "tema": [
+        "bahasa_permainan_kata",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama proyek resmi dalam daftar warisan budaya takbenda Sichuan adalah 新津灯谜. Jangan menyamakannya dengan 元宵节 (Festival Lentera): ini adalah praktik teka-teki lokal yang dapat tampil dalam beragam kegiatan budaya. Walaupun secara tradisional terkait dengan suasana Festival Lentera, kegiatan kontemporer juga terdokumentasi pada acara Tahun Baru Imlek dan periode setelahnya; karena itu tidak ditetapkan satu tanggal lunar tetap.",
+      "catatan_bunyi": "灯谜 dēngmí: suku kata pertama bernada pertama, suku kata kedua bernada kedua. Bedakan 灯 dēng (lentera) dari 登 dēng (naik), yang homofon.",
+      "sumber": [
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+        "https://www.xinhuanet.com/politics/20260218/9b7288fb1d1949efbcaa25516570a90e/c.html"
+      ],
+      "sumber_ref": [
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; entri 新津灯谜, Distrik Xinjin, Chengdu.",
+        "Xinhua, laporan kegiatan teka-teki Xinjin pada perayaan Tahun Baru Imlek 2026; memuat petunjuk dialek, budaya lokal, interaksi warga, serta rentang kegiatan."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul tunggal yang diklaim dalam sumber yang digunakan. Uraian dibatasi pada praktik teka-teki yang terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "编写谜面",
+          "daerah": "Distrik Xinjin, Chengdu, Sichuan — menyusun kalimat atau petunjuk teka-teki."
+        },
+        {
+          "kegiatan": "张贴谜条",
+          "daerah": "Distrik Xinjin, Chengdu, Sichuan — memasang lembar teka-teki pada tempat kegiatan atau dekorasi lentera."
+        },
+        {
+          "kegiatan": "猜灯谜",
+          "daerah": "Distrik Xinjin, Chengdu, Sichuan — peserta membaca petunjuk dan menebak jawaban."
+        },
+        {
+          "kegiatan": "讲解谜底",
+          "daerah": "Distrik Xinjin, Chengdu, Sichuan — penyelenggara atau peserta menjelaskan jawaban dan permainan katanya."
+        },
+        {
+          "kegiatan": "举办猜谜活动",
+          "daerah": "Distrik Xinjin, Chengdu, Sichuan — mengadakan kegiatan tebak-tebakan bersama dalam pertemuan warga dan acara budaya."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Permainan ini mengasah kecermatan membaca, pengetahuan lingkungan, keluwesan berbahasa, dan interaksi antargenerasi. Makna tersebut merupakan interpretasi pendidikan dari praktik, bukan doktrin formal.",
+      "variasi_daerah": "Ciri lokal Xinjin tampak pada pemanfaatan dialek dan rujukan budaya Bashu. Teka-teki lentera di daerah lain dapat memiliki gaya dan isi berbeda; ciri Xinjin tidak boleh digeneralisasi untuk seluruh Tiongkok."
+    },
+    {
+      "id": "FT-472",
+      "kategori": "FT",
+      "hanzi": "女状元黄崇嘏故事",
+      "hanzi_tradisional": "女狀元黃崇嘏故事",
+      "pinyin": "nǚ zhuàng yuán huáng chóng gǔ gù shi",
+      "arti_harfiah": "Kisah Huang Chonggu yang disebut sebagai perempuan zhuangyuan.",
+      "makna": "Kisah rakyat yang berkembang di sekitar Huang Chonggu, tokoh perempuan yang dikaitkan dengan Qionglai. Cerita populer menggambarkan kecerdasan dan keberaniannya memasuki ruang birokrasi yang didominasi laki-laki dengan menyamar sebagai pria. Sebutan 女状元 perlu dipahami sebagai bagian dari tradisi penceritaan, bukan bukti bahwa ia secara historis memperoleh gelar juara tertinggi ujian kekaisaran.",
+      "asal_usul": "Nama kisah ini tercantum dalam daftar proyek warisan budaya takbenda tingkat provinsi Sichuan untuk Qionglai, Chengdu. Bahan kebudayaan setempat menghubungkan Huang Chonggu dengan Huojing dan peninggalan lokal. Sumber kebudayaan juga membedakan catatan mengenai tokoh tersebut dari pengembangan kisah dalam pementasan dan cerita rakyat.",
+      "contoh": [
+        {
+          "hanzi": "她才华出众",
+          "pinyin": "tā cái huá chū zhòng",
+          "arti": "Kemampuannya sangat menonjol."
+        },
+        {
+          "hanzi": "这个故事流传很久",
+          "pinyin": "zhè ge gù shi liú chuán hěn jiǔ",
+          "arti": "Kisah ini telah lama diwariskan."
+        },
+        {
+          "hanzi": "传说不等于史实",
+          "pinyin": "chuán shuō bù děng yú shǐ shí",
+          "arti": "Legenda tidak sama dengan fakta sejarah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黄崇嘏",
+          "pinyin": "huáng chóng gǔ",
+          "arti": "Huang Chonggu"
+        },
+        {
+          "hanzi": "女状元",
+          "pinyin": "nǚ zhuàng yuán",
+          "arti": "perempuan yang disebut juara ujian"
+        },
+        {
+          "hanzi": "传说",
+          "pinyin": "chuán shuō",
+          "arti": "legenda"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "moral",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "状元 (zhuàngyuán) adalah gelar bagi peraih peringkat tertinggi dalam ujian kekaisaran. Kisah populer tentang penyamaran dan kedudukan Huang Chonggu berkembang dalam tradisi sastra, pementasan, dan cerita lokal. Jangan menulis bahwa ia terbukti lulus ujian kekaisaran sebagai perempuan atau secara historis menyandang gelar 状元. Tidak ada tanggal perayaan tahunan yang ditetapkan dalam sumber.",
+      "catatan_bunyi": "嘏 dalam nama 黄崇嘏 dibaca gǔ. Jangan menebak bacaannya dari bentuk karakter atau mengubahnya menjadi jiǎ dalam nama ini.",
+      "sumber": [
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+        "https://www.sina.cn/news/detail/5291136882574806.html"
+      ],
+      "sumber_ref": [
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; entri 女状元黄崇嘏故事, Qionglai, Chengdu.",
+        "Akun resmi Pusat Perlindungan Warisan Budaya Takbenda Sichuan yang disindikasikan Sina; mengulas catatan tokoh, pengembangan cerita dalam pementasan, transmisi rakyat, dan peninggalan setempat."
+      ],
+      "keyakinan": "sedang",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer menceritakan Huang Chonggu menyamar sebagai laki-laki dan kemudian mengungkap identitasnya. Motif tersebut harus disebut sebagai narasi legenda/literer. Keberadaan tokoh dan catatan lokal tidak otomatis membuktikan seluruh episode cerita.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "讲述黄崇嘏故事",
+          "daerah": "Kota Huojing, Qionglai, Chengdu, Sichuan — menuturkan versi cerita lokal."
+        },
+        {
+          "kegiatan": "阅读地方文献",
+          "daerah": "Qionglai, Chengdu, Sichuan — membaca bahan sejarah dan sastra lokal dengan membedakan catatan dan legenda."
+        },
+        {
+          "kegiatan": "传唱相关故事",
+          "daerah": "Komunitas setempat di Qionglai, Chengdu, Sichuan — meneruskan kisah melalui penceritaan lisan."
+        },
+        {
+          "kegiatan": "参访相关遗迹",
+          "daerah": "Kota Huojing, Qionglai, Chengdu, Sichuan — mengunjungi lokasi dan peninggalan yang dikaitkan dengan Huang Chonggu."
+        },
+        {
+          "kegiatan": "开展文化讲解",
+          "daerah": "Qionglai, Chengdu, Sichuan — kegiatan edukasi budaya mengenai tokoh dan perkembangan kisahnya."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Dalam pembacaan modern, kisah ini dapat dibahas sebagai refleksi kecakapan perempuan dan batas sosial pada masa lampau. Penafsiran tersebut adalah pembacaan masa kini, bukan klaim bahwa semua pesan itu merupakan maksud asli narasi.",
+      "variasi_daerah": "Versi Qionglai mengaitkan cerita dengan Huojing dan memori lokal. Adaptasi sastra atau panggung dapat menambahkan episode; rincian tiap versi tidak boleh dicampur seolah satu catatan sejarah."
+    },
+    {
+      "id": "FT-473",
+      "kategori": "FT",
+      "hanzi": "安丙丞相传说",
+      "hanzi_tradisional": "安丙丞相傳說",
+      "pinyin": "ān bǐng chéng xiàng chuán shuō",
+      "arti_harfiah": "Legenda tentang kanselir An Bing.",
+      "makna": "Sekumpulan cerita rakyat di Huaying yang dikaitkan dengan An Bing, pejabat Dinasti Song. Narasi lokal menghubungkan pembangunan Kuil Baoxian dengan seorang tokoh pertapa/Daois, lokasi bertuah, sembilan sumur naga, dan lonceng emas. Unsur ajaib dan sebab pembangunan dalam cerita merupakan legenda, bukan fakta biografis yang dapat dipastikan.",
+      "asal_usul": "Proyek 安丙丞相传说 tercantum dalam daftar warisan budaya takbenda tingkat provinsi Sichuan untuk Huaying, Guang'an. Pemerintah Kota Huaying memuat versi legenda setempat dan halaman pemerintah lain membahas situs peninggalan yang berhubungan dengan An Bing. Kedua jenis sumber tersebut dipakai secara terpisah: biografi dan situs sejarah tidak membuktikan unsur ajaib dalam cerita.",
+      "contoh": [
+        {
+          "hanzi": "这是一个地方传说",
+          "pinyin": "zhè shì yí ge dì fāng chuán shuō",
+          "arti": "Ini adalah legenda setempat."
+        },
+        {
+          "hanzi": "安丙是宋代人物",
+          "pinyin": "ān bǐng shì sòng dài rén wù",
+          "arti": "An Bing adalah tokoh dari Dinasti Song."
+        },
+        {
+          "hanzi": "传说中的情节需要辨别",
+          "pinyin": "chuán shuō zhōng de qíng jié xū yào biàn bié",
+          "arti": "Bagian-bagian dalam legenda perlu dibedakan dan diperiksa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "安丙",
+          "pinyin": "ān bǐng",
+          "arti": "An Bing"
+        },
+        {
+          "hanzi": "宝箴寺",
+          "pinyin": "bǎo zhēn sì",
+          "arti": "Kuil Baoxian"
+        },
+        {
+          "hanzi": "民间传说",
+          "pinyin": "mín jiān chuán shuō",
+          "arti": "legenda rakyat"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "politik_sejarah",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "丞相 berarti kanselir atau pejabat tinggi pemerintahan. Sumber pemerintah Huaying menyajikan cerita lokal tentang kuil, pertapa/Daois, sumur naga, dan lonceng emas. Cerita itu harus diberi label legenda; jangan mengubah unsur ajaib menjadi kronologi sejarah. Tidak ada tanggal perayaan tahunan yang ditetapkan dalam sumber.",
+      "catatan_bunyi": "丙 bǐng bernada ketiga; 相 dalam 丞相 dibaca xiàng, bukan xiāng.",
+      "sumber": [
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+        "https://www.hys.gov.cn/hysrmzfw/msfq/pc/content/content_1971144781257297920.html"
+      ],
+      "sumber_ref": [
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; entri 安丙丞相传说, Huaying, Guang'an.",
+        "Pemerintah Kota Huaying, bagian cerita rakyat; versi legenda lokal yang mengaitkan An Bing dengan pembangunan Baoxian Temple, sembilan sumur naga, dan lonceng emas."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi yang dipublikasikan pemerintah Huaying mengisahkan pertapa/Daois yang menunjukkan lokasi pembangunan, sembilan sumur naga, serta lonceng emas. Semua motif tersebut dicatat sebagai unsur cerita rakyat, bukan peristiwa yang telah dibuktikan secara arkeologis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "讲述安丙传说",
+          "daerah": "Huaying, Guang'an, Sichuan — menceritakan versi legenda yang diwariskan masyarakat."
+        },
+        {
+          "kegiatan": "介绍宝箴寺故事",
+          "daerah": "Huaying, Guang'an, Sichuan — menjelaskan kisah rakyat yang dikaitkan dengan Baoxian Temple."
+        },
+        {
+          "kegiatan": "参访相关历史遗址",
+          "daerah": "Huaying, Guang'an, Sichuan — mengunjungi situs yang dikaitkan dengan An Bing."
+        },
+        {
+          "kegiatan": "辨析史实与传说",
+          "daerah": "Huaying, Guang'an, Sichuan — kegiatan edukasi yang membedakan biografi sejarah dan motif legenda."
+        },
+        {
+          "kegiatan": "整理地方口述资料",
+          "daerah": "Komunitas setempat di Huaying, Guang'an, Sichuan — mendokumentasikan variasi cerita lisan."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Cerita mengenai tempat bertuah dan pembangunan kuil memperlihatkan cara komunitas memberi makna pada lanskap serta tokoh masa lalu. Ini adalah pembacaan budaya terhadap legenda, bukan pembuktian sebab supernatural.",
+      "variasi_daerah": "Versi yang dipakai di sini adalah versi Huaying, Guang'an. Kisah An Bing di tempat lain atau dalam catatan sejarah dapat memiliki fokus berbeda dan tidak otomatis memuat semua motif lokal."
+    },
+    {
+      "id": "FT-474",
+      "kategori": "FT",
+      "hanzi": "白马火圈舞",
+      "hanzi_tradisional": "白馬火圈舞",
+      "pinyin": "bái mǎ huǒ quān wǔ",
+      "arti_harfiah": "Tarian lingkaran api Baima.",
+      "makna": "Tarian komunal masyarakat Baima yang dilakukan berkelompok mengelilingi api unggun. Penari saling berpegangan tangan, bergerak dalam lingkaran atau formasi kelompok, dan menyanyikan lagu bersama. Nama proyek formal dalam daftar provinsi adalah 白马火圈舞; sumber pemerintah Jiuzhaigou juga menyebut bentuk lokal 俄斯劳.",
+      "asal_usul": "Tercatat sebagai warisan budaya takbenda tingkat provinsi Sichuan di Kabupaten Jiuzhaigou, Prefektur Aba. Pemerintah Kabupaten Jiuzhaigou mendokumentasikan praktik di kawasan Wujiao dan Majia, termasuk gerak melingkar sambil bergandengan tangan, nyanyian, serta perubahan waktu pelaksanaan dari kebiasaan lama ke praktik yang lebih baru.",
+      "contoh": [
+        {
+          "hanzi": "大家围着篝火跳舞",
+          "pinyin": "dà jiā wéi zhe gōu huǒ tiào wǔ",
+          "arti": "Semua orang menari mengelilingi api unggun."
+        },
+        {
+          "hanzi": "他们手拉着手",
+          "pinyin": "tā men shǒu lā zhe shǒu",
+          "arti": "Mereka saling berpegangan tangan."
+        },
+        {
+          "hanzi": "歌声伴着舞步",
+          "pinyin": "gē shēng bàn zhe wǔ bù",
+          "arti": "Nyanyian mengiringi langkah tarian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白马",
+          "pinyin": "bái mǎ",
+          "arti": "Baima"
+        },
+        {
+          "hanzi": "篝火",
+          "pinyin": "gōu huǒ",
+          "arti": "api unggun"
+        },
+        {
+          "hanzi": "圆圈舞",
+          "pinyin": "yuán quān wǔ",
+          "arti": "tarian melingkar"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber pemerintah Jiuzhaigou menjelaskan bahwa praktik lama dikaitkan dengan malam tanggal 15 bulan lunar kesepuluh setelah panen, sedangkan praktik yang lebih kemudian dilaksanakan pada malam hari selama tanggal 1–16 bulan lunar pertama. Karena terdapat perubahan periode dan rentang pelaksanaan, `tanggal_lunar` dibiarkan null; kedua keterangan tidak boleh digabung menjadi satu tanggal baku. Daftar provinsi memakai nama formal 白马火圈舞, sementara sumber lokal menyebut 俄斯劳.",
+      "catatan_bunyi": "圈 dalam 火圈舞 dibaca quān (lingkaran), bukan juàn. Baima di sini adalah nama komunitas, bukan makna literal 'kuda putih' dalam konteks tarian.",
+      "sumber": [
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+        "https://www.jzg.gov.cn/jzgrmzf/c101874/201503/e3c538c6de514ba7a06bc20fae6416cb.shtml"
+      ],
+      "sumber_ref": [
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; entri 白马火圈舞, Kabupaten Jiuzhaigou.",
+        "Pemerintah Kabupaten Jiuzhaigou, uraian 俄斯劳; lokasi praktik, gerak tari, nyanyian, api unggun, dan perubahan waktu pelaksanaan."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber yang digunakan menjelaskan tradisi dan perubahan praktik, tetapi tidak menetapkan satu kisah asal-usul legendaris yang perlu dimasukkan. Karena itu tidak ditambahkan cerita asal-usul yang tidak terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备篝火",
+          "daerah": "Wilayah Wujiao dan Majia, Kabupaten Jiuzhaigou, Prefektur Aba, Sichuan — menyiapkan api unggun untuk kegiatan bersama."
+        },
+        {
+          "kegiatan": "围火而舞",
+          "daerah": "Wilayah Wujiao dan Majia, Kabupaten Jiuzhaigou, Prefektur Aba, Sichuan — membentuk lingkaran dan menari mengelilingi api."
+        },
+        {
+          "kegiatan": "手拉手行进",
+          "daerah": "Wilayah Wujiao dan Majia, Kabupaten Jiuzhaigou, Prefektur Aba, Sichuan — bergerak bersama sambil berpegangan tangan."
+        },
+        {
+          "kegiatan": "齐唱传统歌谣",
+          "daerah": "Komunitas Baima di Wujiao dan Majia, Kabupaten Jiuzhaigou — menyanyikan lagu yang mengiringi tarian."
+        },
+        {
+          "kegiatan": "举行集体舞会",
+          "daerah": "Komunitas Baima di Kabupaten Jiuzhaigou, Prefektur Aba — mengikuti tarian komunal pada periode tradisional atau kegiatan budaya setempat."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Gerak melingkar dan nyanyian bersama dapat dibaca sebagai lambang kebersamaan, kesinambungan komunitas, dan perayaan setelah kerja musiman. Makna ini merupakan interpretasi sosial, bukan rumusan kepercayaan tunggal yang diklaim sumber.",
+      "variasi_daerah": "Praktik yang didokumentasikan berpusat pada komunitas Baima di Wujiao dan Majia, Jiuzhaigou. Periode pelaksanaan berubah dari kebiasaan lama setelah panen pada bulan lunar kesepuluh ke praktik yang lebih baru pada awal tahun lunar; jangan menggeneralisasi jadwal tersebut kepada seluruh komunitas Baima di tempat lain."
+    },
+    {
+      "id": "FT-475",
+      "kategori": "FT",
+      "hanzi": "克西格拉",
+      "hanzi_tradisional": "克西格拉",
+      "pinyin": "kè xī gé lā",
+      "arti_harfiah": "Kexigela; nama tarian ritual pemakaman Qiang.",
+      "makna": "Tarian ritual masyarakat Qiang yang berkaitan dengan upacara pemakaman dan penghormatan kepada orang yang meninggal, khususnya pahlawan, orang yang gugur, atau tetua yang dihormati. Gerak kelompok, nyanyian, dan formasi melingkar atau berbaris menjadi bagian dari rangkaian upacara. Ini bukan tarian hiburan umum dan konteks pemakamannya harus tetap disebut.",
+      "asal_usul": "Artikel khusus pada portal resmi warisan budaya takbenda Tiongkok, ditulis oleh peneliti dari lembaga musik dan tari Sichuan, menjelaskan Kexigela, persebaran di Maoxian dan beberapa komunitas di sekitar lembah sungai Min serta daerah aliran sungai Heishui, tujuan ritual, narasi asal-usul, dan tahapan gerak. Nama 克西格拉 juga tercantum dalam daftar provinsi Sichuan untuk Maoxian.",
+      "contoh": [
+        {
+          "hanzi": "这是羌族的丧葬舞蹈",
+          "pinyin": "zhè shì qiāng zú de sāng zàng wǔ dǎo",
+          "arti": "Ini adalah tarian pemakaman masyarakat Qiang."
+        },
+        {
+          "hanzi": "舞蹈表达哀悼",
+          "pinyin": "wǔ dǎo biǎo dá āi dào",
+          "arti": "Tarian itu mengungkapkan rasa berkabung."
+        },
+        {
+          "hanzi": "仪式尊重逝者",
+          "pinyin": "yí shì zūn zhòng shì zhě",
+          "arti": "Ritual tersebut menghormati orang yang telah meninggal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "克西格拉",
+          "pinyin": "kè xī gé lā",
+          "arti": "Kexigela"
+        },
+        {
+          "hanzi": "羌族",
+          "pinyin": "qiāng zú",
+          "arti": "masyarakat Qiang"
+        },
+        {
+          "hanzi": "丧葬仪式",
+          "pinyin": "sāng zàng yí shì",
+          "arti": "ritual pemakaman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "cerita_rakyat"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "丧葬仪式 berarti rangkaian upacara yang berkaitan dengan kematian dan pemakaman. Artikel sumber menerangkan bahwa tarian ini dilakukan dalam konteks pemakaman dan penghormatan kepada orang tertentu; jangan menggambarkannya sebagai pertunjukan festival tahunan. Tidak ada tanggal lunar tetap karena pelaksanaannya terkait peristiwa kematian dan upacara pemakaman.",
+      "catatan_bunyi": "Nama 克西格拉 dibaca kè xī gé lā, empat karakter dengan empat suku kata. Pertahankan bentuk nama lokal ini; jangan menerjemahkannya sebagai frasa Mandarin biasa.",
+      "sumber": [
+        "https://www.ihchina.cn/Uploads/File/2025/12/29/u69520931dff9e.pdf",
+        "https://www.ihchina.cn/art/detail/id/8425.html"
+      ],
+      "sumber_ref": [
+        "Daftar proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh; entri 克西格拉, Kabupaten Maoxian.",
+        "Portal resmi 中国非物质文化遗产网, artikel penelitian oleh Yang Li dari lembaga musik dan tari Sichuan; membahas lokasi, fungsi pemakaman, narasi lisan, tahapan, dan gerak Kexigela."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Artikel mencatat narasi lisan yang menghubungkan asal-usul Kexigela dengan Beimu Zhi dan kisah melawan makhluk jahat. Kisah ini diperlakukan sebagai legenda asal-usul dalam tradisi Qiang, bukan peristiwa sejarah yang telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行悼念仪式",
+          "daerah": "Maoxian, Prefektur Aba, Sichuan — keluarga dan komunitas menjalankan rangkaian penghormatan kepada orang yang meninggal."
+        },
+        {
+          "kegiatan": "唱诵悼念歌",
+          "daerah": "Komunitas Qiang di Maoxian dan wilayah yang didokumentasikan di sekitar lembah sungai Min — melantunkan nyanyian ritual."
+        },
+        {
+          "kegiatan": "列队行进",
+          "daerah": "Komunitas Qiang di Maoxian — peserta bergerak dalam formasi kelompok sebagai bagian dari rangkaian pemakaman."
+        },
+        {
+          "kegiatan": "围绕墓地行舞",
+          "daerah": "Komunitas Qiang di Maoxian — melakukan gerak tari melingkar atau formasi di sekitar lokasi pemakaman sesuai tahapan ritual."
+        },
+        {
+          "kegiatan": "举行克西格拉舞",
+          "daerah": "Wilayah Shaba dan Chibisu serta komunitas yang terdokumentasi di Kabupaten Maoxian dan daerah aliran sungai Heishui — melaksanakan tarian dalam konteks pemakaman."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tarian ini menegaskan penghormatan kepada orang yang meninggal, solidaritas keluarga dan komunitas, serta ingatan kolektif. Makna tersebut disimpulkan dari fungsi ritual yang dijelaskan sumber, bukan klaim bahwa semua kelompok Qiang memiliki tafsir yang seragam.",
+      "variasi_daerah": "Sumber menyebut Maoxian, kawasan hulu Sungai Min, serta beberapa desa di daerah aliran Sungai Heishui, termasuk Shaba dan Chibisu. Tahapan dan formasi dapat bervariasi antarkomunitas; rincian satu lokasi tidak boleh dianggap berlaku untuk semua masyarakat Qiang."
+    }
+  ]
+}
