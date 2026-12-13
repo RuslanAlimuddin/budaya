@@ -367,3 +367,25 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `f4202ef8aa27fe3536e9bd7601609ab5ded65cca`. Blob final: `e73e1647186f8c0dfc83034d165ec0c4148ee3a3`.
 - Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi teknis tidak menggantikan verifikasi ahli budaya independen. Narasi legenda/kepercayaan dibedakan dari catatan sejarah; tanggal yang tidak memiliki satu hari baku tidak dipaksakan.
+
+
+## 2026-12-13 — FT Batch 81 (FT-401–FT-405)
+- Setelah persetujuan pengguna atas lima kandidat, dibuat `FT/batch_81_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`:
+  - FT-401 赫哲族乌日贡大会 — komunitas Hezhe di Tongjiang dan wilayah Heilongjiang; sekitar 五月十五, pertemuan modern empat tahunan sejak 1997.
+  - FT-402 花儿（丹麻土族花儿会） — Kota Danma, Kabupaten Otonom Tu Huzhu, Qinghai; 六月十三, lima hari setiap tahun.
+  - FT-403 锡伯族喜利妈妈信俗 — tradisi Xibe, dengan rincian ritual yang didokumentasikan pada keluarga Wu Jishan di Desa Bajiazi, Shenyang; 腊月十六, penghormatan juga pada 除夕, benda ritual ditampilkan sampai 二月初二.
+  - FT-404 民间信俗（梅日更召信俗） — Meirigeng Zhao, Jiuyuan, Baotou; beberapa tanggal ritual sepanjang tahun sehingga `tanggal_lunar` null.
+  - FT-405 民间信俗（汤和信俗） — Desa Ningcun, Longwan, Wenzhou; 七月十五, rangkaian lima hari pada Festival Zhongyuan.
+- Sumber primer: 中国非物质文化遗产网 untuk kelima entri:
+  - FT-401: https://www.ihchina.cn/project_details/23619/
+  - FT-402: https://www.ihchina.cn/project_details/20074
+  - FT-403: https://www.ihchina.cn/project_details/15154/
+  - FT-404: https://www.ihchina.cn/project_details/15153.html
+  - FT-405: https://www.ihchina.cn/project_details/15146
+- Penanggalan: FT-401 五月十五 (sekitar tanggal tersebut menurut sumber); FT-402 六月十三; FT-403 腊月十六 sebagai hari lahir 喜利妈妈 dengan rangkaian ritual keluarga pada 除夕 dan penutupan/pengembalian benda ritual 二月初二; FT-404 null karena meliputi 正月十五、五月初五、七月十三、八月十五、腊月二十三; FT-405 七月十五.
+- Makanan khas hanya diisi untuk FT-403 dengan 特赫勒 (makanan berbahan soba) karena disebut eksplisit oleh sumber pada 二月初二. FT-401 menyebut 塔尔卡 tetapi tidak memberi uraian memadai untuk mengidentifikasi hidangannya; entri lain tidak dipaksakan memiliki makanan khas.
+- Pemeriksaan kandidat dilakukan terhadap register relasi FT-001–340 dan batch terdahulu 69–80. Tidak ditemukan kecocokan nama persis untuk kelima kandidat. Ini merupakan pemeriksaan exact-name dan bukan jaminan bahwa seluruh kemiripan semantik atau variasi nama telah dieliminasi. FT-402 diperlakukan sebagai tradisi lokal Danma, bukan seluruh rumpun Hua’er; FT-405 dibedakan dari kebiasaan Zhongyuan umum; FT-404 dibedakan sebagai rangkaian kuil lokal, bukan sekadar ritual ovoo.
+- Validasi teknis setelah koreksi: JSON berhasil diparse; tepat lima ID berurutan FT-401–FT-405; setiap entri memiliki tiga contoh, tiga kata kunci, dan lima kegiatan berlokasi; tema memakai 1–3 nilai dari taksonomi resmi 28 tema; jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, dan kata kunci; tidak ada campuran bahasa Indonesia pada teks kegiatan berbahasa Mandarin; seluruh entri memiliki URL sumber.
+- Commit pembuatan file: `291612d74ce12ba0a736d358d76d2e7830d7c81c`. Commit koreksi taksonomi dan teks kegiatan: `1615d21d1166e1cc39f9b16e8e3682591e6313b8`. Blob final: `3420948b0e6bcb3f64c33664e7a3955cad848b6b`.
+- Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Khusus FT-403, rentang pewarisan sembilan generasi merujuk pada keluarga yang disebut sumber, bukan penanggalan pasti seluruh tradisi Xibe. Untuk FT-404, kronologi tokoh dan pendirian kuil tidak ditafsirkan melampaui keterangan sumber.
