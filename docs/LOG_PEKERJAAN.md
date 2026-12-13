@@ -389,3 +389,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `291612d74ce12ba0a736d358d76d2e7830d7c81c`. Commit koreksi taksonomi dan teks kegiatan: `1615d21d1166e1cc39f9b16e8e3682591e6313b8`. Blob final: `3420948b0e6bcb3f64c33664e7a3955cad848b6b`.
 - Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Khusus FT-403, rentang pewarisan sembilan generasi merujuk pada keluarga yang disebut sumber, bukan penanggalan pasti seluruh tradisi Xibe. Untuk FT-404, kronologi tokoh dan pendirian kuil tidak ditafsirkan melampaui keterangan sumber.
+
+## 2026-12-13 — FT batch 82 (FT-406–FT-410)
+- Dibuat `FT/batch_82_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi lima entri: 苗族四月八姑娘节 (Suining), 藏历年 (Lhasa), 阔时节 (komunitas Lisu di Yunnan), 祭典（老子祭典） (Luyi), dan 景颇族目瑙纵歌 (Longchuan/Dehong).
+- Semua entri ditelusuri ke halaman proyek resmi 中国非物质文化遗产网. Rincian tanggal, lokasi, ritual, dan makanan dibatasi pada keterangan sumber; tidak menambahkan makanan untuk Laozi祭典 atau 目瑙纵歌 karena sumber utama tidak mencantumkan hidangan khas.
+- Catatan anti-duplikasi: 苗族四月八姑娘节 di sini dibatasi pada bentuk lokal Suining, terutama kepulangan perempuan yang telah menikah ke rumah orang tua, penghormatan leluhur perempuan, 黑饭, dan kegiatan lokal. Sumber mencantumkan proyek terkait 苗族四月八 di Jishou; kedua cakupan tidak digabungkan.
+- Kalender: 藏历年 memakai kalender Tibet dan 阔时节 memiliki waktu yang berubah menurut kebiasaan/kalender lokal; keduanya ditulis dengan `tanggal_lunar: null`. 藏历年 dijelaskan sebagai 藏历正月初一至十五; 阔时节 dijelaskan dengan rentang umum 农历十二月初五至次年正月初十 dan penanda lokal. Tiga entri lainnya memakai tanggal lunar yang dinyatakan sumber.
+- Validasi teknis setelah unggah: JSON berhasil diparse; lima ID berurutan FT-406–FT-410; masing-masing memiliki tiga contoh, tiga kata kunci, 4–6 kegiatan berlokasi, tema dari taksonomi 28 nilai, URL sumber, dan jumlah karakter Hanzi sesuai jumlah suku kata pinyin untuk nama, contoh, serta kata kunci. Pemeriksaan menemukan dan memperbaiki satu campuran bahasa pada uraian filosofis 藏历年.
+- Sumber utama:
+  - FT-406: https://www.ihchina.cn/project_details/15098/
+  - FT-407: https://www.ihchina.cn/project_details/15289/
+  - FT-408: https://www.ihchina.cn/art/detail/id/23616.html
+  - FT-409: https://www.ihchina.cn/project_details/23617.html
+  - FT-410: https://www.ihchina.cn/project_details/14949.html
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, daftar induk relasi, atau repo `mandarin_app`.
