@@ -1,0 +1,423 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-401",
+      "kategori": "FT",
+      "hanzi": "赫哲族乌日贡大会",
+      "hanzi_tradisional": null,
+      "pinyin": "hè zhé zú wū rì gòng dà huì",
+      "arti_harfiah": "Perayaan besar Urigong suku Hezhe; 乌日贡 berarti kegembiraan dan perayaan dalam bahasa Hezhe.",
+      "makna": "Pertemuan budaya masyarakat Hezhe yang menggabungkan seni tradisional, olahraga, dan kegiatan sosial. Acara ini diselenggarakan bergiliran di desa, kecamatan, atau kota tempat masyarakat Hezhe tinggal di Heilongjiang. Tanggal tradisionalnya sekitar tanggal lima belas bulan kelima lunar; sejak 1997 pertemuan modern ini diselenggarakan setiap empat tahun.",
+      "asal_usul": "Bentuk pertemuan budaya modern mulai digagas pada 1980-an sebagai pertemuan seni dan olahraga etnis. Pada 1991, sekitar tanggal lima belas bulan kelima lunar ditetapkan sebagai waktu perayaan Urigong. Sumber resmi menghubungkan banyak unsur acaranya dengan kehidupan leluhur Hezhe yang menangkap ikan di sungai, berburu di pegunungan, melakukan penghormatan kepada roh alam, dan merayakan hasil tangkapan. Hubungan tersebut menjelaskan latar budaya, bukan bukti bahwa seluruh format acara modern telah berlangsung tanpa perubahan sejak masa lampau.",
+      "contoh": [
+        {
+          "hanzi": "赫哲族乌日贡大会每四年举办一次。",
+          "pinyin": "hè zhé zú wū rì gòng dà huì měi sì nián jǔ bàn yí cì",
+          "id": "Pertemuan besar Urigong suku Hezhe diadakan setiap empat tahun."
+        },
+        {
+          "hanzi": "人们在大会上表演伊玛堪。",
+          "pinyin": "rén men zài dà huì shàng biǎo yǎn yī mǎ kān",
+          "id": "Orang-orang menampilkan tradisi lisan Imakan dalam pertemuan itu."
+        },
+        {
+          "hanzi": "传统体育比赛吸引了许多观众。",
+          "pinyin": "chuán tǒng tǐ yù bǐ sài xī yǐn le xǔ duō guān zhòng",
+          "id": "Pertandingan olahraga tradisional menarik banyak penonton."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "伊玛堪",
+          "pinyin": "yī mǎ kān",
+          "id": "Seni tutur epik Hezhe yang menyampaikan kisah kepahlawanan, sejarah kelompok, dan kehidupan masyarakat."
+        },
+        {
+          "hanzi": "嫁令阔",
+          "pinyin": "jià lìng kuò",
+          "id": "Tradisi nyanyian rakyat Hezhe yang ditampilkan dalam kegiatan budaya."
+        },
+        {
+          "hanzi": "鱼王角力",
+          "pinyin": "yú wáng jué lì",
+          "id": "Salah satu bentuk perlombaan tradisional yang disebut dalam dokumentasi acara."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal yang ditetapkan adalah sekitar 五月十五; pelaksanaan modern berlangsung empat tahunan sejak 1997 dan lokasi penyelenggaraan bergilir di komunitas Hezhe. Sumber menyebut 塔尔卡 sebagai makanan yang disantap peserta, tetapi tidak menjelaskan komposisi atau padanan yang cukup untuk menguraikannya lebih jauh.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《赫哲族乌日贡大会》 https://www.ihchina.cn/project_details/23619/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber utama tidak menyajikan satu legenda pendirian Urigong. Penjelasan asal-usul dibatasi pada kaitan kegiatan budaya dengan kehidupan perikanan dan perburuan leluhur Hezhe.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各地赫哲族代表队穿上传统节日盛装，聚集参加乌日贡大会",
+          "daerah": "黑龙江省同江市及其他赫哲族聚居乡、村、镇"
+        },
+        {
+          "kegiatan": "表演伊玛堪等赫哲族传统说唱艺术",
+          "daerah": "黑龙江省赫哲族乌日贡大会轮值举办地"
+        },
+        {
+          "kegiatan": "演唱嫁令阔并展示口弦琴等传统音乐",
+          "daerah": "黑龙江省赫哲族乌日贡大会轮值举办地"
+        },
+        {
+          "kegiatan": "举行摔跤、射箭、顶杠等民族传统体育竞技",
+          "daerah": "黑龙江省赫哲族乌日贡大会轮值举办地"
+        },
+        {
+          "kegiatan": "开展鱼王角力、叉草球等具有地方文化特色的比赛",
+          "daerah": "黑龙江省赫哲族乌日贡大会轮值举办地"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Urigong mempertemukan ingatan kolektif, keterampilan hidup, seni, dan olahraga. Perayaan ini membantu masyarakat Hezhe meneruskan warisan budaya perikanan dan perburuan dalam bentuk kegiatan bersama masa kini.",
+      "variasi_daerah": "Lokasi penyelenggaraan bergilir di wilayah tempat masyarakat Hezhe tinggal. Susunan kegiatan dapat berbeda menurut komunitas tuan rumah; acara ini tidak mewakili seluruh festival etnis di Heilongjiang."
+    },
+    {
+      "id": "FT-402",
+      "kategori": "FT",
+      "hanzi": "花儿（丹麻土族花儿会）",
+      "hanzi_tradisional": null,
+      "pinyin": "huā ér dān má tǔ zú huā ér huì",
+      "arti_harfiah": "Hua’er (pertemuan nyanyian Hua’er masyarakat Tu di Danma).",
+      "makna": "Pertemuan rakyat tahunan di Kota Danma, Kabupaten Otonom Tu Huzhu, Qinghai, yang memadukan nyanyian rakyat Hua’er, pertunjukan opera, dan perdagangan. Acara ini umumnya berlangsung pada tanggal tiga belas bulan keenam lunar selama lima hari. Hua’er merupakan tradisi nyanyian rakyat lintas komunitas di wilayah barat laut Tiongkok; bentuk Danma memiliki ciri dan sejarah lokal masyarakat Tu.",
+      "asal_usul": "Dokumentasi warisan budaya menyebut pertemuan Danma bermula pada akhir Dinasti Ming, berkembang pada masa Qing, Republik Tiongkok, dan awal Republik Rakyat Tiongkok. Pada 1960-an hingga 1970-an acara sempat dilarang dan terhenti; pemulihan berlangsung bertahap setelah 1978. Menurut penilaian ahli yang dikutip sumber, bentuk awalnya berkaitan dengan kegiatan naik gunung dan pekan kuil untuk memohon cuaca baik serta hasil panen. Keterangan asal-usul ini disampaikan sebagai catatan dokumentasi resmi.",
+      "contoh": [
+        {
+          "hanzi": "丹麻花儿会每年农历六月十三举行。",
+          "pinyin": "dān má huā ér huì měi nián nóng lì liù yuè shí sān jǔ xíng",
+          "id": "Pertemuan Hua’er Danma diadakan setiap tanggal tiga belas bulan keenam lunar."
+        },
+        {
+          "hanzi": "歌手在山会上对唱花儿。",
+          "pinyin": "gē shǒu zài shān huì shàng duì chàng huā ér",
+          "id": "Para penyanyi saling berbalas Hua’er dalam pertemuan di gunung."
+        },
+        {
+          "hanzi": "会场上还有戏曲表演和商品交易。",
+          "pinyin": "huì chǎng shàng hái yǒu xì qǔ biǎo yǎn hé shāng pǐn jiāo yì",
+          "id": "Di lokasi pertemuan juga ada pertunjukan opera dan perdagangan barang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花儿会",
+          "pinyin": "huā ér huì",
+          "id": "Pertemuan rakyat untuk menyanyikan Hua’er secara bersama-sama."
+        },
+        {
+          "hanzi": "野曲",
+          "pinyin": "yě qǔ",
+          "id": "Sebutan untuk jenis nyanyian Hua’er yang secara tradisional dinyanyikan di luar lingkungan rumah atau jamuan."
+        },
+        {
+          "hanzi": "土族",
+          "pinyin": "tǔ zú",
+          "id": "Kelompok etnis Tu yang menjadi komunitas penting dalam tradisi Hua’er Danma."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama 六月十三, berlangsung lima hari setiap tahun. Istilah 花儿 digunakan untuk tradisi nyanyian rakyat yang tersebar di beberapa provinsi dan komunitas; entri ini khusus membahas pertemuan Danma di Huzhu, bukan seluruh tradisi Hua’er.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《花儿（丹麻土族花儿会）》 https://www.ihchina.cn/project_details/20074",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "六月十三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian khusus yang dicatat sumber. Penjelasan tentang permohonan cuaca baik dan panen melimpah merupakan keterangan ahli yang dikutip dokumentasi resmi, bukan kisah mitologis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各地歌手和群众来到丹麻镇参加传统花儿会",
+          "daerah": "青海省海东市互助土族自治县丹麻镇"
+        },
+        {
+          "kegiatan": "歌手用当地汉语方言演唱土族花儿并进行对唱",
+          "daerah": "青海省海东市互助土族自治县丹麻镇花儿会场"
+        },
+        {
+          "kegiatan": "演唱《尕联手令》《黄花姐令》《杨柳姐令》等常见曲目",
+          "daerah": "青海省海东市互助土族自治县丹麻镇"
+        },
+        {
+          "kegiatan": "组织地方戏曲演出，丰富会期文化活动",
+          "daerah": "青海省海东市互助土族自治县丹麻镇"
+        },
+        {
+          "kegiatan": "开展商品贸易，形成群众交往和集市活动",
+          "daerah": "青海省海东市互助土族自治县丹麻镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Nyanyian berbalasan menjadi ruang pertemuan, ekspresi perasaan, dan pewarisan bahasa serta identitas lokal. Perpaduan seni dan perdagangan memperlihatkan fungsi pertemuan rakyat sebagai ruang sosial komunitas.",
+      "variasi_daerah": "Hua’er tersebar di Gansu, Qinghai, Ningxia, dan Xinjiang serta dinyanyikan oleh sejumlah kelompok etnis. Danma Hua’er memiliki gaya Tu dan lokasi penyelenggaraan khusus di Kota Danma; tidak boleh disamakan dengan pertemuan Hua’er di daerah lain."
+    },
+    {
+      "id": "FT-403",
+      "kategori": "FT",
+      "hanzi": "锡伯族喜利妈妈信俗",
+      "hanzi_tradisional": null,
+      "pinyin": "xī bó zú xǐ lì mā ma xìn sú",
+      "arti_harfiah": "Kepercayaan rakyat Xibe kepada Xili Mama.",
+      "makna": "Tradisi kepercayaan dan penghormatan leluhur masyarakat Xibe yang berhubungan dengan benda atau susunan simbolis bernama 喜利妈妈. Dokumentasi resmi mengaitkannya dengan praktik mengikat simpul untuk mencatat sesuatu dan pemujaan leluhur. Salah satu garis pewarisan yang dicatat berada di keluarga Wu Jishan, Desa Bajiazi, Kecamatan Huangjia, Distrik Shenbei Baru, Shenyang, Liaoning. Tanggal ritual utama adalah tanggal enam belas bulan kedua belas lunar; benda ritual ditampilkan hingga tanggal dua bulan kedua lunar.",
+      "asal_usul": "Sumber resmi menjelaskan bahwa 喜利妈妈 berakar pada tradisi mengikat simpul dan penghormatan leluhur. Dalam penjelasan bahasa Xibe, 喜利 bermakna kelanjutan, sedangkan 妈妈 merujuk pada sosok dewi ibu; maknanya dikaitkan dengan harapan agar keturunan terus berkembang di bawah perlindungannya. Sumber juga mencatat satu keluarga di Desa Bajiazi telah mewariskan tradisi ini selama sembilan generasi, sekitar empat hingga lima abad. Angka tersebut merujuk pada garis keluarga yang disebut, bukan penanggalan pasti awal tradisi seluruh masyarakat Xibe.",
+      "contoh": [
+        {
+          "hanzi": "锡伯族敬祭喜利妈妈，表达对祖先的敬意。",
+          "pinyin": "xī bó zú jìng jì xǐ lì mā ma biǎo dá duì zǔ xiān de jìng yì",
+          "id": "Masyarakat Xibe menghormati Xili Mama sebagai ungkapan penghormatan kepada leluhur."
+        },
+        {
+          "hanzi": "腊月十六是喜利妈妈的生日。",
+          "pinyin": "là yuè shí liù shì xǐ lì mā ma de shēng rì",
+          "id": "Tanggal enam belas bulan kedua belas lunar diperingati sebagai hari lahir Xili Mama."
+        },
+        {
+          "hanzi": "除夕夜，家人摆上供品并敬香。",
+          "pinyin": "chú xī yè jiā rén bǎi shàng gòng pǐn bìng jìng xiāng",
+          "id": "Pada malam Tahun Baru Imlek, keluarga menata persembahan dan membakar dupa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "结绳记事",
+          "pinyin": "jié shéng jì shì",
+          "id": "Cara mencatat atau mengingat informasi dengan membuat simpul pada tali."
+        },
+        {
+          "hanzi": "祖先崇拜",
+          "pinyin": "zǔ xiān chóng bài",
+          "id": "Penghormatan kepada leluhur yang menjadi salah satu dasar tradisi ini."
+        },
+        {
+          "hanzi": "特赫勒",
+          "pinyin": "tè hè lè",
+          "id": "Makanan dari tepung soba yang disantap dalam konteks ritual pada hari kedua bulan kedua lunar."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal penting: 腊月十六 sebagai hari lahir 喜利妈妈; keluarga juga melakukan penghormatan pada 除夕. Benda ritual dipajang hingga 二月初二. Sumber menyebut 特赫勒, yaitu makanan berbahan soba, pada hari penutupan; jangan menganggapnya sebagai makanan wajib seluruh komunitas Xibe.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（锡伯族喜利妈妈信俗）》 https://www.ihchina.cn/project_details/15154/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "腊月十六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut kisah bahwa 喜利妈妈 adalah pahlawan perempuan legendaris masyarakat Xibe, tetapi juga menjelaskan bahwa praktik penghormatannya tumbuh dari kehidupan penggembalaan dan pemujaan leluhur. Kisah tokoh legendaris tersebut diperlakukan sebagai tradisi tutur, bukan biografi historis yang terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在腊月十六摆放供品、敬香鸣鞭，祭拜祖先和喜利妈妈",
+          "daerah": "辽宁省沈阳市沈北新区黄家乡八家子村"
+        },
+        {
+          "kegiatan": "除夕夜由男主人请出喜利妈妈，摆供、燃香并叩拜",
+          "daerah": "辽宁省沈阳市沈北新区黄家乡八家子村吴吉山家族"
+        },
+        {
+          "kegiatan": "将喜利妈妈供奉展示，直到农历二月初二收拢并放回原处",
+          "daerah": "辽宁省沈阳市沈北新区黄家乡八家子村"
+        },
+        {
+          "kegiatan": "在二月初二食用以荞麦面制作的特赫勒",
+          "daerah": "辽宁省沈阳市沈北新区黄家乡八家子村"
+        },
+        {
+          "kegiatan": "家族成员通过祭祀和讲述延续祖先记忆与信俗传统",
+          "daerah": "辽宁省沈阳市沈北新区锡伯族聚居社区"
+        }
+      ],
+      "makanan_khas": [
+        "特赫勒（荞麦面食）"
+      ],
+      "makna_filosofis": "Tradisi ini menautkan penghormatan leluhur dengan harapan akan kesinambungan keluarga dan keturunan. Benda simbolis, ritual rumah tangga, dan pewarisan antargenerasi menjadi sarana menjaga identitas Xibe.",
+      "variasi_daerah": "Sumber menegaskan bahwa penghormatan kepada 喜利妈妈 dikenal luas di kalangan Xibe, tetapi rincian pewarisan sembilan generasi dan urutan ritual yang dijelaskan secara khusus berasal dari keluarga Wu Jishan di Desa Bajiazi. Rincian keluarga tersebut tidak otomatis berlaku seragam bagi semua rumah tangga Xibe."
+    },
+    {
+      "id": "FT-404",
+      "kategori": "FT",
+      "hanzi": "民间信俗（梅日更召信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú méi rì gēng zhào xìn sú",
+      "arti_harfiah": "Kepercayaan rakyat (tradisi kepercayaan Kuil Meirigeng Zhao).",
+      "makna": "Ruang budaya keagamaan dan kegiatan rakyat yang berkembang di Meirigeng Zhao, Distrik Jiuyuan, Baotou, Mongolia Dalam. Ciri pentingnya adalah pembacaan sutra dan doa dalam bahasa Mongolia yang menyatu dengan ritual masyarakat. Rangkaian kegiatan berlangsung pada beberapa tanggal sepanjang tahun, bukan satu festival dengan satu hari utama.",
+      "asal_usul": "Dokumentasi resmi menghubungkan tradisi ini dengan sejarah Meirigeng Zhao dan penggunaan bahasa Mongolia dalam pembacaan sutra Buddha Tibet. Sumber menyebut pendirian sebuah kuil pada 1677 di kawasan utara Sungai Kuning, yang kemudian menjadi asal-usul kompleks Meirigeng Zhao di wilayah Baotou sekarang. Teks sumber juga menyebut Meirigeng Gegen sebagai tokoh terpelajar abad ke-18; karena urutan kronologis dalam narasi tersebut tidak sepenuhnya dijelaskan, entri ini tidak menyimpulkan bahwa tokoh itu mendirikan kuil pada 1677.",
+      "contoh": [
+        {
+          "hanzi": "梅日更召用蒙古语诵经祈福。",
+          "pinyin": "méi rì gēng zhào yòng měng gǔ yǔ sòng jīng qí fú",
+          "id": "Meirigeng Zhao melantunkan sutra dan memanjatkan doa dalam bahasa Mongolia."
+        },
+        {
+          "hanzi": "正月十五，寺院举行大型查玛活动。",
+          "pinyin": "zhēng yuè shí wǔ sì yuàn jǔ xíng dà xíng chá mǎ huó dòng",
+          "id": "Pada tanggal lima belas bulan pertama lunar, kuil mengadakan kegiatan Cham berskala besar."
+        },
+        {
+          "hanzi": "八月十五还会举行赛马和摔跤。",
+          "pinyin": "bā yuè shí wǔ hái huì jǔ xíng sài mǎ hé shuāi jiāo",
+          "id": "Pada tanggal lima belas bulan kedelapan lunar juga diadakan pacuan kuda dan gulat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "诵经",
+          "pinyin": "sòng jīng",
+          "id": "Melantunkan atau membaca teks sutra dalam praktik keagamaan."
+        },
+        {
+          "hanzi": "查玛",
+          "pinyin": "chá mǎ",
+          "id": "Rangkaian perayaan kuil yang dalam tradisi ini mencakup tarian ritual Cham."
+        },
+        {
+          "hanzi": "祭敖包",
+          "pinyin": "jì áo bāo",
+          "id": "Ritual penghormatan kepada ovoo, tumpukan batu atau tempat suci yang terkait dengan lanskap dan kepercayaan Mongol."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "agama_spiritualitas",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal lunar tunggal. Sumber mencatat 正月十五 dan 八月十五 untuk 查玛 serta doa di kuil; 五月初五 untuk penghormatan kepada Gunung Wula; 七月十三 untuk persembahan kepada ovoo; dan 腊月二十三 untuk doa api dari rumah ke rumah. Semua ritual disebut menggunakan pembacaan doa dalam bahasa Mongolia.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（梅日更召信俗）》 https://www.ihchina.cn/project_details/15153.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber tidak memberikan satu legenda pendirian ritual yang tunggal. Sejarah kuil dan tokoh Meirigeng Gegen dicatat sebagai latar institusional; keterangan tentang perlindungan, doa, dan penghormatan kepada gunung atau ovoo diperlakukan sebagai praktik keyakinan komunitas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "正月十五举行大型查玛会，喇嘛诵经并表演查玛舞",
+          "daerah": "内蒙古自治区包头市九原区梅日更召"
+        },
+        {
+          "kegiatan": "八月十五举行查玛、诵经祈福，并开展赛马和摔跤活动",
+          "daerah": "内蒙古自治区包头市九原区梅日更召"
+        },
+        {
+          "kegiatan": "五月初五僧人与民众祭祀乌拉山主峰及山石",
+          "daerah": "内蒙古自治区包头市九原区及乌拉山"
+        },
+        {
+          "kegiatan": "七月十三举行祭敖包仪式，并按传统进行牲畜祭献",
+          "daerah": "内蒙古自治区包头市九原区梅日更召相关敖包"
+        },
+        {
+          "kegiatan": "腊月二十三喇嘛到民众家中诵念祭火祷词",
+          "daerah": "内蒙古自治区包头市九原区蒙古族民众家中"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara lembaga keagamaan, bahasa, alam, dan kehidupan masyarakat. Pembacaan sutra dalam bahasa Mongolia menjaga kesinambungan praktik keagamaan lokal, sementara ritual gunung, ovoo, dan api menghubungkan komunitas dengan ruang hidupnya.",
+      "variasi_daerah": "Rangkaian ini berpusat pada Meirigeng Zhao di Jiuyuan, Baotou. Jadwal dan tata ritual yang disebut sumber merupakan ciri tradisi setempat; jangan digeneralisasi sebagai tata ibadah semua kuil Buddha Tibet atau seluruh masyarakat Mongol."
+    },
+    {
+      "id": "FT-405",
+      "kategori": "FT",
+      "hanzi": "民间信俗（汤和信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú tāng hé xìn sú",
+      "arti_harfiah": "Kepercayaan rakyat (tradisi kepercayaan Tang He).",
+      "makna": "Tradisi kepercayaan rakyat di Desa Ningcun, Kecamatan Haibin, Distrik Longwan, Wenzhou, Zhejiang, yang menghormati jenderal Tang He dari awal Dinasti Ming. Kegiatan utamanya berlangsung pada Festival Zhongyuan, tanggal lima belas bulan ketujuh lunar, selama lima hari. Rangkaian mencakup prosesi Tang He dan upacara mengenang korban serangan bajak laut Jepang di pesisir.",
+      "asal_usul": "Menurut dokumentasi resmi, pada awal Dinasti Ming pesisir tenggara kerap diserang kelompok bajak laut Jepang. Tang He diperintahkan Kaisar Hongwu untuk membangun 59 pos pertahanan pesisir, termasuk Pos Ningcun di Wenzhou. Setelah ancaman mereda, masyarakat setempat mendirikan kuil untuk mengenangnya dan mengadakan prosesi serta upacara mengenang arwah korban setiap tahun pada Festival Zhongyuan. Sumber menyebut tradisi ini telah berlangsung lebih dari empat abad; angka tersebut merupakan klaim dokumentasi warisan budaya, bukan bukti bahwa seluruh bentuk acaranya tidak berubah selama periode itu.",
+      "contoh": [
+        {
+          "hanzi": "汤和信俗流传于温州宁村。",
+          "pinyin": "tāng hé xìn sú liú chuán yú wēn zhōu níng cūn",
+          "id": "Tradisi kepercayaan Tang He diwariskan di Desa Ningcun, Wenzhou."
+        },
+        {
+          "hanzi": "农历七月十五举行汤和出巡。",
+          "pinyin": "nóng lì qī yuè shí wǔ jǔ xíng tāng hé chū xún",
+          "id": "Prosesi Tang He diadakan pada tanggal lima belas bulan ketujuh lunar."
+        },
+        {
+          "hanzi": "人们通过仪式追悼倭难亡魂。",
+          "pinyin": "rén men tōng guò yí shì zhuī dào wō nàn wáng hún",
+          "id": "Masyarakat mengenang arwah korban serangan bajak laut Jepang melalui upacara."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "汤和出巡",
+          "pinyin": "tāng hé chū xún",
+          "id": "Prosesi ritual yang membawa penghormatan kepada Tang He ke ruang publik."
+        },
+        {
+          "hanzi": "中元节",
+          "pinyin": "zhōng yuán jié",
+          "id": "Festival pada tanggal lima belas bulan ketujuh lunar yang menjadi waktu pelaksanaan tradisi ini."
+        },
+        {
+          "hanzi": "追悼",
+          "pinyin": "zhuī dào",
+          "id": "Mengenang dan menyampaikan penghormatan kepada orang yang telah meninggal."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama 七月十五 dan rangkaian berlangsung lima hari. Tradisi ini mengambil tempat pada Festival Zhongyuan, tetapi jangan disamakan dengan seluruh praktik Zhongyuan di Tiongkok: ciri khusus Ningcun adalah prosesi Tang He dan penghormatan kepada korban gangguan bajak laut di pesisir.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（汤和信俗）》 https://www.ihchina.cn/project_details/15146",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber utama menyajikan latar sejarah Tang He dan pembangunan pertahanan pesisir, bukan legenda supranatural. Penghormatan masyarakat kepada Tang He dicatat sebagai ingatan kolektif dan tradisi keagamaan lokal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行汤和出巡仪式，巡行村落并接受 penghormatan masyarakat",
+          "daerah": "浙江省温州市龙湾区海滨街道宁村"
+        },
+        {
+          "kegiatan": "举行追悼倭难亡魂的纪念仪式",
+          "daerah": "浙江省温州市龙湾区海滨街道宁村"
+        },
+        {
+          "kegiatan": "沿途居民夹道摆设祭品，迎候巡游队伍",
+          "daerah": "浙江省温州市龙湾区海滨街道宁村及巡游路线"
+        },
+        {
+          "kegiatan": "通过歌舞、曲艺和民间手工技艺参与节期活动",
+          "daerah": "浙江省温州市龙湾区海滨街道宁村"
+        },
+        {
+          "kegiatan": "在中元节期间举行持续五天的集体纪念和信俗活动",
+          "daerah": "浙江省温州市龙湾区海滨街道宁村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menggabungkan rasa terima kasih kepada tokoh yang dikenang karena pertahanan masyarakat dengan penghormatan kepada korban kekerasan masa lalu. Ritual kolektif menjadi sarana menjaga ingatan sejarah, solidaritas, dan nilai perlindungan terhadap komunitas.",
+      "variasi_daerah": "汤和信俗 adalah praktik khusus masyarakat Ningcun di Wenzhou. Walaupun berlangsung pada Festival Zhongyuan, isi prosesi dan tema memorialnya berbeda dari kebiasaan umum sembahyang leluhur atau pelepasan roh di daerah lain."
+    }
+  ]
+}
