@@ -1,0 +1,474 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-391",
+      "kategori": "FT",
+      "hanzi": "端午节（罗店划龙船习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié ( luó diàn huá lóng chuán xí sú )",
+      "arti_harfiah": "Festival Perahu Naga (adat mendayung perahu naga di Luodian).",
+      "makna": "罗店划龙船习俗 adalah tradisi perlombaan dan ritual perahu naga yang diwariskan di Kota Luodian, Distrik Baoshan, Shanghai. Tradisi ini memiliki ciri lokal pada bentuk perahu, tata upacara, dan kegiatan kolektif di jalur air setempat. Sumber warisan budaya mencatat bahwa kegiatan dimulai pada hari utama Duanwu dan biasanya berlangsung lima sampai tujuh hari. Karena itu, tradisi Luodian tidak hanya berupa lomba mendayung, tetapi juga rangkaian ritual komunitas.",
+      "asal_usul": "Dokumentasi resmi menyebut tradisi mendayung perahu naga Luodian mulai berkembang pada masa Ming dan mencapai masa ramai pada masa Qing. Catatan lokal 宝山县续志 dan 罗店镇志 dikutip untuk menggambarkan kuatnya tradisi tersebut. Keterangan ini merupakan rekam sejarah lokal; tidak berarti setiap unsur upacara masa kini dapat dipastikan berasal dari satu periode yang sama. Tradisi sempat terhenti akibat pergolakan pada akhir Qing hingga masa Republik, lalu dipulihkan pada 1990-an.",
+      "contoh": [
+        {
+          "hanzi": "罗店的龙船在端午节期间下水。",
+          "pinyin": "luó diàn de lóng chuán zài duān wǔ jié qī jiān xià shuǐ",
+          "id": "Perahu naga Luodian diturunkan ke air selama Festival Duanwu."
+        },
+        {
+          "hanzi": "船上的人按照传统仪式迎接龙船。",
+          "pinyin": "chuán shàng de rén àn zhào chuán tǒng yí shì yíng jiē lóng chuán",
+          "id": "Orang-orang di perahu menyambut perahu naga menurut upacara tradisional."
+        },
+        {
+          "hanzi": "这项活动凝聚了当地居民。",
+          "pinyin": "zhè xiàng huó dòng níng jù le dāng dì jū mín",
+          "id": "Kegiatan ini mempererat kebersamaan warga setempat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "划龙船",
+          "pinyin": "huá lóng chuán",
+          "id": "Mendayung perahu naga dalam kegiatan tradisi Duanwu."
+        },
+        {
+          "hanzi": "点睛",
+          "pinyin": "diǎn jīng",
+          "id": "Ritual memberi sentuhan pada mata figur naga sebagai bagian dari rangkaian upacara."
+        },
+        {
+          "hanzi": "送标",
+          "pinyin": "sòng biāo",
+          "id": "Salah satu nama ritual dalam rangkaian adat perahu naga Luodian."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama mengikuti hari kelima bulan kelima kalender lunar, yaitu 五月初五. Sumber resmi menyebut kegiatan mendayung dimulai pada hari utama dan biasanya berlanjut lima sampai tujuh hari. 粽子 disebut sebagai makanan umum Festival Duanwu dalam uraian sumber, tetapi tidak diklaim sebagai makanan khas eksklusif Luodian.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（罗店划龙船习俗）》 https://www.ihchina.cn/project_details/14917.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi memuat beberapa cerita asal-usul Festival Duanwu secara umum, termasuk kisah Qu Yuan dan Wu Zixu, tetapi menegaskan bahwa kisah-kisah tersebut berkembang melalui penuturan lintas generasi. Tidak ada satu legenda khusus Luodian yang dapat dipastikan sebagai asal tunggal tradisi perahu lokal ini.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行立竿仪式，作为当地龙船活动的开端之一",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "举行出龙仪式，将龙船迎出并投入节庆活动",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "举行点睛仪式，为龙船龙头进行象征性点睛",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "举行接龙、送标等集体仪式",
+          "daerah": "上海市宝山区罗店镇"
+        },
+        {
+          "kegiatan": "在当地河道开展龙船竞渡，通常持续五至七天",
+          "daerah": "上海市宝山区罗店镇"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Makanan berbahan beras ketan yang dibungkus daun dan dikukus, lazim dikaitkan dengan perayaan Duanwu secara luas.",
+          "daerah": "中国端午节习俗；罗店当地是否有独特做法，来源未详"
+        }
+      ],
+      "makna_filosofis": "Rangkaian ritual dan perlombaan memperlihatkan kerja sama, ingatan budaya, dan hubungan warga dengan sungai serta ruang hidupnya. Perahu naga menjadi lambang identitas lokal sekaligus sarana mempertemukan komunitas lintas generasi.",
+      "variasi_daerah": "Ciri Luodian terletak pada perahu yang berkembang dari 滩船 (perahu datar setempat), bertubuh datar dengan haluan dan buritan terangkat, serta lincah di sungai sempit berliku. Kepala naga dipahat dari satu batang kayu kamper. Ciri ini khusus dokumentasi Luodian dan tidak mewakili semua perahu naga Tiongkok."
+    },
+    {
+      "id": "FT-392",
+      "kategori": "FT",
+      "hanzi": "端午节（安海嗦啰嗹习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "duān wǔ jié ( ān hǎi suō luō lián xí sú )",
+      "arti_harfiah": "Festival Duanwu (adat Suoluo-lian di Anhai).",
+      "makna": "安海嗦啰嗹习俗 adalah tradisi ritual masyarakat Kota Anhai, Jinjiang, Fujian, yang berkaitan dengan permohonan keselamatan dan penolak bala. Dalam prosesi, warga mengarak kepala patung Raja Naga menyusuri jalan, diiringi pembawa bendera, pemusik, dan tokoh 花婆 yang diperankan laki-laki. Kunjungan ke rumah-rumah disertai doa keberkahan dan pertukaran bunga dengan angpao. Tradisi ini merupakan bentuk khas lokal perayaan Duanwu, bukan sekadar perlombaan perahu naga.",
+      "asal_usul": "Situs warisan budaya nasional menjelaskan bahwa 嗦啰, yang juga disebut 采莲, berasal dari tradisi lama yang dibawa dari wilayah Dataran Tengah dan telah berkembang luas di Anhai pada awal Dinasti Qing. Pada pertengahan hingga akhir Qing, kegiatan tersebut semakin terkait dengan pemujaan totem naga dan waktunya ditetapkan pada hari kelima bulan kelima lunar. Ini adalah ringkasan sejarah menurut dokumentasi resmi, bukan bukti bahwa semua detail ritual saat ini telah ada sejak awal.",
+      "contoh": [
+        {
+          "hanzi": "安海居民在端午节举行嗦啰嗹活动。",
+          "pinyin": "ān hǎi jū mín zài duān wǔ jié jǔ xíng suō luō lián huó dòng",
+          "id": "Warga Anhai mengadakan kegiatan Suoluo-lian pada Festival Duanwu."
+        },
+        {
+          "hanzi": "队伍挨家挨户送上祝福。",
+          "pinyin": "duì wǔ āi jiā āi hù sòng shàng zhù fú",
+          "id": "Rombongan mendatangi rumah demi rumah untuk menyampaikan doa baik."
+        },
+        {
+          "hanzi": "主人接过鲜花，再回赠红包。",
+          "pinyin": "zhǔ rén jiē guò xiān huā ， zài huí zèng hóng bāo",
+          "id": "Tuan rumah menerima bunga, lalu membalasnya dengan angpao."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "嗦啰嗹",
+          "pinyin": "suō luō lián",
+          "id": "Nama tradisi prosesi Duanwu khas Anhai."
+        },
+        {
+          "hanzi": "花婆",
+          "pinyin": "huā pó",
+          "id": "Tokoh ritual yang dalam prosesi Anhai diperankan oleh laki-laki dengan busana khusus."
+        },
+        {
+          "hanzi": "龙王头",
+          "pinyin": "lóng wáng tóu",
+          "id": "Kepala patung Raja Naga yang diarak dalam prosesi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini berlangsung pada 五月初五, hari kelima bulan kelima kalender lunar. Sumber menyebut pada hari itu pula keluarga Anhai melakukan 煎饦补天, mengikat 粽子, dan memasang 松艾 di pintu. Jangan menganggap semua kegiatan tersebut eksklusif bagi Anhai tanpa pembanding sumber lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《端午节（安海嗦啰嗹习俗）》 https://www.ihchina.cn/project_details/14919.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月初五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi menyebut hubungan tradisi dengan pemujaan naga, tetapi tidak menyajikan satu legenda naratif khusus yang dapat diverifikasi sebagai asal tunggal. Penjelasan asal-usul dalam entri ini dibatasi pada sejarah yang dicatat situs warisan budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "抬出供奉的龙王头雕像，焚香叩拜后开始巡行",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "kegiatan": "由持艾旗者领队，锣鼓和管弦乐队随行",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "kegiatan": "男扮花婆提着鲜花篮，与旗手配合表演科步",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "kegiatan": "队伍逐户巡访，诵读祈福辞并向住户赠花",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "kegiatan": "住户接花后回赠红包，形成礼尚往来的互动",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "kegiatan": "部分家庭进行煎饦补天、结粽和门插松艾等活动",
+          "daerah": "福建省晋江市安海镇"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "粽子",
+          "pinyin": "zòng zi",
+          "id": "Beras ketan dengan isian atau tanpa isian yang dibungkus daun lalu dikukus; sumber menyebut kegiatan mengikat atau menyiapkan zongzi pada hari Duanwu.",
+          "daerah": "福建省晋江市安海镇"
+        },
+        {
+          "hanzi": "煎饦",
+          "pinyin": "jiān tuō",
+          "id": "Panganan yang disebut dalam ungkapan adat 煎饦补天; sumber yang dirujuk tidak merinci resep atau bahan sehingga uraian tidak diperluas.",
+          "daerah": "福建省晋江市安海镇"
+        }
+      ],
+      "makna_filosofis": "Prosesi ini mengungkapkan harapan kolektif akan kesehatan dan keselamatan. Kunjungan rumah ke rumah, pemberian bunga, dan balasan angpao membentuk hubungan timbal balik antara rombongan ritual dan keluarga yang dikunjungi.",
+      "variasi_daerah": "嗦啰嗹 merupakan bentuk khas Anhai. Unsur arak-arakan kepala Raja Naga, tokoh 花婆, dan kunjungan rumah ke rumah tidak boleh digeneralisasi sebagai tata cara semua perayaan Duanwu di Fujian."
+    },
+    {
+      "id": "FT-393",
+      "kategori": "FT",
+      "hanzi": "中秋节（朝鲜族秋夕节）",
+      "hanzi_tradisional": null,
+      "pinyin": "zhōng qiū jié ( cháo xiǎn zú qiū xī jié )",
+      "arti_harfiah": "Festival Pertengahan Musim Gugur (Festival Chuseok masyarakat Korea).",
+      "makna": "朝鲜族秋夕节, disebut 秋夕 atau 嘉徘, adalah salah satu dari empat hari raya tradisional utama masyarakat Korea. Di wilayah Tieling, Liaoning, tradisi ini diwariskan antara lain di komunitas Korea di Kaiyuan, Changtu, dan Xifeng. Kegiatan utamanya mencakup penghormatan kepada leluhur, perawatan makam, jamuan keluarga dengan hasil panen baru, serta permainan dan tarian rakyat. Walaupun bertepatan dengan tanggal lunar yang sama dengan Festival Pertengahan Musim Gugur, bentuk budaya dan praktiknya memiliki ciri khas masyarakat Korea.",
+      "asal_usul": "Dokumentasi resmi mengutip 《三国史记》 abad ke-12 yang mencatat kisah 嘉徘 pada masa awal kerajaan Silla: perempuan dari enam kelompok dibagi menjadi dua tim untuk berlomba menenun, lalu pada tanggal 15 bulan kedelapan hasilnya dinilai dan kelompok yang kalah menjamu kelompok pemenang. Kisah ini merupakan narasi asal-usul yang dicatat dalam sumber sejarah tersebut; entri ini tidak menyatakan bahwa seluruh praktik Chuseok masa kini berasal langsung dari satu perlombaan itu.",
+      "contoh": [
+        {
+          "hanzi": "秋夕时，家人一起祭拜祖先。",
+          "pinyin": "qiū xī shí ， jiā rén yì qǐ jì bài zǔ xiān",
+          "id": "Pada perayaan Chuseok, keluarga bersama-sama menghormati leluhur."
+        },
+        {
+          "hanzi": "大家用新米做饭，也准备松糕。",
+          "pinyin": "dà jiā yòng xīn mǐ zuò fàn ， yě zhǔn bèi sōng gāo",
+          "id": "Semua orang memasak nasi dari beras baru dan menyiapkan songpyeon."
+        },
+        {
+          "hanzi": "节日里，人们还会跳农乐舞。",
+          "pinyin": "jié rì lǐ ， rén men hái huì tiào nóng yuè wǔ",
+          "id": "Saat hari raya, orang-orang juga menarikan tarian nongak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "秋夕",
+          "pinyin": "qiū xī",
+          "id": "Nama perayaan Chuseok dalam masyarakat Korea."
+        },
+        {
+          "hanzi": "伐草省墓",
+          "pinyin": "fá cǎo xǐng mù",
+          "id": "Membersihkan rumput dan merawat makam leluhur."
+        },
+        {
+          "hanzi": "松糕",
+          "pinyin": "sōng gāo",
+          "id": "Kue beras tradisional Korea yang disebut sebagai salah satu makanan perayaan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》 https://www.ihchina.cn/project_details/14937.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "八月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Riwayat perlombaan menenun pada masa Silla disampaikan melalui catatan 《三国史记》 sebagaimana dikutip situs warisan budaya. Karena merupakan narasi sejarah asal-usul yang diwariskan, uraian ini diatribusikan kepada sumber dan tidak diperlakukan sebagai kepastian tunggal tentang pembentukan semua unsur festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "前往祖坟伐草省墓，摆放食物并焚香祭礼",
+          "daerah": "辽宁省铁岭市开原市、昌图县、西丰县朝鲜族聚居区"
+        },
+        {
+          "kegiatan": "家族成员在宗家举行茶礼，表达对祖先的敬意",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "kegiatan": "用当年新米做新稻米饭、酿米酒并共享节日饮食",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "kegiatan": "举行黄牛游戏，为老黄牛盖草帘并牵行村庄",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "kegiatan": "搭建并点燃月亮房，进行赏月、拜月和祈愿活动",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "kegiatan": "跳农乐舞、圆月游戏及江江水月来等民俗歌舞",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "新稻米饭",
+          "pinyin": "xīn dào mǐ fàn",
+          "id": "Nasi yang dibuat dari hasil panen padi tahun berjalan sebagai ungkapan syukur atas panen baru.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dibuat untuk jamuan keluarga pada perayaan.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "hanzi": "松糕",
+          "pinyin": "sōng gāo",
+          "id": "Kue beras tradisional Korea yang disiapkan dalam perayaan Chuseok.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "hanzi": "打糕",
+          "pinyin": "dǎ gāo",
+          "id": "Kue beras ketan yang dibuat dengan cara ditumbuk; termasuk makanan tradisional yang disebut sumber.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        }
+      ],
+      "makna_filosofis": "Chuseok menghubungkan rasa syukur atas hasil panen dengan penghormatan kepada leluhur dan kebersamaan keluarga. Permainan serta tarian bersama memperluas perayaan dari ruang keluarga ke ruang komunal.",
+      "variasi_daerah": "Entri ini merujuk khusus pada komunitas Korea di wilayah Tieling, Liaoning. Sumber menyebut variasi kegiatan menurut tempat dan keluarga; bentuknya tidak identik dengan seluruh tradisi Zhongqiu masyarakat Han maupun semua komunitas Korea di luar Tieling."
+    },
+    {
+      "id": "FT-394",
+      "kategori": "FT",
+      "hanzi": "侗族萨玛节",
+      "hanzi_tradisional": null,
+      "pinyin": "dòng zú sà mǎ jié",
+      "arti_harfiah": "Festival Sama masyarakat Dong.",
+      "makna": "侗族萨玛节 adalah tradisi penghormatan kepada 萨玛, figur leluhur perempuan yang dipandang sebagai pelindung masyarakat Dong. Nama 萨玛 merupakan transliterasi bahasa Dong; sumber menjelaskan 萨 sebagai nenek dan 玛 sebagai besar, sehingga dapat diterjemahkan sebagai “Nenek Agung”. Tradisi ini tersebar di komunitas Dong di Rongjiang, Liping, Congjiang, dan wilayah sekitarnya di Guizhou. Bentuk kegiatan terutama berupa ritual penghormatan leluhur, doa bagi keselamatan desa, dan nyanyian serta tarian bersama.",
+      "asal_usul": "Menurut dokumentasi resmi, 萨玛 dipahami sebagai perwujudan roh leluhur bersama, khususnya dalam kelompok masyarakat Dong wilayah dialek selatan. Ia juga dikaitkan dalam tradisi lisan dengan pahlawan perempuan dari masyarakat matrilineal. Penghormatan kepada figur ini diwariskan antargenerasi dan berkembang menjadi festival. Penjelasan tersebut dicatat sebagai keyakinan serta narasi budaya masyarakat Dong, bukan klaim sejarah yang dapat dibuktikan secara independen.",
+      "contoh": [
+        {
+          "hanzi": "侗族村寨每年举行祭萨活动。",
+          "pinyin": "dòng zú cūn zhài měi nián jǔ xíng jì sà huó dòng",
+          "id": "Desa-desa masyarakat Dong mengadakan ritual penghormatan kepada Sama setiap tahun."
+        },
+        {
+          "hanzi": "妇女们围成圆圈，手拉手跳舞。",
+          "pinyin": "fù nǚ men wéi chéng yuán quān ， shǒu lā shǒu tiào wǔ",
+          "id": "Para perempuan membentuk lingkaran, bergandengan tangan, lalu menari."
+        },
+        {
+          "hanzi": "大家唱耶歌，祈求村寨平安。",
+          "pinyin": "dà jiā chàng yē gē ， qí qiú cūn zhài píng ān",
+          "id": "Semua orang menyanyikan lagu ye untuk memohon keselamatan desa."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "萨玛",
+          "pinyin": "sà mǎ",
+          "id": "Figur leluhur perempuan yang dihormati sebagai pelindung masyarakat Dong."
+        },
+        {
+          "hanzi": "祭萨",
+          "pinyin": "jì sà",
+          "id": "Ritual penghormatan dan persembahan kepada Sama."
+        },
+        {
+          "hanzi": "多耶",
+          "pinyin": "duō yē",
+          "id": "Bentuk nyanyian dan tarian kelompok yang dilakukan sambil bergandengan tangan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Ritual utama umumnya berlangsung pada bulan pertama atau kedua kalender lunar, tetapi waktu dapat dipindahkan ke bulan lain sesuai kegiatan produksi, kehidupan masyarakat, atau peristiwa penting. Karena itu tanggal_lunar dibiarkan null dan tidak boleh dipatok pada satu hari tertentu. Sumber utama tidak menyebut makanan festival tertentu; makanan_khas dikosongkan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《侗族萨玛节》 https://www.ihchina.cn/project_details/14968/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Dalam tradisi masyarakat Dong, 萨玛 juga dikaitkan dengan tokoh perempuan yang dipandang sebagai pahlawan dari masa masyarakat matrilineal. Kisah ini merupakan penjelasan kepercayaan dan ingatan kolektif yang dilaporkan sumber resmi; tidak disajikan sebagai biografi historis yang telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由管萨人准备茶水，向萨玛敬香献茶",
+          "daerah": "贵州省榕江县、黎平县、从江县及周边侗族村寨"
+        },
+        {
+          "kegiatan": "各家盛装女主人依次前往祭祀场所参加仪式",
+          "daerah": "贵州省榕江县等侗族村寨"
+        },
+        {
+          "kegiatan": "萨玛队伍在耶坪（村寨广场）围成圆圈，手拉手起舞",
+          "daerah": "贵州省榕江县车江侗族地区及周边村寨"
+        },
+        {
+          "kegiatan": "集体演唱赞颂萨玛的耶歌，以歌舞表达敬意",
+          "daerah": "贵州省榕江县、黎平县、从江县侗族村寨"
+        },
+        {
+          "kegiatan": "按各村寨安排举行单寨祭萨或跨村寨联合祭祀",
+          "daerah": "贵州省侗族村寨；具体组织方式因地而异"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival ini mencerminkan penghormatan kepada leluhur, perlindungan komunitas, solidaritas antardesa, dan harapan akan panen serta kehidupan yang tenteram. Peran perempuan dalam prosesi dan tarian memperlihatkan kedudukan penting mereka dalam pewarisan tradisi.",
+      "variasi_daerah": "Sumber menyebut tradisi tersebar di Rongjiang, Liping, Congjiang, dan sekitarnya, dengan kegiatan paling representatif di komunitas Dong Chejiang, Rongjiang. Waktu, peserta yang berhak mengikuti ritual, dan pola pelaksanaan berbeda menurut desa; beberapa tempat membatasi peserta pada perempuan paruh baya/lansia dan laki-laki tua, sementara tempat lain melibatkan seluruh warga."
+    },
+    {
+      "id": "FT-395",
+      "kategori": "FT",
+      "hanzi": "民间社火（南庄无根架火）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān shè huǒ ( nán zhuāng wú gēn jià huǒ )",
+      "arti_harfiah": "Pertunjukan rakyat Shehuo (struktur kembang api tanpa tiang penyangga dari Nanzhuang).",
+      "makna": "南庄无根架火 adalah tradisi perayaan rakyat di Desa Nanzhuang, Distrik Yuci, Kota Jinzhong, Shanxi. Puncak kegiatannya berupa struktur bertingkat menyerupai menara atau paviliun yang dihias dengan kertas, lampu, dan rangkaian kembang api. Keistimewaannya adalah konstruksi tersebut tidak memakai tiang tegak utama untuk menyangga bagian tengah, melainkan disusun dan diikat melalui kerangka serta tali pada bagian sudut. Tradisi ini memadukan keterampilan kerajinan, seni hias, dan perayaan Festival Lentera.",
+      "asal_usul": "Situs warisan budaya resmi menyebut asal tradisi dapat ditelusuri ke awal Dinasti Ming dan telah berlangsung lebih dari enam ratus tahun. Cerita setempat mengaitkan penciptaannya dengan dua bersaudara, Lü Fu dan Lü Gui, yang disebut membawa unsur sulaman, pewarnaan, serta seni taman dari Jiangnan dan memadukannya dengan Shehuo Nanzhuang. Kisah tersebut ditampilkan sumber sebagai cerita asal-usul; rincian legenda tidak diperlakukan sebagai fakta sejarah yang sepenuhnya terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "元宵节期间，南庄村会展示无根架火。",
+          "pinyin": "yuán xiāo jié qī jiān ， nán zhuāng cūn huì zhǎn shì wú gēn jià huǒ",
+          "id": "Selama Festival Lentera, Desa Nanzhuang menampilkan struktur kembang api tanpa tiang penyangga."
+        },
+        {
+          "hanzi": "工匠用高粱秆搭建主体框架。",
+          "pinyin": "gōng jiàng yòng gāo liáng gǎn dā jiàn zhǔ tǐ kuàng jià",
+          "id": "Para perajin menggunakan batang sorgum untuk membangun kerangka utama."
+        },
+        {
+          "hanzi": "这门技艺需要许多道精细工序。",
+          "pinyin": "zhè mén jì yì xū yào xǔ duō dào jīng xì gōng xù",
+          "id": "Keterampilan ini memerlukan banyak tahapan pengerjaan yang teliti."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "架火",
+          "pinyin": "jià huǒ",
+          "id": "Struktur perayaan yang dirakit untuk menempatkan dan menyalakan rangkaian kembang api."
+        },
+        {
+          "hanzi": "无根架火",
+          "pinyin": "wú gēn jià huǒ",
+          "id": "Jenis 架火 yang tidak menggunakan tiang tegak utama di bagian tengah."
+        },
+        {
+          "hanzi": "社火",
+          "pinyin": "shè huǒ",
+          "id": "Ragam kegiatan perayaan rakyat tradisional yang biasanya diselenggarakan pada musim perayaan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "usaha_ketekunan",
+        "seni"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini ditampilkan pada perayaan 元宵节, yang jatuh pada 正月十五. Sumber resmi yang dirujuk menjelaskan bahan dan proses kerajinan, tetapi tidak menyebut hidangan khas khusus Nanzhuang untuk kegiatan ini; karena itu makanan_khas dikosongkan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间社火（南庄无根架火）》 https://www.ihchina.cn/project_details/15027/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Menurut cerita yang dikutip situs resmi, setelah Zhu Yuanzhang naik takhta, perayaan besar diumumkan; dua bersaudara Lü Fu dan Lü Gui yang tinggal di Nanzhuang kemudian memadukan seni dari Jiangnan dengan tradisi lokal. Cerita ini disajikan sebagai versi asal-usul yang dituturkan, bukan sebagai kepastian dokumenter untuk setiap detail.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计整体图案并雕刻、彩绘 bagian-bagian hias架火",
+          "daerah": "山西省晋中市榆次区南庄村"
+        },
+        {
+          "kegiatan": "以高粱秆和手绘纸张制作主体框架及装饰",
+          "daerah": "山西省晋中市榆次区南庄村"
+        },
+        {
+          "kegiatan": "编织彩炮、制作彩灯，并逐层组合楼阁形结构",
+          "daerah": "山西省晋中市榆次区南庄村"
+        },
+        {
+          "kegiatan": "制作陪衬品并进行裱糊、组装，使各层结构成形",
+          "daerah": "山西省晋中市榆次区南庄村"
+        },
+        {
+          "kegiatan": "在元宵节期间展示并燃放架火，作为地方节庆活动",
+          "daerah": "山西省晋中市榆次区南庄村"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pembuatan struktur besar melalui kerja tangan yang rumit menonjolkan ketekunan, keahlian kolektif, dan kesinambungan antargenerasi. Karya tersebut menjadi lambang kebanggaan desa serta ruang pertemuan warga dalam perayaan tahunan.",
+      "variasi_daerah": "Ciri tanpa tiang utama dan penggunaan batang sorgum serta kertas yang dilukis tangan merupakan karakter khusus Nanzhuang. Sumber menyebut pewarisan kerajinan melalui 27 generasi; bentuk dan teknik ini tidak boleh digeneralisasi ke seluruh tradisi Shehuo atau 架火 di Shanxi."
+    }
+  ]
+}
