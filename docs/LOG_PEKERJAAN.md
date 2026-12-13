@@ -403,3 +403,25 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
   - FT-409: https://www.ihchina.cn/project_details/23617.html
   - FT-410: https://www.ihchina.cn/project_details/14949.html
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, daftar induk relasi, atau repo `mandarin_app`.
+
+
+## 2026-12-13 — FT Batch 83 (FT-411–FT-415)
+- Setelah persetujuan pengguna atas lima kandidat, dibuat `FT/batch_83_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`:
+  - FT-411 歌会（四十八寨歌节） — 13 arena nyanyian di kawasan Sungai Qingshui, Tianzhu, Guizhou.
+  - FT-412 歌会（瑞云四月八） — tradisi She Desa Ruiyun, Fuding, Fujian.
+  - FT-413 花儿（瞿昙寺花儿会） — pertemuan nyanyian Hua’er dan pekan kuil Qutan, Ledu, Qinghai.
+  - FT-414 祭祖习俗（太公祭） — penghormatan keluarga dan publik kepada Liu Ji/Liu Bowen di Nantian, Wencheng, Zhejiang.
+  - FT-415 庙会（绍兴舜王庙会） — pekan kuil penghormatan kepada Shun di Kuil Shunwang Shuangjiangxi, Shaoxing, Zhejiang.
+- Sumber primer seluruh entri adalah laman proyek resmi 中国非物质文化遗产网:
+  - FT-411: https://www.ihchina.cn/project_details/15293/
+  - FT-412: https://www.ihchina.cn/project_details/15292/
+  - FT-413: https://www.ihchina.cn/project_details/12439.html
+  - FT-414: https://www.ihchina.cn/project_details/15220.html
+  - FT-415: https://www.ihchina.cn/project_details/23882.html
+- Penanggalan mengikuti sumber: FT-411 null karena 13 arena masing-masing memiliki tanggal lokal berbeda dalam rentang bulan ketiga hingga kesembilan lunar; FT-412 四月初八; FT-413 六月十四至十六 (rentang tiga hari, sehingga tanggal_lunar null); FT-414 null karena memiliki ritual keluarga pada 正月初一 dan 六月十五 serta公祭 pada 六月十五; FT-415 null karena berlangsung 九月廿四至廿八.
+- Makanan hanya dicatat bila sumber menyebut nama hidangan: FT-412 mencatat 牛角粽 dan 畲饭. FT-411, FT-413, FT-414, dan FT-415 memakai daftar makanan kosong karena sumber primer tidak menetapkan makanan khas khusus.
+- Batas cakupan anti-duplikasi: FT-411 berfokus pada 13歌场 dan nyanyian berbahasa Dong di Tianzhu, bukan semua festival nyanyian etnis Dong; FT-412 dibatasi pada komunitas She Desa Ruiyun dan tidak digeneralisasi ke semua perayaan 四月八; FT-413 adalah bentuk lokal Hua’er yang terikat dengan pekan kuil Qutan dan tidak mengulang cakupan umum 花儿; FT-414 berpusat pada Liu Ji dan tradisi Nantian, bukan semua ritual leluhur; FT-415 berpusat pada Kuil Shunwang Shuangjiangxi dan jaringan desa Shaoxing, bukan semua祭舜.
+- Validasi teknis pasca-unggah dan koreksi: JSON berhasil diparse; tepat lima ID berurutan FT-411–FT-415; setiap entri memiliki tiga contoh, tiga kata kunci, dan 4–5 kegiatan dengan lokasi; tema memakai 1–3 nilai dari taksonomi resmi prompt v2.0; jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, dan kata kunci; semua entri memiliki URL sumber. Pemeriksaan awal menemukan tema ekonomi yang tidak diizinkan pada FT-415; diperbaiki menjadi tema yang ada pada taksonomi resmi sebelum validasi akhir.
+- Commit pembuatan data: ec9964f61493812548c4d54f08cf4ca11f915d82. Commit koreksi tema: 754543f301226f23f10a9ee112d8d4a6e9cb3bbd. Blob final batch: 497ee39fd69015369298b7b005a0ead991bcd46c.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Narasi mengenai tokoh, tradisi dan kepercayaan dibatasi pada keterangan sumber resmi; pandangan tradisi setempat tidak disajikan sebagai fakta historis yang melampaui bukti.
