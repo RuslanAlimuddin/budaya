@@ -1,0 +1,441 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-456",
+      "kategori": "FT",
+      "hanzi": "小榄菊花会",
+      "hanzi_tradisional": null,
+      "pinyin": "xiǎo lǎn jú huā huì",
+      "arti_harfiah": "Pertemuan festival krisantemum Xiaolan, tradisi masyarakat yang menampilkan keterampilan menanam, membentuk, memamerkan, dan mengapresiasi krisantemum.",
+      "makna": "Festival rakyat di Xiaolan yang menjadikan krisantemum sebagai pusat kegiatan hortikultura, seni, pergaulan, dan pertukaran budaya.",
+      "asal_usul": "Menurut portal resmi, masyarakat Xiaolan telah menanam krisantemum sejak masa Song Selatan. Pada masa Ming, seni budidaya dan pembentukan krisantemum dalam pot berkembang. Keluarga-keluarga kemudian mengadakan 菊试, yaitu penataan dan penilaian karya krisantemum, yang berkembang menjadi festival.",
+      "contoh": [
+        {
+          "hanzi": "小榄人善于栽培盆菊",
+          "pinyin": "xiǎo lǎn rén shàn yú zāi péi pén jú",
+          "id": "Masyarakat Xiaolan terampil membudidayakan krisantemum dalam pot."
+        },
+        {
+          "hanzi": "菊花盛开时人们举办花会",
+          "pinyin": "jú huā shèng kāi shí rén men jǔ bàn huā huì",
+          "id": "Ketika krisantemum bermekaran, masyarakat menyelenggarakan festival bunga."
+        },
+        {
+          "hanzi": "人们在会上赏菊赛菊吟菊",
+          "pinyin": "rén men zài huì shàng shǎng jú sài jú yín jú",
+          "id": "Dalam festival, masyarakat menikmati, mengadu, dan menggubah puisi tentang krisantemum."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "菊花会",
+          "pinyin": "jú huā huì",
+          "id": "Festival krisantemum."
+        },
+        {
+          "hanzi": "盆菊",
+          "pinyin": "pén jú",
+          "id": "Krisantemum yang ditanam dan dibentuk dalam pot."
+        },
+        {
+          "hanzi": "菊试",
+          "pinyin": "jú shì",
+          "id": "Penataan dan penilaian karya krisantemum."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berlangsung di Xiaolan, Zhongshan, Guangdong. Durasi tidak tetap: sumber resmi menyebut beberapa hari hingga belasan hari. Kegiatan meliputi赏菊、赛菊、吟菊、画菊、尝菊、水上飘色 dan菊花戏. Riwayat festival mencatat penyelenggaraan besar pada 1782, 1791, dan 1814; tidak berarti festival modern selalu mengikuti jadwal tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《小榄菊花会》 https://www.ihchina.cn/project_details/15002.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber resmi menjelaskan perkembangan festival melalui tradisi budidaya krisantemum, penilaian karya 菊试, dan kesepakatan keluarga-keluarga setempat. Tidak ada legenda asal-usul khusus yang dinyatakan sebagai fakta.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各家族陈列盆菊并评比菊艺",
+          "daerah": "广东省中山市小榄镇"
+        },
+        {
+          "kegiatan": "举办赏菊活动，供群众观赏不同品种的菊花",
+          "daerah": "广东省中山市小榄镇"
+        },
+        {
+          "kegiatan": "举行赛菊活动，比较盆菊栽培与造型技艺",
+          "daerah": "广东省中山市小榄镇"
+        },
+        {
+          "kegiatan": "吟诵与菊花有关的诗词",
+          "daerah": "广东省中山市小榄镇"
+        },
+        {
+          "kegiatan": "开展画菊和尝菊活动",
+          "daerah": "广东省中山市小榄镇"
+        },
+        {
+          "kegiatan": "举办水上飘色和菊花戏",
+          "daerah": "广东省中山市小榄镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Krisantemum menjadi lambang kehalusan estetika dan ketekunan dalam keterampilan budidaya. Festival memperlihatkan bagaimana pengetahuan hortikultura keluarga berkembang menjadi kebudayaan bersama dan ruang pertemuan sosial.",
+      "variasi_daerah": "Entri ini khusus mencatat tradisi Xiaolan di Zhongshan, Guangdong. Ia tidak digeneralisasikan sebagai festival krisantemum seluruh Tiongkok."
+    },
+    {
+      "id": "FT-457",
+      "kategori": "FT",
+      "hanzi": "蚂拐节",
+      "hanzi_tradisional": null,
+      "pinyin": "mǎ guǎi jié",
+      "arti_harfiah": "Festival Katak, tradisi masyarakat Zhuang di kawasan Sungai Hongshui yang menghormati figur katak dalam kepercayaan setempat.",
+      "makna": "Rangkaian ritual dan pertemuan nyanyian masyarakat Zhuang untuk memohon hujan yang baik, hasil panen, dan kesejahteraan manusia serta ternak.",
+      "asal_usul": "Portal resmi menjelaskan bahwa masyarakat Zhuang menyebut katak dengan nama lokal 蚂虫另, yang dalam penjelasan portal dibaca guǎi. Menurut kepercayaan setempat, dewi katak menguasai hujan dan angin. Upacara berkembang sebagai bentuk penghormatan dan permohonan kesejahteraan pertanian.",
+      "contoh": [
+        {
+          "hanzi": "红水河沿岸举行蚂拐节",
+          "pinyin": "hóng shuǐ hé yán àn jǔ xíng mǎ guǎi jié",
+          "id": "Festival Katak diselenggarakan di sepanjang kawasan Sungai Hongshui."
+        },
+        {
+          "hanzi": "人们祭祀蚂拐祈求丰收",
+          "pinyin": "rén men jì sì mǎ guǎi qí qiú fēng shōu",
+          "id": "Masyarakat melakukan ritual untuk katak dan memohon panen melimpah."
+        },
+        {
+          "hanzi": "节日期间大家唱歌跳舞",
+          "pinyin": "jié rì qī jiān dà jiā chàng gē tiào wǔ",
+          "id": "Selama festival, masyarakat bernyanyi dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "蚂拐",
+          "pinyin": "mǎ guǎi",
+          "id": "Sebutan lokal untuk katak dalam tradisi ini."
+        },
+        {
+          "hanzi": "蚂拐亭",
+          "pinyin": "mǎ guǎi tíng",
+          "id": "Paviliun atau tempat komunal untuk kegiatan ritual."
+        },
+        {
+          "hanzi": "蚂拐舞",
+          "pinyin": "mǎ guǎi wǔ",
+          "id": "Tarian yang meniru gerakan katak."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama resmi proyek pada portal adalah 壮族蚂虫另节. Karena karakter khusus 蚂虫另 direpresentasikan portal dengan tiga karakter, entri memakai bentuk lokal yang lebih mudah dibaca 蚂拐节; 蚂虫另 dibaca guǎi menurut penjelasan resmi. Periode umumnya dari 正月初一 hingga 二月初二 di desa-desa Zhuang sepanjang Sungai Hongshui, Guangxi. Tanggal awal dan akhir merupakan rentang festival, bukan satu tanggal-hari.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《壮族蚂虫另节》 https://www.ihchina.cn/project_details/14956.html；《字里拾“遗”丨这些关于节庆习俗非遗项目的小知识，你都了解吗？（上）》 https://www.ihchina.cn/project_details/26006.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Dalam kepercayaan yang dicatat portal, penguasa hujan dan angin bukan hanya naga, melainkan dewi katak. Ini adalah narasi kepercayaan masyarakat setempat, bukan klaim meteorologis atau sejarah literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "人们到蚂拐亭或社亭周围举行节庆活动",
+          "daerah": "广西壮族自治区西北部红水河流域壮族村寨"
+        },
+        {
+          "kegiatan": "寻找蚂拐并举行找蚂拐仪式",
+          "daerah": "广西壮族自治区红水河沿岸村寨"
+        },
+        {
+          "kegiatan": "举行孝蚂拐仪式以表达敬意",
+          "daerah": "广西壮族自治区红水河沿岸村寨"
+        },
+        {
+          "kegiatan": "举行葬蚂拐仪式作为节庆程序的一部分",
+          "daerah": "广西壮族自治区红水河沿岸村寨"
+        },
+        {
+          "kegiatan": "跳蚂拐舞，舞姿模拟青蛙蹲伏、横行和抬踏",
+          "daerah": "广西壮族自治区红水河沿岸村寨"
+        },
+        {
+          "kegiatan": "敲锣打鼓并唱蚂拐歌，招集各地歌友",
+          "daerah": "广西壮族自治区红水河沿岸村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Katak dipandang sebagai simbol yang berkaitan dengan hujan, kesuburan, dan kesinambungan kehidupan pertanian. Ritual memperlihatkan hubungan simbolis masyarakat dengan alam serta harapan akan kesejahteraan bersama.",
+      "variasi_daerah": "Sumber resmi menempatkan tradisi ini di desa-desa Zhuang sepanjang Sungai Hongshui di Guangxi barat laut. Bentuk dan kelangsungan kegiatan dapat berbeda antardesa; portal juga mencatat bahwa beberapa paviliun ritual dan keterampilan tradisi mengalami kemunduran."
+    },
+    {
+      "id": "FT-458",
+      "kategori": "FT",
+      "hanzi": "苗族系列坡会群",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú xì liè pō huì qún",
+      "arti_harfiah": "Rangkaian pertemuan festival lereng masyarakat Miao, yaitu serangkaian perayaan desa yang berlangsung berurutan.",
+      "makna": "Tradisi pertemuan tahunan di berbagai desa dan kota kecil Kabupaten Otonom Miao Rongshui, Guangxi. Setiap hari terdapat satu pertemuan坡会 yang menjadi ruang ritual, hiburan, pergaulan, pertukaran informasi, dan perdagangan.",
+      "asal_usul": "Sumber resmi menjelaskan tradisi sebagai rangkaian kegiatan festival musim semi di berbagai desa dan wilayah administratif Rongshui. Rangkaian ini menjadi kesempatan masyarakat untuk mengenang pendahulu, memohon perlindungan, berkumpul, dan memperkuat hubungan sosial. Sumber tidak memberikan satu tokoh pendiri atau satu peristiwa asal-usul tunggal.",
+      "contoh": [
+        {
+          "hanzi": "融水各地正月举办系列坡会",
+          "pinyin": "róng shuǐ gè dì zhēng yuè jǔ bàn xì liè pō huì",
+          "id": "Berbagai wilayah Rongshui menyelenggarakan rangkaian pertemuan festival pada bulan pertama kalender lunar."
+        },
+        {
+          "hanzi": "坡会让村民相聚交流感情",
+          "pinyin": "pō huì ràng cūn mín xiāng jù jiāo liú gǎn qíng",
+          "id": "Pertemuan festival memungkinkan warga desa berkumpul dan mempererat hubungan."
+        },
+        {
+          "hanzi": "人们在坡会上唱歌跳舞赶集",
+          "pinyin": "rén men zài pō huì shàng chàng gē tiào wǔ gǎn jí",
+          "id": "Masyarakat bernyanyi, menari, dan mengunjungi pasar pada pertemuan festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "坡会",
+          "pinyin": "pō huì",
+          "id": "Pertemuan atau perayaan komunal yang menjadi bagian rangkaian festival."
+        },
+        {
+          "hanzi": "赶坡",
+          "pinyin": "gǎn pō",
+          "id": "Pergi menghadiri pertemuan festival di lokasi desa."
+        },
+        {
+          "hanzi": "禳灾祈福",
+          "pinyin": "ráng zāi qí fú",
+          "id": "Ritual memohon dijauhkan dari bencana dan memperoleh berkah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Berlangsung setiap tahun dari 正月初三 hingga 正月十七 di berbagai desa dan wilayah administratif Kabupaten Otonom Miao Rongshui, Guangxi. Sumber menyebut setiap hari ada satu坡会 yang tersusun berurutan; karena festival mencakup rentang 15 hari dan lokasi berganti, tanggal_lunar diisi null sesuai aturan rentang. Peserta utama adalah masyarakat Miao bersama kelompok etnis lain di wilayah tersebut.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《苗族系列坡会群》 https://www.ihchina.cn/project_details/15005/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendiri tertentu yang dijelaskan pada halaman proyek resmi. Uraian entri dibatasi pada fungsi dan praktik tradisi yang tercatat, tanpa menambahkan cerita asal-usul.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各乡镇村屯按日期轮流举办坡会",
+          "daerah": "广西壮族自治区柳州市融水苗族自治县各乡镇村屯"
+        },
+        {
+          "kegiatan": "群众聚集悼念先烈并举行纪念活动",
+          "daerah": "广西壮族自治区融水苗族自治县各坡会举办地"
+        },
+        {
+          "kegiatan": "举行禳灾祈福活动",
+          "daerah": "广西壮族自治区融水苗族自治县各坡会举办地"
+        },
+        {
+          "kegiatan": "苗族及其他族群群众唱歌跳舞并集体娱乐",
+          "daerah": "广西壮族自治区融水苗族自治县各坡会举办地"
+        },
+        {
+          "kegiatan": "青年男女借坡会交友、谈情说爱和叙旧",
+          "daerah": "广西壮族自治区融水苗族自治县各坡会举办地"
+        },
+        {
+          "kegiatan": "群众在坡会期间交流生产技术、传递信息并进行商贸交易",
+          "daerah": "广西壮族自治区融水苗族自治县各坡会举办地"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Rangkaian pertemuan menegaskan bahwa festival bukan hanya hiburan, tetapi juga sarana menjaga ingatan kolektif, solidaritas, pertukaran pengetahuan, dan hubungan antardesa. Bentuk bergilirnya memperluas partisipasi masyarakat di berbagai lokasi.",
+      "variasi_daerah": "Rangkaian ini khusus berada di Rongshui, Guangxi. Setiap坡会 berlangsung di desa atau wilayah berbeda; karena itu tidak boleh digambarkan sebagai satu acara yang seluruhnya berlangsung di satu tempat."
+    },
+    {
+      "id": "FT-459",
+      "kategori": "FT",
+      "hanzi": "洛阳牡丹花会",
+      "hanzi_tradisional": null,
+      "pinyin": "luò yáng mǔ dān huā huì",
+      "arti_harfiah": "Festival Bunga Peony Luoyang, perayaan budaya yang berpusat pada tradisi budidaya dan apresiasi peony.",
+      "makna": "Festival musim semi di Luoyang yang meneruskan budaya peony melalui kegiatan menikmati bunga, pameran lampion, seni lukis, puisi, dan kegiatan budaya terkait.",
+      "asal_usul": "Portal resmi menghubungkan festival dengan sejarah panjang budidaya peony di kawasan Heluo. Sejak masa Tang dan Song, Luoyang berkembang sebagai pusat budidaya dan apresiasi peony. Tradisi menikmati bunga kemudian berkembang menjadi festival modern; sejak 1982 peony ditetapkan sebagai bunga kota Luoyang, dan festival tahunan resmi berlangsung mulai 1982 menurut halaman proyek.",
+      "contoh": [
+        {
+          "hanzi": "洛阳牡丹花会结合牡丹花期举行",
+          "pinyin": "luò yáng mǔ dān huā huì jié hé mǔ dān huā qī jǔ xíng",
+          "id": "Festival Peony Luoyang diselenggarakan mengikuti musim mekarnya peony."
+        },
+        {
+          "hanzi": "游客在春天到洛阳赏牡丹",
+          "pinyin": "yóu kè zài chūn tiān dào luò yáng shǎng mǔ dān",
+          "id": "Wisatawan datang ke Luoyang pada musim semi untuk menikmati bunga peony."
+        },
+        {
+          "hanzi": "人们围绕牡丹观灯作画赋诗",
+          "pinyin": "rén men wéi rào mǔ dān guān dēng zuò huà fù shī",
+          "id": "Masyarakat menikmati lampion, melukis, dan menggubah puisi bertema peony."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "牡丹",
+          "pinyin": "mǔ dān",
+          "id": "Bunga peony."
+        },
+        {
+          "hanzi": "花会",
+          "pinyin": "huā huì",
+          "id": "Festival atau pertemuan budaya yang berpusat pada bunga."
+        },
+        {
+          "hanzi": "谷雨",
+          "pinyin": "gǔ yǔ",
+          "id": "Istilah matahari keenam dalam kalender tradisional Tiongkok, sekitar 19–21 April."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber proyek resmi menyebut festival berlangsung setiap tahun 4月15日至25日 dan dikaitkan dengan masa berbunga peony sekitar 谷雨. 谷雨 adalah istilah matahari (节气), bukan tanggal lunar tetap; karena itu tanggal_lunar null. Nama festival modern berkembang menjadi 中国洛阳牡丹文化节 pada 2010/2011; entri ini mempertahankan identitas warisan 洛阳牡丹花会. Lokasi: Luoyang, Henan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《洛阳牡丹花会》 https://www.ihchina.cn/art/detail/id/15243.html；中国非物质文化遗产网《二十四节气丨谷雨：春尽夏将至 繁花似锦来》 https://www.ihchina.cn/project_details/29224.html；洛阳市人民政府《关于印发洛阳市牡丹产业发展规划（2017-2025年）的通知》 https://www.ly.gov.cn/2018/01-22/73881.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "每年4月15日至25日，约在谷雨前后（通常为4月19日至21日左右）",
+      "asal_usul_legenda": "Halaman resmi menyebut tradisi budidaya peony dan apresiasinya sejak masa Tang dan Song. Kisah-kisah populer mengenai Wu Zetian dan peony merupakan legenda budaya; tidak digunakan di sini sebagai bukti sejarah pembentukan festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "群众在牡丹花期到园林观赏牡丹",
+          "daerah": "河南省洛阳市"
+        },
+        {
+          "kegiatan": "举办观灯活动",
+          "daerah": "河南省洛阳市"
+        },
+        {
+          "kegiatan": "围绕牡丹开展绘画活动",
+          "daerah": "河南省洛阳市"
+        },
+        {
+          "kegiatan": "围绕牡丹创作和吟诵诗歌",
+          "daerah": "河南省洛阳市"
+        },
+        {
+          "kegiatan": "展示洛阳牡丹栽培与品种文化",
+          "daerah": "河南省洛阳市"
+        },
+        {
+          "kegiatan": "举办以牡丹文化为主题的公共文化交流活动",
+          "daerah": "河南省洛阳市"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Peony dalam budaya Luoyang diasosiasikan dengan keindahan, kemakmuran, dan kebanggaan kota. Festival juga memperlihatkan kesinambungan pengetahuan budidaya, apresiasi seni, dan identitas lokal.",
+      "variasi_daerah": "Entri ini khusus untuk tradisi Luoyang, Henan. Jadwal dan bentuk acara kontemporer dapat berkembang; nama festival budaya modern tidak disamakan begitu saja dengan bentuk historis festival warisan."
+    },
+    {
+      "id": "FT-460",
+      "kategori": "FT",
+      "hanzi": "瑶族盘王节还盘王愿",
+      "hanzi_tradisional": null,
+      "pinyin": "yáo zú pán wáng jié huán pán wáng yuàn",
+      "arti_harfiah": "Festival Panwang dan pemenuhan nazar Panwang masyarakat Yao di Zixing, Hunan.",
+      "makna": "Rangkaian upacara dan pertemuan nyanyian masyarakat Yao Zixing untuk mengenang Panwang, melaksanakan nazar ritual, menghormati leluhur, dan memperkuat hubungan komunitas.",
+      "asal_usul": "Halaman resmi menyatakan tradisi ini terutama diwariskan di Desa Yao Chaping, kawasan Tangdong, serta wilayah Huilongshan dan Bamianshan di Zixing. Catatan klasik yang dikutip portal menyebut masyarakat Yao melakukan persembahan kepada都贝大王 pada bulan kesepuluh. Catatan kunjungan tahun 1951 juga mendokumentasikan praktik还盘王愿. Tradisi mengalami pemulihan dan pewarisan kembali sejak 1990-an.",
+      "contoh": [
+        {
+          "hanzi": "资兴瑶族在农历十月十六纪念盘王",
+          "pinyin": "zī xīng yáo zú zài nóng lì shí yuè shí liù jì niàn pán wáng",
+          "id": "Masyarakat Yao Zixing mengenang Panwang pada hari keenam belas bulan kesepuluh kalender lunar."
+        },
+        {
+          "hanzi": "师公主持还盘王愿仪式",
+          "pinyin": "shī gōng zhǔ chí huán pán wáng yuàn yí shì",
+          "id": "Pemimpin ritual memimpin upacara pemenuhan nazar Panwang."
+        },
+        {
+          "hanzi": "歌娘歌师吟唱盘王大歌",
+          "pinyin": "gē niáng gē shī yín chàng pán wáng dà gē",
+          "id": "Penyanyi perempuan dan laki-laki melantunkan Nyanyian Agung Panwang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "盘王",
+          "pinyin": "pán wáng",
+          "id": "Tokoh leluhur yang dihormati dalam tradisi Panwang masyarakat Yao."
+        },
+        {
+          "hanzi": "还盘王愿",
+          "pinyin": "huán pán wáng yuàn",
+          "id": "Ritual pemenuhan nazar kepada Panwang."
+        },
+        {
+          "hanzi": "盘王大歌",
+          "pinyin": "pán wáng dà gē",
+          "id": "Nyanyian panjang yang memuat ingatan sejarah dan kehidupan masyarakat Yao."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival lokal Zixing diselenggarakan setiap 农历十月十六 di komunitas Yao, termasuk Desa Yao Chaping di kawasan Tangdong serta wilayah Huilongshan dan Bamianshan, Zixing, Hunan. Jangan menyamakan entri ini dengan semua bentuk盘王节 di Guangxi atau Guangdong; sumber akademik resmi mencatat waktu dan bentuk ritual antardaerah dapat berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《瑶族盘王节（还盘王愿）》 https://www.ihchina.cn/project_details/23863；中国非物质文化遗产网《文化展示与时间表述：基于湖南资兴瑶族“盘王节”遗产化的思考》 https://www.ihchina.cn/art/detail/id/7339.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "十月十六",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Panwang dipandang sebagai leluhur yang dihormati dalam tradisi kepercayaan Yao. Halaman resmi menyebut penghormatan dan ritual sebagai praktik budaya masyarakat; kisah-kisah asal-usul Panwang tidak diperlakukan sebagai fakta sejarah literal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行升香请圣和请祖先神灵的仪式",
+          "daerah": "湖南省郴州市资兴市茶坪瑶族村及资兴瑶族聚居区"
+        },
+        {
+          "kegiatan": "举行藤香良愿，包括蹬云台和相关还愿仪式",
+          "daerah": "湖南省郴州市资兴市茶坪瑶族村"
+        },
+        {
+          "kegiatan": "举行大排良愿，包括还全猪宏愿等仪式",
+          "daerah": "湖南省郴州市资兴市茶坪瑶族村"
+        },
+        {
+          "kegiatan": "师公主持盘王舞、铜铃舞和祭兵舞等仪式舞蹈",
+          "daerah": "湖南省郴州市资兴市瑶族聚居区"
+        },
+        {
+          "kegiatan": "举行青云堂傩戏等民间表演",
+          "daerah": "湖南省郴州市资兴市茶坪瑶族村"
+        },
+        {
+          "kegiatan": "歌娘歌师吟唱盘王大歌，群众参加歌会",
+          "daerah": "湖南省郴州市资兴市茶坪瑶族村、回龙山瑶族乡和八面山瑶族乡"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual menekankan penghormatan kepada leluhur, rasa syukur, dan ikatan antargenerasi. Nyanyian Panwang menyimpan ingatan kolektif mengenai sejarah, pekerjaan, adat, dan kehidupan sosial masyarakat Yao.",
+      "variasi_daerah": "Halaman resmi ini khusus membahas Zixing, Hunan. Festival Panwang di Guangdong dan Guangxi memiliki bentuk, lama upacara, serta pola penyelenggaraan berbeda; rincian tersebut tidak digabungkan ke entri Zixing."
+    }
+  ]
+}
