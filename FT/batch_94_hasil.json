@@ -6,7 +6,6 @@
       "id": "FT-466",
       "kategori": "FT",
       "hanzi": "武侯祠成都大庙会",
-      "hanzi_tradicional": null,
       "pinyin": "wǔ hóu cí chéng dū dà miào huì",
       "arti_harfiah": "Pekan raya besar Tahun Baru di Kuil Wuhou, Chengdu.",
       "makna": "Pekan budaya Tahun Baru yang berpusat di 武侯祠. Tradisi 游喜神方, yakni mengunjungi tempat yang dipercaya membawa keberuntungan pada awal tahun, menjadi salah satu akar budayanya.",
@@ -82,13 +81,13 @@
       ],
       "makanan_khas": [],
       "makna_filosofis": "Kunjungan awal tahun mencerminkan harapan akan keselamatan, keberuntungan, dan kebersamaan. Pekan raya modern memperluasnya menjadi ruang belajar sejarah dan merayakan identitas kota.",
-      "variasi_daerah": "Khusus pekan raya Tahun Baru di 武侯祠, Chengdu; program kontemporer berubah tiap tahun dan tidak mewakili semua 庙会 di Sichuan."
+      "variasi_daerah": "Khusus pekan raya Tahun Baru di 武侯祠, Chengdu; program kontemporer berubah tiap tahun dan tidak mewakili semua 庙会 di Sichuan.",
+      "hanzi_tradisional": null
     },
     {
       "id": "FT-467",
       "kategori": "FT",
       "hanzi": "米易傈僳族敬树祈福习俗",
-      "hanzi_tradicional": null,
       "pinyin": "mǐ yì lì sù zú jìng shù qí fú xí sú",
       "arti_harfiah": "Adat masyarakat Lisu di Miyi untuk menghormati pohon dan memohon berkah.",
       "makna": "Praktik tradisional masyarakat Lisu di Kabupaten Miyi, Panzhihua, yang menempatkan pohon tertentu sebagai bagian penting kepercayaan setempat dan mengadakan penghormatan serta doa bagi keselamatan dan kesejahteraan.",
@@ -160,13 +159,13 @@
       ],
       "makanan_khas": [],
       "makna_filosofis": "Praktik ini memperlihatkan hubungan simbolis komunitas dengan lingkungan alam. Makna penghormatan terhadap pohon dapat dijelaskan sebagai ekspresi rasa hormat dan harapan kesejahteraan, tanpa menggeneralisasikannya kepada seluruh masyarakat Lisu.",
-      "variasi_daerah": "Terbatas pada tradisi Lisu di Miyi; sumber yang tersedia belum cukup membandingkan variasi antardesa."
+      "variasi_daerah": "Terbatas pada tradisi Lisu di Miyi; sumber yang tersedia belum cukup membandingkan variasi antardesa.",
+      "hanzi_tradisional": null
     },
     {
       "id": "FT-468",
       "kategori": "FT",
       "hanzi": "木雅婚俗",
-      "hanzi_tradicional": null,
       "pinyin": "mù yǎ hūn sú",
       "arti_harfiah": "Adat perkawinan masyarakat Muya.",
       "makna": "Rangkaian adat perkawinan masyarakat Muya di kawasan Yajiang, Ganzi, Sichuan, yang melibatkan penjajakan pasangan, konsultasi keluarga, pertimbangan kecocokan menurut adat, dan upacara dengan unsur berkuda serta lantunan syair atau tuturan panjang.",
@@ -242,13 +241,13 @@
       ],
       "makanan_khas": [],
       "makna_filosofis": "Perkawinan bukan hanya hubungan dua individu, tetapi juga perundingan dan ikatan antarkeluarga. Syair dan prosesi tradisional menjaga ingatan budaya komunitas.",
-      "variasi_daerah": "Tata cara berbeda menurut keluarga dan komunitas; unsur berkuda dan lantunan syair bukan kewajiban universal."
+      "variasi_daerah": "Tata cara berbeda menurut keluarga dan komunitas; unsur berkuda dan lantunan syair bukan kewajiban universal.",
+      "hanzi_tradisional": null
     },
     {
       "id": "FT-469",
       "kategori": "FT",
       "hanzi": "川兴大蜡会",
-      "hanzi_tradicional": null,
       "pinyin": "chuān xīng dà là huì",
       "arti_harfiah": "Perayaan lilin besar di Chuanxing.",
       "makna": "Perayaan rakyat di Chuanxing, Xichang, Liangshan, Sichuan, yang dikenal melalui arak-arakan lilin besar berhias, kegiatan doa, dan pertunjukan rakyat pada awal tahun lunar.",
@@ -324,13 +323,13 @@
       ],
       "makanan_khas": [],
       "makna_filosofis": "Lilin besar dan prosesi bersama menjadi lambang harapan, doa, dan kebersamaan pada awal tahun. Kegiatan kolektif memperkuat hubungan sosial warga.",
-      "variasi_daerah": "Merujuk pada perayaan di Chuanxing, Xichang; tidak dicampur dengan festival lilin di wilayah lain."
+      "variasi_daerah": "Merujuk pada perayaan di Chuanxing, Xichang; tidak dicampur dengan festival lilin di wilayah lain.",
+      "hanzi_tradisional": null
     },
     {
       "id": "FT-470",
       "kategori": "FT",
       "hanzi": "成都茶馆习俗",
-      "hanzi_tradicional": null,
       "pinyin": "chéng dū chá guǎn xí sú",
       "arti_harfiah": "Kebiasaan dan tradisi rumah teh Chengdu.",
       "makna": "Praktik sosial sehari-hari di Chengdu, Sichuan, yang berpusat pada minum teh—sering disajikan dalam gaiwan—serta berbincang, bertukar kabar, bersantai, dan menikmati hiburan. 摆龙门阵 (mengobrol panjang dan santai) merupakan salah satu cirinya.",
@@ -406,7 +405,8 @@
       ],
       "makanan_khas": [],
       "makna_filosofis": "Rumah teh berfungsi sebagai ruang publik yang mempertemukan berbagai lapisan masyarakat. Nilainya terletak pada keramahan, komunikasi, pertukaran informasi, dan kebersamaan.",
-      "variasi_daerah": "Bentuk rumah teh berbeda menurut kawasan dan generasi; tidak semua tempat menyelenggarakan pertunjukan."
+      "variasi_daerah": "Bentuk rumah teh berbeda menurut kawasan dan generasi; tidak semua tempat menyelenggarakan pertunjukan.",
+      "hanzi_tradisional": null
     }
   ]
 }
