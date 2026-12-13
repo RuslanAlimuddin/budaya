@@ -634,3 +634,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File dibuat pada commit `4f048f4a56a7a2e48064bef8c47cd51607c232a0`, kemudian tema diselaraskan pada commit `a8c7a6c1eaedd386b14c5f599ab18bb29959f380`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch terdahulu, atau repo `mandarin_app`.
 - Status: **Batch 92 selesai di cabang kerja dan menunggu pemeriksaan isi/evaluasi berikutnya.**
+
+
+## 2026-12-13 — FT Batch 93 selesai
+- Pengguna menyetujui lima kandidat FT-461–FT-465: 扎崇节, 若木纽节, 藏族春耕仪式, 四姑娘山朝山会, dan 合江开秧门习俗.
+- File dibuat: `FT/batch_93_hasil.json`.
+- Sumber utama berasal dari Balai Kebudayaan Kabupaten Aba, Pemerintah Prefektur Aba, Pemerintah Kabupaten Li dan Xiaojin, Kantor Sejarah Daerah Prefektur Aba, pengelola resmi Geopark Siguniang, serta sumber resmi warisan budaya takbenda Sichuan.
+- Catatan kehati-hatian: tanggal 若木纽节 berbeda menurut dua musim dan desa; jadwal modern 扎崇节 tidak disamakan dengan kalender tradisional; rincian 嘉绒藏族春耕仪式 dibatasi sesuai wilayah yang didokumentasikan; legenda asal-usul朝山会 ditandai sebagai tradisi lisan; jadwal 开秧门 mengikuti musim pertanian, bukan tanggal lunar tetap.
+- Pemeriksaan pasca-unggah: JSON valid; tepat lima entri; setiap entri memiliki tiga contoh, tiga kata kunci, dan 5–6 kegiatan dengan lokasi; seluruh kolom wajib tersedia; jumlah karakter Hanzi sesuai jumlah suku kata pinyin untuk judul, contoh, kata kunci, dan makanan; tema sesuai taksonomi yang disetujui.
+- `makanan_khas` hanya diisi untuk 四姑娘山朝山会 karena sumber lokal menyebut青稞酒 dan糌粑 dalam konteks perayaan; entri lain dibiarkan kosong karena tidak ada makanan khas yang cukup terverifikasi.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk, batch terdahulu, atau repo `mandarin_app`.
