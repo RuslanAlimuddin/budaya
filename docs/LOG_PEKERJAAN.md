@@ -584,3 +584,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: 273d387a755069a8fb07e042c3cb93ba3e5375b8. Commit koreksi skema: ed58036b915724c5b1a9ebd9ccf9caa96e2fa29e.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: legenda Nezha dan kisah dua娘娘 pada Minxian ditandai sebagai tradisi/legenda menurut sumber, bukan fakta sejarah terverifikasi. Klaim manfaat ritual air dicatat sebagai kepercayaan peserta, bukan fakta medis.
+
+
+## 2026-12-13 — FT Batch 90 dibuat dan divalidasi
+- Atas persetujuan pengguna, dibuat `FT/batch_90_hasil.json` berisi lima entri FT-446–FT-450: 瑶族祝著节, 朝鲜族百种节, 尖扎达顿宴, 放河灯（松花江放河灯）, dan 徐州伏羊食俗.
+- Seluruh entri disusun berdasarkan halaman proyek resmi 中国非物质文化遗产网: https://www.ihchina.cn/project_details/23609.html; https://www.ihchina.cn/art/detail/id/23608.html; https://www.ihchina.cn/project_details/23629.html; https://www.ihchina.cn/project_details/23621/; https://www.ihchina.cn/project_details/23627/.
+- Tanggal dicatat sesuai dasar penetapan sumber: FT-446 农历五月二十九; FT-447 农历七月十五; FT-448 tidak memiliki tanggal tetap karena jadwal musim dingin disepakati antardesa; FT-449 tanggal lunar null karena praktik masa kini berlangsung pada beberapa kesempatan, dengan 中元节 sebagai konteks historis; FT-450 tanggal lunar null karena sumber menyebut baik kebiasaan 农历六月初六 maupun dimulainya 初伏 yang mengikuti kalender surya.
+- Makanan hanya dicatat pada FT-450 karena sumber resmi secara eksplisit menyebut 羊肉 dan 新麦馍馍. Entri lain memakai `makanan_khas: []` karena halaman sumber tidak menyebut hidangan tertentu.
+- Pemeriksaan duplikasi nama dilakukan terhadap `FT/daftar_induk_relasi_001_340.json` dan batch 69–89. Tidak ditemukan duplikasi nama/identitas langsung. Kemiripan tema FT-449 dengan FT-380 河灯节 dipertahankan sebagai tradisi lokal berbeda; catatan perbedaan lokasi, asal-usul, dan praktik disertakan.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima entri; masing-masing tiga contoh dan tiga kata kunci; setiap entri memiliki 6 kegiatan dengan lokasi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama, contoh, kata kunci, dan makanan; seluruh sumber merujuk domain resmi ihchina.cn. Hasil pemeriksaan otomatis: 0 kesalahan.
+- Commit pembuatan batch: `91e5d7f1232e681cf7f8bb3ad529c666c2699a2e`; blob batch terverifikasi setelah fetch ulang: `8d6122fed583d8c44851f881fbf6d9accc20333d`.
+- Tidak ada perubahan pada `main`, prompt resmi, inventaris relasi, batch terdahulu, atau repo `mandarin_app`.
