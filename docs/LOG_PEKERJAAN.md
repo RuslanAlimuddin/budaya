@@ -654,3 +654,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan pasca-unggah: JSON berhasil diparse; tepat lima ID FT-466–FT-470; seluruh kolom wajib tersedia tanpa kolom salah eja; tiga contoh dan tiga kata kunci per entri; 4–5 kegiatan per entri disertai lokasi; tema sesuai taksonomi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, dan kata kunci; tidak ada kesalahan validasi.
 - File dibuat pada commit `401b6dac8cf66b4142235aa088c98bca48ad6fda` dan koreksi skema pada commit `f0b3cb67d65da619592e93769a805c8e88618e8e`. File kemudian diambil ulang dari branch dan diverifikasi; blob SHA `d67393b3ef3d42abef12177b55a2121c4a1a18c2`.
 - Tidak mengubah `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+
+
+## 2026-12-13 — FT batch 95 dibuat dan diverifikasi
+- Setelah pengguna menyetujui lima kandidat, dibuat `FT/batch_95_hasil.json` dengan ID FT-471–FT-475: 新津灯谜, 女状元黄崇嘏故事, 安丙丞相传说, 白马火圈舞, dan 克西格拉.
+- Dasar pemilihan: kelima nama tercantum dalam daftar resmi proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh. Pemeriksaan nama persis terhadap daftar induk relasi 001–340 dan judul batch 69–94 tidak menemukan duplikasi judul. Pemeriksaan ini tidak diklaim sebagai pembuktian bahwa tidak ada kemiripan semantik dengan seluruh koleksi.
+- Sumber rinci mencakup portal resmi 中国非物质文化遗产网, Pemerintah Kabupaten Jiuzhaigou, Pemerintah Kota Huaying, laporan Xinhua, dan bahan Pusat Perlindungan Warisan Budaya Takbenda Sichuan. FT-472 memisahkan tokoh/rujukan sejarah dari episode legenda; FT-473 menandai motif kuil, sumur naga, dan lonceng emas sebagai legenda; FT-475 menandai narasi Beimu Zhi sebagai tradisi lisan.
+- Penanggalan konservatif: FT-471–FT-473 dan FT-475 tidak diberi tanggal tetap; FT-474 memakai `tanggal_lunar:null` karena sumber mendokumentasikan pergeseran periode dari malam tanggal 15 bulan lunar kesepuluh ke rentang tanggal 1–16 bulan lunar pertama. Tidak ada makanan khas yang dimasukkan karena sumber yang dipakai tidak secara eksplisit menetapkannya.
+- Pemeriksaan pasca-unggah: file diambil ulang dari branch dan berhasil diparse sebagai JSON; tepat lima ID FT-471–FT-475; semua kolom wajib tersedia; setiap entri memiliki tiga contoh, tiga kata kunci, dan lima kegiatan yang masing-masing menyebut lokasi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan (tidak ada makanan pada batch ini); tidak ditemukan kesalahan validasi teknis.
+- File dibuat pada commit `e861820c011a32a92c5d3e7f8978c8a5e5706319`; blob SHA hasil pengambilan ulang `5a3a7777ea81f0881182fe19dda75ce9ed767d14`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch terdahulu, atau repo `mandarin_app`.
+- Status: **Batch 95 selesai dibuat dan diverifikasi di cabang kerja.**
