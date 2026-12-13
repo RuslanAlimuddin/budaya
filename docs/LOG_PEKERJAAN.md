@@ -503,3 +503,30 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `fbe621ddda680b3afb7d47c814636fa8aee49218`. Blob batch terverifikasi: `fd37636b3f3276fefaec35642c155e3deaffbae0`.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: penanggalan dan praktik dibatasi pada sumber resmi; legenda Tao tentang许逊 ditandai sebagai kepercayaan, bukan fakta sejarah. Daftar makanan tidak ditambah berdasarkan dugaan.
+
+## 2026-12-13 — FT Batch 87 (FT-431–FT-435)
+- Setelah persetujuan pengguna, dibuat `FT/batch_87_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-431 庙会（武当山庙会） — kawasan Pegunungan Wudang, Shiyan, Hubei.
+  - FT-432 庙会（佛山祖庙庙会） — Kuil Leluhur Foshan, Guangdong.
+  - FT-433 庙会（当阳关陵庙会） — Kuil Guanling, Dangyang, Hubei.
+  - FT-434 庙会（赶茶场） — 玉山古茶场, 马塘村, 玉山镇, Pan'an, Zhejiang.
+  - FT-435 庙会（贵德六月庙会） — Guide, Prefektur Otonom Tibet Hainan, Qinghai; dilaksanakan bersama 周屯村 dan 刘屯村.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-431: https://www.ihchina.cn/project_details/15125
+  - FT-432: https://www.ihchina.cn/project_details/15127.html
+  - FT-433: https://www.ihchina.cn/project_details/15135/
+  - FT-434: https://www.ihchina.cn/project_details/15123.html
+  - FT-435: https://www.ihchina.cn/project_details/23886.html
+- Penanggalan:
+  - FT-431 memakai tanggal_lunar null karena memiliki dua periode会期: 腊月二十三至次年三月十六 dan 九月初一至初十; puncak disebut 三月初三 dan 九月初九.
+  - FT-432 memakai 三月初三 sebagai hari utama北帝诞; rangkaian ritual lain dicatat terpisah dalam catatan.
+  - FT-433 memakai tanggal_lunar null karena sumber hanya menyebut musim semi atau musim gugur tanpa tanggal tetap.
+  - FT-434 memakai tanggal_lunar null karena春社 berlangsung 正月十五 dan秋社 十月十五.
+  - FT-435 memakai tanggal_lunar null karena会期 merupakan rentang 六月十九至二十五.
+- Makanan: kelima entri memakai `makanan_khas: []`. Sumber primer tidak menyebut makanan khas tertentu; perdagangan teh pada FT-434 tidak dianggap sebagai bukti hidangan.
+- Batas identitas dan anti-duplikasi: FT-431 khusus kegiatan ziarah Wudang dengan dua periode tahunan; FT-432 khusus 北帝诞 di Kuil Leluhur Foshan; FT-433 khusus penghormatan Guan Yu di Guanling, Dangyang; FT-434 khusus pasar teh kuno Yushan dan penghormatan茶神; FT-435 khusus prosesi bersama dua desa di Guide. Pemeriksaan nama dilakukan terhadap daftar induk relasi FT-001–FT-340 serta batch sebelumnya. Tidak ditemukan kecocokan nama identik pada inventaris yang diperiksa. Pemeriksaan nama tidak menjamin ketiadaan hubungan tematik yang lebih luas.
+- Validasi sebelum unggah: JSON berhasil diserialisasi; tepat lima ID berurutan FT-431–FT-435; tiap entri memiliki tiga contoh, tiga kata kunci, 5–6 kegiatan dengan lokasi, 1–3 tema dari taksonomi yang diizinkan, serta URL sumber primer. Pemeriksaan jumlah karakter Hanzi terhadap jumlah suku kata pinyin pada nama, contoh, dan kata kunci lulus untuk semua entri. Seluruh daftar makanan kosong karena tidak ada bukti makanan khas yang memenuhi standar sumber.
+- Commit pembuatan file: 9c4ca43327a4c67a63001e488880b04c92ab639a.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: keterangan sejarah dan kepercayaan diatribusikan kepada sumber resmi; legenda yang tidak diperlukan tidak ditambahkan. Validasi struktur tidak menggantikan penilaian ahli budaya independen.
+
