@@ -321,3 +321,26 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `053750fbdd4739704ad2f2c9ed995b62c4a606f5`; commit koreksi tema: `9ded1d3b4d08a9205e68c4de5415c7b76fc347f2`. Blob batch final: `6dc9a9662f8f75b5253dcb3386d81dedd7f76ca8`.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, register historis, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi teknis tidak membuktikan secara independen seluruh rincian budaya; setiap entri tetap dapat diperbaiki bila ditemukan bukti primer baru.
+
+
+## 2026-12-13 — FT Batch 79 (FT-391–395)
+- Setelah pengguna menyetujui daftar kandidat hasil rekonstruksi dan pemeriksaan sumber, dibuat `FT/batch_79_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Lima entri:
+  - FT-391 端午节（罗店划龙船习俗） — Luodian, Distrik Baoshan, Shanghai.
+  - FT-392 端午节（安海嗦啰嗹习俗） — Anhai, Jinjiang, Fujian.
+  - FT-393 中秋节（朝鲜族秋夕节） — komunitas Korea di Tieling, Liaoning.
+  - FT-394 侗族萨玛节 — komunitas Dong di Rongjiang, Liping, Congjiang, Guizhou.
+  - FT-395 民间社火（南庄无根架火） — Desa Nanzhuang, Distrik Yuci, Jinzhong, Shanxi.
+- Sumber primer setiap entri adalah laman proyek resmi 中国非物质文化遗产网:
+  - FT-391: https://www.ihchina.cn/project_details/14917.html
+  - FT-392: https://www.ihchina.cn/project_details/14919.html
+  - FT-393: https://www.ihchina.cn/project_details/14937.html
+  - FT-394: https://www.ihchina.cn/project_details/14968/
+  - FT-395: https://www.ihchina.cn/project_details/15027/
+- Pemeriksaan duplikasi dilakukan terhadap nama persis pada register FT-001–340 dan batch 69–78; tidak ditemukan kecocokan nama persis untuk lima kandidat. Ini adalah pemeriksaan exact-name, bukan jaminan bahwa tidak ada kemiripan identitas/variasi nama secara semantik. Kandidat 苗族鼓藏节 tidak dipakai karena telah tercatat di inventaris.
+- Penanggalan: FT-391 dan FT-392 memakai 五月初五; FT-393 memakai 八月十五; FT-394 memakai null karena tanggal ritual dapat berubah menurut desa dan kebutuhan komunitas; FT-395 memakai 正月十五.
+- Makanan hanya dimasukkan jika disebut sumber: FT-391 mencatat 粽子 sebagai makanan umum Duanwu dan tidak mengklaim sebagai makanan eksklusif Luodian; FT-392 mencatat 粽子 dan 煎饦 dalam konteks kegiatan lokal; FT-393 mencatat nasi baru, arak beras, 松糕, 蒸糕, dan 打糕. FT-394 dan FT-395 memiliki `makanan_khas: []` karena sumber primer tidak menetapkan makanan khusus.
+- Validasi teknis pasca-unggah: JSON berhasil diparse; tepat lima ID berurutan dan unik; seluruh entri memenuhi skema batch; masing-masing memiliki tiga contoh, tiga kata kunci, dan 4–6 kegiatan dengan lokasi; seluruh tema berasal dari taksonomi resmi 28 tema; pemeriksaan jumlah karakter Hanzi terhadap suku kata pinyin pada nama, contoh, dan kata kunci tidak menemukan selisih; semua entri menyertakan URL sumber.
+- Commit pembuatan file: `905a11af4f6c2487ee5ee9e31a40b5d8363fcb74`; commit koreksi teknis/taksonomi: `df6847e2bcabbda34f3e62811a71fe30d010aba1`. Blob final: `242bc741fa4b8e871b688b2960145cb80a2f83fb`.
+- Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Keterangan asal-usul yang berupa cerita atau keyakinan telah diatribusikan sebagai narasi sumber/masyarakat, bukan dipastikan sebagai fakta sejarah.
