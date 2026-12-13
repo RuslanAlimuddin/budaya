@@ -1,0 +1,448 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-426",
+      "kategori": "FT",
+      "hanzi": "祭祖习俗（徽州祠祭）",
+      "hanzi_tradisional": null,
+      "pinyin": "jì zǔ xí sú huī zhōu cí jì",
+      "arti_harfiah": "Ritual leluhur Huizhou.",
+      "makna": "Ritual leluhur Huizhou. Tradisi penghormatan leluhur antarmarga di Huizhou, terutama Qimen, Anhui. Sumber membedakan 族祭 (ritual seluruh marga) dan 房祭 (ritual cabang keluarga); tata upacara mengikuti《家礼》Zhu Xi.",
+      "asal_usul": "Tradisi penghormatan leluhur antarmarga di Huizhou, terutama Qimen, Anhui. Sumber membedakan 族祭 (ritual seluruh marga) dan 房祭 (ritual cabang keluarga); tata upacara mengikuti《家礼》Zhu Xi.",
+      "contoh": [
+        {
+          "hanzi": "徽州祠祭重视尊敬祖先。",
+          "pinyin": "huī zhōu cí jì zhòng shì zūn jìng zǔ xiān",
+          "id": "Ritual leluhur Huizhou menekankan penghormatan kepada leluhur."
+        },
+        {
+          "hanzi": "族长主持宗族祭祀。",
+          "pinyin": "zú zhǎng zhǔ chí zōng zú jì sì",
+          "id": "Kepala marga memimpin upacara seluruh marga."
+        },
+        {
+          "hanzi": "礼生在祠堂里读祭文。",
+          "pinyin": "lǐ shēng zài cí táng lǐ dú jì wén",
+          "id": "Petugas ritual membacakan teks persembahan di aula leluhur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "族祭",
+          "pinyin": "zú jì",
+          "id": "Upacara seluruh marga."
+        },
+        {
+          "hanzi": "房祭",
+          "pinyin": "fáng jì",
+          "id": "Upacara cabang keluarga."
+        },
+        {
+          "hanzi": "祭文",
+          "pinyin": "jì wén",
+          "id": "Teks yang dibacakan dalam upacara persembahan."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tidak ada satu tanggal lunar tunggal. Sumber mencatat ritual musim semi, Zhongyuan, musim gugur, musim dingin, hari lahir dan wafat leluhur. Di Mashan: 春祭 pada正月初二 dan初四; kegiatan lain berlangsung pada清明 dan中元. Karena jadwal berbeda menurut desa/jenis ritual, tanggal_lunar null. Makanan disebut hanya dalam konteks lokal:米酒 diberikan setelah ritual musim semi Mashan;整羊 dan整猪 menjadi persembahan utama大祭 marga Chen di Taoyuan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《祭祖习俗（徽州祠祭）》 https://www.ihchina.cn/art/detail/id/15225.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian khusus dalam sumber. Riwayat ditulis berdasarkan catatan sejarah dan praktik ritual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "由族长主持族祭，或由房长主持房祭",
+          "daerah": "安徽省黄山市祁门县及徽州传统宗族村落"
+        },
+        {
+          "kegiatan": "礼生在祠堂宣读祭文",
+          "daerah": "安徽省祁门县马山、桃源、文堂、黄龙等村落"
+        },
+        {
+          "kegiatan": "冬祭时悬挂祖容像，除夕夜村民入祠拜祖",
+          "daerah": "安徽省祁门县马山村"
+        },
+        {
+          "kegiatan": "正月初二、初四举行春祭，礼毕赠米酒",
+          "daerah": "安徽省祁门县马山村"
+        },
+        {
+          "kegiatan": "清明标坟拜祖，中元期间举行道士戏",
+          "daerah": "安徽省祁门县马山村"
+        },
+        {
+          "kegiatan": "大祭时陈设十六种供品，以整羊整猪为主供品",
+          "daerah": "安徽省祁门县桃源村陈氏宗祠"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dibagikan setelah ritual musim semi.",
+          "daerah": "安徽省祁门县马山村"
+        },
+        {
+          "hanzi": "整羊",
+          "pinyin": "zhěng yáng",
+          "id": "Kambing utuh sebagai persembahan utama dalam大祭.",
+          "daerah": "安徽省祁门县桃源村陈氏宗祠"
+        },
+        {
+          "hanzi": "整猪",
+          "pinyin": "zhěng zhū",
+          "id": "Babi utuh sebagai persembahan utama dalam大祭.",
+          "daerah": "安徽省祁门县桃源村陈氏宗祠"
+        }
+      ],
+      "makna_filosofis": "Ritual menjaga ingatan antargenerasi dan memperkuat hubungan kekerabatan melalui penghormatan kepada leluhur.",
+      "variasi_daerah": "Praktik Mashan mencakup ritual musiman dan penghormatan pada清明、中元; Taoyuan memiliki pembagian祭 kecil, menengah, dan besar dengan sesaji serta petugas lebih terperinci. Tidak digeneralisasi ke seluruh Huizhou."
+    },
+    {
+      "id": "FT-427",
+      "kategori": "FT",
+      "hanzi": "庙会（丰都庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì fēng dū miào huì",
+      "arti_harfiah": "Pekan Kuil Fengdu.",
+      "makna": "Pekan Kuil Fengdu. Ruang kegiatan keagamaan, budaya rakyat, dan perdagangan di kawasan名山, Kabupaten Fengdu, Chongqing. Tradisi berkembang dari名山香会 dan memadukan penghormatan dewa, ritual leluhur, seni rakyat, kerajinan, serta perdagangan produk lokal.",
+      "asal_usul": "Ruang kegiatan keagamaan, budaya rakyat, dan perdagangan di kawasan名山, Kabupaten Fengdu, Chongqing. Tradisi berkembang dari名山香会 dan memadukan penghormatan dewa, ritual leluhur, seni rakyat, kerajinan, serta perdagangan produk lokal.",
+      "contoh": [
+        {
+          "hanzi": "丰都庙会在重庆丰都举行。",
+          "pinyin": "fēng dū miào huì zài chóng qìng fēng dū jǔ xíng",
+          "id": "Pekan Kuil Fengdu diselenggarakan di Fengdu, Chongqing."
+        },
+        {
+          "hanzi": "庙会期间有民间歌舞表演。",
+          "pinyin": "miào huì qī jiān yǒu mín jiān gē wǔ biǎo yǎn",
+          "id": "Selama pekan kuil terdapat pertunjukan lagu dan tari rakyat."
+        },
+        {
+          "hanzi": "人们在集市上交换土特产。",
+          "pinyin": "rén men zài jí shì shàng jiāo huàn tǔ tè chǎn",
+          "id": "Masyarakat bertukar produk khas daerah di pasar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "名山香会",
+          "pinyin": "míng shān xiāng huì",
+          "id": "Tradisi ziarah yang menjadi asal perkembangan pekan kuil."
+        },
+        {
+          "hanzi": "庙宇群",
+          "pinyin": "miào yǔ qún",
+          "id": "Kelompok bangunan kuil."
+        },
+        {
+          "hanzi": "土特产",
+          "pinyin": "tǔ tè chǎn",
+          "id": "Produk khas daerah."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menelusuri asal tradisi hingga Jin Barat dan menyebut 72 kuil pada akhir Qing. Penyelenggaraan dipulihkan pada Maret 1988; setelah itu berlangsung setiap tahun atau dua tahun sekali tanpa satu tanggal lunar tetap. Karena itu tanggal_lunar null.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（丰都庙会）》 https://www.ihchina.cn/project_details/15142.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda pendirian tunggal yang dijelaskan. Asal-usul mengikuti uraian sejarah dan sosial dalam sumber resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "信众前往名山寺庙群进香礼神",
+          "daerah": "重庆市丰都县名山"
+        },
+        {
+          "kegiatan": "举行民间信仰祭祀及祭祖活动",
+          "daerah": "重庆市丰都县名山及相关社区"
+        },
+        {
+          "kegiatan": "开展民间歌舞、说唱表演",
+          "daerah": "重庆市丰都县名山庙会活动区域"
+        },
+        {
+          "kegiatan": "展示绘画和手工制作技艺",
+          "daerah": "重庆市丰都县名山庙会展演区域"
+        },
+        {
+          "kegiatan": "交易当地及邻近县区土特产和手工制品",
+          "daerah": "重庆市丰都县庙会集市及周边县区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pekan kuil menjadi ruang pertemuan lintas kelompok untuk beribadah, menjaga hubungan sosial, dan bertukar barang.",
+      "variasi_daerah": "Pusatnya di名山, Fengdu. Sumber menyebut pengaruh budaya巴渝 serta Sichuan, Hubei, Hunan, dan Guizhou; hal ini tidak berarti seluruh wilayah memiliki bentuk pekan kuil yang sama."
+    },
+    {
+      "id": "FT-428",
+      "kategori": "FT",
+      "hanzi": "庙会（北山庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì běi shān miào huì",
+      "arti_harfiah": "Pekan Kuil Beishan.",
+      "makna": "Pekan Kuil Beishan. Ruang kegiatan rakyat di Gunung Beishan, Kota Jilin. Sejak Qing, kompleks kuil menjadi pusat pertemuan berkala yang memadukan penghormatan keagamaan, pasar, dan pertunjukan. Tradisi Konghucu, Buddha, Tao, serta komunitas multi-etnis hadir di kawasan yang sama.",
+      "asal_usul": "Ruang kegiatan rakyat di Gunung Beishan, Kota Jilin. Sejak Qing, kompleks kuil menjadi pusat pertemuan berkala yang memadukan penghormatan keagamaan, pasar, dan pertunjukan. Tradisi Konghucu, Buddha, Tao, serta komunitas multi-etnis hadir di kawasan yang sama.",
+      "contoh": [
+        {
+          "hanzi": "北山庙会在吉林市举行。",
+          "pinyin": "běi shān miào huì zài jí lín shì jǔ xíng",
+          "id": "Pekan Kuil Beishan diselenggarakan di Kota Jilin."
+        },
+        {
+          "hanzi": "药王庙会是其中最隆重的活动。",
+          "pinyin": "yào wáng miào huì shì qí zhōng zuì lóng zhòng de huó dòng",
+          "id": "Pekan Kuil Dewa Pengobatan merupakan kegiatan paling meriah."
+        },
+        {
+          "hanzi": "庙会融合了多民族习俗。",
+          "pinyin": "miào huì róng hé le duō mín zú xí sú",
+          "id": "Pekan kuil ini memadukan kebiasaan berbagai kelompok etnis."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "关帝庙",
+          "pinyin": "guān dì miào",
+          "id": "Kuil yang dibangun pada masa Kangxi."
+        },
+        {
+          "hanzi": "药王庙",
+          "pinyin": "yào wáng miào",
+          "id": "Kuil Dewa Pengobatan yang menjadi pusat pekan paling meriah."
+        },
+        {
+          "hanzi": "玉皇阁",
+          "pinyin": "yù huáng gé",
+          "id": "Bangunan kuil dalam kompleks Beishan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Memiliki beberapa hari perayaan:佛诞节 pada农历四月初八, 娘娘庙会 pada四月十八, 药王庙会 pada四月二十八, dan关帝庙会 pada五月十三. Karena terdapat beberapa tanggal berbeda, tanggal_lunar null. Sumber menyebut药王庙会 paling meriah.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（北山庙会）》 https://www.ihchina.cn/art/detail/id/15129.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut sejarah pembangunan kuil sejak masa Kangxi dan tidak menyertakan legenda pendirian khusus.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在佛诞节举行礼佛活动",
+          "daerah": "吉林省吉林市北山，农历四月初八"
+        },
+        {
+          "kegiatan": "举行娘娘庙会并向相关神祇礼拜",
+          "daerah": "吉林省吉林市北山，农历四月十八"
+        },
+        {
+          "kegiatan": "举行药王庙会，信众集中礼拜",
+          "daerah": "吉林省吉林市北山药王庙，农历四月二十八"
+        },
+        {
+          "kegiatan": "举行关帝庙会及敬拜活动",
+          "daerah": "吉林省吉林市北山关帝庙，农历五月十三"
+        },
+        {
+          "kegiatan": "摊贩经营集市，民间艺人进行表演",
+          "daerah": "吉林省吉林市北山庙会活动区域"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi menjadi ruang bersama untuk menjalankan keyakinan, berjumpa, dan mempertahankan kebudayaan masyarakat yang majemuk.",
+      "variasi_daerah": "Berpusat khusus di kompleks kuil Gunung Beishan, Kota Jilin. Tanggal dan kuil berbeda menurut peringatan, tidak disamakan dengan pekan kuil Beishan di tempat lain."
+    },
+    {
+      "id": "FT-429",
+      "kategori": "FT",
+      "hanzi": "庙会（西山万寿宫庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì xī shān wàn shòu gōng miào huì",
+      "arti_harfiah": "Pekan Kuil Istana Wanshou Xishan.",
+      "makna": "Pekan Kuil Istana Wanshou Xishan. Tradisi ziarah dan kegiatan rakyat di Istana Wanshou, Xishan, Xinjian, Nanchang, Jiangxi. Penghormatan berpusat pada许逊, tokoh yang dihormati sebagai leluhur aliran Tao净明道. Peziarah membawa panji, mempersembahkan sesaji, berdoa, dan menyaksikan opera rakyat.",
+      "asal_usul": "Tradisi ziarah dan kegiatan rakyat di Istana Wanshou, Xishan, Xinjian, Nanchang, Jiangxi. Penghormatan berpusat pada许逊, tokoh yang dihormati sebagai leluhur aliran Tao净明道. Peziarah membawa panji, mempersembahkan sesaji, berdoa, dan menyaksikan opera rakyat.",
+      "contoh": [
+        {
+          "hanzi": "西山万寿宫庙会在江西举行。",
+          "pinyin": "xī shān wàn shòu gōng miào huì zài jiāng xī jǔ xíng",
+          "id": "Pekan Kuil Wanshou Xishan diselenggarakan di Jiangxi."
+        },
+        {
+          "hanzi": "信众举着万寿进香旗帜。",
+          "pinyin": "xìn zhòng jǔ zhe wàn shòu jìn xiāng qí zhì",
+          "id": "Peziarah mengangkat panji ziarah Wanshou."
+        },
+        {
+          "hanzi": "夜晚民间戏班登台演出。",
+          "pinyin": "yè wǎn mín jiān xì bān dēng tái yǎn chū",
+          "id": "Pada malam hari kelompok opera rakyat tampil."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "许逊",
+          "pinyin": "xǔ xùn",
+          "id": "Tokoh yang dihormati sebagai leluhur净明道."
+        },
+        {
+          "hanzi": "净明道",
+          "pinyin": "jìng míng dào",
+          "id": "Aliran Tao yang dikaitkan dengan许逊."
+        },
+        {
+          "hanzi": "万寿进香",
+          "pinyin": "wàn shòu jìn xiāng",
+          "id": "Panji yang dibawa peziarah dalam prosesi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "perjalanan",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "香期 berlangsung dari农历七月二十 sampai九月初一; pembukaan朝拜 pada pagi农历八月初一. Karena masa ziarah merupakan rentang beberapa minggu, tanggal_lunar null. Tanggal八月十五 disebut sebagai hari许逊得道升天 menurut legenda Tao, bukan fakta sejarah yang diverifikasi.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（西山万寿宫庙会）》 https://www.ihchina.cn/project_details/15133/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda Tao yang dicatat sumber menyebut农历八月十五 sebagai hari许逊得道升天. Ini adalah kepercayaan keagamaan, bukan bukti sejarah independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "信众在香期内进山朝拜许逊",
+          "daerah": "江西省南昌市新建区西山万寿宫及周边山路"
+        },
+        {
+          "kegiatan": "农历八月初一清晨举行开朝仪式",
+          "daerah": "江西省南昌市新建区西山万寿宫"
+        },
+        {
+          "kegiatan": "朝拜队伍执万寿进香旌旗行进",
+          "daerah": "江西省南昌市新建区西山万寿宫及进香路线"
+        },
+        {
+          "kegiatan": "信众陈设供品、默念心愿并祈福",
+          "daerah": "江西省南昌市新建区西山万寿宫"
+        },
+        {
+          "kegiatan": "夜间由民间戏班演出",
+          "daerah": "江西省南昌市新建区西山万寿宫戏台"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ziarah mengekspresikan penghormatan kepada tokoh spiritual dan harapan akan berkah. Perjalanan bersama dan pertunjukan malam memperkuat kesinambungan tradisi komunitas.",
+      "variasi_daerah": "Tradisi berpusat pada Istana Wanshou di Xishan, Xinjian, Nanchang. Ciri khasnya adalah panji万寿进香 dan香期 dari bulan ketujuh hingga awal bulan kesembilan lunar."
+    },
+    {
+      "id": "FT-430",
+      "kategori": "FT",
+      "hanzi": "庙会（晋祠庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì jìn cí miào huì",
+      "arti_harfiah": "Pekan Kuil Jinci.",
+      "makna": "Pekan Kuil Jinci. Tradisi pertemuan rakyat dan penghormatan kepada圣母 di kompleks Jinci, Distrik Jinyuan, Taiyuan, Shanxi. Pusat ritualnya圣母殿, didedikasikan kepada邑姜, istri Raja Wu dari Zhou dan ibu叔虞. Kegiatan menggabungkan persembahan, upacara, dan opera rakyat.",
+      "asal_usul": "Tradisi pertemuan rakyat dan penghormatan kepada圣母 di kompleks Jinci, Distrik Jinyuan, Taiyuan, Shanxi. Pusat ritualnya圣母殿, didedikasikan kepada邑姜, istri Raja Wu dari Zhou dan ibu叔虞. Kegiatan menggabungkan persembahan, upacara, dan opera rakyat.",
+      "contoh": [
+        {
+          "hanzi": "晋祠庙会在太原举行。",
+          "pinyin": "jìn cí miào huì zài tài yuán jǔ xíng",
+          "id": "Pekan Kuil Jinci diselenggarakan di Taiyuan."
+        },
+        {
+          "hanzi": "人们在圣母殿前摆放祭品。",
+          "pinyin": "rén men zài shèng mǔ diàn qián bǎi fàng jì pǐn",
+          "id": "Masyarakat menata persembahan di depan Aula Bunda Suci."
+        },
+        {
+          "hanzi": "水镜台连续五天演戏。",
+          "pinyin": "shuǐ jìng tái lián xù wǔ tiān yǎn xì",
+          "id": "Opera dipentaskan di Panggung Shuijing selama lima hari berturut-turut."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "圣母殿",
+          "pinyin": "shèng mǔ diàn",
+          "id": "Aula utama penghormatan kepada邑姜."
+        },
+        {
+          "hanzi": "邑姜",
+          "pinyin": "yì jiāng",
+          "id": "Tokoh yang dihormati sebagai圣母."
+        },
+        {
+          "hanzi": "赛神会",
+          "pinyin": "sài shén huì",
+          "id": "Nama lama tradisi pekan kuil Jinci."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian dimulai农历七月初一 dengan opera di水镜台; hari utama penghormatan kepada圣母 adalah农历七月初二, dan pertunjukan berlangsung lima hari. Karena tanggal awal dan hari utama berbeda, tanggal_lunar null. Sumber tidak menyebut makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（晋祠庙会）》 https://www.ihchina.cn/project_details/15120/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian khusus. Uraian mengikuti catatan pembangunan圣母殿 dan pembentukan perayaan penghormatan kepada邑姜.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在农历七月初一于水镜台开始演戏酬神",
+          "daerah": "山西省太原市晋源区晋祠水镜台"
+        },
+        {
+          "kegiatan": "农历七月初二在圣母殿举行祭祀仪式",
+          "daerah": "山西省太原市晋源区晋祠圣母殿"
+        },
+        {
+          "kegiatan": "在献殿前陈设香案和祭品，信众上香鸣钟",
+          "daerah": "山西省太原市晋源区晋祠圣母殿前献殿"
+        },
+        {
+          "kegiatan": "按历史仪程由地方官员恭读祝文并行礼",
+          "daerah": "山西省太原市晋源区晋祠圣母殿"
+        },
+        {
+          "kegiatan": "水镜台连续五天上演戏曲",
+          "daerah": "山西省太原市晋源区晋祠水镜台"
+        },
+        {
+          "kegiatan": "县、乡、村社民众参与赛神会",
+          "daerah": "山西省太原市晋源区晋祠及太原当地社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pekan kuil mencerminkan penghormatan masyarakat kepada figur leluhur melalui tata upacara bersama. Opera dan partisipasi lintas desa mewariskan ingatan sejarah serta kehidupan sosial Taiyuan.",
+      "variasi_daerah": "Ciri khas晋祠庙会 adalah penghormatan kepada邑姜 di圣母殿 dan pertunjukan lima hari di水镜台. Pola ini tidak digeneralisasi ke pekan kuil lain di Shanxi."
+    }
+  ]
+}
