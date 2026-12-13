@@ -344,3 +344,26 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `905a11af4f6c2487ee5ee9e31a40b5d8363fcb74`; commit koreksi teknis/taksonomi: `df6847e2bcabbda34f3e62811a71fe30d010aba1`. Blob final: `242bc741fa4b8e871b688b2960145cb80a2f83fb`.
 - Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: validasi teknis tidak menggantikan evaluasi ahli budaya independen. Keterangan asal-usul yang berupa cerita atau keyakinan telah diatribusikan sebagai narasi sumber/masyarakat, bukan dipastikan sebagai fakta sejarah.
+
+
+
+## 2026-12-13 — FT Batch 80 (FT-396–400)
+- Setelah pengguna menyetujui lima kandidat, dibuat `FT/batch_80_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`:
+  - FT-396 庙会（苏州轧神仙庙会） — kawasan 阊门 dan 福济观, Suzhou, Jiangsu.
+  - FT-397 庙会（赶茶场） — kawasan 玉山, Pan'an, Zhejiang.
+  - FT-398 庙会（佛山祖庙庙会） — Kuil Leluhur Foshan, Guangdong.
+  - FT-399 庙会（武当山庙会） — kawasan Gunung Wudang, Shiyan, Hubei.
+  - FT-400 庙会（当阳关陵庙会） — Kuil Guanling, Dangyang, Hubei.
+- Sumber primer seluruh entri adalah laman proyek resmi 中国非物质文化遗产网:
+  - FT-396: https://www.ihchina.cn/project_details/15138.html
+  - FT-397: https://www.ihchina.cn/project_details/15123.html
+  - FT-398: https://www.ihchina.cn/project_details/15127.html
+  - FT-399: https://www.ihchina.cn/project_details/15125
+  - FT-400: https://www.ihchina.cn/project_details/15135/
+- Pemeriksaan kandidat dilakukan terhadap audit duplikasi/relasi FT-001–340 dan batch 69–79. Tidak ditemukan kecocokan nama persis pada bahan pemeriksaan tersebut; pemeriksaan ini tidak diklaim sebagai pembuktian menyeluruh bahwa tidak ada kemiripan identitas atau variasi nama secara semantik di seluruh korpus.
+- Penanggalan mengikuti sumber: FT-396 四月十四; FT-398 三月初三. FT-397 memakai null karena mencakup dua tanggal tahunan, 春社 正月十五 dan 秋社 十月十五. FT-399 memakai null karena memiliki dua rentang penyelenggaraan, termasuk satu rentang lintas tahun; tanggal puncak 三月初三 dan 九月初九 dicatat di catatan. FT-400 memakai null karena sumber hanya menyebut musim semi atau musim gugur tanpa tanggal lunar tertentu.
+- `makanan_khas` dikosongkan pada kelima entri. Sumber utama yang digunakan tidak menetapkan hidangan tertentu sebagai makanan khas dari masing-masing tradisi; penyebutan pasar atau makanan ringan tanpa nama hidangan tidak dijadikan dasar untuk mengarang daftar makanan.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima ID berurutan FT-396–FT-400; setiap entri memiliki tiga contoh, tiga kata kunci, dan lima kegiatan yang masing-masing mencantumkan daerah; tema menggunakan nilai dari taksonomi resmi 28 tema; jumlah karakter Hanzi sesuai jumlah suku kata pinyin pada nama, contoh, dan kata kunci; seluruh entri memiliki URL sumber.
+- Commit pembuatan file: `f4202ef8aa27fe3536e9bd7601609ab5ded65cca`. Blob final: `e73e1647186f8c0dfc83034d165ec0c4148ee3a3`.
+- Tidak ada perubahan pada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi teknis tidak menggantikan verifikasi ahli budaya independen. Narasi legenda/kepercayaan dibedakan dari catatan sejarah; tanggal yang tidak memiliki satu hari baku tidak dipaksakan.
