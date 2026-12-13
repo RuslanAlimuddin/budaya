@@ -234,9 +234,7 @@
         }
       ],
       "tema": [
-        "budaya_tradisi",
-        "keluarga",
-        "lainnya"
+        "budaya_tradisi"
       ],
       "tingkat": "menengah",
       "catatan": "Sumber menetapkan dua rentang, yaitu农历五月初一至初八 untuk 龙母生辰诞 dan农历八月初一至初八 untuk 龙母得道诞. Karena terdapat dua perayaan berbeda, tanggal_lunar null; kedua rentang dicantumkan di sini. Sumber tidak menyebut makanan khas.",
