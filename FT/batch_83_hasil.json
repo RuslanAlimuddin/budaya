@@ -380,7 +380,7 @@
       "tema": [
         "budaya_tradisi",
         "politik_sejarah",
-        "ekonomi"
+        "keluarga"
       ],
       "tingkat": "menengah",
       "catatan": "Sumber menyebut tanggal舜王诞 pada rentang 农历九月廿四至廿八, dengan pusat kegiatan di Kuil Shunwang Shuangjiangxi. Karena perayaan berlangsung beberapa hari, `tanggal_lunar` diisi null; rentang tanggal dicatat di sini. Jangan menyamakan pekan kuil ini dengan semua perayaan penghormatan Shun di wilayah lain.",
