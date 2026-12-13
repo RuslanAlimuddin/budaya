@@ -665,3 +665,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File dibuat pada commit `e861820c011a32a92c5d3e7f8978c8a5e5706319`; blob SHA hasil pengambilan ulang `5a3a7777ea81f0881182fe19dda75ce9ed767d14`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch terdahulu, atau repo `mandarin_app`.
 - Status: **Batch 95 selesai dibuat dan diverifikasi di cabang kerja.**
+
+
+## 2026-12-13 — FT Batch 96 dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_96_hasil.json` berisi FT-476–FT-480: 阿尼嘎萨, 青川小曲, 德勒布, 四渡赤水红军故事, dan 峨眉山民间传说.
+- Kandidat disusun dari daftar resmi proyek warisan budaya takbenda tingkat provinsi Sichuan gelombang ketujuh dan sumber pendukung pemerintah/kebudayaan serta laporan lokal. Pemeriksaan nama terhadap daftar induk relasi dan batch terdahulu tidak menemukan duplikasi judul persis; pemeriksaan judul tidak dianggap sebagai bukti mutlak bahwa tidak ada tumpang tindih semantik.
+- Catatan kehati-hatian: 阿尼嘎萨 dijelaskan sebagai tradisi penuturan/nyanyian epik Gesar di komunitas Qiang, bukan disederhanakan sebagai lagu penciptaan. Asal-usul 德勒布 yang dikaitkan dengan konflik abad ke-18 ditandai sebagai narasi tradisi, bukan fakta sejarah terverifikasi. 四渡赤水 memisahkan peristiwa sejarah dari memori lisan dan narasi edukasi. 峨眉山民间传说 diperlakukan sebagai kumpulan cerita, bukan satu legenda rekaan.
+- Seluruh entri memiliki 3 contoh, 3 kata kunci, dan 5 kegiatan/adat dengan lokasi. Pemeriksaan pasca-unggah: JSON berhasil diparse; lima ID sesuai; seluruh field wajib tersedia; tema sesuai taksonomi; hitungan Hanzi dan suku kata pinyin untuk judul, contoh, dan kata kunci lolos; tidak ditemukan kesalahan validasi mesin.
+- File diverifikasi ulang setelah koreksi nama field contoh. Blob SHA final: `2e07ef7f3221bdc5cb8edef1ed3fc9543b8be73c`; commit koreksi skema: `4e8584620e701ae23a9746a4d311a9446257b5b5`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
