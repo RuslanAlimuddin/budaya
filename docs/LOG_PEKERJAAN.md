@@ -447,3 +447,36 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit pembuatan file: `6bddb11e8f35745e53002a5fa4148cc305f42d19`. Blob final: `28526a936c535eb5f11f0123b6b4836b4f59f7fd`.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: legenda pohon elm dan naga putih ditandai sebagai versi populer/tradisi lokal, bukan fakta sejarah yang telah dibuktikan. Untuk FT-416 dan FT-420, tanggal historis tidak dipaksakan menjadi satu tanggal lunar tetap.
+
+
+## 2026-12-13 — FT Batch 85 (FT-421–FT-425)
+- Setelah persetujuan pengguna, dibuat `FT/batch_85_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-421 庙会（方岩庙会） — 胡公祠, 方岩山, 永康市, 浙江省.
+  - FT-422 庙会（金村庙会） — 永昌寺, 金村, 塘桥镇, 张家港市, 江苏省.
+  - FT-423 端午节（泽林旱龙舟） — 泽林村, 鄂州市, 湖北省.
+  - FT-424 端午节（道州龙船习俗） — 道县, 永州市, 湖南省.
+  - FT-425 清明节（介休寒食清明习俗） — 介休市及晋中地区, 山西省.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-421: https://www.ihchina.cn/project_details/15130.html
+  - FT-422: https://www.ihchina.cn/project_details/15139.html
+  - FT-423: https://www.ihchina.cn/project_details/14925.html
+  - FT-424: https://www.ihchina.cn/art/detail/id/23862.html
+  - FT-425: https://www.ihchina.cn/project_details/14909/
+- Penanggalan:
+  - FT-421 tanggal_lunar null karena rentang berlangsung dari awal bulan kedelapan lunar hingga重阳节; dua puncak disebut sekitar八月十三 dan重阳节.
+  - FT-422 tanggal_lunar 四月初八; rangkaian utama berlangsung sekitar tiga hari.
+  - FT-423 tanggal_lunar null karena ritual utama berlangsung pada rentang五月十五至五月十八.
+  - FT-424 tanggal_lunar null karena rangkaian dimulai sekitar satu bulan sebelum端午节 dan tidak memiliki satu hari mulai baku dalam sumber.
+  - FT-425 tanggal_lunar null karena Qingming ditentukan oleh istilah matahari; perkiraan tanggal sipil ditulis sekitar 4–6 April.
+- Makanan dicatat secara konservatif: FT-422 mencatat面条 dan汤圆 karena sumber secara eksplisit menyebut warga membuat dan membagikannya kepada peziarah; FT-425 hanya mencatat冷食 sebagai praktik makanan yang secara eksplisit didokumentasikan. FT-421, FT-423, dan FT-424 menggunakan daftar makanan kosong.
+- Batas identitas dan anti-duplikasi:
+  - FT-421 berfokus pada胡公祠 di方岩山 dan penghormatan kepada胡则; tidak digabung dengan庙会 lokal lain hanya karena berada dalam rumpun proyek nasional yang sama.
+  - FT-422 berpusat pada永昌寺 dan penghormatan kepada金七, dengan浴佛 serta出会; identitasnya dibatasi pada金村.
+  - FT-423 adalah旱龙舟 yang diarak di darat di泽林村, berbeda dari lomba perahu naga air dan dari ritual perahu naga Daozhou.
+  - FT-424 adalah rangkaian ritual perahu naga berbasis desa dan marga di道县, dengan ragam kepala perahu dan ritual yang tidak sama dengan泽林旱龙舟.
+  - FT-425 berfokus pada tradisi lokal介休寒食清明, bukan entri umum清明节. Kisah介子推 ditandai sebagai versi tradisi/legenda, bukan kepastian sejarah.
+- Pemeriksaan duplikasi dilakukan terhadap daftar induk relasi FT-001–FT-340 dan batch 69–84. Tidak ditemukan kecocokan nama persis pada inventaris yang diperiksa. Batas pemeriksaan dicatat: daftar induk relasi berisi relasi/kelompok duplikasi, bukan inventaris teks penuh seluruh entri FT-001–FT-340; pemeriksaan nama persis tidak menjamin ketiadaan relasi semantik yang lebih luas.
+- Validasi pasca-unggah: JSON berhasil diparse; tepat lima ID berurutan FT-421–FT-425; tiap entri memiliki tiga contoh, tiga kata kunci, 4–6 kegiatan dengan lokasi; tema 1–3 nilai dari taksonomi yang diizinkan; sumber resmi tersedia untuk semua entri; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama, contoh, dan kata kunci; setiap makanan memiliki daerah. Validasi teknis lulus.
+- Commit pembuatan file: 3b798d24516dac5fe66817f44ed0764a3282e30a. Blob final batch: 9026c666a7f56c577665e23f692702f6015f8498.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi struktur dan konsistensi bahasa tidak menggantikan evaluasi ahli budaya independen. Uraian ritual keagamaan dan kepercayaan ditulis secara deskriptif, tidak sebagai klaim khasiat atau fakta sejarah yang melampaui sumber.
