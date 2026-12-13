@@ -1,0 +1,421 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-411",
+      "kategori": "FT",
+      "hanzi": "歌会（四十八寨歌节）",
+      "hanzi_tradisional": null,
+      "pinyin": "gē huì sì shí bā zhài gē jié",
+      "arti_harfiah": "Pertemuan nyanyian (Festival Nyanyian Empat Puluh Delapan Desa).",
+      "makna": "Festival nyanyian rakyat yang diwariskan di kawasan tengah dan hilir Sungai Qingshui, Kabupaten Tianzhu, Guizhou. Tradisi ini memiliki 13 arena nyanyian yang masing-masing mengadakan pertemuan tahunan pada waktu berbeda antara bulan ketiga dan kesembilan kalender lunar. Masyarakat dari desa Dong, Miao, dan desa campuran Miao-Dong-Han berkumpul untuk bernyanyi dalam bahasa Dong, berbalas lagu, serta menyampaikan cerita sejarah dan kisah kepahlawanan melalui nyanyian naratif.",
+      "asal_usul": "Sumber warisan budaya resmi menjelaskan bahwa perbedaan kelompok masyarakat dan melodi di berbagai arena terbentuk melalui sejarah hubungan antardesa. Repertoarnya mencakup 河边调、 高坡调、青山调 dan 阿哩调. Sumber tidak menetapkan tahun pendirian festival. Dokumentasi juga menyebut penurunan jumlah penyanyi muda; hal ini dicatat sebagai kondisi pelestarian yang dilaporkan sumber, bukan sebagai kesimpulan statistik menyeluruh.",
+      "contoh": [
+        {
+          "hanzi": "四十八寨歌节在贵州天柱县举行。",
+          "pinyin": "sì shí bā zhài gē jié zài guì zhōu tiān zhù xiàn jǔ xíng",
+          "id": "Festival Nyanyian Empat Puluh Delapan Desa diselenggarakan di Kabupaten Tianzhu, Guizhou."
+        },
+        {
+          "hanzi": "各个歌场每年举行一次。",
+          "pinyin": "gè gè gē chǎng měi nián jǔ xíng yí cì",
+          "id": "Setiap arena nyanyian mengadakan pertemuan satu kali setiap tahun."
+        },
+        {
+          "hanzi": "歌手用侗语唱古歌和故事。",
+          "pinyin": "gē shǒu yòng dòng yǔ chàng gǔ gē hé gù shì",
+          "id": "Para penyanyi menggunakan bahasa Dong untuk menyanyikan lagu kuno dan cerita."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "歌场",
+          "pinyin": "gē chǎng",
+          "id": "Arena atau tempat terbuka untuk pertemuan nyanyian."
+        },
+        {
+          "hanzi": "歌堂",
+          "pinyin": "gē táng",
+          "id": "Kelompok yang dibentuk berdasarkan desa atau keluarga untuk mengikuti kegiatan nyanyian."
+        },
+        {
+          "hanzi": "侃歌",
+          "pinyin": "kǎn gē",
+          "id": "Bentuk nyanyian berbalasan dan adu kecakapan bertutur yang menjadi kegiatan utama di arena."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Setiap satu dari 13 歌场 mengadakan pertemuan tahunan pada hari yang ditentukan secara lokal, umumnya pada pertengahan bulan dengan hari bercabang 戊 (disebut 土皇 oleh masyarakat setempat), dalam rentang bulan ketiga hingga kesembilan lunar. Karena tidak ada satu tanggal seragam untuk seluruh arena, `tanggal_lunar` diisi null. Istilah 侃歌 merujuk pada adu nyanyian dan kecakapan bercerita, bukan sekadar pertunjukan panggung.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《歌会（四十八寨歌节）》 https://www.ihchina.cn/project_details/15293/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut nyanyian cerita seperti 唱三国、唱说唐 dan kisah 梁祝 sebagai bagian repertoar. Kisah-kisah tersebut adalah materi sastra dan tradisi nyanyian yang dibawakan, bukan bukti bahwa peristiwa dalam lagu berlangsung di kawasan Tianzhu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在清水江中下游的十三个歌场轮流举行年度歌会",
+          "daerah": "贵州省天柱县清水江中下游地区"
+        },
+        {
+          "kegiatan": "以村寨或家族为单位组成歌堂，进行侃歌和对歌",
+          "daerah": "贵州省天柱县各侗族、苗族及苗侗汉杂居村寨"
+        },
+        {
+          "kegiatan": "演唱河边调、高坡调、青山调和阿哩调等不同腔调",
+          "daerah": "贵州省天柱县四十八寨歌节各歌场"
+        },
+        {
+          "kegiatan": "用侗语演唱古歌、叙事歌以及三国、说唐等历史故事套歌",
+          "daerah": "贵州省天柱县清水江流域侗族及周边村寨"
+        },
+        {
+          "kegiatan": "由当地有经验的歌手和歌师传授曲调、歌词及叙事传统",
+          "daerah": "贵州省天柱县四十八寨相关村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "歌会通过共同歌唱维系村寨之间的交往，并以侗语保存地方记忆、叙事知识和口头文学。不同村寨共享歌场，也体现了区域社会长期形成的文化联系。",
+      "variasi_daerah": "13个歌场分布于侗族村寨、苗族村寨以及苗侗汉杂居地区；各歌场的日期、唱腔和参与村寨有所不同，但来源指出各类曲调均以侗语演唱。本条聚焦天柱四十八寨歌节，不泛指其他地区的侗族歌会。"
+    },
+    {
+      "id": "FT-412",
+      "kategori": "FT",
+      "hanzi": "歌会（瑞云四月八）",
+      "hanzi_tradisional": null,
+      "pinyin": "gē huì ruì yún sì yuè bā",
+      "arti_harfiah": "Pertemuan nyanyian (Empat Delapan Ruiyun).",
+      "makna": "Tradisi festival dan nyanyian masyarakat She di Desa Ruiyun, Kecamatan Xiamen, Kota Fuding, Fujian. Setiap tahun pada tanggal delapan bulan keempat lunar, penyanyi She mengadakan赛歌会 (pertemuan dan kompetisi nyanyian) serta 火头旺, perayaan api unggun yang melibatkan nyanyian dan tarian. Nyanyian dapat berlangsung di kebun bambu, kebun teh, tepi aliran air, ladang, maupun di depan rumah; banyak lagu diciptakan secara spontan saat pertemuan berlangsung.",
+      "asal_usul": "Dokumentasi resmi mencatat 瑞云四月八 sebagai salah satu adat penting masyarakat She di Desa Ruiyun. Sumber menjelaskan bahwa keluarga bermarga Lan, Lei, Zhong, dan Li tinggal di desa tersebut. Dalam perkembangan tradisi, kegiatan bernyanyi tetap diwariskan secara lisan dan juga beradaptasi dengan cara komunikasi baru, termasuk nyanyian berbalasan melalui telepon seluler. Sumber tidak menyebut tahun awal tradisi secara pasti.",
+      "contoh": [
+        {
+          "hanzi": "瑞云四月八歌会在农历四月初八举行。",
+          "pinyin": "ruì yún sì yuè bā gē huì zài nóng lì sì yuè chū bā jǔ xíng",
+          "id": "Pertemuan nyanyian Ruiyun Empat Delapan diadakan pada tanggal delapan bulan keempat lunar."
+        },
+        {
+          "hanzi": "畲族歌手在山野间对唱。",
+          "pinyin": "shē zú gē shǒu zài shān yě jiān duì chàng",
+          "id": "Penyanyi masyarakat She saling menyanyikan lagu di kawasan perbukitan dan alam terbuka."
+        },
+        {
+          "hanzi": "节日期间，人们围着篝火唱歌跳舞。",
+          "pinyin": "jié rì qī jiān rén men wéi zhe gōu huǒ chàng gē tiào wǔ",
+          "id": "Selama festival, masyarakat bernyanyi dan menari mengelilingi api unggun."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赛歌会",
+          "pinyin": "sài gē huì",
+          "id": "Pertemuan atau kompetisi nyanyian antarpeserta."
+        },
+        {
+          "hanzi": "火头旺",
+          "pinyin": "huǒ tóu wàng",
+          "id": "Perayaan api unggun masyarakat She Ruiyun yang disertai nyanyian dan tarian."
+        },
+        {
+          "hanzi": "牛角粽",
+          "pinyin": "niú jiǎo zòng",
+          "id": "Kue beras ketan yang dibungkus daun zongzi dan dibentuk menyerupai tanduk sapi."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisi adalah 农历四月初八. Sumber juga mencatat penghormatan terhadap kerbau: pada hari itu kerbau tidak dibawa bekerja di sawah atau dipukul, dan keluarga menyiapkan 牛酒 untuknya. 牛角粽 adalah makanan yang secara eksplisit disebut sebagai makanan khas setempat; jangan digeneralisasi sebagai makanan seluruh masyarakat She.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《歌会（瑞云四月八）》 https://www.ihchina.cn/project_details/15292/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber tidak menyebut legenda pendirian khusus bagi festival ini. Uraian dibatasi pada adat nyanyian, api unggun, serta penghormatan dan istirahat bagi kerbau yang tercatat dalam dokumentasi resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行赛歌会，歌手即兴创作并演唱情歌、生活歌、劳动歌和杂歌",
+          "daerah": "福建省福鼎市硖门畲族乡瑞云畲族村"
+        },
+        {
+          "kegiatan": "在竹林、茶地、溪流、田野和自家门前进行山歌对唱",
+          "daerah": "福建省福鼎市瑞云畲族村及周边山野"
+        },
+        {
+          "kegiatan": "举行火头旺篝火活动，青年男女围火唱歌跳舞",
+          "daerah": "福建省福鼎市硖门畲族乡瑞云畲族村"
+        },
+        {
+          "kegiatan": "四月八让耕牛休息，不下田耕作、不鞭打，并准备牛酒",
+          "daerah": "福建省福鼎市瑞云畲族村畲族农户"
+        },
+        {
+          "kegiatan": "制作畲饭并以牛角粽招待亲友",
+          "daerah": "福建省福鼎市瑞云畲族家庭"
+        }
+      ],
+      "makanan_khas": [
+        "牛角粽（以糯米和畲山青粽叶包制，蒸熟后形似牛角）",
+        "畲饭（节日招待亲友的米饭）"
+      ],
+      "makna_filosofis": "Festival ini memelihara tradisi nyanyian lisan masyarakat She sekaligus menegaskan rasa hormat terhadap kerbau sebagai tenaga penting dalam kehidupan pertanian. Api unggun, jamuan, dan pertemuan keluarga memperkuat hubungan sosial warga desa.",
+      "variasi_daerah": "Uraian ini khusus merujuk pada masyarakat She Desa Ruiyun, Fuding. Praktik 牛角粽、火头旺 dan cara pelaksanaan赛歌会 merupakan rincian lokal Ruiyun; tidak boleh dianggap sebagai bentuk seragam perayaan 四月八 di seluruh komunitas She atau etnis lain."
+    },
+    {
+      "id": "FT-413",
+      "kategori": "FT",
+      "hanzi": "花儿（瞿昙寺花儿会）",
+      "hanzi_tradisional": null,
+      "pinyin": "huā ér qú tán sì huā ér huì",
+      "arti_harfiah": "Nyanyian Hua’er (Pertemuan Hua’er di Kuil Qutan).",
+      "makna": "Pertemuan nyanyian rakyat 花儿 yang sekaligus menjadi pekan kuil di Kuil Qutan, Ledu, Qinghai. Acara berlangsung selama tiga hari, dari tanggal empat belas hingga enam belas bulan keenam lunar. Para penyanyi berkumpul untuk melantunkan lagu-lagu 花儿 dalam tradisi nyanyian kawasan barat laut Tiongkok. Kegiatan ini merupakan salah satu pertemuan 花儿 berskala besar di Qinghai dan memiliki hubungan erat dengan kegiatan kuil setempat.",
+      "asal_usul": "Sumber resmi menyebut pertemuan ini berkembang dari pekan kuil Kuil Qutan yang dimulai pada masa Kaisar Daoguang Dinasti Qing; hingga akhir Dinasti Qing dan awal Republik Tiongkok, kegiatan nyanyian 花儿 berkembang menjadi pertemuan yang lebih besar. Sumber juga menjelaskan bahwa 花儿 merupakan jenis nyanyian rakyat yang tersebar di Gansu, Qinghai, Ningxia, dan Xinjiang, dengan ragam komunitas penutur. Riwayat perkembangan lokal ini tidak berarti seluruh tradisi 花儿 berasal dari Kuil Qutan.",
+      "conto例": [],
+      "kata_kunci": [
+        {
+          "hanzi": "花儿",
+          "pinyin": "huā ér",
+          "id": "Genre nyanyian rakyat yang tersebar di kawasan barat laut Tiongkok."
+        },
+        {
+          "hanzi": "野曲",
+          "pinyin": "yě qǔ",
+          "id": "Sebutan untuk nyanyian yang dilantunkan di luar lingkungan rumah atau jamuan."
+        },
+        {
+          "hanzi": "唱山",
+          "pinyin": "chàng shān",
+          "id": "Sebutan lain bagi pertemuan besar untuk bernyanyi di kawasan terbuka."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal menurut sumber adalah 农历六月十四至十六, selama tiga hari. 花儿 (Hua’er) adalah genre nyanyian rakyat yang dalam dokumentasi sumber dibedakan dari 宴席曲 (lagu jamuan/lagu rumah); istilah 野曲 juga digunakan untuk menyebut nyanyian yang dilantunkan di luar lingkungan rumah atau jamuan. Entri ini khusus pada pertemuan di Kuil Qutan, bukan uraian menyeluruh semua 花儿会 di Qinghai atau wilayah lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《花儿（瞿昙寺花儿会）》 https://www.ihchina.cn/project_details/12439.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber tidak menyebut legenda pendirian khusus untuk pertemuan Qutan. Riwayat yang tersedia menghubungkan perkembangannya dengan kegiatan pekan kuil pada masa Daoguang dan pertumbuhan tradisi nyanyian hingga akhir Qing serta awal Republik Tiongkok.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在瞿昙寺举办为期三天的花儿会和庙会活动",
+          "daerah": "青海省海东市乐都区瞿昙寺"
+        },
+        {
+          "kegiatan": "歌手聚集演唱花儿，以山歌形式进行交流和传唱",
+          "daerah": "青海省海东区乐都瞿昙寺及周边村镇"
+        },
+        {
+          "kegiatan": "传唱不同地区和不同民族流传的花儿曲调",
+          "daerah": "青海省乐都区及青海、甘肃等花儿流传地区"
+        },
+        {
+          "kegiatan": "结合寺院节会开展民间集会和传统文化交流",
+          "daerah": "青海省海东市乐都区瞿昙寺"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "花儿会为不同社区和歌手提供交流、传唱与保存地方音乐的场合。它将宗教场所的年度集会与民间口头音乐传统联系起来，体现区域文化交往。",
+      "variasi_daerah": "花儿广泛流传于甘肃、青海、宁夏和新疆，不同地区与民族有各自的曲调、语言环境和会期。瞿昙寺花儿会是其中与瞿昙寺庙会相结合的地方形态，日期为六月十四至十六；不能将其日程套用于其他花儿会。",
+      "contoh": [
+        {
+          "hanzi": "瞿昙寺花儿会每年举行三天。",
+          "pinyin": "qú tán sì huā ér huì měi nián jǔ xíng sān tiān",
+          "id": "Pertemuan Hua’er di Kuil Qutan diselenggarakan selama tiga hari setiap tahun."
+        },
+        {
+          "hanzi": "人们在六月十四到十六日唱花儿。",
+          "pinyin": "rén men zài liù yuè shí sì dào shí liù rì chàng huā ér",
+          "id": "Masyarakat menyanyikan Hua’er dari tanggal empat belas sampai enam belas bulan keenam."
+        },
+        {
+          "hanzi": "花儿会也是当地的庙会。",
+          "pinyin": "huā ér huì yě shì dāng dì de miào huì",
+          "id": "Pertemuan Hua’er juga merupakan pekan kuil setempat."
+        }
+      ]
+    },
+    {
+      "id": "FT-414",
+      "kategori": "FT",
+      "hanzi": "祭祖习俗（太公祭）",
+      "hanzi_tradisional": null,
+      "pinyin": "jì zǔ xí sú tài gōng jì",
+      "arti_harfiah": "Adat upacara penghormatan leluhur (Upacara Taigong).",
+      "makna": "Tradisi upacara keluarga dan masyarakat untuk menghormati Liu Ji (刘基), tokoh sejarah Dinasti Ming yang dikenal dengan nama kehormatan Liu Bowen. Tradisi ini berlangsung di kawasan Nantian, Kabupaten Wencheng, Zhejiang, dengan pusat kegiatan di Kuil Chengyi Bo (南田诚意伯庙). Upacara publik untuk mengenang Liu Ji dilaksanakan pada hari kelahirannya, tanggal lima belas bulan keenam lunar. Keluarga besar Liu juga menyelenggarakan ritual keluarga pada hari pertama bulan pertama dan tanggal lima belas bulan keenam lunar.",
+      "asal_usul": "Sumber resmi mengidentifikasi Liu Ji sebagai tokoh sejarah Dinasti Ming dan menjelaskan bahwa sebutan 太公 merupakan gelar kehormatan yang diberikan generasi berikutnya. Tradisi祭祀 keluarga Liu dan penghormatan publik berkembang sebagai upacara untuk mengenang leluhur keluarga serta tokoh terkemuka setempat. Sumber menyatakan bahwa ritual keluarga diwariskan antargenerasi, tetapi tidak memberikan tanggal awal yang pasti untuk keseluruhan bentuk upacara masa kini.",
+      "contoh": [
+        {
+          "hanzi": "太公祭在浙江文成县南田镇举行。",
+          "pinyin": "tài gōng jì zài zhè jiāng wén chéng xiàn nán tián zhèn jǔ xíng",
+          "id": "Upacara Taigong diselenggarakan di Kota Nantian, Kabupaten Wencheng, Zhejiang."
+        },
+        {
+          "hanzi": "刘氏宗族每年举行春秋二祭。",
+          "pinyin": "liú shì zōng zú měi nián jǔ xíng chūn qiū èr jì",
+          "id": "Keluarga besar Liu mengadakan dua upacara leluhur setiap tahun."
+        },
+        {
+          "hanzi": "祭礼结束后，人们表演舞龙和花灯。",
+          "pinyin": "jì lǐ jié shù hòu rén men biǎo yǎn wǔ lóng hé huā dēng",
+          "id": "Setelah upacara selesai, masyarakat menampilkan tarian naga dan lampion hias."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "刘伯温",
+          "pinyin": "liú bó wēn",
+          "id": "Nama kehormatan Liu Ji, tokoh sejarah Dinasti Ming yang dihormati dalam upacara."
+        },
+        {
+          "hanzi": "诚意伯庙",
+          "pinyin": "chéng yì bó miào",
+          "id": "Kuil Chengyi Bo di Nantian yang menjadi pusat kegiatan penghormatan."
+        },
+        {
+          "hanzi": "追远祠",
+          "pinyin": "zhuī yuǎn cí",
+          "id": "Tempat upacara untuk mengenang tujuh generasi leluhur Liu Ji menurut tata ritual setempat."
+        }
+      ],
+      "tema": [
+        "keluarga",
+        "budaya_tradisi",
+        "politik_sejarah"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Upacara memiliki lebih dari satu tanggal: keluarga Liu melaksanakan ritual pada 农历正月初一 dan 六月十五; upacara publik untuk Liu Ji berlangsung pada 六月十五. Karena kolom hanya dapat menampung satu tanggal tunggal dan tradisi mencakup dua hari ritual, `tanggal_lunar` diisi null dan tanggal-tanggal tersebut dijelaskan di sini. Sumber menyebut upacara起马祭,巡城 dan祭追远祠; istilah teknis ini dijelaskan dalam uraian kegiatan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《祭祖习俗（太公祭）》 https://www.ihchina.cn/project_details/15220.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Liu Ji (刘基, 1311–1375) adalah tokoh sejarah yang hidup pada masa peralihan Yuan–Ming dan menjabat sebagai pejabat Dinasti Ming. Penghormatan terhadapnya dalam tradisi Taigong adalah praktik ritual dan ingatan keluarga/masyarakat; kisah penghormatan tidak diperlakukan sebagai legenda yang membuktikan klaim di luar catatan sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "除夕举行起马祭，将刘伯温牌位送入刘基庙",
+          "daerah": "浙江省温州市文成县南田镇南田诚意伯庙"
+        },
+        {
+          "kegiatan": "举行巡城仪式，按传统路线开展祭祀巡行",
+          "daerah": "浙江省温州市文成县南田镇"
+        },
+        {
+          "kegiatan": "在追远祠祭祀刘基上七代祖先",
+          "daerah": "浙江省温州市文成县南田镇追远祠"
+        },
+        {
+          "kegiatan": "农历正月初一辰时举行春节家祭，六月十五举行刘基诞辰公祭",
+          "daerah": "浙江省温州市文成县南田镇及刘氏宗族"
+        },
+        {
+          "kegiatan": "祭礼结束后举行舞龙、花灯等民间表演",
+          "daerah": "浙江省温州市文成县南田镇南田诚意伯庙周边"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "祭祀把家族追念先祖与地方社会纪念历史人物结合起来，强化刘氏宗亲的家族联系，也表达当地社区对地方先贤的认同。",
+      "variasi_daerah": "核心传统存续于浙江省文成县南田镇，平阳、苍南和青田等地也有相似的刘氏祭祀活动。此条只描述文成太公祭及南田诚意伯庙的仪式，不把周边相似祭祖活动视为完全相同的传统。"
+    },
+    {
+      "id": "FT-415",
+      "kategori": "FT",
+      "hanzi": "庙会（绍兴舜王庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì shào xīng shùn wáng miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Raja Shun di Shaoxing).",
+      "makna": "Pekan kuil tahunan di kawasan pegunungan Kuaiji bagian selatan, Shaoxing, Zhejiang, yang berpusat pada penghormatan kepada Kaisar Shun (舜帝). Kegiatan berlangsung di Kuil Shunwang, Shuangjiangxi, Kota Wangtan, Distrik Keqiao, dan menggabungkan ritual penghormatan, pertunjukan seni rakyat, serta perdagangan pasar. Tradisi ini terhubung dengan ingatan lokal tentang Shun sebagai leluhur peradaban pertanian dan penanaman padi.",
+      "asal_usul": "Sumber resmi menjelaskan bahwa masyarakat setempat memandang Shun sebagai leluhur pertanian dan pendiri teladan budaya agraris, lalu mendirikan kuil untuk menghormatinya. Kuil Shunwang Shuangjiangxi yang ada sekarang dibangun kembali pada masa Xianfeng Dinasti Qing; kegiatan祭祀 yang berpusat pada kuil berkembang pada masa tersebut. Organisasi masyarakat terbentuk melalui kelompok desa dan perkumpulan yang mengoordinasikan kegiatan ritual. Klaim tentang Shun sebagai leluhur pertanian dicatat sebagai pandangan tradisi setempat, bukan kesimpulan sejarah arkeologis.",
+      "contoh": [
+        {
+          "hanzi": "绍兴舜王庙会在农历九月举行。",
+          "pinyin": "shào xīng shùn wáng miào huì zài nóng lì jiǔ yuè jǔ xíng",
+          "id": "Pekan Kuil Raja Shun di Shaoxing diselenggarakan pada bulan kesembilan lunar."
+        },
+        {
+          "hanzi": "庙会以祭祀舜帝为中心。",
+          "pinyin": "miào huì yǐ jì sì shùn dì wéi zhōng xīn",
+          "id": "Pekan kuil berpusat pada penghormatan kepada Kaisar Shun."
+        },
+        {
+          "hanzi": "人们参加巡会、看戏和集市。",
+          "pinyin": "rén men cān jiā xún huì kàn xì hé jí shì",
+          "id": "Masyarakat mengikuti prosesi keliling, menonton pertunjukan, dan mengunjungi pasar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "舜帝",
+          "pinyin": "shùn dì",
+          "id": "Kaisar Shun, tokoh budaya dan leluhur agraris dalam tradisi setempat."
+        },
+        {
+          "hanzi": "座会",
+          "pinyin": "zuò huì",
+          "id": "Ritual pertemuan dan persembahan yang dilaksanakan di dalam kuil."
+        },
+        {
+          "hanzi": "巡会",
+          "pinyin": "xún huì",
+          "id": "Prosesi ritual yang bergerak mengunjungi lokasi atau kuil terkait."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "ekonomi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut tanggal舜王诞 pada rentang 农历九月廿四至廿八, dengan pusat kegiatan di Kuil Shunwang Shuangjiangxi. Karena perayaan berlangsung beberapa hari, `tanggal_lunar` diisi null; rentang tanggal dicatat di sini. Jangan menyamakan pekan kuil ini dengan semua perayaan penghormatan Shun di wilayah lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（绍兴舜王庙会）》 https://www.ihchina.cn/project_details/23882.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyampaikan kisah dan pandangan lokal yang mengaitkan Shun dengan pertanian, pembajakan tanah, serta anugerah hasil panen. Hal tersebut diperlakukan sebagai tradisi kepercayaan dan narasi budaya setempat, bukan fakta biografis yang seluruh detailnya dapat diverifikasi secara historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在双江溪舜王庙举行摆供、祭拜、请寿、宿山和进香等座会仪式",
+          "daerah": "浙江省绍兴市柯桥区王坛镇双江溪舜王庙"
+        },
+        {
+          "kegiatan": "举行梳妆、升舆起马、驻马、供筵和入庙等巡会仪式",
+          "daerah": "浙江省绍兴市柯桥区会稽山南部及周边村落"
+        },
+        {
+          "kegiatan": "组织三十六行、八仙庆寿、财神赐福等地方民间艺术表演",
+          "daerah": "浙江省绍兴市柯桥区王坛镇及舜王庙会相关村落"
+        },
+        {
+          "kegiatan": "演出绍剧、越剧等地方戏曲和高台戏曲",
+          "daerah": "浙江省绍兴市柯桥区双江溪舜王庙会场"
+        },
+        {
+          "kegiatan": "举办庙市贸易，吸引绍兴及邻近县市商贾进行农贸交易",
+          "daerah": "浙江省绍兴市柯桥区王坛镇双江溪舜王庙周边"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "庙会通过祭祀舜帝表达对农耕先祖的感恩，并借助仪式、戏曲、民间艺术和贸易强化村落协作与地方文化认同。",
+      "variasi_daerah": "舜王庙会的核心场所在绍兴柯桥区王坛镇双江溪舜王庙，祭祀网络还涉及会稽山区、诸暨枫桥、嵊州北部山区和上虞上浦以西的多个村庙。不同村庙承担的仪式与组织角色有所差异；本条以绍兴舜王庙会为整体项目，不将其等同于其他地区的舜帝祭典。"
+    }
+  ]
+}
