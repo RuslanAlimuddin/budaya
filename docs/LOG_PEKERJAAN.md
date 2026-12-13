@@ -644,3 +644,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan pasca-unggah: JSON valid; tepat lima entri; setiap entri memiliki tiga contoh, tiga kata kunci, dan 5–6 kegiatan dengan lokasi; seluruh kolom wajib tersedia; jumlah karakter Hanzi sesuai jumlah suku kata pinyin untuk judul, contoh, kata kunci, dan makanan; tema sesuai taksonomi yang disetujui.
 - `makanan_khas` hanya diisi untuk 四姑娘山朝山会 karena sumber lokal menyebut青稞酒 dan糌粑 dalam konteks perayaan; entri lain dibiarkan kosong karena tidak ada makanan khas yang cukup terverifikasi.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk, batch terdahulu, atau repo `mandarin_app`.
+
+
+## 2026-12-13 — FT batch 94 dibuat dan diverifikasi
+- Membuat `FT/batch_94_hasil.json` dengan lima entri FT-466–FT-470: 武侯祠成都大庙会, 米易傈僳族敬树祈福习俗, 木雅婚俗, 川兴大蜡会, dan 成都茶馆习俗.
+- Cakupan batch diperluas secara terkontrol: selain festival, batch ini mencakup adat perkawinan dan praktik sosial rumah teh yang tercatat sebagai tradisi budaya/warisan budaya takbenda.
+- FT-467 米易傈僳族敬树祈福习俗 diberi tingkat keyakinan sedang. Daftar resmi mengonfirmasi nama proyek, tetapi uraian ritual rinci yang ditemukan masih bersumber sekunder; detail yang tidak terverifikasi sengaja tidak ditambahkan.
+- FT-469 memakai bentuk nama 川兴大蜡会; bentuk 川兴大蛤会 diperlakukan sebagai salah baca/OCR. Tanggal tradisional dicatat 正月初八.
+- Pemeriksaan pasca-unggah: JSON berhasil diparse; tepat lima ID FT-466–FT-470; seluruh kolom wajib tersedia tanpa kolom salah eja; tiga contoh dan tiga kata kunci per entri; 4–5 kegiatan per entri disertai lokasi; tema sesuai taksonomi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, dan kata kunci; tidak ada kesalahan validasi.
+- File dibuat pada commit `401b6dac8cf66b4142235aa088c98bca48ad6fda` dan koreksi skema pada commit `f0b3cb67d65da619592e93769a805c8e88618e8e`. File kemudian diambil ulang dari branch dan diverifikasi; blob SHA `d67393b3ef3d42abef12177b55a2121c4a1a18c2`.
+- Tidak mengubah `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
