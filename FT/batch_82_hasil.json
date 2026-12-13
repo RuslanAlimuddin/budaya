@@ -1,0 +1,431 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-406",
+      "kategori": "FT",
+      "hanzi": "苗族四月八姑娘节",
+      "hanzi_tradisional": null,
+      "pinyin": "miáo zú sì yuè bā gū niang jié",
+      "arti_harfiah": "Festival Perempuan Empat Delapan masyarakat Miao; 四月八 merujuk pada hari kedelapan bulan keempat lunar.",
+      "makna": "Perayaan masyarakat Miao di Kabupaten Suining dan wilayah sekitarnya, Hunan, yang dirayakan terutama oleh perempuan pada tanggal delapan bulan keempat lunar. Tradisi ini memadukan penghormatan leluhur, pemujaan leluhur perempuan, makanan hitam, nyanyian, tarian, pertunjukan rakyat, dan adat kunjungan perempuan yang telah menikah ke rumah orang tua. Entri ini khusus membahas bentuk Suining yang disebut 姑娘节, bukan seluruh tradisi 四月八 masyarakat Miao di daerah lain.",
+      "asal_usul": "Sumber warisan budaya nasional mencatat tradisi ini sebagai praktik lama masyarakat Miao Suining, tetapi tidak memberikan satu tahun pendirian yang dapat dipastikan. Rangkaian kegiatan dan cerita yang dinyanyikan menunjukkan hubungan antara ingatan leluhur, penghormatan terhadap perempuan, hubungan kekerabatan, dan perayaan musim. Kisah 杨金花 disebut sebagai bagian dari nyanyian tradisional; sumber tidak menyajikannya sebagai tokoh sejarah yang dapat diverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "苗族四月八姑娘节在农历四月初八举行。",
+          "pinyin": "miáo zú sì yuè bā gū niang jié zài nóng lì sì yuè chū bā jǔ xíng",
+          "id": "Festival Perempuan Empat Delapan masyarakat Miao diadakan pada tanggal delapan bulan keempat lunar."
+        },
+        {
+          "hanzi": "出嫁的女儿回娘家过节。",
+          "pinyin": "chū jià de nǚ ér huí niáng jiā guò jié",
+          "id": "Anak perempuan yang telah menikah pulang ke rumah orang tuanya untuk merayakan festival."
+        },
+        {
+          "hanzi": "人们吃黑饭，也唱山歌跳舞。",
+          "pinyin": "rén men chī hēi fàn yě chàng shān gē tiào wǔ",
+          "id": "Masyarakat menyantap nasi hitam, bernyanyi, dan menari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黑饭节",
+          "pinyin": "hēi fàn jié",
+          "id": "Nama lain festival yang menonjolkan kebiasaan menyantap nasi hitam."
+        },
+        {
+          "hanzi": "祭女祖",
+          "pinyin": "jì nǚ zǔ",
+          "id": "Ritual penghormatan kepada leluhur perempuan yang menjadi ciri penting perayaan Suining."
+        },
+        {
+          "hanzi": "跳花跳月",
+          "pinyin": "tiào huā tiào yuè",
+          "id": "Bentuk tarian dan pergaulan muda-mudi yang disebut dalam rangkaian festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal baku menurut sumber adalah 农历四月初八. Sumber juga mencatat proyek terkait 苗族四月八 di Jishou, Hunan; entri ini dibatasi pada praktik dan penamaan 四月八姑娘节 di Suining, terutama pemuliaan perempuan, kepulangan anak perempuan yang telah menikah, nasi hitam, dan ritual leluhur perempuan. Jangan menggabungkannya menjadi satu deskripsi umum bagi semua tradisi 四月八.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《苗族四月八姑娘节》 https://www.ihchina.cn/project_details/15098/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut nyanyian tentang 杨金花 sebagai salah satu tema pertunjukan. Karena tidak memberikan bukti biografis atau kronologi tokoh tersebut, kisah 杨金花 diperlakukan sebagai cerita tradisi lisan, bukan sejarah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "接出嫁女回娘家过节，兄弟背姐妹进堂屋",
+          "daerah": "湖南省邵阳市绥宁县及周边苗族村寨"
+        },
+        {
+          "kegiatan": "祭祀先祖神灵并举行祭狗、祭牛等地方仪式",
+          "daerah": "湖南省绥宁县苗族社区"
+        },
+        {
+          "kegiatan": "制作并食用黑饭，舂糍粑、赶菜",
+          "daerah": "湖南省绥宁县苗族村寨"
+        },
+        {
+          "kegiatan": "对山歌、吹木叶，并举行跳花跳月等歌舞活动",
+          "daerah": "湖南省绥宁县及周边苗族聚居地区"
+        },
+        {
+          "kegiatan": "举行耍龙舞狮、抬故事、跳傩舞和逗春牛等民间表演",
+          "daerah": "湖南省绥宁县苗族节庆活动场所"
+        }
+      ],
+      "makanan_khas": [
+        "黑饭（节日期间食用的黑色米饭）",
+        "糍粑"
+      ],
+      "makna_filosofis": "Perayaan ini menempatkan perempuan dan garis leluhur perempuan sebagai pusat penghormatan. Kepulangan anak perempuan yang telah menikah memperkuat ikatan antarkeluarga, sedangkan makanan, nyanyian, dan ritual menjadi sarana meneruskan ingatan serta identitas komunitas Miao Suining.",
+      "variasi_daerah": "Sumber resmi mencatat tradisi terkait 苗族四月八 di Jishou, tetapi rincian yang dibahas di sini berasal dari Suining. Nama, kelompok pelaku, dan bentuk ritual dapat berbeda antardaerah; praktik Suining tidak boleh dianggap mewakili seluruh perayaan 四月八 masyarakat Miao."
+    },
+    {
+      "id": "FT-407",
+      "kategori": "FT",
+      "hanzi": "藏历年",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng lì nián",
+      "arti_harfiah": "Tahun Baru kalender Tibet.",
+      "makna": "Perayaan Tahun Baru masyarakat Tibet, khususnya tradisi yang didokumentasikan di Lhasa. Perayaan dihitung menurut kalender Tibet, dimulai pada tanggal satu bulan pertama dan berlangsung hingga tanggal lima belas. Persiapan keluarga mencakup penyusunan 切玛 (wadah persembahan hasil panen), penumbuhan kecambah jelai, pembuatan 卡赛, pembersihan rumah, persembahan, kunjungan ke biara, dan pertemuan keluarga.",
+      "asal_usul": "Sumber resmi menjelaskan 藏历年 sebagai perayaan tradisional yang tumbuh dari kehidupan dan kegiatan produksi masyarakat Tibet. Penanggalannya dihitung berdasarkan kalender Tibet, bukan kalender lunar Tiongkok. Oleh karena itu, tanggalnya dapat bertepatan kira-kira dengan Tahun Baru Imlek tetapi tidak selalu identik. Sumber yang digunakan berfokus pada rangkaian adat Lhasa dan tidak menetapkan satu tanggal Gregorian tetap.",
+      "contoh": [
+        {
+          "hanzi": "藏历年从藏历正月初一开始。",
+          "pinyin": "zàng lì nián cóng zàng lì zhēng yuè chū yī kāi shǐ",
+          "id": "Tahun Baru Tibet dimulai pada tanggal satu bulan pertama kalender Tibet."
+        },
+        {
+          "hanzi": "节前家家户户准备切玛。",
+          "pinyin": "jié qián jiā jiā hù hù zhǔn bèi qiè mǎ",
+          "id": "Sebelum festival, setiap keluarga menyiapkan wadah persembahan Chema."
+        },
+        {
+          "hanzi": "人们到寺院朝拜，也互相拜年。",
+          "pinyin": "rén men dào sì yuàn cháo bài yě hù xiāng bài nián",
+          "id": "Masyarakat mengunjungi biara untuk berdoa dan saling mengucapkan selamat tahun baru."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "切玛",
+          "pinyin": "qiè mǎ",
+          "id": "Wadah persembahan berisi bahan pangan seperti tsampa dan biji-bijian panggang, dihiasi kecambah jelai dan ornamen mentega."
+        },
+        {
+          "hanzi": "卡赛",
+          "pinyin": "kǎ sài",
+          "id": "Kue atau kudapan adonan yang digoreng dengan mentega, dibentuk dan dihias untuk perayaan."
+        },
+        {
+          "hanzi": "煨桑",
+          "pinyin": "wēi sāng",
+          "id": "Ritual membakar persembahan aromatik dan menghasilkan asap sebagai bagian dari praktik doa masyarakat Tibet."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal harus mengikuti kalender Tibet: 藏历正月初一 hingga 十五. Karena kalender Tibet berbeda dari kalender lunar Tiongkok, tanggal_lunar wajib null; jangan mengubahnya menjadi 正月初一 dalam kalender lunar Tiongkok. Padanan Gregorian berubah setiap tahun. Uraian kegiatan di sini terutama mengikuti dokumentasi resmi tradisi Lhasa.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《藏历年》 https://www.ihchina.cn/project_details/15289/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber tidak mengemukakan satu legenda pendirian 藏历年. Penjelasan dibatasi pada kalender Tibet dan praktik persiapan, persembahan, doa, serta pertemuan sosial yang terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作切玛，在木盒中摆放炒麦粒、酥油拌糌粑、青稞穗和酥油花",
+          "daerah": "西藏自治区拉萨市藏族家庭"
+        },
+        {
+          "kegiatan": "浸泡青稞种子，培育新年期间展示的青苗",
+          "daerah": "西藏自治区拉萨市藏族家庭"
+        },
+        {
+          "kegiatan": "制作卡赛，并在旧年末清扫灶房、悬挂新帘和布置吉祥图案",
+          "daerah": "西藏自治区拉萨市藏族家庭"
+        },
+        {
+          "kegiatan": "藏历新年初一到附近寺庙朝拜佛像，并向喇嘛和上师拜年",
+          "daerah": "西藏自治区拉萨市及周边寺院"
+        },
+        {
+          "kegiatan": "初三更换经幡并在山顶煨桑，节日期间亲友互访、唱歌跳舞",
+          "daerah": "西藏自治区拉萨市及周边村落"
+        }
+      ],
+      "makanan_khas": [
+        "卡赛（酥油炸制的节庆面食）",
+        "古突（旧年末食用的面疙瘩）",
+        "智土（新年期间食用的传统食品，来源未详述其配方）"
+      ],
+      "makna_filosofis": "切玛、青稞幼苗和祈愿仪式表达对新一年丰收与安康的期盼。寺院朝拜与家庭互访並行，使新年同時承载宗教祈祷、家庭团聚和社区交往的意义。",
+      "variasi_daerah": "藏历年在不同藏族地区依当地习惯和历法计算，节俗也会有所差异。本条以拉萨市国家级非遗项目申报资料为依据，不把其中的具体家庭仪式视为所有藏区完全一致的做法。"
+    },
+    {
+      "id": "FT-408",
+      "kategori": "FT",
+      "hanzi": "阔时节",
+      "hanzi_tradisional": null,
+      "pinyin": "kuò shí jié",
+      "arti_harfiah": "Tahun Baru atau festival tahun baru masyarakat Lisu; 阔时 berasal dari bahasa Lisu dan berarti tahun baru.",
+      "makna": "Perayaan tahun baru tahunan masyarakat Lisu yang tersebar di kawasan Lisu di Prefektur Otonom Nujiang, Yunnan, serta sejumlah komunitas Lisu di wilayah lain. Festival ini menjadi waktu berkumpul keluarga, penghormatan leluhur, doa untuk tahun mendatang, makan bersama, nyanyian, tarian, dan permainan tradisional. Waktu pelaksanaannya berbeda menurut kebiasaan dan kalender lokal.",
+      "asal_usul": "Dokumentasi warisan budaya menyebut tradisi 阔时节 dibawa oleh leluhur Lisu ketika melakukan perpindahan besar menuju lembah Sungai Nujiang dan telah diwariskan lebih dari seribu tahun menurut catatan proyek. Pada 1990, festival ini ditetapkan sebagai hari libur lokal. Klaim usia tradisi tersebut merupakan keterangan sumber resmi, bukan penanggalan arkeologis yang menetapkan tahun awal secara pasti.",
+      "contoh": [
+        {
+          "hanzi": "阔时节是傈僳族的传统新年。",
+          "pinyin": "kuò shí jié shì lì sù zú de chuán tǒng xīn nián",
+          "id": "Festival Kuoshi adalah tahun baru tradisional masyarakat Lisu."
+        },
+        {
+          "hanzi": "节日期间，人们祭祖祈福。",
+          "pinyin": "jié rì qī jiān rén men jì zǔ qí fú",
+          "id": "Selama festival, masyarakat menghormati leluhur dan berdoa memohon berkah."
+        },
+        {
+          "hanzi": "亲友相聚，一起唱歌跳舞。",
+          "pinyin": "qīn yǒu xiāng jù yì qǐ chàng gē tiào wǔ",
+          "id": "Kerabat dan teman berkumpul untuk bernyanyi serta menari bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "仙米粑粑",
+          "pinyin": "xiān mǐ bā ba",
+          "id": "Kue tumbuk dari beras ketan atau millet yang menjadi makanan dan persembahan penting saat festival."
+        },
+        {
+          "hanzi": "祭三角架",
+          "pinyin": "jì sān jiǎo jià",
+          "id": "Ritual penghormatan kepada 三角架, sosok atau kekuatan pelindung rumah dalam kepercayaan rakyat Lisu."
+        },
+        {
+          "hanzi": "射弩",
+          "pinyin": "shè nǔ",
+          "id": "Kegiatan memanah dengan busur silang yang termasuk permainan tradisional festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu 阔时节 berbeda menurut kebiasaan dan kalender setempat. Sumber menyebut rentang umum 农历十二月初五至次年正月初十; hari awal biasanya dipilih pada hari bershio naga, sementara beberapa tempat menggunakan mekarnya bunga pohon ceri sebagai penanda. Karena tidak ada satu tanggal-hari yang berlaku seragam, tanggal_lunar wajib null. Sejak 2005, kegiatan perayaan bersama juga dikembangkan sebagai 中国怒江傈僳阔时旅游文化节; ini merupakan format kegiatan modern, bukan tanggal tradisional tunggal.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《阔时节》 https://www.ihchina.cn/art/detail/id/23616.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menyebut cerita rakyat bahwa pada hari ketiga roh leluhur datang ke rumah untuk menikmati persembahan, dan 三角架 dipercaya sebagai pelindung rumah. Ini dicatat sebagai kepercayaan dan cerita rakyat Lisu, bukan peristiwa historis yang dapat diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "舂糯米或小米制作仙米粑粑，并将第一块粑粑先喂狗",
+          "daerah": "云南省怒江傈僳族自治州泸水市及傈僳族村寨"
+        },
+        {
+          "kegiatan": "宰杀年猪，长者主持祈福仪式，祈求来年风调雨顺",
+          "daerah": "云南省怒江傈僳族自治州傈僳族家庭"
+        },
+        {
+          "kegiatan": "举行祭祖和祭三角架仪式，向祖先及家庭守护神灵献祭",
+          "daerah": "云南省怒江傈僳族自治州傈僳族村寨"
+        },
+        {
+          "kegiatan": "节日后走亲访友、举办婚礼并开展社区交往",
+          "daerah": "云南省怒江州泸水市、福贡县、贡山县和兰坪县傈僳族社区"
+        },
+        {
+          "kegiatan": "在晒场或开阔地对歌、跳舞、射弩和荡秋千",
+          "daerah": "云南省怒江傈僳族自治州傈僳族村寨"
+        }
+      ],
+      "makanan_khas": [
+        "仙米粑粑（糯米或小米制成的节庆粑粑）",
+        "年猪肉（节期宰年猪后食用）"
+      ],
+      "makna_filosofis": "阔时节把辞旧迎新、感念祖先、家庭团聚和社区互助联系在一起。第一块粑粑先喂狗的习俗，表达对狗帮助人们获得粮种的感念；祭祖与祭三角架则体现家庭对祖先和守护力量的敬意。",
+      "variasi_daerah": "节期因地区习惯和历法不同而有前后差异。主要分布于怒江州泸水、福贡、贡山、兰坪等地，也见于保山、丽江、迪庆和德宏部分傈僳族社区。部分地方以龙日择期，另有地方以樱花开放为节期标志。"
+    },
+    {
+      "id": "FT-409",
+      "kategori": "FT",
+      "hanzi": "祭典（老子祭典）",
+      "hanzi_tradisional": null,
+      "pinyin": "jì diǎn lǎo zǐ jì diǎn",
+      "arti_harfiah": "Upacara persembahan (upacara penghormatan kepada Laozi).",
+      "makna": "Rangkaian upacara rakyat untuk mengenang dan menghormati Laozi di Kabupaten Luyi, Kota Zhoukou, Henan. Kegiatan tahunan berlangsung dari tanggal lima belas bulan kedua hingga tanggal lima belas bulan ketiga lunar. Upacara publik terbesar diselenggarakan pada tanggal lima belas bulan kedua, disertai ritual resmi, musik, nyanyian, tarian, pembacaan teks, dan pertunjukan rakyat.",
+      "asal_usul": "Dokumentasi resmi mengutip Hou Hanshu yang mencatat bahwa pada tahun kedelapan Yanxi Dinasti Han Timur (165 M), Kaisar Huan mengutus pejabat untuk melakukan persembahan kepada Laozi di Ku County, wilayah yang dikaitkan dengan Luyi sekarang. Sumber juga mencatat kunjungan dan penghormatan oleh penguasa pada masa Tang dan Song. Catatan tersebut menjadi bukti adanya tradisi pemujaan pada masa awal, tetapi bukan bukti bahwa seluruh susunan festival modern telah berlangsung tanpa perubahan sejak 165 M.",
+      "contoh": [
+        {
+          "hanzi": "老子祭典在河南鹿邑举行。",
+          "pinyin": "lǎo zǐ jì diǎn zài hé nán lù yì jǔ xíng",
+          "id": "Upacara Laozi diselenggarakan di Luyi, Henan."
+        },
+        {
+          "hanzi": "公祭从农历二月十五开始。",
+          "pinyin": "gōng jì cóng nóng lì èr yuè shí wǔ kāi shǐ",
+          "id": "Upacara publik dimulai pada tanggal lima belas bulan kedua lunar."
+        },
+        {
+          "hanzi": "人们献花、上香并诵读祭文。",
+          "pinyin": "rén men xiàn huā shàng xiāng bìng sòng dú jì wén",
+          "id": "Masyarakat mempersembahkan bunga, membakar dupa, dan membacakan teks upacara."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "太清宫",
+          "pinyin": "tài qīng gōng",
+          "id": "Kompleks kuil di Luyi yang oleh tradisi setempat dikaitkan dengan tempat kelahiran Laozi dan menjadi lokasi penting upacara."
+        },
+        {
+          "hanzi": "老君台",
+          "pinyin": "lǎo jūn tái",
+          "id": "Situs yang menurut tradisi setempat dikaitkan dengan tempat Laozi mengajar."
+        },
+        {
+          "hanzi": "公祭",
+          "pinyin": "gōng jì",
+          "id": "Upacara penghormatan publik yang menjadi puncak rangkaian festival."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "nasihat_hidup"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal tradisional utama adalah 农历二月十五, sementara keseluruhan rangkaian berlangsung hingga 三月十五. Sumber menyebut beberapa bentuk penghormatan lain pada tanggal satu dan lima belas setiap bulan serta hari-hari吉日; entri ini berfokus pada festival tahunan publik di Luyi. Klaim jumlah peserta yang sangat besar merupakan angka yang dilaporkan sumber proyek, bukan estimasi independen.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《祭典（老子祭典）》 https://www.ihchina.cn/project_details/23617.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "老君台 disebut dalam tradisi setempat sebagai tempat Laozi pernah mengajar dan juga dikenal dengan sebutan 升仙台. Sumber menandainya sebagai kisah atau tradisi setempat, bukan fakta sejarah yang telah dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行民众祭、行业祭、宗亲祭和公祭等不同形式的祭拜活动",
+          "daerah": "河南省周口市鹿邑县太清宫及老君台"
+        },
+        {
+          "kegiatan": "公祭仪式中鸣炮奏乐、敬献花篮、上香奠酒并恭读祭文",
+          "daerah": "河南省周口市鹿邑县太清宫"
+        },
+        {
+          "kegiatan": "举行行施拜礼，并以歌舞献祭表达对老子的纪念",
+          "daerah": "河南省周口市鹿邑县太清宫祭典场所"
+        },
+        {
+          "kegiatan": "组织旱船、高跷、担经挑、打铁舞、舞龙舞狮等民间社火",
+          "daerah": "河南省周口市鹿邑县祭典期间的公共活动场所"
+        },
+        {
+          "kegiatan": "诵读《道德经》，并开展老子养生拳等文化展示",
+          "daerah": "河南省周口市鹿邑县太清宫及老君台周边"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Upacara ini menjadi ruang untuk mengenang Laozi dan menyampaikan nilai yang diasosiasikan dengan ajarannya, seperti 尊道贵德 dan 道法自然. Selain fungsi ritual, kegiatan bersama membantu menjaga ingatan sejarah lokal, hubungan antarkelompok, dan kesinambungan budaya komunitas Luyi.",
+      "variasi_daerah": "Festival berpusat di Luyi, Henan, dengan lokasi penting di 太清宫 dan 老君台. Sumber menyebut ritual keluarga, kelompok profesi, keturunan Li, serta upacara publik; bentuk penghormatan sehari-hari di rumah atau pada tanggal bulanan tidak disamakan dengan rangkaian festival tahunan."
+    },
+    {
+      "id": "FT-410",
+      "kategori": "FT",
+      "hanzi": "景颇族目瑙纵歌",
+      "hanzi_tradisional": null,
+      "pinyin": "jǐng pō zú mù nǎo zòng gē",
+      "arti_harfiah": "Tarian dan nyanyian berkumpul masyarakat Jingpo; 目瑙纵歌 juga disebut 总戈 dan dijelaskan sebagai perayaan berkumpul melalui nyanyian dan tarian.",
+      "makna": "Festival tradisional masyarakat Jingpo yang dirayakan di kawasan komunitas Jingpo di Prefektur Otonom Dehong, Yunnan. Pusat dokumentasi nasionalnya berada di Kabupaten Longchuan. Kegiatan utamanya adalah tarian massal 目瑙纵歌; empat tiang kayu didirikan di tengah arena sebelum acara resmi untuk keperluan ritual dan penunjuk arah gerak tari. Festival ini berkembang sebagai perayaan panen, kebersamaan, dan berbagai peristiwa penting dalam kehidupan masyarakat.",
+      "asal_usul": "Sumber resmi menyatakan asal-usul 目瑙纵歌 dapat ditelusuri ke masa masyarakat awal, tetapi tidak memberikan bukti kronologis terperinci untuk menetapkan satu periode tertentu. Sumber juga merekam legenda bahwa tarian ini berasal dari gerak burung. Keterangan asal-usul tersebut perlu dibaca sebagai penjelasan tradisional yang diwariskan, bukan kesimpulan arkeologis. Pada 1983, Dehong menetapkan tanggal lima belas dan enam belas bulan pertama lunar sebagai hari festival resmi di tingkat prefektur.",
+      "contoh": [
+        {
+          "hanzi": "景颇族目瑙纵歌是隆重的传统节日。",
+          "pinyin": "jǐng pō zú mù nǎo zòng gē shì lóng zhòng de chuán tǒng jié rì",
+          "id": "Festival Munao Zongge masyarakat Jingpo merupakan perayaan tradisional yang penting."
+        },
+        {
+          "hanzi": "人们在舞场一起跳目瑙纵歌舞。",
+          "pinyin": "rén men zài wǔ chǎng yì qǐ tiào mù nǎo zòng gē wǔ",
+          "id": "Masyarakat menari Munao Zongge bersama-sama di arena."
+        },
+        {
+          "hanzi": "舞场中央立着四根木柱。",
+          "pinyin": "wǔ chǎng zhōng yāng lì zhe sì gēn mù zhù",
+          "id": "Empat tiang kayu berdiri di tengah arena tari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "目瑙舞",
+          "pinyin": "mù nǎo wǔ",
+          "id": "Tarian utama dalam festival Munao Zongge, dengan gerak langkah dan bahu yang khas."
+        },
+        {
+          "hanzi": "苏目瑙",
+          "pinyin": "sū mù nǎo",
+          "id": "Bentuk Munao yang dikaitkan dengan harapan memperoleh kemakmuran dan merayakan panen."
+        },
+        {
+          "hanzi": "巴当目瑙",
+          "pinyin": "bā dāng mù nǎo",
+          "id": "Bentuk Munao yang dilakukan untuk merayakan kemenangan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal resmi festival di Dehong adalah 农历正月十五、十六. Penetapan ini disahkan pada 1983 oleh badan legislatif prefektur. Entri ini memakai dokumentasi Longchuan; jangan menganggap bentuk dan tata acara setempat identik dengan semua komunitas Jingpo di luar Dehong atau di negara tetangga.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《景颇族目瑙纵歌》 https://www.ihchina.cn/project_details/14949.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Menurut legenda asal-usul yang dicatat sumber, gerak 目瑙纵歌 berhubungan dengan tarian burung. Empat tiang arena juga memuat simbolisme ritual, termasuk penghormatan kepada matahari serta gambaran burung rangkong dan merak. Semua ini dijelaskan sebagai tradisi dan simbol budaya, bukan fakta sejarah yang dapat dibuktikan secara terpisah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在舞场中央竖立四根木柱，作为祭祀太阳和指示舞蹈路线的象征",
+          "daerah": "云南省德宏傣族景颇族自治州陇川县目瑙纵歌舞场"
+        },
+        {
+          "kegiatan": "在木柱两侧设置刀、矛以及犀鸟和孔雀木雕等象征性装饰",
+          "daerah": "云南省德宏州陇川县目瑙纵歌舞场"
+        },
+        {
+          "kegiatan": "举行苏目瑙，以歌舞表达招财和庆祝丰收的愿望",
+          "daerah": "云南省德宏州景颇族聚居区"
+        },
+        {
+          "kegiatan": "举行巴当目瑙庆祝胜利，或举行定栓目瑙庆贺新居落成",
+          "daerah": "云南省德宏州景颇族社区"
+        },
+        {
+          "kegiatan": "举行结如目瑙等不同主题的集体舞蹈，参与者沿舞场路线同场起舞",
+          "daerah": "云南省德宏州陇川县及景颇族聚居村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "集体歌舞把丰收、胜利、建屋和共同出征等生活经验转化为社区仪式。舞场的象征物、统一的舞蹈路线和大规模参与，体现群体记忆、团结与文化身份的延续。",
+      "variasi_daerah": "目瑙纵歌在德宏景颇族聚居区广泛流传，且缅甸北部、印度北部的景颇族社区也举行相关活动。中国境内以陇川县的传承较完整、规范而具有代表性；不同地区的节期安排和仪式细节可能存在差异。"
+    }
+  ]
+}
