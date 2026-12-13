@@ -1,0 +1,435 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-441",
+      "kategori": "FT",
+      "hanzi": "民间信俗（延平郡王信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú yán píng jùn wáng xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan rakyat kepada Pangeran Yanping.",
+      "makna": "Tradisi penghormatan kepada Zheng Chenggong (郑成功), yang menerima gelar 延平郡王. Praktiknya berpusat pada kuil-kuil yang menghormatinya, terutama di Xiamen dan Shijing, Nan'an, serta diwariskan oleh komunitas keturunan Zheng dan para pemujanya.",
+      "asal_usul": "Menurut sumber resmi, setelah Zheng Chenggong wafat pada 1662, kuil keluarga Zheng dan kuil pemujaan setempat dibangun untuk mengenangnya. Penghormatan kepada tokoh sejarah itu berkembang menjadi tradisi kepercayaan rakyat yang berlanjut hingga kini. Penjelasan ini mengikuti riwayat yang dicatat portal warisan budaya, bukan penilaian independen atas seluruh klaim sejarahnya.",
+      "contoh": [
+        {
+          "hanzi": "人们在延平郡王祠祭拜郑成功。",
+          "pinyin": "rén men zài yán píng jùn wáng cí jì bài zhèng chéng gōng",
+          "id": "Masyarakat bersembahyang kepada Zheng Chenggong di Kuil Pangeran Yanping."
+        },
+        {
+          "hanzi": "郑成功文化节促进民间交流。",
+          "pinyin": "zhèng chéng gōng wén huà jié cù jìn mín jiān jiāo liú",
+          "id": "Festival Budaya Zheng Chenggong mendorong pertukaran antarmasyarakat."
+        },
+        {
+          "hanzi": "两地共同传承这一信俗。",
+          "pinyin": "liǎng dì gòng tóng chuán chéng zhè yī xìn sú",
+          "id": "Kedua wilayah bersama-sama mewariskan tradisi kepercayaan ini."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "延平郡王",
+          "pinyin": "yán píng jùn wáng",
+          "id": "Gelar Zheng Chenggong."
+        },
+        {
+          "hanzi": "郑成功",
+          "pinyin": "zhèng chéng gōng",
+          "id": "Tokoh yang menjadi pusat penghormatan."
+        },
+        {
+          "hanzi": "宗亲祭典",
+          "pinyin": "zōng qīn jì diǎn",
+          "id": "Upacara penghormatan oleh kerabat satu marga."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber menyebut Xiamen dan 延平郡王祠 di kawasan asal Zheng Chenggong serta Nan'an Shijing sebagai lokasi penting. Tradisi terkait festival budaya dan perayaan kuil; sumber yang digunakan tidak menetapkan satu tanggal lunar baku. Tidak ada makanan khas yang disebut.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（延平郡王信俗）》 https://www.ihchina.cn/project_details/23890.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian tunggal yang diperlukan untuk menjelaskan entri ini. Asal-usul tradisi mengikuti keterangan sumber tentang berkembangnya pemujaan setelah wafatnya Zheng Chenggong pada 1662.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "郑氏宗亲及信众到延平郡王祠祭拜郑成功",
+          "daerah": "福建省厦门市思明区延平郡王祠及泉州南安市石井镇相关祠庙"
+        },
+        {
+          "kegiatan": "举行郑成功庙宇祭典",
+          "daerah": "福建省厦门市及泉州南安市石井镇"
+        },
+        {
+          "kegiatan": "举办郑成功文化节相关纪念活动",
+          "daerah": "福建省厦门市"
+        },
+        {
+          "kegiatan": "开展郑成功相关学术研讨活动",
+          "daerah": "福建省厦门市及闽台相关文化交流场所"
+        },
+        {
+          "kegiatan": "开展两岸民间文化交流活动",
+          "daerah": "福建省厦门市、泉州南安市石井镇及台湾相关交流场所"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghormatan kepada tokoh yang dikenang bersama dapat membentuk ikatan kekerabatan, ingatan sejarah, dan hubungan budaya lintas wilayah. Makna tersebut dijelaskan sebagai fungsi sosial tradisi, bukan sebagai penilaian politik.",
+      "variasi_daerah": "Pusat penting tradisi berada di Xiamen dan Shijing, Nan'an, Fujian. Keduanya terkait dengan penghormatan kepada Zheng Chenggong, tetapi kegiatan setempat mengikuti kuil dan komunitas masing-masing."
+    },
+    {
+      "id": "FT-442",
+      "kategori": "FT",
+      "hanzi": "民间信俗（澳门土地信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú ào mén tǔ dì xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan rakyat kepada Dewa Tanah Makau.",
+      "makna": "Tradisi penghormatan kepada 土地神 atau 福德正神, figur pelindung tanah dan lingkungan permukiman. Di Makau, praktiknya berlangsung melalui altar kecil di jalan dan rumah serta kuil atau 福德祠; perayaan 土地诞 menjadi salah satu wujud utamanya.",
+      "asal_usul": "Sumber resmi menjelaskan bahwa tradisi ini berkembang bersama perpindahan penduduk ke Makau sejak pertengahan Dinasti Ming, termasuk pendatang dari Delta Sungai Mutiara dan Fujian. Mereka membawa tradisi penghormatan kepada dewa pelindung tanah dari daerah asal, yang kemudian berakar dalam kehidupan lingkungan setempat.",
+      "conto例": null,
+      "contoh": [
+        {
+          "hanzi": "居民每天到土地神坛上香。",
+          "pinyin": "jū mín měi tiān dào tǔ dì shén tán shàng xiāng",
+          "id": "Warga setiap hari membakar dupa di altar Dewa Tanah."
+        },
+        {
+          "hanzi": "土地诞在农历二月初二举行。",
+          "pinyin": "tǔ dì dàn zài nóng lì èr yuè chū èr jǔ xíng",
+          "id": "Perayaan Dewa Tanah diselenggarakan pada hari kedua bulan kedua lunar."
+        },
+        {
+          "hanzi": "街坊一起庆贺土地诞。",
+          "pinyin": "jiē fāng yì qǐ qìng hè tǔ dì dàn",
+          "id": "Warga lingkungan bersama-sama merayakan hari Dewa Tanah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "土地诞",
+          "pinyin": "tǔ dì dàn",
+          "id": "Perayaan hari Dewa Tanah."
+        },
+        {
+          "hanzi": "福德祠",
+          "pinyin": "fú dé cí",
+          "id": "Kuil atau tempat pemujaan Dewa Fude."
+        },
+        {
+          "hanzi": "敬老宴",
+          "pinyin": "jìng lǎo yàn",
+          "id": "Jamuan penghormatan bagi warga lanjut usia."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama 土地诞 jatuh pada 农历二月初二. Sumber menyebut praktik persembahan, barongsai bergilir, pertunjukan 神功戏, pembagian hadiah kepada lansia dan anggota lingkungan, serta 敬老宴. Sumber tidak merinci menu jamuan; karena itu tidak dicatat sebagai makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（澳门土地信俗）》 https://www.ihchina.cn/project_details/23891.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "二月初二",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber memuat kisah tradisional tentang 福德神 dan 張福德, tetapi tidak menetapkannya sebagai sejarah yang terverifikasi. Entri ini berfokus pada perkembangan tradisi di Makau sebagaimana dicatat sumber resmi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "居民在街头巷尾及家宅内外的土地神坛添香拜祭",
+          "daerah": "澳门特别行政区各社区街巷及居民家宅"
+        },
+        {
+          "kegiatan": "信众到土地庙或福德祠上香祭拜",
+          "daerah": "澳门特别行政区雀仔园福德祠及各区土地庙"
+        },
+        {
+          "kegiatan": "每年农历二月初二举行土地诞贺诞仪式",
+          "daerah": "澳门特别行政区各土地神坛及福德祠"
+        },
+        {
+          "kegiatan": "体育堂口轮流舞狮并奉上红包贺诞",
+          "daerah": "澳门特别行政区土地诞庆祝场所"
+        },
+        {
+          "kegiatan": "安排神功戏演出",
+          "daerah": "澳门特别行政区土地庙及福德祠周边"
+        },
+        {
+          "kegiatan": "向老人家和街坊会员分派礼品并举办敬老宴",
+          "daerah": "澳门特别行政区相关社区及福德祠"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghormatan kepada figur pelindung lingkungan mencerminkan harapan akan keselamatan tempat tinggal dan ikatan antarwarga. Jamuan lansia menonjolkan perhatian sosial antargenerasi.",
+      "variasi_daerah": "Tradisi Makau tersebar pada altar jalanan, altar rumah, dan kuil besar. Rangkaian perayaan dapat berbeda menurut lingkungan dan pengelola kuil; rincian di atas merujuk praktik yang didokumentasikan di Makau."
+    },
+    {
+      "id": "FT-443",
+      "kategori": "FT",
+      "hanzi": "民间信俗（岷县青苗会）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú mín xiàn qīng miáo huì",
+      "arti_harfiah": "Tradisi Qingmiao Kabupaten Minxian.",
+      "makna": "Ritual kepercayaan rakyat yang berlangsung di sejumlah desa Kecamatan Suolong, Kabupaten Minxian, Gansu. Tradisi berpusat pada penghormatan kepada dua figur 九天圣母 dan memiliki tiga rangkaian utama: 坐床, 取水, dan 坐庙.",
+      "asal_usul": "Menurut keterangan tradisi yang dicatat sumber, dua figur yang dihormati dikenal sebagai 京华娘娘 dan 京皇娘娘. Kisah tentang kehidupan dan kemunculan mereka disampaikan sebagai legenda setempat. Tradisi ini berkembang sebagai ritual masyarakat agraris yang berkaitan dengan penghormatan kepada air dan harapan akan kehidupan yang tenteram serta berkecukupan.",
+      "contoh": [
+        {
+          "hanzi": "岷县青苗会流行于锁龙乡。",
+          "pinyin": "mín xiàn qīng miáo huì liú xíng yú suǒ lóng xiāng",
+          "id": "Tradisi Qingmiao Minxian berlangsung di Kecamatan Suolong."
+        },
+        {
+          "hanzi": "村民在六月举行坐床活动。",
+          "pinyin": "cūn mín zài liù yuè jǔ xíng zuò chuáng huó dòng",
+          "id": "Warga desa mengadakan kegiatan zuochuang pada bulan keenam lunar."
+        },
+        {
+          "hanzi": "取水仪式体现人们对水的重视。",
+          "pinyin": "qǔ shuǐ yí shì tǐ xiàn rén men duì shuǐ de zhòng shì",
+          "id": "Ritual pengambilan air mencerminkan pentingnya air bagi masyarakat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "坐床",
+          "pinyin": "zuò chuáng",
+          "id": "Tahap pemilihan dan penempatan pelayan ritual."
+        },
+        {
+          "hanzi": "取水",
+          "pinyin": "qǔ shuǐ",
+          "id": "Prosesi pengambilan air dalam rangkaian ritual."
+        },
+        {
+          "hanzi": "坐庙",
+          "pinyin": "zuò miào",
+          "id": "Tahap tinggal di kuil untuk mendampingi figur yang dihormati."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tahap 坐床 berlangsung setiap tahun pada 农历六月初六至十二. Tahap 取水 dilakukan setelahnya dan 坐庙 berlangsung selama tiga hari. Karena rangkaian memiliki beberapa tahap dan tanggal kegiatan tidak tunggal, tanggal_lunar dicatat null; rentang tanggal 坐床 dicantumkan di sini.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（岷县青苗会）》 https://www.ihchina.cn/project_details/15177.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah dua娘娘 yang hidup pada masa Ming dan kemudian显神 di锁龙梳发台 merupakan legenda tradisi setempat menurut sumber. Kisah ini tidak diperlakukan sebagai biografi sejarah yang telah diverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在十个村社中选定服侍两位娘娘的大老爷、二老爷等仪式人员",
+          "daerah": "甘肃省定西市岷县锁龙乡五大会所属十个村社"
+        },
+        {
+          "kegiatan": "被选人员在家中设置新房和神位并筹办喜宴",
+          "daerah": "甘肃省定西市岷县锁龙乡各参与村社"
+        },
+        {
+          "kegiatan": "村民携带礼品到新房恭贺并参加坐床活动",
+          "daerah": "甘肃省定西市岷县锁龙乡各参与村社"
+        },
+        {
+          "kegiatan": "众人抬着两位娘娘沿固定路线巡域走马路",
+          "daerah": "甘肃省定西市岷县锁龙乡村社及巡行路线"
+        },
+        {
+          "kegiatan": "在娘娘祠举行取水活动",
+          "daerah": "甘肃省定西市岷县锁龙乡娘娘祠"
+        },
+        {
+          "kegiatan": "在庙中搭设新床并安坐三天陪伴娘娘",
+          "daerah": "甘肃省定西市岷县锁龙乡赵家庄月楼滩庙"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual air memperlihatkan ketergantungan masyarakat agraris terhadap sumber air dan harapan akan kesejahteraan. Pemilihan pelayan ritual serta partisipasi warga juga memperkuat kerja sama antardesa.",
+      "variasi_daerah": "Tradisi ini terdokumentasi pada sebagian desa di Kecamatan Suolong, Minxian, Gansu. Kuil utama lima kelompok perayaan berada di Zhaojiazhuang dan dikenal sebagai 月楼滩庙; tidak digeneralisasi ke seluruh Kabupaten Minxian."
+    },
+    {
+      "id": "FT-444",
+      "kategori": "FT",
+      "hanzi": "民间信俗（同心莲花山青苗水会）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú tóng xīn lián huā shān qīng miáo shuǐ huì",
+      "arti_harfiah": "Tradisi Qingmiao dan Pertemuan Air Gunung Lianhua di Tongxin.",
+      "makna": "Ritual ziarah gunung yang menggabungkan kepercayaan rakyat dan adat lokal, dengan air sebagai pusat kegiatan. Masyarakat datang ke Gunung Lianhua untuk memohon hujan, keselamatan, dan kesejahteraan melalui rangkaian 取水, 过关, dan 献水.",
+      "asal_usul": "Gunung Lianhua berada di Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia. Menurut sumber resmi, kompleks bangunan keagamaan di gunung tersebut telah lama dikenal; kegiatan青苗水会 pernah terhenti dan dipulihkan pada 1983. Tradisi ini berkembang sebagai ritual masyarakat di wilayah kering yang berharap turunnya hujan.",
+      "contoh": [
+        {
+          "hanzi": "莲花山青苗水会在四月十五日开始。",
+          "pinyin": "lián huā shān qīng miáo shuǐ huì zài sì yuè shí wǔ rì kāi shǐ",
+          "id": "Pertemuan Qingmiao Gunung Lianhua dimulai pada hari kelima belas bulan keempat lunar."
+        },
+        {
+          "hanzi": "仪仗队伍举行取水和献水仪式。",
+          "pinyin": "yí zhàng duì wǔ jǔ xíng qǔ shuǐ hé xiàn shuǐ yí shì",
+          "id": "Rombongan prosesi melaksanakan ritual pengambilan dan persembahan air."
+        },
+        {
+          "hanzi": "人们祈求风调雨顺。",
+          "pinyin": "rén men qí qiú fēng tiáo yǔ shùn",
+          "id": "Masyarakat memohon cuaca yang baik dan hujan yang mencukupi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "青苗水会",
+          "pinyin": "qīng miáo shuǐ huì",
+          "id": "Tradisi pertemuan ritual Qingmiao yang berpusat pada air."
+        },
+        {
+          "hanzi": "献水偈子",
+          "pinyin": "xiàn shuǐ jì zi",
+          "id": "Syair atau doa yang dilantunkan ketika mempersembahkan air."
+        },
+        {
+          "hanzi": "销号",
+          "pinyin": "xiāo hào",
+          "id": "Penutupan rangkaian ritual setelah kegiatan persembahan selesai."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Rangkaian utama dimulai pada 农历四月十五 dan berlangsung tiga hari. Persiapan dimulai pada 四月十三 dengan pemilihan dan penyegelan sumber air; pengambilan air dilakukan pada 四月十四. Karena entri mencakup beberapa tanggal dan tahap, tanggal_lunar dicatat null. Klaim manfaat air suci disampaikan sebagai kepercayaan peserta, bukan fakta medis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（同心莲花山青苗水会）》 https://www.ihchina.cn/project_details/15178.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber menjelaskan sejarah kompleks bangunan dan pemulihan tradisi pada 1983, tetapi tidak menyajikan satu legenda pendirian khusus. Tidak ditambahkan legenda di luar keterangan tersebut.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "依据周易八卦推算吉利地点并选定水窖封口",
+          "daerah": "宁夏回族自治区吴忠市同心县张家塬乡折腰沟村莲花山"
+        },
+        {
+          "kegiatan": "开启水窖并取水头",
+          "daerah": "宁夏回族自治区吴忠市同心县张家塬乡折腰沟村莲花山"
+        },
+        {
+          "kegiatan": "仪仗队伍依次取水并举行过关仪式",
+          "daerah": "宁夏回族自治区吴忠市同心县莲花山朝山路线"
+        },
+        {
+          "kegiatan": "在雷祖殿前诵念献水偈子并向雷祖献水",
+          "daerah": "宁夏回族自治区吴忠市同心县莲花山雷祖殿"
+        },
+        {
+          "kegiatan": "依次向各神殿和佛堂献水",
+          "daerah": "宁夏回族自治区吴忠市同心县莲花山宗教建筑群"
+        },
+        {
+          "kegiatan": "举行打醮、诵经并完成销号仪式",
+          "daerah": "宁夏回族自治区吴忠市同心县莲花山各殿堂"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pemusatan ritual pada air memperlihatkan pentingnya sumber air bagi masyarakat yang hidup di kawasan kering. Ziarah bersama juga menjadi ruang pertemuan lintas komunitas dan pewarisan adat.",
+      "variasi_daerah": "Tradisi khusus berlangsung di Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Tongxin, Ningxia. Sumber menyebut peserta datang dari Ningxia, Gansu, dan Mongolia Dalam; hal itu tidak berarti ritualnya identik dengan tradisi Qingmiao di wilayah lain."
+    },
+    {
+      "id": "FT-445",
+      "kategori": "FT",
+      "hanzi": "民间信俗（澳门哪吒信俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "mín jiān xìn sú ào mén né zhā xìn sú",
+      "arti_harfiah": "Tradisi kepercayaan rakyat kepada Nezha di Makau.",
+      "makna": "Tradisi penghormatan kepada 哪吒太子 yang berpusat pada Kuil Kuno Nezha di Colina de Mong-Há dan Kuil Nezha dekat reruntuhan St. Paul. Selain persembahan harian, kedua kuil menyelenggarakan rangkaian perayaan bersama untuk hari kelahiran Nezha pada bulan kelima lunar.",
+      "asal_usul": "Menurut legenda setempat yang dicatat sumber, anak-anak di kawasan Mong-Há dahulu bermain bersama seorang anak misterius yang kemudian terlihat pergi dengan roda api. Warga menafsirkan peristiwa itu sebagai penampakan Nezha dan membangun tempat pemujaan. Kuil tersebut telah berusia lebih dari tiga abad menurut keterangan sumber; kisah penampakan ditandai sebagai legenda, bukan fakta sejarah terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "澳门哪吒信俗已有三百多年历史。",
+          "pinyin": "ào mén né zhā xìn sú yǐ yǒu sān bǎi duō nián lì shǐ",
+          "id": "Tradisi Nezha Makau telah berlangsung lebih dari tiga ratus tahun."
+        },
+        {
+          "hanzi": "信众在五月十八日为哪吒贺诞。",
+          "pinyin": "xìn zhòng zài wǔ yuè shí bā rì wèi né zhā hè dàn",
+          "id": "Para penganut merayakan hari kelahiran Nezha pada hari kedelapan belas bulan kelima lunar."
+        },
+        {
+          "hanzi": "哪吒神像乘銮舆出巡。",
+          "pinyin": "né zhā shén xiàng chéng luán yú chū xún",
+          "id": "Patung Nezha diarak menggunakan tandu kehormatan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "哪吒太子",
+          "pinyin": "né zhā tài zǐ",
+          "id": "Figur Nezha yang dihormati dalam tradisi."
+        },
+        {
+          "hanzi": "开印仪式",
+          "pinyin": "kāi yìn yí shì",
+          "id": "Ritual pembukaan segel pada awal rangkaian perayaan."
+        },
+        {
+          "hanzi": "飘色巡游",
+          "pinyin": "piāo sè xún yóu",
+          "id": "Prosesi seni arak-arakan dengan tampilan figur yang seolah melayang."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "anak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama adalah 农历五月十八. Di Kuil Nezha dekat reruntuhan St. Paul, rangkaian dimulai pada 五月十六 dengan doa dan pertunjukan 神功戏; pada 五月十七 berlangsung 飘色巡游 di kawasan bersejarah Makau. Sumber tidak menyebut makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《民间信俗（澳门哪吒信俗）》 https://www.ihchina.cn/project_details/15180.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "五月十八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah anak misterius yang kemudian dikenali warga sebagai Nezha merupakan legenda asal-usul Kuil Kuno Nezha di Mong-Há sebagaimana diceritakan sumber. Legenda ini tidak dinyatakan sebagai bukti historis.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行开印仪式",
+          "daerah": "澳门特别行政区柿山哪吒古庙"
+        },
+        {
+          "kegiatan": "举行建醮祈福活动",
+          "daerah": "澳门特别行政区柿山哪吒古庙及大三巴哪吒庙"
+        },
+        {
+          "kegiatan": "恭请哪吒太子神像出殿并上香祭拜",
+          "daerah": "澳门特别行政区柿山哪吒古庙及大三巴哪吒庙"
+        },
+        {
+          "kegiatan": "八人抬着哪吒神像乘銮舆在市区出巡",
+          "daerah": "澳门特别行政区澳门中心城区及历史城区"
+        },
+        {
+          "kegiatan": "男童装扮哪吒随巡游队伍同行",
+          "daerah": "澳门特别行政区柿山及澳门中心城区巡游路线"
+        },
+        {
+          "kegiatan": "举行神功戏酬神并举办飘色巡游",
+          "daerah": "澳门特别行政区大三巴哪吒庙前及澳门历史城区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini mengekspresikan harapan masyarakat akan keselamatan lingkungan dan kesehatan. Sumber juga mengaitkannya dengan nilai keberanian, keteguhan, dan bakti yang diasosiasikan dengan figur Nezha dalam kepercayaan setempat.",
+      "variasi_daerah": "Perayaan utama melibatkan dua kuil di Makau. Kuil Kuno Nezha di Mong-Há menonjolkan upacara pembukaan segel dan prosesi arca, sedangkan kuil dekat reruntuhan St. Paul memiliki rangkaian kegiatan yang dimulai lebih awal, termasuk 神功戏 dan 飘色巡游."
+    }
+  ]
+}
