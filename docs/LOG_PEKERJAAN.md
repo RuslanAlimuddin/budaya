@@ -557,3 +557,30 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit terakhir yang memperbarui batch agar sesuai taksonomi tema resmi: `e868c198ae9a6c11b2475beaa91fc08e0f9f5f01`. Blob final terverifikasi: `7f53d671fcc12c1106c5ae896dbf9d07c082f0c2`.
 - Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
 - Catatan mutu: narasi kepercayaan dan legenda ditandai sebagai keyakinan atau keterangan sumber, bukan fakta empiris yang diverifikasi terpisah. Tidak ada tanggal, makanan, atau detail ritual yang ditambahkan berdasarkan dugaan.
+
+
+## 2026-12-13 — FT Batch 89 (FT-441–FT-445)
+- Setelah persetujuan pengguna, dibuat `FT/batch_89_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`, berisi:
+  - FT-441 民间信俗（延平郡王信俗） — tradisi penghormatan Zheng Chenggong di Xiamen dan Shijing, Nan'an, Fujian.
+  - FT-442 民间信俗（澳门土地信俗） — tradisi penghormatan Dewa Tanah di lingkungan permukiman Makau.
+  - FT-443 民间信俗（岷县青苗会） — ritual 坐床、取水、坐庙 di sebagian desa Kecamatan Suolong, Minxian, Gansu.
+  - FT-444 民间信俗（同心莲花山青苗水会） — ritual 取水、过关、献水 di Gunung Lianhua, Tongxin, Ningxia.
+  - FT-445 民间信俗（澳门哪吒信俗） — tradisi Nezha yang berpusat pada dua kuil di Makau.
+- Sumber primer resmi 中国非物质文化遗产网:
+  - FT-441: https://www.ihchina.cn/project_details/23890.html
+  - FT-442: https://www.ihchina.cn/project_details/23891.html
+  - FT-443: https://www.ihchina.cn/project_details/15177.html
+  - FT-444: https://www.ihchina.cn/project_details/15178.html
+  - FT-445: https://www.ihchina.cn/project_details/15180.html
+- Penanggalan:
+  - FT-441 memakai tanggal_lunar null karena sumber tidak menetapkan satu tanggal lunar baku.
+  - FT-442 memakai 二月初二 sebagai hari 土地诞.
+  - FT-443 memakai tanggal_lunar null karena 坐床 berlangsung 六月初六至十二 dan kegiatan 取水 serta 坐庙 menyusul.
+  - FT-444 memakai tanggal_lunar null karena rangkaian berlangsung 四月十三至十六, dengan 正会 selama tiga hari mulai 四月十五.
+  - FT-445 memakai 五月十八 sebagai hari utama; kegiatan di kuil dekat 大三巴 dimulai 五月十六.
+- Makanan: seluruh entri memakai `makanan_khas: []`. Sumber primer tidak menyebut nama hidangan yang dapat dipastikan sebagai makanan khas; 敬老宴 pada FT-442 disebut sebagai jamuan, tetapi menunya tidak dirinci.
+- Batas identitas dan anti-duplikasi: pencocokan nama dilakukan terhadap daftar induk relasi FT-001–FT-340 serta batch 69–88. Tidak ditemukan kecocokan nama persis. FT-443 岷县青苗会 dan FT-444 同心莲花山青苗水会 sama-sama terkait harapan hujan dan air, tetapi dipertahankan sebagai identitas berbeda karena lokasi, figur/ruang ritual, kalender, dan urutan kegiatan berbeda. Pemeriksaan nama tidak menjamin ketiadaan seluruh kemungkinan relasi semantik.
+- Validasi teknis: JSON berhasil diparse; tepat lima ID berurutan FT-441–FT-445; setiap entri memiliki tiga contoh, tiga kata kunci, dan 5–6 kegiatan dengan lokasi; tema memakai 1–3 nilai dari taksonomi yang disetujui; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama, contoh, dan kata kunci; seluruh entri memiliki sumber resmi. Daftar makanan kosong sesuai standar bukti. Validasi teknis akhir dilakukan setelah koreksi satu properti tambahan yang tidak termasuk skema.
+- Commit pembuatan file: 273d387a755069a8fb07e042c3cb93ba3e5375b8. Commit koreksi skema: ed58036b915724c5b1a9ebd9ccf9caa96e2fa29e.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, daftar induk relasi, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: legenda Nezha dan kisah dua娘娘 pada Minxian ditandai sebagai tradisi/legenda menurut sumber, bukan fakta sejarah terverifikasi. Klaim manfaat ritual air dicatat sebagai kepercayaan peserta, bukan fakta medis.
