@@ -298,3 +298,26 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi teknis pasca-unggah: JSON berhasil diparse; tepat 5 entri dengan ID berurutan FT-381–FT-385; setiap entri memiliki 3 contoh, 3 kata kunci, 4–5 adat/kegiatan dengan daerah; pinyin entri, contoh, dan kata kunci cocok dengan jumlah karakter Hanzi; seluruh sumber tercantum. Satu tema FT-382 disesuaikan agar sesuai daftar tema resmi prompt v2.0.
 - Commit data awal: `c33e9f8a2e9dbbf0c8c73d506777d35f74b1cb6f`; koreksi tema: `10f56e0531f5c212df3e143cab256ed5b9ece5ec`.
 - Catatan mutu: validasi mesin bukan verifikasi independen atas setiap detail budaya. Batch ini belum menjalani evaluasi ahli eksternal. Tidak ada prompt resmi, batch lama, branch `main`, atau repo `mandarin_app` yang diubah.
+
+
+
+## 2026-12-13 — FT Batch 78 (FT-386–390)
+- Setelah persetujuan pengguna atas lima kandidat, dibuat `FT/batch_78_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`:
+  - FT-386 元宵节（泉州闹元宵习俗） — Quanzhou, Fujian.
+  - FT-387 七夕节（郧西七夕） — Yunxi, Hubei.
+  - FT-388 农历二十四节气（壮族霜降节） — komunitas Zhuang di Tiandeng dan wilayah Guangxi terkait.
+  - FT-389 清明节（茅山会船） — Maoshan, Xinghua, Jiangsu.
+  - FT-390 腊八节习俗 — tradisi Kuil Lingyin, Hangzhou, Zhejiang.
+- Sumber primer yang dipakai adalah laman 中国非物质文化遗产网:
+  - FT-386: https://www.ihchina.cn/project_details/15076.html
+  - FT-387: https://www.ihchina.cn/project_details/14930.html
+  - FT-388: https://www.ihchina.cn/project_details/15066.html
+  - FT-389: https://www.ihchina.cn/project_details/14910/
+  - FT-390: https://www.ihchina.cn/art/detail/id/23622.html
+- Penanggalan mengikuti dasar tradisi: FT-386 正月十五; FT-387 七月初七; FT-388 null karena mengikuti istilah matahari 霜降 dan masa sembilan hari sesudahnya; FT-389 null karena 清明 ditentukan oleh istilah matahari (kisaran sekitar 4–6 April); FT-390 腊月初八.
+- Makanan khas hanya diisi jika sumber primer mendukung hubungan hidangan dengan tradisi: FT-386 mencatat 元宵丸 dan 润饼菜; FT-390 mencatat 腊八粥. FT-387, FT-388, dan FT-389 dibiarkan kosong karena bukti yang diperiksa belum cukup untuk menyatakan hidangan tertentu sebagai makanan khas tradisi tersebut. Persembahan 麦饭 pada FT-389 tidak otomatis diperlakukan sebagai makanan khas.
+- Pemeriksaan struktur pasca-unggah: JSON berhasil diparse; lima ID FT-386–FT-390 berurutan; tiap entri memiliki tiga contoh, tiga kata kunci, dan lima kegiatan yang masing-masing mencantumkan daerah; tema seluruhnya memakai 1–3 nilai dari daftar resmi 28 tema; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada nama, contoh, dan kata kunci; semua entri memiliki URL sumber.
+- Satu nilai tema pada FT-390 yang tidak termasuk taksonomi resmi diperbaiki menjadi `moral` sebelum validasi akhir.
+- Commit pembuatan file: `053750fbdd4739704ad2f2c9ed995b62c4a606f5`; commit koreksi tema: `9ded1d3b4d08a9205e68c4de5415c7b76fc347f2`. Blob batch final: `6dc9a9662f8f75b5253dcb3386d81dedd7f76ca8`.
+- Tidak ada perubahan pada prompt resmi, batch sebelumnya, register historis, branch `main`, atau repo `mandarin_app`.
+- Catatan mutu: validasi teknis tidak membuktikan secara independen seluruh rincian budaya; setiap entri tetap dapat diperbaiki bila ditemukan bukti primer baru.
