@@ -408,9 +408,7 @@
         }
       ],
       "tema": [
-        "budaya_tradisi",
-        "agama",
-        "perjalanan"
+        "budaya_tradisi"
       ],
       "tingkat": "menengah",
       "catatan": "Sumber menyebut迎春绕境 berlangsung setiap Festival Musim Semi dan berlangsung tiga hari, tetapi tidak menetapkan satu tanggal lunar tertentu. Karena itu tanggal_lunar null. Dalam ritual请三忠火, rombongan mengunjungi三忠庙 untuk menghormati张巡、许远 dan岳飞. Sumber menyebut persembahan bunga dan teh, tetapi tidak menyebut hidangan khas; teh persembahan tidak dicatat sebagai makanan.",
