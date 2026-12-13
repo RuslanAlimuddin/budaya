@@ -1,0 +1,421 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-396",
+      "kategori": "FT",
+      "hanzi": "庙会（苏州轧神仙庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì sū zhōu yà shén xiān miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kumpul Dewa Suzhou).",
+      "makna": "Tradisi pekan rakyat di kawasan 阊门 dan 福济观, Suzhou, Jiangsu, yang berlangsung pada tanggal empat belas bulan keempat lunar untuk memperingati hari kelahiran Lü Dongbin menurut kepercayaan setempat. Warga datang berdoa, mengunjungi pasar bunga, melihat kerajinan dan pertunjukan rakyat. Kegiatan biasanya berlangsung tiga hari.",
+      "asal_usul": "Sumber resmi mengaitkan tradisi ini dengan kegiatan doa dan penyembuhan pada masa Chunxi Dinasti Song Selatan (1174–1194). Setelahnya, masyarakat membentuk kebiasaan datang ke 福济观 pada tanggal yang sama untuk memperingati Lü Dongbin. Catatan kesinambungan lebih dari 800 tahun berasal dari dokumentasi warisan budaya dan tidak berarti seluruh bentuk acara kini telah ada sejak masa awal.",
+      "contoh": [
+        {
+          "hanzi": "苏州轧神仙庙会每年农历四月十四举行。",
+          "pinyin": "sū zhōu yà shén xiān miào huì měi nián nóng lì sì yuè shí sì jǔ xíng",
+          "id": "Pekan Kumpul Dewa Suzhou diadakan setiap tanggal empat belas bulan keempat lunar."
+        },
+        {
+          "hanzi": "许多居民到福济观烧香祈福。",
+          "pinyin": "xǔ duō jū mín dào fú jì guān shāo xiāng qí fú",
+          "id": "Banyak warga datang ke Kuil Fuji untuk membakar dupa dan memohon berkah."
+        },
+        {
+          "hanzi": "庙会期间，街上有花市和民间表演。",
+          "pinyin": "miào huì qī jiān jiē shàng yǒu huā shì hé mín jiān biǎo yǎn",
+          "id": "Selama pekan kuil terdapat pasar bunga dan pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "轧神仙",
+          "pinyin": "yà shén xiān",
+          "id": "Nama populer pekan rakyat Suzhou yang dikaitkan dengan harapan memperoleh berkah."
+        },
+        {
+          "hanzi": "吕祖",
+          "pinyin": "lǚ zǔ",
+          "id": "Sebutan kehormatan bagi Lü Dongbin."
+        },
+        {
+          "hanzi": "福济观",
+          "pinyin": "fú jì guān",
+          "id": "Kuil Tao di Suzhou yang menjadi pusat tradisi ini."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal utama 四月十四. Pekan kuil biasanya berlangsung tiga hari. Sumber menyebut 天医院 sebagai bagian kegiatan, tetapi tidak merinci metode atau cakupan layanan medis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（苏州轧神仙庙会）》 https://www.ihchina.cn/project_details/15138.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "四月十四",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: masyarakat percaya tanggal empat belas bulan keempat lunar adalah hari kelahiran Lü Dongbin dan ia dapat turun ke dunia untuk memberi petunjuk. Orang datang ke kuil dengan harapan memperoleh berkah, terhindar dari penyakit, dan mendapatkan keberuntungan. Ini adalah kepercayaan rakyat, bukan fakta sejarah yang dapat dibuktikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "到福济观进香，举行纪念吕祖的祈福仪式",
+          "daerah": "江苏省苏州市阊门及福济观一带"
+        },
+        {
+          "kegiatan": "举行吕祖醮祈福仪式，祈求平安",
+          "daerah": "江苏省苏州市阊门及福济观一带"
+        },
+        {
+          "kegiatan": "中医药界举行祭祀活动，并设有传统医疗服务",
+          "daerah": "江苏省苏州市轧神仙庙会会场"
+        },
+        {
+          "kegiatan": "举办花市，展示民间手工技艺并售卖地方小吃",
+          "daerah": "江苏省苏州市阊门及福济观一带"
+        },
+        {
+          "kegiatan": "民间文艺队伍进行巡游和表演",
+          "daerah": "江苏省苏州市阊门及福济观一带"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perayaan ini memadukan keyakinan rakyat, harapan akan kesehatan, dan kehidupan sosial kota. Pasar serta pertunjukan menjadikannya ruang perjumpaan dan pewarisan budaya.",
+      "variasi_daerah": "Tradisi ini khas kawasan 阊门 dan 福济观 di Suzhou; unsur peringatan Lü Dongbin dan pasar rakyatnya tidak mewakili semua pekan kuil di Jiangsu."
+    },
+    {
+      "id": "FT-397",
+      "kategori": "FT",
+      "hanzi": "庙会（赶茶场）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì gǎn chá chǎng",
+      "arti_harfiah": "Pekan kuil (mengunjungi pasar teh).",
+      "makna": "Tradisi pekan kuil dan pasar teh di kawasan 玉山, Kabupaten Pan'an, Zhejiang. Pusat sejarahnya 玉山古茶场 di Desa Matang. Ada dua musim: 春社 pada 正月十五 dan 秋社 pada 十月十五. Selain penghormatan kepada dewa pelindung teh, warga berdagang teh dan barang lain serta menyaksikan pertunjukan rakyat.",
+      "asal_usul": "Sumber resmi menyebut 玉山古茶场 dibangun pada masa Song dan diperbaiki pada masa Qianlong Dinasti Qing. Kisah lokal menyebut Xu Xun dari Dinasti Jin membantu perkembangan produksi dan pemasaran teh; masyarakat kemudian menghormatinya sebagai 茶神. Dua musim pekan kuil berkembang bersama perdagangan teh. Kisah Xu Xun dicatat sebagai penuturan asal-usul setempat.",
+      "contoh": [
+        {
+          "hanzi": "玉山茶农在春社期间来到古茶场。",
+          "pinyin": "yù shān chá nóng zài chūn shè qī jiān lái dào gǔ chá chǎng",
+          "id": "Petani teh Yushan datang ke pasar teh kuno selama perayaan Musim Semi."
+        },
+        {
+          "hanzi": "秋社时，人们带着茶叶和货物赶集。",
+          "pinyin": "qiū shè shí rén men dài zhe chá yè hé huò wù gǎn jí",
+          "id": "Saat perayaan Musim Gugur, orang membawa teh dan barang dagangan ke pasar."
+        },
+        {
+          "hanzi": "庙会期间还有传统民间艺术表演。",
+          "pinyin": "miào huì qī jiān hái yǒu chuán tǒng mín jiān yì shù biǎo yǎn",
+          "id": "Selama pekan kuil juga ada pertunjukan seni rakyat tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "赶茶场",
+          "pinyin": "gǎn chá chǎng",
+          "id": "Tradisi pekan kuil dan pasar teh di Yushan."
+        },
+        {
+          "hanzi": "春社",
+          "pinyin": "chūn shè",
+          "id": "Pekan kuil musim semi pada tanggal lima belas bulan pertama lunar."
+        },
+        {
+          "hanzi": "秋社",
+          "pinyin": "qiū shè",
+          "id": "Pekan kuil musim gugur pada tanggal lima belas bulan kesepuluh lunar."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "uang"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Memiliki dua tanggal tahunan: 春社 pada 正月十五 dan 秋社 pada 十月十五. Karena satu entri mencakup dua periode, tanggal_lunar diisi null. Sumber mencatat perdagangan teh dan obat-obatan, tetapi tidak merinci makanan khas.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（赶茶场）》 https://www.ihchina.cn/project_details/15123.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: Xu Xun dikenang masyarakat Yushan karena dianggap berjasa membantu produksi teh dan membuka jalur pemasarannya. Masyarakat menghormatinya sebagai 茶神. Ini adalah kisah lokal yang dicatat sumber, bukan bukti tunggal sejarah perdagangan teh.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在春社期间举行社戏表演",
+          "daerah": "浙江省磐安县玉山镇"
+        },
+        {
+          "kegiatan": "悬挂灯笼并迎龙灯，部分灯彩呈亭阁形态",
+          "daerah": "浙江省磐安县玉山镇"
+        },
+        {
+          "kegiatan": "秋社时携带茶叶和货物到古茶场交易",
+          "daerah": "浙江省磐安县玉山镇马塘村玉山古茶场"
+        },
+        {
+          "kegiatan": "举行三十六行等民间艺术表演",
+          "daerah": "浙江省磐安县玉山镇"
+        },
+        {
+          "kegiatan": "表演叠罗汉和抬八仙等传统节目",
+          "daerah": "浙江省磐安县玉山镇"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menghubungkan penghormatan keagamaan dengan kerja pertanian dan perdagangan. Dua musim pekan kuil memperlihatkan peran ritual, pertukaran barang, dan seni rakyat dalam kehidupan masyarakat teh.",
+      "variasi_daerah": "赶茶场 berpusat di 玉山, Pan'an, terutama 玉山古茶场 di Desa Matang. 春社 dan 秋社 adalah dua musim pasar setempat, bukan festival yang mewakili seluruh Zhejiang."
+    },
+    {
+      "id": "FT-398",
+      "kategori": "FT",
+      "hanzi": "庙会（佛山祖庙庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì fó shān zǔ miào miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Leluhur Foshan).",
+      "makna": "Perayaan rakyat di Kuil Leluhur Foshan, Guangdong, yang terutama berkaitan dengan hari kelahiran 北帝. Puncaknya berlangsung pada 三月初三. Kegiatan mencakup penghormatan di kuil, arak-arakan 北帝, pertunjukan untuk dewa, serta rangkaian kegiatan ritual dan budaya lain pada beberapa tanggal sepanjang tahun.",
+      "asal_usul": "Dokumentasi resmi menyebut 北帝诞庙会 sebagai kegiatan budaya rakyat di Delta Sungai Mutiara. Perayaan Kuil Leluhur Foshan dicatat memiliki sejarah panjang dan skala besar. Kegiatan rakyat berkembang kembali setelah masa reformasi dan keterbukaan. Sumber tidak menetapkan satu tahun pendirian pasti untuk seluruh bentuk perayaan.",
+      "contoh": [
+        {
+          "hanzi": "佛山祖庙在农历三月初三举行北帝诞庆典。",
+          "pinyin": "fó shān zǔ miào zài nóng lì sān yuè chū sān jǔ xíng běi dì dàn qìng diǎn",
+          "id": "Kuil Leluhur Foshan mengadakan perayaan hari kelahiran Beidi pada tanggal tiga bulan ketiga lunar."
+        },
+        {
+          "hanzi": "信众到祖庙肃拜，祈求平安。",
+          "pinyin": "xìn zhòng dào zǔ miào sù bài qí qiú píng ān",
+          "id": "Para umat datang ke Kuil Leluhur untuk memberi hormat dan memohon keselamatan."
+        },
+        {
+          "hanzi": "北帝巡游是庙会的重要活动之一。",
+          "pinyin": "běi dì xún yóu shì miào huì de zhòng yào huó dòng zhī yī",
+          "id": "Arak-arakan Beidi merupakan salah satu kegiatan penting dalam pekan kuil."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "北帝诞",
+          "pinyin": "běi dì dàn",
+          "id": "Perayaan hari kelahiran Beidi yang menjadi inti pekan kuil."
+        },
+        {
+          "hanzi": "北帝巡游",
+          "pinyin": "běi dì xún yóu",
+          "id": "Prosesi arak-arakan Beidi."
+        },
+        {
+          "hanzi": "演戏酬神",
+          "pinyin": "yǎn xì chóu shén",
+          "id": "Pementasan untuk menghormati atau berterima kasih kepada dewa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Hari utama 三月初三. Sumber juga mencatat kegiatan terkait pada 正月初一至十五, setiap 初一 dan 十五, 二月十五, 八月十五, serta 九月初九. Tanggal tambahan adalah kalender kegiatan kuil, bukan tanggal utama 北帝诞.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（佛山祖庙庙会）》 https://www.ihchina.cn/project_details/15127.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "三月初三",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus yang dijelaskan rinci pada sumber utama. Uraian dibatasi pada tradisi peringatan 北帝诞 dan kegiatan ritual yang terdokumentasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "信众进入祖庙肃拜，举行祭祀和祈福仪式",
+          "daerah": "广东省佛山市祖庙"
+        },
+        {
+          "kegiatan": "举行北帝巡游，形成节庆队伍",
+          "daerah": "广东省佛山市祖庙及周边街区"
+        },
+        {
+          "kegiatan": "演戏酬神，以戏曲表演参与庆典",
+          "daerah": "广东省佛山市祖庙"
+        },
+        {
+          "kegiatan": "举行烧大爆等传统庆祝活动",
+          "daerah": "广东省佛山市祖庙"
+        },
+        {
+          "kegiatan": "在正月、二月、八月和九月举行相关祭祀活动",
+          "daerah": "广东省佛山市祖庙"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Perayaan menyatukan penghormatan keagamaan dengan hiburan dan partisipasi masyarakat. Arak-arakan dan pertunjukan publik memperkuat kebersamaan serta identitas budaya warga Foshan.",
+      "variasi_daerah": "北帝诞 dikenal di Delta Sungai Mutiara, tetapi sumber menempatkan Kuil Leluhur Foshan sebagai tradisi yang paling lama dan berpengaruh. Prosesi Foshan tidak mewakili semua perayaan Beidi di Guangdong."
+    },
+    {
+      "id": "FT-399",
+      "kategori": "FT",
+      "hanzi": "庙会（武当山庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì wǔ dāng shān miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Gunung Wudang).",
+      "makna": "Tradisi keagamaan dan kegiatan rakyat yang berkembang dari ziarah ke Gunung Wudang, Shiyan, Hubei. Ada dua periode: 腊月二十三 hingga 三月十六 tahun berikutnya, serta 九月初一 hingga 九月初十. Puncak paling ramai dikaitkan dengan 三月初三 dan 九月初九. Kegiatan meliputi ziarah, ritual Tao, seni rakyat, seni bela diri Wudang, dan atraksi lampu.",
+      "asal_usul": "Sumber resmi menyebut tradisi berkembang dari 朝山进香, perjalanan mendaki gunung untuk berziarah dan membakar dupa. Sumber mencatat awalnya pada akhir Han Timur, berkembang pada masa Song, dan ramai pada masa Ming dan Qing. Periodisasi ini merupakan catatan dokumentasi resmi, bukan kepastian bahwa seluruh bentuk kegiatan kini tidak berubah sejak masa awal.",
+      "contoh": [
+        {
+          "hanzi": "许多信众在庙会期间上武当山进香。",
+          "pinyin": "xǔ duō xìn zhòng zài miào huì qī jiān shàng wǔ dāng shān jìn xiāng",
+          "id": "Banyak umat naik ke Gunung Wudang untuk berziarah dan membakar dupa."
+        },
+        {
+          "hanzi": "道士在庙会期间举行斋醮法事。",
+          "pinyin": "dào shì zài miào huì qī jiān jǔ xíng zhāi jiào fǎ shì",
+          "id": "Para pendeta Tao mengadakan ritual zhai dan jiao."
+        },
+        {
+          "hanzi": "游客还可以观看武当武术表演。",
+          "pinyin": "yóu kè hái kě yǐ guān kàn wǔ dāng wǔ shù biǎo yǎn",
+          "id": "Pengunjung juga dapat menyaksikan seni bela diri Wudang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "朝山进香",
+          "pinyin": "cháo shān jìn xiāng",
+          "id": "Perjalanan ziarah ke gunung suci untuk berdoa dan membakar dupa."
+        },
+        {
+          "hanzi": "斋醮",
+          "pinyin": "zhāi jiào",
+          "id": "Rangkaian ritual Tao yang mencakup doa, persembahan, dan upacara."
+        },
+        {
+          "hanzi": "武当武术",
+          "pinyin": "wǔ dāng wǔ shù",
+          "id": "Tradisi seni bela diri yang dikaitkan dengan Gunung Wudang."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dua rentang waktu: 腊月二十三至次年三月十六 dan 九月初一至九月初十. Karena ada dua periode dan satu rentang lintas tahun, tanggal_lunar diisi null. Dua puncak utama disebut 三月初三 dan 九月初九.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（武当山庙会）》 https://www.ihchina.cn/project_details/15125",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sumber utama tidak menyajikan satu legenda asal-usul sebagai narasi tunggal. Penjelasan dibatasi pada catatan bahwa pekan kuil berkembang dari tradisi ziarah dan penghormatan keagamaan di Gunung Wudang.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "信众结伴朝山进香，沿山路前往宫观朝拜",
+          "daerah": "湖北省十堰市武当山地区"
+        },
+        {
+          "kegiatan": "举行小启朝和大启朝等道教斋醮法事",
+          "daerah": "湖北省十堰市武当山各宫观"
+        },
+        {
+          "kegiatan": "开展民间艺术活动和传统表演",
+          "daerah": "湖北省十堰市武当山地区"
+        },
+        {
+          "kegiatan": "举办武当武术擂台比赛或武术展示",
+          "daerah": "湖北省十堰市武当山地区"
+        },
+        {
+          "kegiatan": "登山踏青、观灯览胜并欣赏礼花表演",
+          "daerah": "湖北省十堰市武当山景区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ziarah dan ritual memperlihatkan hubungan antara keyakinan, disiplin spiritual, dan penghormatan terhadap alam yang dianggap suci. Seni dan bela diri memperluas fungsi pekan kuil sebagai ruang pewarisan budaya Wudang.",
+      "variasi_daerah": "武当山庙会 memiliki dua periode tahunan dan berpusat di Gunung Wudang, Shiyan, Hubei. Praktik ziarah, ritual Tao, dan pertunjukan lokal ini khas kawasan Wudang."
+    },
+    {
+      "id": "FT-400",
+      "kategori": "FT",
+      "hanzi": "庙会（当阳关陵庙会）",
+      "hanzi_tradisional": null,
+      "pinyin": "miào huì dāng yáng guān líng miào huì",
+      "arti_harfiah": "Pekan kuil (Pekan Kuil Guanling di Dangyang).",
+      "makna": "Tradisi rakyat yang diselenggarakan berkala di Kuil Guanling, Dangyang, Hubei. Pusat perayaannya adalah penghormatan kepada Guan Yu, tokoh sejarah zaman Tiga Kerajaan yang kemudian dihormati dalam budaya rakyat. Pekan kuil berlangsung pada musim semi atau musim gugur; sumber tidak menetapkan tanggal lunar tetap. Kegiatan mencakup upacara penghormatan, pertunjukan 当阳杀故事, hiburan rakyat, pemenuhan nazar, dan pasar kuil.",
+      "asal_usul": "Sumber resmi menghubungkan tradisi pemujaan Guan Yu di Dangyang dengan ingatan masyarakat terhadap tempat kematian dan pemakamannya. Sumber mengutip catatan lokal masa Qing tentang makam, kuil, dan upacara penghormatan berkala. Catatan itu memberi dasar historis bagi tradisi pemujaan, tetapi tidak membuktikan bahwa bentuk pekan kuil sekarang tidak berubah sejak masa Tiga Kerajaan.",
+      "contoh": [
+        {
+          "hanzi": "当阳关陵庙会在春季或秋季举行。",
+          "pinyin": "dāng yáng guān líng miào huì zài chūn jì huò qiū jì jǔ xíng",
+          "id": "Pekan Kuil Guanling di Dangyang diadakan pada musim semi atau musim gugur."
+        },
+        {
+          "hanzi": "人们到关陵祭祀关羽。",
+          "pinyin": "rén men dào guān líng jì sì guān yǔ",
+          "id": "Orang-orang datang ke Kuil Guanling untuk menghormati Guan Yu."
+        },
+        {
+          "hanzi": "庙会上还有戏曲和民间娱乐活动。",
+          "pinyin": "miào huì shàng hái yǒu xì qǔ hé mín jiān yú lè huó dòng",
+          "id": "Pekan kuil juga menampilkan opera tradisional dan hiburan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "关陵",
+          "pinyin": "guān líng",
+          "id": "Kompleks makam dan kuil Guan Yu di Dangyang."
+        },
+        {
+          "hanzi": "关公",
+          "pinyin": "guān gōng",
+          "id": "Sebutan kehormatan bagi Guan Yu dalam tradisi rakyat."
+        },
+        {
+          "hanzi": "许愿还愿",
+          "pinyin": "xǔ yuàn huán yuàn",
+          "id": "Memohon melalui nazar dan kembali memenuhinya setelah permohonan dianggap terkabul."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber hanya menyebut pekan kuil diadakan pada musim semi atau musim gugur; tidak ada hari atau bulan lunar tertentu. Tanggal_lunar diisi null dan tidak diganti dengan tanggal perayaan Guan Yu dari daerah lain.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《庙会（当阳关陵庙会）》 https://www.ihchina.cn/project_details/15135/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus dalam sumber utama. Tradisi dijelaskan melalui penghormatan kepada Guan Yu dan catatan sejarah lokal mengenai makam serta kuilnya; kisah populer yang tidak dirinci sumber tidak ditambahkan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "举行祭祀关公的仪式，表达对关羽的纪念和敬仰",
+          "daerah": "湖北省当阳市关陵"
+        },
+        {
+          "kegiatan": "演出关戏，当地称为当阳杀故事",
+          "daerah": "湖北省当阳市关陵庙会"
+        },
+        {
+          "kegiatan": "开展民间娱乐活动，吸引周边居民参与",
+          "daerah": "湖北省当阳市关陵及周边地区"
+        },
+        {
+          "kegiatan": "信众到关陵许愿，并在认为愿望实现后还愿",
+          "daerah": "湖北省当阳市关陵"
+        },
+        {
+          "kegiatan": "举办庙市，形成节期交易和交往空间",
+          "daerah": "湖北省当阳市关陵周边"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghormatan kepada Guan Yu memperlihatkan bagaimana ingatan sejarah berkembang menjadi identitas dan praktik budaya. Pertemuan umat, pertunjukan, dan pasar menjadi ruang bersama untuk menjaga hubungan sosial lintas wilayah.",
+      "variasi_daerah": "当阳关陵庙会 berlangsung khusus di Kuil Guanling, Dangyang, Hubei. Pemujaan Guan Yu dan pertunjukan 当阳杀故事 tidak mewakili semua perayaan Guan Yu di Tiongkok."
+    }
+  ]
+}
