@@ -288,3 +288,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Commit data: `5d387ea5a9c17c423e931afeae58a2cf8301bcc2`. Blob file: `0d4d31a593b7a791175d3703f7aa9752456c992c`.
 - Tidak ada prompt resmi, batch terdahulu, register historis, branch `main`, atau repo `mandarin_app` yang diubah.
 - Status: Batch 76 dibuat dan lolos validasi teknis dasar. Validasi teknis tidak menggantikan verifikasi isi independen menyeluruh.
+
+
+## 2026-12-13 — FT Batch 77 (FT-381–385) dibuat
+- Setelah persetujuan pengguna atas daftar revisi, dibuat `FT/batch_77_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Lima entri: FT-381 元宵节（辽西朱碌科黄河阵）; FT-382 元宵节（抡花）; FT-383 元宵节（上坂关公灯）; FT-384 元宵节（永昌县卍字灯俗）; FT-385 元宵节（闽台东石灯俗）.
+- Dasar sumber utama adalah laman proyek resmi 中国非物质文化遗产网 untuk masing-masing tradisi. Uraian membedakan riwayat yang dicatat dari legenda populer, menyebut wilayah secara eksplisit, dan tidak mengarang makanan khas; `makanan_khas` dibiarkan kosong karena sumber primer yang digunakan tidak menetapkan makanan lokal khusus untuk kelima tradisi.
+- Penanggalan: FT-381 dan FT-385 memakai `tanggal_lunar: null` karena rangkaian berlangsung beberapa hari; FT-382, FT-383, dan FT-384 menggunakan `正月十五` sesuai dokumentasi.
+- Validasi teknis pasca-unggah: JSON berhasil diparse; tepat 5 entri dengan ID berurutan FT-381–FT-385; setiap entri memiliki 3 contoh, 3 kata kunci, 4–5 adat/kegiatan dengan daerah; pinyin entri, contoh, dan kata kunci cocok dengan jumlah karakter Hanzi; seluruh sumber tercantum. Satu tema FT-382 disesuaikan agar sesuai daftar tema resmi prompt v2.0.
+- Commit data awal: `c33e9f8a2e9dbbf0c8c73d506777d35f74b1cb6f`; koreksi tema: `10f56e0531f5c212df3e143cab256ed5b9ece5ec`.
+- Catatan mutu: validasi mesin bukan verifikasi independen atas setiap detail budaya. Batch ini belum menjalani evaluasi ahli eksternal. Tidak ada prompt resmi, batch lama, branch `main`, atau repo `mandarin_app` yang diubah.
