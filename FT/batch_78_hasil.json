@@ -1,0 +1,441 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-386",
+      "kategori": "FT",
+      "hanzi": "元宵节（泉州闹元宵习俗）",
+      "hanzi_tradisional": null,
+      "pinyin": "yuán xiāo jié ( quán zhōu nào yuán xiāo xí sú )",
+      "arti_harfiah": "Festival Lentera (adat perayaan Festival Lentera di Quanzhou).",
+      "makna": "泉州闹元宵习俗 adalah rangkaian adat Festival Lentera di Quanzhou, Fujian. Perayaan ini bukan satu pertunjukan tunggal, melainkan gabungan kegiatan keagamaan, arak-arakan lampion, kunjungan antarkelompok, permainan rakyat, dan kegiatan hiburan yang berlangsung di berbagai komunitas. Dokumentasi warisan budaya menyebut tradisi seperti mengarak dan memajang lampion, parade 妆人, teka-teki lampion, serta kegiatan penghormatan kepada dewa pelindung. Bentuk dan urutan kegiatan dapat berbeda menurut lingkungan dan komunitas setempat.",
+      "asal_usul": "Catatan resmi menghubungkan praktik Festival Lentera Quanzhou dengan sejarah kota pelabuhan dan kehidupan keagamaan masyarakat setempat. Salah satu riwayat yang dikutip mengaitkan perkembangan tradisi dengan傅实 pada masa Tang akhir, tetapi keterangan tersebut merupakan narasi asal-usul dalam dokumentasi tradisi dan tidak perlu diperlakukan sebagai tanggal pasti terbentuknya seluruh adat yang kini dikenal. Perayaan berkembang melalui gabungan kegiatan kuil, organisasi lingkungan, dan partisipasi warga.",
+      "contoh": [
+        {
+          "hanzi": "正月十五，泉州街头挂满了花灯。",
+          "pinyin": "zhēng yuè shí wǔ ， quán zhōu jiē tóu guà mǎn le huā dēng",
+          "id": "Pada hari kelima belas bulan pertama lunar, jalan-jalan di Quanzhou dipenuhi lampion."
+        },
+        {
+          "hanzi": "许多家庭一起出门看灯会。",
+          "pinyin": "xǔ duō jiā tíng yì qǐ chū mén kàn dēng huì",
+          "id": "Banyak keluarga pergi bersama untuk melihat perayaan lampion."
+        },
+        {
+          "hanzi": "人们猜灯谜，也欣赏民间表演。",
+          "pinyin": "rén men cāi dēng mí ， yě xīn shǎng mín jiān biǎo yǎn",
+          "id": "Orang-orang menebak teka-teki lampion dan menikmati pertunjukan rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "闹元宵",
+          "pinyin": "nào yuán xiāo",
+          "id": "Merayakan Festival Lentera dengan kegiatan meriah dan partisipasi masyarakat."
+        },
+        {
+          "hanzi": "妆人",
+          "pinyin": "zhuāng rén",
+          "id": "Bentuk parade atau arak-arakan dengan peserta yang didandani sebagai tokoh tertentu dalam tradisi setempat."
+        },
+        {
+          "hanzi": "听香",
+          "pinyin": "tīng xiāng",
+          "id": "Praktik ramalan rakyat dengan menafsirkan ucapan atau petunjuk yang didengar setelah melakukan ritual membakar dupa."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Perayaan utama berlangsung pada 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Rangkaian kegiatan dapat dimulai sebelum malam puncak dan berbeda antarlingkungan di Quanzhou. Sumber resmi mencatat 元宵丸 dan 润饼菜 dalam konteks adat setempat; keduanya dimasukkan sebagai hidangan yang disebut sumber, bukan diasumsikan mewakili seluruh Fujian.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《元宵节（泉州闹元宵习俗）》 https://www.ihchina.cn/project_details/15076.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer yang dicatat dalam uraian tradisi menghubungkan asal-usul kegiatan Quanzhou dengan riwayat傅实 pada masa Tang akhir. Kisah tersebut merupakan riwayat tradisi yang dikutip dalam dokumentasi, bukan bukti bahwa semua bentuk kegiatan sekarang telah ada dalam bentuk yang sama sejak masa itu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "悬挂、赠送、观赏和提灯游行，形成街巷间的灯彩活动",
+          "daerah": "福建省泉州市各社区"
+        },
+        {
+          "kegiatan": "举行妆人巡游，由装扮者参与节庆队伍",
+          "daerah": "福建省泉州市"
+        },
+        {
+          "kegiatan": "设置灯谜供民众猜射，结合节庆娱乐与文字游戏",
+          "daerah": "福建省泉州市各灯会场所"
+        },
+        {
+          "kegiatan": "举行敬公等地方性祭祀活动，表达对地方守护神的敬意",
+          "daerah": "福建省泉州市相关社区"
+        },
+        {
+          "kegiatan": "部分民众依地方习俗进行听香等民间祈问活动",
+          "daerah": "福建省泉州市部分社区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "元宵丸",
+          "pinyin": "yuán xiāo wán",
+          "id": "Bola-bola manis berbahan tepung beras ketan yang dikaitkan dengan perayaan Festival Lentera di Quanzhou.",
+          "daerah": "福建省泉州市"
+        },
+        {
+          "hanzi": "润饼菜",
+          "pinyin": "rùn bǐng cài",
+          "id": "Hidangan gulungan kulit tipis berisi aneka sayuran dan bahan pelengkap yang disebut dalam adat Festival Lentera Quanzhou.",
+          "daerah": "福建省泉州市"
+        }
+      ],
+      "makna_filosofis": "Perayaan ini mempertemukan keluarga dan warga dalam ruang publik melalui cahaya, permainan, ritual, serta pertunjukan. Keragaman kegiatan memperlihatkan hubungan antara identitas lingkungan, penghormatan keagamaan, dan kegembiraan bersama.",
+      "variasi_daerah": "Rangkaian Quanzhou memiliki bentuk parade 妆人, kegiatan 敬公 dan 听香, serta hidangan lokal yang disebut dalam dokumentasi. Hal ini tidak boleh digeneralisasi sebagai satu-satunya bentuk Festival Lentera di Fujian atau Tiongkok."
+    },
+    {
+      "id": "FT-387",
+      "kategori": "FT",
+      "hanzi": "七夕节（郧西七夕）",
+      "hanzi_tradisional": null,
+      "pinyin": "qī xī jié ( yún xī qī xī )",
+      "arti_harfiah": "Festival Qixi (perayaan Qixi di Yunxi).",
+      "makna": "郧西七夕 adalah tradisi perayaan Qixi yang diwariskan di Kabupaten Yunxi, Hubei, terutama di kawasan lembah sungai 汉江、天河 dan 金钱河. Inti ritualnya adalah 请七姐, yakni menyambut figur 七姐 yang diasosiasikan dengan kisah Gadis Penenun. Rangkaian utama terbagi menjadi 请、问、送: menyambut, mengajukan permohonan atau pertanyaan, lalu mengantar kembali. Di samping ritual tersebut terdapat kegiatan memohon keterampilan, membuat makanan ritual, mengamati bintang, serta pergaulan muda-mudi.",
+      "asal_usul": "Tradisi Yunxi berkembang dari perpaduan kepercayaan rakyat tentang 七姐, kisah 牛郎织女, dan praktik memohon keterampilan pada malam Qixi. Dokumentasi resmi menerangkan hubungan tradisi dengan lingkungan sungai serta kehidupan sosial masyarakat setempat. Penjelasan mengenai 天河 sebagai asal nama atau hubungannya dengan tradisi lain harus dibaca sebagai narasi budaya dan hipotesis yang dikutip, bukan kesimpulan sejarah yang sudah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "七月初七，村民举行请七姐的仪式。",
+          "pinyin": "qī yuè chū qī ， cūn mín jǔ xíng qǐng qī jiě de yí shì",
+          "id": "Pada hari ketujuh bulan ketujuh lunar, warga mengadakan ritual menyambut Qijie."
+        },
+        {
+          "hanzi": "姑娘们祈求心灵手巧。",
+          "pinyin": "gū niang men qí qiú xīn líng shǒu qiǎo",
+          "id": "Para gadis memohon agar memiliki pikiran cekatan dan keterampilan tangan."
+        },
+        {
+          "hanzi": "仪式结束后，大家送七姐回天河。",
+          "pinyin": "yí shì jié shù hòu ， dà jiā sòng qī jiě huí tiān hé",
+          "id": "Setelah upacara selesai, semua orang mengantar Qijie kembali ke Tianhe."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "请七姐",
+          "pinyin": "qǐng qī jiě",
+          "id": "Ritual menyambut figur 七姐 dalam tradisi Qixi Yunxi."
+        },
+        {
+          "hanzi": "乞巧",
+          "pinyin": "qǐ qiǎo",
+          "id": "Permohonan agar memperoleh keterampilan, terutama kecakapan tangan dan pekerjaan rumah tangga dalam tradisi lama."
+        },
+        {
+          "hanzi": "盛七水",
+          "pinyin": "chéng qī shuǐ",
+          "id": "Kegiatan mengambil atau menampung air pada hari Qixi yang dipercaya memiliki khasiat khusus dalam kepercayaan rakyat setempat."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "cinta",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi inti berlangsung 七月初七, sehingga tanggal_lunar ditetapkan 七月初七. Praktik terdokumentasi di kawasan lembah 汉江、天河 dan 金钱河 di Kabupaten Yunxi, Hubei. Keterangan tentang hubungan天河 dengan tradisi Jepang atau 万叶集 merupakan hipotesis yang dikutip oleh sumber, bukan fakta asal-usul yang telah terbukti.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《七夕节（郧西七夕）》 https://www.ihchina.cn/project_details/14930.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: kisah 牛郎织女 menceritakan pertemuan tahunan seorang penggembala dan Gadis Penenun di atas Jembatan Magpie. Kisah ini menjadi latar simbolis Qixi, sedangkan ritual 请七姐 di Yunxi memiliki bentuk lokal tersendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "按请、问、送三个阶段举行请七姐仪式",
+          "daerah": "湖北省十堰市郧西县汉江、天河和金钱河流域"
+        },
+        {
+          "kegiatan": "举行乞巧活动，祈求获得灵巧的手艺",
+          "daerah": "湖北省十堰市郧西县"
+        },
+        {
+          "kegiatan": "依地方信俗盛七水，并进行染指甲等节日活动",
+          "daerah": "湖北省十堰市郧西县部分村落"
+        },
+        {
+          "kegiatan": "制作巧食、举行贺牛生日等与牛郎织女传说相关的活动",
+          "daerah": "湖北省十堰市郧西县"
+        },
+        {
+          "kegiatan": "观星、放河灯，并保留葡萄架下听夜话等地方习俗",
+          "daerah": "湖北省十堰市郧西县部分社区"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini memadukan harapan akan kecakapan, doa untuk kehidupan yang baik, dan kisah kasih 牛郎织女. Tahapan menyambut, bertanya, dan mengantar 七姐 juga memperlihatkan struktur ritual yang memperkuat identitas komunitas.",
+      "variasi_daerah": "郧西七夕 menonjolkan ritual 请七姐 tiga tahap serta sejumlah adat sungai dan komunitas. Bentuknya berbeda dari perayaan Qixi di wilayah lain yang lebih menekankan pembuatan benda keterampilan atau pertemuan pasangan."
+    },
+    {
+      "id": "FT-388",
+      "kategori": "FT",
+      "hanzi": "农历二十四节气（壮族霜降节）",
+      "hanzi_tradisional": null,
+      "pinyin": "nóng lì èr shí sì jié qì ( zhuàng zú shuāng jiàng jié )",
+      "arti_harfiah": "Dua Puluh Empat Istilah Matahari dalam Kalender Agraris (Festival Shuangjiang masyarakat Zhuang).",
+      "makna": "壮族霜降节 adalah perayaan masyarakat Zhuang di wilayah Tiandeng dan sejumlah kabupaten sekitarnya di Guangxi yang berlangsung dalam masa sembilan hari setelah istilah matahari 霜降. Perayaan ini berkaitan dengan budaya padi, ungkapan syukur atas hasil panen, penghormatan kepada tokoh sejarah Wa Shi (瓦氏夫人), serta kegiatan sosial seperti nyanyian rakyat, pertunjukan, perdagangan, kunjungan, dan olahraga tradisional. Nama resmi proyek warisan budaya menempatkannya sebagai bagian dari kategori 农历二十四节气, tetapi tanggal pelaksanaannya mengikuti istilah matahari, bukan satu tanggal lunar tetap.",
+      "asal_usul": "Perayaan ini tumbuh dari kehidupan agraris masyarakat Zhuang dan penghormatan lokal kepada 瓦氏夫人, tokoh perempuan dari sejarah Guangxi yang dikenang dalam tradisi setempat. Unsur syukur panen dan kegiatan komunal berpadu dengan penghormatan sejarah. Riwayat spesifik mengenai pembentukan festival harus dibedakan dari kisah penghormatan kepada tokoh tersebut; sumber resmi terutama mendokumentasikan praktik dan makna sosialnya.",
+      "contoh": [
+        {
+          "hanzi": "霜降后的九天里，村寨举行霜降节活动。",
+          "pinyin": "shuāng jiàng hòu de jiǔ tiān lǐ ， cūn zhài jǔ xíng shuāng jiàng jié huó dòng",
+          "id": "Selama sembilan hari setelah Shuangjiang, desa-desa mengadakan kegiatan Festival Shuangjiang."
+        },
+        {
+          "hanzi": "人们唱山歌，感谢丰收。",
+          "pinyin": "rén men chàng shān gē ， gǎn xiè fēng shōu",
+          "id": "Orang-orang menyanyikan lagu rakyat pegunungan untuk mengungkapkan syukur atas panen."
+        },
+        {
+          "hanzi": "节日期间还有文艺表演和体育比赛。",
+          "pinyin": "jié rì qī jiān hái yǒu wén yì biǎo yǎn hé tǐ yù bǐ sài",
+          "id": "Selama festival juga ada pertunjukan seni dan pertandingan olahraga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "霜降",
+          "pinyin": "shuāng jiàng",
+          "id": "Istilah matahari ke-18 dalam sistem 二十四节气, saat cuaca di belahan utara mulai semakin dingin."
+        },
+        {
+          "hanzi": "瓦氏夫人",
+          "pinyin": "wǎ shì fū rén",
+          "id": "Tokoh perempuan dalam sejarah Guangxi yang dihormati dalam ingatan budaya lokal."
+        },
+        {
+          "hanzi": "山歌",
+          "pinyin": "shān gē",
+          "id": "Lagu rakyat yang dinyanyikan dalam tradisi masyarakat kawasan pegunungan di Tiongkok selatan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal_lunar wajib null karena perayaan ditentukan oleh istilah matahari 霜降, bukan hari tetap kalender lunar Tiongkok. Di Tiandeng, Daxin, Debao, Jingxi, dan Napo, kegiatan berlangsung dalam sembilan hari setelah 霜降; karena itu tanggal Masehi bergeser dari tahun ke tahun. Kisaran kalendernya umumnya akhir Oktober hingga awal November, tetapi tanggal tahunan harus dihitung dari kalender jieqi tahun terkait.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《农历二十四节气（壮族霜降节）》 https://www.ihchina.cn/project_details/15066.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar akhir Oktober–awal November (sembilan hari setelah 霜降; bergeser tiap tahun)",
+      "asal_usul_legenda": "Versi populer: kisah penghormatan kepada 瓦氏夫人 menjadi salah satu landasan ingatan sejarah dan ritual dalam perayaan masyarakat Zhuang setempat. Penghormatan ini merupakan tradisi budaya; rincian kisah kepahlawanan tidak boleh disamakan dengan penjelasan tunggal tentang asal festival.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在霜降节期间举行祭祀和纪念瓦氏夫人的活动",
+          "daerah": "广西壮族自治区天等县及周边壮族社区"
+        },
+        {
+          "kegiatan": "通过山歌和民间歌唱表达谢意、交流情感",
+          "daerah": "广西壮族自治区天等县、大新县"
+        },
+        {
+          "kegiatan": "组织民间文艺表演、走访和节庆集市",
+          "daerah": "广西壮族自治区天等县、德保县、靖西市、那坡县"
+        },
+        {
+          "kegiatan": "举行篮球、拔河等群众体育活动",
+          "daerah": "广西壮族自治区天等县及周边地区"
+        },
+        {
+          "kegiatan": "结合稻作生产周期表达对自然和丰收的感恩",
+          "daerah": "广西壮族自治区天等县壮族村寨"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Festival ini menegaskan hubungan masyarakat agraris dengan siklus alam dan hasil kerja bersama. Penghormatan kepada 瓦氏夫人 menghubungkan rasa syukur panen dengan ingatan sejarah dan identitas masyarakat Zhuang.",
+      "variasi_daerah": "Perayaan terutama terdokumentasi di Tiandeng dan beberapa kabupaten di Guangxi, dengan kegiatan yang dapat berbeda menurut desa. Tidak semua komunitas Zhuang merayakan festival ini dengan susunan kegiatan yang sama."
+    },
+    {
+      "id": "FT-389",
+      "kategori": "FT",
+      "hanzi": "清明节（茅山会船）",
+      "hanzi_tradisional": null,
+      "pinyin": "qīng míng jié ( máo shān huì chuán )",
+      "arti_harfiah": "Festival Qingming (pertemuan dan arak-arakan perahu Maoshan).",
+      "makna": "茅山会船 adalah tradisi peringatan dan pertemuan perahu di kawasan Maoshan, Xinghua, Jiangsu, yang dilaksanakan dalam rangka 清明节. Komunitas perahu dari desa-desa berkumpul dan mendayung menuju lokasi makam atau medan pertempuran lama untuk melakukan penghormatan. Rangkaian dapat mencakup persembahan, upacara mengenang orang yang gugur, perlombaan atau demonstrasi perahu di perairan, serta pertunjukan pada malam hari. Tradisi ini berbeda dari 溱潼会船 meskipun keduanya memiliki latar sejarah dan kawasan budaya yang berdekatan.",
+      "asal_usul": "Dokumentasi resmi menyebut tradisi ini telah berlangsung lebih dari delapan abad dan menghubungkannya dengan ingatan masyarakat terhadap peperangan di kawasan Xinghua. Sumber mengisahkan peristiwa pertempuran pada 1131 di 得胜湖 sebagai latar penghormatan kepada mereka yang gugur. Kisah tersebut harus dipahami sebagai narasi sejarah yang dicatat dalam berkas tradisi; rincian asal-usulnya tidak dianggap terverifikasi secara independen hanya berdasarkan catatan warisan budaya.",
+      "contoh": [
+        {
+          "hanzi": "清明节前，村民开始准备会船。",
+          "pinyin": "qīng míng jié qián ， cūn mín kāi shǐ zhǔn bèi huì chuán",
+          "id": "Sebelum Festival Qingming, warga mulai mempersiapkan pertemuan perahu."
+        },
+        {
+          "hanzi": "各村的船队划向茅山水域。",
+          "pinyin": "gè cūn de chuán duì huá xiàng máo shān shuǐ yù",
+          "id": "Armada perahu dari berbagai desa mendayung menuju perairan Maoshan."
+        },
+        {
+          "hanzi": "人们举行仪式，纪念历史上的遇难者。",
+          "pinyin": "rén men jǔ xíng yí shì ， jì niàn lì shǐ shàng de yù nàn zhě",
+          "id": "Orang-orang mengadakan upacara untuk mengenang para korban dalam sejarah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "茅山会船",
+          "pinyin": "máo shān huì chuán",
+          "id": "Tradisi pertemuan dan kegiatan perahu untuk mengenang sejarah di kawasan Maoshan, Xinghua."
+        },
+        {
+          "hanzi": "祭奠",
+          "pinyin": "jì diàn",
+          "id": "Melakukan upacara penghormatan dan persembahan bagi orang yang telah meninggal."
+        },
+        {
+          "hanzi": "麦饭",
+          "pinyin": "mài fàn",
+          "id": "Hidangan berbahan gandum yang disebut sebagai salah satu persembahan dalam upacara tradisi ini."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tanggal_lunar null karena 清明节 ditentukan oleh istilah matahari 清明, bukan tanggal lunar tetap. Secara umum Qingming jatuh sekitar 4–6 April; tanggal tepat berubah menurut tahun. Di kawasan Maoshan, persiapan dan kegiatan perahu desa dapat dimulai dalam sepuluh hari sebelum Qingming, sedangkan ritual utama berlangsung pada hari Qingming. Jangan menyamakan tradisi ini dengan 溱潼会船.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《清明节（茅山会船）》 https://www.ihchina.cn/project_details/14910/",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "sekitar 4–6 April (tanggal Qingming berubah menurut tahun)",
+      "asal_usul_legenda": "Versi populer: kisah yang dikaitkan dengan pertempuran di 得胜湖 pada 1131 menceritakan penghormatan masyarakat kepada para korban melalui kegiatan perahu dan persembahan. Kisah ini adalah narasi asal-usul yang tercantum dalam dokumentasi tradisi, bukan klaim bahwa semua rinciannya telah diverifikasi secara terpisah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "各村在清明前约十天组织船只，准备参加会船活动",
+          "daerah": "江苏省兴化市茅山及周边村庄"
+        },
+        {
+          "kegiatan": "清明清晨，船队前往旧墓地或历史战场相关地点祭奠",
+          "daerah": "江苏省兴化市茅山地区"
+        },
+        {
+          "kegiatan": "向纪念地点敬献麦饭、酒等祭品",
+          "daerah": "江苏省兴化市茅山地区"
+        },
+        {
+          "kegiatan": "在水面举行船队展示和集体划行活动",
+          "daerah": "江苏省兴化市茅山水域"
+        },
+        {
+          "kegiatan": "夜间举行村社纪念仪式及相关民间表演",
+          "daerah": "江苏省兴化市茅山周边村庄"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pertemuan perahu menjadi sarana mengingat orang-orang yang gugur dan menjaga ingatan sejarah secara kolektif. Kerja sama mendayung juga menegaskan solidaritas antardesa dan tanggung jawab komunitas untuk meneruskan tradisi.",
+      "variasi_daerah": "茅山会船 berpusat di Maoshan, Xinghua, dan memiliki rangkaian penghormatan serta kegiatan perahu sendiri. Ia tidak boleh disamakan dengan 溱潼会船 yang merupakan tradisi perahu lain di kawasan Jiangsu."
+    },
+    {
+      "id": "FT-390",
+      "kategori": "FT",
+      "hanzi": "腊八节习俗",
+      "hanzi_tradisional": null,
+      "pinyin": "là bā jié xí sú",
+      "arti_harfiah": "Adat dan kebiasaan Festival Laba.",
+      "makna": "腊八节习俗 dalam dokumentasi ini berpusat pada tradisi Kuil Lingyin di Hangzhou, Zhejiang. Perayaan berlangsung pada hari kedelapan bulan kedua belas lunar dan paling dikenal melalui penyajian serta pembagian 腊八粥. Di Lingyin, kegiatan mencakup persiapan bahan, proses memasak bertahap, kegiatan keagamaan, dan pembagian bubur kepada masyarakat. Tradisi ini menggabungkan kebiasaan musim dingin, sejarah ritual akhir tahun, dan pengaruh Buddhisme dalam kehidupan masyarakat Hangzhou.",
+      "asal_usul": "Sumber resmi menelusuri latar 腊八节 ke praktik 蜡祭 atau 腊祭 pada masa awal Tiongkok, kemudian mencatat penguatan hubungan tanggal 腊月初八 dengan Buddhisme pada masa dinasti-dinasti awal abad pertengahan. Catatan mengenai 腊八粥 muncul dalam sumber tertulis zaman Song. Kuil Lingyin menghidupkan kembali kegiatan pembagian bubur pada 1978; skala dan pengorganisasiannya berkembang lagi pada 2008. Tahapan sejarah ini dibedakan dari kisah keagamaan yang menjelaskan makna hari tersebut.",
+      "contoh": [
+        {
+          "hanzi": "腊月初八，灵隐寺准备腊八粥。",
+          "pinyin": "là yuè chū bā ， líng yǐn sì zhǔn bèi là bā zhōu",
+          "id": "Pada hari kedelapan bulan kedua belas lunar, Kuil Lingyin menyiapkan bubur Laba."
+        },
+        {
+          "hanzi": "志愿者把热粥分给来访的人们。",
+          "pinyin": "zhì yuàn zhě bǎ rè zhōu fēn gěi lái fǎng de rén men",
+          "id": "Para relawan membagikan bubur hangat kepada orang-orang yang datang berkunjung."
+        },
+        {
+          "hanzi": "一家人也会在这一天喝腊八粥。",
+          "pinyin": "yì jiā rén yě huì zài zhè yì tiān hē là bā zhōu",
+          "id": "Sebuah keluarga juga dapat menikmati bubur Laba pada hari ini."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "腊八粥",
+          "pinyin": "là bā zhōu",
+          "id": "Bubur tradisional yang disantap pada Festival Laba dan biasanya dibuat dari beragam bahan biji-bijian serta kacang-kacangan."
+        },
+        {
+          "hanzi": "腊祭",
+          "pinyin": "là jì",
+          "id": "Ritual persembahan akhir tahun dalam tradisi Tiongkok kuno."
+        },
+        {
+          "hanzi": "灵隐寺",
+          "pinyin": "líng yǐn sì",
+          "id": "Kuil Buddhis bersejarah di Hangzhou yang menjadi pusat kegiatan pembagian bubur Laba dalam tradisi yang didokumentasikan."
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kedermawanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Festival ditetapkan pada 腊月初八, sehingga tanggal_lunar ditulis 腊月初八. Entri ini secara khusus mendokumentasikan praktik di Kuil Lingyin, Hangzhou, bukan seluruh variasi Festival Laba di Tiongkok. Sumber menyebut pembagian bubur skala besar, relawan, sebelas tahap memasak, dan proses sekitar dua setengah jam.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《腊八节习俗》 https://www.ihchina.cn/art/detail/id/23622.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": "腊月初八",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer: dalam tradisi Buddhis, 腊八节 dikaitkan dengan peringatan pencapaian pencerahan Buddha. Kisah keagamaan ini menjadi salah satu penjelasan makna hari tersebut, sedangkan sejarah bubur Laba dan ritual akhir tahun memiliki perkembangan sosial yang lebih luas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在腊月初八举行腊八节相关佛教仪式",
+          "daerah": "浙江省杭州市灵隐寺"
+        },
+        {
+          "kegiatan": "按传统程序挑选、清洗和准备多种腊八粥食材",
+          "daerah": "浙江省杭州市灵隐寺"
+        },
+        {
+          "kegiatan": "经过多道工序熬煮腊八粥，供节日分赠",
+          "daerah": "浙江省杭州市灵隐寺"
+        },
+        {
+          "kegiatan": "由寺院和志愿者向民众及来访者分发腊八粥",
+          "daerah": "浙江省杭州市灵隐寺及其活动服务范围"
+        },
+        {
+          "kegiatan": "通过讲解和节庆活动传播腊八节及腊八粥文化",
+          "daerah": "浙江省杭州市灵隐寺"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "腊八粥",
+          "pinyin": "là bā zhōu",
+          "id": "Bubur Laba dari campuran berbagai bahan biji-bijian dan kacang-kacangan yang disajikan pada hari kedelapan bulan kedua belas lunar.",
+          "daerah": "浙江省杭州市灵隐寺"
+        }
+      ],
+      "makna_filosofis": "Pembagian bubur menekankan kemurahan hati, kepedulian kepada sesama, dan berbagi berkah pada akhir tahun lunar. Praktik ini juga memperlihatkan bagaimana tradisi keagamaan dapat berfungsi sebagai kegiatan pelayanan sosial bagi masyarakat.",
+      "variasi_daerah": "Festival Laba dirayakan di berbagai wilayah Tiongkok dengan variasi bahan bubur dan praktik lokal. Entri ini menyoroti tradisi pembagian 腊八粥 di Kuil Lingyin, Hangzhou; bahan dan skala pembagian di tempat lain dapat berbeda."
+    }
+  ]
+}
