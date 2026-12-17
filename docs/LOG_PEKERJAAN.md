@@ -731,3 +731,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-505: tanggal_lunar null karena agenda doa besar yang terdokumentasi dijadwalkan menurut acara; tidak ditemukan tanggal lunar tahunan yang tetap.
 - Pemeriksaan struktur, jumlah contoh/kata kunci/kegiatan, Hanzi-Pinyin, tema, tanggal, dan sumber dilakukan sebelum publikasi.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — Batch 102 (FT-506–FT-510)
+- Setelah persetujuan pengguna, dibuat `FT/batch_102_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Entri: FT-506 莆田鱼饼蟹球制作技艺; FT-507 顺昌灌蛋制作工艺; FT-508 邵武和平游浆豆腐制作工艺; FT-509 福安穆阳线面制作技艺; FT-510 漳州老菜脯传统制作技艺.
+- Kelima proyek tercantum dalam daftar resmi Pemerintah Provinsi Fujian gelombang kedelapan. Uraian dilengkapi sumber pemerintah provinsi/kabupaten, Fujian Daily, Minbei Daily, Meizhou Daily, dan media lokal.
+- Batas klaim: FT-506 hanya menjelaskan tahap鱼饼 yang didokumentasikan; rincian蟹球 tidak direka. FT-507 membatasi teknik pada pengisian telur bebek tanpa memecahkan kuning telur. FT-508 mengatribusikan cerita sejarah keluarga dan kisah asal-usul浆 kepada sumber/wawancara, bukan fakta independen. FT-509 mencatat perbedaan penghitungan tahapan antarsumber. FT-510 membatasi rincian teknis pada praktik安厚老菜脯 di Pinghe, bukan seluruh Zhangzhou.
+- Semua entri merupakan teknik kuliner, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null.
+- Pemeriksaan awal sebelum unggah: lima ID berurutan FT-506–FT-510; 24 field per entri; tiga contoh; tiga kata kunci; lima kegiatan/adat dengan lokasi; tema sesuai taksonomi.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 102 menunggu verifikasi pasca-unggah.**
