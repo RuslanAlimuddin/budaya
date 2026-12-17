@@ -1,0 +1,512 @@
+{
+  "kategori": "FT",
+  "mode": "MODE ISI",
+  "entri": [
+    {
+      "id": "FT-486",
+      "kategori": "FT",
+      "hanzi": "太平鼓",
+      "hanzi_tradisional": "太平鼓",
+      "pinyin": "tài píng gǔ",
+      "arti_harfiah": "Genderang perdamaian.",
+      "makna": "太平鼓 adalah tradisi musik genderang yang berkembang di kawasan Yuejin, Kecamatan Gaishan, Distrik Cangshan, Fuzhou. Nama lamanya adalah 双蝴蝶. Pertunjukan memadukan genderang, gong, simbal, dan perkusi lain; kini tradisi ini hadir dalam kegiatan budaya dan perayaan masyarakat.",
+      "asal_usul": "Sumber pemerintah Cangshan dan laporan lokal menyebut tradisi ini berasal dari masa Hou Tang pada periode Lima Dinasti dan Sepuluh Kerajaan, serta mengaitkannya dengan genderang komando pasukan kerajaan Min. Narasi lokal menyatakan bahwa musik militer kemudian berubah menjadi musik istana dan pertunjukan masyarakat. Rincian awal ini diperlakukan sebagai sejarah tradisi setempat, bukan fakta yang telah dibuktikan secara independen melalui arsip primer.",
+      "contoh": [
+        {
+          "hanzi": "太平鼓在节庆时演奏。",
+          "pinyin": "tài píng gǔ zài jié qìng shí yǎn zòu",
+          "arti": "Genderang Taiping dimainkan pada perayaan."
+        },
+        {
+          "hanzi": "鼓手按照节奏敲鼓。",
+          "pinyin": "gǔ shǒu àn zhào jié zòu qiāo gǔ",
+          "arti": "Pemain genderang memukul drum mengikuti irama."
+        },
+        {
+          "hanzi": "村民保护传统鼓乐。",
+          "pinyin": "cūn mín bǎo hù chuán tǒng gǔ yuè",
+          "arti": "Warga desa melestarikan musik genderang tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "双蝴蝶",
+          "pinyin": "shuāng hú dié",
+          "arti": "nama lama 太平鼓"
+        },
+        {
+          "hanzi": "锣鼓伴奏",
+          "pinyin": "luó gǔ bàn zòu",
+          "arti": "iringan gong dan genderang"
+        },
+        {
+          "hanzi": "鼓乐传承",
+          "pinyin": "gǔ yuè chuán chéng",
+          "arti": "pewarisan musik genderang"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "太平鼓 tercatat sebagai proyek musik tradisional yang diajukan Distrik Cangshan dalam daftar provinsi Fujian gelombang kedelapan. Nama lamanya adalah 双蝴蝶. Hubungan dengan genderang militer adalah narasi sumber lokal; jangan menyatakan semua unsur musik sekarang berasal langsung dari genderang perang.",
+      "catatan_bunyi": "太平鼓 dibaca tài píng gǔ. 太平 berarti damai atau tenteram, sedangkan 鼓 berarti genderang.",
+      "sumber": [
+        "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202604/t20260403_5304789.htm",
+        "https://www.fzcangshan.gov.cn/xjwz/xxgk/ggwhty/gyxwh/202604/t20260420_5310648.htm",
+        "https://news.fznews.com.cn/fzxw/20240614/5L02L75f71.shtml"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Fuzhou, daftar resmi proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan; mencatat 太平鼓 sebagai musik tradisional dari Cangshan.",
+        "Pemerintah Distrik Cangshan, pengenalan 太平鼓; menjelaskan nama 双蝴蝶 dan narasi asal-usul lokal.",
+        "Fuzhou Daily melalui Fuzhou News, laporan pewarisan 太平鼓 di Yuejin, Gaishan; menjelaskan instrumen pengiring dan latihan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul terpisah yang dipastikan. Narasi hubungan dengan genderang pasukan Min dicatat sebagai sejarah tradisi lokal, bukan legenda yang diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "太平鼓排练",
+          "daerah": "Yuejin, Kecamatan Gaishan, Cangshan, Fuzhou — pemain berlatih pola tabuhan dan koordinasi kelompok."
+        },
+        {
+          "kegiatan": "节庆鼓乐表演",
+          "daerah": "Cangshan, Fuzhou — kelompok tampil dalam kegiatan perayaan dan acara budaya."
+        },
+        {
+          "kegiatan": "锣鼓合奏",
+          "daerah": "Basis pewarisan Yuejin, Cangshan — genderang dipadukan dengan gong dan simbal."
+        },
+        {
+          "kegiatan": "传承教学",
+          "daerah": "Komunitas Yuejin, Cangshan — pemain berpengalaman meneruskan teknik kepada anggota lebih muda."
+        },
+        {
+          "kegiatan": "非遗展示",
+          "daerah": "Distrik Cangshan, Fuzhou — tradisi diperkenalkan melalui pertunjukan dan program pelestarian."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Nama 太平鼓 mengandung harapan akan ketenteraman dan keselamatan. Perubahan fungsi yang diceritakan sumber lokal, dari genderang komando menuju pertunjukan masyarakat, memperlihatkan bagaimana bunyi budaya dapat memperoleh makna sosial baru.",
+      "variasi_daerah": "Entri ini membahas 太平鼓 yang terdokumentasi di Yuejin, Gaishan, Cangshan, Fuzhou. Praktiknya tidak digeneralisasi menjadi semua tradisi genderang di Fujian atau Tiongkok."
+    },
+    {
+      "id": "FT-487",
+      "kategori": "FT",
+      "hanzi": "檀家拳",
+      "hanzi_tradisional": "檀家拳",
+      "pinyin": "tán jiā quán",
+      "arti_harfiah": "Tinju keluarga Tan.",
+      "makna": "檀家拳 adalah aliran bela diri tradisional Nanquan yang diwariskan di Wenzaojing, Kecamatan Tong'an, Kabupaten Yongtai, Fuzhou. Tekniknya dikenal melalui gerak kuat dan cepat, serangan jarak dekat, pengaturan tenaga tubuh, serta rangkaian jurus. Tradisi ini menjadi bagian dari identitas bela diri lokal Yongtai dan diperkenalkan melalui latihan, pertunjukan, serta kegiatan pewarisan.",
+      "asal_usul": "Pemerintah Yongtai mencatat檀家拳 sebagai aliran yang berkembang di Wenzaojing dan menghubungkannya dengan keluarga Tan. Laporan pemerintah tahun 2020 mengaitkan pembentukannya dengan Tan Xingzu pada masa Chenghua Dinasti Ming, yang memadukan teknik militer dan bela diri rakyat. Sumber lokal yang lebih baru juga menyebut akar pada masa Ming dan pewarisan sekitar lima abad. Rincian silsilah yang lebih tua tidak dipastikan dari sumber primer, sehingga entri ini mengutamakan sejarah pewarisan yang terdokumentasi pemerintah daerah.",
+      "contoh": [
+        {
+          "hanzi": "他从小学习檀家拳。",
+          "pinyin": "tā cóng xiǎo xué xí tán jiā quán",
+          "arti": "Sejak kecil ia belajar Tinju Keluarga Tan."
+        },
+        {
+          "hanzi": "师傅正在示范拳法。",
+          "pinyin": "shī fu zhèng zài shì fàn quán fǎ",
+          "arti": "Guru sedang memperagakan teknik bela diri."
+        },
+        {
+          "hanzi": "年轻人参加武术训练。",
+          "pinyin": "nián qīng rén cān jiā wǔ shù xùn liàn",
+          "arti": "Anak muda mengikuti latihan bela diri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "南拳",
+          "pinyin": "nán quán",
+          "arti": "aliran bela diri Nanquan dari Tiongkok selatan"
+        },
+        {
+          "hanzi": "套路",
+          "pinyin": "tào lù",
+          "arti": "rangkaian jurus bela diri"
+        },
+        {
+          "hanzi": "文藻境",
+          "pinyin": "wén zǎo jìng",
+          "arti": "Wenzaojing, kawasan asal tradisi di Yongtai"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kesehatan",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "檀家拳 termasuk proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan dan sebelumnya tercatat sebagai proyek tingkat Kota Fuzhou. Klaim tentang tokoh leluhur yang sangat tua perlu dibedakan dari bukti dokumenter; entri ini tidak menyajikannya sebagai fakta pasti.",
+      "catatan_bunyi": "檀 dibaca tán, bukan dàn. 檀家拳 adalah nama aliran bela diri, bukan istilah umum untuk semua teknik tinju keluarga.",
+      "sumber": [
+        "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202604/t20260403_5304789.htm",
+        "https://www.fuzhou.gov.cn/zgfzzt/ggwhty/whycbh/202011/t20201120_3653533.htm",
+        "https://www.yongtai.gov.cn/xjwz/zwgk/gzdt/bmdt/202502/t20250224_4979923.htm",
+        "https://www.yongtai.gov.cn/xjwz/zwgk/gzdt/bmdt/202410/t20241029_4916495.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Fuzhou, daftar proyek provinsi Fujian gelombang kedelapan; mencatat 檀家拳 sebagai tradisi olahraga bela diri dari Yongtai.",
+        "Pemerintah Kota Fuzhou mengutip instansi kebudayaan Yongtai; menjelaskan status warisan, lokasi Wenzaojing, teknik, dan narasi pembentukan aliran.",
+        "Pemerintah Kabupaten Yongtai, laporan festival budaya rakyat 2025; memaparkan sejarah lokal, pewarisan, dan demonstrasi.",
+        "Pemerintah Kabupaten Yongtai, laporan kegiatan pertukaran dan kompetisi bela diri; mencatat 檀家拳 di antara aliran bela diri lokal."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah keluarga Tan dan leluhur pendiri merupakan bagian dari narasi sejarah pewarisan lokal. Tidak ada legenda supernatural yang digunakan. Tanggal awal dan silsilah lama tidak dipastikan lebih jauh daripada keterangan sumber pemerintah daerah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "檀家拳套路练习",
+          "daerah": "Wenzaojing, Kecamatan Tong'an, Yongtai — pewaris mempraktikkan rangkaian jurus."
+        },
+        {
+          "kegiatan": "武术师徒传习",
+          "daerah": "Yongtai, Fuzhou — teknik diteruskan melalui latihan guru dan murid."
+        },
+        {
+          "kegiatan": "非遗武术展演",
+          "daerah": "Yongtai dan kegiatan budaya Fuzhou — kelompok memperagakan jurus kepada masyarakat."
+        },
+        {
+          "kegiatan": "校园武术教学",
+          "daerah": "Sekolah-sekolah di Yongtai — program pengenalan bela diri tradisional menjadi bagian dari upaya pewarisan."
+        },
+        {
+          "kegiatan": "武术交流比赛",
+          "daerah": "Kawasan kota Yongtai — praktisi mengikuti kegiatan pertukaran dan kompetisi bela diri."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Latihan bela diri menggabungkan ketepatan gerak, pengendalian tenaga, disiplin, dan pengendalian diri. Nilai tersebut merupakan interpretasi pendidikan yang umum dilekatkan pada latihan, bukan klaim bahwa semua perguruan memiliki doktrin filosofis sama.",
+      "variasi_daerah": "檀家拳 secara khusus diwariskan di Wenzaojing, Yongtai. Ia merupakan salah satu dari banyak aliran bela diri lokal Yongtai dan tidak disamakan dengan 虎尊拳, 安海拳, atau aliran Nanquan lain."
+    },
+    {
+      "id": "FT-488",
+      "kategori": "FT",
+      "hanzi": "福建老酒传统酿制技艺",
+      "hanzi_tradisional": "福建老酒傳統釀製技藝",
+      "pinyin": "fú jiàn lǎo jiǔ chuán tǒng niàng zhì jì yì",
+      "arti_harfiah": "Teknik tradisional pembuatan arak beras Fujian.",
+      "makna": "福建老酒传统酿制技艺 adalah teknik tradisional pembuatan 黄酒 (huángjiǔ), minuman fermentasi beras yang dikenal sebagai arak beras Tiongkok. Tradisi Fuzhou yang didokumentasikan menggunakan beras ketan, 红曲 (hóngqū, beras yang difermentasi dengan kapang pembentuk warna merah), serta 药白曲, starter fermentasi putih dengan campuran bahan herbal menurut laporan produsen. Tahapan yang dilaporkan mencakup fermentasi dalam wadah, pemerasan, pemanasan untuk stabilisasi, pengisian wadah, dan pematangan. Formulasi dapat berbeda menurut produsen dan generasi pembuat.",
+      "asal_usul": "Teknik ini berkembang dalam tradisi pembuatan huangjiu Fujian. Laporan Fuzhou tahun 2026 menjelaskan praktik produsen Fujian Laojiu yang menggunakan fermentasi dua jenis starter, 红曲 dan 药白曲, serta pematangan dalam tempayan. Sumber tersebut juga mencatat perubahan teknologi dan penyesuaian proses oleh penerus modern. Karena artikel itu membahas satu tradisi produsen tertentu, rincian dua starter dan jumlah tahap proses tidak dianggap sebagai aturan tunggal seluruh pembuat huangjiu Fujian.",
+      "contoh": [
+        {
+          "hanzi": "福建老酒采用传统工艺酿造。",
+          "pinyin": "fú jiàn lǎo jiǔ cǎi yòng chuán tǒng gōng yì niàng zào",
+          "arti": "Arak beras Fujian dibuat dengan teknik tradisional."
+        },
+        {
+          "hanzi": "酿酒需要控制发酵过程。",
+          "pinyin": "niàng jiǔ xū yào kòng zhì fā jiào guò chéng",
+          "arti": "Pembuatan arak memerlukan pengendalian proses fermentasi."
+        },
+        {
+          "hanzi": "陶坛可以用于陈酿黄酒。",
+          "pinyin": "táo tán kě yǐ yòng yú chén niàng huáng jiǔ",
+          "arti": "Tempayan tanah liat dapat digunakan untuk mematangkan huangjiu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "红曲",
+          "pinyin": "hóng qū",
+          "arti": "beras fermentasi merah yang digunakan sebagai starter atau bahan pengolahan"
+        },
+        {
+          "hanzi": "药白曲",
+          "pinyin": "yào bái qū",
+          "arti": "starter putih berformula herbal menurut tradisi produsen yang dirujuk"
+        },
+        {
+          "hanzi": "陶坛陈酿",
+          "pinyin": "táo tán chén niàng",
+          "arti": "pematangan dalam tempayan tanah liat"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek 福建老酒传统酿制技艺 tercantum dalam daftar provinsi Fujian gelombang kedelapan. Rincian 双曲发酵, lebih dari 40 tahap, dan pematangan lebih dari tiga tahun berasal dari laporan tentang satu produsen Fujian Laojiu pada 2026; rincian ini tidak digeneralisasi ke semua huangjiu Fujian. Huangjiu adalah minuman beralkohol hasil fermentasi, bukan cuka atau bumbu masak, walaupun juga dapat digunakan dalam masakan.",
+      "catatan_bunyi": "老酒 lǎojiǔ secara harfiah berarti arak tua. Dalam penggunaan Fujian, istilah ini merujuk pada huangjiu berbahan beras; pinyin di sini adalah pelafalan Mandarin standar.",
+      "sumber": [
+        "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202604/t20260403_5304789.htm",
+        "https://news.fznews.com.cn/fzyw/20260609/6a2752ab00c72.shtml",
+        "https://rctff.jiangnan.edu.cn/info/1071/2032.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Fuzhou, daftar resmi proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan; mencatat 福建老酒传统酿制技艺.",
+        "Fuzhou Evening News melalui Fuzhou News, wawancara dengan pewaris teknik; menjelaskan bahan, fermentasi dua starter, tahapan, pematangan, dan adaptasi modern pada satu produsen.",
+        "Pusat Penelitian Makanan Fermentasi Tradisional Universitas Jiangnan, artikel 红曲与福建老酒; memberi konteks fungsi dan sejarah umum 红曲 dalam fermentasi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul. Sejarah teknik dijelaskan melalui dokumentasi tradisi fermentasi dan laporan tentang pewaris/produsen, bukan cerita pendiri tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "糯米选料",
+          "daerah": "Fuzhou, Fujian — beras ketan dipilih sebagai bahan dasar menurut praktik produsen yang didokumentasikan."
+        },
+        {
+          "kegiatan": "红曲制备",
+          "daerah": "Fujian — 红曲 disiapkan sebagai salah satu starter fermentasi."
+        },
+        {
+          "kegiatan": "双曲发酵",
+          "daerah": "Produsen 福建老酒 di Fuzhou — fermentasi menggunakan 红曲 dan 药白曲 menurut formulasi produsen."
+        },
+        {
+          "kegiatan": "陶坛陈酿",
+          "daerah": "Fuzhou — sebagian proses pematangan tradisional menggunakan tempayan."
+        },
+        {
+          "kegiatan": "技艺传承展示",
+          "daerah": "Fuzhou — pewaris memperkenalkan teknik pembuatan dan sejarah produk melalui edukasi serta produksi."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Teknik ini memperlihatkan pengetahuan empiris tentang bahan, mikroorganisme, suhu, waktu, dan perubahan musiman. Pewarisan keterampilan menuntut ketelitian dan pengalaman, sementara inovasi proses menunjukkan pelestarian tradisi dapat berjalan bersama pengendalian mutu modern.",
+      "variasi_daerah": "Entri ini merujuk pada proyek 福建老酒 tradisi Fuzhou. Fujian memiliki tradisi huangjiu dan 红曲酒 lain, misalnya di Ningde atau Sanming, dengan bahan starter dan proses yang tidak otomatis sama."
+    },
+    {
+      "id": "FT-489",
+      "kategori": "FT",
+      "hanzi": "福州节气小吃习俗",
+      "hanzi_tradisional": "福州節氣小吃習俗",
+      "pinyin": "fú zhōu jié qì xiǎo chī xí sú",
+      "arti_harfiah": "Kebiasaan kudapan musiman menurut istilah matahari di Fuzhou.",
+      "makna": "福州节气小吃习俗 adalah kebiasaan masyarakat Fuzhou menyantap makanan tertentu mengikuti perubahan musim dan 二十四节气 (èrshí sì jiéqì, 24 istilah matahari dalam kalender tradisional Tiongkok). Contoh yang didokumentasikan meliputi 炊碗糕 pada 春分, 锅边 pada 立夏, 白丸子 pada 立秋, dan 搓米时 menjelang 冬至. Makanan menandai musim sekaligus menghubungkan keluarga, pekerjaan pertanian, doa kesejahteraan, dan pertemuan sosial.",
+      "asal_usul": "Kebiasaan ini tumbuh dari penyesuaian makanan dengan musim, bahan lokal, dan kegiatan keluarga di Fuzhou. Laporan pemerintah kota tahun 2025 menyebut tradisi tersebut telah menjadi proyek warisan budaya takbenda tingkat kota. Laporan itu mengutip catatan adat yang menghubungkan sebagian praktik dengan sejarah lama, tetapi tidak semua makanan memiliki tanggal awal atau asal tunggal yang dapat dipastikan. Entri ini berfokus pada empat contoh yang dijelaskan secara eksplisit oleh sumber setempat.",
+      "contoh": [
+        {
+          "hanzi": "福州人按照节气吃小吃。",
+          "pinyin": "fú zhōu rén àn zhào jié qì chī xiǎo chī",
+          "arti": "Warga Fuzhou menyantap kudapan mengikuti istilah musim."
+        },
+        {
+          "hanzi": "冬至前全家一起搓米时。",
+          "pinyin": "dōng zhì qián quán jiā yì qǐ cuō mǐ shí",
+          "arti": "Menjelang Dongzhi, keluarga bersama-sama membentuk mi-shi."
+        },
+        {
+          "hanzi": "春分时可以蒸碗糕。",
+          "pinyin": "chūn fēn shí kě yǐ zhēng wǎn gāo",
+          "arti": "Saat Chunfen, orang dapat mengukus kue mangkuk."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "二十四节气",
+          "pinyin": "èr shí sì jié qì",
+          "arti": "24 istilah matahari dalam kalender tradisional"
+        },
+        {
+          "hanzi": "应时而食",
+          "pinyin": "yìng shí ér shí",
+          "arti": "makan sesuai musim"
+        },
+        {
+          "hanzi": "搓米时",
+          "pinyin": "cuō mǐ shí",
+          "arti": "membentuk kudapan mi-shi khas Dongzhi di Fuzhou"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "waktu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Kebiasaan yang dibahas mengikuti 节气, yaitu penanda musim berdasarkan posisi matahari, bukan tanggal lunar tetap. Karena itu tanggal_lunar diisi null. Empat contoh berasal dari laporan Fuzhou Daily: 春分炊碗糕, 立夏煮锅边, 立秋吃白丸子, dan 冬至搓米时. Penjelasan mengenai khasiat kesehatan atau perlindungan dari penyakit adalah kepercayaan rakyat setempat, bukan klaim medis.",
+      "catatan_bunyi": "节气 jiéqì berarti istilah musim/matahari. 米时 adalah nama makanan lokal Fuzhou dan pelafalannya dalam sumber ditandai sebagai bunyi setempat; pinyin di sini hanya pendekatan pembacaan Mandarin karakter, bukan transkripsi dialek Fuzhou.",
+      "sumber": [
+        "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202512/t20251221_5259867.htm",
+        "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202604/t20260403_5304789.htm",
+        "https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/msfq/202610/t20261020_5383753.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Fuzhou, laporan 品味福州舌尖上的“节气智慧”; merinci kudapan pada Chunfen, Lixia, Liqiu, dan Dongzhi serta makna keluarga dan pertanian.",
+        "Pemerintah Kota Fuzhou, daftar proyek provinsi Fujian gelombang kedelapan; mencatat 福州节气小吃习俗 sebagai proyek dari Distrik Gulou.",
+        "Pemerintah Kota Fuzhou, laporan kebiasaan Xiaohan; memberi konteks kudapan musiman lain seperti 姜姆丸 dan tradisi makanan musim dingin."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "春分 sekitar 20 Maret; 立夏 sekitar 5 Mei; 立秋 sekitar 7 Agustus; 冬至 sekitar 21–22 Desember (tanggal Gregorian dapat bergeser sedikit tiap tahun).",
+      "asal_usul_legenda": "Tidak ada legenda pendiri yang digunakan. Tradisi dijelaskan sebagai kumpulan adat makanan musiman yang berkembang dalam kehidupan rumah tangga dan masyarakat Fuzhou.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "春分炊碗糕",
+          "daerah": "Kawasan agraris Fuzhou — kue mangkuk dikukus dan dikaitkan dengan harapan panen serta pertumbuhan tanaman."
+        },
+        {
+          "kegiatan": "立夏煮锅边",
+          "daerah": "Fuzhou — 锅边, kudapan berkuah dari adonan beras, disajikan pada awal musim panas dan dapat dilengkapi hasil laut lokal."
+        },
+        {
+          "kegiatan": "立秋吃白丸子",
+          "daerah": "Fuzhou — bola putih berbahan ketan disantap pada sekitar awal musim gugur."
+        },
+        {
+          "kegiatan": "冬至搓米时",
+          "daerah": "Rumah tangga Fuzhou — anggota keluarga membentuk 米时 bersama menjelang Dongzhi dan menyantapnya saat hari perayaan."
+        },
+        {
+          "kegiatan": "冬至祭祖",
+          "daerah": "Sebagian keluarga di Fuzhou — 米时 digunakan dalam persembahan kepada leluhur dan dibagikan kepada kerabat."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "碗糕",
+          "pinyin": "wǎn gāo",
+          "id": "Kue kukus berbahan beras yang dikaitkan dengan Chunfen di Fuzhou.",
+          "daerah": "Fuzhou"
+        },
+        {
+          "hanzi": "锅边",
+          "pinyin": "guō biān",
+          "id": "Kudapan berkuah dari adonan beras, sering disajikan dengan bahan laut.",
+          "daerah": "Fuzhou"
+        },
+        {
+          "hanzi": "白丸子",
+          "pinyin": "bái wán zi",
+          "id": "Bola putih berbahan ketan yang disantap pada 立秋.",
+          "daerah": "Fuzhou"
+        },
+        {
+          "hanzi": "米时",
+          "pinyin": "mǐ shí",
+          "id": "Kudapan bulat dari campuran beras dan ketan untuk tradisi Dongzhi.",
+          "daerah": "Fuzhou"
+        }
+      ],
+      "makna_filosofis": "Kebiasaan ini mencerminkan gagasan 应时而食, yaitu menyesuaikan makanan dengan musim. Makanan menjadi sarana memperkuat ikatan keluarga, menghormati leluhur, dan mengingat hubungan manusia, cuaca, serta siklus pertanian.",
+      "variasi_daerah": "Daftar makanan ini khusus merujuk pada dokumentasi Fuzhou. Kudapan dan makna perayaan di wilayah Fujian lain dapat berbeda; empat contoh ini bukan adat seluruh provinsi atau seluruh Tiongkok."
+    },
+    {
+      "id": "FT-490",
+      "kategori": "FT",
+      "hanzi": "大田赛猪节",
+      "hanzi_tradisional": "大田賽豬節",
+      "pinyin": "dà tián sài zhū jié",
+      "arti_harfiah": "Festival penilaian babi di Datian.",
+      "makna": "大田赛猪节 adalah tradisi masyarakat Kabupaten Datian, Sanming, yang menampilkan babi-babi yang dipelihara untuk persembahan dan penilaian bersama. Sumber pemerintah Sanming menyebut tradisi ini diadakan oleh keturunan keluarga Su pada tanggal 14 bulan pertama lunar untuk mengenang tokoh lokal 苏十万. Babi yang dipersembahkan ditampilkan di depan tempat pemujaan keluarga, kemudian dipilih 猪王 (zhūwáng, babi juara). Tradisi ini juga berkembang menjadi jamuan bersama yang dikenal sebagai 全猪宴.",
+      "asal_usul": "Sumber pemerintah Sanming menyebut 大田赛猪节 bermula pada masa Ming dan dikaitkan dengan penghormatan kepada 苏十万, yang dalam sumber setempat disebut tokoh perlawanan terhadap Yuan. Tradisi diselenggarakan oleh keluarga dan komunitas di wilayah Pingshan, khususnya Neiyang dan Meiyang. Laporan media lokal tahun 2026 menyebut dua desa tersebut mengadakan pertemuan masing-masing dan keduanya dikenal bersama sebagai 大田赛猪节. Kisah tokoh yang dihormati ditulis sebagai narasi sejarah lokal sesuai sumber; rincian biografinya tidak diperluas melampaui dokumentasi yang tersedia.",
+      "contoh": [
+        {
+          "hanzi": "村民在正月十四举行赛猪活动。",
+          "pinyin": "cūn mín zài zhēng yuè shí sì jǔ xíng sài zhū huó dòng",
+          "arti": "Warga mengadakan festival babi pada tanggal empat belas bulan pertama lunar."
+        },
+        {
+          "hanzi": "大家一起评选猪王。",
+          "pinyin": "dà jiā yì qǐ píng xuǎn zhū wáng",
+          "arti": "Semua orang bersama-sama memilih babi juara."
+        },
+        {
+          "hanzi": "节日结束后村民共享全猪宴。",
+          "pinyin": "jié rì jié shù hòu cūn mín gòng xiǎng quán zhū yàn",
+          "arti": "Setelah perayaan, warga menikmati jamuan babi bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "猪王",
+          "pinyin": "zhū wáng",
+          "arti": "babi yang dipilih sebagai juara"
+        },
+        {
+          "hanzi": "全猪宴",
+          "pinyin": "quán zhū yàn",
+          "arti": "jamuan yang menggunakan berbagai bagian babi"
+        },
+        {
+          "hanzi": "苏十万",
+          "pinyin": "sū shí wàn",
+          "arti": "tokoh lokal yang dihormati dalam tradisi ini"
+        }
+      ],
+      "tema": [
+        "hewan",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber pemerintah Sanming menyebut tanggal tradisional 正月十四 (hari ke-14 bulan pertama lunar). Lokasi dan waktu dapat memiliki variasi penyelenggaraan antardesa; laporan 2026 menyebut Neiyang dan Meiyang di Kecamatan Pingshan mengadakan acara masing-masing. Tradisi ini bukan kompetisi peternakan modern dengan standar tunggal, melainkan perayaan komunitas yang memadukan penghormatan kepada tokoh lokal, persembahan, penilaian, dan jamuan.",
+      "catatan_bunyi": "赛猪 sàizhū secara harfiah berarti perlombaan atau penilaian babi. Dalam konteks festival ini, istilah tersebut merujuk pada penampilan dan pemilihan babi unggulan, bukan adu kekuatan hewan.",
+      "sumber": [
+        "https://www.sm.gov.cn/zw/ztzl/xxwltjg/zs_38163/202402/t20240229_2004809.htm",
+        "https://fjsm.wenming.cn/wmsm/202605/t20260515_9244255.shtml",
+        "https://www.datian.gov.cn/xxgk/ggwt/whycbh/202610/t20261015_2326662.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Sanming, pengenalan kegiatan warisan budaya daerah; menjelaskan asal tradisi pada masa Ming, tanggal 正月十四, penghormatan kepada苏十万, pemeliharaan babi, pemilihan猪王, dan jamuan.",
+        "Situs Peradaban Spiritual Sanming yang mengutip Sanming Daily, laporan 2026; menjelaskan pelaksanaan di Neiyang dan Meiyang, Pingshan, serta kaitan dengan jamuan 全猪宴 dan pengakuan provinsi.",
+        "Pemerintah Kabupaten Datian, ringkasan perlindungan warisan budaya takbenda; mencatat 大田赛猪节 sebagai proyek provinsi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "正月十四",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Narasi penghormatan kepada 苏十万 merupakan tradisi sejarah lokal yang dicatat pemerintah dan media Sanming. Entri ini tidak menambahkan cerita heroik atau rincian biografi yang tidak ditopang sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "赛猪会",
+          "daerah": "Desa Neiyang dan Meiyang, Kecamatan Pingshan, Datian — warga membawa babi yang telah dipelihara untuk kegiatan festival."
+        },
+        {
+          "kegiatan": "祠堂前供猪",
+          "daerah": "Tempat pemujaan keluarga Su di kawasan Pingshan, Datian — babi yang telah disiapkan dipersembahkan di depan tempat pemujaan."
+        },
+        {
+          "kegiatan": "评选猪王",
+          "daerah": "Neiyang dan Meiyang, Pingshan — babi unggulan dipilih dan diberi sebutan 猪王."
+        },
+        {
+          "kegiatan": "祭念苏十万",
+          "daerah": "Komunitas Pingshan, Datian — kegiatan dilakukan sebagai penghormatan kepada tokoh lokal 苏十万 menurut narasi setempat."
+        },
+        {
+          "kegiatan": "共享全猪宴",
+          "daerah": "Desa-desa penyelenggara di Pingshan, Datian — keluarga dan warga mengadakan jamuan bersama setelah rangkaian penilaian."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "全猪宴",
+          "pinyin": "quán zhū yàn",
+          "id": "Jamuan khas yang memanfaatkan berbagai bagian babi dan berkembang dalam tradisi lokal Datian.",
+          "daerah": "Pingshan, Datian"
+        },
+        {
+          "hanzi": "孝母蹄膀",
+          "pinyin": "xiào mǔ tí bǎng",
+          "id": "Hidangan kaki babi yang disebut sebagai salah satu sajian khas jamuan lokal.",
+          "daerah": "Datian"
+        },
+        {
+          "hanzi": "母子连心",
+          "pinyin": "mǔ zǐ lián xīn",
+          "id": "Nama hidangan dalam rangkaian jamuan 全猪宴 yang disebut sumber lokal.",
+          "daerah": "Datian"
+        },
+        {
+          "hanzi": "鸿福双全",
+          "pinyin": "hóng fú shuāng quán",
+          "id": "Nama hidangan dalam rangkaian jamuan 全猪宴 yang disebut sumber lokal.",
+          "daerah": "Datian"
+        }
+      ],
+      "makna_filosofis": "Festival ini menggabungkan penghormatan terhadap tokoh yang dikenang masyarakat, solidaritas keluarga, dan jamuan komunal. Pemilihan 猪王 memperlihatkan bagaimana pemeliharaan ternak dapat menjadi bagian dari identitas sosial dan perayaan desa.",
+      "variasi_daerah": "Tradisi ini berada di Kabupaten Datian, terutama desa-desa di Kecamatan Pingshan. Nama 大田赛猪节 mencakup praktik lokal yang dilaksanakan di lebih dari satu desa; bentuk jamuan dan tata pelaksanaan dapat berbeda menurut komunitas penyelenggara."
+    }
+  ]
+}
