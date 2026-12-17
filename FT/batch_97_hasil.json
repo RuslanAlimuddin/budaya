@@ -1,0 +1,465 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-481",
+      "kategori": "FT",
+      "hanzi": "赵珮却金故事",
+      "hanzi_tradisional": "趙珮卻金故事",
+      "pinyin": "zhào pèi què jīn gù shi",
+      "arti_harfiah": "Kisah Zhao Pei menolak pemberian uang.",
+      "makna": "赵珮却金故事 adalah kisah teladan yang diwariskan di Changtai, Zhangzhou, tentang Zhao Pei, seorang pejabat Kabupaten Changtai pada masa Dinasti Ming. Menurut kisah yang dicatat dalam tradisi setempat, warga dua kali mengumpulkan uang sebagai tanda terima kasih ketika ia meninggalkan jabatan, tetapi Zhao Pei menolaknya di Wuliting. Cerita ini menjadi lambang integritas pejabat dan penghormatan masyarakat terhadap pemerintahan yang bersih.",
+      "asal_usul": "Tradisi ini dikaitkan dengan Zhao Pei, seorang pejabat asal Jiaxing yang pernah menjabat sebagai magistrat Changtai pada masa Zhengde Dinasti Ming. Kisah penolakan pemberian uang di Wuliting diwariskan secara lokal dan kemudian diperingati melalui monumen yang dikenal sebagai Quejinting. Penjelasan mengenai tokoh dan peristiwa mengikuti narasi sejarah-budaya lokal; rincian anekdot tetap perlu dibedakan dari dokumentasi arsip primer.",
+      "contoh": [
+        {
+          "hanzi": "百姓敬爱清廉的县令。",
+          "pinyin": "bǎi xìng jìng ài qīng lián de xiàn lìng",
+          "arti": "Warga menghormati magistrat yang bersih."
+        },
+        {
+          "hanzi": "赵珮两次拒绝百姓赠金。",
+          "pinyin": "zhào pèi liǎng cì jù jué bǎi xìng zèng jīn",
+          "arti": "Zhao Pei dua kali menolak uang pemberian warga."
+        },
+        {
+          "hanzi": "却金亭纪念他的廉洁。",
+          "pinyin": "què jīn tíng jì niàn tā de lián jié",
+          "arti": "Paviliun Penolakan Emas mengenang integritasnya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "清正廉洁",
+          "pinyin": "qīng zhèng lián jié",
+          "arti": "bersih dan berintegritas"
+        },
+        {
+          "hanzi": "拒绝赠金",
+          "pinyin": "jù jué zèng jīn",
+          "arti": "menolak pemberian uang"
+        },
+        {
+          "hanzi": "却金亭",
+          "pinyin": "què jīn tíng",
+          "arti": "Paviliun Penolakan Emas"
+        }
+      ],
+      "tema": [
+        "moral",
+        "sifat_watak",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama proyek resmi adalah 赵珮却金故事 dan wilayah pengusulnya Changtai, Zhangzhou. Istilah 却金 berarti menolak uang atau pemberian uang. Sumber lokal menceritakan dua kali penolakan, tetapi entri ini tidak menganggap setiap detail anekdot sebagai bukti arsip yang telah diperiksa secara independen.",
+      "catatan_bunyi": "珮 pèi adalah karakter nama pribadi dan dibaca pèi; jangan menggantinya dengan 佩 dalam penyalinan nama proyek resmi.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://m.sohu.com/a/1036979439_121106994",
+        "https://www.sohu.com/a/505277888_121106994"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencatat 赵珮却金故事 di Changtai.",
+        "Laporan yang mengutip sumber Komite Kebudayaan dan Pariwisata Zhangzhou tentang cerita Zhao Pei dan perlindungan proyek di Wuliting.",
+        "Laporan sejarah-budaya lokal mengenai Zhao Pei, Wuliting, dan narasi penolakan uang."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah dua kali penolakan uang merupakan narasi teladan yang diwariskan masyarakat Changtai. Cerita ini dapat dipelajari sebagai memori moral setempat, sementara rincian historisnya tetap perlu diuji dengan sumber arsip bila hendak dipakai sebagai biografi faktual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "讲述却金故事",
+          "daerah": "Changtai, Zhangzhou, Fujian — kisah Zhao Pei dituturkan sebagai teladan integritas pejabat."
+        },
+        {
+          "kegiatan": "参观五里亭",
+          "daerah": "Wuliting, Changtai, Zhangzhou — pengunjung mengenal lokasi yang dikaitkan dengan cerita penolakan uang."
+        },
+        {
+          "kegiatan": "瞻仰却金亭",
+          "daerah": "Quejinting, Changtai, Zhangzhou — masyarakat mengunjungi monumen peringatan kisah tersebut."
+        },
+        {
+          "kegiatan": "廉洁文化教育",
+          "daerah": "Changtai, Zhangzhou — kisah digunakan dalam kegiatan pendidikan budaya antikorupsi."
+        },
+        {
+          "kegiatan": "地方故事传播",
+          "daerah": "Changtai dan kawasan Zhangzhou — cerita disebarkan melalui bahan budaya dan kegiatan pengenalan sejarah lokal."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Cerita ini menekankan integritas, pengendalian diri, dan kewajiban pejabat untuk tidak mengambil keuntungan dari kedudukannya. Nilai tersebut merupakan pesan moral yang dilekatkan masyarakat pada kisah Zhao Pei.",
+      "variasi_daerah": "Kisah Zhao Pei juga disebut tersebar di wilayah Zhangzhou, Xiamen, Quanzhou, dan Jiaxing. Entri ini berfokus pada versi dan lokasi peringatan di Changtai, bukan menggabungkan seluruh versi daerah menjadi satu teks baku."
+    },
+    {
+      "id": "FT-482",
+      "kategori": "FT",
+      "hanzi": "汀州客家童谣",
+      "hanzi_tradisional": "汀州客家童謠",
+      "pinyin": "tīng zhōu kè jiā tóng yáo",
+      "arti_harfiah": "Nyanyian anak-anak Hakka dari Tingzhou.",
+      "makna": "汀州客家童谣 adalah tradisi sajak dan nyanyian anak-anak masyarakat Hakka di Changting, Longyan, Fujian. Materinya dekat dengan kehidupan sehari-hari anak, termasuk alam, hewan, tumbuhan, pekerjaan, kebiasaan keluarga, dan pengalaman bermain. Bahasa yang ringkas, irama lisan, pengulangan, serta bunyi yang mudah diingat membuatnya dapat diwariskan melalui keluarga dan kegiatan pendidikan. Ada pula versi bertema sejarah lokal yang dinyanyikan dalam kegiatan sekolah.",
+      "asal_usul": "Tradisi ini berkembang dalam komunitas Hakka di kawasan historis Tingzhou dan diwariskan melalui tuturan keluarga serta lingkungan anak-anak. Sumber yang tersedia mendukung keberadaan tradisi dan pemakaiannya di Changting, tetapi tidak membuktikan klaim asal-usul tunggal yang menghubungkannya secara langsung dengan satu teks kuno tertentu. Karena itu, entri ini tidak menetapkan satu pencipta atau tanggal penciptaan.",
+      "contoh": [
+        {
+          "hanzi": "孩子们喜欢唱客家童谣。",
+          "pinyin": "hái zi men xǐ huan chàng kè jiā tóng yáo",
+          "arti": "Anak-anak suka menyanyikan sajak Hakka."
+        },
+        {
+          "hanzi": "童谣描写花草和动物。",
+          "pinyin": "tóng yáo miáo xiě huā cǎo hé dòng wù",
+          "arti": "Sajak anak menggambarkan bunga, tumbuhan, dan hewan."
+        },
+        {
+          "hanzi": "老师带学生学习童谣。",
+          "pinyin": "lǎo shī dài xué shēng xué xí tóng yáo",
+          "arti": "Guru membimbing murid mempelajari sajak anak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "客家童谣",
+          "pinyin": "kè jiā tóng yáo",
+          "arti": "sajak anak Hakka"
+        },
+        {
+          "hanzi": "口头传唱",
+          "pinyin": "kǒu tóu chuán chàng",
+          "arti": "diwariskan melalui tuturan dan nyanyian"
+        },
+        {
+          "hanzi": "儿童生活",
+          "pinyin": "ér tóng shēng huó",
+          "arti": "kehidupan anak-anak"
+        }
+      ],
+      "tema": [
+        "anak",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "童谣 berarti sajak atau nyanyian anak-anak. Beberapa contoh lagu yang dinyanyikan dalam kegiatan pendidikan lokal dapat memiliki tema sejarah modern; hal itu tidak berarti seluruh repertoar tradisional memiliki tema yang sama. Entri ini tidak menyalin lirik panjang yang mungkin memiliki hak cipta atau versi modern.",
+      "catatan_bunyi": "汀州 dibaca Tīngzhōu; 客家 dibaca Kèjiā. Istilah Hakka dalam bahasa Indonesia merujuk pada kelompok dan tradisi bahasa 客家.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.hyyz888.com/ly/2021-07/09/content_30780928.htm",
+        "https://app.xinhuanet.com/news/article.html?articleId=ee4162fe8cdc464484d4b2630aef66be"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencatat 汀州客家童谣 di Changting.",
+        "Laporan Dongnanwang tentang penggunaan dan pengumpulan nyanyian anak Hakka di sekolah Changting; termasuk kegiatan belajar dan pelestarian.",
+        "Xinhua, laporan kegiatan budaya di kota tua Changting yang menampilkan anak-anak melantunkan sajak Hakka."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda penciptaan yang dapat dipastikan. Tradisi ini dipahami sebagai kumpulan sajak lisan yang berkembang dan berubah dalam kehidupan komunitas Hakka.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "家庭传唱",
+          "daerah": "Changting, Longyan, Fujian — orang tua dan anggota keluarga mengenalkan sajak kepada anak."
+        },
+        {
+          "kegiatan": "儿童游戏吟唱",
+          "daerah": "Komunitas Hakka di Changting — anak-anak melantunkan sajak dalam permainan dan pergaulan."
+        },
+        {
+          "kegiatan": "校园教唱",
+          "daerah": "Sekolah-sekolah di Changting — guru membimbing siswa menyanyikan sajak Hakka."
+        },
+        {
+          "kegiatan": "童谣采集整理",
+          "daerah": "Changting County — pendidik dan pegiat budaya menghimpun sajak yang diwariskan masyarakat."
+        },
+        {
+          "kegiatan": "节庆舞台展演",
+          "daerah": "Kota tua Changting, Longyan — anak-anak menampilkan sajak dalam kegiatan budaya dan pertunjukan publik."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Sajak anak membantu menyampaikan bahasa, ingatan, pengetahuan lingkungan, dan hubungan sosial kepada generasi muda. Fungsi pendidikan dan hiburan tersebut dapat berubah sesuai keluarga, komunitas, dan zaman.",
+      "variasi_daerah": "Entri ini merujuk pada tradisi Hakka di Tingzhou/Changting. Sajak Hakka dari daerah lain dapat memakai dialek, kosakata, irama, dan isi yang berbeda."
+    },
+    {
+      "id": "FT-483",
+      "kategori": "FT",
+      "hanzi": "漳州吟诵",
+      "hanzi_tradisional": "漳州吟誦",
+      "pinyin": "zhāng zhōu yín sòng",
+      "arti_harfiah": "Pelaguan pembacaan sastra klasik gaya Zhangzhou.",
+      "makna": "漳州吟诵 adalah tradisi melagukan pembacaan teks klasik dengan pelafalan sastra bahasa Minnan dialek Zhangzhou. Praktik ini berada di antara pembacaan dan nyanyian: intonasi, panjang-pendek bunyi, jeda, dan pola nada membantu mengekspresikan struktur teks serta rima puisi. Tradisi yang didokumentasikan berhubungan dengan pendidikan sekolah swasta tradisional dan pembacaan karya seperti 《诗经》, 《楚辞》, puisi Tang, serta kitab klasik Konfusianisme.",
+      "asal_usul": "Tradisi ini diwariskan melalui lingkungan pendidikan tradisional di kota Zhangzhou. Sumber pemerintah Fujian menghubungkan kesinambungan praktiknya dengan keluarga Wang, terutama Wang Zuoren, yang merekam dan melantunkan teks klasik memakai pelafalan Zhangzhou. Upaya pengumpulan rekaman, transkripsi, penerbitan, dan pengajaran kembali membantu menjaga tradisi tersebut pada masa kini.",
+      "contoh": [
+        {
+          "hanzi": "老师用漳州话吟诵古诗。",
+          "pinyin": "lǎo shī yòng zhāng zhōu huà yín sòng gǔ shī",
+          "arti": "Guru melagukan puisi klasik dengan dialek Zhangzhou."
+        },
+        {
+          "hanzi": "孩子们跟着老师学习吟诵。",
+          "pinyin": "hái zi men gēn zhe lǎo shī xué xí yín sòng",
+          "arti": "Anak-anak mengikuti guru belajar melagukan teks klasik."
+        },
+        {
+          "hanzi": "吟诵保留了地方语音。",
+          "pinyin": "yín sòng bǎo liú le dì fāng yǔ yīn",
+          "arti": "Pelaguan ini mempertahankan pelafalan lokal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "闽南方言",
+          "pinyin": "mǐn nán fāng yán",
+          "arti": "dialek Minnan"
+        },
+        {
+          "hanzi": "古典诗文",
+          "pinyin": "gǔ diǎn shī wén",
+          "arti": "puisi dan teks klasik"
+        },
+        {
+          "hanzi": "传统私塾",
+          "pinyin": "chuán tǒng sī shú",
+          "arti": "sekolah swasta tradisional"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "musik_lagu",
+        "budaya_tradisi"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "吟诵 bukan sekadar membaca keras atau menyanyikan lagu modern. Praktik Zhangzhou memakai pelafalan sastra lokal Minnan untuk membaca teks klasik dengan pola intonasi dan ritme yang diwariskan. Pelafalan dialek dan cara melagukan teks dapat berbeda antarpenutur; contoh Mandarin di sini menjelaskan konteks, bukan menyalin pelafalan Minnan.",
+      "catatan_bunyi": "Pinyin pada judul adalah pembacaan Mandarin atas hanzi: zhāng zhōu yín sòng. Pelafalan tradisi yang sebenarnya menggunakan bunyi sastra dialek Minnan Zhangzhou, bukan pinyin Mandarin.",
+      "sumber": [
+        "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202402/t20240201_6390093.htm",
+        "https://zzpd.fjsen.com/2026-11/09/content_32280376.htm",
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, laporan rinci 漳州吟诵; menjelaskan dialek, sejarah pewarisan, rekaman Wang Zuoren, buku, dan kelas pembelajaran.",
+        "Dongnanwang, laporan 2026 tentang pewarisan 漳州吟诵 dan ciri teknik pembacaan dengan pelafalan Minnan.",
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencatat 漳州吟诵 di Distrik Xiangcheng."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diklaim. Sejarah pewarisan yang tersedia berhubungan dengan tradisi pendidikan, guru, keluarga pelantun, dan upaya dokumentasi modern.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "古诗吟诵",
+          "daerah": "Zhangzhou, Fujian — pelantun membawakan puisi klasik dengan pelafalan sastra dialek Zhangzhou."
+        },
+        {
+          "kegiatan": "私塾传习",
+          "daerah": "Kawasan kota Zhangzhou — tradisi diajarkan dalam lingkungan pendidikan klasik dan sekolah tradisional."
+        },
+        {
+          "kegiatan": "文庙公益教学",
+          "daerah": "Kuil Konfusius Zhangzhou — kelas umum dan kelas anak-anak memperkenalkan pembacaan klasik."
+        },
+        {
+          "kegiatan": "录音整理",
+          "daerah": "Zhangzhou — rekaman pelantun generasi sebelumnya dihimpun, ditranskripsikan, dan disimpan."
+        },
+        {
+          "kegiatan": "师生共同吟诵",
+          "daerah": "Distrik Xiangcheng, Zhangzhou — guru dan murid berlatih bersama dalam kegiatan pendidikan budaya."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara bahasa daerah, ingatan bunyi, pendidikan klasik, dan identitas lokal. Melagukan teks dapat menjadi cara untuk menghayati ritme dan struktur puisi, tetapi tidak menggantikan pemahaman makna teks.",
+      "variasi_daerah": "Dialek Minnan Zhangzhou memiliki perbedaan fonetik dari dialek Quanzhou dan Xiamen. Cara pelafalan dan melagukan teks tidak boleh digeneralisasi ke seluruh wilayah Minnan."
+    },
+    {
+      "id": "FT-484",
+      "kategori": "FT",
+      "hanzi": "漳平畲族山歌",
+      "hanzi_tradisional": "漳平畲族山歌",
+      "pinyin": "zhāng píng shē zú shān gē",
+      "arti_harfiah": "Nyanyian gunung masyarakat She di Zhangping.",
+      "makna": "漳平畲族山歌 adalah tradisi nyanyian rakyat masyarakat She di Zhangping, Longyan, Fujian. Salah satu pusat pewarisannya adalah Desa Shanyang, kawasan Guilin, yang dikenal mempertahankan penggunaan bahasa She, lagu She, dan kebiasaan tradisional. Bentuk penyajiannya mencakup nyanyian solo, berbalasan, dan bersama tanpa iringan alat musik. Isi lagu berkaitan dengan kehidupan, pekerjaan, adat, dan pengalaman komunitas.",
+      "asal_usul": "Tradisi nyanyian ini tumbuh dalam komunitas She di Zhangping dan diwariskan secara lisan. Pemerintah urusan etnis Fujian mendokumentasikan pengumpulan lagu rakyat She, kegiatan kelompok lagu Desa Shanyang, pengajaran bahasa dan lagu di sekolah, serta penampilan pada kegiatan budaya. Sumber tersebut menunjukkan kesinambungan pewarisan, bukan satu pencipta atau satu tanggal awal.",
+      "contoh": [
+        {
+          "hanzi": "畲族村民喜欢唱山歌。",
+          "pinyin": "shē zú cūn mín xǐ huan chàng shān gē",
+          "arti": "Warga desa She senang menyanyikan lagu rakyat."
+        },
+        {
+          "hanzi": "歌手们面对面地对唱。",
+          "pinyin": "gē shǒu men miàn duì miàn de duì chàng",
+          "arti": "Para penyanyi saling berbalasan secara berhadapan."
+        },
+        {
+          "hanzi": "孩子们学习畲语和山歌。",
+          "pinyin": "hái zi men xué xí shē yǔ hé shān gē",
+          "arti": "Anak-anak belajar bahasa She dan lagu rakyat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "畲族民歌",
+          "pinyin": "shē zú mín gē",
+          "arti": "lagu rakyat masyarakat She"
+        },
+        {
+          "hanzi": "无伴奏对唱",
+          "pinyin": "wú bàn zòu duì chàng",
+          "arti": "nyanyian berbalasan tanpa iringan"
+        },
+        {
+          "hanzi": "山羊村",
+          "pinyin": "shān yáng cūn",
+          "arti": "Desa Shanyang"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "山歌 secara harfiah berarti lagu gunung dan merujuk pada tradisi nyanyian rakyat. Sumber resmi Longyan menyebut bentuk solo, berbalasan, dan bersama tanpa iringan untuk proyek Zhangping. Tradisi ini tidak boleh disamakan begitu saja dengan semua tradisi lagu She di provinsi lain.",
+      "catatan_bunyi": "畲族 dibaca Shēzú dalam Mandarin. Pinyin ini adalah pembacaan nama etnis dalam Mandarin, bukan transkripsi bahasa She.",
+      "sumber": [
+        "https://www.longyan.gov.cn/gk/zdlyxxgk/ggwhty/whyc/202604/t20260403_2285086.htm",
+        "https://mzzjt.fujian.gov.cn/xxgk/gzdt/dsdt/fjmz/mzjjfz/202211/t20221104_6038602.htm",
+        "https://www.ihchina.cn/art/detail/id/12418.html",
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Longyan, uraian 漳平畲族山歌; menjelaskan Desa Shanyang, bahasa dan lagu She, serta bentuk solo, duet, dan nyanyian kelompok.",
+        "Departemen Urusan Etnis dan Agama Fujian, laporan pelestarian budaya She di Desa Shanyang, pengumpulan lagu, kelompok nyanyian, pendidikan bahasa dan lagu, serta kegiatan adat.",
+        "China ICH, entri umum 畲族民歌 untuk konteks luas tradisi nyanyian masyarakat She; bukan bukti bahwa semua ragamnya identik dengan Zhangping.",
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencatat proyek di Zhangping."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul khusus yang dinyatakan dalam sumber yang digunakan. Tradisi ini dijelaskan sebagai warisan nyanyian lisan komunitas She.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "独唱山歌",
+          "daerah": "Desa Shanyang, Guilin, Zhangping, Longyan — penyanyi membawakan lagu rakyat secara solo."
+        },
+        {
+          "kegiatan": "畲歌对唱",
+          "daerah": "Desa Shanyang, Zhangping — dua penyanyi atau kelompok saling berbalasan tanpa iringan."
+        },
+        {
+          "kegiatan": "集体齐唱",
+          "daerah": "Komunitas She di Zhangping — warga menyanyikan lagu bersama."
+        },
+        {
+          "kegiatan": "节庆唱歌",
+          "daerah": "Zhangping, Longyan — lagu She ditampilkan dalam perayaan dan kegiatan budaya komunitas."
+        },
+        {
+          "kegiatan": "畲语畲歌教学",
+          "daerah": "Sekolah Guilin, Zhangping — bahasa She dan lagu rakyat diajarkan kepada generasi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Nyanyian rakyat berfungsi sebagai sarana menyimpan bahasa, pengetahuan sosial, dan ingatan komunitas. Melalui nyanyian, generasi muda dapat belajar tentang pekerjaan, adat, serta hubungan antarmanusia.",
+      "variasi_daerah": "Entri ini khusus pada tradisi She di Zhangping, terutama Desa Shanyang. Lagu She di daerah lain dapat berbeda dalam bahasa, melodi, repertoar, dan konteks pertemuan."
+    },
+    {
+      "id": "FT-485",
+      "kategori": "FT",
+      "hanzi": "新店腰鼓",
+      "hanzi_tradisional": "新店腰鼓",
+      "pinyin": "xīn diàn yāo gǔ",
+      "arti_harfiah": "Genderang pinggang Xindian.",
+      "makna": "新店腰鼓 adalah tradisi tari genderang pinggang yang berkembang di Xindian, Distrik Jin'an, Fuzhou, Fujian. Tradisi ini berakar pada masa awal Republik Rakyat Tiongkok, ketika tim kerja reformasi tanah yang datang dari wilayah utara memperkenalkan genderang pinggang kepada perempuan setempat melalui kegiatan malam dan pendidikan masyarakat. Pertunjukan kemudian berkembang menjadi kegiatan budaya, olahraga, dan penampilan kelompok perempuan, dengan perpaduan gaya gerak yang disebut memadukan kekuatan utara dan kelembutan selatan.",
+      "asal_usul": "Menurut dokumentasi pemerintah Distrik Jin'an dan laporan kebudayaan setempat, genderang pinggang diperkenalkan oleh tim kerja reformasi tanah pada masa awal Republik Rakyat Tiongkok. Pengajaran genderang juga menjadi ruang partisipasi perempuan dalam kegiatan masyarakat. Pada perkembangan berikutnya, gerak dasar yang menyerupai langkah Yangge dipadukan dengan gaya lokal; pada 2003 Xindian memperoleh pengakuan sebagai kampung seni rakyat genderang pinggang Tiongkok, dan tradisi ini kemudian masuk daftar warisan budaya takbenda tingkat kota dan provinsi.",
+      "contoh": [
+        {
+          "hanzi": "新店妇女表演腰鼓。",
+          "pinyin": "xīn diàn fù nǚ biǎo yǎn yāo gǔ",
+          "arti": "Perempuan Xindian menampilkan genderang pinggang."
+        },
+        {
+          "hanzi": "鼓点跟着舞步变化。",
+          "pinyin": "gǔ diǎn gēn zhe wǔ bù biàn huà",
+          "arti": "Ketukan genderang berubah mengikuti langkah tari."
+        },
+        {
+          "hanzi": "她们在节日里一起跳舞。",
+          "pinyin": "tā men zài jié rì lǐ yì qǐ tiào wǔ",
+          "arti": "Mereka menari bersama pada hari perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "腰鼓表演",
+          "pinyin": "yāo gǔ biǎo yǎn",
+          "arti": "pertunjukan genderang pinggang"
+        },
+        {
+          "hanzi": "秧歌步",
+          "pinyin": "yāng gē bù",
+          "arti": "langkah tari Yangge"
+        },
+        {
+          "hanzi": "妇女队伍",
+          "pinyin": "fù nǚ duì wǔ",
+          "arti": "kelompok perempuan"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "anak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "腰鼓 adalah genderang yang diikat di pinggang dan dimainkan sambil bergerak. Sumber lokal menempatkan awal perkembangan tradisi Xindian pada masa awal Republik Rakyat Tiongkok, sehingga entri ini tidak menyebutnya sebagai tari kuno. Unsur gerak dan formasi dapat berubah dari masa ke masa; daftar gerak tidak dianggap sebagai koreografi baku tunggal.",
+      "catatan_bunyi": "腰鼓 dibaca yāogǔ. 腰 berarti pinggang dan 鼓 berarti genderang. Nama Xindian ditulis 新店 dan dibaca Xīndiàn.",
+      "sumber": [
+        "https://www.fzja.gov.cn/xjwz/zwgk/zfxxgkzdgz/ggwhty/bhmlhssml/201810/t20181016_2635365.htm",
+        "https://m.fznews.com.cn/jinan/20260402/yu2NF6q9J5.shtml",
+        "https://www.fuzhou.gov.cn/zgfzzt/ggwhty/whycbh/202604/t20260403_5304789.htm",
+        "https://www.fzja.gov.cn/xjwz/zwgk/gzdt/jadt/202301/t20230104_4515804.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Distrik Jin'an, uraian daftar perlindungan warisan budaya takbenda yang mencatat 新店腰鼓 sebagai proyek tingkat distrik.",
+        "今日晋安, laporan sejarah dan perkembangan 新店腰鼓; menjelaskan pengenalan genderang oleh tim kerja reformasi tanah dan partisipasi perempuan.",
+        "Pemerintah Kota Fuzhou, daftar proyek baru tingkat provinsi gelombang kedelapan; mencatat 新店腰鼓 di Jin'an.",
+        "Pemerintah Distrik Jin'an, laporan pengakuan tingkat kota serta ciri gerak dan gaya pertunjukan 新店腰鼓."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diklaim. Sumber mengaitkan perkembangan tradisi ini dengan kegiatan sosial dan kebudayaan pada masa awal Republik Rakyat Tiongkok.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "腰鼓击打",
+          "daerah": "Xindian, Distrik Jin'an, Fuzhou — penari memainkan genderang yang diikat di pinggang sambil bergerak."
+        },
+        {
+          "kegiatan": "秧歌步表演",
+          "daerah": "Xindian, Jin'an, Fuzhou — langkah dasar yang menyerupai Yangge dipadukan ke dalam koreografi lokal."
+        },
+        {
+          "kegiatan": "妇女集体舞",
+          "daerah": "Komunitas Xindian, Fuzhou — kelompok perempuan menampilkan tari genderang secara bersama."
+        },
+        {
+          "kegiatan": "节庆巡游",
+          "daerah": "Kota Fuzhou dan kawasan Xindian — kelompok genderang tampil dalam perayaan dan kegiatan seremonial."
+        },
+        {
+          "kegiatan": "社区健身活动",
+          "daerah": "Xindian, Jin'an, Fuzhou — latihan genderang menjadi kegiatan budaya, rekreasi, dan kebugaran masyarakat."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini memperlihatkan bagaimana kegiatan seni dapat membuka ruang partisipasi perempuan, memperkuat kebersamaan, dan menghubungkan pengaruh budaya dari utara dengan lingkungan lokal Fuzhou. Makna tersebut merupakan pembacaan sosial atas sejarah perkembangannya.",
+      "variasi_daerah": "Entri ini merujuk pada gaya genderang pinggang Xindian di Jin'an. Tradisi ini tidak identik dengan semua bentuk 腰鼓 di Shaanbei atau daerah lain; perkembangan lokalnya membentuk gaya gerak dan penampilan tersendiri."
+    }
+  ]
+}
