@@ -909,3 +909,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan mesin setelah unggah: JSON berhasil diparse; lima ID berurutan; seluruh entri memiliki tepat 24 field; jumlah contoh, kata kunci, kegiatan, makanan, serta jumlah karakter Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan lulus pemeriksaan.
 - Commit awal batch: `4aefe77b4b94a84d87174d5a64e9d17e0248879b`; revisi sumber dan catatan wilayah: `81c0f5580e3027aec8557519ac333a05924c4e67`. Pemeriksaan mesin tidak menggantikan kurasi manual atas nuansa bahasa dan rincian teknis.
 - Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — Batch 118 FT-586–FT-590 dibuat
+- Dibuat `FT/batch_118_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival` setelah pengguna menyetujui kelima kandidat.
+- FT-586 藏族矿植物颜料制作技艺 — pigmen mineral dan tumbuhan Tibet, Lhasa dan wilayah Tibet.
+- FT-587 万安罗盘制作技艺 — pembuatan kompas tradisional Wan'an, Xiuning, Anhui.
+- FT-588 蒙古族马具制作技艺 — perlengkapan berkuda Mongol, Horqin Left Rear Banner, Mongolia Dalam.
+- FT-589 制扇技艺（王星记扇） — pembuatan kipas Wang Xingji, Hangzhou, Zhejiang.
+- FT-590 剧装戏具制作技艺 — kostum dan perlengkapan panggung opera Beijing.
+- Sumber utama kelima entri adalah halaman proyek dan daftar kerajinan resmi 中国非物质文化遗产网. Setiap entri memuat 24 field, tiga contoh, tiga kata kunci, lima kegiatan daerah, dan dua makanan khas wilayah sebagai konteks.
+- Validasi struktur dan kesesuaian jumlah Hanzi/Pinyin dilakukan setelah unggah; hasil rinci dicatat setelah pemeriksaan selesai.
