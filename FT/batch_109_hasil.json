@@ -1,0 +1,443 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-541",
+      "kategori": "FT",
+      "hanzi": "昆曲",
+      "hanzi_tradisional": "崑曲",
+      "pinyin": "kūn qǔ",
+      "arti_harfiah": "Opera Kunshan.",
+      "makna": "昆曲 (Kūnqǔ) adalah bentuk opera tradisional Tiongkok yang berkembang dari wilayah Kunshan, dekat Suzhou, Jiangsu. Seni ini memadukan nyanyian dengan melodi khas, pelafalan puitis, gerak tari, akting, serta unsur akrobatik. Repertoarnya dikenal melalui cerita sejarah dan sastra, sementara teknik vokal dan geraknya menuntut latihan panjang.",
+      "asal_usul": "UNESCO mengaitkan perkembangan Kunqu dengan Kunshan di Provinsi Jiangsu. Bentuk ini berkembang sejak masa Dinasti Ming dan kemudian memberi pengaruh pada sejumlah tradisi opera Tiongkok. Uraian ini tidak menetapkan satu pencipta tunggal karena perkembangan Kunqu berlangsung melalui kontribusi banyak seniman dan kelompok.",
+      "contoh": [
+        {
+          "hanzi": "昆曲唱腔优美细腻。",
+          "pinyin": "kūn qǔ chàng qiāng yōu měi xì nì",
+          "arti": "Gaya nyanyian Kunqu indah dan halus."
+        },
+        {
+          "hanzi": "演员练习水袖动作。",
+          "pinyin": "yǎn yuán liàn xí shuǐ xiù dòng zuò",
+          "arti": "Aktor berlatih gerakan lengan kostum berselendang panjang."
+        },
+        {
+          "hanzi": "这出戏讲述古代故事。",
+          "pinyin": "zhè chū xì jiǎng shù gǔ dài gù shì",
+          "arti": "Pertunjukan ini menceritakan kisah zaman dahulu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "水磨腔",
+          "pinyin": "shuǐ mó qiāng",
+          "arti": "gaya vokal Kunqu yang lembut dan mengalir"
+        },
+        {
+          "hanzi": "曲牌",
+          "pinyin": "qǔ pái",
+          "arti": "pola melodi yang menjadi dasar komposisi"
+        },
+        {
+          "hanzi": "折子戏",
+          "pinyin": "zhé zi xì",
+          "arti": "satu bagian pilihan dari opera panjang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO memasukkan Kunqu ke Proklamasi Karya Agung Warisan Lisan dan Takbenda pada 2001, kemudian ke Representative List pada 2008. Tradisi ini dikenal karena perpaduan musik, sastra, tari, dan akting. Istilah 水磨腔 merujuk pada gaya vokal yang mengalir dan terolah halus; praktik pementasan dapat berbeda menurut kelompok dan repertoar.",
+      "catatan_bunyi": "昆曲 kūnqǔ terdiri dari dua suku kata. Dalam pelafalan Mandarin, 曲 pada nama seni ini dibaca qǔ, bukan qū.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/kun-qu-opera-00004"
+      ],
+      "sumber_ref": [
+        "UNESCO: perkembangan di Kunshan, ciri musik dan pertunjukan, serta sejarah pencantuman."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian yang dipakai. Asal-usul dijelaskan berdasarkan keterangan sejarah dan wilayah perkembangan yang dicatat UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "学习昆曲唱腔",
+          "daerah": "江苏省昆山市 — mempelajari teknik vokal Kunqu."
+        },
+        {
+          "kegiatan": "练习水袖身段",
+          "daerah": "江苏省苏州市 — melatih gerakan lengan kostum."
+        },
+        {
+          "kegiatan": "排演传统折子戏",
+          "daerah": "江苏省及各地昆曲院团 — berlatih repertoar bagian pilihan."
+        },
+        {
+          "kegiatan": "师徒传授表演技艺",
+          "daerah": "中国各地昆曲传习机构 — pewarisan keterampilan melalui guru dan murid."
+        },
+        {
+          "kegiatan": "欣赏昆曲演出",
+          "daerah": "江苏省昆山市 — menyaksikan pementasan dalam konteks daerah asal."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kunqu memperlihatkan hubungan erat antara puisi, musik, gerak, dan penghayatan tokoh. Ketelitian tekniknya menekankan kesabaran, disiplin, dan kesinambungan pembelajaran seni.",
+      "variasi_daerah": "Kunqu berakar di Kunshan dan berkembang di kawasan Jiangnan. Kelompok pertunjukan di berbagai kota dapat memiliki pilihan repertoar, gaya pemeranan, dan praktik pelatihan yang berbeda."
+    },
+    {
+      "id": "FT-542",
+      "kategori": "FT",
+      "hanzi": "古琴艺术",
+      "hanzi_tradisional": "古琴藝術",
+      "pinyin": "gǔ qín yì shù",
+      "arti_harfiah": "Seni guqin kuno.",
+      "makna": "古琴艺术 (Gǔqín yìshù) adalah tradisi memainkan guqin, alat musik petik Tiongkok berdawai tujuh. Musiknya dikenal karena warna bunyi yang tenang, variasi teknik petikan, dan hubungan historisnya dengan kalangan terpelajar. Tradisi ini mencakup permainan instrumen, pengetahuan repertoar, teori musik, serta pewarisan keterampilan.",
+      "asal_usul": "UNESCO menyebut guqin sebagai instrumen dengan sejarah lebih dari tiga ribu tahun dan menguraikan kedudukannya dalam tradisi intelektual Tiongkok. Tradisi musiknya diwariskan melalui naskah tablatur, pengajaran, dan komunitas pemain. Klaim mengenai pencipta pertama tidak ditetapkan karena sumber sejarah tidak mendukung atribusi tunggal yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "古琴有七根琴弦。",
+          "pinyin": "gǔ qín yǒu qī gēn qín xián",
+          "arti": "Guqin memiliki tujuh senar."
+        },
+        {
+          "hanzi": "他正在练习古琴曲。",
+          "pinyin": "tā zhèng zài liàn xí gǔ qín qǔ",
+          "arti": "Ia sedang berlatih sebuah komposisi guqin."
+        },
+        {
+          "hanzi": "琴声听起来宁静悠远。",
+          "pinyin": "qín shēng tīng qǐ lái níng jìng yōu yuǎn",
+          "arti": "Bunyi guqin terdengar tenang dan mendalam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "散音",
+          "pinyin": "sǎn yīn",
+          "arti": "bunyi terbuka dari senar tanpa teknik tekan"
+        },
+        {
+          "hanzi": "泛音",
+          "pinyin": "fàn yīn",
+          "arti": "harmonik yang dihasilkan dengan sentuhan ringan"
+        },
+        {
+          "hanzi": "减字谱",
+          "pinyin": "jiǎn zì pǔ",
+          "arti": "sistem notasi tablatur guqin"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "belajar",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Guqin and its Music pada 2003 sebagai Karya Agung Warisan Lisan dan Takbenda, lalu memasukkannya ke Representative List pada 2008. Tiga teknik yang umum dijelaskan ialah 散音 (bunyi terbuka), 按音 (bunyi dengan senar ditekan), dan 泛音 (harmonik). Tradisi ini tidak terbatas pada satu daerah atau satu sekolah permainan.",
+      "catatan_bunyi": "古琴艺术 gǔqín yìshù memiliki empat suku kata. Kata 琴 qín pada konteks ini merujuk pada instrumen guqin, bukan semua jenis alat musik.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/guqin-and-its-music-00061"
+      ],
+      "sumber_ref": [
+        "UNESCO: sejarah guqin, konteks intelektual, teknik permainan, notasi, dan pencantuman."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Cerita tentang tokoh kuno yang dikaitkan dengan guqin merupakan bagian dari tradisi literatur dan legenda; entri ini tidak menyajikannya sebagai bukti sejarah penciptaan instrumen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "练习古琴指法",
+          "daerah": "中国各地古琴社群 — berlatih teknik jari."
+        },
+        {
+          "kegiatan": "研读古琴谱",
+          "daerah": "北京市及各地音乐院校 — mempelajari tablatur dan repertoar."
+        },
+        {
+          "kegiatan": "举办古琴雅集",
+          "daerah": "江苏省苏州市 — pertemuan pemain untuk memainkan dan membahas musik."
+        },
+        {
+          "kegiatan": "传授传统琴曲",
+          "daerah": "中国各地古琴传习机构 — mengajarkan komposisi tradisional."
+        },
+        {
+          "kegiatan": "修习琴史与琴论",
+          "daerah": "中国各地高校及研究机构 — mempelajari sejarah dan teori guqin."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Dalam tradisi literati, permainan guqin sering dikaitkan dengan pembinaan diri, ketenangan, dan kepekaan estetis. Hubungan tersebut merupakan nilai budaya yang berkembang di kalangan pemain, bukan satu-satunya cara masyarakat Tiongkok memaknai instrumen ini.",
+      "variasi_daerah": "Terdapat beragam aliran dan repertoar guqin yang berkembang di berbagai wilayah. Teknik dasar dan tradisi notasi memiliki kesinambungan, tetapi penekanan gaya dapat berbeda antarguru dan komunitas."
+    },
+    {
+      "id": "FT-543",
+      "kategori": "FT",
+      "hanzi": "维吾尔木卡姆艺术",
+      "hanzi_tradisional": "維吾爾木卡姆藝術",
+      "pinyin": "wéi wú ěr mù kǎ mǔ yì shù",
+      "arti_harfiah": "Seni Muqam Uyghur.",
+      "makna": "维吾尔木卡姆艺术 (Wéiwú'ěr mùkǎm yìshù) adalah tradisi musik dan pertunjukan masyarakat Uyghur di Xinjiang. Muqam menggabungkan rangkaian nyanyian, musik instrumental, puisi, dan pada sejumlah bentuk juga tarian. Repertoarnya menyimpan unsur sastra lisan, pengalaman sosial, serta pengaruh budaya yang berkembang di kawasan Jalur Sutra.",
+      "asal_usul": "UNESCO menjelaskan bahwa tradisi Muqam Uyghur berkembang dalam lingkungan budaya Xinjiang dan memiliki beberapa bentuk regional. Istilah Muqam menunjuk pada rangkaian atau sistem musik yang tersusun, bukan satu lagu tunggal. Tradisi ini dibentuk oleh sejarah komunitas, musisi, penyair, dan pewarisan lisan; tidak ada satu pencipta yang dapat ditetapkan.",
+      "contoh": [
+        {
+          "hanzi": "木卡姆融合歌唱与舞蹈。",
+          "pinyin": "mù kǎ mǔ róng hé gē chàng yǔ wǔ dǎo",
+          "arti": "Muqam memadukan nyanyian dan tarian."
+        },
+        {
+          "hanzi": "歌手演唱传统诗歌。",
+          "pinyin": "gē shǒu yǎn chàng chuán tǒng shī gē",
+          "arti": "Penyanyi membawakan puisi tradisional."
+        },
+        {
+          "hanzi": "不同地区有不同的木卡姆。",
+          "pinyin": "bù tóng dì qū yǒu bù tóng de mù kǎ mǔ",
+          "arti": "Daerah yang berbeda memiliki bentuk Muqam yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "十二木卡姆",
+          "pinyin": "shí èr mù kǎ mǔ",
+          "arti": "Dua Belas Muqam, rangkaian tradisi Muqam utama"
+        },
+        {
+          "hanzi": "达斯坦",
+          "pinyin": "dá sī tǎn",
+          "arti": "bagian naratif atau epik dalam repertoar tertentu"
+        },
+        {
+          "hanzi": "麦西热甫",
+          "pinyin": "mài xī rè fǔ",
+          "arti": "pertemuan sosial-budaya Uyghur yang dapat memuat musik dan tari"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "bahasa_permainan_kata"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencatat empat bentuk regional utama dalam unsur ini: 十二木卡姆 (Twelve Muqam), 刀郎木卡姆 (Dolan Muqam), 吐鲁番木卡姆 (Turpan Muqam), dan 哈密木卡姆 (Hami Muqam). Cakupan serta susunan repertoarnya tidak identik. Tradisi ini memadukan musik, puisi, nyanyian, dan pada sejumlah konteks tarian; karena itu tidak tepat menggambarkannya sebagai satu bentuk pertunjukan yang seragam.",
+      "catatan_bunyi": "维吾尔木卡姆艺术 memiliki delapan karakter Hanzi dan delapan suku kata Pinyin. Nama etnis 维吾尔 dibaca wéi-wú-ěr.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/uyghur-muqam-of-xinjiang-00109"
+      ],
+      "sumber_ref": [
+        "UNESCO: empat bentuk regional, unsur musik, puisi, nyanyian, tarian, dan pewarisan Muqam Uyghur."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul tunggal. Penjelasan dibatasi pada perkembangan tradisi musik dalam komunitas Uyghur Xinjiang sebagaimana didokumentasikan UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "演唱十二木卡姆",
+          "daerah": "新疆维吾尔自治区 — membawakan repertoar Twelve Muqam."
+        },
+        {
+          "kegiatan": "传习刀郎木卡姆",
+          "daerah": "新疆麦盖提县及周边地区 — mempelajari tradisi Dolan Muqam."
+        },
+        {
+          "kegiatan": "演奏吐鲁番木卡姆",
+          "daerah": "新疆吐鲁番市 — memainkan bentuk Muqam Turpan."
+        },
+        {
+          "kegiatan": "保存哈密木卡姆曲目",
+          "daerah": "新疆哈密市 — melestarikan repertoar Hami Muqam."
+        },
+        {
+          "kegiatan": "参加麦西热甫活动",
+          "daerah": "新疆维吾尔族社区 — mengikuti pertemuan sosial yang dapat mencakup musik dan tari."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Muqam berfungsi sebagai wadah ingatan kolektif, ekspresi puitis, dan identitas komunitas. Kandungan lirik dan bentuk pertunjukannya merekam hubungan manusia dengan kehidupan sosial, alam, dan sejarah kawasan.",
+      "variasi_daerah": "UNESCO membedakan bentuk Twelve Muqam, Dolan, Turpan, dan Hami. Masing-masing memiliki susunan, repertoar, dan ciri lokal; keempatnya tidak boleh dilebur menjadi satu versi baku."
+    },
+    {
+      "id": "FT-544",
+      "kategori": "FT",
+      "hanzi": "蒙古族长调民歌",
+      "hanzi_tradisional": "蒙古族長調民歌",
+      "pinyin": "měng gǔ zú cháng diào mín gē",
+      "arti_harfiah": "Lagu rakyat panjang bangsa Mongol.",
+      "makna": "蒙古族长调民歌 (Měnggǔzú chángdiào míngē), dikenal sebagai Urtiin Duu, adalah tradisi nyanyian panjang masyarakat Mongol di Tiongkok dan Mongolia. Ciri utamanya ialah melodi dengan nada panjang, hiasan vokal, dan ruang improvisasi. Lagu ini berkaitan dengan kehidupan pastoral serta berbagai peristiwa sosial dan upacara komunitas.",
+      "asal_usul": "UNESCO mengakui Urtiin Duu sebagai tradisi bersama Tiongkok dan Mongolia. Tradisi tersebut tumbuh dalam kehidupan masyarakat penggembala dan diwariskan secara lisan. Karena berkembang lintas batas modern dan memiliki sejarah panjang, asal-usulnya tidak tepat dikaitkan dengan satu wilayah administratif atau pencipta tertentu.",
+      "kata_kunci": [
+        {
+          "hanzi": "呼吸技巧",
+          "pinyin": "hū xī jì qiǎo",
+          "arti": "teknik pernapasan"
+        },
+        {
+          "hanzi": "装饰音",
+          "pinyin": "zhuāng shì yīn",
+          "arti": "nada hias dalam nyanyian"
+        },
+        {
+          "hanzi": "游牧生活",
+          "pinyin": "yóu mù shēng huó",
+          "arti": "kehidupan berpindah masyarakat penggembala"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO memasukkan Urtiin Duu sebagai unsur warisan bersama Tiongkok dan Mongolia pada 2008. Tradisi ini dinyanyikan dalam berbagai konteks, termasuk perayaan, pernikahan, penyambutan anggota keluarga baru, dan kegiatan yang berkaitan dengan peternakan. Penyebutan konteks tersebut tidak berarti semua komunitas menjalankan rangkaian upacara yang sama.",
+      "catatan_bunyi": "蒙古族长调民歌 terdiri atas tujuh karakter dan tujuh suku kata. 长调 dibaca chángdiào dan berarti gaya nyanyian bermelodi panjang.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/urtiin-duu-traditional-folk-long-song-00115"
+      ],
+      "sumber_ref": [
+        "UNESCO: karakteristik vokal, konteks pastoral dan upacara, serta sifat tradisi bersama Tiongkok–Mongolia."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda pendirian yang digunakan. Penjelasan asal-usul merujuk pada tradisi pastoral dan pewarisan lisan yang didokumentasikan UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "演唱蒙古族长调",
+          "daerah": "内蒙古自治区 — membawakan lagu panjang dalam komunitas Mongol di Tiongkok."
+        },
+        {
+          "kegiatan": "婚礼上演唱长调",
+          "daerah": "蒙古族社区 — menyanyikan lagu dalam konteks pernikahan."
+        },
+        {
+          "kegiatan": "庆典中表演民歌",
+          "daerah": "中国内蒙古与蒙古国 — pertunjukan pada perayaan komunitas."
+        },
+        {
+          "kegiatan": "传授长调演唱技巧",
+          "daerah": "内蒙古自治区各地 — mengajarkan teknik vokal kepada generasi muda."
+        },
+        {
+          "kegiatan": "牧区歌唱交流",
+          "daerah": "蒙古族牧区 — berbagi repertoar dalam lingkungan masyarakat penggembala."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Melodi yang panjang dan terbuka memberi ruang untuk mengekspresikan keluasan padang rumput, hubungan manusia dengan ternak, dan pengalaman hidup pastoral. Tafsir ini merupakan pembacaan makna budaya, bukan arti tunggal yang berlaku bagi setiap lagu.",
+      "variasi_daerah": "Urtiin Duu merupakan tradisi lintas Tiongkok–Mongolia. Gaya vokal, repertoar, dan konteks pertunjukan dapat bervariasi menurut komunitas serta daerah; praktik lokal tidak boleh dianggap seragam.",
+      "contoh": [
+        {
+          "hanzi": "长调民歌旋律悠长。",
+          "pinyin": "cháng diào mín gē xuán lǜ yōu cháng",
+          "arti": "Melodi lagu rakyat panjang mengalun lama."
+        },
+        {
+          "hanzi": "歌手用长音表达情感。",
+          "pinyin": "gē shǒu yòng cháng yīn biǎo dá qíng gǎn",
+          "arti": "Penyanyi menggunakan nada panjang untuk mengungkapkan perasaan."
+        },
+        {
+          "hanzi": "长调常在庆典中演唱。",
+          "pinyin": "cháng diào cháng zài qìng diǎn zhōng yǎn chàng",
+          "arti": "Lagu panjang sering dinyanyikan dalam perayaan."
+        }
+      ]
+    },
+    {
+      "id": "FT-545",
+      "kategori": "FT",
+      "hanzi": "朝鲜族农乐舞",
+      "hanzi_tradisional": "朝鮮族農樂舞",
+      "pinyin": "cháo xiǎn zú nóng yuè wǔ",
+      "arti_harfiah": "Tari musik petani kelompok etnis Korea.",
+      "makna": "朝鲜族农乐舞 (Cháoxiǎnzú nóngyuèwǔ) adalah tradisi tari dan musik masyarakat etnis Korea di Tiongkok. Pertunjukan menggabungkan gerak tari, iringan perkusi dan alat musik tiup, serta unsur akrobatik dalam beberapa bentuk. Tradisi ini berkaitan dengan kehidupan agraris, perayaan komunitas, dan pewarisan identitas budaya antargenerasi.",
+      "asal_usul": "UNESCO menjelaskan bahwa Farmers’ Dance of China’s Korean Ethnic Group berkembang dalam komunitas etnis Korea di Tiongkok, terutama di wilayah timur laut. Tradisi ini berkaitan dengan kegiatan pertanian dan perayaan masyarakat. Entri ini membatasi uraian pada kelompok Korea di Tiongkok dan tidak menyamakannya dengan seluruh tradisi nongak di Semenanjung Korea.",
+      "contoh": [
+        {
+          "hanzi": "农乐舞表现农耕生活。",
+          "pinyin": "nóng yuè wǔ biǎo xiàn nóng gēng shēng huó",
+          "arti": "Tari nongak menggambarkan kehidupan pertanian."
+        },
+        {
+          "hanzi": "鼓手跟随节奏起舞。",
+          "pinyin": "gǔ shǒu gēn suí jié zòu qǐ wǔ",
+          "arti": "Pemain genderang menari mengikuti irama."
+        },
+        {
+          "hanzi": "村民一起参加庆祝活动。",
+          "pinyin": "cūn mín yì qǐ cān jiā qìng zhù huó dòng",
+          "arti": "Warga desa bersama-sama mengikuti kegiatan perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "象帽舞",
+          "pinyin": "xiàng mào wǔ",
+          "arti": "tari topi dengan pita panjang yang berputar"
+        },
+        {
+          "hanzi": "长鼓",
+          "pinyin": "cháng gǔ",
+          "arti": "genderang panjang"
+        },
+        {
+          "hanzi": "农耕仪式",
+          "pinyin": "nóng gēng yí shì",
+          "arti": "ritual atau upacara yang berkaitan dengan pertanian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Farmers’ Dance of China’s Korean Ethnic Group pada 2009. Pertunjukan berkaitan dengan siklus kehidupan agraris dan perayaan komunitas. Bentuk yang dikenal dapat mencakup tari topi berpita (象帽舞), permainan genderang, dan gerak kelompok. Tidak semua kelompok atau pementasan harus memuat seluruh unsur tersebut.",
+      "catatan_bunyi": "朝鲜族农乐舞 terdiri dari enam karakter dan enam suku kata. 朝鲜族 di sini berarti kelompok etnis Korea di Tiongkok; konteksnya perlu dibedakan dari negara Korea Utara.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/farmers-dance-of-china-s-korean-ethnic-group-00213",
+        "https://ich.unesco.org/en/Decisions/4.COM/13.13"
+      ],
+      "sumber_ref": [
+        "UNESCO: komunitas etnis Korea di Tiongkok, ciri pertunjukan, konteks agraris, dan pewarisan.",
+        "UNESCO: keputusan pencantuman pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul. Keterangan didasarkan pada dokumentasi UNESCO mengenai komunitas etnis Korea di Tiongkok dan hubungan tradisi dengan kehidupan agraris.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "表演农乐舞",
+          "daerah": "吉林省延边朝鲜族自治州 — pementasan tari dan musik komunitas."
+        },
+        {
+          "kegiatan": "练习象帽舞",
+          "daerah": "吉林省延边地区 — melatih tari topi berpita."
+        },
+        {
+          "kegiatan": "敲打长鼓与锣",
+          "daerah": "中国东北朝鲜族社区 — memainkan genderang dan gong dalam ansambel."
+        },
+        {
+          "kegiatan": "参加农事庆祝活动",
+          "daerah": "吉林省朝鲜族村落 — mengikuti perayaan yang berkaitan dengan kehidupan agraris."
+        },
+        {
+          "kegiatan": "向年轻一代传授舞蹈",
+          "daerah": "吉林省延边朝鲜族自治州 — mewariskan gerak tari kepada generasi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tari dan musik menegaskan kerja bersama, rasa syukur atas hasil pertanian, serta solidaritas komunitas. Makna ini tumbuh dari konteks agraris yang dicatat UNESCO, tetapi penafsiran lokal dapat beragam.",
+      "variasi_daerah": "Tradisi ini berakar pada komunitas etnis Korea di Tiongkok, terutama Jilin dan kawasan timur laut. Susunan musik, kostum, dan bentuk tari dapat berbeda antarkomunitas serta kelompok pementas."
+    }
+  ]
+}
