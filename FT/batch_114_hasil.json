@@ -1,0 +1,562 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-566",
+      "kategori": "FT",
+      "hanzi": "鲁派内画",
+      "hanzi_tradisional": "魯派內畫",
+      "pinyin": "lǔ pài nèi huà",
+      "arti_harfiah": "seni lukis bagian dalam wadah aliran Lu",
+      "makna": "鲁派内画 adalah seni melukis pada permukaan bagian dalam botol kecil, terutama wadah tembakau tradisional dari bahan kaca atau kristal. Pelukis memasukkan kuas khusus yang ujungnya melengkung melalui mulut botol yang sempit, lalu bekerja dengan orientasi terbalik: bagian yang jauh dari tangan dilukis lebih dahulu agar lapisan dan detail dapat disusun. Aliran Lu berasal dan berkembang di Zibo, Shandong, serta dikenal melalui garis halus, komposisi padat, dan perpaduan lukisan dengan kaligrafi di bagian dalam wadah.",
+      "asal_usul": "Sumber warisan budaya nasional menyebut 鲁派内画 berasal dan tersebar di Zibo, Shandong, serta menggunakan badan botol dari bahan 琉璃 atau kristal dan kuas khusus melengkung. Proyek ini tercatat sebagai perluasan daftar nasional pada 2014; sumber sejarah tambahan mengaitkan perkembangan awal aliran Shandong dengan 博山 pada akhir masa Qing.",
+      "contoh": [
+        {
+          "hanzi": "画师用弯笔在壶内作画",
+          "pinyin": "huà shī yòng wān bǐ zài hú nèi zuò huà",
+          "arti": "Pelukis menggunakan kuas melengkung untuk melukis di dalam botol."
+        },
+        {
+          "hanzi": "内画作品需要细致的构图",
+          "pinyin": "nèi huà zuò pǐn xū yào xì zhì de gòu tú",
+          "arti": "Karya lukis bagian dalam membutuhkan komposisi yang teliti."
+        },
+        {
+          "hanzi": "鲁派内画注重线条和书画结合",
+          "pinyin": "lǔ pài nèi huà zhù zhòng xiàn tiáo hé shū huà jié hé",
+          "arti": "Aliran lukis Lu menekankan garis dan perpaduan kaligrafi dengan lukisan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "内画",
+          "pinyin": "nèi huà",
+          "id": "lukisan yang dibuat pada permukaan bagian dalam wadah"
+        },
+        {
+          "hanzi": "内画毛笔",
+          "pinyin": "nèi huà máo bǐ",
+          "id": "kuas khusus untuk melukis di bagian dalam wadah"
+        },
+        {
+          "hanzi": "琉璃鼻烟壶",
+          "pinyin": "liú lí bí yān hú",
+          "id": "botol tembakau dari kaca atau bahan kaca berwarna"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "鲁派内画 adalah salah satu aliran seni 内画 Tiongkok. Sumber resmi mencatat pusat tradisinya di Zibo; 博山 sering disebut dalam uraian sejarah perkembangan awal. Jangan menyamakan semua lukisan botol bagian dalam dengan satu aliran regional.",
+      "catatan_bunyi": "鲁派 dibaca lǔ pài; 内画 dibaca nèi huà. Perhatikan kontras nèi (n awal) dan huà (h awal).",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/13923.html",
+        "https://www.feiyiw.cn/mobile/index.php?act=view&app=article&article_id=48442",
+        "https://wh.zibo.gov.cn/gongkai/channel_c_5f9fa491ab327f36e4c13060_n_1605682607.5416/doc_6758f4cba671cb1cd04b453d.html",
+        "https://boftec.zibo.gov.cn/gongkai/channel_c_5f9fa491ab327f36e4c13068_n_1605682469.9538/doc_6874b79b7ed45b1710717f59.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 内画（鲁派内画）",
+        "非遗网 — riwayat dan teknik aliran Lu",
+        "淄博市文化和旅游局 — daftar proyek warisan budaya Zibo",
+        "淄博市商务局 — daftar 30 makanan khas Zibo 2025"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan tradisi kerajinan ini. Riwayat yang dicantumkan diperlakukan sebagai dokumentasi sejarah dan keterangan proyek warisan budaya, bukan cerita legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取并检查琉璃或水晶壶坯",
+          "daerah": "博山及张店区, 淄博, 山东"
+        },
+        {
+          "kegiatan": "制作并修整内画专用弯笔",
+          "daerah": "淄博, 山东"
+        },
+        {
+          "kegiatan": "从壶口伸入弯笔反向构图",
+          "daerah": "淄博, 山东"
+        },
+        {
+          "kegiatan": "绘制人物、山水或花鸟细节",
+          "daerah": "淄博, 山东"
+        },
+        {
+          "kegiatan": "在壶内题写诗文并完成作品",
+          "daerah": "淄博, 山东"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "博山豆腐箱",
+          "pinyin": "bó shān dòu fu xiāng",
+          "id": "hidangan tahu berisi tumisan cincang khas Boshan",
+          "daerah": "博山区, 淄博, 山东"
+        },
+        {
+          "hanzi": "周村烧饼",
+          "pinyin": "zhōu cūn shāo bǐng",
+          "id": "kue pipih tipis dan renyah khas Zhoucun",
+          "daerah": "周村区, 淄博, 山东"
+        },
+        {
+          "hanzi": "淄博烧烤",
+          "pinyin": "zī bó shāo kǎo",
+          "id": "barbeku khas Zibo yang disajikan dengan lembaran panekuk",
+          "daerah": "淄博, 山东"
+        }
+      ],
+      "makna_filosofis": "Melukis pada bagian dalam wadah menuntut kesabaran, koordinasi tangan, dan kemampuan membayangkan komposisi terbalik. Karya kecil ini menggabungkan fungsi benda, keterampilan teknis, dan ekspresi seni.",
+      "variasi_daerah": "鲁派内画 berpusat di Zibo, terutama tradisi 博山 dan kawasan kota sekitarnya. 京派, 冀派, dan 粤派 merupakan aliran regional lain dengan sejarah dan ciri tersendiri."
+    },
+    {
+      "id": "FT-567",
+      "kategori": "FT",
+      "hanzi": "蓝印花布印染技艺",
+      "hanzi_tradisional": "藍印花布印染技藝",
+      "pinyin": "lán yìn huā bù yìn rǎn jì yì",
+      "arti_harfiah": "teknik pencelupan dan pencetakan kain biru berpola",
+      "makna": "蓝印花布印染技艺 adalah teknik menghias kain dengan metode tahan warna: bagian kain yang harus tetap putih ditutup pasta pelindung melalui pola cetak, kemudian kain dicelup dengan indigo. Setelah pasta dikerok atau dibersihkan dan kain dicuci serta dikeringkan, terbentuk pola biru-putih. Tradisi 桐乡 terutama tersebar di 崇福、石门、乌镇、梧桐 dan desa-desa sekitarnya di Zhejiang. Kain digunakan untuk pakaian, penutup ranjang, kelambu, dan barang rumah tangga.",
+      "asal_usul": "Teknik 蓝印花布 dikenal juga sebagai 药斑布 atau 拷花布. Proyek 桐乡 tercatat sebagai perluasan proyek warisan budaya takbenda nasional pada 2014. Sumber resmi menjelaskan proses desain, pemotongan pola, pengolesan pasta, pencelupan indigo, pengerokan pasta, pencucian, penjemuran, dan penyelesaian. Arsip lokal mencatat banyak bengkel pencelupan di kawasan itu pada akhir Qing dan awal Republik.",
+      "contoh": [
+        {
+          "hanzi": "蓝印花布常见蓝白两种颜色",
+          "pinyin": "lán yìn huā bù cháng jiàn lán bái liǎng zhǒng yán sè",
+          "arti": "Kain cetak biru tradisional umumnya menampilkan warna biru dan putih."
+        },
+        {
+          "hanzi": "工匠先刻版再给布料上浆",
+          "pinyin": "gōng jiàng xiān kè bǎn zài gěi bù liào shàng jiàng",
+          "arti": "Perajin terlebih dahulu memotong pola, lalu mengoleskan pasta pada kain."
+        },
+        {
+          "hanzi": "靛蓝染料让花纹更加鲜明",
+          "pinyin": "diàn lán rǎn liào ràng huā wén gèng jiā xiān míng",
+          "arti": "Pewarna indigo membuat pola kain tampak semakin jelas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "防染",
+          "pinyin": "fáng rǎn",
+          "id": "metode melindungi bagian tertentu agar tidak terkena warna"
+        },
+        {
+          "hanzi": "靛蓝",
+          "pinyin": "diàn lán",
+          "id": "pewarna biru indigo"
+        },
+        {
+          "hanzi": "刻版",
+          "pinyin": "kè bǎn",
+          "id": "memotong atau mengukir pola cetak"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "桐乡蓝印花布 terutama tersebar di 崇福、石门、乌镇、梧桐 dan lebih dari dua puluh permukiman sekitar. Teknik serupa juga tercatat di 南通 (江苏) serta 凤凰、邵阳 (湖南); jangan menganggap seluruh varian memiliki pola dan sejarah lokal yang identik.",
+      "catatan_bunyi": "蓝印花布 dibaca lán yìn huā bù; 靛蓝 dibaca diàn lán.",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14299.html",
+        "https://www.zjsjw.gov.cn/zhuantizhuanlan/qinglianwenhua/shuhuasheying/202210/t20221028_7358624.shtml",
+        "https://www.zjskw.gov.cn/art/2024/7/4/art_1229516293_60146.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 蓝印花布印染技艺（桐乡）",
+        "浙江省纪委省监委 — tradisi dan penggunaan kain biru",
+        "浙江省社会科学界联合会 — motif dan praktik kontemporer"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan tradisi kerajinan ini. Riwayat yang dicantumkan diperlakukan sebagai dokumentasi sejarah dan keterangan proyek warisan budaya, bukan cerita legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计纹样并刻制防染花版",
+          "daerah": "崇福镇、石门镇, 桐乡, 浙江"
+        },
+        {
+          "kegiatan": "将防染浆料刮印到白布上",
+          "daerah": "乌镇及桐乡传统染坊, 浙江"
+        },
+        {
+          "kegiatan": "把布料浸入靛蓝染液",
+          "daerah": "桐乡, 嘉兴, 浙江"
+        },
+        {
+          "kegiatan": "刮除或清洗防染浆料",
+          "daerah": "桐乡, 浙江"
+        },
+        {
+          "kegiatan": "漂洗、晾晒并整理成品",
+          "daerah": "梧桐街道及周边乡镇, 桐乡, 浙江"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "桐乡羊肉面",
+          "pinyin": "tóng xiāng yáng ròu miàn",
+          "id": "mi daging domba khas kawasan Tongxiang",
+          "daerah": "桐乡, 嘉兴, 浙江"
+        },
+        {
+          "hanzi": "姑嫂饼",
+          "pinyin": "gū sǎo bǐng",
+          "id": "kue kering tradisional khas Wuzhen",
+          "daerah": "乌镇, 桐乡, 浙江"
+        },
+        {
+          "hanzi": "定胜糕",
+          "pinyin": "dìng shèng gāo",
+          "id": "kue beras kukus tradisional berbentuk khas",
+          "daerah": "乌镇及桐乡, 浙江"
+        }
+      ],
+      "makna_filosofis": "Motif kain tidak hanya menghias benda, tetapi juga membawa harapan baik melalui lambang bunga, burung, dan tumbuhan. Pewarisan teknik menghubungkan pengetahuan bahan alam dengan kebutuhan tekstil sehari-hari.",
+      "variasi_daerah": "Selain 桐乡, proyek 蓝印花布 juga memiliki varian lokal di 南通, 凤凰, dan 邵阳. Nama proyek, pola, dan wilayah pewarisan perlu disebut secara spesifik agar tidak mencampur seluruh tradisi cetak kain biru."
+    },
+    {
+      "id": "FT-568",
+      "kategori": "FT",
+      "hanzi": "竹编（东阳竹编）",
+      "hanzi_tradisional": "竹編（東陽竹編）",
+      "pinyin": "zhú biān dōng yáng zhú biān",
+      "arti_harfiah": "anyaman bambu (tradisi Dongyang)",
+      "makna": "竹编（东阳竹编） adalah tradisi mengolah bilah bambu menjadi benda pakai dan karya seni. Perajin memilih bambu, membelah dan menyerutnya menjadi bilah sangat tipis, lalu menganyam pola datar atau membangun bentuk tiga dimensi. Tradisi Dongyang terkenal dengan anyaman figur manusia, hewan, keranjang, wadah, dan dekorasi bangunan. Proyek ini tercatat dalam daftar warisan budaya takbenda nasional pada 2008 sebagai perluasan proyek 竹编.",
+      "asal_usul": "Dokumentasi resmi menyebut produksi kerajinan anyaman bambu Zhejiang terkonsentrasi di Dongyang dan Shengzhou. Dongyang menonjol melalui anyaman tiga dimensi yang dipadukan dengan teknik datar; hasilnya meliputi peralatan hidup serta karya pajangan dan dekorasi arsitektur. Pada 1958–1978, pabrik anyaman bambu Dongyang bergabung dengan pabrik ukiran kayu Dongyang sehingga terjadi pertukaran teknik dan gaya.",
+      "contoh": [
+        {
+          "hanzi": "东阳竹编擅长制作立体作品",
+          "pinyin": "dōng yáng zhú biān shàn cháng zhì zuò lì tǐ zuò pǐn",
+          "arti": "Anyaman bambu Dongyang mahir membuat karya tiga dimensi."
+        },
+        {
+          "hanzi": "工匠把竹子剖成细篾",
+          "pinyin": "gōng jiàng bǎ zhú zi pōu chéng xì miè",
+          "arti": "Perajin membelah bambu menjadi bilah-bilah tipis."
+        },
+        {
+          "hanzi": "竹篮既实用又有艺术价值",
+          "pinyin": "zhú lán jì shí yòng yòu yǒu yì shù jià zhí",
+          "arti": "Keranjang bambu berguna sekaligus memiliki nilai seni."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "竹篾",
+          "pinyin": "zhú miè",
+          "id": "bilah bambu tipis untuk dianyam"
+        },
+        {
+          "hanzi": "立体编织",
+          "pinyin": "lì tǐ biān zhī",
+          "id": "teknik menganyam bentuk tiga dimensi"
+        },
+        {
+          "hanzi": "脱胎",
+          "pinyin": "tuō tāi",
+          "id": "teknik membuat bentuk dasar atau cetakan inti untuk karya anyaman tertentu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "竹编（东阳竹编） ditetapkan sebagai proyek perluasan daftar nasional pada 2008. Istilah 脱胎 berlaku pada proses pembentukan karya tertentu, terutama figur atau hewan; tidak semua keranjang dan benda anyaman memerlukannya.",
+      "catatan_bunyi": "竹编 dibaca zhú biān; 东阳 dibaca dōng yáng. Pada 篾 miè, bunyi awal m- dan nada keempat perlu diperhatikan.",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14074.html",
+        "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/b371c75752a84c94a2fd989b6184f58b",
+        "https://www.juour.cn/zj/dongyang/dongyang-meishi-xiaochi.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 竹编（东阳竹编）",
+        "商务部老字号数字博物馆 — tahapan pembuatan dan teknik",
+        "东阳文旅 — kuliner khas Dongyang (rujukan daerah)"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan tradisi kerajinan ini. Riwayat yang dicantumkan diperlakukan sebagai dokumentasi sejarah dan keterangan proyek warisan budaya, bukan cerita legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取毛竹并锯段",
+          "daerah": "东阳市, 金华, 浙江"
+        },
+        {
+          "kegiatan": "剖竹、劈篾并抽成细丝",
+          "daerah": "东阳市, 浙江"
+        },
+        {
+          "kegiatan": "对竹篾进行防蛀防霉处理",
+          "daerah": "东阳市, 浙江"
+        },
+        {
+          "kegiatan": "按经纬关系进行平面或立体编织",
+          "daerah": "东阳市, 浙江"
+        },
+        {
+          "kegiatan": "收口、造型、着色并装配",
+          "daerah": "东阳市, 浙江"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "东阳火腿",
+          "pinyin": "dōng yáng huǒ tuǐ",
+          "id": "ham tradisional kawasan Dongyang",
+          "daerah": "东阳市, 金华, 浙江"
+        },
+        {
+          "hanzi": "南马肉饼",
+          "pinyin": "nán mǎ ròu bǐng",
+          "id": "roti pipih isi daging khas Nanma",
+          "daerah": "南马镇, 东阳, 浙江"
+        },
+        {
+          "hanzi": "千祥羊肉",
+          "pinyin": "qiān xiáng yáng ròu",
+          "id": "hidangan daging domba khas Qianxiang",
+          "daerah": "千祥镇, 东阳, 浙江"
+        }
+      ],
+      "makna_filosofis": "Anyaman bambu mengubah bahan yang sederhana menjadi benda yang kuat dan indah melalui keteraturan, ketelitian, serta pengulangan gerak. Tradisi ini menunjukkan hubungan erat antara keahlian tangan, sumber daya lokal, dan kebutuhan masyarakat.",
+      "variasi_daerah": "竹编 adalah rumpun kerajinan luas di Tiongkok. Dongyang dibedakan oleh anyaman tiga dimensi, figur yang realistis, serta perpaduan dengan estetika ukiran kayu lokal; jangan menyamakan proyek ini dengan varian Anxi, Daoming, atau Qingshen."
+    },
+    {
+      "id": "FT-569",
+      "kategori": "FT",
+      "hanzi": "潮州木雕",
+      "hanzi_tradisional": "潮州木雕",
+      "pinyin": "cháo zhōu mù diāo",
+      "arti_harfiah": "seni ukir kayu Chaozhou",
+      "makna": "潮州木雕 adalah tradisi ukir kayu kawasan Chaoshan di Guangdong, dengan pusat sejarah di Chaozhou, Shantou, dan Jieyang. Ciri yang menonjol meliputi komposisi penuh, ukiran halus, lapisan ukir tembus, serta penyepuhan atau penggunaan warna emas yang memberi kesan berkilau. Motifnya mencakup tokoh, kisah klasik, bunga, burung, dan adegan kehidupan. Karya digunakan pada bangunan, altar, furnitur, dan benda upacara. Nama proyek warisan budaya nasional adalah 潮州木雕, tetapi pengajuan proyek pada daftar nasional berasal dari Guangdong Jieyang.",
+      "asal_usul": "Sumber resmi warisan budaya menyebut 潮州木雕 sebagai tradisi lama; artefak ukir kayu telah ada di kawasan tersebut sejak masa Tang. Secara historis, istilah ini digunakan untuk tradisi ukir kayu Guangdong yang terkonsentrasi di Chaozhou, Shantou, dan Jieyang. Proyek nasional diumumkan pada 2008 sebagai perluasan proyek; 申报地区 atau pengaju yang tercantum adalah Guangdong Jieyang, sehingga entri tidak membatasi pewarisan hanya pada kota Chaozhou.",
+      "contoh": [
+        {
+          "hanzi": "潮州木雕常用于建筑装饰",
+          "pinyin": "cháo zhōu mù diāo cháng yòng yú jiàn zhù zhuāng shì",
+          "arti": "Ukiran kayu Chaozhou sering digunakan sebagai dekorasi bangunan."
+        },
+        {
+          "hanzi": "多层镂空雕刻十分精细",
+          "pinyin": "duō céng lòu kōng diāo kè shí fēn jīng xì",
+          "arti": "Ukiran tembus berlapis dikerjakan dengan sangat teliti."
+        },
+        {
+          "hanzi": "工匠会给木雕作品贴金",
+          "pinyin": "gōng jiàng huì gěi mù diāo zuò pǐn tiē jīn",
+          "arti": "Perajin dapat melapisi karya ukir kayu dengan emas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "镂空",
+          "pinyin": "lòu kōng",
+          "id": "teknik mengukir hingga membentuk bagian tembus"
+        },
+        {
+          "hanzi": "贴金",
+          "pinyin": "tiē jīn",
+          "id": "melapisi permukaan dengan lembaran emas"
+        },
+        {
+          "hanzi": "多层雕刻",
+          "pinyin": "duō céng diāo kè",
+          "id": "teknik ukir dengan susunan lapisan bertingkat"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama 潮州木雕 mencakup tradisi kawasan yang secara historis meliputi Chaozhou, Shantou, dan Jieyang. Dalam daftar nasional, 申报地区/单位 tercantum sebagai Guangdong Jieyang; hal ini menunjukkan pengaju dan pelindung proyek, bukan batas tunggal seluruh komunitas tradisi.",
+      "catatan_bunyi": "潮州 dibaca cháo zhōu; 木雕 dibaca mù diāo. Pada 镂空 lòu kōng, nada keempat diikuti nada pertama.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14022.html",
+        "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/gd/202405/t20240517_952924.html",
+        "https://www.czcityofgastronomy.com/detail/1868",
+        "https://www.czcityofgastronomy.com/detail/1901"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 潮州木雕",
+        "文化和旅游部 — makanan khas Chaozhou",
+        "中国潮州美食网 — daftar makanan unggulan Chaozhou",
+        "中国潮州美食网 — hidangan dan makanan kecil tradisional"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan tradisi kerajinan ini. Riwayat yang dicantumkan diperlakukan sebagai dokumentasi sejarah dan keterangan proyek warisan budaya, bukan cerita legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取木材并设计雕刻图样",
+          "daerah": "潮州、汕头、揭阳, 广东"
+        },
+        {
+          "kegiatan": "开料并制作木雕坯体",
+          "daerah": "潮汕传统木雕作坊, 广东"
+        },
+        {
+          "kegiatan": "进行浮雕、圆雕或镂空雕刻",
+          "daerah": "潮州及揭阳传统工艺社区, 广东"
+        },
+        {
+          "kegiatan": "打磨细节并处理表面",
+          "daerah": "潮汕地区, 广东"
+        },
+        {
+          "kegiatan": "按作品需要贴金或髹饰",
+          "daerah": "潮州、汕头、揭阳, 广东"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潮州牛肉丸",
+          "pinyin": "cháo zhōu niú ròu wán",
+          "id": "bakso daging sapi khas Chaozhou",
+          "daerah": "潮州市, 广东"
+        },
+        {
+          "hanzi": "潮州卤鹅",
+          "pinyin": "cháo zhōu lǔ é",
+          "id": "angsa rebus berbumbu khas Chaozhou",
+          "daerah": "潮州市, 广东"
+        },
+        {
+          "hanzi": "潮州红桃粿",
+          "pinyin": "cháo zhōu hóng táo guǒ",
+          "id": "kue beras isi yang dicetak menyerupai buah persik merah",
+          "daerah": "潮州市, 广东"
+        }
+      ],
+      "makna_filosofis": "Ukiran kayu menyatukan ketekunan perajin, narasi budaya, dan keindahan ruang bersama. Penggunaan lapisan, kedalaman, dan penyepuhan mengubah bahan bangunan menjadi media visual untuk menyampaikan cerita serta penghormatan.",
+      "variasi_daerah": "Tradisi 潮州木雕 berkembang dalam kawasan Chaoshan, bukan hanya satu kota administratif. Ragam bengkel di Chaozhou, Shantou, dan Jieyang dapat berbeda dalam bahan, motif, skala karya, dan penerapan dekorasinya."
+    },
+    {
+      "id": "FT-570",
+      "kategori": "FT",
+      "hanzi": "软木画",
+      "hanzi_tradisional": "軟木畫",
+      "pinyin": "ruǎn mù huà",
+      "arti_harfiah": "seni gambar dan lanskap mini dari gabus",
+      "makna": "软木画 adalah seni ukir dan perakitan lanskap mini dari lapisan gabus kulit pohon ek. Gabus dipotong menjadi lembaran tipis, lalu diukir dengan pisau kecil menjadi pohon, batu, jembatan, paviliun, figur, dan detail pemandangan. Potongan-potongan tersebut disusun dalam bingkai atau wadah sehingga menghasilkan komposisi tiga dimensi. Tradisi ini berasal dari Desa Xiyuan di pinggiran timur Fuzhou, Fujian, dan berkembang pada awal abad ke-20.",
+      "asal_usul": "Sumber resmi warisan budaya menyebut 软木画 juga dikenal sebagai 木画 dan berasal dari 西园村 di pinggiran timur Fuzhou. Tradisi ini terbentuk pada awal abad ke-20 melalui penggabungan inspirasi karya gabus yang datang dari Eropa dengan teknik ukir kayu Tiongkok. Bahan awal yang dijelaskan sumber adalah lapisan gabus dari pohon ek yang didatangkan dari Spanyol, Portugal, dan wilayah Arab; gabus dipotong tipis lalu diukir dan dirangkai menjadi pemandangan timbul.",
+      "contoh": [
+        {
+          "hanzi": "软木画把风景做成立体作品",
+          "pinyin": "ruǎn mù huà bǎ fēng jǐng zuò chéng lì tǐ zuò pǐn",
+          "arti": "Seni gambar gabus mengubah pemandangan menjadi karya tiga dimensi."
+        },
+        {
+          "hanzi": "工匠用小刀雕刻树木和亭台",
+          "pinyin": "gōng jiàng yòng xiǎo dāo diāo kè shù mù hé tíng tái",
+          "arti": "Perajin menggunakan pisau kecil untuk mengukir pepohonan dan paviliun."
+        },
+        {
+          "hanzi": "不同的软木片组合成山水景色",
+          "pinyin": "bù tóng de ruǎn mù piàn zǔ hé chéng shān shuǐ jǐng sè",
+          "arti": "Potongan gabus yang berbeda dirangkai menjadi pemandangan alam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "软木",
+          "pinyin": "ruǎn mù",
+          "id": "gabus, lapisan kulit pohon ek yang ringan dan lentur"
+        },
+        {
+          "hanzi": "栎树",
+          "pinyin": "lì shù",
+          "id": "pohon ek yang kulit luarnya menghasilkan gabus"
+        },
+        {
+          "hanzi": "立体构图",
+          "pinyin": "lì tǐ gòu tú",
+          "id": "penyusunan komposisi gambar dalam bentuk tiga dimensi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "软木画 berkembang di 西园村, pinggiran timur Fuzhou, pada awal abad ke-20. Bahan gabus yang dideskripsikan sumber sejarah didatangkan dari luar negeri; jangan menyatakan bahwa bahan utama tradisi awal ini berasal dari pohon lokal Fujian.",
+      "catatan_bunyi": "软木画 dibaca ruǎn mù huà; ketiganya nada ketiga, keempat, dan keempat. 栎树 dibaca lì shù dalam istilah bahan ini.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14209/",
+        "https://www.fuzhou.gov.cn/zwgk/zxwj/bmwj_1/202105/P020251117575622315359.pdf",
+        "https://news.fznews.com.cn/node/19907/20250615/MSBc8b5i54.shtml",
+        "https://swt.fj.gov.cn/xxgk/jgzn/jgcs/ltyfzc/lzh/202309/t20230928_6267147.htm"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 软木画",
+        "福州市人民政府 — daftar kuliner dan makanan khas Fuzhou",
+        "福州新闻网 — kuliner warisan Fuzhou",
+        "福建省商务厅 — makanan dan merek lama Fuzhou"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan tradisi kerajinan ini. Riwayat yang dicantumkan diperlakukan sebagai dokumentasi sejarah dan keterangan proyek warisan budaya, bukan cerita legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取软木并切成薄片",
+          "daerah": "西园村及福州软木画传习点, 福州, 福建"
+        },
+        {
+          "kegiatan": "用小刀雕刻树木、人物和建筑",
+          "daerah": "福州, 福建"
+        },
+        {
+          "kegiatan": "制作亭台楼阁等微型构件",
+          "daerah": "福州, 福建"
+        },
+        {
+          "kegiatan": "将雕刻部件组合成立体景观",
+          "daerah": "福州, 福建"
+        },
+        {
+          "kegiatan": "装入画框并完成整体陈设",
+          "daerah": "福州, 福建"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "福州鱼丸",
+          "pinyin": "fú zhōu yú wán",
+          "id": "bakso ikan khas Fuzhou dengan isian daging",
+          "daerah": "福州, 福建"
+        },
+        {
+          "hanzi": "肉燕",
+          "pinyin": "ròu yàn",
+          "id": "kulit pangsit tipis dari daging babi tumbuk dengan isian daging",
+          "daerah": "福州, 福建"
+        },
+        {
+          "hanzi": "佛跳墙",
+          "pinyin": "fó tiào qiáng",
+          "id": "hidangan rebusan aneka bahan laut dan darat khas Min",
+          "daerah": "福州, 福建"
+        }
+      ],
+      "makna_filosofis": "软木画 memperlihatkan kemampuan manusia mengubah bahan ringan menjadi dunia mini yang kaya detail. Proses merangkai bagian kecil menjadi lanskap utuh mencerminkan kesabaran, imajinasi ruang, dan penghargaan terhadap keindahan alam.",
+      "variasi_daerah": "软木画 berakar di Fuzhou dan berbeda dari ukiran kayu padat: bahan utamanya berupa lembaran gabus tipis yang diukir lalu dirangkai. Teknik, ukuran, dan tema pemandangan dapat bervariasi menurut bengkel serta periode."
+    }
+  ]
+}
