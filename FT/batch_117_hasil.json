@@ -1,0 +1,520 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-581",
+      "kategori": "FT",
+      "hanzi": "古代钟表修复技艺",
+      "hanzi_tradisional": "古代鐘錶修復技藝",
+      "pinyin": "gǔ dài zhōng biǎo xiū fù jì yì",
+      "arti_harfiah": "teknik restorasi jam mekanis kuno",
+      "makna": "古代钟表修复技艺 adalah keterampilan melindungi dan memperbaiki jam mekanis bersejarah. Tradisi yang dilestarikan Museum Istana Beijing berasal dari bagian pembuat jam di bengkel istana Qing. Pekerjaannya menuntut pemahaman struktur roda gigi, pegas, sistem penggerak, dan sejarah benda, sekaligus keterampilan pengerjaan logam, ukiran tembus, serta perbaikan lapisan lak. Proses restorasi dilakukan dengan memperhatikan keaslian komponen dan penampilan benda bersejarah.",
+      "asal_usul": "Daftar resmi Warisan Budaya Takbenda Nasional mencatat proyek ini pada 2014 dengan Museum Istana sebagai pengusul dan pelindung. Sumber resmi menyebut tradisi restorasi jam Museum Istana berasal dari bagian pembuat jam (做钟处) di bengkel istana Qing dan diwariskan secara berkesinambungan. Rangkaian pekerjaannya mencakup pemeriksaan struktur, pembongkaran, pembersihan, penghilangan karat, perbaikan gigi roda, penyolderan, perakitan, dan pengujian.",
+      "contoh": [
+        {
+          "hanzi": "故宫的古代钟表修复技艺需要精细操作",
+          "pinyin": "gù gōng de gǔ dài zhōng biǎo xiū fù jì yì xū yào jīng xì cāo zuò",
+          "arti": "Teknik restorasi jam kuno di Museum Istana membutuhkan pengerjaan yang sangat teliti."
+        },
+        {
+          "hanzi": "修复师先检查钟表结构再拆卸零件",
+          "pinyin": "xiū fù shī xiān jiǎn chá zhōng biǎo jié gòu zài chāi xiè líng jiàn",
+          "arti": "Restorator memeriksa struktur jam sebelum membongkar komponennya."
+        },
+        {
+          "hanzi": "每个齿轮都要清洁并仔细调试",
+          "pinyin": "měi gè chǐ lún dōu yào qīng jié bìng zǐ xì tiáo shì",
+          "arti": "Setiap roda gigi harus dibersihkan dan disetel dengan cermat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "栽尖",
+          "pinyin": "zāi jiān",
+          "id": "memperbaiki atau memasang kembali ujung poros kecil pada mekanisme jam"
+        },
+        {
+          "hanzi": "补齿",
+          "pinyin": "bǔ chǐ",
+          "id": "memperbaiki atau mengganti gigi roda mekanis yang rusak"
+        },
+        {
+          "hanzi": "合夹板",
+          "pinyin": "hé jiá bǎn",
+          "id": "memasang dan menyatukan pelat penyangga mekanisme"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Proyek nasional ini khusus pada tradisi restorasi jam mekanis kuno Museum Istana Beijing. Daftar pekerjaan resmi menyebut antara lain 栽尖, 补齿, 焊接, 铆合 dan 合夹板; istilah tersebut merujuk pada operasi teknis berbeda, bukan satu tahap pembersihan umum.",
+      "catatan_bunyi": null,
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14746.html",
+        "https://www.ihchina.cn/zhengce_details/11662.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 古代钟表修复技艺",
+        "中国非物质文化遗产网 — 国发〔2014〕59号第四批国家级非物质文化遗产名录"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "调查钟表结构、机芯状态和历史部件",
+          "daerah": "故宫博物院, 北京市"
+        },
+        {
+          "kegiatan": "拆卸机芯并清洗零件、去除污垢和锈迹",
+          "daerah": "故宫博物院, 北京市"
+        },
+        {
+          "kegiatan": "修补齿轮、栽尖并进行焊接或铆合",
+          "daerah": "故宫博物院, 北京市"
+        },
+        {
+          "kegiatan": "重新组装机芯并核对指针和夹板",
+          "daerah": "故宫博物院, 北京市"
+        },
+        {
+          "kegiatan": "给钟表上弦、运行测试并调整误差",
+          "daerah": "故宫博物院, 北京市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京烤鸭",
+          "pinyin": "běi jīng kǎo yā",
+          "id": "bebek panggang khas Beijing",
+          "daerah": "北京市"
+        },
+        {
+          "hanzi": "北京炸酱面",
+          "pinyin": "běi jīng zhá jiàng miàn",
+          "id": "mi dengan saus pasta kedelai khas Beijing",
+          "daerah": "北京市"
+        }
+      ],
+      "makna_filosofis": "Restorasi benda mekanis bersejarah menuntut keseimbangan antara fungsi, keaslian, dan nilai dokumenternya. Ketelitian seorang perajin tidak hanya menghidupkan kembali gerak jam, tetapi juga menjaga bukti material tentang teknologi dan kehidupan pada masa lampau.",
+      "variasi_daerah": "Entri ini merujuk pada tradisi restorasi Museum Istana Beijing. Keterampilan memperbaiki jam di bengkel lain dapat memiliki sejarah, metode, dan koleksi yang berbeda."
+    },
+    {
+      "id": "FT-582",
+      "kategori": "FT",
+      "hanzi": "传统香制作技艺（莞香制作技艺）",
+      "hanzi_tradisional": "傳統香製作技藝（莞香製作技藝）",
+      "pinyin": "chuán tǒng xiāng zhì zuò jì yì guǎn xiāng zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan dupa tradisional (teknik pengolahan gaharu Guanxiang)",
+      "makna": "传统香制作技艺（莞香制作技艺） adalah tradisi mengolah gaharu khas Dongguan, Guangdong, menjadi bahan wewangian dan produk dupa. Pohon gaharu dirawat dan diberi perlakuan tertentu agar membentuk resin aromatik; proses pembentukan bahan dapat berlangsung bertahun-tahun. Setelah dipanen pada waktu yang dipilih menurut kondisi bahan dan musim, kayu beraroma dipilah, dibersihkan, dimatangkan, lalu dapat diracik atau dibentuk menjadi dupa. Keahlian ini bertumpu pada kemampuan mengenali serat kayu, mutu resin, warna, tekstur, dan karakter aroma.",
+      "asal_usul": "Daftar nasional tahun 2014 mencatat tradisi莞香 sebagai bagian dari kategori 传统香制作技艺, bersama beberapa tradisi pembuatan dupa lain, dan mencantumkan Dongguan, Guangdong sebagai salah satu wilayah pengusul. Situs resmi ICH menjelaskan bahwa莞香 diwariskan turun-temurun di Dalingshan, Dongguan, memiliki lebih dari 30 tahapan, dan siklus budidaya hingga pengolahan dapat berlangsung lebih dari sepuluh tahun bahkan beberapa puluh tahun. Sumber itu juga menyebut bahwa teknik yang hampir terputus pada masa Qing dipulihkan oleh Lu Bingnan pada akhir abad ke-19 berdasarkan dokumen terdahulu dan pengetahuan lisan keluarga.",
+      "contoh": [
+        {
+          "hanzi": "莞香制作技艺需要多年培育香树",
+          "pinyin": "guǎn xiāng zhì zuò jì yì xū yào duō nián péi yù xiāng shù",
+          "arti": "Teknik pengolahan gaharu Guanxiang membutuhkan perawatan pohon selama bertahun-tahun."
+        },
+        {
+          "hanzi": "师傅按照香材的纹理仔细理香",
+          "pinyin": "shī fu àn zhào xiāng cái de wén lǐ zǐ xì lǐ xiāng",
+          "arti": "Perajin memisahkan dan membersihkan bahan gaharu dengan cermat mengikuti serat kayunya."
+        },
+        {
+          "hanzi": "不同等级的莞香会散发不同的香气",
+          "pinyin": "bù tóng děng jí de guǎn xiāng huì sàn fā bù tóng de xiāng qì",
+          "arti": "Gaharu Guanxiang dengan mutu berbeda menghasilkan aroma yang berbeda pula."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "理香",
+          "pinyin": "lǐ xiāng",
+          "id": "membersihkan dan memisahkan bagian kayu dari bahan gaharu"
+        },
+        {
+          "hanzi": "窨香",
+          "pinyin": "yìn xiāng",
+          "id": "proses pematangan bahan dupa agar aromanya lebih halus"
+        },
+        {
+          "hanzi": "合香",
+          "pinyin": "hé xiāng",
+          "id": "meracik beberapa jenis bahan aromatik untuk membentuk campuran dupa"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "莞香 merupakan gaharu khas Dongguan, bukan nama umum untuk semua jenis gaharu. Daftar nasional 2014 mengelompokkan莞香 bersama tradisi pembuatan dupa lain di bawah nomor proyek Ⅷ-224; subtradisi Dongguan memiliki ciri bahan dan pewarisan lokal tersendiri.",
+      "catatan_bunyi": "Dalam 莞香, karakter 莞 dibaca guǎn. Bacaan ini perlu diperhatikan karena 莞 juga memiliki bacaan lain dalam konteks berbeda.",
+      "sumber": [
+        "https://www.ihchina.cn/Article/Index/detail?id=14748",
+        "https://www.ihchina.cn/zhengce_details/11662.html",
+        "https://www.dg.gov.cn/houjie/zjhj/whsh/hjts/content/post_4541033.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 传统香制作技艺（莞香制作技艺）",
+        "中国非物质文化遗产网 — 国发〔2014〕59号第四批国家级非物质文化遗产名录",
+        "东莞市厚街镇政府 — 厚街特色美食：厚街濑粉"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "培育沉香树并根据需要进行人工结香处理",
+          "daerah": "大岭山镇, 东莞市, 广东"
+        },
+        {
+          "kegiatan": "观察香树生长和结香情况并择时采收",
+          "daerah": "大岭山镇, 东莞市, 广东"
+        },
+        {
+          "kegiatan": "使用传统工具理香，去除不含香脂的木质部分",
+          "daerah": "大岭山镇, 东莞市, 广东"
+        },
+        {
+          "kegiatan": "按形状、质地、颜色和气味拣选并窨香熟化",
+          "daerah": "大岭山镇, 东莞市, 广东"
+        },
+        {
+          "kegiatan": "按传统配方合香并制成线香、塔香或香粉",
+          "daerah": "大岭山镇, 东莞市, 广东"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "厚街濑粉",
+          "pinyin": "hòu jiē lài fěn",
+          "id": "mi beras tebal khas Houjie yang sering disajikan dengan angsa panggang",
+          "daerah": "厚街镇, 东莞市, 广东省"
+        },
+        {
+          "hanzi": "道滘裹蒸粽",
+          "pinyin": "dào jiào guǒ zhēng zòng",
+          "id": "bakcang kukus khas Daojiao dengan beras ketan, kacang hijau, daging, dan kuning telur asin",
+          "daerah": "道滘镇, 东莞市, 广东省"
+        }
+      ],
+      "makna_filosofis": "Pengolahan gaharu memperlihatkan hubungan jangka panjang antara manusia, pohon, dan lingkungan. Mutu aroma tidak diperoleh secara instan, melainkan melalui pengamatan, kesabaran, dan pengetahuan yang diwariskan antargenerasi.",
+      "variasi_daerah": "莞香 berpusat di Dalingshan, Dongguan. Daftar nasional nomor Ⅷ-224 juga mencakup tradisi dupa dari Beijing dan Fujian; bahan baku, formula, dan tahapan tiap tradisi tidak boleh dianggap sama."
+    },
+    {
+      "id": "FT-583",
+      "kategori": "FT",
+      "hanzi": "坎儿井开凿技艺",
+      "hanzi_tradisional": "坎兒井開鑿技藝",
+      "pinyin": "kǎn ér jǐng kāi záo jì yì",
+      "arti_harfiah": "teknik penggalian Karez",
+      "makna": "坎儿井开凿技艺 adalah pengetahuan dan keterampilan menggali sistem saluran air bawah tanah yang dikenal sebagai Karez di Xinjiang. Sistem ini memanfaatkan kemiringan alami tanah untuk membawa air tanah dari kawasan resapan menuju permukiman dan lahan pertanian. Susunan umumnya terdiri atas sumur vertikal, saluran bawah tanah, saluran terbuka, dan kolam penampungan. Dengan mengalirkan air di bawah permukaan tanah, sistem ini mengurangi kehilangan air akibat penguapan di wilayah kering.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok menjelaskan bahwa masyarakat di Turpan mengembangkan teknik ini melalui pengalaman panjang dalam kegiatan produksi, dengan mempertimbangkan kondisi cekungan, radiasi matahari, dan sirkulasi udara. Karez dahulu disebut 井渠, yaitu sistem gabungan sumur dan saluran. Teknik ini terutama tersebar di Turpan dan Hami, dengan Turpan sebagai wilayah representatif. Sumber resmi menerangkan bahwa air dari lapisan akuifer masuk ke saluran bawah tanah lalu mengalir keluar mengikuti kemiringan lahan.",
+      "contoh": [
+        {
+          "hanzi": "坎儿井开凿技艺利用地势引出地下水",
+          "pinyin": "kǎn ér jǐng kāi záo jì yì lì yòng dì shì yǐn chū dì xià shuǐ",
+          "arti": "Teknik penggalian Karez memanfaatkan bentuk permukaan tanah untuk mengalirkan air bawah tanah."
+        },
+        {
+          "hanzi": "竖井可以帮助工人挖掘地下暗渠",
+          "pinyin": "shù jǐng kě yǐ bāng zhù gōng rén wā jué dì xià àn qú",
+          "arti": "Sumur vertikal membantu para pekerja menggali saluran bawah tanah."
+        },
+        {
+          "hanzi": "吐鲁番的坎儿井曾为农田提供灌溉用水",
+          "pinyin": "tǔ lǔ fān de kǎn ér jǐng céng wéi nóng tián tí gōng guàn gài yòng shuǐ",
+          "arti": "Karez di Turpan pernah menyediakan air irigasi bagi lahan pertanian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "竖井",
+          "pinyin": "shù jǐng",
+          "id": "sumur vertikal yang menghubungkan permukaan dengan saluran bawah tanah"
+        },
+        {
+          "hanzi": "暗渠",
+          "pinyin": "àn qú",
+          "id": "saluran air tertutup atau bawah tanah"
+        },
+        {
+          "hanzi": "涝坝",
+          "pinyin": "lào bà",
+          "id": "kolam atau waduk penampungan air"
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Karez bukan sekadar deretan sumur; sistem lengkapnya terdiri atas sumur vertikal, saluran bawah tanah, saluran terbuka, dan kolam penampungan. Proyek resmi menyebut Turpan dan Hami sebagai wilayah persebaran, dengan Turpan sebagai pusat representatif. Aliran air memanfaatkan gravitasi dan kemiringan tanah, bukan pompa mekanis.",
+      "catatan_bunyi": null,
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14761.html",
+        "https://www.mct.gov.cn/"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 坎儿井开凿技艺",
+        "中华人民共和国文化和旅游部 — informasi pariwisata Turpan dan Xinjiang"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "勘察地下水分布、地层和地面坡度",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        },
+        {
+          "kegiatan": "沿地下水流向规划竖井位置和暗渠路线",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        },
+        {
+          "kegiatan": "开挖竖井并逐段掏挖地下暗渠",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        },
+        {
+          "kegiatan": "将地下水引入明渠并连接蓄水涝坝",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        },
+        {
+          "kegiatan": "清理暗渠、检查井口并维护灌溉水路",
+          "daerah": "吐鲁番、哈密地区, 新疆维吾尔自治区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "吐鲁番烤包子",
+          "pinyin": "tǔ lǔ fān kǎo bāo zi",
+          "id": "roti isi daging domba dan bawang yang dipanggang dalam tanur",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        },
+        {
+          "hanzi": "吐鲁番葡萄",
+          "pinyin": "tǔ lǔ fān pú táo",
+          "id": "anggur segar khas Turpan",
+          "daerah": "吐鲁番市, 新疆维吾尔自治区"
+        }
+      ],
+      "makna_filosofis": "Karez mencerminkan kemampuan masyarakat menyesuaikan teknologi dengan lingkungan yang kering. Sistem ini juga menunjukkan pentingnya kerja kolektif, pemeliharaan bersama, dan pengelolaan air sebagai sumber daya yang terbatas.",
+      "variasi_daerah": "Teknik Karez terutama dikenal di Turpan dan Hami, Xinjiang. Bentuk saluran, panjang jaringan, dan kondisi geologi berbeda menurut lokasi; tidak semua sistem air bawah tanah di kawasan lain memiliki rancangan yang sama."
+    },
+    {
+      "id": "FT-584",
+      "kategori": "FT",
+      "hanzi": "传统造园技艺（扬州园林营造技艺）",
+      "hanzi_tradisional": "傳統造園技藝（揚州園林營造技藝）",
+      "pinyin": "chuán tǒng zào yuán jì yì yáng zhōu yuán lín yíng zào jì yì",
+      "arti_harfiah": "teknik pembangunan taman tradisional (teknik pembangunan taman Yangzhou)",
+      "makna": "传统造园技艺（扬州园林营造技艺） adalah keterampilan merancang dan membangun taman klasik dengan bangunan sebagai unsur utama, dipadukan dengan susunan batu, tanaman, dan pengolahan air. Unsur-unsur tersebut disusun secara terencana untuk membentuk lingkungan hunian yang nyaman sekaligus menghadirkan kesan seperti lukisan atau puisi. Taman tradisional Yangzhou kerap menggabungkan rumah dan taman dalam satu kompleks. Tekniknya memadukan ciri taman dari wilayah utara dan selatan Tiongkok.",
+      "asal_usul": "Daftar resmi Warisan Budaya Takbenda Nasional mencatat proyek ini pada 2014 sebagai tradisi dari Yangzhou, Jiangsu. Deskripsi resmi menyebut arsitektur sebagai bentuk utama, dilengkapi penataan batu, tanaman, dan air. Teknik ini berkembang dengan karakter tersendiri dan tersebar dari pusat Yangzhou ke sebagian besar Jiangsu utara, wilayah Ningbo dan Zhenjiang di Jiangsu selatan, serta bagian selatan Anhui. Sumber tersebut tidak menetapkan satu tokoh pencipta tunggal.",
+      "contoh": [
+        {
+          "hanzi": "扬州园林营造技艺讲究建筑与山水的结合",
+          "pinyin": "yáng zhōu yuán lín yíng zào jì yì jiǎng jiū jiàn zhù yǔ shān shuǐ de jié hé",
+          "arti": "Teknik pembangunan taman Yangzhou menekankan perpaduan bangunan dengan lanskap."
+        },
+        {
+          "hanzi": "工匠根据庭院空间安排叠石和植物",
+          "pinyin": "gōng jiàng gēn jù tíng yuàn kōng jiān ān pái dié shí hé zhí wù",
+          "arti": "Perajin menata susunan batu dan tanaman sesuai ruang halaman."
+        },
+        {
+          "hanzi": "园林中的水池让景色显得更加灵动",
+          "pinyin": "yuán lín zhōng de shuǐ chí ràng jǐng sè xiǎn dé gèng jiā líng dòng",
+          "arti": "Kolam di taman membuat pemandangannya terasa lebih hidup."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "造园",
+          "pinyin": "zào yuán",
+          "id": "perancangan dan pembangunan taman"
+        },
+        {
+          "hanzi": "叠石",
+          "pinyin": "dié shí",
+          "id": "penataan batu secara bertumpuk untuk membentuk lanskap"
+        },
+        {
+          "hanzi": "理水",
+          "pinyin": "lǐ shuǐ",
+          "id": "pengaturan unsur air dalam rancangan taman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Nama resmi proyek adalah 传统造园技艺（扬州园林营造技艺）. Deskripsi resmi menempatkan bangunan sebagai unsur utama, bukan sekadar taman tanaman. Persebaran teknik yang disebut dalam daftar nasional melampaui Kota Yangzhou, tetapi tidak berarti semua taman di wilayah tersebut dibangun dengan satu pola yang identik.",
+      "catatan_bunyi": null,
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14763.html",
+        "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMzQxOTk%28eq%29"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 传统造园技艺（扬州园林营造技艺）",
+        "全国团体标准信息平台 — T/YZPX 016—2020 扬州早茶经营规范, bagian sejarah dan komposisi sarapan Yangzhou"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "勘察地形并确定宅园结合的总体布局",
+          "daerah": "扬州市, 江苏省"
+        },
+        {
+          "kegiatan": "营建厅堂、亭榭和廊道等园林建筑",
+          "daerah": "扬州市, 江苏省"
+        },
+        {
+          "kegiatan": "选择石材并堆叠假山、洞壑和景观",
+          "daerah": "扬州市, 江苏省"
+        },
+        {
+          "kegiatan": "配置花木并安排池塘、溪流等水景",
+          "daerah": "扬州及苏北地区, 江苏省"
+        },
+        {
+          "kegiatan": "调整建筑、植物、山石和水面的观赏关系",
+          "daerah": "扬州、镇江及安徽南部等传统流布地区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "扬州三丁包",
+          "pinyin": "yáng zhōu sān dīng bāo",
+          "id": "bakpao kukus berisi potongan ayam, daging, dan rebung",
+          "daerah": "扬州市, 江苏省"
+        },
+        {
+          "hanzi": "烫干丝",
+          "pinyin": "tàng gān sī",
+          "id": "irisan tahu kering halus yang disiram bumbu dan minyak",
+          "daerah": "扬州市, 江苏省"
+        }
+      ],
+      "makna_filosofis": "Taman Yangzhou mengolah ruang alam dan ruang hunian menjadi satu kesatuan yang seimbang. Perpaduan bangunan, batu, tanaman, dan air menunjukkan gagasan bahwa keindahan dapat dibentuk melalui hubungan antarelemen, bukan melalui kemegahan satu unsur saja.",
+      "variasi_daerah": "Teknik Yangzhou menggabungkan ciri utara dan selatan serta menyebar ke beberapa wilayah Jiangsu dan Anhui. Tata letak, jenis batu, tanaman, dan pengolahan air berubah mengikuti tapak dan tradisi setempat."
+    },
+    {
+      "id": "FT-585",
+      "kategori": "FT",
+      "hanzi": "铜器制作技艺（大同铜器制作技艺）",
+      "hanzi_tradisional": "銅器製作技藝（大同銅器製作技藝）",
+      "pinyin": "tóng qì zhì zuò jì yì dà tóng tóng qì zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan benda tembaga (teknik pembuatan benda tembaga Datong)",
+      "makna": "铜器制作技艺（大同铜器制作技艺） adalah keterampilan tradisional membuat peralatan dan benda seni dari berbagai jenis tembaga di Datong, Shanxi. Bahan yang digunakan antara lain tembaga merah, kuningan, perunggu, tembaga berbunyi, dan tembaga putih. Perajin memilih bahan, memukul logam berulang kali, memanaskannya, membentuknya, menghaluskan permukaan dengan alat putar, lalu menyolder dan merakit bagian-bagiannya. Hasilnya mencakup perlengkapan rumah tangga dan benda kerajinan dengan fungsi serta ragam hias berbeda.",
+      "asal_usul": "Daftar nasional 2014 mencatat proyek ini sebagai 铜器制作技艺（大同铜器制作技艺）, diajukan oleh Distrik Kota Datong, Shanxi. Sumber resmi menyebut kawasan Tongjiang Street (铜匠街) sebagai pusat historis para perajin tembaga yang membentuk kelompok industri lokal. Tradisi ini kemudian menyebar ke sekitar Kota Datong dan Fengzhen di Mongolia Dalam. Bahan dan urutan pengerjaan yang tercatat meliputi pemilihan logam, pemukulan dan pemanasan berulang, pembentukan, pemolesan dengan mesin putar, penyolderan, serta perakitan.",
+      "contoh": [
+        {
+          "hanzi": "大同铜器制作技艺需要反复锻打和加热",
+          "pinyin": "dà tóng tóng qì zhì zuò jì yì xū yào fǎn fù duàn dǎ hé jiā rè",
+          "arti": "Teknik pembuatan tembaga Datong membutuhkan penempaan dan pemanasan berulang."
+        },
+        {
+          "hanzi": "铜匠先选择合适的铜材再制作器形",
+          "pinyin": "tóng jiàng xiān xuǎn zé hé shì de tóng cái zài zhì zuò qì xíng",
+          "arti": "Perajin tembaga memilih bahan yang sesuai sebelum membentuk bendanya."
+        },
+        {
+          "hanzi": "工匠用车床磨光铜器表面",
+          "pinyin": "gōng jiàng yòng chē chuáng mó guāng tóng qì biǎo miàn",
+          "arti": "Perajin menghaluskan permukaan benda tembaga dengan mesin bubut."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "红铜",
+          "pinyin": "hóng tóng",
+          "id": "tembaga merah atau tembaga murni"
+        },
+        {
+          "hanzi": "响铜",
+          "pinyin": "xiǎng tóng",
+          "id": "paduan tembaga yang menghasilkan bunyi nyaring"
+        },
+        {
+          "hanzi": "焊接",
+          "pinyin": "hàn jiē",
+          "id": "menyambung bagian logam dengan teknik penyolderan atau pengelasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Nama proyek resmi mencantumkan kategori luas 铜器制作技艺 dan tradisi lokal 大同铜器制作技艺. Bahan yang disebut sumber mencakup beberapa jenis tembaga; jangan menyamakan semua benda hasilnya dengan perunggu. Pusat historisnya adalah 铜匠街 di Datong, sedangkan persebaran sekarang meluas ke sekitar kota dan Fengzhen.",
+      "catatan_bunyi": null,
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14745.html",
+        "https://www.ihchina.cn/zhengce_details/11662.html",
+        "https://www.dt.gov.cn/dtszf/bmdt/202507/0df1e17255f34f83bf952da700c8e692.shtml"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 铜器制作技艺（大同铜器制作技艺）",
+        "中国非物质文化遗产网 — 国发〔2014〕59号第四批国家级非物质文化遗产名录",
+        "大同市人民政府 — 大同美食美景，美物魅力受关注"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择红铜、黄铜、青铜等适合用途的铜材",
+          "daerah": "大同市城区, 山西省"
+        },
+        {
+          "kegiatan": "用锤子反复敲打铜料并配合加热软化",
+          "daerah": "大同市城区, 山西省"
+        },
+        {
+          "kegiatan": "继续锻打使铜料逐步形成器物形状",
+          "daerah": "大同市城区, 山西省"
+        },
+        {
+          "kegiatan": "使用旋转工具磨光器物表面并修整细节",
+          "daerah": "大同市城区, 山西省"
+        },
+        {
+          "kegiatan": "焊接各个部件并完成组装和检查",
+          "daerah": "大同市城区及周边地区, 山西省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "大同刀削面",
+          "pinyin": "dà tóng dāo xiāo miàn",
+          "id": "mi yang diiris dari adonan langsung ke air mendidih, khas Datong",
+          "daerah": "大同市, 山西省"
+        },
+        {
+          "hanzi": "浑源凉粉",
+          "pinyin": "hún yuán liáng fěn",
+          "id": "hidangan pati dingin khas Hunyuan dengan bumbu",
+          "daerah": "浑源县, 大同市, 山西省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan benda tembaga menampilkan ketekunan dan pengendalian tenaga serta panas. Pengulangan pukulan dan pemanasan mengubah bahan keras menjadi benda yang berguna, memperlihatkan hubungan antara pengalaman tangan, pemahaman bahan, dan fungsi sehari-hari.",
+      "variasi_daerah": "Tradisi Datong berpusat pada kawasan 铜匠街 dan menyebar ke wilayah sekitar serta Fengzhen di Mongolia Dalam. Jenis benda, bahan, dan ragam hias dapat berubah mengikuti kebutuhan pemakai dan bengkel."
+    }
+  ]
+}
