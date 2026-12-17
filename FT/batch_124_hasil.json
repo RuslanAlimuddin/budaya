@@ -1,0 +1,509 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-620",
+  "entri": [
+    {
+      "id": "FT-616",
+      "kategori": "FT",
+      "hanzi": "风筝制作技艺（潍坊风筝）",
+      "hanzi_tradisional": "風箏製作技藝（濰坊風箏）",
+      "pinyin": "fēng zhēng zhì zuò jì yì wéi fāng fēng zhēng",
+      "arti_harfiah": "keterampilan membuat layang-layang Weifang",
+      "makna": "Tradisi pembuatan layang-layang yang berpusat di Weifang, Shandong, terutama Yangjiabu di Distrik Hanting serta kawasan Kuiwen dan Weicheng. Kerangka dibuat dari bilah bambu yang dipilih, dibelah, diraut, dan dibengkokkan; kemudian dilapisi kertas atau sutra, dilukis, serta dilengkapi tali dan alat penggulung. Bentuk khasnya meliputi layang-layang bersayap keras, bersayap lunak, tabung, dan rangkaian panjang berbentuk kelabang.",
+      "asal_usul": "Proyek nasional nomor Ⅷ-88 ditetapkan pada gelombang pertama tahun 2006 dengan pengajuan dari Kota Weifang. Portal resmi menyebut tradisi Yangjiabu berkembang sejak awal Dinasti Ming; pada masa Qianlong, pembuatan layang-layang telah menjadi kegiatan kerajinan penting setempat. Keterangan kronologi ini mengikuti deskripsi proyek resmi.",
+      "contoh": [
+        {
+          "hanzi": "潍坊风筝以竹条扎成骨架",
+          "pinyin": "wéi fāng fēng zhēng yǐ zhú tiáo zā chéng gǔ jià",
+          "id": "Layang-layang Weifang dibuat dengan merangkai bilah bambu menjadi kerangka."
+        },
+        {
+          "hanzi": "艺人先选竹再削成细条",
+          "pinyin": "yì rén xiān xuǎn zhú zài xiāo chéng xì tiáo",
+          "id": "Perajin memilih bambu lalu merautnya menjadi bilah tipis."
+        },
+        {
+          "hanzi": "春风适合在户外放风筝",
+          "pinyin": "chūn fēng shì hé zài hù wài fàng fēng zhēng",
+          "id": "Angin musim semi cocok untuk menerbangkan layang-layang di luar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "硬翅风筝",
+          "pinyin": "yìng chì fēng zhēng",
+          "id": "layang-layang bersayap keras"
+        },
+        {
+          "hanzi": "软翅风筝",
+          "pinyin": "ruǎn chì fēng zhēng",
+          "id": "layang-layang bersayap lunak"
+        },
+        {
+          "hanzi": "杨家埠",
+          "pinyin": "yáng jiā bù",
+          "id": "Yangjiabu, pusat tradisi layang-layang dan cetak tahun baru"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Proses tradisional diringkas sebagai 扎、绘、糊、放: merangkai kerangka, melukis, menempelkan bahan penutup, dan menerbangkan. Pemilihan kertas atau sutra bergantung pada bentuk layang-layang. Bahan sintetis modern perlu dibedakan dari bambu, kertas, dan sutra tradisional. Kuliner yang disebut adalah konteks daerah, bukan bagian dari tradisi layang-layang.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/ccr_detail/14434/",
+        "https://www.ihchina.cn/project_details/29081",
+        "https://weifang.sdnews.com.cn/ms/202507/t20250715_4552872.htm"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取竹材并进行破竹、削竹和弯竹处理",
+          "daerah": "杨家埠, 寒亭区, 潍坊市, 山东省"
+        },
+        {
+          "kegiatan": "扎制硬翅、软翅或串式风筝骨架",
+          "daerah": "杨家埠及潍坊市区, 山东省"
+        },
+        {
+          "kegiatan": "按造型选择纸、绢或绸等裱糊材料",
+          "daerah": "潍坊市寒亭区、奎文区和潍城区, 山东省"
+        },
+        {
+          "kegiatan": "绘制人物、鸟兽、鱼虫等装饰图案",
+          "daerah": "杨家埠, 寒亭区, 潍坊市, 山东省"
+        },
+        {
+          "kegiatan": "在适宜风况下试飞并调整重心和牵引线",
+          "daerah": "潍坊市及潍坊国际风筝会活动场地, 山东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "朝天锅",
+          "pinyin": "cháo tiān guō",
+          "id": "kuliner Weifang berupa daging dan jeroan rebus yang disantap dengan panekuk tipis serta kuah",
+          "daerah": "潍坊市, 山东省"
+        },
+        {
+          "hanzi": "肉火烧",
+          "pinyin": "ròu huǒ shāo",
+          "id": "roti panggang berisi daging yang menjadi makanan khas Weifang",
+          "daerah": "潍坊市, 山东省"
+        }
+      ],
+      "makna_filosofis": "Layang-layang mempertemukan pengetahuan bahan alam, ketelitian tangan, kepekaan terhadap angin, dan ekspresi artistik. Tradisi ini juga memperlihatkan bagaimana keterampilan komunitas berkembang menjadi identitas kota serta kegiatan bersama di ruang terbuka.",
+      "variasi_daerah": "Produksi terkonsentrasi di Yangjiabu, Hanting, serta kawasan Kuiwen dan Weicheng. Bentuk bersayap keras, bersayap lunak, tabung, dan rangkaian panjang memiliki konstruksi serta kebutuhan bahan berbeda."
+    },
+    {
+      "id": "FT-617",
+      "kategori": "FT",
+      "hanzi": "苏州缂丝织造技艺",
+      "hanzi_tradisional": "蘇州緙絲織造技藝",
+      "pinyin": "sū zhōu kè sī zhī zào jì yì",
+      "arti_harfiah": "keterampilan menenun kesi Suzhou",
+      "makna": "Teknik tenun sutra khusus dari Suzhou, Jiangsu. Perajin memakai alat tenun kayu dan alat sisip kecil dari bambu untuk membentuk motif melalui 通经断纬, yakni benang pakan berwarna dimasukkan terputus menurut bidang motif, bukan melintasi seluruh lebar kain. Kain kesi menampilkan warna dan gradasi kaya; permukaan motif tampak seperti guratan ukiran dan kedua sisinya memiliki tampilan serupa.",
+      "asal_usul": "Proyek nasional nomor Ⅷ-15 ditetapkan pada gelombang pertama tahun 2006 dan diajukan oleh Kota Suzhou. Portal resmi mencatat perkembangan penting pada masa Song Selatan; sejak Dinasti Ming teknik ini menyebar di Suzhou dan desa sekitarnya. Pada masa Qing muncul penggabungan teknik kesi dan lukisan. Pada 1960-an, perajin memulihkan teknik yang terancam punah melalui penyalinan karya kesi Song Selatan.",
+      "contoh": [
+        {
+          "hanzi": "苏州缂丝常用彩色蚕丝线",
+          "pinyin": "sū zhōu kè sī cháng yòng cǎi sè cán sī xiàn",
+          "id": "Kesi Suzhou sering menggunakan benang sutra berwarna."
+        },
+        {
+          "hanzi": "织工按照图案分区织入纬线",
+          "pinyin": "zhī gōng àn zhào tú àn fēn qū zhī rù wěi xiàn",
+          "id": "Penenun memasukkan benang pakan per bagian mengikuti pola."
+        },
+        {
+          "hanzi": "缂丝作品的正反两面都很精美",
+          "pinyin": "kè sī zuò pǐn de zhèng fǎn liǎng miàn dōu hěn jīng měi",
+          "id": "Karya kesi indah pada sisi depan maupun belakang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "通经断纬",
+          "pinyin": "tōng jīng duàn wěi",
+          "id": "teknik tenun dengan pakan berwarna yang disisipkan terputus menurut motif"
+        },
+        {
+          "hanzi": "缂丝",
+          "pinyin": "kè sī",
+          "id": "kain sutra tenun khusus dengan bidang motif dari sisipan pakan"
+        },
+        {
+          "hanzi": "竹梭",
+          "pinyin": "zhú suō",
+          "id": "alat sisip atau sekoci kecil dari bambu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "缂丝 (kèsī), juga disebut 刻丝 dalam sejumlah sumber, bukan teknik sulam. Motif dibentuk saat menenun dengan mengatur benang pakan berwarna secara terputus; hal ini membedakannya dari 苏绣 (sulaman Suzhou, FT-600) dan 侗锦 (brokat Dong, FT-611). Karya kesi digunakan untuk karya seni, panel, layar, serta beberapa benda pakai. Kuliner yang disebut adalah konteks Suzhou, bukan bagian dari proses tenun.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/19978.html",
+        "https://www.ihchina.cn/project_details/20194/",
+        "https://www.suzhou.gov.cn/szsrmzf/bmdt/202506/5a874b632be6466bad2e580d0e8cb41c.shtml",
+        "https://www.suzhou.gov.cn/szsrmzf/bmdt/202601/9f33acda31ef4e2e8643b0545079f999.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选用蚕丝并按图样准备不同颜色的丝线",
+          "daerah": "苏州市区及周边传统缂丝作坊, 江苏省"
+        },
+        {
+          "kegiatan": "在木机上整理经线并按图案安排织造区域",
+          "daerah": "姑苏区、相城区等, 苏州市, 江苏省"
+        },
+        {
+          "kegiatan": "使用竹制小梭子分区穿入不同颜色的纬线",
+          "daerah": "苏州市缂丝传承工作室, 江苏省"
+        },
+        {
+          "kegiatan": "以结、掼、勾、戗等技法处理纹样轮廓和色阶",
+          "daerah": "苏州市缂丝传承工作室, 江苏省"
+        },
+        {
+          "kegiatan": "制作书画织物、挂屏、屏风及日用缂丝制品",
+          "daerah": "苏州市及周边地区, 江苏省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "苏式汤面",
+          "pinyin": "sū shì tāng miàn",
+          "id": "mi berkuah gaya Suzhou dengan aneka topping",
+          "daerah": "苏州市, 江苏省"
+        },
+        {
+          "hanzi": "松鼠桂鱼",
+          "pinyin": "sōng shǔ guì yú",
+          "id": "hidangan ikan mandarin goreng dengan bentuk potongan menyerupai tupai dan saus",
+          "daerah": "苏州市, 江苏省"
+        }
+      ],
+      "makna_filosofis": "Kesi menuntut kesabaran, ketelitian, dan kemampuan mengubah rancangan visual menjadi struktur benang. Nilai estetikanya terletak pada pertemuan antara keteraturan alat tenun dan kebebasan membentuk warna serta gambar.",
+      "variasi_daerah": "Tradisi utama berada di Suzhou dan desa sekitar seperti Lumu, Huangqiao, Guangfu, dan Dongzhu. Ukuran kain, kompleksitas motif, jumlah warna, serta tujuan pemakaian menghasilkan ragam karya yang berbeda."
+    },
+    {
+      "id": "FT-618",
+      "kategori": "FT",
+      "hanzi": "傣族慢轮制陶技艺",
+      "hanzi_tradisional": "傣族慢輪製陶技藝",
+      "pinyin": "dǎi zú màn lún zhì táo jì yì",
+      "arti_harfiah": "keterampilan membuat tembikar dengan roda lambat masyarakat Dai",
+      "makna": "Tradisi pembuatan tembikar masyarakat Dai di Xishuangbanna, Yunnan. Tekniknya memakai roda putar lambat yang digerakkan tangan atau kaki, bukan roda cepat modern. Tanah liat dicampur pasir, dibentuk dan dipukul dengan pemukul kayu bermotif, lalu dikeringkan dan dibakar. Perajin perempuan mewariskan keterampilan ini antargenerasi; produknya mencakup peralatan rumah tangga, bahan bangunan, dan benda keperluan keagamaan.",
+      "asal_usul": "Proyek nasional nomor Ⅷ-5 ditetapkan pada gelombang pertama tahun 2006, diajukan oleh Prefektur Otonom Dai Xishuangbanna. Portal resmi mencatat tradisi ini di beberapa desa, termasuk Mandou di Jinghong, Manluanzhan di Menghan, Manza di Menghai, dan Menglong. Pembentukan manual dengan roda lambat dan pemukul kayu bermotif tetap mempertahankan teknik yang berbeda dari produksi berbasis roda cepat.",
+      "contoh": [
+        {
+          "hanzi": "傣族妇女世代传承慢轮制陶",
+          "pinyin": "dǎi zú fù nǚ shì dài chuán chéng màn lún zhì táo",
+          "id": "Perempuan Dai mewariskan teknik tembikar roda lambat dari generasi ke generasi."
+        },
+        {
+          "hanzi": "陶坯表面常有木拍拍出的纹印",
+          "pinyin": "táo pēi biǎo miàn cháng yǒu mù pāi pāi chū de wén yìn",
+          "id": "Permukaan tembikar sering memiliki jejak motif dari pemukul kayu."
+        },
+        {
+          "hanzi": "制陶需要选土和控制火候",
+          "pinyin": "zhì táo xū yào xuǎn tǔ hé kòng zhì huǒ hòu",
+          "id": "Pembuatan tembikar membutuhkan pemilihan tanah dan pengendalian panas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "慢轮",
+          "pinyin": "màn lún",
+          "id": "roda putar lambat untuk membentuk tembikar"
+        },
+        {
+          "hanzi": "木拍",
+          "pinyin": "mù pāi",
+          "id": "pemukul kayu untuk membentuk dan memberi pola pada tembikar"
+        },
+        {
+          "hanzi": "曼斗寨",
+          "pinyin": "màn dǒu zhài",
+          "id": "Desa Mandou di Jinghong, salah satu lokasi tradisi tembikar Dai"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Berbeda dari kerajinan porselen dan tembikar kiln seperti Dezhou black pottery FT-607 atau Jun porcelain FT-610, ciri utamanya adalah pembentukan manual dengan roda lambat dan pemukul kayu berukir, serta pewarisan oleh perempuan Dai. Sumber resmi menyebut beberapa desa di Xishuangbanna; jangan menganggap semua desa memiliki bentuk atau fungsi produk identik. 香茅草烤鱼 dan 菠萝饭 dicantumkan sebagai konteks kuliner Dai/Xishuangbanna, bukan bagian pembuatan tembikar.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14265.html",
+        "https://www.ihchina.cn/art/detail/id/11229.html",
+        "https://www.ccwb.cn/content/202106/23/c539356.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集黏土并进行舂土、筛土和拌砂处理",
+          "daerah": "曼斗寨, 景洪市, 西双版纳傣族自治州, 云南省"
+        },
+        {
+          "kegiatan": "加水调和泥料并准备慢轮",
+          "daerah": "曼斗寨及西双版纳傣族村寨, 云南省"
+        },
+        {
+          "kegiatan": "以手拨或脚拨慢轮辅助制坯和调整器壁",
+          "daerah": "曼斗寨、曼峦站寨, 西双版纳傣族自治州, 云南省"
+        },
+        {
+          "kegiatan": "用带纹木拍敲打器物表面形成印纹",
+          "daerah": "曼斗寨、曼扎寨等, 西双版纳傣族自治州, 云南省"
+        },
+        {
+          "kegiatan": "将陶坯晾干并采用露天或半封闭方式烧制",
+          "daerah": "西双版纳傣族自治州传统制陶村寨, 云南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "香茅草烤鱼",
+          "pinyin": "xiāng máo cǎo kǎo yú",
+          "id": "ikan panggang berbumbu serai khas kuliner Dai di Xishuangbanna",
+          "daerah": "景洪市及西双版纳傣族自治州, 云南省"
+        },
+        {
+          "hanzi": "菠萝饭",
+          "pinyin": "bō luó fàn",
+          "id": "nasi ketan yang dimasak atau dikukus bersama nanas, dikenal dalam kuliner Xishuangbanna",
+          "daerah": "西双版纳傣族自治州, 云南省"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini menunjukkan hubungan antara pengetahuan bahan tanah, pengamatan panas, dan adaptasi teknologi terhadap kebutuhan komunitas. Pewarisan oleh perempuan memperlihatkan peran penting keterampilan rumah tangga dalam kesinambungan budaya Dai.",
+      "variasi_daerah": "Sumber nasional mencatat tradisi di beberapa desa Xishuangbanna, termasuk Mandou, Manluanzhan, Manza, dan Menglong. Peralatan, pola permukaan, bentuk wadah, dan cara menggerakkan roda dapat berbeda menurut desa dan kebutuhan."
+    },
+    {
+      "id": "FT-619",
+      "kategori": "FT",
+      "hanzi": "灯彩（泉州花灯）",
+      "hanzi_tradisional": "燈彩（泉州花燈）",
+      "pinyin": "dēng cǎi quán zhōu huā dēng",
+      "arti_harfiah": "seni lentera hias Quanzhou",
+      "makna": "Tradisi pembuatan lentera hias dari Quanzhou, Fujian. Karya dibuat dengan rangka bambu atau bahan penyangga lain, dilapisi kertas atau sutra, lalu dihias melalui lukisan, potongan kertas, tusukan jarum, serta sisipan bahan dekoratif. Ragamnya mencakup lentera rangka bambu, lentera berlapis sutra, dan lentera berlubang halus hasil teknik tusuk jarum. Lentera digunakan dalam perayaan dan kegiatan masyarakat, terutama suasana Tahun Baru Imlek dan Festival Lentera.",
+      "asal_usul": "Halaman proyek resmi mencatat 灯彩（泉州花灯） sebagai proyek nasional nomor Ⅶ-50, gelombang pertama tahun 2006. Tradisi ini berkembang sejak masa Tang dan mencapai kemakmuran pada masa Song dan Yuan. Sebarannya meliputi Licheng dan Fengze serta wilayah Jinjiang, Hui'an, Nan'an, dan Yongchun. Teknik lentera tusuk jarum tanpa rangka tertentu dikaitkan sumber dengan inovasi Cai Binghan pada 1978.",
+      "contoh": [
+        {
+          "hanzi": "泉州花灯常用于节庆装饰",
+          "pinyin": "quán zhōu huā dēng cháng yòng yú jié qìng zhuāng shì",
+          "id": "Lentera Quanzhou sering digunakan sebagai hiasan perayaan."
+        },
+        {
+          "hanzi": "艺人先扎竹架再裱糊彩纸",
+          "pinyin": "yì rén xiān zā zhú jià zài biǎo hú cǎi zhǐ",
+          "id": "Perajin merangkai kerangka bambu lalu menempelkan kertas berwarna."
+        },
+        {
+          "hanzi": "针刺灯彩透出细密的光点",
+          "pinyin": "zhēn cì dēng cǎi tòu chū xì mì de guāng diǎn",
+          "id": "Lentera tusuk jarum memancarkan titik-titik cahaya yang rapat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "针刺灯",
+          "pinyin": "zhēn cì dēng",
+          "id": "lentera yang dihias dengan pola lubang hasil tusukan jarum"
+        },
+        {
+          "hanzi": "竹骨架",
+          "pinyin": "zhú gǔ jià",
+          "id": "kerangka bambu sebagai struktur lentera"
+        },
+        {
+          "hanzi": "花灯",
+          "pinyin": "huā dēng",
+          "id": "lentera dekoratif dalam tradisi perayaan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "waktu"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "泉州花灯 merupakan tradisi pembuatan benda bercahaya, bukan sekadar seni potong kertas. Unsur pembeda meliputi konstruksi rangka, bahan pelapis, pencahayaan, teknik tusuk jarum, dan sisipan dekoratif. Praktik dan bentuk lentera dapat bervariasi menurut komunitas. 面线糊 dan 姜母鸭 dicantumkan sebagai konteks kuliner Quanzhou, bukan hidangan wajib pada semua kegiatan lentera.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14059",
+        "https://www.ihchina.cn/project_details/27167.html",
+        "https://www.quanzhou.gov.cn/lyb/lyxw/202601/t20260119_3258243.htm"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "按灯彩样式选取竹材并扎制灯架",
+          "daerah": "鲤城区、丰泽区, 泉州市, 福建省"
+        },
+        {
+          "kegiatan": "裁剪纸张或丝绢并进行裱糊",
+          "daerah": "泉州市传统花灯作坊, 福建省"
+        },
+        {
+          "kegiatan": "以绘画、剪刻或针刺方式装饰灯面",
+          "daerah": "鲤城区及丰泽区, 泉州市, 福建省"
+        },
+        {
+          "kegiatan": "制作玻璃丝镶嵌和针刺等特色部件",
+          "daerah": "泉州市及周边传承点, 福建省"
+        },
+        {
+          "kegiatan": "在元宵节及地方节庆期间展示、悬挂花灯",
+          "daerah": "泉州市、晋江市、惠安县、南安市和永春县, 福建省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "面线糊",
+          "pinyin": "miàn xiàn hú",
+          "id": "sup kental khas Quanzhou berbahan mi halus dengan aneka pelengkap",
+          "daerah": "泉州市, 福建省"
+        },
+        {
+          "hanzi": "姜母鸭",
+          "pinyin": "jiāng mǔ yā",
+          "id": "hidangan bebek yang dimasak dengan jahe tua dan bumbu khas Quanzhou",
+          "daerah": "泉州市, 福建省"
+        }
+      ],
+      "makna_filosofis": "Lentera menggabungkan keterampilan teknis dengan simbol cahaya, harapan, dan suasana perayaan. Pembuatan serta pemasangannya menjadi kegiatan komunal yang memperindah ruang publik dan menandai waktu berkumpul masyarakat.",
+      "variasi_daerah": "Tradisi tersebar di Licheng dan Fengze serta sejumlah kabupaten/kota sekitar Quanzhou. Ragam bahan, ukuran, bentuk, dan teknik dekorasi berbeda menurut perajin dan kebutuhan perayaan."
+    },
+    {
+      "id": "FT-620",
+      "kategori": "FT",
+      "hanzi": "银饰锻制技艺（苗族银饰锻制技艺）",
+      "hanzi_tradisional": "銀飾鍛製技藝（苗族銀飾鍛製技藝）",
+      "pinyin": "yín shì duàn zhì jì yì miáo zú yín shì duàn zhì jì yì",
+      "arti_harfiah": "keterampilan menempa perhiasan perak masyarakat Miao",
+      "makna": "Tradisi pengerjaan perhiasan perak masyarakat Miao di Kabupaten Jianhe, Guizhou. Perajin mengolah perak melalui peleburan, pencetakan, penempaan, pembentukan ornamen, pemuntiran atau penganyaman kawat, penyolderan, dan pembersihan. Motif dapat mengambil bentuk naga, harimau, serangga, bunga, dan burung. Hasilnya antara lain hiasan kepala, kerah, ornamen dada, serta gelang.",
+      "asal_usul": "Proyek perluasan nomor Ⅷ-40 ditetapkan pada gelombang ketiga tahun 2011 dengan pengajuan dari Kabupaten Jianhe, Guizhou; pelindung proyeknya adalah Pusat Perlindungan Warisan Budaya Takbenda Jianhe. Portal resmi mencatat lebih dari tiga puluh tahapan kerja dan membedakan tiga gaya lokal: Gedong dengan kerah rantai pilin, Nanzhai dengan kerah lempeng, dan Jiuyang dengan hiasan kepala panel horizontal. Pengerjaan umumnya dilakukan manual di bengkel keluarga.",
+      "contoh": [
+        {
+          "hanzi": "剑河苗族银饰有多种地方样式",
+          "pinyin": "jiàn hé miáo zú yín shì yǒu duō zhǒng dì fāng yàng shì",
+          "id": "Perhiasan perak Miao di Jianhe memiliki beragam gaya lokal."
+        },
+        {
+          "hanzi": "银匠先熔银再锻打成形",
+          "pinyin": "yín jiàng xiān róng yín zài duàn dǎ chéng xíng",
+          "id": "Pandai perak melebur perak lalu menempanya hingga terbentuk."
+        },
+        {
+          "hanzi": "花鸟纹样常见于传统银饰",
+          "pinyin": "huā niǎo wén yàng cháng jiàn yú chuán tǒng yín shì",
+          "id": "Motif bunga dan burung sering ditemukan pada perhiasan perak tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "錾花",
+          "pinyin": "zàn huā",
+          "id": "teknik membuat motif dengan pahat kecil pada permukaan logam"
+        },
+        {
+          "hanzi": "编花",
+          "pinyin": "biān huā",
+          "id": "teknik menyusun atau mengepang kawat menjadi ornamen"
+        },
+        {
+          "hanzi": "项圈",
+          "pinyin": "xiàng quān",
+          "id": "hiasan leher atau kerah tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Entri ini dibatasi pada proyek Jianhe, bukan seluruh tradisi perak Miao di Guizhou dan Hunan. Bentuk kerah Gedong, Nanzhai, dan hiasan kepala Jiuyang adalah variasi lokal yang disebut sumber resmi. Motif dapat terinspirasi alam dan pola sulaman Miao; makna tiap motif tidak boleh digeneralisasi tanpa keterangan komunitas. 酸汤鱼 dan 腌鱼 merupakan konteks kuliner Miao/Dong di Qiandongnan, bukan bagian dari proses penempaan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14335/",
+        "https://www.ihchina.cn/project_details/9874.html",
+        "https://www.yp.gov.cn/contents/2023/07/20/receive-3a1ab5b9-fb5b-4d02-8c33-c4c6f103c082.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "熔炼银料并浇铸成条、片或坯料",
+          "daerah": "革东镇、南寨镇及久仰镇, 剑河县, 贵州省"
+        },
+        {
+          "kegiatan": "通过捶打、拉丝和錾刻制作基础部件",
+          "daerah": "剑河县苗族银匠家庭作坊, 贵州省"
+        },
+        {
+          "kegiatan": "制作链状绞花、压花和编花等装饰纹样",
+          "daerah": "革东片区及南寨片区, 剑河县, 贵州省"
+        },
+        {
+          "kegiatan": "将银花焊接组合成头饰、项圈和胸饰",
+          "daerah": "剑河县各苗族村寨, 贵州省"
+        },
+        {
+          "kegiatan": "在节庆、婚礼和盛装场合佩戴传统银饰",
+          "daerah": "剑河县苗族社区, 贵州省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "ikan dalam kuah asam khas masyarakat Miao di kawasan Qiandongnan",
+          "daerah": "黔东南苗族侗族自治州, 贵州省"
+        },
+        {
+          "hanzi": "腌鱼",
+          "pinyin": "yān yú",
+          "id": "ikan yang diawetkan melalui pengasinan dan fermentasi dalam tradisi pangan Miao dan Dong",
+          "daerah": "剑河县及黔东南苗族侗族自治州, 贵州省"
+        }
+      ],
+      "makna_filosofis": "Perhiasan perak bukan hanya hasil keterampilan logam, tetapi juga bagian dari busana, identitas komunitas, dan ekspresi estetika Miao. Proses kerja yang panjang serta pewarisan melalui bengkel keluarga memperlihatkan nilai ketekunan, ketelitian, dan kesinambungan antargenerasi.",
+      "variasi_daerah": "Di Jianhe, sumber resmi membedakan gaya Gedong, Nanzhai, dan Jiuyang berdasarkan bentuk kerah atau hiasan kepala. Tradisi perak Miao di Taijiang, Leishan, Huangping, dan Fenghuang memiliki ciri setempat; entri ini tidak menggabungkan semuanya menjadi satu gaya."
+    }
+  ]
+}
