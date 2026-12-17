@@ -990,3 +990,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan pra-unggah: lima ID berurutan FT-611–FT-615; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan dengan lokasi; tema menggunakan taksonomi resmi; jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah dilakukan setelah pengambilan ulang file.
+
+
+## 2026-12-17 — FT Batch 124 (FT-616–FT-620) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_124_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-616 风筝制作技艺（潍坊风筝） — teknik pembuatan layang-layang Weifang, Shandong; dibedakan melalui kerangka bambu, bentuk sayap keras/lunak, tabung, dan rangkaian panjang.
+- FT-617 苏州缂丝织造技艺 — teknik tenun kesi Suzhou, Jiangsu; dibedakan dari sulaman dan brokat melalui teknik 通经断纬 (pakan berwarna yang disisipkan terputus menurut motif).
+- FT-618 傣族慢轮制陶技艺 — teknik tembikar roda lambat masyarakat Dai di Xishuangbanna, Yunnan. Kandidat 宜兴紫砂陶制作技艺 yang semula disetujui tidak dibuat ulang karena sudah tercatat sebagai FT-561; diganti dengan tradisi tembikar Dai yang berbeda dari teknik porselen/tembikar kiln.
+- FT-619 灯彩（泉州花灯） — tradisi pembuatan lentera hias Quanzhou, Fujian; mencakup rangka bambu, pelapisan, dekorasi, dan teknik tusuk jarum.
+- FT-620 银饰锻制技艺（苗族银饰锻制技艺） — teknik penempaan perhiasan perak Miao di Jianhe, Guizhou; variasi Gedong, Nanzhai, dan Jiuyang dibedakan berdasarkan dokumentasi proyek.
+- Sumber utama kelima entri berasal dari 中国非物质文化遗产网. Sumber pemerintah/daerah dan sumber budaya setempat digunakan untuk menguatkan konteks wilayah serta kuliner. Makanan dicatat sebagai konteks daerah, bukan bagian dari proses kerajinan.
+- Kelima entri merupakan tradisi kerajinan, bukan festival dengan tanggal tetap; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-616–FT-620; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan dengan lokasi; tema menggunakan taksonomi resmi; jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: **Batch 124 selesai dibuat dan diverifikasi di branch kerja.**
