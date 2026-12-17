@@ -946,3 +946,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Status: file batch dibuat; verifikasi pasca-unggah menyusul.
 
 - Koreksi validasi: dua nilai tema non-taksonomi “seni” pada FT-596 dan FT-600 diganti menjadi “budaya_tradisi” sesuai daftar tema resmi. Perubahan hanya pada file Batch 120.
+
+
+## 2026-12-17 — FT Batch 121 (FT-601–FT-605) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_121_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-601 端砚制作技艺 — teknik pembuatan batu tinta Duan, Zhaoqing, Guangdong.
+- FT-602 绍兴黄酒酿制技艺 — teknik fermentasi tradisional Shaoxing, Zhejiang; uraian bersifat dokumentasi warisan budaya dan bukan anjuran konsumsi alkohol.
+- FT-603 茶艺（潮州工夫茶艺） — tradisi penyeduhan dan penyajian teh Gongfu Chaozhou; diklasifikasikan sebagai adat rakyat (民俗) sesuai sumber resmi.
+- FT-604 竹刻（嘉定竹刻） — seni ukir bambu Jiading, Shanghai.
+- FT-605 木版水印技艺 — teknik reproduksi lukisan/kaligrafi dengan cetak air blok kayu, dengan contoh pusat Duoyunxuan Shanghai.
+- Kandidat 德化瓷烧制技艺 yang semula disetujui tidak dibuat ulang karena sudah ada sebagai FT-563. Diganti dengan 木版水印技艺 setelah pemeriksaan inventaris dan sumber resmi. Pencarian judul repositori tidak menemukan kecocokan judul untuk lima judul akhir; pencarian tersebut hanya penyaring awal, bukan jaminan tidak ada kemiripan konseptual.
+- Sumber utama: 中国非物质文化遗产网; tiap entri mencantumkan halaman proyek resmi dan/atau materi resmi pendukung. Semua merupakan tradisi tanpa tanggal festival tunggal, sehingga field tanggal bernilai null.
+- Setiap entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan daerah. Pemeriksaan tema menggunakan taksonomi resmi dan kecocokan jumlah Hanzi/Pinyin dijalankan sebelum unggah.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah menyusul.
