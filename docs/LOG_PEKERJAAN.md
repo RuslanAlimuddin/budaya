@@ -895,3 +895,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi setelah unggah: JSON berhasil diparse; lima ID berurutan; seluruh 24 field sesuai skema; jumlah contoh, kata kunci, kegiatan, makanan, serta jumlah karakter Hanzi dan suku kata Pinyin pada judul dan contoh lulus pemeriksaan mesin.
 - Commit batch: `3477bd5edf76206cdd9786b74783a09017886e4b`. Pemeriksaan mesin tidak menggantikan kurasi manual atas nuansa bahasa, detail teknis, dan kecocokan setiap rincian tambahan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — Batch 117 FT-581–FT-585 dibuat
+- Atas persetujuan pengguna, dibuat `FT/batch_117_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-581 古代钟表修复技艺 — restorasi jam mekanis kuno tradisi Museum Istana, Beijing.
+- FT-582 传统香制作技艺（莞香制作技艺） — pengolahan gaharu dan pembuatan dupa Guanxiang, Dalingshan, Dongguan, Guangdong.
+- FT-583 坎儿井开凿技艺 — penggalian sistem saluran air bawah tanah Karez, terutama Turpan dan Hami, Xinjiang.
+- FT-584 传统造园技艺（扬州园林营造技艺） — pembangunan taman klasik Yangzhou, Jiangsu; cakupan tradisi regional dibedakan dari wilayah pusatnya.
+- FT-585 铜器制作技艺（大同铜器制作技艺） — pembuatan benda tembaga tradisional Datong, Shanxi.
+- Masing-masing entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan khas daerah dengan lokasi. Kedua field tanggal bernilai null karena kelima entri merupakan tradisi kerajinan/teknik, bukan festival bertanggal.
+- Sumber utama kelima entri adalah 中国非物质文化遗产网 dan daftar penetapan nasional 2014; sumber pemerintah dan sumber standar digunakan untuk konteks kuliner. Catatan membedakan proyek resmi yang mencakup beberapa tradisi dupa, cakupan geografis Karez, serta sebaran teknik taman Yangzhou.
+- Pemeriksaan mesin setelah unggah: JSON berhasil diparse; lima ID berurutan; seluruh entri memiliki tepat 24 field; jumlah contoh, kata kunci, kegiatan, makanan, serta jumlah karakter Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan lulus pemeriksaan.
+- Commit awal batch: `4aefe77b4b94a84d87174d5a64e9d17e0248879b`; revisi sumber dan catatan wilayah: `81c0f5580e3027aec8557519ac333a05924c4e67`. Pemeriksaan mesin tidak menggantikan kurasi manual atas nuansa bahasa dan rincian teknis.
+- Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
