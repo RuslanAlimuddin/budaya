@@ -1,0 +1,514 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-506",
+      "kategori": "FT",
+      "hanzi": "莆田鱼饼蟹球制作技艺",
+      "hanzi_tradisional": "莆田魚餅蟹球製作技藝",
+      "pinyin": "pú tián yú bǐng xiè qiú zhì zuò jì yì",
+      "arti_harfiah": "Teknik pembuatan kue ikan dan bola kepiting Putian.",
+      "makna": "Teknik kuliner hasil laut dari Hanjiang, Putian. Nama proyek mencakup 鱼饼 (kue ikan) dan 蟹球 (bola kepiting). Dokumentasi lokal memperlihatkan pembuatan 陈氏舵公鱼饼: daging ikan ditumbuk hingga halus dan elastis lalu dibentuk. Rincian pembuatan蟹球 belum dijelaskan cukup rinci oleh sumber yang ditemukan, sehingga tidak direka.",
+      "asal_usul": "Pemerintah Provinsi Fujian memasukkan proyek ini ke daftar warisan budaya takbenda provinsi gelombang kedelapan untuk Hanjiang, Putian. Liputan media lokal menghubungkan salah satu produk ikan dengan basis pewarisan budaya kuliner Putian. Sumber yang tersedia belum menetapkan tahun penciptaan atau seorang pendiri.",
+      "contoh": [
+        {
+          "hanzi": "莆田鱼饼很有名",
+          "pinyin": "pú tián yú bǐng hěn yǒu míng",
+          "arti": "Kue ikan Putian sangat terkenal."
+        },
+        {
+          "hanzi": "师傅正在捶打鱼肉",
+          "pinyin": "shī fu zhèng zài chuí dǎ yú ròu",
+          "arti": "Pengrajin sedang menumbuk daging ikan."
+        },
+        {
+          "hanzi": "蟹球是当地特色食品",
+          "pinyin": "xiè qiú shì dāng dì tè sè shí pǐn",
+          "arti": "Bola kepiting merupakan makanan khas setempat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "鱼糜",
+          "pinyin": "yú mí",
+          "arti": "pasta daging ikan yang dihaluskan"
+        },
+        {
+          "hanzi": "手工捶打",
+          "pinyin": "shǒu gōng chuí dǎ",
+          "arti": "proses menumbuk secara manual"
+        },
+        {
+          "hanzi": "蟹球",
+          "pinyin": "xiè qiú",
+          "arti": "bola olahan kepiting"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Daftar resmi provinsi mengonfirmasi nama dan wilayah proyek. Meizhou Daily mendokumentasikan pembuatan陈氏舵公鱼饼 dengan menumbuk daging ikan hingga halus dan elastis. Bukti tersebut mendukung teknik ikan, bukan resep rinci蟹球; komposisi dan tahapan bola kepiting tidak diklaim.",
+      "catatan_bunyi": "饼 bǐng (nada ketiga); 蟹 xiè (nada keempat). 鱼糜 yú mí berarti pasta daging ikan yang dihaluskan.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://szb.ptxw.com/resfile/2025-05-09/B2/mzrb-20250509-B02.pdf#page=1",
+        "https://pt.fjsen.com/xw/wap/2026-04/03/content_32162739.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi gelombang kedelapan, nomor 33, Hanjiang, Putian.",
+        "Meizhou Daily: demonstrasi pembuatan陈氏舵公鱼饼 dengan menumbuk daging ikan hingga elastis.",
+        "Southeast Net: konfirmasi proyek 莆田鱼饼蟹球制作技艺 sebagai salah satu proyek baru Putian."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul yang dapat diverifikasi. Entri mendokumentasikan keterampilan kuliner dan pengakuan budayanya, bukan kisah pendirian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "捶打鱼肉",
+          "daerah": "福建省莆田市涵江区 — menumbuk daging ikan untuk menghasilkan pasta halus."
+        },
+        {
+          "kegiatan": "制作鱼饼",
+          "daerah": "福建省莆田市涵江区 — membentuk pasta ikan menjadi kue ikan."
+        },
+        {
+          "kegiatan": "制作蟹球",
+          "daerah": "福建省莆田市涵江区 — pembuatan bola kepiting tercantum dalam nama proyek; langkah spesifik belum terverifikasi."
+        },
+        {
+          "kegiatan": "展示传统食品制作",
+          "daerah": "福建省莆田市 — memperagakan pembuatan makanan tradisional kepada pengunjung."
+        },
+        {
+          "kegiatan": "传授手工技艺",
+          "daerah": "福建省莆田市 — memperkenalkan keterampilan kuliner melalui kegiatan pewarisan budaya."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鱼饼",
+          "pinyin": "yú bǐng",
+          "id": "kue ikan yang dibentuk dari daging ikan halus",
+          "daerah": "Hanjiang, Putian, Fujian"
+        },
+        {
+          "hanzi": "蟹球",
+          "pinyin": "xiè qiú",
+          "id": "bola olahan kepiting yang tercantum dalam nama proyek",
+          "daerah": "Hanjiang, Putian, Fujian"
+        }
+      ],
+      "makna_filosofis": "Pengolahan hasil laut memperlihatkan hubungan masyarakat pesisir dengan sumber pangan lokal dan keterampilan mengubah bahan segar menjadi sajian. Ini interpretasi budaya umum, bukan klaim ritual.",
+      "variasi_daerah": "Entri merujuk proyek Hanjiang, Putian. 陈氏舵公鱼饼 adalah contoh yang didokumentasikan, bukan bukti semua pembuat memakai resep atau nama keluarga yang sama."
+    },
+    {
+      "id": "FT-507",
+      "kategori": "FT",
+      "hanzi": "顺昌灌蛋制作工艺",
+      "hanzi_tradisional": "順昌灌蛋製作工藝",
+      "pinyin": "shùn chāng guàn dàn zhì zuò gōng yì",
+      "arti_harfiah": "Teknik pembuatan telur isi Shunchang.",
+      "makna": "顺昌灌蛋, yang dijuluki 银包金 (perak membungkus emas), adalah makanan tradisional Shunchang, Nanping. Ciri teknik yang dicatat media daerah ialah memasukkan isian ke dalam telur bebek dengan cermat sambil menjaga kuning telur tetap utuh. Hidangan ini kerap dibuat saat perayaan keluarga dan hari penting.",
+      "asal_usul": "Media resmi kabupaten menyebut灌蛋 sebagai keterampilan kuliner yang diwariskan lintas generasi dan menjadi bagian dari ingatan masyarakat Shunchang. Sumber yang ditemukan tidak menetapkan tahun penciptaan atau satu tokoh pendiri.",
+      "contoh": [
+        {
+          "hanzi": "顺昌灌蛋是地方美食",
+          "pinyin": "shùn chāng guàn dàn shì dì fāng měi shí",
+          "arti": "Telur isi Shunchang merupakan makanan khas daerah."
+        },
+        {
+          "hanzi": "师傅小心地把馅料灌进蛋里",
+          "pinyin": "shī fu xiǎo xīn de bǎ xiàn liào guàn jìn dàn lǐ",
+          "arti": "Pengrajin dengan hati-hati memasukkan isian ke dalam telur."
+        },
+        {
+          "hanzi": "做灌蛋时不能弄破蛋黄",
+          "pinyin": "zuò guàn dàn shí bù néng nòng pò dàn huáng",
+          "arti": "Saat membuat telur isi, kuning telur tidak boleh pecah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "银包金",
+          "pinyin": "yín bāo jīn",
+          "arti": "julukan lokal yang berarti perak membungkus emas"
+        },
+        {
+          "hanzi": "鸭蛋",
+          "pinyin": "yā dàn",
+          "arti": "telur bebek"
+        },
+        {
+          "hanzi": "馅料",
+          "pinyin": "xiàn liào",
+          "arti": "bahan isian"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek ini tercantum dalam daftar resmi provinsi. Shunchang County Convergence Media (7 April 2026) menyebut julukan银包金, pewarisan turun-temurun, pembuatan pada hari perayaan, dan teknik mengisi telur bebek tanpa memecahkan kuning telur. Harapan akan kebersamaan dan kesehatan adalah makna sosial yang dilaporkan, bukan jaminan keberuntungan.",
+      "catatan_bunyi": "灌 guàn berarti mengisi; 蛋 dàn berarti telur. 银包金 yín bāo jīn adalah julukan lokal hidangan ini.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.fjscnews.com/2026-04/07/content_2328656.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi gelombang kedelapan, nomor 34, Shunchang.",
+        "Shunchang County Convergence Media: nama银包金, pewarisan lintas generasi, penggunaan pada hari perayaan, dan teknik pengisian telur bebek."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian yang didukung sumber; sumber menyebutnya makanan tradisional turun-temurun.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备鸭蛋",
+          "daerah": "福建省南平市顺昌县 — menyiapkan telur bebek."
+        },
+        {
+          "kegiatan": "调制馅料",
+          "daerah": "福建省南平市顺昌县 — menyiapkan bahan isian."
+        },
+        {
+          "kegiatan": "把馅料灌入蛋中",
+          "daerah": "福建省南平市顺昌县 — memasukkan isian tanpa merusak kuning telur."
+        },
+        {
+          "kegiatan": "制作节庆菜肴",
+          "daerah": "福建省南平市顺昌县 — membuat灌蛋 sebagai hidangan perayaan keluarga."
+        },
+        {
+          "kegiatan": "传授灌蛋手艺",
+          "daerah": "福建省南平市顺昌县 — mewariskan dan memperkenalkan keterampilan pembuatan."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "灌蛋",
+          "pinyin": "guàn dàn",
+          "id": "telur bebek yang diisi bahan isian dengan kuning telur tetap utuh",
+          "daerah": "Shunchang, Nanping, Fujian"
+        }
+      ],
+      "makna_filosofis": "Julukan银包金 dan penyajiannya pada perayaan keluarga menghubungkan hidangan dengan harapan kebersamaan dan ketenteraman, sebagai simbol sosial.",
+      "variasi_daerah": "Entri khusus顺昌灌蛋 di Shunchang. Tidak disamakan dengan hidangan telur isi dari wilayah lain yang mungkin memiliki nama atau teknik berbeda."
+    },
+    {
+      "id": "FT-508",
+      "kategori": "FT",
+      "hanzi": "邵武和平游浆豆腐制作工艺",
+      "hanzi_tradisional": "邵武和平遊漿豆腐製作工藝",
+      "pinyin": "shào wǔ hé píng yóu jiāng dòu fu zhì zuò gōng yì",
+      "arti_harfiah": "Teknik pembuatan tahu youjiang di Heping, Shaowu.",
+      "makna": "邵武和平游浆豆腐 adalah tahu tradisional dari Shaowu yang memakai浆水 tua hasil fermentasi alami sebagai penggumpal. Tahap khas游浆 dilakukan dengan menggerakkan gayung kayu perlahan di sari kedelai panas agar terbentuk豆花 (dadih tahu). Suhu, keasaman浆 tua, kecepatan dan gerakan tangan memerlukan pengalaman.",
+      "asal_usul": "Minbei Daily pada 2026 melaporkan bahwa keluarga pewaris di Kota Kuno Heping menjalankan teknik ini selama beberapa generasi. Seorang pewaris menyebut sejarah keluarganya lebih dari dua abad dan delapan generasi; ini diatribusikan sebagai keterangan wawancara, bukan penanggalan independen.",
+      "contoh": [
+        {
+          "hanzi": "和平古镇以游浆豆腐闻名",
+          "pinyin": "hé píng gǔ zhèn yǐ yóu jiāng dòu fu wén míng",
+          "arti": "Kota Kuno Heping terkenal dengan tahu youjiang."
+        },
+        {
+          "hanzi": "师傅用木瓢慢慢游浆",
+          "pinyin": "shī fu yòng mù piáo màn màn yóu jiāng",
+          "arti": "Pengrajin perlahan menggerakkan gayung kayu dalam proses youjiang."
+        },
+        {
+          "hanzi": "老浆帮助豆浆自然凝固",
+          "pinyin": "lǎo jiāng bāng zhù dòu jiāng zì rán níng gù",
+          "arti": "Sari fermentasi lama membantu sari kedelai menggumpal alami."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "老浆",
+          "pinyin": "lǎo jiāng",
+          "arti": "sari fermentasi lama yang digunakan sebagai penggumpal"
+        },
+        {
+          "hanzi": "游浆",
+          "pinyin": "yóu jiāng",
+          "arti": "gerakan mengalirkan sari dalam proses penggumpalan"
+        },
+        {
+          "hanzi": "豆花",
+          "pinyin": "dòu huā",
+          "arti": "dadih tahu sebelum dipadatkan"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama resmi proyek ialah游浆豆腐制作工艺（邵武和平）. Minbei Daily menjelaskan pemilihan dan perendaman kedelai, penggilingan, penyaringan, perebusan, penambahan老浆,游浆, pencetakan dan pemadatan. Sumber menyebut 12 tahap kerja tangan dan sekitar 4,5 jam untuk praktik pewaris yang diwawancarai; angka ini tidak dianggap standar semua pembuat.",
+      "catatan_bunyi": "游浆 yóu jiāng adalah tahap penggumpalan khas; 豆腐 dòu fu, dengan fu bernada netral dalam pelafalan umum.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.greatwuyi.com/info/content/202608/03/c1593687.html",
+        "https://www.cbpanet.com/dzp_news_show.aspx?id=16629",
+        "https://minbeitx.org.tw/2023/11/30/heping_youjiang_tofu/"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek邵武和平游浆豆腐.",
+        "Minbei Daily: wawancara pewaris, proses pembuatan dan pewarisan di Heping.",
+        "China Soybean Products Network: penggunaan浆水 tua dan tahap游浆.",
+        "Asosiasi Warga Minbei Taipei: uraian tradisional proses游浆 sebagai sumber pelengkap."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Media menyampaikan kisah rakyat tentang浆 kedelai asam yang secara tidak sengaja menggumpalkan sari kedelai. Kisah itu merupakan cerita penjelas, bukan bukti sejarah asal teknik.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选和浸泡黄豆",
+          "daerah": "福建省南平市邵武市和平镇 — memilih dan merendam kedelai."
+        },
+        {
+          "kegiatan": "石磨磨浆并过滤",
+          "daerah": "福建省南平市邵武市和平镇 — menggiling dan menyaring sari kedelai."
+        },
+        {
+          "kegiatan": "熬煮豆浆",
+          "daerah": "福建省南平市邵武市和平镇 — merebus sari kedelai dengan pengaturan api."
+        },
+        {
+          "kegiatan": "加入老浆并进行游浆",
+          "daerah": "福建省南平市邵武市和平镇 — menambahkan浆 fermentasi lama dan menggerakkan gayung kayu."
+        },
+        {
+          "kegiatan": "压制成豆腐并传授技艺",
+          "daerah": "福建省南平市邵武市和平镇 — memadatkan tahu serta memperagakan keterampilan kepada murid atau pengunjung."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "游浆豆腐",
+          "pinyin": "yóu jiāng dòu fu",
+          "id": "tahu tradisional yang digumpalkan dengan浆 fermentasi lama",
+          "daerah": "Heping, Shaowu, Nanping, Fujian"
+        }
+      ],
+      "makna_filosofis": "Teknik ini memperlihatkan pengetahuan praktis tentang fermentasi, suhu, dan kerja tangan yang diwariskan melalui pengalaman keluarga dan komunitas.",
+      "variasi_daerah": "Entri dibatasi pada游浆豆腐 di Kota Kuno Heping, Shaowu. Ciri浆 tua dan tahap游浆 tidak dianggap mewakili seluruh teknik pembuatan tahu di Fujian."
+    },
+    {
+      "id": "FT-509",
+      "kategori": "FT",
+      "hanzi": "福安穆阳线面制作技艺",
+      "hanzi_tradisional": "福安穆陽線麵製作技藝",
+      "pinyin": "fú ān mù yáng xiàn miàn zhì zuò jì yì",
+      "arti_harfiah": "Teknik pembuatan mi benang Muyang, Fu'an.",
+      "makna": "福安穆阳线面 adalah mi tradisional kawasan Muyang, Fu'an, Ningde. Mi ini dikenal sangat halus, panjang, dan lentur. Teknik tradisional meliputi pemilihan tepung, penambahan air dan garam, fermentasi adonan, pengulenan atau pemukulan berulang, penggulungan, penarikan menjadi helaian tipis, dan pengeringan. Desa Sudi merupakan salah satu pusat produksi yang terdokumentasi.",
+      "asal_usul": "Sumber pemerintah dan media daerah menyebut sejarah produksi穆阳线面 sekitar 680 hingga hampir 700 tahun. Angka ini adalah riwayat tradisi yang dilaporkan, bukan tahun pendirian yang dibuktikan dokumen tunggal. Keterampilan dahulu banyak dijalankan melalui bengkel keluarga dan diwariskan langsung.",
+      "contoh": [
+        {
+          "hanzi": "穆阳线面又细又长",
+          "pinyin": "mù yáng xiàn miàn yòu xì yòu cháng",
+          "arti": "Mi benang Muyang sangat halus dan panjang."
+        },
+        {
+          "hanzi": "师傅正在拉线面",
+          "pinyin": "shī fu zhèng zài lā xiàn miàn",
+          "arti": "Pengrajin sedang menarik mi benang."
+        },
+        {
+          "hanzi": "过生日时人们常吃长寿面",
+          "pinyin": "guò shēng rì shí rén men cháng chī cháng shòu miàn",
+          "arti": "Saat ulang tahun, orang sering menyantap mi panjang umur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "线面",
+          "pinyin": "xiàn miàn",
+          "arti": "mi yang helaianya menyerupai benang"
+        },
+        {
+          "hanzi": "拉面",
+          "pinyin": "lā miàn",
+          "arti": "menarik atau meregangkan adonan mi"
+        },
+        {
+          "hanzi": "长寿面",
+          "pinyin": "cháng shòu miàn",
+          "arti": "mi panjang umur sebagai lambang doa usia panjang"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "keluarga",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Daftar resmi provinsi mencantumkan 线面制作技艺（福安穆阳线面制作技艺）. Sumber berbeda mengelompokkan proses menjadi sembilan atau sebelas tahap; entri merangkum tahapan utama tanpa memaksakan satu hitungan. Sumber lokal menghubungkan penyajian线面/长寿面 dengan ulang tahun dan doa umur panjang. Produksi masa kini juga menggunakan fasilitas pengeringan dan pengolahan modern.",
+      "catatan_bunyi": "线面 xiàn miàn secara harfiah berarti mi benang. 穆阳 Mùyáng adalah nama kawasan di Fu'an.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/ltyfzc/lzh/202307/t20230726_6214175.htm",
+        "https://www.fa-today.com/article/r7fbhooqjusdoilp.html",
+        "https://fjnews.fjsen.com/wap/2019-12/02/content_30079432.htm",
+        "https://news.fznews.com.cn/node/21726/20240403/660d0e0ceafad.shtml"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek线面制作技艺（福安穆阳线面）.",
+        "Departemen Perdagangan Fujian: pusat pengolahan Sudi, bengkel keluarga dan sejarah produksi.",
+        "Fu'an News: bahan dan sembilan tahap pembuatan tradisional serta sajian umur panjang.",
+        "Southeast Net/Fujian Daily: demonstrasi pembuatan tangan dan sejarah sekitar 680 tahun.",
+        "Fuzhou News mengutip Fujian Daily: tahapan utama dan peran Desa Sudi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian. Riwayat sekitar 680–700 tahun merupakan keterangan sejarah tradisi dari sumber daerah, bukan tahun awal yang ditetapkan dokumen pendirian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "和面并加入食盐",
+          "daerah": "福建省宁德市福安市穆阳镇 — menguleni tepung dengan air dan sedikit garam."
+        },
+        {
+          "kegiatan": "发面和捶打面团",
+          "daerah": "福建省宁德市福安市穆阳镇 — membiarkan adonan mengembang lalu mengolahnya berulang."
+        },
+        {
+          "kegiatan": "搓条并逐步拉细",
+          "daerah": "福建省宁德市福安市穆阳镇 — menggulung adonan menjadi tali dan menariknya menjadi helaian tipis."
+        },
+        {
+          "kegiatan": "架面晾晒",
+          "daerah": "福建省宁德市福安市穆阳镇苏堤村 — menggantung mi pada penyangga untuk dikeringkan."
+        },
+        {
+          "kegiatan": "制作寿面并分享",
+          "daerah": "福建省宁德市福安市穆阳镇 — menyajikan线面 sebagai长寿面 dalam konteks ulang tahun atau perayaan keluarga."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "穆阳线面",
+          "pinyin": "mù yáng xiàn miàn",
+          "id": "mi tradisional sangat tipis dan panjang dari Muyang",
+          "daerah": "Muyang dan Desa Sudi, Fu'an, Ningde, Fujian"
+        },
+        {
+          "hanzi": "长寿面",
+          "pinyin": "cháng shòu miàn",
+          "id": "mi yang disajikan sebagai simbol doa umur panjang",
+          "daerah": "Fu'an, Ningde, Fujian"
+        }
+      ],
+      "makna_filosofis": "Helaian mi yang panjang menjadi lambang doa umur panjang. Penyajiannya pada ulang tahun menekankan harapan baik dan kebersamaan sebagai simbol budaya.",
+      "variasi_daerah": "Entri berfokus pada teknik穆阳线面 di Muyang, terutama Desa Sudi. Produksi telah meluas ke wilayah sekitar dan memakai fasilitas modern; praktik bengkel tangan dan pabrik tidak selalu identik."
+    },
+    {
+      "id": "FT-510",
+      "kategori": "FT",
+      "hanzi": "漳州老菜脯传统制作技艺",
+      "hanzi_tradisional": "漳州老菜脯傳統製作技藝",
+      "pinyin": "zhāng zhōu lǎo cài pú chuán tǒng zhì zuò jì yì",
+      "arti_harfiah": "Teknik tradisional pembuatan lobak asin tua Zhangzhou.",
+      "makna": "漳州老菜脯 adalah lobak putih yang diawetkan melalui penggaraman, pengeringan berulang, dan penyimpanan atau fermentasi jangka panjang. Salah satu tradisi lokal yang terdokumentasi kuat berada di Anhou, Pinghe, Zhangzhou. Praktik Anhou menggunakan lobak lokal酒瓶底萝卜, lalu menjemur, menumpuk dan memadatkan dengan garam, mencuci, menjemur lagi, dan menyimpan tertutup dalam tempayan. Menurut sumber lokal, penyimpanan lima tahun atau lebih disebut安厚老菜脯.",
+      "asal_usul": "Media lokal menyebut keluarga di Anhou telah menanam dan mengawetkan lobak sejak masa Ming-Qing, dan nama安厚菜脯 dikenal di Minnan pada akhir Qing hingga awal Republik. Ini adalah sejarah lokal yang dilaporkan media, bukan bukti satu asal-usul tunggal untuk semua漳州老菜脯.",
+      "contoh": [
+        {
+          "hanzi": "老菜脯需要长时间窖藏",
+          "pinyin": "lǎo cài pú xū yào cháng shí jiān jiào cáng",
+          "arti": "Lobak asin tua perlu disimpan dalam tempayan untuk waktu lama."
+        },
+        {
+          "hanzi": "安厚人用本地萝卜制作菜脯",
+          "pinyin": "ān hòu rén yòng běn dì luó bo zhì zuò cài pú",
+          "arti": "Warga Anhou membuat lobak asin menggunakan lobak lokal."
+        },
+        {
+          "hanzi": "菜脯可以用来炒菜和煮粥",
+          "pinyin": "cài pú kě yǐ yòng lái chǎo cài hé zhǔ zhōu",
+          "arti": "Lobak asin dapat digunakan untuk menumis dan memasak bubur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "老菜脯",
+          "pinyin": "lǎo cài pú",
+          "arti": "lobak asin yang disimpan atau diperam jangka panjang"
+        },
+        {
+          "hanzi": "七晒七踩",
+          "pinyin": "qī shài qī cǎi",
+          "arti": "istilah proses penjemuran dan pemadatan berulang"
+        },
+        {
+          "hanzi": "紫砂瓮",
+          "pinyin": "zǐ shā wèng",
+          "arti": "tempayan tanah liat ungu untuk penyimpanan"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Daftar resmi provinsi mencantumkan漳州老菜脯传统制作技艺. Rincian teknis terutama bersumber dari Fujian Daily mengenai Anhou: lobak酒瓶底萝卜 dijemur, ditumpuk dan diinjak dengan garam berulang sekitar tujuh hari, dicuci, dijemur kembali, lalu disimpan tertutup dalam tempayan; penyimpanan lima tahun atau lebih disebut老菜脯 autentik Anhou oleh narasumber. Uraian pusat pelestarian warisan budaya provinsi juga menyebut七晒七踩. Praktik Anhou tidak digeneralisasi ke seluruh Zhangzhou.",
+      "catatan_bunyi": "菜脯 cài pú adalah sebutan Minnan untuk lobak awetan; 脯 dalam kata ini dibaca pú, bukan fǔ.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.fjdaily.com/app/content/2024-04/07/content_2456236.html",
+        "https://zzpd.fjsen.com/2026-03/13/content_32149040.htm",
+        "https://www.sohu.com/a/1016937264_121106994"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek漳州老菜脯传统制作技艺.",
+        "Fujian Daily: wawancara pewaris di Anhou, varietas lobak, penggaraman, pemadatan, pengeringan, tempayan, dan ambang lima tahun.",
+        "Southeast Net/Zhangzhou Channel mengutip Minnan Daily: sejarah lokal Anhou dan penggunaan酒瓶底萝卜.",
+        "Pusat Pelestarian Warisan Budaya Takbenda Fujian: pengenalan proyek,七晒七踩 dan penyimpanan tempayan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul. Riwayat penanaman dan pengawetan di Anhou diperlakukan sebagai sejarah lokal yang dilaporkan, bukan legenda atau fakta seluruh Zhangzhou.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "种植本地萝卜",
+          "daerah": "福建省漳州市平和县安厚镇 — menanam酒瓶底萝卜 untuk tradisi老菜脯 Anhou."
+        },
+        {
+          "kegiatan": "晾晒并堆放萝卜",
+          "daerah": "福建省漳州市平和县安厚镇 — mengurangi kadar air lobak dengan penjemuran dan penumpukan."
+        },
+        {
+          "kegiatan": "撒盐踩压萝卜",
+          "daerah": "福建省漳州市平和县安厚镇 — menaburkan garam dan memadatkan lobak berulang."
+        },
+        {
+          "kegiatan": "清洗后再次晒干",
+          "daerah": "福建省漳州市平和县安厚镇 — mencuci lobak yang telah diasinkan lalu menjemurnya kembali."
+        },
+        {
+          "kegiatan": "装入紫砂瓮密封窖藏",
+          "daerah": "福建省漳州市平和县安厚镇 — menyimpan lobak dalam tempayan tertutup untuk pematangan jangka panjang."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "老菜脯",
+          "pinyin": "lǎo cài pú",
+          "id": "lobak putih asin yang dikeringkan dan disimpan dalam tempayan bertahun-tahun",
+          "daerah": "Anhou, Pinghe, Zhangzhou, Fujian"
+        }
+      ],
+      "makna_filosofis": "Pengawetan dengan garam, matahari dan waktu mencerminkan pengetahuan rumah tangga untuk menyimpan hasil panen dan mengurangi pemborosan pangan. Ini interpretasi budaya, bukan klaim khasiat medis.",
+      "variasi_daerah": "Nama proyek mencakup Zhangzhou, tetapi rincian teknis sumber terutama merujuk Anhou, Pinghe. Jenis lobak, lama penyimpanan dan cara pengolahan dapat berbeda antarpembuat dan wilayah."
+    }
+  ]
+}
