@@ -803,3 +803,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin untuk judul, seluruh contoh, dan kata kunci. Validasi struktur ini tidak menggantikan penilaian ahli atas seluruh klaim budaya.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 108 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 109 (FT-541–FT-545) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_109_hasil.json` berisi FT-541 昆曲 (Kunqu); FT-542 古琴艺术 (tradisi guqin); FT-543 维吾尔木卡姆艺术 (Muqam Uyghur Xinjiang); FT-544 蒙古族长调民歌 (Urtiin Duu); dan FT-545 朝鲜族农乐舞 (tari dan musik petani komunitas etnis Korea di Tiongkok).
+- Sumber primer utama: UNESCO Intangible Cultural Heritage. Kelima unsur dibedakan dari entri terdahulu: Kunqu bukan Peking opera; guqin bukan Nanyin; Muqam Uyghur memiliki bentuk regional yang berbeda; Urtiin Duu adalah tradisi bersama Tiongkok–Mongolia dan berbeda dari Khoomei; Farmers’ Dance dibatasi pada komunitas etnis Korea di Tiongkok.
+- Batas klaim dijaga: tidak ditetapkan pencipta tunggal jika sumber tidak mendukung; tradisi lintas wilayah tidak dipersempit menjadi satu daerah; variasi regional disebutkan; seluruh entri merupakan tradisi seni/pertunjukan, bukan festival bertanggal, sehingga `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null. `makanan_khas` kosong karena sumber primer yang dipakai tidak menetapkan makanan khas khusus.
+- Validasi pasca-pembuatan dan pengambilan ulang: JSON berhasil diparse; lima ID berurutan FT-541–FT-545; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi. Jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, semua contoh, dan semua kata kunci; tema menggunakan taksonomi 28 nilai pada prompt Bagian 3.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 109 selesai dibuat dan diverifikasi di branch kerja.**
