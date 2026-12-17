@@ -684,3 +684,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File diverifikasi ulang setelah unggah. Blob SHA final: `8ebaf20f72e8f4752b341f72b4f567251fae4abf`; commit pembuatan file: `a312dc8e465566843c473d3017ea7dec814eb1e0`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 97 selesai dibuat dan diverifikasi di cabang kerja.**
+
+
+## 2026-12-17 — FT Batch 98 dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_98_hasil.json` berisi FT-486–FT-490: 太平鼓, 檀家拳, 福建老酒传统酿制技艺, 福州节气小吃习俗, dan 大田赛猪节.
+- Kandidat dipilih berdasarkan daftar resmi Pemerintah Kota Fuzhou untuk proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan serta dokumentasi pemerintah Cangshan, Yongtai, Fuzhou, Sanming, dan Datian. Pemeriksaan judul persis terhadap daftar induk relasi FT-001–340 dan batch 61–97 tidak menemukan kecocokan. Pemeriksaan judul tidak dianggap sebagai bukti mutlak bahwa tidak ada tumpang tindih semantik.
+- Catatan kehati-hatian: sejarah 太平鼓 tentang genderang militer Min diatribusikan sebagai narasi sejarah lokal; 檀家拳 membedakan catatan pemerintah tentang pewarisan masa Ming dari silsilah yang lebih tua yang belum terverifikasi; rincian fermentasi 福建老酒 dibatasi pada produsen yang diwawancarai, bukan digeneralisasi ke semua huangjiu Fujian; 福州节气小吃习俗 menggunakan tanggal solar-term dan `tanggal_lunar:null`; 大田赛猪节 memakai tanggal lunar 正月十四 dan membatasi kisah 苏十万 pada narasi sejarah lokal yang terdokumentasi.
+- Setiap entri memiliki seluruh field umum, 3 contoh, 3 kata kunci, dan 5 kegiatan/adat dengan lokasi. FT-489 memiliki 4 makanan khas dan FT-490 memiliki 4 sajian yang secara eksplisit disebut sumber lokal; entri lain tidak diberi makanan yang tidak didukung sumber.
+- Pemeriksaan mesin sebelum unggah: JSON dibentuk dari struktur terkontrol; jumlah entri dan ID tepat; tema sesuai taksonomi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan nama makanan. Pemeriksaan pasca-unggah: file diambil ulang dari branch, berhasil diparse sebagai JSON, lima ID FT-486–FT-490 terkonfirmasi, dan jumlah contoh/kata kunci/kegiatan sesuai.
+- Sumber utama: Pemerintah Kota Fuzhou (daftar provinsi Fujian gelombang kedelapan); Pemerintah Distrik Cangshan; Pemerintah Kota dan Kabupaten Yongtai; Fuzhou Daily/Fuzhou News; Pusat Penelitian Makanan Fermentasi Tradisional Universitas Jiangnan; Pemerintah Kota Sanming; Pemerintah Kabupaten Datian.
+- File dibuat pada commit `d04ba996e92e62eeb9cd5e8002505d0cf3019b6a`; blob SHA setelah pengambilan ulang: `ac852842119b666af07a83aa429c7c910ce72f55`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 98 selesai dibuat dan diverifikasi di cabang kerja.**
