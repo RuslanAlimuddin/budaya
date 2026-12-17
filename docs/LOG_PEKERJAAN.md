@@ -720,3 +720,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Verifikasi pasca-unggah: file diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-496–FT-500, 24 field per entri, tiga contoh, tiga kata kunci, dan lima kegiatan/adat per entri terkonfirmasi. Blob SHA final: `32d6a93b9ed8ef2b4e99c31f79e3c24b25bb3271`.
 - Status: **Batch 100 selesai dibuat dan diverifikasi di cabang kerja.**
+
+## 2026-12-17 — Batch 101 (FT-501–FT-505)
+- Atas persetujuan pengguna, dibuat `FT/batch_101_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Entri: FT-501 璧洲“二月二”游灯笼; FT-502 南阳元宵福; FT-503 行孝礼仪习俗（福鼎）; FT-504 元宵节（厦门海沧油炬走境习俗）; FT-505 闽东林公祈福习俗（周宁）。
+- Sumber utama mencakup daftar resmi Pemerintah Provinsi Fujian, laporan pemerintah daerah, media resmi/arus utama, dan platform warisan budaya daerah. Klaim legenda dan asal-usul rakyat dibedakan dari fakta administratif atau sejarah yang dinyatakan sumber.
+- FT-501: tanggal_lunar null karena prosesi berlangsung pada beberapa tanggal dari bulan pertama hingga awal bulan kedua lunar, bukan hanya tanggal 二月初二.
+- FT-502 dan FT-504: tanggal_lunar 正月十五 sesuai penetapan Festival Lentera.
+- FT-503: tanggal_lunar null; festival budaya Baiyang kerap berlangsung sekitar 重阳节, tetapi ritual行孝礼 tidak memiliki satu tanggal lunar baku yang terverifikasi.
+- FT-505: tanggal_lunar null karena agenda doa besar yang terdokumentasi dijadwalkan menurut acara; tidak ditemukan tanggal lunar tahunan yang tetap.
+- Pemeriksaan struktur, jumlah contoh/kata kunci/kegiatan, Hanzi-Pinyin, tema, tanggal, dan sumber dilakukan sebelum publikasi.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
