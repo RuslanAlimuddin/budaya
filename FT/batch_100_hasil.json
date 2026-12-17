@@ -1,0 +1,517 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-496",
+      "kategori": "FT",
+      "hanzi": "福州传统梳妆技艺（三条簪）",
+      "hanzi_tradisional": "福州傳統梳妝技藝（三條簪）",
+      "pinyin": "fú zhōu chuán tǒng shū zhuāng jì yì sān tiáo zān",
+      "arti_harfiah": "Teknik tata rambut tradisional Fuzhou dengan tiga tusuk konde berbentuk bilah.",
+      "makna": "福州传统梳妆技艺（三条簪） adalah tata rambut tradisional perempuan Fuzhou yang memakai tiga tusuk konde, lazimnya berbahan perak dan berbentuk pipih menyerupai bilah. Satu tusuk utama dipasang dengan arah bilah ke bawah, sedangkan dua tusuk samping disilangkan dan diarahkan ke luar. Susunan ini mengikat sanggul sekaligus membentuk ciri visual khas yang kini dihidupkan kembali dalam kegiatan rias tradisional.",
+      "asal_usul": "三条簪 juga dikenal sebagai 三把刀. Sumber berita dan pemerintah daerah mencatat beberapa penjelasan asal-usul, tetapi tidak ada satu asal yang dapat dipastikan. Satu teori menghubungkannya dengan kebiasaan 五兵佩 pada masa Jin Barat; teori lain mengaitkannya dengan cerita perempuan yang menyimpan tusuk berbentuk bilah untuk melindungi diri dari perompak pada era Ming-Qing. Kedua penjelasan diperlakukan sebagai teori atau cerita tradisi, bukan fakta asal-usul yang terbukti.",
+      "contoh": [
+        {
+          "hanzi": "福州传统梳妆技艺有三条簪。",
+          "pinyin": "fú zhōu chuán tǒng shū zhuāng jì yì yǒu sān tiáo zān",
+          "arti": "Tata rias tradisional Fuzhou mencakup penggunaan tiga tusuk konde."
+        },
+        {
+          "hanzi": "三条簪可以固定发髻。",
+          "pinyin": "sān tiáo zān kě yǐ gù dìng fà jì",
+          "arti": "Tiga tusuk konde dapat mengikat sanggul."
+        },
+        {
+          "hanzi": "今天有人学习这种传统妆束。",
+          "pinyin": "jīn tiān yǒu rén xué xí zhè zhǒng chuán tǒng zhuāng shù",
+          "arti": "Kini ada orang yang mempelajari tata rambut tradisional ini."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "三条簪",
+          "pinyin": "sān tiáo zān",
+          "arti": "tiga tusuk konde khas Fuzhou"
+        },
+        {
+          "hanzi": "发髻",
+          "pinyin": "fà jì",
+          "arti": "sanggul atau gelung rambut"
+        },
+        {
+          "hanzi": "五兵佩",
+          "pinyin": "wǔ bīng pèi",
+          "arti": "hiasan perempuan berupa miniatur senjata yang disebut dalam catatan masa Jin"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek ini tercantum dalam daftar resmi warisan budaya takbenda provinsi Fujian gelombang kedelapan untuk Distrik Gulou. Susunan tiga tusuk dan fungsinya didukung laporan Xinhua. Tidak ada tanggal lunar karena ini teknik tata rambut, bukan festival. Catatan lokal tidak memastikan kesinambungan langsung dengan kebiasaan 五兵佩.",
+      "catatan_bunyi": "簪 dibaca zān, berarti tusuk rambut atau tusuk konde. 三条簪 dibaca sān tiáo zān.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://news.fznews.com.cn/fzxw/20250806/2Z5U96Xzm2.shtml",
+        "https://news.fznews.com.cn/fzxw/20250103/0Ey8S8l50N.shtml",
+        "https://www.gl.gov.cn/xjwz/rw/mdgl/gjms/202501/t20250113_4960475.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek provinsi.",
+        "Xinhua/Fuzhou News: bentuk tiga tusuk, susunan pada sanggul, fungsi dan teori asal-usul.",
+        "Fuzhou News: dokumen lokal tidak memastikan asal-usul tunggal.",
+        "Pemerintah Distrik Gulou: sejarah pemakaian dan cerita asal-usul."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda tentang perempuan yang memakai tusuk menyerupai bilah untuk menghadapi perompak merupakan narasi tradisi yang beredar, bukan sebab historis tunggal yang terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "梳发盘髻",
+          "daerah": "福州市鼓楼区 — rambut disisir dan dibentuk menjadi sanggul."
+        },
+        {
+          "kegiatan": "主簪定位",
+          "daerah": "福州市鼓楼区 — tusuk utama dipasang pada sanggul dengan arah bilah ke bawah."
+        },
+        {
+          "kegiatan": "副簪交叉",
+          "daerah": "福州市鼓楼区 — dua tusuk samping disilangkan dan diarahkan ke luar."
+        },
+        {
+          "kegiatan": "银簪錾刻",
+          "daerah": "福州市传统首饰制作场所 — perajin membuat dan menghias tusuk perak."
+        },
+        {
+          "kegiatan": "传统妆束体验",
+          "daerah": "福州市南公园及三坊七巷 — penata rias memperagakan tata rambut 三条簪."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tiga tusuk dalam narasi budaya kontemporer kerap ditafsirkan sebagai lambang keteguhan perempuan Fuzhou. Tafsir tersebut bukan makna tunggal yang terbukti berlaku bagi seluruh pemakai historis.",
+      "variasi_daerah": "Entri ini khusus membahas tata rambut 三条簪 di Fuzhou, terutama Gulou. Bahan dan cara menata rambut dapat berubah menurut masa, kelas sosial, dan konteks pertunjukan atau wisata."
+    },
+    {
+      "id": "FT-497",
+      "kategori": "FT",
+      "hanzi": "同安封肉",
+      "hanzi_tradisional": "同安封肉",
+      "pinyin": "tóng ān fēng ròu",
+      "arti_harfiah": "Hidangan daging khas Tong'an yang dibungkus atau ditutup sebelum dimasak.",
+      "makna": "同安封肉 adalah hidangan daging babi berbentuk bongkah persegi yang dikenal sebagai sajian penting dalam jamuan masyarakat Tong'an, Xiamen. Daging dibumbui, dibungkus kain atau kain kasa, lalu dimasak perlahan hingga empuk. Standar lokal DB3502/T 045.3—2019 secara khusus menetapkan proses dan teknik pembuatannya.",
+      "asal_usul": "Standar lokal DB3502/T 045.3—2019 mencatat dua penjelasan nama dan asal hidangan. Cerita pertama mengaitkannya dengan jamuan untuk memperingati pengangkatan Wang Shenzhi sebagai Raja Min pada 910; bentuk daging persegi dan bungkus kuning dikatakan menyerupai stempel pengangkatan. Penjelasan lain menghubungkan nama 方肉 dengan pelafalan dialek Minnan yang mirip 封肉. Kedua kisah dibaca sebagai tradisi penjelasan asal-usul, bukan bukti sejarah yang memastikan satu versi.",
+      "contoh": [
+        {
+          "hanzi": "同安封肉是宴席名菜。",
+          "pinyin": "tóng ān fēng ròu shì yàn xí míng cài",
+          "arti": "Tong'an fengrou adalah hidangan terkenal dalam jamuan."
+        },
+        {
+          "hanzi": "这道封肉用纱布包好。",
+          "pinyin": "zhè dào fēng ròu yòng shā bù bāo hǎo",
+          "arti": "Hidangan fengrou ini dibungkus dengan kain kasa."
+        },
+        {
+          "hanzi": "人们常在喜宴上吃封肉。",
+          "pinyin": "rén men cháng zài xǐ yàn shàng chī fēng ròu",
+          "arti": "Orang sering menyantap fengrou dalam jamuan perayaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "同安封肉",
+          "pinyin": "tóng ān fēng ròu",
+          "arti": "hidangan daging khas Tong'an"
+        },
+        {
+          "hanzi": "黄栀子叶",
+          "pinyin": "huáng zhī zǐ yè",
+          "arti": "daun gardenia yang digunakan untuk memberi warna kuning pada kain pembungkus dalam resep tradisional"
+        },
+        {
+          "hanzi": "慢火焖煮",
+          "pinyin": "màn huǒ mèn zhǔ",
+          "arti": "memasak perlahan dengan api kecil dan wadah tertutup"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "同安封肉 tercantum dalam daftar resmi warisan budaya takbenda provinsi Fujian gelombang kedelapan untuk Tong'an, Xiamen. Standar lokal DB3502/T 045.3—2019 berlaku sejak 1 November 2019 dan mencakup proses pembuatannya. Cerita Wang Shenzhi merupakan kisah tradisi yang dicatat dalam pengantar standar, bukan asal-usul yang diverifikasi independen. Tidak ada tanggal lunar karena ini tradisi kuliner.",
+      "catatan_bunyi": "封肉 dibaca fēng ròu. Dalam nama hidangan, 封 berkaitan dengan bungkus atau penutupan proses memasak.",
+      "sumber": [
+        "https://std.samr.gov.cn/db/search/stdDBDetailedCNF?id=998D49D260FFA624E05397BE0A0AC94D",
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://news.xmnn.cn/xmxw/202401/t20240126_124986.html",
+        "https://huacheng.gz-cmc.com/pages/2024/01/26/SF1144600287cbfcb193364e1bab1b18.html"
+      ],
+      "sumber_ref": [
+        "Platform Layanan Standar Nasional: DB3502/T 045.3—2019, ruang lingkup proses pembuatan.",
+        "Pemerintah Provinsi Fujian: daftar resmi proyek provinsi.",
+        "Xiamen News: bahan, proses, konteks jamuan dan penjelasan asal-usul ahli lokal.",
+        "Guangzhou Daily: cerita tradisi Wang Shenzhi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah bahwa hidangan dibuat untuk merayakan pengangkatan Wang Shenzhi sebagai Raja Min pada 910 dikenal luas dan dicatat dalam pengantar standar lokal. Ini bukan bukti bahwa resep sekarang telah ada dalam bentuk identik sejak tahun itu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取整块猪肉",
+          "daerah": "同安区 — memilih potongan daging babi besar untuk dibentuk sebagai sajian persegi."
+        },
+        {
+          "kegiatan": "调味配料",
+          "daerah": "同安区 — daging diberi bumbu dan bahan pelengkap sesuai resep lokal."
+        },
+        {
+          "kegiatan": "纱布包肉",
+          "daerah": "同安区 — daging dibungkus kain atau kain kasa."
+        },
+        {
+          "kegiatan": "慢火焖炖",
+          "daerah": "同安区传统厨房 — daging dimasak perlahan dalam wadah tertutup."
+        },
+        {
+          "kegiatan": "宴席上桌",
+          "daerah": "同安区婚宴、节庆及家庭宴席 — fengrou disajikan sebagai hidangan penting dalam jamuan."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "同安封肉",
+          "pinyin": "tóng ān fēng ròu",
+          "id": "hidangan daging babi berbentuk persegi yang dibumbui, dibungkus, lalu dimasak perlahan",
+          "daerah": "Tong'an, Xiamen, Fujian"
+        },
+        {
+          "hanzi": "板栗",
+          "pinyin": "bǎn lì",
+          "id": "kastanye yang disebut sebagai bahan pelengkap dalam beberapa resep lokal",
+          "daerah": "Tong'an, Xiamen, Fujian"
+        },
+        {
+          "hanzi": "虾米",
+          "pinyin": "xiā mǐ",
+          "id": "udang kering yang disebut sebagai bahan pelengkap dalam resep lokal",
+          "daerah": "Tong'an, Xiamen, Fujian"
+        }
+      ],
+      "makna_filosofis": "Hidangan ini menjadi sajian berbagi dalam jamuan keluarga, pernikahan, dan perayaan. Bentuk utuh serta proses memasak panjang sering dikaitkan dengan kemurahan hidangan dan penghormatan kepada tamu.",
+      "variasi_daerah": "Entri ini membahas versi Tong'an di Xiamen. Bahan pelengkap dan teknik akhir dapat berbeda antar-keluarga dan restoran; satu variasi resep tidak dianggap sebagai satu-satunya resep baku."
+    },
+    {
+      "id": "FT-498",
+      "kategori": "FT",
+      "hanzi": "建宁“莲子宴”烹制技艺",
+      "hanzi_tradisional": "建寧「蓮子宴」烹製技藝",
+      "pinyin": "jiàn níng lián zǐ yàn pēng zhì jì yì",
+      "arti_harfiah": "Teknik memasak jamuan biji teratai khas Jianning.",
+      "makna": "建宁“莲子宴”烹制技艺 adalah tradisi memasak jamuan khas Kabupaten Jianning, Sanming, yang menjadikan 建莲 (biji teratai lokal Jianning) sebagai bahan utama. Biji, akar, bunga, dan bagian teratai lain dapat diolah dengan teknik kukus, rebus, tumis, goreng, dan masak perlahan. Dokumentasi Fujian Daily menyebut pengembangan lima kelompok menu dengan sekitar 40 sajian; contoh hidangan termasuk 太极莲羹、蜜汁扣莲 dan 仙姑采莲.",
+      "asal_usul": "Jamuan ini berkembang dari pemanfaatan hasil budidaya teratai Jianning dalam kuliner setempat. Pemerintah Sanming mencatat teknik ini dalam daftar warisan budaya takbenda tingkat kota pada 2022. Sumber lokal menggambarkan pengembangan menu melalui pengelompokan hidangan berbahan teratai dan pembaruan resep. Data yang ditemukan tidak cukup untuk menetapkan satu pencipta, tahun pendirian, atau satu peristiwa asal-usul.",
+      "contoh": [
+        {
+          "hanzi": "建宁莲子宴以莲子为主料。",
+          "pinyin": "jiàn níng lián zǐ yàn yǐ lián zǐ wéi zhǔ liào",
+          "arti": "Jamuan biji teratai Jianning menggunakan biji teratai sebagai bahan utama."
+        },
+        {
+          "hanzi": "厨师用莲子制作甜汤。",
+          "pinyin": "chú shī yòng lián zǐ zhì zuò tián tāng",
+          "arti": "Koki menggunakan biji teratai untuk membuat sup manis."
+        },
+        {
+          "hanzi": "莲子宴体现当地饮食文化。",
+          "pinyin": "lián zǐ yàn tǐ xiàn dāng dì yǐn shí wén huà",
+          "arti": "Jamuan biji teratai mencerminkan budaya kuliner setempat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "建莲",
+          "pinyin": "jiàn lián",
+          "arti": "biji teratai lokal Jianning"
+        },
+        {
+          "hanzi": "莲子宴",
+          "pinyin": "lián zǐ yàn",
+          "arti": "jamuan yang berpusat pada olahan biji teratai"
+        },
+        {
+          "hanzi": "太极莲羹",
+          "pinyin": "tài jí lián gēng",
+          "arti": "sup kental biji teratai dengan hiasan motif Taiji"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Teknik ini tercantum dalam daftar warisan budaya takbenda kota Sanming dan daftar resmi provinsi Fujian gelombang kedelapan. Angka lima kelompok menu dan sekitar 40 sajian merujuk dokumentasi promosi kuliner lokal, bukan jumlah tetap pada setiap jamuan. Contoh hidangan dibatasi pada yang disebut sumber. Tidak ada tanggal lunar karena ini teknik kuliner, bukan festival.",
+      "catatan_bunyi": "建莲 dibaca jiàn lián dan merupakan sebutan lokal untuk biji teratai Jianning. 宴 dibaca yàn, berarti jamuan.",
+      "sumber": [
+        "https://www.sm.gov.cn/smsrmzfbgs/smsrmzf/zfxxgkml/qtyzdgkdzfxx/202204/t20220402_1773850.htm",
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.fjdaily.com/app/content/2023-07/18/content_1967781.html",
+        "https://www.fjdaily.com/app/content/2022-07/18/content_1524973.html",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/t20220912_5990879.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Sanming: daftar warisan budaya takbenda kota gelombang ketujuh.",
+        "Pemerintah Provinsi Fujian: daftar resmi proyek provinsi.",
+        "Fujian Daily: lima kelompok menu dan sekitar 40 sajian.",
+        "Fujian Daily: promosi kuliner dan contoh hidangan.",
+        "Departemen Perdagangan Fujian: resep 蜜汁扣建莲."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian khusus. Makna simbolis beberapa hidangan merupakan penjelasan kuliner dan budaya setempat, bukan legenda asal-usul yang dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "精选建莲",
+          "daerah": "建宁县莲子产区 — memilih biji teratai lokal sebagai bahan utama."
+        },
+        {
+          "kegiatan": "莲子去芯处理",
+          "daerah": "建宁县传统厨房及食品加工点 — membersihkan biji dan menangani bagian inti sesuai resep."
+        },
+        {
+          "kegiatan": "制作蜜汁扣莲",
+          "daerah": "建宁县餐饮制作场所 — memasak biji teratai dengan pemanis menjadi hidangan jamuan."
+        },
+        {
+          "kegiatan": "烹制太极莲羹",
+          "daerah": "建宁县地方餐馆及全莲宴活动场所 — membuat sup biji teratai berhias motif Taiji."
+        },
+        {
+          "kegiatan": "举办全莲宴品鉴",
+          "daerah": "建宁县城区及文旅活动场所 — menyajikan jamuan bertema teratai dalam promosi kuliner."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "太极莲羹",
+          "pinyin": "tài jí lián gēng",
+          "id": "sup kental biji teratai dengan motif Taiji",
+          "daerah": "Jianning, Sanming, Fujian"
+        },
+        {
+          "hanzi": "蜜汁扣莲",
+          "pinyin": "mì zhī kòu lián",
+          "id": "hidangan biji teratai yang dimasak dengan saus manis",
+          "daerah": "Jianning, Sanming, Fujian"
+        },
+        {
+          "hanzi": "仙姑采莲",
+          "pinyin": "xiān gū cǎi lián",
+          "id": "hidangan biji teratai bernama peri memetik teratai",
+          "daerah": "Jianning, Sanming, Fujian"
+        }
+      ],
+      "makna_filosofis": "Penggunaan berbagai bagian teratai dalam satu jamuan menonjolkan hubungan hasil pertanian lokal, kreativitas memasak, dan identitas daerah. Nama dan tampilan sajian membawa harapan atau gambaran alam, tetapi maknanya dapat berbeda menurut penyaji.",
+      "variasi_daerah": "Entri ini terbatas pada jamuan teratai Jianning. Menu berubah mengikuti musim, bahan, koki, dan pengembangan pariwisata; jumlah dan susunan hidangan tidak seragam pada setiap acara."
+    },
+    {
+      "id": "FT-499",
+      "kategori": "FT",
+      "hanzi": "北苑御焙贡茶（龙团凤饼）制作技艺",
+      "hanzi_tradisional": "北苑御焙貢茶（龍團鳳餅）製作技藝",
+      "pinyin": "běi yuàn yù bèi gòng chá lóng tuán fèng bǐng zhì zuò jì yì",
+      "arti_harfiah": "Teknik pembuatan teh upeti istana Beiyuan, termasuk teh cake berbentuk naga dan phoenix.",
+      "makna": "北苑御焙贡茶（龙团凤饼）制作技艺 adalah teknik pembuatan teh upeti dari kawasan Beiyuan di Jian'ou, Nanping. Teh dibuat menjadi cake padat yang dikenal sebagai 龙团凤饼, bukan hanya daun teh kering lepas. Proses yang didokumentasikan mencakup pemilihan daun, pengukusan, pemerasan atau pengolahan sari, penggilingan, pembentukan, dan pemanggangan. Teknik ini dipulihkan dan diajarkan kembali melalui kegiatan pewarisan di Dongfeng, Jian'ou.",
+      "asal_usul": "Teh Beiyuan berkembang sebagai teh upeti istana pada masa Song Utara. Bentuk teh cake 龙团凤饼 dikenal karena proses pembuatannya yang rumit. Sumber lokal menyebut teknik ini mengalami kemunduran ketika teh daun lepas berkembang pada masa Yuan, kemudian direkonstruksi dan dipulihkan. Jumlah dan nama tahapan tidak sepenuhnya seragam: katalog lokal menyebut delapan tahapan, sementara laporan pelatihan mengelompokkan beberapa pekerjaan menjadi proses inti. Perbedaan dicatat, bukan disatukan secara paksa.",
+      "contoh": [
+        {
+          "hanzi": "北苑贡茶曾是宫廷贡品。",
+          "pinyin": "běi yuàn gòng chá céng shì gōng tíng gòng pǐn",
+          "arti": "Teh upeti Beiyuan pernah menjadi persembahan untuk istana."
+        },
+        {
+          "hanzi": "工匠蒸茶后再研磨。",
+          "pinyin": "gōng jiàng zhēng chá hòu zài yán mó",
+          "arti": "Perajin menggiling teh setelah mengukusnya."
+        },
+        {
+          "hanzi": "龙团凤饼需要多道工序。",
+          "pinyin": "lóng tuán fèng bǐng xū yào duō dào gōng xù",
+          "arti": "Cake teh naga-phoenix memerlukan banyak tahapan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "北苑贡茶",
+          "pinyin": "běi yuàn gòng chá",
+          "arti": "teh upeti istana dari kawasan Beiyuan"
+        },
+        {
+          "hanzi": "龙团凤饼",
+          "pinyin": "lóng tuán fèng bǐng",
+          "arti": "teh cake padat dengan nama simbolik naga-phoenix"
+        },
+        {
+          "hanzi": "研膏",
+          "pinyin": "yán gāo",
+          "arti": "menggiling daun teh yang telah diolah hingga menjadi pasta teh"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Proyek ini tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan untuk Jian'ou, Nanping. Dokumen lokal menyebut delapan tahapan: 采择、拣芽、蒸芽、压黄、研膏、造茶、过黄、藏茶. Laporan pelatihan mengelompokkan pekerjaan inti seperti memilih, mengukus, memeras, dan menggiling. Karena rincian sumber berbeda, tidak ada satu daftar yang dinyatakan sebagai satu-satunya urutan universal. Tidak ada tanggal lunar karena ini teknik pembuatan teh.",
+      "catatan_bunyi": "贡茶 dibaca gòng chá, yaitu teh upeti. 龙团凤饼 dibaca lóng tuán fèng bǐng; 团 dan 饼 merujuk pada bentuk teh yang dipadatkan.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.jrjonews.com/2026-04/03/content_2327778.htm",
+        "https://mbrb.greatwuyi.com/pc/att/202411/11/b30da81e-23cb-4723-9c72-7dc055261ea1.pdf",
+        "https://mbrb.greatwuyi.com/pc/content/202504/10/content_121429.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar proyek provinsi.",
+        "Jian'ou News: pelatihan dan praktik pembuatan teh di Desa Jingqi, Dongfeng.",
+        "Katalog warisan budaya takbenda Nanping: delapan tahapan dan status proyek kota.",
+        "Minbei Daily: demonstrasi proses memilih, mengukus, memeras, dan menggiling teh."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus. Hubungan teh Beiyuan dengan istana Song didukung dokumentasi sejarah dan pelestarian lokal; nama 龙团凤饼 bukan bukti legenda naga atau phoenix.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采择茶芽",
+          "daerah": "北苑茶区, 东峰镇, 建瓯市 — memilih bahan daun atau pucuk teh."
+        },
+        {
+          "kegiatan": "蒸芽制茶",
+          "daerah": "北苑贡茶传统工坊, 东峰镇, 建瓯市 — mengukus daun teh sebagai bagian pengolahan."
+        },
+        {
+          "kegiatan": "榨茶研膏",
+          "daerah": "北苑贡茶传统工坊, 东峰镇, 建瓯市 — memeras dan menggiling bahan teh hingga menjadi pasta."
+        },
+        {
+          "kegiatan": "造茶成饼",
+          "daerah": "北苑贡茶传统工坊, 东峰镇, 建瓯市 — membentuk pasta teh menjadi cake padat."
+        },
+        {
+          "kegiatan": "过黄藏茶",
+          "daerah": "北苑贡茶传统工坊, 东峰镇, 建瓯市 — memanaskan atau mengeringkan cake, lalu menyimpannya."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "龙团凤饼",
+          "pinyin": "lóng tuán fèng bǐng",
+          "id": "teh upeti yang diproses dan dipadatkan menjadi cake tradisional",
+          "daerah": "Beiyuan, Jian'ou, Nanping, Fujian"
+        }
+      ],
+      "makna_filosofis": "Teknik ini memperlihatkan ketelitian kerja, penguasaan bahan, dan keterkaitan produksi teh dengan budaya istana masa Song. Nilai ini merupakan pembacaan sejarah, bukan klaim bahwa perajin masa kini menjalankan fungsi upeti.",
+      "variasi_daerah": "Entri ini khusus teknik teh cake Beiyuan di Jian'ou. Teknik teh Fujian lain tidak disamakan dengan proses 龙团凤饼. Urutan rinci dapat bervariasi menurut sumber sejarah, rekonstruksi, dan metode pengajaran."
+    },
+    {
+      "id": "FT-500",
+      "kategori": "FT",
+      "hanzi": "福船船帆制作技艺",
+      "hanzi_tradisional": "福船船帆製作技藝",
+      "pinyin": "fú chuán chuán fān zhì zuò jì yì",
+      "arti_harfiah": "Teknik pembuatan layar kapal Fuchuan.",
+      "makna": "福船船帆制作技艺 adalah keterampilan membuat, memasang, dan menangani layar kapal tradisional Fuchuan dalam tradisi maritim Fujian. Dokumentasi Xiamen menyebut proses yang meliputi pemotongan bahan, pewarnaan, penjahitan, serta pekerjaan tali dan simpul. Keahlian ini memerlukan ketepatan ukuran dan pemahaman pemasangan serta pengoperasian layar, termasuk tali pengangkat dan penurun layar.",
+      "asal_usul": "Keterampilan ini berkembang dalam lingkungan masyarakat maritim Xiamen, khususnya komunitas nelayan dan tradisi kapal di kawasan Xiagang, Distrik Siming. Seorang pewaris yang diwawancarai Xiamen Daily, Ruan Heguo, mempelajari teknik tersebut melalui keterlibatannya dalam pembuatan dan pengoperasian kapal Wang selama beberapa dekade. Riwayat ini mendokumentasikan jalur pewarisan seorang praktisi, bukan bukti bahwa seluruh teknik layar bermula dari satu orang. Teknik layar dibedakan dari pembuatan badan kapal dan teknik sekat kedap air 福船.",
+      "contoh": [
+        {
+          "hanzi": "福船需要合适的船帆。",
+          "pinyin": "fú chuán xū yào hé shì de chuán fān",
+          "arti": "Kapal Fuchuan memerlukan layar yang sesuai."
+        },
+        {
+          "hanzi": "师傅先裁剪帆布。",
+          "pinyin": "shī fu xiān cái jiǎn fān bù",
+          "arti": "Perajin terlebih dahulu memotong kain layar."
+        },
+        {
+          "hanzi": "船帆要用绳索固定。",
+          "pinyin": "chuán fān yào yòng shéng suǒ gù dìng",
+          "arti": "Layar kapal harus dipasang dengan tali."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "福船船帆",
+          "pinyin": "fú chuán chuán fān",
+          "arti": "layar kapal tradisional Fuchuan"
+        },
+        {
+          "hanzi": "帆布裁剪",
+          "pinyin": "fān bù cái jiǎn",
+          "arti": "pemotongan kain layar sesuai ukuran"
+        },
+        {
+          "hanzi": "打绳结",
+          "pinyin": "dǎ shéng jié",
+          "arti": "membuat simpul tali untuk mengikat atau mengatur perlengkapan kapal"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "alam",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "福船船帆制作技艺 tercantum dalam daftar resmi proyek provinsi Fujian gelombang kedelapan untuk Distrik Siming, Xiamen. Laporan Xiamen Daily menjelaskan pemotongan, pewarnaan, penjahitan, dan simpul serta kebutuhan tenaga khusus untuk pemasangan layar. Entri ini khusus teknik layar, bukan teknik membuat lambung kapal atau proyek 水密隔舱福船制造技艺 (pembuatan kapal Fuchuan dengan sekat kedap air). Tidak ada tanggal lunar karena ini keterampilan maritim, bukan festival.",
+      "catatan_bunyi": "帆 dibaca fān, berarti layar kapal. 福船 adalah nama jenis kapal tradisional yang berkembang dalam sejarah pelayaran Fujian.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://news.xmnn.cn/xmxw/202406/t20240604_160305.html",
+        "https://news.xmnn.cn/xmxw/202410/t20241002_234271.html",
+        "https://xm.fjsen.com/2024-04/05/content_31556592.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek provinsi.",
+        "Xiamen News/Haixi Morning Post: tahapan pemotongan, pewarnaan, penjahitan dan simpul.",
+        "Xiamen Daily: profil Ruan Heguo sebagai pewaris tingkat distrik dan jalur pewarisan.",
+        "Southeast Net/Xiamen Daily: kegiatan edukasi yang menghadirkan pewaris teknik layar."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus. Riwayat kapal Fuchuan dan kegiatan pengiriman kapal Wang merupakan konteks maritim, bukan bukti bahwa seluruh teknik layar berasal dari legenda atau ritual.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "测量帆面",
+          "daerah": "厦港及沙坡尾一带, 思明区, 厦门市 — mengukur bidang layar sesuai ukuran kapal."
+        },
+        {
+          "kegiatan": "裁剪帆布",
+          "daerah": "厦港海洋文化传习场所, 思明区, 厦门市 — memotong bahan layar menurut pola."
+        },
+        {
+          "kegiatan": "染色处理",
+          "daerah": "厦门传统船帆制作场所, 思明区 — memberi warna atau mengolah bahan layar."
+        },
+        {
+          "kegiatan": "缝制船帆",
+          "daerah": "厦港海洋文化传习场所, 思明区, 厦门市 — menjahit bagian kain menjadi bidang layar."
+        },
+        {
+          "kegiatan": "打结装帆",
+          "daerah": "厦港王船及海洋文化展示场所, 思明区, 厦门市 — membuat simpul, memasang tali, dan mengatur layar."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Keterampilan ini mencerminkan pengetahuan masyarakat pesisir tentang bahan, angin, tali, dan keselamatan pelayaran. Pewarisannya menjaga hubungan keterampilan tangan dengan sejarah maritim lokal.",
+      "variasi_daerah": "Entri ini membahas teknik layar Fuchuan yang terdokumentasi pada komunitas Xiagang, Siming, Xiamen. Kain, ukuran, susunan tali, dan pemasangan dapat berubah menurut bentuk kapal; teknik ini tidak digeneralisasi ke semua kapal tradisional Tiongkok."
+    }
+  ]
+}
