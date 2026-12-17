@@ -1,0 +1,497 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-576",
+      "kategori": "FT",
+      "hanzi": "棠溪宝剑锻制技艺",
+      "hanzi_tradisional": "棠溪寶劍鍛製技藝",
+      "pinyin": "táng xī bǎo jiàn duàn zhì jì yì",
+      "arti_harfiah": "teknik penempaan pedang Tangxi",
+      "makna": "Tradisi penempaan pedang tangan keluarga Gao yang berpusat di Xiping, Henan. Tahapnya mencakup pengolahan logam, tempa panas dan dingin, perlakuan panas, penggerindaan, pemolesan, pembuatan sarung, ukiran, dan perakitan.",
+      "asal_usul": "Situs resmi ICH mencatatnya sebagai proyek perluasan daftar nasional 2014 dari Xiping. Tangxi dikenal sebagai pusat peleburan besi dan pembuatan pedang pada masa Negara-Negara Berperang; tradisi keluarga Gao yang terdokumentasi berpusat di Xiping. Hubungan sejarah kuno tidak boleh dianggap sebagai bukti kesinambungan silsilah tanpa jeda.",
+      "contoh": [
+        {
+          "hanzi": "棠溪工匠仍在传承传统锻剑技艺",
+          "pinyin": "táng xī gōng jiàng réng zài chuán chéng chuán tǒng duàn jiàn jì yì",
+          "id": "Para perajin Tangxi mewariskan teknik menempa pedang."
+        },
+        {
+          "hanzi": "一把宝剑要经过多道加工工序",
+          "pinyin": "yī bǎ bǎo jiàn yào jīng guò duō dào jiā gōng gōng xù",
+          "id": "Sebilah pedang melalui banyak tahap pengerjaan."
+        },
+        {
+          "hanzi": "师傅先检查剑身再进行打磨",
+          "pinyin": "shī fu xiān jiǎn chá jiàn shēn zài jìn xíng dǎ mó",
+          "id": "Ahli memeriksa bilah sebelum menghaluskannya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "锻打",
+          "pinyin": "duàn dǎ",
+          "id": "menempa logam"
+        },
+        {
+          "hanzi": "热处理",
+          "pinyin": "rè chǔ lǐ",
+          "id": "perlakuan panas"
+        },
+        {
+          "hanzi": "剑鞘",
+          "pinyin": "jiàn qiào",
+          "id": "sarung pedang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Nama Tangxi berkaitan dengan pusat historis pembuatan pedang; tradisi yang didaftarkan berpusat di Xiping. 龙泉宝剑 merupakan proyek berbeda.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14326",
+        "https://www.ihchina.cn/ccr_detail/3326.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取适合锻造的金属材料",
+          "daerah": "Xiping, Henan"
+        },
+        {
+          "kegiatan": "进行热锻、冷锻和反复整形",
+          "daerah": "Xiping, Henan"
+        },
+        {
+          "kegiatan": "通过淬火、回火调整剑身性能",
+          "daerah": "Xiping, Henan"
+        },
+        {
+          "kegiatan": "打磨剑身并錾刻装饰纹样",
+          "daerah": "Xiping, Henan"
+        },
+        {
+          "kegiatan": "制作剑鞘并完成组装",
+          "daerah": "Xiping, Henan"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "胡辣汤",
+          "pinyin": "hú là tāng",
+          "id": "sup kental berbumbu lada dan rempah",
+          "daerah": "河南省"
+        },
+        {
+          "hanzi": "烩面",
+          "pinyin": "huì miàn",
+          "id": "mi kuah khas Henan",
+          "daerah": "河南省"
+        }
+      ],
+      "makna_filosofis": "Keahlian ini memperlihatkan ketekunan dan penguasaan bahan; makna keberanian yang dilekatkan pada pedang merupakan tafsir simbolis.",
+      "variasi_daerah": "棠溪宝剑 berpusat di Xiping, Henan; 龙泉宝剑 berasal dari Longquan, Zhejiang."
+    },
+    {
+      "id": "FT-577",
+      "kategori": "FT",
+      "hanzi": "平阳麻笺制作技艺",
+      "hanzi_tradisional": "平陽麻箋製作技藝",
+      "pinyin": "píng yáng má jiān zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kertas rami Pingyang",
+      "makna": "Keterampilan membuat kertas dari serat rami ladang dan air tanah alkalis. Prosesnya meliputi pengolahan serat, perebusan, penumbukan, pencetakan lembaran, penjemuran, pelepasan, dan perapian.",
+      "asal_usul": "Situs resmi ICH mencatat proyek perluasan nasional 2014 dari Xiangfen, Shanxi. Pusatnya di Dengzhuang. Sumber menghubungkan teknik dengan tradisi pembuatan kertas sejak masa Han, tetapi tidak membuktikan semua tahap modern berasal dari bengkel kuno yang sama.",
+      "contoh": [
+        {
+          "hanzi": "平阳麻笺以当地田麻为主要原料",
+          "pinyin": "píng yáng má jiān yǐ dāng dì tián má wéi zhǔ yào yuán liào",
+          "id": "Kertas Pingyang memakai rami ladang setempat."
+        },
+        {
+          "hanzi": "师傅把麻纤维充分蒸煮和捣练",
+          "pinyin": "shī fu bǎ má xiān wéi chōng fèn zhēng zhǔ hé dǎo liàn",
+          "id": "Perajin merebus dan mengolah serat rami."
+        },
+        {
+          "hanzi": "这种纸适合书画和古籍印刷",
+          "pinyin": "zhè zhǒng zhǐ shì hé shū huà hé gǔ jí yìn shuā",
+          "id": "Kertas ini cocok untuk kaligrafi dan cetak buku kuno."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "田麻",
+          "pinyin": "tián má",
+          "id": "rami ladang"
+        },
+        {
+          "hanzi": "抄纸",
+          "pinyin": "chāo zhǐ",
+          "id": "membentuk lembaran kertas"
+        },
+        {
+          "hanzi": "碱性地下水",
+          "pinyin": "jiǎn xìng dì xià shuǐ",
+          "id": "air tanah alkalis"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "平阳麻笺 juga disebut 平阳麻纸. Bahan utamanya rami ladang, bukan bambu atau kulit kayu.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14382.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集并挑选当地优质田麻",
+          "daerah": "Dengzhuang, Xiangfen, Shanxi"
+        },
+        {
+          "kegiatan": "浸泡、剁切并蒸煮麻料",
+          "daerah": "Dengzhuang, Xiangfen, Shanxi"
+        },
+        {
+          "kegiatan": "捣练和碾制麻纤维",
+          "daerah": "Dengzhuang, Xiangfen, Shanxi"
+        },
+        {
+          "kegiatan": "将纸浆均匀抄成湿纸页",
+          "daerah": "Dengzhuang, Xiangfen, Shanxi"
+        },
+        {
+          "kegiatan": "晒纸、揭纸并整理成品",
+          "daerah": "Dengzhuang, Xiangfen, Shanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "平阳牛肉丸",
+          "pinyin": "píng yáng niú ròu wán",
+          "id": "bakso sapi kawasan Linfen",
+          "daerah": "临汾市, 山西省"
+        },
+        {
+          "hanzi": "洪洞饽糕",
+          "pinyin": "hóng dòng bō gāo",
+          "id": "kue tradisional Hongdong",
+          "daerah": "洪洞县, 临汾市, 山西省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan kertas memperlihatkan kecermatan mengolah bahan alam dan pengetahuan praktis yang diwariskan.",
+      "variasi_daerah": "Pusatnya Dengzhuang, Xiangfen; jenis kertas lain memakai serat bambu atau kulit kayu."
+    },
+    {
+      "id": "FT-578",
+      "kategori": "FT",
+      "hanzi": "稷山螺钿漆器髹饰技艺",
+      "hanzi_tradisional": "稷山螺鈿漆器髹飾技藝",
+      "pinyin": "jì shān luó diàn qī qì xiū shì jì yì",
+      "arti_harfiah": "teknik pelapisan dan penghiasan lak tatahan kerang Jishan",
+      "makna": "Teknik menghias benda berlak alami dengan tatahan kulit kerang (螺钿), emas, perak, kayu, atau kertas. Tahapannya termasuk membuat dasar benda, menghaluskan, merancang pola, melapisi lak, memasang tatahan, mengamplas basah, mengukir, dan memoles.",
+      "asal_usul": "Situs resmi ICH mencatat proyek perluasan nasional 2014 dari Jishan, Shanxi. Tradisi terutama berkembang di Jishan dan sekitarnya. Sumber menyebut tatahan kerang dikenal sejak Zhou Barat, tetapi catatan khusus sejarah kerajinan Jishan terbatas; artefak Ming-Qing menjadi bukti material penting.",
+      "contoh": [
+        {
+          "hanzi": "稷山螺钿漆器常用天然大漆",
+          "pinyin": "jì shān luó diàn qī qì cháng yòng tiān rán dà qī",
+          "id": "Peralatan lakir Jishan sering memakai lak alami."
+        },
+        {
+          "hanzi": "工匠先设计纹样再镶嵌螺钿",
+          "pinyin": "gōng jiàng xiān shè jì wén yàng zài xiāng qiàn luó diàn",
+          "id": "Perajin merancang pola sebelum memasang tatahan kerang."
+        },
+        {
+          "hanzi": "漆器经过多次髹漆和水磨才完成",
+          "pinyin": "qī qì jīng guò duō cì xiū qī hé shuǐ mó cái wán chéng",
+          "id": "Lakir selesai setelah berulang kali dilapisi dan diamplas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "螺钿",
+          "pinyin": "luó diàn",
+          "id": "tatahan kulit kerang"
+        },
+        {
+          "hanzi": "髹漆",
+          "pinyin": "xiū qī",
+          "id": "melapisi dengan lak"
+        },
+        {
+          "hanzi": "推光",
+          "pinyin": "tuī guāng",
+          "id": "memoles hingga mengilap"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Ciri pembeda teknik Jishan adalah tatahan kulit kerang sebagai unsur utama dekorasi. 髹饰 berarti rangkaian pelapisan dan penghiasan lak.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14551",
+        "https://www.ihchina.cn/ccr_detail/3403.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计器物胎型并制作木胎或纸胎",
+          "daerah": "Jishan, Yuncheng, Shanxi"
+        },
+        {
+          "kegiatan": "以天然大漆反复髹涂并阴干",
+          "daerah": "Jishan, Yuncheng, Shanxi"
+        },
+        {
+          "kegiatan": "剪裁软螺钿或硬螺钿并进行镶嵌",
+          "daerah": "Jishan, Yuncheng, Shanxi"
+        },
+        {
+          "kegiatan": "在水中打磨漆面并修整纹样",
+          "daerah": "Jishan, Yuncheng, Shanxi"
+        },
+        {
+          "kegiatan": "手工推光并完成漆器装饰",
+          "daerah": "Jishan, Yuncheng, Shanxi"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "稷山麻花",
+          "pinyin": "jì shān má huā",
+          "id": "kue goreng pilin Jishan",
+          "daerah": "稷山县, 运城市, 山西省"
+        },
+        {
+          "hanzi": "稷山板枣",
+          "pinyin": "jì shān bǎn zǎo",
+          "id": "kurma merah Jishan",
+          "daerah": "稷山县, 运城市, 山西省"
+        }
+      ],
+      "makna_filosofis": "Perpaduan lak dan kerang memperlihatkan ketelitian menyatukan bahan berbeda; nilai utamanya bersifat estetis dan teknis.",
+      "variasi_daerah": "Berbeda dari lakir ukir Beijing, tatahan perak Weifang, dan teknik剔犀 Xinjiang."
+    },
+    {
+      "id": "FT-579",
+      "kategori": "FT",
+      "hanzi": "松花石砚制作技艺",
+      "hanzi_tradisional": "松花石硯製作技藝",
+      "pinyin": "sōng huā shí yàn zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan batu tinta Songhua",
+      "makna": "Keterampilan mengolah batu Songhua menjadi砚台, batu untuk menggosok batang tinta. Perajin memilih warna dan tekstur, membentuk badan batu tinta, mengukir hiasan, serta menambahkan prasasti. Tradisi Benxi menggabungkan cara rakyat dengan 宫作法, metode pengerjaan menurut sistem kerajinan istana.",
+      "asal_usul": "Situs resmi ICH mencatat proyek perluasan nasional 2014 dari Benxi, Liaoning. Qiaotou di Benxi menjadi pusat pembuatan batu tinta rakyat sejak masa Ming hingga 1912. Batu Songhua juga digunakan untuk batu tinta istana Qing pada masa Kangxi dan Qianlong.",
+      "contoh": [
+        {
+          "hanzi": "松花石砚以天然石材的颜色见长",
+          "pinyin": "sōng huā shí yàn yǐ tiān rán shí cái de yán sè jiàn cháng",
+          "id": "Batu tinta Songhua menonjol karena warna alami."
+        },
+        {
+          "hanzi": "雕刻师根据石料形状设计砚台",
+          "pinyin": "diāo kè shī gēn jù shí liào xíng zhuàng shè jì yàn tái",
+          "id": "Pemahat merancang batu tinta menurut bentuk batu."
+        },
+        {
+          "hanzi": "砚铭记录了作品的题名和寓意",
+          "pinyin": "yàn míng jì lù le zuò pǐn de tí míng hé yù yì",
+          "id": "Prasasti mencatat judul dan makna karya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "松花石",
+          "pinyin": "sōng huā shí",
+          "id": "batu Songhua"
+        },
+        {
+          "hanzi": "砚铭",
+          "pinyin": "yàn míng",
+          "id": "prasasti batu tinta"
+        },
+        {
+          "hanzi": "镂空",
+          "pinyin": "lòu kōng",
+          "id": "ukiran tembus"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "宫作法 menjelaskan pendekatan teknis, bukan berarti semua batu tinta Songhua dibuat untuk istana. Nama historis termasuk 桥头砚、辽砚 dan 本溪湖石砚.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14563.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选颜色温润、质地细密的松花石",
+          "daerah": "Benxi, Liaoning"
+        },
+        {
+          "kegiatan": "根据石料天然形态设计砚台器形",
+          "daerah": "Benxi, Liaoning"
+        },
+        {
+          "kegiatan": "运用浅雕、深雕或镂空技法刻制纹饰",
+          "daerah": "Benxi, Liaoning"
+        },
+        {
+          "kegiatan": "在砚台上题刻文字并制作砚铭",
+          "daerah": "Benxi, Liaoning"
+        },
+        {
+          "kegiatan": "整理和展示传统松花石砚作品",
+          "daerah": "Benxi, Liaoning"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "小市羊汤",
+          "pinyin": "xiǎo shì yáng tāng",
+          "id": "sup kambing Xiaoshi",
+          "daerah": "小市镇, 本溪县, 本溪市, 辽宁省"
+        },
+        {
+          "hanzi": "本溪豆腐",
+          "pinyin": "běn xī dòu fu",
+          "id": "hidangan tahu Benxi",
+          "daerah": "本溪市, 辽宁省"
+        }
+      ],
+      "makna_filosofis": "Pemanfaatan warna dan bentuk alami batu menunjukkan penghargaan terhadap karakter bahan alam serta keseimbangan fungsi dan estetika.",
+      "variasi_daerah": "松花石砚 berpusat di Benxi; 端砚 Guangdong dan 歙砚 Anhui memakai bahan serta sejarah lokal berbeda."
+    },
+    {
+      "id": "FT-580",
+      "kategori": "FT",
+      "hanzi": "郯城木旋玩具",
+      "hanzi_tradisional": "郯城木旋玩具",
+      "pinyin": "tán chéng mù xuán wán jù",
+      "arti_harfiah": "mainan kayu bubut Tancheng",
+      "makna": "Mainan tradisional anak yang dikenal sebagai 耍货; sebagian besar komponennya dibentuk dengan teknik bubut kayu, lalu dihaluskan dan dicat. Kelompoknya meliputi mainan pajangan, goyang, tarik-dorong, permainan gerak, dan edukatif.",
+      "asal_usul": "Situs resmi ICH mencatatnya sebagai proyek baru daftar nasional 2014 dari Tancheng, Shandong, kategori seni tradisional. Tradisi berasal dan diwariskan terutama di Desa Fannian, Gangshang. Silsilah keluarga Fan menyebut Fan Mu sebagai pembuat awal; rincian itu merupakan tradisi keluarga, bukan bukti independen seluruh proses penciptaan.",
+      "contoh": [
+        {
+          "hanzi": "郯城木旋玩具大多用木料车旋成形",
+          "pinyin": "tán chéng mù xuán wán jù dà duō yòng mù liào chē xuán chéng xíng",
+          "id": "Mainan kayu Tancheng dibentuk dengan pembubutan."
+        },
+        {
+          "hanzi": "师傅把木坯固定在旋床上加工",
+          "pinyin": "shī fu bǎ mù pī gù dìng zài xuán chuáng shàng jiā gōng",
+          "id": "Perajin memasang balok kayu pada mesin bubut."
+        },
+        {
+          "hanzi": "孩子们喜欢色彩鲜艳的木制玩具",
+          "pinyin": "hái zi men xǐ huan sè cǎi xiān yàn de mù zhì wán jù",
+          "id": "Anak-anak menyukai mainan kayu berwarna cerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木旋",
+          "pinyin": "mù xuán",
+          "id": "teknik bubut kayu"
+        },
+        {
+          "hanzi": "旋床",
+          "pinyin": "xuán chuáng",
+          "id": "mesin bubut"
+        },
+        {
+          "hanzi": "耍货",
+          "pinyin": "shuǎ huò",
+          "id": "sebutan lokal untuk mainan"
+        }
+      ],
+      "tema": [
+        "anak",
+        "budaya_tradisi"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Klasifikasi resmi adalah 传统美术 (seni tradisional), bukan 传统技艺. 耍货 merupakan sebutan lokal; lima kelompok produk dijelaskan dalam sumber resmi.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14253/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer menurut silsilah keluarga Fan menyebut Fan Mu sebagai pembuat awal mainan kayu bubut. Rincian ini merupakan tradisi keluarga dan belum diverifikasi secara independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择木料并准备木坯",
+          "daerah": "Fannian, Gangshang, Tancheng, Shandong"
+        },
+        {
+          "kegiatan": "使用旋床把木坯加工成圆形部件",
+          "daerah": "Fannian, Gangshang, Tancheng, Shandong"
+        },
+        {
+          "kegiatan": "打磨玩具表面并进行底色处理",
+          "daerah": "Fannian, Gangshang, Tancheng, Shandong"
+        },
+        {
+          "kegiatan": "绘制龙凤、花卉和动物等装饰图案",
+          "daerah": "Fannian, Gangshang, Tancheng, Shandong"
+        },
+        {
+          "kegiatan": "在庙会等集市展示和销售传统玩具",
+          "daerah": "Fannian, Gangshang, Tancheng, Shandong"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "临沂炒鸡",
+          "pinyin": "lín yí chǎo jī",
+          "id": "ayam tumis khas Linyi",
+          "daerah": "临沂市, 山东省"
+        },
+        {
+          "hanzi": "糁汤",
+          "pinyin": "sá tāng",
+          "id": "sup kental kawasan Linyi",
+          "daerah": "临沂市, 山东省"
+        }
+      ],
+      "makna_filosofis": "Mainan ini mencerminkan kreativitas perajin desa dan menghadirkan kegembiraan serta pembelajaran melalui benda sederhana.",
+      "variasi_daerah": "Pusatnya Desa Fannian, Tancheng; pengaruhnya meluas ke Shandong selatan dan Jiangsu utara."
+    }
+  ]
+}
