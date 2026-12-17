@@ -837,3 +837,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Status: file batch dibuat; verifikasi pasca-unggah menyusul.
 - Verifikasi pasca-unggah: file batch diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-551–FT-555, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan/adat per entri, serta kecocokan jumlah Hanzi dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan telah diperiksa. Log diambil ulang dan catatan Batch 111 terkonfirmasi. Blob SHA batch: 7651a07d1d70cf496fc8b09f3744638bd551824d.
 - Status: **Batch 111 selesai dibuat dan diverifikasi di branch kerja.**
+
+## 2026-12-17 — FT Batch 112 (FT-556–FT-560) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_112_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival` berisi FT-556 景泰蓝制作技艺; FT-557 万安罗盘制作技艺; FT-558 明式家具制作技艺; FT-559 雕漆技艺; dan FT-560 平遥推光漆器髹饰技艺.
+- Sumber utama berasal dari China Intangible Cultural Heritage Digital Museum, Pemerintah Kota Beijing, Museum Nasional Tiongkok, dan portal warisan budaya takbenda Suzhou. Kelima proyek tercantum dalam daftar nasional gelombang pertama 2006; uraian teknis dibatasi pada rincian yang tersedia di sumber masing-masing.
+- Batas klaim: FT-556 difokuskan pada proyek Beijing dan dibedakan dari proyek perluasan 景泰蓝 di Hebei; FT-557 dibatasi pada pembuatan kompas manual Wanan di Xiuning; FT-558 membahas furnitur gaya Ming, bukan konstruksi bangunan kayu FT-538; FT-559 membahas ukiran pada lapisan lak tebal; FT-560 membahas pelapisan, dekorasi, dan pemolesan lak Pingyao. Dua tradisi lak tersebut tidak disamakan.
+- Kelima entri merupakan teknik kerajinan, bukan festival dengan tanggal tertentu; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null. `makanan_khas` kosong karena sumber yang digunakan tidak menetapkan makanan khas khusus bagi kelima teknik kerajinan.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-556–FT-560; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema menggunakan taksonomi resmi. Jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 112 selesai dibuat dan diverifikasi di branch kerja.**
