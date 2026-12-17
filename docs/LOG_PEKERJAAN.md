@@ -754,3 +754,10 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Blob SHA batch: `eaf9ff7c55b6e5698429d481bd9762077a85b412`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 103 selesai dibuat dan diverifikasi di branch kerja.**
+## 2026-12-17 — Batch 104 (FT-516–FT-520) dibuat dan diverifikasi
+- Atas persetujuan pengguna, disusun lima entri: FT-516 侗族大歌; FT-517 格萨尔史诗传统; FT-518 桦树皮制作技艺; FT-519 德格印经院藏族雕版印刷技艺; FT-520 龙泉青瓷传统烧制技艺.
+- File: `FT/batch_104_hasil.json`. Rujukan utama mencakup Komisi Urusan Etnis Nasional Tiongkok, China Intangible Cultural Heritage, dan UNESCO.
+- Validasi struktur: JSON sah; lima ID berurutan; setiap entri memiliki 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan dengan lokasi.
+- Validasi bahasa: jumlah karakter Hanzi dan suku kata Pinyin cocok untuk judul, semua contoh, dan semua kata kunci.
+- Batas klaim dijaga: tradisi lisan tidak diperlakukan sebagai kronik sejarah; teknik Dege dibedakan dari cetak blok kayu Tibet secara umum; kerajinan kulit birch dan seladon Longquan dijelaskan dalam konteks daerahnya.
+- Batch dibuat pada cabang `audit-bagian3-v1.6-penanggalan-festival`; tidak ada perubahan pada `main`, prompt resmi, master registry, batch sebelumnya, atau repo `mandarin_app`.
