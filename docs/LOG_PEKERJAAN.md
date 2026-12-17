@@ -835,3 +835,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan duplikasi nama kandidat pada pencarian repo tidak menemukan hasil; ini bukan bukti seluruh file cabang terindeks. Kurasi juga mempertimbangkan inventaris batch terdahulu yang telah dipindai; tidak ada duplikasi tepat yang teridentifikasi.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah menyusul.
+- Verifikasi pasca-unggah: file batch diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-551–FT-555, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan/adat per entri, serta kecocokan jumlah Hanzi dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan telah diperiksa. Log diambil ulang dan catatan Batch 111 terkonfirmasi. Blob SHA batch: 7651a07d1d70cf496fc8b09f3744638bd551824d.
+- Status: **Batch 111 selesai dibuat dan diverifikasi di branch kerja.**
