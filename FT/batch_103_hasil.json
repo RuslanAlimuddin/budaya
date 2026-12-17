@@ -1,0 +1,471 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-511",
+      "kategori": "FT",
+      "hanzi": "韶州客家刺绣",
+      "hanzi_tradisional": "韶州客家刺繡",
+      "pinyin": "sháo zhōu kè jiā cì xiù",
+      "arti_harfiah": "Seni sulam Hakka Shaozhou.",
+      "makna": "Tradisi sulaman masyarakat Hakka di kawasan Zhenjiang, Shaoguan, Guangdong. Dokumentasi daerah menyebut perpaduan pengaruh Xiangxiu, Shuxiu dan cabang Yuexiu, termasuk Chaoxiu serta Guangxiu. Materi daerah menyebut sekitar 27 jenis teknik sulaman; karya memiliki fungsi hias dan guna.",
+      "asal_usul": "Tradisi berkembang dalam komunitas Hakka Shaoguan melalui pewarisan keterampilan dan perjumpaan teknik regional. Sumber belum menetapkan pencipta atau tahun asal tunggal.",
+      "contoh": [
+        {
+          "hanzi": "韶州客家刺绣很精美。",
+          "pinyin": "sháo zhōu kè jiā cì xiù hěn jīng měi",
+          "arti": "Sulaman Hakka Shaozhou sangat indah."
+        },
+        {
+          "hanzi": "她正在学习刺绣技法。",
+          "pinyin": "tā zhèng zài xué xí cì xiù jì fǎ",
+          "arti": "Dia sedang mempelajari teknik sulaman."
+        },
+        {
+          "hanzi": "绣品展示客家文化特色。",
+          "pinyin": "xiù pǐn zhǎn shì kè jiā wén huà tè sè",
+          "arti": "Karya sulam menampilkan ciri budaya Hakka."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "针法",
+          "pinyin": "zhēn fǎ",
+          "arti": "teknik tusuk sulam"
+        },
+        {
+          "hanzi": "双面绣",
+          "pinyin": "shuāng miàn xiù",
+          "arti": "sulaman dengan tampilan pada kedua sisi kain"
+        },
+        {
+          "hanzi": "绷布",
+          "pinyin": "bēng bù",
+          "arti": "merentangkan kain pada bingkai sulam"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah Shaoguan menetapkan 韶州客家刺绣 sebagai proyek warisan budaya takbenda tingkat kota gelombang ke-10 untuk 浈江区. Nanfang+ dan materi daerah menyebut perpaduan teknik dari beberapa tradisi dan 27 jenis teknik; angka itu adalah keterangan sumber daerah, bukan klasifikasi universal semua sulaman Hakka.",
+      "catatan_bunyi": "韶州 sháo zhōu; 刺绣 cì xiù. 针法 berarti teknik tusuk atau jahitan yang membentuk pola.",
+      "sumber": [
+        "https://www.sg.gov.cn/zw/sgszfgb/202512/content/post_2809946.html",
+        "https://static.nfnews.com/content/202604/14/c12334393.html",
+        "https://www.sg.gov.cn/xw/xwzx/bmdt/content/post_2886154.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Kota Shaoguan: daftar resmi proyek gelombang ke-10 untuk 浈江区.",
+        "Nanfang+: teknik, pengaruh tradisi sulam, dan 27 jenis teknik.",
+        "Pemerintah Shaoguan: lokakarya, pengajaran, dan pewarisan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Belum ditemukan legenda pendirian yang dapat diverifikasi; tradisi dijelaskan sebagai kerajinan komunitas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计刺绣纹样",
+          "daerah": "广东省韶关市浈江区 — merancang pola sulaman."
+        },
+        {
+          "kegiatan": "上样和绷布",
+          "daerah": "广东省韶关市浈江区 — memindahkan pola dan merentangkan kain."
+        },
+        {
+          "kegiatan": "运用不同针法刺绣",
+          "daerah": "广东省韶关市浈江区 — menerapkan beragam teknik tusuk."
+        },
+        {
+          "kegiatan": "制作双面绣作品",
+          "daerah": "广东省韶关市浈江区 — membuat karya sulam dua sisi."
+        },
+        {
+          "kegiatan": "师徒传授刺绣技艺",
+          "daerah": "广东省韶关市浈江区 — pewaris mengajarkan keterampilan melalui praktik."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ketelitian dan kesabaran dalam menyusun tusuk dapat dipahami sebagai nilai kerja terampil dan kesinambungan pengetahuan antargenerasi; ini interpretasi nilai kerajinan, bukan kepercayaan ritual.",
+      "variasi_daerah": "Khusus sulaman Hakka kawasan Shaoguan, terutama 浈江区; tidak disamakan dengan 瑶绣 atau 畲绣 yang memiliki komunitas dan ciri tersendiri."
+    },
+    {
+      "id": "FT-512",
+      "kategori": "FT",
+      "hanzi": "九十九节长龙",
+      "hanzi_tradisional": "九十九節長龍",
+      "pinyin": "jiǔ shí jiǔ jié cháng lóng",
+      "arti_harfiah": "Naga panjang dengan 99 bagian.",
+      "makna": "Tradisi arak-arakan naga raksasa dari Desa Souliyuan, Kota Zhuji, Nanxiong, Guangdong. Naga yang didokumentasikan terdiri atas 99 bagian dan panjang sekitar 399 meter. Warga menggerakkannya bersama dalam perayaan; pertunjukan dapat membentuk susunan simbolis seperti 天下太平. Tradisi menyampaikan harapan akan cuaca baik, panen, kedamaian, dan kebersamaan.",
+      "asal_usul": "Tradisi lisan warga menyebut leluhur desa membuat naga sejak masa Zhou. Namun, sumber media membedakan kisah turun-temurun itu dari bukti tertulis: catatan tertulis mengenai naga disebut muncul lebih dari 700 tahun lalu; prasasti dari masa Qing akhir juga masih disimpan. Tahun pendirian persis belum dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "九十九节长龙长约三百九十九米。",
+          "pinyin": "jiǔ shí jiǔ jié cháng lóng cháng yuē sān bǎi jiǔ shí jiǔ mǐ",
+          "arti": "Naga 99 bagian itu panjangnya sekitar 399 meter."
+        },
+        {
+          "hanzi": "村民一起舞动长龙。",
+          "pinyin": "cūn mín yì qǐ wǔ dòng cháng lóng",
+          "arti": "Warga bersama-sama menggerakkan naga panjang."
+        },
+        {
+          "hanzi": "舞龙寄托丰收的愿望。",
+          "pinyin": "wǔ lóng jì tuō fēng shōu de yuàn wàng",
+          "arti": "Tarian naga menyampaikan harapan panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "叟里元村",
+          "pinyin": "sǒu lǐ yuán cūn",
+          "arti": "Desa Souliyuan, tempat asal tradisi"
+        },
+        {
+          "hanzi": "龙身",
+          "pinyin": "lóng shēn",
+          "arti": "bagian badan naga"
+        },
+        {
+          "hanzi": "风调雨顺",
+          "pinyin": "fēng tiáo yǔ shùn",
+          "arti": "cuaca dan hujan yang mendukung pertanian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah Shaoguan mencantumkan proyek ini untuk Nanxiong. China News Service pada 2025 menyebut 99 bagian, panjang sekitar 399 meter, dan harapan cuaca baik serta panen. Sumber lokal menyebut penampilan pada 春节 dan 七夕; karena jadwal tidak menetapkan satu tanggal lunar tetap bagi keseluruhan praktik, tanggal_lunar null. Asal-usul sejak Zhou adalah tradisi lisan, bukan tanggal sejarah terverifikasi.",
+      "catatan_bunyi": "九十九 jiǔ shí jiǔ; 节 jié. 风调雨顺 fēng tiáo yǔ shùn adalah ungkapan harapan cuaca dan hujan yang sesuai.",
+      "sumber": [
+        "https://www.sg.gov.cn/zw/sgszfgb/202512/content/post_2809946.html",
+        "https://www.chinanews.com/tp/2025/01-29/10361400.shtml",
+        "https://news.dayoo.com/guangdong/202402/12/139996_54629888.htm",
+        "https://epaper.nfnews.com/nfdaily/html/202512/03/content_10155246.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Shaoguan: daftar proyek kota gelombang ke-10, Nanxiong.",
+        "China News Service: dokumentasi arak-arakan, 99 bagian, panjang 399 meter.",
+        "Guangzhou Daily: asal desa dan makna doa.",
+        "Nanfang Daily: penampilan saat 春节 dan 七夕."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer mengaitkan pembuatan naga dengan masa Zhou dan kisah 康王神 serta 龙神 yang menolong warga menghadapi bencana pertanian. Ini legenda setempat. Catatan tertulis lebih dari 700 tahun tidak membuktikan bentuk 99 bagian saat ini sudah ada sejak masa Zhou.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作和维护龙身",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — merawat rangkaian badan naga."
+        },
+        {
+          "kegiatan": "村民合力抬舞长龙",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — warga mengangkat dan menggerakkan naga."
+        },
+        {
+          "kegiatan": "春节期间巡游",
+          "daerah": "广东省韶关市南雄市珠玑镇及珠玑古巷 — arak-arakan saat Tahun Baru Imlek."
+        },
+        {
+          "kegiatan": "七夕期间舞龙祈愿",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — pertunjukan yang dikaitkan sumber lokal dengan Qixi."
+        },
+        {
+          "kegiatan": "摆出天下太平造型",
+          "daerah": "广东省韶关市南雄市 — membentuk susunan naga sebagai harapan kedamaian."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Gerak naga yang sangat panjang membutuhkan koordinasi banyak warga; komunitas memaknainya sebagai persatuan, saling membantu, rasa syukur, dan harapan panen baik.",
+      "variasi_daerah": "Khusus Desa Souliyuan, Zhuji, Nanxiong. Naga 99 bagian dan sekitar 399 meter adalah ciri proyek lokal, bukan bentuk umum semua tarian naga Guangdong."
+    },
+    {
+      "id": "FT-513",
+      "kategori": "FT",
+      "hanzi": "亚婆髻（云髻山）传说",
+      "hanzi_tradisional": "亞婆髻（雲髻山）傳說",
+      "pinyin": "yà pó jì yún jì shān chuán shuō",
+      "arti_harfiah": "Legenda Yapoji (Gunung Yunjishan).",
+      "makna": "Merujuk cerita dan penjelasan rakyat terkait nama Gunung Yunjishan di Xinfeng, Shaoguan. Pemerintah daerah menjelaskan puncak utama tampak seperti sanggul perempuan tua Hakka; karena itu masyarakat menyebutnya 亚婆髻, sedangkan nama gunung adalah 云髻山. Sumber resmi mengonfirmasi penjelasan toponim berbasis bentuk gunung, tetapi belum memuat satu versi legenda panjang yang dapat dipastikan.",
+      "asal_usul": "Penjelasan yang didukung pemerintah daerah ialah hubungan visual puncak gunung dengan sanggul perempuan tua. 亚婆 merupakan sebutan dialektal Hakka untuk nenek/perempuan tua, sedangkan 髻 berarti sanggul. Cerita tambahan tidak digabungkan menjadi sejarah faktual karena sumbernya belum cukup kuat.",
+      "contoh": [
+        {
+          "hanzi": "云髻山位于新丰县。",
+          "pinyin": "yún jì shān wèi yú xīn fēng xiàn",
+          "arti": "Gunung Yunjishan terletak di Kabupaten Xinfeng."
+        },
+        {
+          "hanzi": "山峰看起来像老人的发髻。",
+          "pinyin": "shān fēng kàn qǐ lái xiàng lǎo rén de fà jì",
+          "arti": "Puncak gunung tampak seperti sanggul orang tua."
+        },
+        {
+          "hanzi": "当地人称它为亚婆髻。",
+          "pinyin": "dāng dì rén chēng tā wéi yà pó jì",
+          "arti": "Penduduk setempat menyebutnya Yapoji."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "云髻山",
+          "pinyin": "yún jì shān",
+          "arti": "nama gunung lokasi cerita"
+        },
+        {
+          "hanzi": "亚婆髻",
+          "pinyin": "yà pó jì",
+          "arti": "sebutan lokal yang merujuk pada sanggul perempuan tua"
+        },
+        {
+          "hanzi": "地名传说",
+          "pinyin": "dì míng chuán shuō",
+          "arti": "cerita rakyat tentang asal nama tempat"
+        }
+      ],
+      "tema": [
+        "alam",
+        "cerita_rakyat",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah Shaoguan menjelaskan bahwa puncak utama 云髻山 menyerupai sanggul perempuan tua Hakka, yang melahirkan sebutan 亚婆髻. Sumber mendukung penjelasan nama dan geografi, bukan seluruh versi legenda. Tidak ditambahkan tokoh atau peristiwa yang tidak terverifikasi; tidak ada tanggal perayaan yang relevan.",
+      "catatan_bunyi": "亚婆髻 yà pó jì; 云髻山 yún jì shān. 髻 jì berarti sanggul.",
+      "sumber": [
+        "https://www.sg.gov.cn/zw/sgszfgb/202512/content/post_2809946.html",
+        "https://www.sg.gov.cn/sgly/yzsg/ysws/content/post_2615317.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Shaoguan: daftar proyek kota gelombang ke-10, kategori sastra rakyat, Xinfeng.",
+        "Pemerintah Shaoguan dan Kantor Sejarah Daerah: lokasi, geografi, dan penjelasan bentuk puncak."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Penjelasan rakyat yang terdokumentasi menghubungkan bentuk puncak dengan sanggul perempuan tua Hakka. Sumber resmi tidak mengonfirmasi satu tokoh atau kejadian historis sebagai asal legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "讲述云髻山地名来历",
+          "daerah": "广东省韶关市新丰县云髻山 — menjelaskan asal sebutan lokal."
+        },
+        {
+          "kegiatan": "观察主峰和山形",
+          "daerah": "广东省韶关市新丰县云髻山 — mengamati bentuk puncak."
+        },
+        {
+          "kegiatan": "传讲客家地方故事",
+          "daerah": "广东省韶关市新丰县 — meneruskan cerita lokal."
+        },
+        {
+          "kegiatan": "游览云髻山自然保护区",
+          "daerah": "广东省韶关市新丰县 — mengunjungi kawasan alam."
+        },
+        {
+          "kegiatan": "介绍亚婆髻这一地方称呼",
+          "daerah": "广东省韶关市新丰县 — memperkenalkan sebutan setempat."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penamaan berdasarkan bentuk lanskap memperlihatkan cara masyarakat menghubungkan alam dengan pengalaman dan kosakata lokal; sebutan itu menyimpan jejak bahasa Hakka.",
+      "variasi_daerah": "Sebutan lokal untuk 云髻山 di Xinfeng, Shaoguan; tidak digeneralisasi sebagai pola penamaan semua gunung Hakka."
+    },
+    {
+      "id": "FT-514",
+      "kategori": "FT",
+      "hanzi": "黎族传统纺染织绣技艺",
+      "hanzi_tradisional": "黎族傳統紡染織繡技藝",
+      "pinyin": "lí zú chuán tǒng fǎng rǎn zhī xiù jì yì",
+      "arti_harfiah": "Teknik tradisional memintal, mewarnai, menenun, dan menyulam masyarakat Li.",
+      "makna": "Sistem kerajinan tekstil masyarakat Li di Hainan yang mencakup empat kelompok proses: pemintalan serat, pewarnaan, penenunan, dan penyulaman. Bahan meliputi kapas, rami, dan serat alami lain. Teknik yang dikenal antara lain pencelupan ikat benang lungsin, sulaman dua sisi, dan tenun motif satu sisi. Tekstil yang dihasilkan dikenal sebagai 黎锦 (Lijin).",
+      "asal_usul": "Teknik berkembang melalui pemanfaatan serat dan pewarna alami serta pewarisan keterampilan antargenerasi. UNESCO mencatat pembelajaran sejak usia muda melalui demonstrasi dan pengajaran keluarga. Pada 2009 unsur ini masuk Daftar Pelindungan Mendesak; pada 2024 dipindahkan ke Daftar Representatif.",
+      "contoh": [
+        {
+          "hanzi": "黎族妇女学习传统纺织技艺。",
+          "pinyin": "lí zú fù nǚ xué xí chuán tǒng fǎng zhī jì yì",
+          "arti": "Perempuan Li mempelajari teknik tekstil tradisional."
+        },
+        {
+          "hanzi": "天然植物可以用来染线。",
+          "pinyin": "tiān rán zhí wù kě yǐ yòng lái rǎn xiàn",
+          "arti": "Tumbuhan alami dapat digunakan untuk mewarnai benang."
+        },
+        {
+          "hanzi": "黎锦图案记录民族文化。",
+          "pinyin": "lí jǐn tú àn jì lù mín zú wén huà",
+          "arti": "Motif Lijin merekam budaya masyarakat Li."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "絣染",
+          "pinyin": "bīng rǎn",
+          "arti": "teknik mengikat benang sebelum pewarnaan dan penenunan"
+        },
+        {
+          "hanzi": "双面绣",
+          "pinyin": "shuāng miàn xiù",
+          "arti": "sulaman dengan motif pada dua sisi kain"
+        },
+        {
+          "hanzi": "踞腰织机",
+          "pinyin": "jù yāo zhī jī",
+          "arti": "alat tenun sandaran pinggang"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencatat unsur ini pada 2009 dalam Daftar Pelindungan Mendesak dan memindahkannya ke Daftar Representatif pada 2024. Empat proses utama adalah 纺、染、织、绣. Praktik dan motif dapat berbeda di antara lima kelompok dialek Li; tidak semua komunitas memiliki pola serta teknik seragam.",
+      "catatan_bunyi": "黎锦 lí jǐn adalah sebutan kolektif tekstil tradisional Li. 絣染 adalah istilah teknik ikat-celup benang; tidak semua kain Li dibuat dengan satu teknik.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/traditional-li-textile-techniques-spinning-dyeing-weaving-and-embroidering-02153",
+        "https://www.ihchina.cn/directory_details/11768",
+        "https://www.neac.gov.cn/seac/c103546/202305/1163439.shtml"
+      ],
+      "sumber_ref": [
+        "UNESCO: status pengakuan, sistem empat proses, dan teknik khusus.",
+        "中国非物质文化遗产网: bahan, proses, dan karakteristik tekstil Li.",
+        "Komisi Urusan Etnis Nasional: pewarisan keluarga dan fungsi motif."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda pendirian yang diperlukan untuk menjelaskan teknik ini. Motif dapat merekam cerita dan kepercayaan, tetapi tidak disederhanakan menjadi satu kisah asal-usul.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集和处理天然纤维",
+          "daerah": "海南省黎族聚居地区 — mengolah kapas, rami, dan serat alami."
+        },
+        {
+          "kegiatan": "手工纺纱",
+          "daerah": "海南省黎族聚居地区 — memintal serat menjadi benang."
+        },
+        {
+          "kegiatan": "使用植物染料染线",
+          "daerah": "海南省黎族聚居地区 — mewarnai benang dengan bahan alami."
+        },
+        {
+          "kegiatan": "使用踞腰织机织布",
+          "daerah": "海南省黎族聚居地区 — menenun dengan alat sandaran pinggang."
+        },
+        {
+          "kegiatan": "制作单面提花和双面绣",
+          "daerah": "海南省黎族聚居地区 — membentuk motif dengan tenun dan sulaman."
+        },
+        {
+          "kegiatan": "母亲向女儿传授纺织技艺",
+          "daerah": "海南省黎族聚居地区 — meneruskan keterampilan melalui praktik keluarga."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Motif tekstil merekam ingatan sejarah, cerita, kepercayaan, dan identitas kelompok; keterampilan ini menghubungkan pengetahuan ekologis dengan pembelajaran antargenerasi.",
+      "variasi_daerah": "Teknik dan motif dapat menunjukkan perbedaan kelompok dialek Ha, Qi, Meifu, Run, dan Sai di Hainan; tidak semua kelompok memakai kombinasi yang identik."
+    },
+    {
+      "id": "FT-515",
+      "kategori": "FT",
+      "hanzi": "赫哲族伊玛堪",
+      "hanzi_tradisional": "赫哲族伊瑪堪",
+      "pinyin": "hè zhé zú yī mǎ kān",
+      "arti_harfiah": "Tradisi penceritaan Yimakan masyarakat Hezhen.",
+      "makna": "Tradisi lisan masyarakat Hezhen di timur laut Tiongkok. Penutur menggunakan bahasa Hezhen dan memadukan prosa dengan bagian berirama/nyanyian, umumnya tanpa alat musik. Kisah mencakup pahlawan, persekutuan dan konflik antarkelompok, kehidupan berburu dan menangkap ikan, adat, etika, serta pengetahuan tradisional. Tradisi ini penting bagi pemeliharaan bahasa dan ingatan kolektif.",
+      "asal_usul": "Yimakan diwariskan lisan dari generasi ke generasi. UNESCO dan sumber pemerintah mencatat tradisi ini hidup lama di kawasan tiga sungai timur laut Tiongkok. Pada 2011 masuk Daftar Pelindungan Mendesak; pada 11 Desember 2025 dipindahkan ke Daftar Representatif, dan program pelindungannya dipilih sebagai praktik unggulan.",
+      "contoh": [
+        {
+          "hanzi": "赫哲族用伊玛堪讲述历史。",
+          "pinyin": "hè zhé zú yòng yī mǎ kān jiǎng shù lì shǐ",
+          "arti": "Masyarakat Hezhen menggunakan Yimakan untuk menceritakan sejarah."
+        },
+        {
+          "hanzi": "讲述者边说边唱。",
+          "pinyin": "jiǎng shù zhě biān shuō biān chàng",
+          "arti": "Penutur bercerita sambil bernyanyi."
+        },
+        {
+          "hanzi": "伊玛堪保存渔猎知识。",
+          "pinyin": "yī mǎ kān bǎo cún yú liè zhī shí",
+          "arti": "Yimakan melestarikan pengetahuan menangkap ikan dan berburu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "说唱",
+          "pinyin": "shuō chàng",
+          "arti": "penceritaan yang memadukan tuturan dan nyanyian"
+        },
+        {
+          "hanzi": "口头传统",
+          "pinyin": "kǒu tóu chuán tǒng",
+          "arti": "tradisi yang diwariskan melalui penuturan lisan"
+        },
+        {
+          "hanzi": "渔猎文化",
+          "pinyin": "yú liè wén huà",
+          "arti": "kebudayaan menangkap ikan dan berburu"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "bahasa_permainan_kata",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO dan Kementerian Kebudayaan Tiongkok menyatakan Yimakan dipindahkan ke Daftar Representatif pada 11 Desember 2025. Penceritaan menggunakan bahasa Hezhen, memadukan prosa dan bagian berirama/nyanyian, umumnya tanpa alat musik. Statistik penutur lama tidak dipakai sebagai jumlah penutur terkini.",
+      "catatan_bunyi": "伊玛堪 yī mǎ kān adalah nama tradisi dalam bahasa Mandarin, bukan terjemahan harfiah bahasa Hezhen. 说唱 shuō chàng memadukan tuturan dan nyanyian.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/hezhen-yimakan-storytelling-02224",
+        "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/jiaodianxinwen/202512/t20251211_963662.html",
+        "https://www.neac.gov.cn/seac/c103546/202305/1163445.shtml",
+        "https://wlt.hlj.gov.cn/wlt/c115580/202301/c00_31515888.shtml"
+      ],
+      "sumber_ref": [
+        "UNESCO: pengakuan 2025 pada Daftar Representatif dan program pelindungan.",
+        "Kementerian Kebudayaan Tiongkok: keputusan 11 Desember 2025 dan fungsi tradisi.",
+        "Komisi Urusan Etnis Nasional: bentuk cerita, tema, bahasa, dan transmisi.",
+        "Departemen Kebudayaan dan Pariwisata Heilongjiang: bentuk pertunjukan dan repertoar."
+      ],
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Repertoar memuat kisah heroik dan narasi tradisional Hezhen; episode tersebut merupakan isi tradisi lisan, bukan bukti bahwa setiap kisah menggambarkan peristiwa sejarah yang diverifikasi independen.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "用赫哲语讲述故事",
+          "daerah": "黑龙江省赫哲族聚居地区 — menyampaikan kisah dalam bahasa Hezhen."
+        },
+        {
+          "kegiatan": "交替使用散文和韵文",
+          "daerah": "黑龙江省赫哲族聚居地区 — berganti antara prosa dan bagian berirama."
+        },
+        {
+          "kegiatan": "不使用乐器进行说唱",
+          "daerah": "黑龙江省赫哲族聚居地区 — bercerita dan bernyanyi tanpa alat musik."
+        },
+        {
+          "kegiatan": "传讲英雄莫日根故事",
+          "daerah": "黑龙江省赫哲族聚居地区 — membawakan kisah pahlawan Mergen."
+        },
+        {
+          "kegiatan": "师徒和家庭传承曲目",
+          "daerah": "黑龙江省同江市、饶河县等赫哲族聚居地区 — meneruskan repertoar melalui guru-murid dan keluarga."
+        },
+        {
+          "kegiatan": "在学校和社区开展传承活动",
+          "daerah": "黑龙江省赫哲族聚居地区 — memperkenalkan bahasa dan tradisi melalui pendidikan dan komunitas."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Yimakan menyimpan pengetahuan tentang sejarah, etika, adat, serta hubungan masyarakat dengan lingkungan perairan dan hutan. Fungsinya mencakup hiburan, pendidikan, dan pemeliharaan bahasa serta identitas kolektif.",
+      "variasi_daerah": "Tradisi hidup di beberapa komunitas Hezhen di Heilongjiang, termasuk Tongjiang dan Raohe. Repertoar, dialek, dan gaya penuturan dapat berbeda antarpelaku dan komunitas."
+    }
+  ]
+}
