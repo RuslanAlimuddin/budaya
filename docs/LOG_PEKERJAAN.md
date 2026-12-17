@@ -718,4 +718,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Sumber utama: Pemerintah Provinsi Fujian; Pemerintah Kota Sanming; Platform Layanan Standar Nasional Tiongkok untuk DB3502/T 045.3—2019; Xinhua/Fuzhou News; Fujian Daily; Jian'ou News; Xiamen Daily/Xiamen News; Southeast Net.
 - File batch dibuat pada commit `0489c1b931e5fde98c8ec8ead06c7a5afb3de8cc`. Log ini mencatat perubahan pada cabang kerja saja.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
-- Status: **Batch 100 dibuat; menunggu verifikasi ulang pasca-unggah.**
+- Verifikasi pasca-unggah: file diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-496–FT-500, 24 field per entri, tiga contoh, tiga kata kunci, dan lima kegiatan/adat per entri terkonfirmasi. Blob SHA final: `32d6a93b9ed8ef2b4e99c31f79e3c24b25bb3271`.
+- Status: **Batch 100 selesai dibuat dan diverifikasi di cabang kerja.**
