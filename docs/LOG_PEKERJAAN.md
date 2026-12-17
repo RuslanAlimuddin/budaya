@@ -822,3 +822,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan struktur sebelum unggah: lima ID berurutan FT-546–FT-550; setiap entri memiliki tepat 24 field umum, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema dipilih dari taksonomi resmi Bagian 3.
 - Tidak ada perubahan pada main, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo mandarin_app.
 - Status: file batch dibuat pada cabang kerja; verifikasi pasca-unggah dilakukan setelah log diperbarui.
+- Verifikasi pasca-unggah: file batch diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-546–FT-550, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan/adat per entri, serta kesesuaian jumlah Hanzi dengan jumlah suku kata pinyin pada judul, contoh, dan kata kunci telah diperiksa. Log juga diambil ulang dan catatan Batch 110 terkonfirmasi. Blob SHA batch: 33fe42831ccbf71462950e8f795b9d2d1a732fa9.
+- Status: **Batch 110 selesai dibuat dan diverifikasi di branch kerja.**
