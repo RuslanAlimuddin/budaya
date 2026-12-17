@@ -931,3 +931,16 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-595 蒙自过桥米线制作技艺 — teknik pembuatan dan penyajian mi beras Guoqiao, Mengzi, Yunnan.
 - Sumber utama adalah halaman proyek resmi 中国非物质文化遗产网. Legenda asal-usul Guoqiao Mixian dipisahkan secara eksplisit dari fakta sejarah.
 - Validasi struktur: kelima entri memiliki 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan/konteks kuliner. Pemeriksaan jumlah Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan lulus untuk seluruh entri.
+
+
+## 2026-12-17 — FT Batch 120 (FT-596–FT-600) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_120_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-596 泥塑（天津泥人张） — seni patung tanah liat berwarna tradisi Tianjin Niren Zhang.
+- FT-597 宣笔制作技艺 — teknik pembuatan kuas tulis Xuan, Xuancheng, Anhui.
+- FT-598 徽墨制作技艺 — teknik pembuatan tinta batang Huizhou, terutama Shexian dan Jixi, Anhui; dibedakan dari tinta cair Yidege FT-593.
+- FT-599 藏族造纸技艺 — teknik pembuatan kertas tradisional Tibet dengan bahan tumbuhan setempat.
+- FT-600 苏绣 — tradisi sulaman Suzhou, Jiangsu; dibedakan dari sulaman Hakka FT-511 dan sulaman Miao FT-552.
+- Sumber utama kelima entri adalah halaman proyek resmi 中国非物质文化遗产网. Sumber pemerintah daerah digunakan untuk konteks makanan dan lokasi. Kelima entri merupakan tradisi seni/kerajinan, bukan festival dengan tanggal tetap; kedua field tanggal bernilai null.
+- Setiap entri memuat 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan daerah. Validasi jumlah karakter Hanzi dan suku kata Pinyin untuk judul, contoh, kata kunci, dan makanan dijalankan sebelum unggah.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah menyusul.
