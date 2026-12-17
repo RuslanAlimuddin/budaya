@@ -1,0 +1,451 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-536",
+      "kategori": "FT",
+      "hanzi": "京剧",
+      "hanzi_tradisional": "京劇",
+      "pinyin": "jīng jù",
+      "arti_harfiah": "Opera ibu kota.",
+      "makna": "京剧 (Jīngjù), dikenal dalam bahasa Indonesia sebagai Opera Beijing, adalah seni pertunjukan yang memadukan nyanyian, pelafalan dialog, akting, dan gerak bela diri. Pertunjukannya menggunakan gerak simbolis yang teratur, kostum khas, rias wajah berpola, serta iringan musik yang membentuk suasana dan karakter.",
+      "asal_usul": "UNESCO mendeskripsikan Peking opera sebagai seni pertunjukan yang tersebar luas di Tiongkok dengan pusat pertunjukan utama di Beijing, Tianjin, dan Shanghai. Bahasa pertunjukannya terutama dialek Beijing. Tradisi ini berkembang melalui proses sejarah dan pewarisan antargenerasi; entri ini tidak menetapkan seorang pencipta tunggal.",
+      "contoh": [
+        {
+          "hanzi": "京剧融合唱念做打。",
+          "pinyin": "jīng jù róng hé chàng niàn zuò dǎ",
+          "arti": "Opera Beijing memadukan nyanyian, pelafalan, akting, dan bela diri."
+        },
+        {
+          "hanzi": "演员穿着华丽的戏服。",
+          "pinyin": "yǎn yuán chuān zhuó huá lì de xì fú",
+          "arti": "Para aktor mengenakan kostum panggung yang indah."
+        },
+        {
+          "hanzi": "锣鼓帮助表现舞台气氛。",
+          "pinyin": "luó gǔ bāng zhù biǎo xiàn wǔ tái qì fēn",
+          "arti": "Gong dan genderang membantu membentuk suasana panggung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "脸谱",
+          "pinyin": "liǎn pǔ",
+          "arti": "pola rias wajah opera"
+        },
+        {
+          "hanzi": "京胡",
+          "pinyin": "jīng hú",
+          "arti": "alat musik gesek jinghu"
+        },
+        {
+          "hanzi": "唱腔",
+          "pinyin": "chàng qiāng",
+          "arti": "gaya atau melodi nyanyian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Peking opera pada 2010 dalam Representative List. Pertunjukan menggabungkan nyanyian, pelafalan, akting, dan bela diri; pusat pertunjukan yang disebut UNESCO ialah Beijing, Tianjin, dan Shanghai. Opera sipil lebih menonjolkan alat musik gesek dan tiup, sedangkan adegan militer menggunakan perkusi. Gerak mata, tangan, tubuh, dan kaki mengikuti konvensi simbolis. Pewarisan berlangsung melalui pelatihan guru-murid.",
+      "catatan_bunyi": "京剧 jīngjù dibaca dua suku kata. 唱念做打 chàng-niàn-zuò-dǎ merangkum empat ranah keterampilan pertunjukan: bernyanyi, melafalkan, berakting, dan bela diri.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/peking-opera-00418",
+        "https://ich.unesco.org/en/Decisions/5.COM/6.7"
+      ],
+      "sumber_ref": [
+        "UNESCO: unsur pertunjukan, pusat persebaran, bahasa, musik, kostum, rias, dan pewarisan; pencantuman 2010.",
+        "UNESCO: keputusan pencantuman Peking opera pada Representative List."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda pendirian tunggal. Penjelasan asal-usul dibatasi pada sejarah perkembangan seni pertunjukan dan pusat komunitas yang didokumentasikan UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "学习京剧唱腔",
+          "daerah": "北京市 — mempelajari gaya nyanyian Opera Beijing."
+        },
+        {
+          "kegiatan": "练习戏曲身段",
+          "daerah": "天津市 — melatih gerak tubuh simbolis dalam opera."
+        },
+        {
+          "kegiatan": "排演传统剧目",
+          "daerah": "上海市 — berlatih dan mementaskan repertoar tradisional."
+        },
+        {
+          "kegiatan": "学习京剧脸谱",
+          "daerah": "北京市 — mempelajari pola rias wajah dan maknanya."
+        },
+        {
+          "kegiatan": "师徒传授表演技巧",
+          "daerah": "中国各地京剧院团 — pewarisan keterampilan melalui hubungan guru dan murid."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Konvensi gerak, musik, kostum, dan rias menyampaikan identitas tokoh serta nilai cerita kepada penonton. Repertoar dapat mengangkat sejarah, politik, masyarakat, dan kehidupan sehari-hari; fungsi pertunjukan mencakup hiburan sekaligus penyampaian pengetahuan.",
+      "variasi_daerah": "Beijing, Tianjin, dan Shanghai merupakan pusat pertunjukan yang disebut UNESCO. Sekolah atau gaya pemeranan, repertoar, dan kebiasaan kelompok opera dapat berbeda, meskipun berbagi kerangka konvensi Peking opera."
+    },
+    {
+      "id": "FT-537",
+      "kategori": "FT",
+      "hanzi": "中国蚕桑丝织技艺",
+      "hanzi_tradisional": "中國蠶桑絲織技藝",
+      "pinyin": "zhōng guó cán sāng sī zhī jì yì",
+      "arti_harfiah": "Teknik pemeliharaan ulat sutra, murbei, dan penenunan sutra Tiongkok.",
+      "makna": "Tradisi pemeliharaan ulat sutra dan kerajinan sutra Tiongkok mencakup penanaman pohon murbei, pemeliharaan ulat sutra, penguraian filamen dari kokon, pemintalan benang, perancangan, dan penenunan kain. Keterampilan ini diwariskan dalam keluarga serta melalui sistem magang dan kelompok perajin.",
+      "asal_usul": "UNESCO mencatat pusat tradisi ini di Provinsi Zhejiang dan Jiangsu dekat Shanghai serta di Sichuan dekat Chengdu. Pembuatan sutra memiliki sejarah panjang dan secara tradisional berperan penting dalam ekonomi pedesaan, termasuk pekerjaan perempuan. Sumber UNESCO menguraikan rangkaian praktik dan pewarisannya, bukan satu titik awal atau pencipta tunggal.",
+      "contoh": [
+        {
+          "hanzi": "养蚕需要新鲜桑叶。",
+          "pinyin": "yǎng cán xū yào xīn xiān sāng yè",
+          "arti": "Memelihara ulat sutra membutuhkan daun murbei segar."
+        },
+        {
+          "hanzi": "工匠从蚕茧中抽丝。",
+          "pinyin": "gōng jiàng cóng cán jiǎn zhōng chōu sī",
+          "arti": "Perajin mengurai benang dari kokon ulat sutra."
+        },
+        {
+          "hanzi": "丝织品需要精细的工艺。",
+          "pinyin": "sī zhī pǐn xū yào jīng xì de gōng yì",
+          "arti": "Kain sutra membutuhkan keterampilan yang teliti."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "桑树",
+          "pinyin": "sāng shù",
+          "arti": "pohon murbei"
+        },
+        {
+          "hanzi": "蚕茧",
+          "pinyin": "cán jiǎn",
+          "arti": "kokon ulat sutra"
+        },
+        {
+          "hanzi": "丝线",
+          "pinyin": "sī xiàn",
+          "arti": "benang sutra"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "budaya_tradisi",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Sericulture and silk craftsmanship of China pada 2009. Rantai keterampilan mencakup penanaman murbei, pemeliharaan ulat, penguraian sutra, pembuatan benang, desain, dan penenunan. UNESCO juga mendokumentasikan hubungan ekologis tradisional antara kolam ikan, limbah ulat, lumpur kolam, pohon murbei, dan pakan ulat. Tradisi perayaan Dewi Ulat Sutra dan Festival Bunga Ulat Sutra disebut dalam konteks komunitas tertentu; praktiknya tidak boleh dianggap seragam di semua wilayah.",
+      "catatan_bunyi": "蚕桑 cánsāng menggabungkan 蚕 cán (ulat sutra) dan 桑 sāng (murbei). 丝织 sīzhī berarti menenun sutra; 技艺 jìyì berarti keterampilan atau teknik.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/sericulture-and-silk-craftsmanship-of-china-00197",
+        "https://ich.unesco.org/en/decisions/4.COM/13.22"
+      ],
+      "sumber_ref": [
+        "UNESCO: wilayah, tahapan produksi sutra, pewarisan keluarga dan magang, relasi ekologis, dan praktik perayaan; pencantuman 2009.",
+        "UNESCO: keputusan pencantuman dan kriteria pengakuan tradisi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "UNESCO mencatat pertunjukan kisah Dewi Ulat Sutra sebagai praktik ritual komunitas tertentu untuk memohon perlindungan dan hasil panen baik. Keterangan ini diperlakukan sebagai tradisi kepercayaan yang didokumentasikan, bukan fakta sejarah tentang asal mula budidaya sutra.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "种植桑树并采摘桑叶",
+          "daerah": "浙江省 — menanam pohon murbei dan memetik daunnya."
+        },
+        {
+          "kegiatan": "饲养家蚕",
+          "daerah": "江苏省 — memelihara ulat sutra."
+        },
+        {
+          "kegiatan": "缫丝和制作丝线",
+          "daerah": "浙江省及江苏省 — mengurai kokon dan membuat benang sutra."
+        },
+        {
+          "kegiatan": "设计和织造丝绸",
+          "daerah": "四川省成都市周边 — merancang dan menenun kain sutra."
+        },
+        {
+          "kegiatan": "举行蚕花节相关祭献",
+          "daerah": "浙江省部分养蚕社区 — melakukan persembahan dalam tradisi Festival Bunga Ulat Sutra."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Siklus hidup ulat sutra dipahami dalam tradisi setempat sebagai lambang kehidupan, kematian, dan kelahiran kembali. Rangkaian kerja yang saling bergantung juga memperlihatkan hubungan antara manusia, tanaman, hewan, air, dan lingkungan.",
+      "variasi_daerah": "UNESCO menyoroti Zhejiang, Jiangsu, dan Sichuan. Bahan, jenis kain, teknik pemeliharaan, pembagian kerja, serta ritual yang menyertai kegiatan dapat berbeda menurut komunitas; festival dan persembahan tidak dilakukan secara seragam di seluruh kawasan."
+    },
+    {
+      "id": "FT-538",
+      "kategori": "FT",
+      "hanzi": "中国传统木结构营造技艺",
+      "hanzi_tradisional": "中國傳統木結構營造技藝",
+      "pinyin": "zhōng guó chuán tǒng mù jié gòu yíng zào jì yì",
+      "arti_harfiah": "Teknik pembangunan struktur kayu tradisional Tiongkok.",
+      "makna": "Keterampilan arsitektur tradisional Tiongkok untuk membangun struktur berkerangka kayu. Tiang, balok, gording, ambang, dan kelompok penyangga disatukan dengan sambungan pasak-tanggam (榫卯). Keahlian terkait juga meliputi ukiran kayu dekoratif, pemasangan genteng, pekerjaan batu, dan pengecatan hias.",
+      "asal_usul": "UNESCO mencatat bahwa bangunan berkerangka kayu merupakan bagian penting lanskap arsitektur di berbagai wilayah Tiongkok. Komponen sering dibuat terlebih dahulu lalu dirakit di lokasi. Teknik konstruksi dan dekorasi diwariskan dari ahli kepada murid melalui penjelasan lisan dan praktik langsung; tidak ada satu daerah atau tokoh yang dinyatakan sebagai pencipta seluruh tradisi.",
+      "contoh": [
+        {
+          "hanzi": "木匠使用榫卯连接木材。",
+          "pinyin": "mù jiàng shǐ yòng sǔn mǎo lián jiē mù cái",
+          "arti": "Tukang kayu menggunakan sambungan pasak-tanggam untuk menyatukan kayu."
+        },
+        {
+          "hanzi": "木结构建筑需要精确测量。",
+          "pinyin": "mù jié gòu jiàn zhù xū yào jīng què cè liáng",
+          "arti": "Bangunan berstruktur kayu memerlukan pengukuran yang tepat."
+        },
+        {
+          "hanzi": "师傅教徒弟传统营造技艺。",
+          "pinyin": "shī fu jiāo tú dì chuán tǒng yíng zào jì yì",
+          "arti": "Ahli mengajarkan teknik pembangunan tradisional kepada murid."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "榫卯",
+          "pinyin": "sǔn mǎo",
+          "arti": "sambungan pasak dan tanggam"
+        },
+        {
+          "hanzi": "木梁",
+          "pinyin": "mù liáng",
+          "arti": "balok kayu"
+        },
+        {
+          "hanzi": "斗拱",
+          "pinyin": "dǒu gǒng",
+          "arti": "susunan penyangga/braket kayu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Chinese traditional architectural craftsmanship for timber-framed structures pada 2009. Sambungan tanggam memungkinkan kerangka yang fleksibel dan relatif tahan terhadap guncangan gempa. Komponen dapat dipersiapkan sebelum dipasang di lokasi. UNESCO memasukkan pula pekerjaan dekoratif, atap genteng, batu, dan pengecatan sebagai bagian dari keterampilan arsitektur ini. Entri ini membahas bangunan berkerangka kayu, bukan teknik khusus jembatan kayu pada FT-530.",
+      "catatan_bunyi": "木结构 mù jiégòu berarti struktur kayu. 榫卯 sǔnmǎo adalah sistem sambungan kayu; 斗拱 dǒugǒng merujuk pada susunan braket penyangga yang menjadi unsur khas arsitektur kayu tradisional.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-traditional-architectural-craftsmanship-for-timber-framed-structures-00223",
+        "https://ich.unesco.org/en/Decisions/4.COM/13.10"
+      ],
+      "sumber_ref": [
+        "UNESCO: komponen kerangka, sambungan tanggam, perakitan, keterampilan dekoratif, dan pewarisan; pencantuman 2009.",
+        "UNESCO: keputusan pencantuman dan uraian signifikansi tradisi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda pendirian. Asal-usul dijelaskan sebagai perkembangan panjang praktik pertukangan dan arsitektur kayu yang diwariskan lintas generasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作木柱和木梁",
+          "daerah": "中国各地传统木作工坊 — membuat tiang dan balok kayu."
+        },
+        {
+          "kegiatan": "加工榫卯接合部",
+          "daerah": "中国各地传统木作工坊 — membentuk bagian sambungan pasak-tanggam."
+        },
+        {
+          "kegiatan": "现场组装木构架",
+          "daerah": "中国各地传统木结构建筑工地 — merakit kerangka kayu di lokasi."
+        },
+        {
+          "kegiatan": "修复传统木结构建筑",
+          "daerah": "中国各地古建筑保护项目 — memperbaiki bangunan tradisional berstruktur kayu."
+        },
+        {
+          "kegiatan": "传授木作和装饰技艺",
+          "daerah": "中国各地传统建筑师徒群体 — mewariskan keterampilan pertukangan dan dekorasi."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kerangka kayu dan sambungannya mencerminkan pengetahuan teknis yang mengutamakan keseimbangan, kelenturan, dan keteraturan bagian. UNESCO juga mengaitkan keterampilan ini dengan pemahaman tradisional tentang alam dan hubungan antarmanusia; tafsirnya dapat berbeda menurut komunitas dan bangunan.",
+      "variasi_daerah": "Struktur kayu ditemukan luas di Tiongkok. Bentuk atap, susunan braket, dekorasi, jenis kayu, dan tata ruang berbeda menurut wilayah, periode, fungsi bangunan, serta tradisi tukang. Unsur-unsur itu tidak dapat disederhanakan menjadi satu gaya nasional yang seragam."
+    },
+    {
+      "id": "FT-539",
+      "kategori": "FT",
+      "hanzi": "中国水密隔舱福船制造技艺",
+      "hanzi_tradisional": "中國水密隔艙福船製造技藝",
+      "pinyin": "zhōng guó shuǐ mì gé cāng fú chuán zhì zào jì yì",
+      "arti_harfiah": "Teknik pembuatan kapal Fuchuan dengan sekat ruang kedap air Tiongkok.",
+      "makna": "Teknik pembuatan kapal kayu tradisional di Fujian yang membagi lambung kapal menjadi beberapa kompartemen kedap air. Jika satu atau dua ruang mengalami kebocoran, air laut tidak langsung memenuhi ruang lainnya. Pembangunan mengandalkan keterampilan pertukangan kapal, penyambungan papan, penyegelan celah, serta koordinasi banyak perajin di bawah arahan ahli utama.",
+      "asal_usul": "UNESCO mencatat teknologi sekat kedap air ini berkembang di Provinsi Fujian, Tiongkok selatan. Kapal dibuat terutama dari kayu kamper, pinus, dan cemara. Laporan UNESCO menyebut tradisi ini memiliki sejarah panjang dan ditransmisikan secara lisan dari ahli kepada murid serta dalam keluarga. Entri ini tidak menyamakan semua jenis kapal Fuchuan dengan satu teknik atau satu garis keturunan pembuat.",
+      "contoh": [
+        {
+          "hanzi": "福船的船舱彼此隔开。",
+          "pinyin": "fú chuán de chuán cāng bǐ cǐ gé kāi",
+          "arti": "Ruang-ruang kapal Fuchuan dipisahkan satu sama lain."
+        },
+        {
+          "hanzi": "水密隔舱可以减少进水风险。",
+          "pinyin": "shuǐ mì gé cāng kě yǐ jiǎn shǎo jìn shuǐ fēng xiǎn",
+          "arti": "Sekat kedap air dapat mengurangi risiko air masuk menyebar."
+        },
+        {
+          "hanzi": "师傅指导工匠建造木船。",
+          "pinyin": "shī fu zhǐ dǎo gōng jiàng jiàn zào mù chuán",
+          "arti": "Ahli membimbing perajin membangun kapal kayu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "船舱",
+          "pinyin": "chuán cāng",
+          "arti": "ruang kapal"
+        },
+        {
+          "hanzi": "隔舱板",
+          "pinyin": "gé cāng bǎn",
+          "arti": "papan sekat kompartemen"
+        },
+        {
+          "hanzi": "船匠",
+          "pinyin": "chuán jiàng",
+          "arti": "tukang atau perajin kapal"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "budaya_tradisi",
+        "kehati_hatian"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Watertight-bulkhead technology of Chinese junks pada 2010 dalam List of Intangible Cultural Heritage in Need of Urgent Safeguarding. Teknologi ini dikembangkan di Fujian. Papan lambung disambung dengan teknik rabbet dan celahnya disegel menggunakan serat rami, kapur, serta minyak tung. Kayu yang disebut UNESCO meliputi kamper, pinus, dan cemara. Komunitas juga menyelenggarakan upacara memohon keselamatan selama pembangunan dan sebelum peluncuran. UNESCO menyoroti ancaman berkurangnya kebutuhan kapal kayu dan jumlah ahli.",
+      "catatan_bunyi": "水密隔舱 shuǐmì gécāng berarti kompartemen kedap air. 福船 fúchuán adalah jenis kapal tradisional Fujian. 隔舱板 gécāngbǎn berarti papan sekat ruang kapal.",
+      "sumber": [
+        "https://ich.unesco.org/en/USL/watertight-bulkhead-technology-of-chinese-junks-00321",
+        "https://ich.unesco.org/en/Decisions/5.COM/5.2"
+      ],
+      "sumber_ref": [
+        "UNESCO: lokasi Fujian, fungsi kompartemen kedap air, bahan kapal, teknik penyambungan dan penyegelan, ritual, pewarisan, serta ancaman keberlanjutan.",
+        "UNESCO: keputusan pencantuman pada daftar pelindungan mendesak tahun 2010."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul. Laporan UNESCO menyebut teknologi ini telah lama dipraktikkan dan berkembang sepanjang sejarah pelayaran, tetapi entri ini tidak mengubah perkiraan sejarah tersebut menjadi tanggal penciptaan yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择并准备造船木材",
+          "daerah": "福建省沿海造船社区 — memilih dan menyiapkan kayu untuk kapal."
+        },
+        {
+          "kegiatan": "拼接船体木板",
+          "daerah": "福建省传统木船作坊 — menyambung papan lambung kapal."
+        },
+        {
+          "kegiatan": "安装水密隔舱板",
+          "daerah": "福建省传统木船作坊 — memasang papan sekat kedap air."
+        },
+        {
+          "kegiatan": "用传统材料填塞船板缝隙",
+          "daerah": "福建省沿海造船社区 — menyegel celah papan dengan bahan tradisional."
+        },
+        {
+          "kegiatan": "举行新船下水仪式",
+          "daerah": "福建省沿海造船社区 — mengadakan upacara peluncuran kapal baru."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Sekat kedap air menunjukkan pengetahuan praktis untuk mengelola risiko di laut dan melindungi awak serta muatan. Upacara pembangunan dan peluncuran yang dicatat UNESCO mengungkapkan harapan komunitas akan keselamatan pelayaran; praktik ritualnya dapat berbeda antarwilayah.",
+      "variasi_daerah": "Tradisi yang didaftarkan berpusat pada komunitas pembuat kapal di pesisir Fujian. Jenis kayu, ukuran kapal, susunan kompartemen, dan rincian pekerjaan dapat berbeda menurut galangan serta kebutuhan kapal. Teknik layar yang dibahas pada FT-500 merupakan bidang keterampilan berbeda."
+    },
+    {
+      "id": "FT-540",
+      "kategori": "FT",
+      "hanzi": "花儿",
+      "hanzi_tradisional": "花兒",
+      "pinyin": "huā ér",
+      "arti_harfiah": "Bunga; nama tradisi nyanyian rakyat Hua’er.",
+      "makna": "Hua’er adalah tradisi nyanyian rakyat yang dipraktikkan oleh sembilan kelompok etnis di Gansu, Qinghai, dan kawasan Tiongkok tengah-utara. Penyanyi mengambil melodi dari repertoar tradisional dan dapat menggubah lirik secara spontan menurut pola bait tertentu. Lagu mengungkapkan cinta, kerja pertanian, kehidupan sosial, dan kegembiraan bernyanyi.",
+      "asal_usul": "UNESCO mendokumentasikan Hua’er sebagai tradisi bersama lintas kelompok etnis di Gansu, Qinghai, dan wilayah Tiongkok tengah-utara. Repertoarnya memiliki nama yang merujuk pada kelompok etnis, kota, atau bunga. Tradisi ini dinyanyikan secara spontan dalam kehidupan sehari-hari maupun pada festival khusus; tidak ada satu pencipta atau tempat asal tunggal yang ditetapkan.",
+      "contoh": [
+        {
+          "hanzi": "花儿是西北地区的民歌。",
+          "pinyin": "huā ér shì xī běi dì qū de mín gē",
+          "arti": "Hua’er adalah nyanyian rakyat wilayah barat laut."
+        },
+        {
+          "hanzi": "歌手可以即兴编写歌词。",
+          "pinyin": "gē shǒu kě yǐ jí xìng biān xiě gē cí",
+          "arti": "Penyanyi dapat menggubah lirik secara spontan."
+        },
+        {
+          "hanzi": "人们在节日里唱花儿。",
+          "pinyin": "rén men zài jié rì lǐ chàng huā ér",
+          "arti": "Orang-orang menyanyikan Hua’er saat festival."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "民歌",
+          "pinyin": "mín gē",
+          "arti": "nyanyian rakyat"
+        },
+        {
+          "hanzi": "即兴",
+          "pinyin": "jí xìng",
+          "arti": "spontan atau improvisasi"
+        },
+        {
+          "hanzi": "歌会",
+          "pinyin": "gē huì",
+          "arti": "pertemuan atau festival nyanyian"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Hua’er pada 2009. Tradisi ini dimiliki bersama oleh sembilan kelompok etnis. Lirik diimprovisasi mengikuti aturan bentuk; contoh yang disebut UNESCO mencakup bait tiga, empat, lima, atau enam baris dengan tujuh suku kata per baris. Lagu dapat dinyanyikan saat bekerja di ladang atau bepergian, dan juga dalam lebih dari seratus festival Hua’er tahunan di provinsi terkait. Jumlah dan pola festival dapat berubah; ini bukan satu festival dengan satu tanggal tetap.",
+      "catatan_bunyi": "花儿 huā’ér adalah nama tradisi lagu, bukan sekadar frasa 'bunga'. Dalam nama lagu atau dialek setempat, pelafalan dan pelaguan dapat mengikuti kebiasaan komunitas.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/hua-er-00211",
+        "https://ich.unesco.org/en/Decisions/4.COM/13.16"
+      ],
+      "sumber_ref": [
+        "UNESCO: komunitas lintas sembilan kelompok etnis, wilayah, pola bait, tema lagu, praktik sehari-hari, festival, dan pencantuman 2009.",
+        "UNESCO: keputusan pencantuman Hua’er pada Representative List."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda pendirian. UNESCO menjelaskan repertoar dan praktik lintas komunitas, tetapi tidak menetapkan satu kisah asal-usul yang dapat dipastikan sebagai sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在田间劳动时唱花儿",
+          "daerah": "甘肃省农村社区 — menyanyikan Hua’er ketika bekerja di ladang."
+        },
+        {
+          "kegiatan": "旅途中即兴演唱",
+          "daerah": "青海省乡村及交通沿线社区 — bernyanyi spontan selama perjalanan."
+        },
+        {
+          "kegiatan": "参加传统花儿歌会",
+          "daerah": "甘肃省和青海省 — mengikuti pertemuan atau festival nyanyian Hua’er."
+        },
+        {
+          "kegiatan": "学习传统曲令和歌词格式",
+          "daerah": "甘肃省、青海省各族歌手群体 — mempelajari melodi tradisional dan pola lirik."
+        },
+        {
+          "kegiatan": "向年轻歌手传授唱法",
+          "daerah": "甘肃省和青海省民歌传承社群 — mengajarkan teknik nyanyian kepada generasi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Hua’er menjadi sarana mengungkapkan perasaan pribadi dalam ruang sosial, merekam perubahan masyarakat secara lisan, serta mempertemukan kelompok etnis melalui pertukaran budaya. Lagu tidak hanya berfungsi sebagai hiburan, tetapi juga sebagai media komunikasi dan ingatan komunitas.",
+      "variasi_daerah": "Repertoar dan nama melodi dapat merujuk pada kelompok etnis, kota, atau bunga. Bahasa, gaya vokal, pola melodi, dan kebiasaan festival berbeda antarkomunitas di Gansu, Qinghai, dan wilayah sekitarnya."
+    }
+  ]
+}
