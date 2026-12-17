@@ -1,0 +1,501 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-591",
+      "kategori": "FT",
+      "hanzi": "邢窑陶瓷烧制技艺",
+      "hanzi_tradisional": "邢窯陶瓷燒製技藝",
+      "pinyin": "xíng yáo táo cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran keramik Xing",
+      "makna": "Keterampilan tradisional membuat dan membakar keramik dari sistem tungku Xing di wilayah Xingtai, Hebei. Tradisi ini terutama dikenal melalui porselen putih, termasuk porselen putih tembus cahaya, tetapi juga menghasilkan keramik berglasir kuning, hitam, dan benda tiga warna. Ciri teknisnya meliputi pemilihan serta pencampuran bahan keras seperti feldspar dan kuarsa, pembentukan badan keramik, penerapan glasir, penggunaan wadah pelindung pembakaran, dan pembakaran dengan nyala reduksi.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini pada 2014 sebagai proyek nasional keempat dengan pengusul Kota Xingtai, Hebei. Produksi keramik di kawasan tungku Xing telah berlangsung sejak masa Dinasti Utara. Pada masa Sui telah dihasilkan porselen putih bermutu tinggi, sedangkan pada masa Tang kawasan ini menjadi pusat produksi porselen putih halus di Tiongkok utara. Tradisi tersebut mengalami kemunduran pada masa Ming–Qing akibat berkurangnya sumber tanah liat porselen, dan hampir terputus pada 1980-an sebelum upaya penelitian serta pemulihan dilakukan.",
+      "contoh": [
+        {
+          "hanzi": "邢窑白瓷以洁白细腻而闻名",
+          "pinyin": "xíng yáo bái cí yǐ jié bái xì nì ér wén míng",
+          "id": "Porselen putih Xing terkenal karena warnanya yang putih bersih dan teksturnya yang halus."
+        },
+        {
+          "hanzi": "工匠先配制坯料再进行拉坯",
+          "pinyin": "gōng jiàng xiān pèi zhì pēi liào zài jìn xíng lā pēi",
+          "id": "Perajin terlebih dahulu meracik bahan badan keramik, kemudian membentuknya di roda putar."
+        },
+        {
+          "hanzi": "还原焰能改变瓷器釉面的颜色",
+          "pinyin": "huán yuán yàn néng gǎi biàn cí qì yòu miàn de yán sè",
+          "id": "Nyala reduksi dapat mengubah warna permukaan glasir keramik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "透影白瓷",
+          "pinyin": "tòu yǐng bái cí",
+          "id": "porselen putih yang tembus cahaya"
+        },
+        {
+          "hanzi": "还原焰",
+          "pinyin": "huán yuán yàn",
+          "id": "nyala reduksi dalam pembakaran keramik"
+        },
+        {
+          "hanzi": "匣钵",
+          "pinyin": "xiá bō",
+          "id": "wadah pelindung keramik saat dibakar"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Wilayah historis produksi mencakup bagian selatan Kabupaten Lincheng dan bagian utara Kabupaten Neiqiu di Xingtai. Teknik nyala reduksi dilakukan dengan membakar benda di dalam wadah pelindung; hasil warna dapat bervariasi menurut komposisi bahan, glasir, dan kondisi pembakaran.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 邢窑陶瓷烧制技艺（项目编号Ⅷ-213）",
+        "国务院关于公布第四批国家级非物质文化遗产代表性项目名录的通知（国发〔2014〕59号）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选长石、石英和当地瓷土等制坯原料",
+          "daerah": "临城县、内丘县, 邢台市, 河北省"
+        },
+        {
+          "kegiatan": "按配方配制坯料并练泥",
+          "daerah": "临城县、内丘县, 邢台市, 河北省"
+        },
+        {
+          "kegiatan": "拉坯成型并修整器物底足",
+          "daerah": "邢台市, 河北省"
+        },
+        {
+          "kegiatan": "采用浸釉或荡釉方法施加釉层",
+          "daerah": "邢台市, 河北省"
+        },
+        {
+          "kegiatan": "将坯体装入匣钵并以还原焰烧成",
+          "daerah": "邢台市, 河北省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "邢台焖饼",
+          "pinyin": "xíng tái mèn bǐng",
+          "id": "hidangan khas Xingtai berupa lembaran adonan tipis yang dimasak bersama sayuran dan daging",
+          "daerah": "邢台市, 河北省"
+        },
+        {
+          "hanzi": "驴肉火烧",
+          "pinyin": "lǘ ròu huǒ shāo",
+          "id": "roti pipih panggang berisi daging keledai yang dikenal di Hebei",
+          "daerah": "河北省"
+        }
+      ],
+      "makna_filosofis": "Porselen Xing memperlihatkan bagaimana penguasaan bahan, suhu, dan atmosfer pembakaran menghasilkan mutu serta keindahan. Tradisi ini juga menunjukkan hubungan antara pengetahuan teknis perajin dan perkembangan perdagangan serta seni benda pakai.",
+      "variasi_daerah": "Pusat tradisi historis berada di wilayah Lincheng dan Neiqiu, Xingtai. Produk Xing tidak terbatas pada porselen putih; sumber resmi juga mencatat keramik berglasir kuning, hitam, dan tiga warna, dengan variasi teknik dekorasi serta bentuk benda."
+    },
+    {
+      "id": "FT-592",
+      "kategori": "FT",
+      "hanzi": "吉州窑陶瓷烧制技艺",
+      "hanzi_tradisional": "吉州窯陶瓷燒製技藝",
+      "pinyin": "jí zhōu yáo táo cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran keramik Jizhou",
+      "makna": "Tradisi pembuatan dan pembakaran keramik dari tungku Jizhou di Yonghe, Kabupaten Ji'an, Jiangxi. Keramiknya mencakup berbagai jenis badan dan glasir, terutama keramik glasir hitam serta keramik hias. Ciri khasnya adalah variasi pola seperti bintik burung partridge, garis bulu kelinci, motif kulit harimau, dan pola tempurung kura-kura. Perajin menggunakan teknik percik glasir, tempel potongan kertas, tempel hiasan, ukir-kikis, cetak, lukis, gores, dan bentuk tempel.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat teknik ini pada 2014 sebagai proyek nasional keempat yang diajukan oleh Kota Ji'an, Jiangxi. Tungku Jizhou terletak di Yonghe, Kabupaten Ji'an. Tradisi pembakarannya bermula pada akhir Dinasti Tang, berkembang pada masa Lima Dinasti, mencapai masa kejayaan pada Dinasti Song Selatan, lalu merosot setelah Dinasti Yuan. Teknik yang sempat hilang kemudian diteliti kembali dan dipulihkan melalui kajian terhadap situs tungku serta pecahan keramik kuno.",
+      "contoh": [
+        {
+          "hanzi": "吉州窑的剪纸贴花纹样十分精美",
+          "pinyin": "jí zhōu yáo de jiǎn zhǐ tiē huā wén yàng shí fēn jīng měi",
+          "id": "Motif tempel potongan kertas pada keramik Jizhou sangat indah."
+        },
+        {
+          "hanzi": "师傅把剪纸贴在坯胎上再施釉",
+          "pinyin": "shī fu bǎ jiǎn zhǐ tiē zài pēi tāi shàng zài shī yòu",
+          "id": "Perajin menempelkan pola kertas pada badan keramik sebelum mengoleskan glasir."
+        },
+        {
+          "hanzi": "高温烧制后釉面形成了独特斑纹",
+          "pinyin": "gāo wēn shāo zhì hòu yòu miàn xíng chéng le dú tè bān wén",
+          "id": "Setelah dibakar pada suhu tinggi, permukaan glasir membentuk pola bintik yang khas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "剪纸贴花",
+          "pinyin": "jiǎn zhǐ tiē huā",
+          "id": "teknik dekorasi dengan menempelkan pola potongan kertas"
+        },
+        {
+          "hanzi": "木叶天目",
+          "pinyin": "mù yè tiān mù",
+          "id": "mangkuk glasir hitam dengan motif daun"
+        },
+        {
+          "hanzi": "玳瑁斑",
+          "pinyin": "dài mào bān",
+          "id": "pola glasir menyerupai tempurung kura-kura"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menyebut teknik tempel potongan kertas berkembang pada masa Song Selatan dan menjelaskan metode satu warna serta dua warna. Pola glasir yang muncul setelah pembakaran merupakan hasil interaksi lapisan glasir dan kondisi tungku; hasil tiap benda tidak selalu identik.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 吉州窑陶瓷烧制技艺（项目编号Ⅷ-215）",
+        "中国非物质文化遗产网 — 非遗数据知多少丨瓷器烧制技艺：窑火未灭，薪火相传"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采选当地制陶原料并加工坯泥",
+          "daerah": "永和镇, 吉安县, 吉安市, 江西省"
+        },
+        {
+          "kegiatan": "拉坯成型并修整器物",
+          "daerah": "永和镇, 吉安县, 吉安市, 江西省"
+        },
+        {
+          "kegiatan": "剪制纸样并贴附于坯体或底釉表面",
+          "daerah": "永和镇, 吉安县, 吉安市, 江西省"
+        },
+        {
+          "kegiatan": "施釉并采用剔花、印花或彩绘等装饰",
+          "daerah": "永和镇, 吉安县, 吉安市, 江西省"
+        },
+        {
+          "kegiatan": "装窑并进行高温烧制以形成窑变纹样",
+          "daerah": "永和镇, 吉安县, 吉安市, 江西省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "永和豆豉",
+          "pinyin": "yǒng hé dòu chǐ",
+          "id": "fermentasi kedelai tradisional dari kawasan Yonghe",
+          "daerah": "永和镇, 吉安县, 江西省"
+        },
+        {
+          "hanzi": "江西米粉",
+          "pinyin": "jiāng xī mǐ fěn",
+          "id": "mi beras yang populer dalam kuliner Jiangxi",
+          "daerah": "江西省"
+        }
+      ],
+      "makna_filosofis": "Keramik Jizhou memadukan eksperimen teknis dengan pengamatan terhadap alam. Motif daun, bulu, dan pola kulit hewan memperlihatkan bagaimana bentuk alam diterjemahkan menjadi dekorasi benda pakai.",
+      "variasi_daerah": "Tradisi ini berpusat di kompleks tungku Jizhou, Yonghe, Kabupaten Ji'an. Ragam hasilnya meliputi keramik glasir hitam, keramik lukis, serta dekorasi tempel potongan kertas; gaya dan motifnya berbeda dari sistem tungku lain di Jiangxi maupun Tiongkok."
+    },
+    {
+      "id": "FT-593",
+      "kategori": "FT",
+      "hanzi": "一得阁墨汁制作技艺",
+      "hanzi_tradisional": "一得閣墨汁製作技藝",
+      "pinyin": "yī dé gé mò zhī zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan tinta cair Yidege",
+      "makna": "Keterampilan tradisional membuat tinta cair untuk kaligrafi dan lukisan Tiongkok yang berkembang di Xicheng, Beijing. Bahan utamanya meliputi jelaga dan lem tulang, sedangkan bahan pendukung dapat mencakup pewangi, pengawet, dan bahan tambahan lain. Prosesnya menggabungkan pemilihan bahan, pengolahan jelaga, pemasakan lem, pencampuran menjadi pasta, penggilingan, pengenceran menjadi tinta, pengadukan, dan pengendapan.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok menyebut usaha Yidege didirikan oleh Xie Songdai pada tahun keempat pemerintahan Tongzhi, yaitu 1865, di kawasan Liulichang, Beijing. Tinta cair Yidege menjadi salah satu produk tinta terkenal di Tiongkok. Resep dan proporsi bahan diwariskan melalui praktik serta pengajaran langsung. Setelah pendirinya wafat pada 1898, usaha diteruskan oleh muridnya, Xu Jiebin. Pada 1956 usaha tersebut menjalani kemitraan publik-swasta dan membentuk Pabrik Tinta Yidege Beijing.",
+      "contoh": [
+        {
+          "hanzi": "书法老师用一得阁墨汁练习行书",
+          "pinyin": "shū fǎ lǎo shī yòng yī dé gé mò zhī liàn xí xíng shū",
+          "id": "Guru kaligrafi menggunakan tinta Yidege untuk berlatih kaligrafi kursif."
+        },
+        {
+          "hanzi": "制作墨汁时要严格控制材料比例",
+          "pinyin": "zhì zuò mò zhī shí yào yán gé kòng zhì cái liào bǐ lì",
+          "id": "Saat membuat tinta cair, proporsi bahan harus dikendalikan dengan ketat."
+        },
+        {
+          "hanzi": "这款墨汁书写流利而且容易干",
+          "pinyin": "zhè kuǎn mò zhī shū xiě liú lì ér qiě róng yì gān",
+          "id": "Tinta ini mengalir lancar saat digunakan menulis dan mudah mengering."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "炭黑",
+          "pinyin": "tàn hēi",
+          "id": "jelaga atau karbon hitam sebagai bahan tinta"
+        },
+        {
+          "hanzi": "骨胶",
+          "pinyin": "gǔ jiāo",
+          "id": "lem berbahan kolagen hewani"
+        },
+        {
+          "hanzi": "趁墨",
+          "pinyin": "chèn mò",
+          "id": "tahap pengadukan tinta dalam proses produksi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi mencatat pendirian Yidege pada 1865 dan menyebut jelaga serta lem tulang sebagai bahan utama. Istilah 趁墨 dalam uraian proses merujuk pada pengadukan campuran tinta; istilah ini merupakan istilah teknis dalam proses produksi, bukan nama produk terpisah.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 一得阁墨汁制作技艺（项目编号Ⅷ-225）",
+        "国务院关于公布第四批国家级非物质文化遗产代表性项目名录的通知（国发〔2014〕59号）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选炭黑、骨胶和香料等原材料",
+          "daerah": "北京市西城区"
+        },
+        {
+          "kegiatan": "制烟并炖煮骨胶",
+          "daerah": "北京市西城区"
+        },
+        {
+          "kegiatan": "按配方配料并调制成膏",
+          "daerah": "北京市西城区"
+        },
+        {
+          "kegiatan": "研磨墨膏并加水调制成汁",
+          "daerah": "北京市西城区"
+        },
+        {
+          "kegiatan": "趁墨搅拌、静置沉淀并检验墨汁",
+          "daerah": "北京市西城区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京烤鸭",
+          "pinyin": "běi jīng kǎo yā",
+          "id": "bebek panggang khas Beijing",
+          "daerah": "北京市"
+        },
+        {
+          "hanzi": "炸酱面",
+          "pinyin": "zhá jiàng miàn",
+          "id": "mi dengan saus pasta kedelai fermentasi khas Beijing",
+          "daerah": "北京市"
+        }
+      ],
+      "makna_filosofis": "Tinta Yidege menunjukkan bahwa seni tulis bergantung bukan hanya pada keterampilan penulis, tetapi juga pada mutu bahan dan ketelitian pembuat alat. Perpaduan resep, pengalaman inderawi, dan pengendalian proses menjaga konsistensi tinta untuk kaligrafi.",
+      "variasi_daerah": "Entri ini khusus pada tradisi tinta cair Yidege yang berpusat di Xicheng, Beijing. Tinta cair berbeda dari tinta batang tradisional yang harus digosok dengan air sebelum digunakan, meskipun keduanya termasuk perlengkapan tulis tradisional."
+    },
+    {
+      "id": "FT-594",
+      "kategori": "FT",
+      "hanzi": "传统制糖技艺（义乌红糖制作技艺）",
+      "hanzi_tradisional": "傳統製糖技藝（義烏紅糖製作技藝）",
+      "pinyin": "chuán tǒng zhì táng jì yì (yì wū hóng táng zhì zuò jì yì)",
+      "arti_harfiah": "teknik pembuatan gula tradisional (gula merah Yiwu)",
+      "makna": "Keterampilan tradisional mengolah tebu berkulit hijau yang tumbuh di Yiwu, Zhejiang, menjadi gula merah. Proses utamanya terdiri atas pemilihan batang tebu, pemerasan sari dengan alat pemeras kayu yang digerakkan tenaga sapi, perebusan dalam rangkaian wajan besi, dan pengeringan. Teknik ini menggunakan peralatan khas seperti alat pemeras kayu, wadah penampung sari, dan tungku berderet; pengendalian perebusan mengandalkan pengamatan warna, aroma, rasa, serta kekentalan oleh pembuat gula.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini pada 2014 sebagai proyek nasional keempat yang diajukan oleh Kota Yiwu, Zhejiang. Catatan lokal yang dikutip situs tersebut menyebut pembuatan gula merah dengan metode lama dapat ditelusuri hingga masa Shunzhi pada Dinasti Qing, lebih dari 400 tahun lalu. Tradisi ini terutama berkembang di Kota Yiting, Kota Fotang, dan desa-desa sekitarnya. Pada pertengahan abad ke-20, Yiting dikenal luas sebagai kampung gula merah. Kini pewarisannya masih dilakukan terutama melalui keluarga dan bengkel produksi lokal.",
+      "contoh": [
+        {
+          "hanzi": "义乌红糖通常在立冬前后开始制作",
+          "pinyin": "yì wū hóng táng tōng cháng zài lì dōng qián hòu kāi shǐ zhì zuò",
+          "id": "Gula merah Yiwu biasanya mulai dibuat sekitar awal musim dingin menurut kalender matahari."
+        },
+        {
+          "hanzi": "制糖师傅用木车压出甘蔗汁",
+          "pinyin": "zhì táng shī fu yòng mù chē yā chū gān zhè zhī",
+          "id": "Pembuat gula menggunakan alat pemeras kayu untuk mengeluarkan sari tebu."
+        },
+        {
+          "hanzi": "糖浆要经过多次熬煮才能达到合适的浓度",
+          "pinyin": "táng jiāng yào jīng guò duō cì áo zhǔ cái néng dá dào hé shì de nóng dù",
+          "id": "Sirup gula harus direbus berulang kali hingga mencapai kekentalan yang tepat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "糖梗",
+          "pinyin": "táng gěng",
+          "id": "batang tebu yang digunakan sebagai bahan gula"
+        },
+        {
+          "hanzi": "木糖车",
+          "pinyin": "mù táng chē",
+          "id": "alat pemeras tebu tradisional berbahan kayu"
+        },
+        {
+          "hanzi": "九锅连灶",
+          "pinyin": "jiǔ guō lián zào",
+          "id": "sistem tungku dengan sembilan wajan yang tersambung"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Waktu produksi tradisional mengikuti kadar gula tebu lokal yang tinggi sekitar Lìdōng (awal musim dingin, salah satu dari 24 istilah matahari), bukan tanggal festival lunar. Sumber resmi menyebut pemilihan bahan dilakukan sekitar Lìdōng dan proses perebusan menggunakan sistem sembilan wajan; waktu panen dan produksi dapat berubah mengikuti kondisi tanaman serta cuaca.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 传统制糖技艺（义乌红糖制作技艺）（项目编号Ⅷ-231）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择立冬前后含糖量较高的青皮糖梗",
+          "daerah": "义亭镇、佛堂镇, 义乌市, 浙江省"
+        },
+        {
+          "kegiatan": "用木糖车和牛力绞取甘蔗汁",
+          "daerah": "义亭镇, 义乌市, 浙江省"
+        },
+        {
+          "kegiatan": "过滤蔗汁并转入连灶铁锅",
+          "daerah": "义乌市, 浙江省"
+        },
+        {
+          "kegiatan": "采用九锅连灶方法连续煎熬和沉淀",
+          "daerah": "义乌市, 浙江省"
+        },
+        {
+          "kegiatan": "控制糖浆浓度并摊凉风干成形",
+          "daerah": "义亭镇、西楼村、先田村, 义乌市, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "红糖麻花",
+          "pinyin": "hóng táng má huā",
+          "id": "kue goreng pilin yang dibuat dengan gula merah Yiwu",
+          "daerah": "义乌市, 浙江省"
+        },
+        {
+          "hanzi": "红糖酥饼",
+          "pinyin": "hóng táng sū bǐng",
+          "id": "kue panggang berlapis dengan isian gula merah Yiwu",
+          "daerah": "义乌市, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan gula merah Yiwu mencerminkan pengetahuan masyarakat tentang musim, tanaman, dan pengolahan pangan. Keterampilan membaca perubahan warna, aroma, dan kekentalan menunjukkan peran pengalaman inderawi yang diwariskan dalam produksi tradisional.",
+      "variasi_daerah": "Tradisi ini berpusat di Yiting dan Fotang, Yiwu, dengan bengkel pewarisan yang juga tercatat di desa Xilou dan Xiantian. Gula merah dari wilayah lain di Tiongkok dapat memakai bahan dan metode berbeda; ciri Yiwu terletak pada tebu lokal, alat pemeras kayu, serta sistem perebusan berderet."
+    },
+    {
+      "id": "FT-595",
+      "kategori": "FT",
+      "hanzi": "蒙自过桥米线制作技艺",
+      "hanzi_tradisional": "蒙自過橋米線製作技藝",
+      "pinyin": "méng zì guò qiáo mǐ xiàn zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan mi beras Guoqiao dari Mengzi",
+      "makna": "Tradisi kuliner Mengzi, Yunnan, dalam membuat dan menyajikan mi beras Guoqiao. Hidangan ini tersusun dari mi beras, kaldu panas, dan aneka pelengkap. Keterampilan pembuatannya mencakup pengolahan beras menjadi mi, perebusan kaldu yang kaya rasa, penyiapan bahan pelengkap mentah dan matang, serta penyajian berurutan dalam mangkuk besar berisi kaldu yang sangat panas. Bahan mentah dimasukkan terlebih dahulu agar matang oleh panas kaldu, kemudian mi beras ditambahkan.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat teknik ini pada 2014 sebagai proyek nasional keempat yang diajukan oleh Kota Mengzi, Prefektur Otonom Hani dan Yi Honghe, Yunnan. Wilayah asal utamanya adalah Mengzi dan tradisi ini menyebar terutama di Yunnan. Sumber resmi menyebut hidangan ini mulai berkembang pada masa Ming. Kisah seorang pelajar yang belajar di pulau kecil Danau Nanhu dan istrinya yang mengantarkan mi melalui jembatan tercatat dalam sejarah daerah sebagai salah satu cerita asal-usul populer; kisah tersebut perlu dipahami sebagai legenda setempat, bukan fakta sejarah yang telah dibuktikan secara independen.",
+      "contoh": [
+        {
+          "hanzi": "蒙自过桥米线要先放生料再放熟料",
+          "pinyin": "méng zì guò qiáo mǐ xiàn yào xiān fàng shēng liào zài fàng shú liào",
+          "id": "Pada mi Guoqiao Mengzi, bahan mentah dimasukkan lebih dahulu, kemudian bahan matang."
+        },
+        {
+          "hanzi": "滚烫的鸡汤能把薄肉片烫熟",
+          "pinyin": "gǔn tàng de jī tāng néng bǎ báo ròu piàn tàng shú",
+          "id": "Kaldu ayam yang sangat panas dapat mematangkan irisan daging tipis."
+        },
+        {
+          "hanzi": "米线做好以后要保持细滑有韧性",
+          "pinyin": "mǐ xiàn zuò hǎo yǐ hòu yào bǎo chí xì huá yǒu rèn xìng",
+          "id": "Setelah dibuat, mi beras harus tetap halus dan kenyal."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "玉带过桥",
+          "pinyin": "yù dài guò qiáo",
+          "id": "cara penyajian mi beras yang melambangkan pita giok menyeberangi jembatan"
+        },
+        {
+          "hanzi": "米线榨制",
+          "pinyin": "mǐ xiàn zhà zhì",
+          "id": "proses menekan dan membentuk adonan beras menjadi mi"
+        },
+        {
+          "hanzi": "老汤",
+          "pinyin": "lǎo tāng",
+          "id": "kaldu dasar yang dimasak lama"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi membagi proses menjadi tiga bagian: pembuatan mi beras, pembuatan kaldu, dan penyiapan pelengkap. Bahan mentah seperti telur puyuh, irisan daging babi, bunga krisan, dan jahe dimasukkan ke kaldu panas sebelum mi ditambahkan. Cerita pelajar dan istrinya merupakan kisah asal-usul yang dicatat dalam kronik lokal, tetapi statusnya adalah legenda populer.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 蒙自过桥米线制作技艺（项目编号Ⅷ-235）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer yang dicatat dalam kronik lokal menceritakan seorang pelajar yang belajar di pulau kecil Danau Nanhu. Istrinya mengantarkan mi dan bahan makanan melintasi jembatan; kaldu yang dibawa dalam keadaan sangat panas membantu mematangkan bahan ketika disajikan. Kisah ini menjelaskan nama Guoqiao Mixian, tetapi tidak diperlakukan sebagai catatan sejarah yang telah terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选米、磨浆、发酵并压榨制作米线",
+          "daerah": "蒙自市, 红河哈尼族彝族自治州, 云南省"
+        },
+        {
+          "kegiatan": "以鸡肉、猪肉和骨料熬制鲜汤",
+          "daerah": "蒙自市, 云南省"
+        },
+        {
+          "kegiatan": "准备鹌鹑蛋、薄肉片、菊花和姜末等生料",
+          "daerah": "蒙自市, 云南省"
+        },
+        {
+          "kegiatan": "准备鸡肉、豆腐皮、豌豆坨和韭菜等熟料",
+          "daerah": "蒙自市, 云南省"
+        },
+        {
+          "kegiatan": "将滚烫高汤与配料分碟上桌并按顺序入汤",
+          "daerah": "蒙自市, 云南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "蒙自过桥米线",
+          "pinyin": "méng zì guò qiáo mǐ xiàn",
+          "id": "mi beras Guoqiao dengan kaldu panas dan aneka pelengkap",
+          "daerah": "蒙自市, 云南省"
+        },
+        {
+          "hanzi": "石榴",
+          "pinyin": "shí liu",
+          "id": "buah delima yang menjadi hasil pertanian khas Mengzi",
+          "daerah": "蒙自市, 云南省"
+        }
+      ],
+      "makna_filosofis": "Tradisi Guoqiao Mixian menonjolkan kecermatan dalam menyiapkan bahan, menjaga suhu, dan mengatur urutan penyajian. Cara makan bersama dengan aneka pelengkap juga menjadikan hidangan ini bagian dari pengalaman sosial dan identitas kuliner Mengzi.",
+      "variasi_daerah": "Tradisi yang dibahas berpusat di Mengzi, Yunnan. Mi beras dan hidangan berkuah serupa tersebar luas di Yunnan dan wilayah selatan Tiongkok, tetapi susunan pelengkap, teknik kaldu, ukuran mangkuk, dan urutan penyajian Guoqiao Mengzi memiliki ciri lokal tersendiri."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "蒙自过桥米线制作技艺"
+}
