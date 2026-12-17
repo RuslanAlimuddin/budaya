@@ -707,3 +707,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File dibuat dan kemudian dikoreksi untuk menyelaraskan judul resmi 福州温泉“洗汤”习俗 serta menghapus satu rujukan yang tidak relevan dari daftar sumber FT-493. Setelah pembaruan log, batch dan log diambil ulang dari branch; JSON berhasil diparse dan ID serta jumlah field/larik diperiksa ulang.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 99 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 100 dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_100_hasil.json` berisi FT-496–FT-500: 福州传统梳妆技艺（三条簪）, 同安封肉, 建宁“莲子宴”烹制技艺, 北苑御焙贡茶（龙团凤饼）制作技艺, dan 福船船帆制作技艺.
+- Dasar pengakuan resmi: daftar Pemerintah Provinsi Fujian untuk proyek warisan budaya takbenda provinsi gelombang kedelapan mencantumkan kelima proyek tersebut beserta wilayah asalnya. Uraian dilengkapi sumber pemerintah kota/kabupaten, standar lokal, Xinhua, Fujian Daily, dan Xiamen Daily.
+- Batas klaim dijaga: dua teori asal-usul 三条簪 ditulis sebagai teori yang belum dipastikan; cerita Wang Shenzhi dalam asal-usul 同安封肉 diperlakukan sebagai kisah tradisi; rincian menu 建宁“莲子宴” dibatasi pada sajian yang disebut sumber; perbedaan pengelompokan delapan tahap teknik 北苑贡茶 dicatat tanpa dipaksakan menjadi satu versi; 福船船帆制作技艺 dibedakan tegas dari pembuatan lambung kapal dan teknik sekat kedap air 福船.
+- Semua lima entri diberi `tanggal_lunar:null` dan `tanggal_masehi_kira_kira:null` karena merupakan teknik, tradisi kuliner, atau tata rambut/kerajinan, bukan festival dengan tanggal tertentu. Makanan khas hanya diisi bila sumber secara eksplisit mendukung nama sajian atau bahan yang dicantumkan.
+- Pemeriksaan sebelum unggah: JSON berhasil diparse; lima ID berurutan FT-496–FT-500; setiap entri memiliki 24 field umum; masing-masing memiliki tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan khas. Tema memakai nilai taksonomi yang diizinkan. Pemeriksaan mesin tidak menggantikan evaluasi ahli budaya.
+- Sumber utama: Pemerintah Provinsi Fujian; Pemerintah Kota Sanming; Platform Layanan Standar Nasional Tiongkok untuk DB3502/T 045.3—2019; Xinhua/Fuzhou News; Fujian Daily; Jian'ou News; Xiamen Daily/Xiamen News; Southeast Net.
+- File batch dibuat pada commit `0489c1b931e5fde98c8ec8ead06c7a5afb3de8cc`. Log ini mencatat perubahan pada cabang kerja saja.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 100 dibuat; menunggu verifikasi ulang pasca-unggah.**
