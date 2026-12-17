@@ -1,0 +1,477 @@
+{
+  "kategori": "FT",
+  "mode": "MODE ISI",
+  "entri": [
+    {
+      "id": "FT-491",
+      "kategori": "FT",
+      "hanzi": "五兽拳",
+      "hanzi_tradisional": "五獸拳",
+      "pinyin": "wǔ shòu quán",
+      "arti_harfiah": "Tinju Lima Hewan.",
+      "makna": "五兽拳 adalah seni bela diri tradisional yang terdokumentasi di Distrik Xiangcheng, Zhangzhou, Fujian. Sistemnya meniru lima bentuk hewan—龙（naga）、虎（harimau）、豹（macan tutul）、蛇（ular） dan 鹤（bangau)—dengan penekanan latihan yang berbeda. Tradisi ini dipraktikkan melalui pengajaran guru-murid dan kegiatan perguruan.",
+      "asal_usul": "Laporan lokal tentang pewaris aliran menyebut pendirinya sebagai Xu Xiuhuan (徐秀寰), seorang praktisi dari Longyan yang mengembangkan rangkaian gerak berdasarkan lima hewan pada masa Dinasti Qing. Sumber tersebut menuturkan bahwa ajaran kemudian dibawa ke Zhangzhou dan berkembang melalui Longwutang (龙武堂). Rincian silsilah dan tanggal pendirian berasal dari penuturan tradisi perguruan yang diberitakan media, bukan verifikasi arsip independen; karena itu diperlakukan sebagai narasi sejarah aliran.",
+      "contoh": [
+        {
+          "hanzi": "他每天练习五兽拳。",
+          "pinyin": "tā měi tiān liàn xí wǔ shòu quán",
+          "arti": "Dia berlatih Wushouquan setiap hari."
+        },
+        {
+          "hanzi": "五兽拳模仿五种动物的动作。",
+          "pinyin": "wǔ shòu quán mó fǎng wǔ zhǒng dòng wù de dòng zuò",
+          "arti": "Wushouquan meniru gerakan lima jenis hewan."
+        },
+        {
+          "hanzi": "师傅先教学生武德。",
+          "pinyin": "shī fu xiān jiāo xué shēng wǔ dé",
+          "arti": "Guru terlebih dahulu mengajarkan etika bela diri kepada murid."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "象形拳法",
+          "pinyin": "xiàng xíng quán fǎ",
+          "arti": "teknik tinju yang meniru bentuk atau gerak"
+        },
+        {
+          "hanzi": "龙武堂",
+          "pinyin": "lóng wǔ táng",
+          "arti": "nama perguruan yang disebut dalam riwayat pewarisan lokal"
+        },
+        {
+          "hanzi": "武德",
+          "pinyin": "wǔ dé",
+          "arti": "etika dan kebajikan dalam bela diri"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "五兽拳 tercantum dalam daftar proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan dengan wilayah pengusul Distrik Xiangcheng, Zhangzhou. Lima hewan yang dijelaskan sumber pewarisan adalah naga, harimau, macan tutul, ular, dan bangau. Pembagian latihan seperti 龙拳练精、虎拳练力、豹拳练神、蛇拳练速、鹤拳炼气 merupakan uraian tradisi perguruan; jangan menganggapnya sebagai klasifikasi universal semua seni bela diri Tiongkok.",
+      "catatan_bunyi": "五兽拳 dibaca wǔ shòu quán. 兽 (shòu) berarti hewan atau binatang; jangan tertukar dengan 首 (shǒu).",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://zzpd.fjsen.com/wap/2026-04/16/content_32169778.htm",
+        "https://zzpd.fjsen.com/2026-11/09/content_32280376.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 五兽拳 dari Distrik Xiangcheng, Zhangzhou.",
+        "Minnan Daily melalui Southeast Net, laporan wawancara dengan pewaris generasi keempat; memuat narasi asal-usul aliran, lima bentuk hewan, Longwutang, dan aturan perguruan.",
+        "Southeast Net, laporan kegiatan pewarisan di Xiangcheng; menjelaskan pembelajaran guru-murid dan karakter latihan lima bentuk."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda tersendiri yang dapat dipisahkan dari riwayat perguruan. Kisah pendirian oleh 徐秀寰 dan penyebaran melalui 龙武堂 dicatat sebagai narasi sejarah pewarisan lokal yang diatribusikan kepada sumber wawancara.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "五兽拳习练",
+          "daerah": "大坑头社区, 南坑街道, 芗城区, 漳州市 — murid berlatih rangkaian gerak lima hewan di lingkungan perguruan."
+        },
+        {
+          "kegiatan": "师徒传授",
+          "daerah": "龙武堂及其传承场所, 芗城区, 漳州市 — teknik diteruskan melalui pengajaran langsung guru kepada murid."
+        },
+        {
+          "kegiatan": "武规学习",
+          "daerah": "大坑头武术馆, 芗城区, 漳州市 — peserta mempelajari aturan perguruan dan etika sebelum atau bersama latihan teknik."
+        },
+        {
+          "kegiatan": "五形动作演练",
+          "daerah": "芗城区, 漳州市 — praktisi memperagakan karakter gerak naga, harimau, macan tutul, ular, dan bangau."
+        },
+        {
+          "kegiatan": "青少年习武",
+          "daerah": "武术馆及社区传承点, 芗城区, 漳州市 — anak dan remaja mengikuti latihan bersama praktisi dewasa."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menggabungkan pengembangan kemampuan tubuh dengan penekanan pada 武德, yaitu disiplin, hormat, dan tanggung jawab dalam menggunakan kemampuan bela diri. Penafsiran tentang kebersamaan dan ketekunan merupakan nilai yang ditekankan oleh pewaris masa kini, bukan bukti bahwa seluruh makna tersebut telah dirumuskan sama sejak masa pendirian.",
+      "variasi_daerah": "Entri ini khusus membahas 五兽拳 yang terdaftar di Distrik Xiangcheng, Zhangzhou. Walaupun laporan menyebut penyebaran ke wilayah lain di Fujian, Taiwan, dan Asia Tenggara, rincian praktik tiap wilayah tidak diasumsikan identik."
+    },
+    {
+      "id": "FT-492",
+      "kategori": "FT",
+      "hanzi": "长乐黄酒酿造技艺",
+      "hanzi_tradisional": "長樂黃酒釀造技藝",
+      "pinyin": "cháng lè huáng jiǔ niàng zào jì yì",
+      "arti_harfiah": "Teknik pembuatan arak beras kuning Changle.",
+      "makna": "长乐黄酒酿造技艺 adalah keterampilan tradisional membuat 黄酒 (huangjiu), minuman fermentasi berbahan beras, yang terdokumentasi di Distrik Changle, Fuzhou. Sumber lokal menjelaskan penggunaan beras ketan dan 红曲 (ragi merah berbasis kapang Monascus) untuk fermentasi. Tahapan kerja meliputi persiapan dan pengukusan beras, inokulasi ragi, fermentasi, penyaringan, pematangan atau penyimpanan, serta penanganan akhir sesuai praktik pembuat.",
+      "asal_usul": "Dokumentasi lokal mengutip catatan 《长乐县志》 edisi Daoguang tahun ke-25 yang menyebut produksi arak di daerah Changle dan reputasi 长乐烧. Akan tetapi, 长乐烧 dan 黄酒 tidak boleh otomatis dianggap sebagai satu jenis minuman atau satu teknik tanpa membedakan istilah dalam sumber. Riwayat teknik 黄酒 yang dibahas di sini terutama didokumentasikan melalui praktik keluarga pembuat dan wawancara pewaris; sumber wawancara menyebut pemakaian beras ketan, 红曲, air sumur atau mata air, fermentasi, penyaringan, penyegelan, dan penyimpanan.",
+      "contoh": [
+        {
+          "hanzi": "长乐黄酒用糯米酿造。",
+          "pinyin": "cháng lè huáng jiǔ yòng nuò mǐ niàng zào",
+          "arti": "Huangjiu Changle dibuat dengan beras ketan."
+        },
+        {
+          "hanzi": "红曲帮助米酒发酵。",
+          "pinyin": "hóng qū bāng zhù mǐ jiǔ fā jiào",
+          "arti": "Qu merah membantu fermentasi arak beras."
+        },
+        {
+          "hanzi": "师傅把酒封坛保存。",
+          "pinyin": "shī fu bǎ jiǔ fēng tán bǎo cún",
+          "arti": "Pembuat menyegel arak di dalam guci untuk disimpan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "糯米",
+          "pinyin": "nuò mǐ",
+          "arti": "beras ketan"
+        },
+        {
+          "hanzi": "红曲",
+          "pinyin": "hóng qū",
+          "arti": "ragi merah yang digunakan dalam fermentasi"
+        },
+        {
+          "hanzi": "封坛",
+          "pinyin": "fēng tán",
+          "arti": "menyegel guci penyimpanan"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "长乐黄酒酿造技艺 tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan untuk Distrik Changle. Rincian bahan dan proses pada entri ini dibatasi pada laporan pembuat yang diwawancarai, bukan digeneralisasi untuk seluruh produsen huangjiu di Fujian. Beberapa sumber memakai istilah 长乐烧 untuk produk lokal; istilah tersebut tidak disamakan begitu saja dengan 黄酒 dalam judul proyek.",
+      "catatan_bunyi": "黄酒 dibaca huáng jiǔ. 红曲 dibaca hóng qū; 曲 pada istilah ini dibaca qū, bukan qǔ.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://image.fznews.com.cn/app/content/2023-11/16/content_458834.html",
+        "https://www.minduonline.net.cn/?p=10538"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 长乐黄酒酿造技艺 dari Distrik Changle.",
+        "Fuzhou News, wawancara dengan pewaris teknik pembuatan huangjiu Changle; menjelaskan pemilihan air, beras ketan, 红曲, lama fermentasi, penyaringan, penyegelan, dan penyimpanan.",
+        "Mindu Online, pengenalan teknik 黄酒 Changle; menjelaskan bahan dan tahapan proses yang dilaporkan dalam praktik setempat."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang terverifikasi dalam sumber yang digunakan. Catatan sejarah kabupaten tentang produk arak lokal dan wawancara pembuat dicatat sebagai dua jenis bukti berbeda, bukan digabung menjadi satu kisah pendirian.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "糯米浸泡与蒸饭",
+          "daerah": "东渡村及其他酿造点, 长乐区, 福州市 — beras ketan direndam lalu dikukus sebelum proses fermentasi."
+        },
+        {
+          "kegiatan": "红曲配料",
+          "daerah": "家庭酿造作坊, 长乐区, 福州市 — pembuat menakar dan mencampurkan 红曲 ke bahan beras sesuai pengalaman."
+        },
+        {
+          "kegiatan": "酒缸发酵",
+          "daerah": "传统酿造作坊, 长乐区, 福州市 — adonan beras difermentasi dalam wadah tertutup dengan pengaturan suhu dan waktu."
+        },
+        {
+          "kegiatan": "过滤装坛",
+          "daerah": "长乐区, 福州市 — cairan hasil fermentasi disaring lalu dipindahkan ke wadah penyimpanan."
+        },
+        {
+          "kegiatan": "封口窖藏",
+          "daerah": "长乐区, 福州市 — guci disegel dan disimpan; beberapa praktik lokal menggunakan penyegelan tradisional dan penyimpanan lebih lama."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pembuatan 黄酒 menuntut ketelitian mengelola bahan, suhu, waktu, dan fermentasi. Dalam konteks keluarga pembuat, keterampilan ini juga menjadi bentuk pewarisan pengetahuan rumah tangga antargenerasi; nilai tersebut merupakan interpretasi sosial dari praktik yang didokumentasikan.",
+      "variasi_daerah": "Entri ini dibatasi pada tradisi pembuatan 黄酒 di Distrik Changle, Fuzhou. Perbandingan dengan 福建老酒 atau jenis arak beras lain di Fujian memerlukan dokumentasi terpisah karena bahan, proses, dan nama produk dapat berbeda."
+    },
+    {
+      "id": "FT-493",
+      "kategori": "FT",
+      "hanzi": "泉州石花膏制作技艺",
+      "hanzi_tradisional": "泉州石花膏製作技藝",
+      "pinyin": "quán zhōu shí huā gāo zhì zuò jì yì",
+      "arti_harfiah": "Teknik pembuatan agar-agar rumput laut Shihuagao Quanzhou.",
+      "makna": "泉州石花膏制作技艺 adalah keterampilan tradisional mengolah 石花草, sejenis rumput laut yang tumbuh pada batu karang di wilayah pasang-surut, menjadi 石花膏, makanan penutup bertekstur gel. Dokumentasi warisan budaya Quanzhou menonjolkan pengolahan bahan melalui proses 六晒六泡 (enam kali penjemuran dan enam kali perendaman), disusul pengolahan dan perebusan untuk memperoleh sari yang dapat membentuk gel.",
+      "asal_usul": "Sumber basis data warisan budaya Quanzhou mencatat teknik ini sebagai tradisi kuliner yang berkembang di Licheng dan menyebut keterampilan pengolahan 石花草 sebagai ciri utamanya. Catatan lokal menghubungkan usaha tradisional yang masih dikenal dengan pembuat dan pewaris keluarga di kawasan kota lama. Klaim usia usaha atau gelar kehormatan suatu toko tidak dipakai untuk menetapkan umur pasti seluruh tradisi; bukti yang lebih kuat untuk uraian teknik adalah basis data ICH dan standar lokal DB3505/T 24—2024.",
+      "contoh": [
+        {
+          "hanzi": "石花膏的原料是石花草。",
+          "pinyin": "shí huā gāo de yuán liào shì shí huā cǎo",
+          "arti": "Bahan utama shihuagao adalah rumput laut shihuacao."
+        },
+        {
+          "hanzi": "制作石花膏需要反复浸泡。",
+          "pinyin": "zhì zuò shí huā gāo xū yào fǎn fù jìn pào",
+          "arti": "Pembuatan shihuagao memerlukan perendaman berulang."
+        },
+        {
+          "hanzi": "这碗石花膏口感清爽。",
+          "pinyin": "zhè wǎn shí huā gāo kǒu gǎn qīng shuǎng",
+          "arti": "Semangkuk shihuagao ini terasa segar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "石花草",
+          "pinyin": "shí huā cǎo",
+          "arti": "rumput laut bahan utama shihuagao"
+        },
+        {
+          "hanzi": "六晒六泡",
+          "pinyin": "liù shài liù pào",
+          "arti": "enam kali penjemuran dan enam kali perendaman"
+        },
+        {
+          "hanzi": "熬煮",
+          "pinyin": "áo zhǔ",
+          "arti": "merebus perlahan untuk mengekstrak sari bahan"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "泉州石花膏制作技艺 tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan untuk Kota Quanzhou, Distrik Licheng. Sumber ICH Quanzhou menyebut 石花草 sebagai bahan utama dan 六晒六泡 sebagai ciri pengolahan. Standar lokal DB3505/T 24—2024 berjudul 泉州小吃 石花膏制作技艺 berlaku sejak 27 Maret 2025. Uraian ini tidak mengklaim bahwa semua produk jelly rumput laut di pesisir Tiongkok dibuat dengan metode yang sama.",
+      "catatan_bunyi": "石花膏 dibaca shí huā gāo. Kata 膏 (gāo) berarti pasta atau bahan kental; dalam nama makanan ini merujuk pada gel yang dihasilkan.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.mnwhstq.com/szzy/qzfwzwhyck/201608/t20160819_108165.htm",
+        "https://dbba.sacinfo.org.cn/stdDetail/fdf213dbbe5d0677f9b40d78a1af725f2de076132063af6ac21b236db93f51fb",
+        "https://www.gl.gov.cn/xjwz/zwgkml/zdlyxxgk/ggwhty/whycbh/202604/t20260415_5308741.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 泉州石花膏制作技艺 dari Distrik Licheng.",
+        "Basis Data Warisan Budaya Takbenda Quanzhou pada platform perlindungan ekologi budaya Minnan; menjelaskan bahan 石花草, proses 六晒六泡, dan ciri pengolahan.",
+        "Platform Layanan Informasi Standar Nasional, metadata standar lokal DB3505/T 24—2024 tentang teknik pembuatan shihuagao Quanzhou; menunjukkan status standar yang berlaku dan tanggal implementasi.",
+        "Pemerintah Distrik Gulou, Fuzhou; bukan sumber teknis utama untuk proses shihuagao, sehingga tidak dipakai untuk mendukung klaim teknis entri ini."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus yang didukung sumber. Asal-usul entri dibatasi pada dokumentasi keterampilan lokal dan catatan warisan budaya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "石花草采集",
+          "daerah": "Wilayah pesisir dan pemasok bahan untuk Licheng, Quanzhou — bahan rumput laut dikumpulkan dari habitat batu karang pasang-surut; rantai pasok dapat berubah."
+        },
+        {
+          "kegiatan": "六晒六泡",
+          "daerah": "作坊及传统制作点, 鲤城区, 泉州市 — bahan menjalani penjemuran dan perendaman berulang untuk mengurangi warna dan mempersiapkan ekstraksi."
+        },
+        {
+          "kegiatan": "石花草清洗处理",
+          "daerah": "传统制作点, 鲤城区, 泉州市 — bahan dibersihkan dan disiapkan sebelum direbus."
+        },
+        {
+          "kegiatan": "熬煮取胶",
+          "daerah": "传统制作点, 鲤城区, 泉州市 — pembuat mengatur api dan kekentalan sari hingga dapat membentuk gel."
+        },
+        {
+          "kegiatan": "石花膏售卖与品尝",
+          "daerah": "南门天后路一带及泉州市区, 鲤城区, 泉州市 — shihuagao disajikan sebagai kudapan lokal."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "石花膏",
+          "pinyin": "shí huā gāo",
+          "id": "agar-agar rumput laut khas Quanzhou",
+          "daerah": "Licheng, Quanzhou, Fujian"
+        }
+      ],
+      "makna_filosofis": "Teknik ini memperlihatkan pengetahuan praktis masyarakat pesisir dalam mengolah bahan laut menjadi makanan dengan tekstur khas. Ketelitian pada penjemuran, perendaman, dan perebusan menunjukkan bahwa mutu produk bergantung pada pengamatan bahan dan pengalaman pembuat.",
+      "variasi_daerah": "Entri ini khusus membahas shihuagao dari Quanzhou, terutama dokumentasi Licheng. Produk jelly rumput laut dari daerah lain dapat memakai bahan, nama, atau metode berbeda; 六晒六泡 tidak digeneralisasi sebagai standar semua produk sejenis."
+    },
+    {
+      "id": "FT-494",
+      "kategori": "FT",
+      "hanzi": "福州温泉洗汤习俗",
+      "hanzi_tradisional": "福州溫泉洗湯習俗",
+      "pinyin": "fú zhōu wēn quán xǐ tāng xí sú",
+      "arti_harfiah": "Kebiasaan mandi berendam di pemandian air panas Fuzhou.",
+      "makna": "福州温泉“洗汤”习俗 adalah kebiasaan sosial masyarakat Fuzhou yang berpusat pada pemandian air panas. Praktiknya tidak terbatas pada berendam: dokumentasi pemerintah Distrik Gulou menyebut rangkaian layanan seperti 泡汤 (berendam), 盘架 (layanan menggosok punggung atau pijat), minum teh, menikmati seni pertunjukan rakyat, serta layanan pekerja pemandian. Tradisi ini menggambarkan pemandian sebagai ruang perawatan tubuh, rekreasi, dan interaksi sosial.",
+      "asal_usul": "Pemerintah Kota Fuzhou menyatakan pemanfaatan sumber air panas di kota itu memiliki sejarah lebih dari 1.700 tahun. Angka tersebut merujuk pada sejarah pemanfaatan sumber air panas Fuzhou secara umum, bukan bukti bahwa seluruh bentuk layanan 洗汤 yang dikenal sekarang telah berlangsung tanpa perubahan selama periode tersebut. Kebiasaan mandi dan berganti pakaian sebelum atau sesudah peristiwa penting dalam kehidupan masyarakat disebut dalam dokumentasi pemerintah setempat sebagai bagian dari tradisi lokal.",
+      "contoh": [
+        {
+          "hanzi": "福州人喜欢去温泉洗汤。",
+          "pinyin": "fú zhōu rén xǐ huan qù wēn quán xǐ tāng",
+          "arti": "Warga Fuzhou suka pergi ke pemandian air panas."
+        },
+        {
+          "hanzi": "洗汤以后可以喝茶休息。",
+          "pinyin": "xǐ tāng yǐ hòu kě yǐ hē chá xiū xi",
+          "arti": "Setelah berendam, orang dapat minum teh dan beristirahat."
+        },
+        {
+          "hanzi": "温泉澡堂也是社交的地方。",
+          "pinyin": "wēn quán zǎo táng yě shì shè jiāo de dì fang",
+          "arti": "Pemandian air panas juga merupakan tempat bersosialisasi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "盘架",
+          "pinyin": "pán jià",
+          "arti": "layanan tradisional menggosok punggung atau pijat di pemandian"
+        },
+        {
+          "hanzi": "温泉澡堂",
+          "pinyin": "wēn quán zǎo táng",
+          "arti": "pemandian umum air panas"
+        },
+        {
+          "hanzi": "曲艺",
+          "pinyin": "qǔ yì",
+          "arti": "seni pertunjukan tutur atau musik rakyat"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "福州温泉“洗汤”习俗 tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan sebagai tradisi dari Distrik Gulou, Fuzhou. Penanggalan tidak diisi karena ini kebiasaan sosial yang berlangsung sepanjang tahun, bukan festival dengan hari lunar tertentu. Klaim sejarah lebih dari 1.700 tahun berasal dari pemerintah kota mengenai pemanfaatan sumber air panas Fuzhou; klaim itu tidak berarti setiap unsur layanan pemandian masa kini dapat ditarik langsung ke masa tersebut.",
+      "catatan_bunyi": "洗汤 dibaca xǐ tāng. Dalam konteks ini 汤 berarti air panas atau pemandian, bukan sup.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.gl.gov.cn/xjwz/zwgkml/zdlyxxgk/ggwhty/whycbh/202604/t20260415_5308741.htm",
+        "https://www.fuzhou.gov.cn/zwgk/zdlyxxgk/chxjs/cxjsdt/202309/t20230905_4668639.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 福州温泉“洗汤”习俗 dari Distrik Gulou.",
+        "Pemerintah Distrik Gulou, uraian tradisi 洗汤; menjelaskan berendam, 盘架, minum teh, seni pertunjukan, layanan pemandian, dan kaitannya dengan kehidupan sehari-hari warga.",
+        "Pemerintah Kota Fuzhou, informasi pelestarian warisan budaya air panas; menyebut sejarah pemanfaatan air panas lebih dari 1.700 tahun dan status tradisi 洗汤."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul khusus dalam sumber yang digunakan. Riwayat pemanfaatan air panas Fuzhou merupakan informasi sejarah kota yang disampaikan pemerintah, bukan legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "泡汤",
+          "daerah": "温泉澡堂, 鼓楼区, 福州市 — warga berendam di kolam atau ruang pemandian air panas."
+        },
+        {
+          "kegiatan": "盘架",
+          "daerah": "传统温泉澡堂, 鼓楼区, 福州市 — layanan menggosok punggung dan pijat menjadi bagian dari rangkaian pemandian."
+        },
+        {
+          "kegiatan": "品茶",
+          "daerah": "温泉澡堂及周边休息区, 鼓楼区, 福州市 — pengunjung minum teh dan beristirahat setelah mandi."
+        },
+        {
+          "kegiatan": "曲艺表演",
+          "daerah": "传统澡堂及相关文化场所, 鼓楼区, 福州市 — seni pertunjukan rakyat menjadi salah satu unsur hiburan yang disebut dokumentasi lokal."
+        },
+        {
+          "kegiatan": "沐浴更衣",
+          "daerah": "福州市区, 尤其鼓楼区温泉生活圈 — kebiasaan mandi dan berganti pakaian dikaitkan dengan sejumlah peristiwa penting dan pergantian musim dalam kehidupan masyarakat."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pemandian air panas berfungsi sebagai ruang bersama yang menghubungkan perawatan tubuh, waktu istirahat, hiburan, dan percakapan. Makna sosial ini muncul dari cara masyarakat mengintegrasikan pemandian ke dalam rutinitas sehari-hari, bukan dari satu doktrin atau ritual keagamaan tertentu.",
+      "variasi_daerah": "Entri ini membahas tradisi pemandian air panas di Fuzhou, khususnya dokumentasi Distrik Gulou. Praktik di kota-kota sumber air panas lain di Tiongkok tidak diasumsikan sama, dan layanan tiap pemandian dapat berbeda."
+    },
+    {
+      "id": "FT-495",
+      "kategori": "FT",
+      "hanzi": "沙县七夕蒙学式",
+      "hanzi_tradisional": "沙縣七夕蒙學式",
+      "pinyin": "shā xiàn qī xī méng xué shì",
+      "arti_harfiah": "Upacara pengenalan belajar bagi anak pada Qixi di Shaxian.",
+      "makna": "沙县七夕蒙学式 adalah tradisi lokal di Shaxian, Sanming, yang menandai awal pendidikan anak atau masuknya anak ke tahap belajar. Pada perayaan Qixi, keluarga dapat menyiapkan buah, dupa, lilin, perlengkapan belajar, serta sajian simbolis seperti 糖塔 (menara gula) dan 旗杆斗 (hiasan berbentuk tiang dan wadah bendera). Kakek-nenek dari pihak ibu dalam dokumentasi kontemporer membawa hadiah tersebut kepada cucu sebagai harapan agar anak cerdas dan tekun belajar.",
+      "asal_usul": "Catatan 《沙县志》 edisi 1928, sebagaimana dikutip dalam laporan Fujian Daily, mencatat bahwa pada Qixi anak yang baru masuk sekolah menata buah, dupa, dan lilin di halaman lalu membaca sebagai bagian dari praktik yang disebut 乞巧. Laporan kontemporer juga memuat penjelasan rakyat mengenai hubungan penghormatan kepada 魁星 (figur kepercayaan yang diasosiasikan dengan keberhasilan sastra dan ujian) dengan doa kecerdasan anak. Hubungan antara pemberian 糖塔 dan 旗杆斗 dengan tradisi daftar nama lulusan ujian kekaisaran merupakan penjelasan yang disampaikan dalam reportase, bukan kesimpulan yang telah dibuktikan melalui kajian arsip independen.",
+      "contoh": [
+        {
+          "hanzi": "沙县七夕有蒙学式。",
+          "pinyin": "shā xiàn qī xī yǒu méng xué shì",
+          "arti": "Di Shaxian terdapat upacara pengenalan belajar pada Qixi."
+        },
+        {
+          "hanzi": "外公外婆给孩子送糖塔。",
+          "pinyin": "wài gōng wài pó gěi hái zi sòng táng tǎ",
+          "arti": "Kakek dan nenek dari pihak ibu memberikan menara gula kepada anak."
+        },
+        {
+          "hanzi": "家人希望孩子勤奋读书。",
+          "pinyin": "jiā rén xī wàng hái zi qín fèn dú shū",
+          "arti": "Keluarga berharap anak rajin belajar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "蒙学",
+          "pinyin": "méng xué",
+          "arti": "pendidikan dasar atau pengenalan belajar bagi anak"
+        },
+        {
+          "hanzi": "糖塔",
+          "pinyin": "táng tǎ",
+          "arti": "hiasan berbentuk menara yang dibuat dari gula"
+        },
+        {
+          "hanzi": "旗杆斗",
+          "pinyin": "qí gān dǒu",
+          "arti": "hiasan tradisional berupa tiang dan wadah kecil, bermakna harapan keberhasilan belajar"
+        }
+      ],
+      "tema": [
+        "anak",
+        "belajar",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "沙县七夕蒙学式 tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan untuk Distrik Shaxian, Sanming. Hari utamanya mengikuti Qixi, 七月初七 dalam kalender lunar. Laporan mengenai tradisi lokal menyebut kegiatan keluarga dapat berlangsung dalam rentang awal hingga hari ketujuh bulan lunar ketujuh; karena itu tanggal festival ditulis 七月初七, sementara kegiatan persiapan atau praktik keluarga yang berlangsung pada 七月初一至初七 tidak diperlakukan sebagai tanggal festival yang berbeda. Rujukan 1928 berasal dari kutipan 《沙县志》 dalam laporan pers; kisah asal-usul simbolik hadiah harus dibaca sebagai penjelasan tradisi lokal.",
+      "catatan_bunyi": "七夕 dibaca qī xī, nama festival yang juga dikenal sebagai Qixi. 蒙学 (méng xué) merujuk pada pendidikan awal anak, bukan nama sekolah modern tertentu.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://fjrb.fjdaily.com/pc/con/202608/30/content_560603.html",
+        "https://www.mnw.cn/news/sm/3119743.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 沙县七夕蒙学式 dari Distrik Shaxian, Sanming.",
+        "Fujian Daily, reportase tentang tradisi pembukaan belajar di Shaxian; mengutip catatan 《沙县志》 edisi 1928 dan menjelaskan praktik keluarga, 糖塔, 旗杆斗, serta kegiatan kontemporer.",
+        "Minnan Net, laporan yang bersumber dari Fujian Daily; mendokumentasikan bentuk upacara dan penjelasan simbolik yang beredar di masyarakat."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Penjelasan yang mengaitkan upacara dengan 魁星 dan harapan memperoleh kecerdasan termasuk kepercayaan dan penuturan tradisi lokal. Penjelasan tentang hubungan 糖塔 serta 旗杆斗 dengan sistem ujian kekaisaran dicatat sebagai interpretasi yang dikutip reportase, bukan fakta asal-usul yang dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "摆设瓜果香烛",
+          "daerah": "家庭庭院, 沙县区, 三明市 — keluarga menata buah, dupa, dan lilin dalam praktik yang dikutip dari catatan lokal 1928."
+        },
+        {
+          "kegiatan": "拜魁星祈慧",
+          "daerah": "家庭仪式及社区活动, 沙县区, 三明市 — sebagian praktik tradisional memuat penghormatan kepada 魁星 sebagai simbol harapan kecerdasan."
+        },
+        {
+          "kegiatan": "外祖父母送糖塔",
+          "daerah": "沙县城区及周边乡村, 沙县区, 三明市 — kakek-nenek dari pihak ibu membawa 糖塔 kepada cucu yang akan mulai sekolah."
+        },
+        {
+          "kegiatan": "制作旗杆斗",
+          "daerah": "东门古街及本地手工制作点, 沙县区, 三明市 — perajin membuat hiasan kertas 旗杆斗 untuk perlengkapan upacara dan kegiatan pewarisan."
+        },
+        {
+          "kegiatan": "七夕蒙学亲子活动",
+          "daerah": "东门历史文化街区及沙县各乡村, 沙县区, 三明市 — kegiatan kontemporer memperkenalkan tradisi melalui upacara simbolis dan pengalaman belajar anak."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糖塔",
+          "pinyin": "táng tǎ",
+          "id": "menara gula yang dibawa sebagai hadiah simbolis pada tradisi Qixi Shaxian",
+          "daerah": "Shaxian, Sanming, Fujian"
+        }
+      ],
+      "makna_filosofis": "Upacara ini menempatkan pendidikan anak sebagai harapan bersama keluarga dan komunitas. 糖塔 dan 旗杆斗 berfungsi sebagai simbol doa agar anak tumbuh cerdas, tekun, dan berhasil dalam pendidikan; makna tersebut dijelaskan sebagai simbolisme tradisi setempat, bukan ramalan atau jaminan hasil belajar.",
+      "variasi_daerah": "Entri ini terbatas pada praktik Qixi di Shaxian, Sanming. Bentuk hadiah, susunan ritual, dan tingkat pelaksanaan dapat berbeda antara keluarga, desa, dan acara revitalisasi kontemporer; praktik ini tidak digeneralisasi untuk seluruh perayaan 七夕 di Tiongkok."
+    }
+  ]
+}
