@@ -1,0 +1,508 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-615",
+  "entri": [
+    {
+      "id": "FT-611",
+      "kategori": "FT",
+      "hanzi": "侗锦织造技艺",
+      "hanzi_tradisional": "侗錦織造技藝",
+      "pinyin": "dòng jǐn zhī zào jì yì",
+      "arti_harfiah": "keterampilan menenun brokat suku Dong",
+      "makna": "侗锦织造技艺 adalah tradisi menenun brokat masyarakat Dong, terutama di Kabupaten Otonom Dong Tongdao, Hunan. Kain dibuat dengan alat tenun tradisional melalui pengolahan kapas, pemintalan, pewarnaan benang, penataan lungsi, dan penenunan motif. Terdapat 素锦 (brokat monokrom) dan 彩锦 (brokat berwarna). Motif geometris, hewan, tumbuhan, serta bentuk kehidupan sehari-hari merekam pengetahuan dan pandangan budaya masyarakat Dong.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat proyek 侗锦织造技艺 sebagai proyek nasional nomor Ⅷ-104, diumumkan pada gelombang kedua tahun 2008, dengan wilayah pengajuan Kabupaten Otonom Dong Tongdao, Hunan. Sumber resmi menyebut sejarahnya dapat ditelusuri lebih dari dua ribu tahun; klaim kronologis tersebut mengikuti keterangan deskripsi proyek.",
+      "contoh": [
+        {
+          "hanzi": "侗锦图案常有几何纹样",
+          "pinyin": "dòng jǐn tú àn cháng yǒu jǐ hé wén yàng",
+          "id": "Motif brokat Dong sering memiliki pola geometris."
+        },
+        {
+          "hanzi": "织娘先把棉纱染成彩色",
+          "pinyin": "zhī niáng xiān bǎ mián shā rǎn chéng cǎi sè",
+          "id": "Penenun terlebih dahulu mewarnai benang kapas."
+        },
+        {
+          "hanzi": "传统织锦需要耐心和技巧",
+          "pinyin": "chuán tǒng zhī jǐn xū yào nài xīn hé jì qiǎo",
+          "id": "Penenunan tradisional membutuhkan kesabaran dan keterampilan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "侗锦",
+          "pinyin": "dòng jǐn",
+          "id": "brokat tradisional masyarakat Dong"
+        },
+        {
+          "hanzi": "经线",
+          "pinyin": "jīng xiàn",
+          "id": "benang lungsi yang membujur pada alat tenun"
+        },
+        {
+          "hanzi": "纬线",
+          "pinyin": "wěi xiàn",
+          "id": "benang pakan yang melintang pada kain"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Tradisi ini berpusat di Tongdao, Hunan, dan tidak boleh disamakan dengan sulaman tangan atau teknik pewarnaan kain biru. Motif dapat mengandung simbol dan makna lokal; penafsiran setiap motif perlu merujuk pada komunitas atau perajin. Kuliner yang dicantumkan merupakan konteks makanan masyarakat Dong, bukan bagian proses menenun.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 侗锦织造技艺（项目编号Ⅷ-104）: https://www.ihchina.cn/project_details/14490/",
+        "湖南省文化和旅游厅 — 侗锦织造技艺及工序: https://whhlyt.hunan.gov.cn/whhlyt/news/gzdt/201406/t20140611_5422139.html",
+        "通道侗族自治县人民政府 — 侗乡特色美食之旅: https://www.huaihua.gov.cn/huaihua/c101116/202508/9508daf0f0f14ca99803af3f701f11eb.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采棉并进行轧棉、清理等纤维准备",
+          "daerah": "通道侗族自治县, 湖南省"
+        },
+        {
+          "kegiatan": "手工纺纱，将棉纤维制成织线",
+          "daerah": "通道侗族自治县各侗寨, 湖南省"
+        },
+        {
+          "kegiatan": "按需要染色并整理彩色纱线",
+          "daerah": "通道侗族自治县, 湖南省"
+        },
+        {
+          "kegiatan": "在织机上排经、穿综并安排纹样",
+          "daerah": "牙屯堡镇、双江镇等, 通道侗族自治县, 湖南省"
+        },
+        {
+          "kegiatan": "以手工织机织造素锦或彩锦并用于服饰和生活用品",
+          "daerah": "通道侗族自治县, 湖南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸鱼",
+          "pinyin": "suān yú",
+          "id": "ikan yang diawetkan melalui pengasinan dan fermentasi, dikenal dalam tradisi kuliner masyarakat Dong",
+          "daerah": "通道侗族自治县, 湖南省"
+        },
+        {
+          "hanzi": "油茶",
+          "pinyin": "yóu chá",
+          "id": "minuman/makanan gurih khas Dong dari teh, minyak, dan bahan pangan seperti beras ketan; juga digunakan untuk menjamu tamu",
+          "daerah": "通道侗族自治县, 湖南省"
+        }
+      ],
+      "makna_filosofis": "侗锦 memperlihatkan hubungan antara keterampilan rumah tangga, identitas komunitas, dan pengetahuan alam yang dituangkan ke dalam motif. Pewarisan melalui praktik keluarga dan pelatihan menjadikan kain sebagai media kesinambungan budaya antargenerasi.",
+      "variasi_daerah": "Pusat proyek nasional berada di Tongdao, Hunan, dengan persebaran antardesa. Motif, kombinasi warna, dan pemanfaatan kain dapat berbeda menurut desa, fungsi tekstil, serta tradisi keluarga penenun."
+    },
+    {
+      "id": "FT-612",
+      "kategori": "FT",
+      "hanzi": "芜湖铁画锻制技艺",
+      "hanzi_tradisional": "蕪湖鐵畫鍛製技藝",
+      "pinyin": "wú hú tiě huà duàn zhì jì yì",
+      "arti_harfiah": "teknik menempa lukisan besi Wuhu",
+      "makna": "芜湖铁画锻制技艺 adalah seni membuat komposisi bergambar dari besi tempa di Wuhu, Anhui. Perajin memperlakukan palu sebagai kuas dan besi sebagai media gambar: batang besi dipanaskan, ditempa, dibentuk, dilas, dikikir, dan dipahat menjadi lanskap, bunga, burung, atau tulisan. Hasilnya memiliki garis tegas dan kesan tiga dimensi.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat 芜湖铁画锻制技艺 sebagai proyek nasional nomor Ⅷ-39, gelombang pertama tahun 2006. Sumber resmi menyatakan tradisi ini tumbuh dari sejarah industri besi Wuhu dan berkembang pada masa Kangxi melalui pertemuan pandai besi Tang Peng (汤鹏) dan pelukis Xiao Yuncong (萧云从).",
+      "contoh": [
+        {
+          "hanzi": "铁画用铁条表现山水",
+          "pinyin": "tiě huà yòng tiě tiáo biǎo xiàn shān shuǐ",
+          "id": "Lukisan besi menggunakan batang besi untuk menggambarkan pegunungan dan perairan."
+        },
+        {
+          "hanzi": "工匠先把熟铁放进红炉加热",
+          "pinyin": "gōng jiàng xiān bǎ shú tiě fàng jìn hóng lú jiā rè",
+          "id": "Perajin terlebih dahulu memanaskan besi tempa di tungku."
+        },
+        {
+          "hanzi": "锻打和焊接决定作品的细节",
+          "pinyin": "duàn dǎ hé hàn jiē jué dìng zuò pǐn de xì jié",
+          "id": "Penempaan dan pengelasan menentukan detail karya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "熟铁",
+          "pinyin": "shú tiě",
+          "id": "besi tempa yang menjadi bahan utama tradisi ini"
+        },
+        {
+          "hanzi": "锻打",
+          "pinyin": "duàn dǎ",
+          "id": "proses membentuk logam dengan pukulan palu"
+        },
+        {
+          "hanzi": "焊接",
+          "pinyin": "hàn jiē",
+          "id": "penyambungan bagian logam dengan pengelasan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Karya ini bukan lukisan tinta pada kertas dan bukan kerajinan tembaga. Pembeda utamanya adalah penggunaan besi tempa sebagai garis dan bidang gambar, dengan proses panas serta penyambungan logam. Makanan yang dicantumkan adalah kuliner Wuhu, bukan bagian dari tradisi besi tempa.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 芜湖铁画锻制技艺（项目编号Ⅷ-39）: https://www.ihchina.cn/ccr_detail/14329/",
+        "芜湖市人民政府 — 地道小吃: https://www.wuhu.gov.cn/mlwh/lywh/ddxc/index.html",
+        "文化和旅游部 — 芜湖匠心寻味之旅: https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9685.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择熟铁材料并按画稿设计构图",
+          "daerah": "芜湖市, 安徽省"
+        },
+        {
+          "kegiatan": "将铁料放入红炉加热至适合锻打的状态",
+          "daerah": "芜湖市传统铁画作坊, 安徽省"
+        },
+        {
+          "kegiatan": "以锻、钻、抬、压等手法形成线条和造型",
+          "daerah": "芜湖市, 安徽省"
+        },
+        {
+          "kegiatan": "通过焊接连接山石、枝叶和画面结构",
+          "daerah": "芜湖市, 安徽省"
+        },
+        {
+          "kegiatan": "进行锉、凿、修整并装框展示作品",
+          "daerah": "芜湖市, 安徽省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "小笼汤包",
+          "pinyin": "xiǎo lóng tāng bāo",
+          "id": "kulit pangsit tipis berisi daging dan kuah kaldu, salah satu kudapan khas Wuhu",
+          "daerah": "芜湖市, 安徽省"
+        },
+        {
+          "hanzi": "虾籽面",
+          "pinyin": "xiā zǐ miàn",
+          "id": "mi kuah dengan taburan telur udang yang dikenal sebagai makanan lokal Wuhu",
+          "daerah": "芜湖市, 安徽省"
+        }
+      ],
+      "makna_filosofis": "铁画 mempertemukan keterampilan pandai besi dan komposisi seni lukis. Tradisi ini menunjukkan bagaimana pengetahuan material dan ketelitian tangan dapat diubah menjadi bahasa visual.",
+      "variasi_daerah": "Proyek ini berpusat di Wuhu, Anhui. Karya dapat berupa lanskap, bunga dan burung, kaligrafi, atau komposisi dekoratif; variasi terletak pada tema, skala, serta teknik pembentukan dan penyambungan."
+    },
+    {
+      "id": "FT-613",
+      "kategori": "FT",
+      "hanzi": "定瓷烧制技艺",
+      "hanzi_tradisional": "定瓷燒製技藝",
+      "pinyin": "dìng cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran porselen Ding",
+      "makna": "定瓷烧制技艺 adalah tradisi pembuatan porselen Ding yang berpusat di Kabupaten Quyang, Hebei. Tradisi ini bermula pada masa Tang dan berkembang pada Dinasti Song Utara. Bahan bakunya mencakup kuarsa, feldspar, dan tanah liat setempat. Tahapannya meliputi pengolahan bahan, pembentukan, perapian badan, dekorasi ukir, pelapisan glasir, dan pembakaran. Teknik 覆烧法 (pembakaran terbalik) menjadi inovasi penting dalam sejarah produksi Ding.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat 定瓷烧制技艺 sebagai proyek nasional nomor Ⅷ-92, gelombang kedua tahun 2008, dengan wilayah pengajuan Kabupaten Quyang, Hebei. Sumber resmi menyebut porselen Ding dimulai pada masa Tang dan berkembang pada Song Utara. Teknik halusnya sempat terputus setelah kemunduran pada masa Yuan dan mulai dipulihkan sejak dekade 1970-an.",
+      "contoh": [
+        {
+          "hanzi": "定瓷以细腻的胎质闻名",
+          "pinyin": "dìng cí yǐ xì nì de tāi zhì wén míng",
+          "id": "Porselen Ding dikenal karena badan keramiknya yang halus."
+        },
+        {
+          "hanzi": "工匠用刻花装饰瓷器表面",
+          "pinyin": "gōng jiàng yòng kè huā zhuāng shì cí qì biǎo miàn",
+          "id": "Perajin menghias permukaan porselen dengan ukiran."
+        },
+        {
+          "hanzi": "覆烧法是定窑的重要技术",
+          "pinyin": "fù shāo fǎ shì dìng yáo de zhòng yào jì shù",
+          "id": "Metode pembakaran terbalik merupakan teknik penting kiln Ding."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "定窑",
+          "pinyin": "dìng yáo",
+          "id": "pusat produksi keramik historis yang menghasilkan porselen Ding"
+        },
+        {
+          "hanzi": "覆烧法",
+          "pinyin": "fù shāo fǎ",
+          "id": "teknik pembakaran dengan posisi benda dibalik"
+        },
+        {
+          "hanzi": "刻花",
+          "pinyin": "kè huā",
+          "id": "dekorasi permukaan keramik dengan teknik ukir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "定瓷 berbeda dari Xing kiln (FT-591), Jizhou kiln (FT-592), Dehua (FT-563), dan Jun porcelain (FT-610). Pembeda utamanya adalah pusat Quyang, karakter badan dan glasir Ding, dekorasi ukir, serta catatan historis penggunaan 覆烧法. Sumber resmi menyebut warna glasir selain putih. Keterampilan halus historis pernah hilang dan dipulihkan pada era modern.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 定瓷烧制技艺（项目编号Ⅷ-92）: https://www.ihchina.cn/project_details/14448/",
+        "曲阳县人民政府 — 曲阳缸炉烧饼: https://www.quyang.gov.cn/d/fangzhiquyang/8599.html",
+        "保定发布 — 曲阳县特色小吃与乡村活动: https://m.thepaper.cn/newsDetail_forward_26943265"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "从当地开采石英、长石和黏土等制瓷原料",
+          "daerah": "涧磁、北镇、燕川一带, 曲阳县, 河北省"
+        },
+        {
+          "kegiatan": "按配比加工原料、制泥并陈腐",
+          "daerah": "曲阳县, 河北省"
+        },
+        {
+          "kegiatan": "拉坯成型、修坯并刻花装饰",
+          "daerah": "曲阳县, 河北省"
+        },
+        {
+          "kegiatan": "采用浸入法施釉并整理器坯",
+          "daerah": "曲阳县, 河北省"
+        },
+        {
+          "kegiatan": "使用传统装烧方法烧制并检验器物",
+          "daerah": "曲阳县, 河北省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "缸炉烧饼",
+          "pinyin": "gāng lú shāo bǐng",
+          "id": "roti pipih wijen khas Quyang yang dipanggang pada dinding tungku berbentuk gentong",
+          "daerah": "曲阳县, 河北省"
+        },
+        {
+          "hanzi": "黑闺女饺子",
+          "pinyin": "hēi guī nǚ jiǎo zi",
+          "id": "pangsit khas Quyang yang dikenal dengan nama lokal Hei Guinu",
+          "daerah": "曲阳县, 河北省"
+        }
+      ],
+      "makna_filosofis": "Porselen Ding memperlihatkan hubungan antara sumber daya geologi setempat, kecakapan teknis, dan kebutuhan estetika lintas zaman. Riwayat hilangnya sebagian teknik lalu upaya pemulihannya menunjukkan bahwa warisan kerajinan memerlukan dokumentasi dan pewarisan aktif.",
+      "variasi_daerah": "Tradisi Ding berpusat di Quyang, yang dahulu terkait dengan wilayah Dingzhou. Perbedaan warna glasir, bentuk benda, dekorasi ukir, dan teknik pembakaran mencerminkan variasi produk serta periode produksinya."
+    },
+    {
+      "id": "FT-614",
+      "kategori": "FT",
+      "hanzi": "唐三彩烧制技艺",
+      "hanzi_tradisional": "唐三彩燒製技藝",
+      "pinyin": "táng sān cǎi shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran keramik tiga warna Tang",
+      "makna": "唐三彩烧制技艺 adalah teknik pembuatan tembikar berlapis glasir warna-warni yang terkenal dari masa Dinasti Tang dan sangat terkait dengan temuan arkeologis di Luoyang. Sebutan 三彩 merujuk pada penggunaan glasir terutama kuning, hijau, dan putih, bukan berarti setiap benda hanya memiliki tiga warna. Badan benda dibentuk dan dikeringkan, dibakar awal pada suhu lebih dari 1.000°C, kemudian diberi glasir dan dibakar kembali sekitar 900°C. Glasir suhu rendah dapat meleleh dan saling mengalir sehingga menghasilkan efek warna khas.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat 唐三彩烧制技艺 sebagai proyek nasional nomor Ⅷ-94, gelombang kedua tahun 2008 dengan wilayah pengajuan Kota Luoyang, Henan. Sumber resmi menyebut tembikar ini berkembang pada masa Tang dan memiliki sejarah sekitar 1.300 tahun. Tradisi pembakaran keluarga Gao di Mengjin tercatat sejak masa Qianlong pada Dinasti Qing.",
+      "contoh": [
+        {
+          "hanzi": "唐三彩常见黄色绿色和白色",
+          "pinyin": "táng sān cǎi cháng jiàn huáng sè lǜ sè hé bái sè",
+          "id": "Tang sancai lazim menampilkan warna kuning, hijau, dan putih."
+        },
+        {
+          "hanzi": "陶坯干燥以后先进行素烧",
+          "pinyin": "táo pēi gān zào yǐ hòu xiān jìn xíng sù shāo",
+          "id": "Setelah badan tembikar kering, dilakukan pembakaran awal."
+        },
+        {
+          "hanzi": "釉料在窑中融化并自然流动",
+          "pinyin": "yòu liào zài yáo zhōng róng huà bìng zì rán liú dòng",
+          "id": "Bahan glasir meleleh dan mengalir secara alami di dalam kiln."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "唐三彩",
+          "pinyin": "táng sān cǎi",
+          "id": "tembikar glasir warna-warni yang berkembang pada masa Dinasti Tang"
+        },
+        {
+          "hanzi": "素胎",
+          "pinyin": "sù tāi",
+          "id": "badan tembikar tanpa glasir sebelum pelapisan"
+        },
+        {
+          "hanzi": "低温釉",
+          "pinyin": "dī wēn yòu",
+          "id": "glasir yang matang pada suhu pembakaran relatif rendah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "唐三彩 adalah tembikar (陶器), bukan porselen putih atau keramik glasir suhu tinggi seperti beberapa tradisi kiln lain. Pembeda utamanya adalah badan tanah liat, glasir transparan suhu rendah, palet warna khas, dan proses dua kali pembakaran. Nama tiga warna bersifat konvensional; kombinasi warna dapat lebih beragam.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 唐三彩烧制技艺（项目编号Ⅷ-94）: https://www.ihchina.cn/ccr_detail/14450/",
+        "洛阳市人大 — 洛阳水席与地方饮食文化: https://lysrd.henanrd.gov.cn/2025/03-30/216942.html",
+        "新华网 — 洛阳水席制作技艺与城市饮食文化: https://www1.xinhuanet.com/politics/20261204/c6ea9b7f504d4c83a20a67e2b7cb6e22/c.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选用当地高岭土等原料并加工制备胎泥",
+          "daerah": "孟津区及洛阳市, 河南省"
+        },
+        {
+          "kegiatan": "塑造人物、动物、器皿等造型并自然干燥",
+          "daerah": "孟津区, 洛阳市, 河南省"
+        },
+        {
+          "kegiatan": "将干燥坯胎入窑进行高温素烧",
+          "daerah": "孟津区, 洛阳市, 河南省"
+        },
+        {
+          "kegiatan": "在素烧胎体上施加黄、绿、白等釉料",
+          "daerah": "孟津区, 洛阳市, 河南省"
+        },
+        {
+          "kegiatan": "再次入窑进行低温釉烧并整理成品",
+          "daerah": "孟津区及洛阳市, 河南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "洛阳水席",
+          "pinyin": "luò yáng shuǐ xí",
+          "id": "jamuan khas Luoyang yang menyajikan rangkaian hidangan berkuah secara bertahap",
+          "daerah": "洛阳市, 河南省"
+        },
+        {
+          "hanzi": "牡丹燕菜",
+          "pinyin": "mǔ dān yàn cài",
+          "id": "hidangan berbahan utama lobak putih dengan hiasan berbentuk bunga peony, terkenal dalam Luoyang Shuixi",
+          "daerah": "洛阳市, 河南省"
+        }
+      ],
+      "makna_filosofis": "Bentuk patung, hewan, dan wadah 唐三彩 menjadi jendela untuk memahami estetika, kehidupan material, dan praktik pemakaman pada masa Tang. Tradisi ini memperlihatkan bagaimana bahan lokal dan penguasaan api kiln membentuk identitas seni wilayah.",
+      "variasi_daerah": "Pusat proyek nasional berada di Luoyang, dengan tradisi keluarga pembakaran yang terdokumentasi di Mengjin. Bentuk karya mencakup figur manusia, hewan, burung, dan wadah; warna berubah menurut komposisi glasir dan kondisi pembakaran."
+    },
+    {
+      "id": "FT-615",
+      "kategori": "FT",
+      "hanzi": "广彩瓷烧制技艺",
+      "hanzi_tradisional": "廣彩瓷燒製技藝",
+      "pinyin": "guǎng cǎi cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembuatan porselen lukis warna Guangzhou",
+      "makna": "广彩瓷烧制技艺, juga dikenal sebagai 广州织金彩瓷, adalah tradisi dekorasi porselen dengan lukisan warna di atas glasir yang berkembang di Guangzhou, Guangdong. Tradisi ini muncul sekitar masa Kangxi pada Dinasti Qing dan berkembang karena perdagangan ekspor. Ciri visualnya meliputi komposisi padat, warna cerah, detail halus, serta penggunaan warna emas. Keterampilan mencakup pembuatan pigmen, penggunaan alat lukis, dekorasi tangan, teknik 封金斗彩, dan pembakaran akhir.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat 广彩瓷烧制技艺 sebagai proyek nasional nomor Ⅷ-97, gelombang kedua tahun 2008 dengan wilayah pengajuan Guangzhou, Guangdong. Sumber resmi menyatakan tradisi ini bermula sekitar masa Kangxi dan telah berlangsung lebih dari 300 tahun; produk 广彩 pernah diekspor karena permintaan pedagang Eropa. Guangzhou Intangible Cultural Heritage Center menjelaskan bahwa porselen putih dari Jingdezhen dibawa ke Guangzhou untuk diberi lukisan warna sebelum diekspor.",
+      "contoh": [
+        {
+          "hanzi": "广彩瓷以鲜艳色彩和金彩闻名",
+          "pinyin": "guǎng cǎi cí yǐ xiān yàn sè cǎi hé jīn cǎi wén míng",
+          "id": "Porselen Guangcai dikenal karena warna cerah dan dekorasi emas."
+        },
+        {
+          "hanzi": "画工在白瓷表面绘制花鸟",
+          "pinyin": "huà gōng zài bái cí biǎo miàn huì zhì huā niǎo",
+          "id": "Pelukis menghias permukaan porselen putih dengan bunga dan burung."
+        },
+        {
+          "hanzi": "广彩曾经大量销往海外市场",
+          "pinyin": "guǎng cǎi céng jīng dà liàng xiāo wǎng hǎi wài shì chǎng",
+          "id": "Guangcai pernah diekspor dalam jumlah besar ke pasar luar negeri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "广彩",
+          "pinyin": "guǎng cǎi",
+          "id": "sebutan ringkas untuk tradisi porselen lukis warna Guangzhou"
+        },
+        {
+          "hanzi": "釉上彩",
+          "pinyin": "yòu shàng cǎi",
+          "id": "dekorasi warna yang dilukis di atas lapisan glasir"
+        },
+        {
+          "hanzi": "封金",
+          "pinyin": "fēng jīn",
+          "id": "teknik penyelesaian atau penyegelan dekorasi emas pada porselen"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "perjalanan"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "广彩 adalah teknik lukis warna di atas glasir (釉上彩), berbeda dari teknik lima warna bawah glasir Liling (FT-608) dan genteng glasir arsitektur Qufu (FT-606). Sumber resmi menyebut badan porselen putih pada tahap awal dapat berasal dari Jingdezhen lalu dihias di Guangzhou; jangan menganggap seluruh badan porselen selalu dibentuk dan dibakar pertama kali di Guangzhou.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 广彩瓷烧制技艺（项目编号Ⅷ-97）: https://www.ihchina.cn/project_details/14453/",
+        "广州非遗中心 — 广彩瓷烧制技艺: https://www.gzass.gd.cn/whzc/wenhuaziyuan/wenhuayichan/198.html",
+        "广州市荔湾区人民政府 — 荔湾传统饮食文化: https://www.lw.gov.cn/zjlw/lwgs/content/mpost_2532698.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备彩绘颜料并按作品设计调配颜色",
+          "daerah": "广州市, 广东省"
+        },
+        {
+          "kegiatan": "选择素瓷器坯并清洁待装饰表面",
+          "daerah": "广州市及历史上的景德镇供坯渠道"
+        },
+        {
+          "kegiatan": "使用传统画笔绘制人物、花鸟和装饰纹样",
+          "daerah": "广州市, 广东省"
+        },
+        {
+          "kegiatan": "施作积金、封金斗彩等装饰工序",
+          "daerah": "广州市, 广东省"
+        },
+        {
+          "kegiatan": "完成低温复烧并检查彩绘、金饰效果",
+          "daerah": "广州市番禺区及广州市, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "广式肠粉",
+          "pinyin": "guǎng shì cháng fěn",
+          "id": "lembaran tepung beras kukus dengan isian dan saus, makanan tradisional kawasan Xiguan Guangzhou",
+          "daerah": "荔湾区, 广州市, 广东省"
+        },
+        {
+          "hanzi": "荔湾艇仔粥",
+          "pinyin": "lì wān tǐng zǎi zhōu",
+          "id": "bubur khas Liwan yang secara historis dijajakan dari perahu kecil di sekitar kawasan perairan Lizhiwan",
+          "daerah": "荔湾区, 广州市, 广东省"
+        }
+      ],
+      "makna_filosofis": "广彩 mencerminkan pertemuan keterampilan seni Tiongkok selatan dengan selera dan jaringan perdagangan lintas negara. Perpaduan motif lokal, teknik lukis, dan penggunaan emas menjadikan porselen ini media pertukaran budaya.",
+      "variasi_daerah": "Tradisi ini berpusat di Guangzhou, termasuk bengkel dan pusat produksi di kawasan kota serta Panyu. Gaya lukis dapat mencakup pola tradisional Tiongkok, pengaruh teknik Barat, pesanan khusus, dekorasi emas, dan pendekatan Lingnan; ragam produk berubah mengikuti pasar dan periode sejarah."
+    }
+  ]
+}
