@@ -792,3 +792,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 107 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 108 (FT-536–FT-540) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_108_hasil.json` berisi FT-536 京剧; FT-537 中国蚕桑丝织技艺; FT-538 中国传统木结构营造技艺; FT-539 中国水密隔舱福船制造技艺; dan FT-540 花儿.
+- Sumber primer utama: UNESCO Intangible Cultural Heritage, termasuk halaman unsur dan keputusan pencantuman. FT-536 Peking opera (2010); FT-537 sericulture and silk craftsmanship (2009); FT-538 traditional timber-framed architectural craftsmanship (2009); FT-539 watertight-bulkhead technology of Chinese junks (2010, List of Intangible Cultural Heritage in Need of Urgent Safeguarding); FT-540 Hua’er (2009).
+- Batas klaim: FT-536 menjelaskan konvensi pertunjukan dan pusat Beijing–Tianjin–Shanghai; FT-537 membahas seluruh rantai pemeliharaan ulat sutra hingga penenunan dan membatasi ritual pada komunitas yang disebut UNESCO; FT-538 berfokus pada kerangka bangunan kayu dan dibedakan dari teknik jembatan kayu FT-530; FT-539 berfokus pada sekat kedap air lambung kapal dan dibedakan dari teknik layar FT-500; FT-540 membahas nyanyian lintas sembilan kelompok etnis di Gansu/Qinghai dan tidak diperlakukan sebagai satu festival bertanggal.
+- Kelima entri merupakan seni pertunjukan, tradisi kerajinan, atau teknik, bukan festival dengan satu tanggal tetap; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null. `makanan_khas` kosong karena sumber primer yang digunakan tidak menetapkan makanan khas khusus.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-536–FT-540; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema sesuai taksonomi 28 nilai pada prompt Bagian 3.
+- Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin untuk judul, seluruh contoh, dan kata kunci. Validasi struktur ini tidak menggantikan penilaian ahli atas seluruh klaim budaya.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 108 selesai dibuat dan diverifikasi di branch kerja.**
