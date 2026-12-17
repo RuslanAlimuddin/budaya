@@ -1,0 +1,455 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-556",
+      "kategori": "FT",
+      "hanzi": "景泰蓝制作技艺",
+      "hanzi_tradisional": "景泰藍製作技藝",
+      "pinyin": "jǐng tài lán zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan enamel kawat jepit Jingtailan",
+      "makna": "景泰蓝, yang juga disebut 铜胎掐丝珐琅 (enamel berwarna pada badan tembaga dengan hiasan kawat), merupakan kerajinan logam dan enamel yang dikenal melalui warna cerah serta pola yang dibatasi kawat tipis. Perajin membentuk badan tembaga, menempelkan kawat menjadi pola, mengisi ruang dengan glasir enamel, membakarnya, menghaluskan permukaan, lalu melapisinya dengan emas. Entri ini merujuk pada tradisi Beijing yang tercatat sebagai proyek warisan budaya takbenda nasional, bukan setiap produk enamel di Tiongkok.",
+      "asal_usul": "Sumber resmi warisan budaya takbenda menyebut 景泰蓝 sebagai nama yang berkaitan dengan kematangan teknik pada masa pemerintahan Jingtai Dinasti Ming. Teknik Beijing berkembang melalui perpaduan keterampilan enamel logam dan tradisi pengerjaan tembaga; pada masa Ming dan Qing terdapat bengkel enamel di lingkungan istana Beijing. Proyek 景泰蓝制作技艺 dari Beijing tercantum dalam daftar nasional gelombang pertama tahun 2006.",
+      "contoh": [
+        {
+          "hanzi": "景泰蓝需要经过多道工序",
+          "pinyin": "jǐng tài lán xū yào jīng guò duō dào gōng xù",
+          "arti": "景泰蓝 harus melalui banyak tahapan pengerjaan."
+        },
+        {
+          "hanzi": "工匠先在铜胎上设计图案",
+          "pinyin": "gōng jiàng xiān zài tóng tāi shàng shè jì tú àn",
+          "arti": "Perajin terlebih dahulu merancang pola pada badan tembaga."
+        },
+        {
+          "hanzi": "掐丝和点蓝都考验手艺",
+          "pinyin": "qiā sī hé diǎn lán dōu kǎo yàn shǒu yì",
+          "arti": "Pemasangan kawat dan pengisian enamel sama-sama menguji keterampilan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "铜胎掐丝珐琅",
+          "pinyin": "tóng tāi qiā sī fà láng",
+          "id": "enamel kawat pada badan tembaga"
+        },
+        {
+          "hanzi": "点蓝",
+          "pinyin": "diǎn lán",
+          "id": "pengisian enamel berwarna"
+        },
+        {
+          "hanzi": "烧蓝",
+          "pinyin": "shāo lán",
+          "id": "pembakaran enamel"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Nama 景泰蓝 merujuk khusus pada tradisi enamel logam yang matang pada era Jingtai, bukan berarti seluruh tekniknya baru diciptakan pada masa itu. Sumber pemerintah Beijing menjelaskan tahap pembuatan badan tembaga, 掐丝 (membentuk dan memasang kawat), 点蓝 (mengisi enamel), pembakaran, pemolesan, dan penyepuhan. Proyek Beijing tercatat sebagai warisan budaya takbenda nasional sejak 2006.",
+      "catatan_bunyi": "景泰蓝 dibaca jǐng tài lán; perhatikan nada ketiga pada jǐng dan nada keempat pada tài. Istilah 掐丝 qiā sī memakai nada pertama pada kedua suku kata.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14341",
+        "https://www.beijing.gov.cn/tsbj/jwwh/tushuofeiyi/202312/t20231225_3509082.html",
+        "https://www.chnmuseum.cn/zl/zlhg/201812/t20181220_32285.shtml"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 景泰蓝制作技艺, proyek Beijing gelombang pertama 2006",
+        "北京市人民政府 — uraian tahap pembuatan 景泰蓝",
+        "中国国家博物馆 — pameran warisan budaya Beijing, uraian 景泰蓝"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda asal-usul yang perlu dipakai untuk menjelaskan teknik ini. Sumber resmi yang digunakan menjelaskan perkembangan sejarah dan proses pengerjaan; keterangan tersebut diperlakukan sebagai uraian sejarah kerajinan, bukan legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计器物造型与纹样",
+          "daerah": "Beijing"
+        },
+        {
+          "kegiatan": "制作铜胎",
+          "daerah": "Beijing"
+        },
+        {
+          "kegiatan": "掐丝与焊接",
+          "daerah": "Beijing"
+        },
+        {
+          "kegiatan": "点蓝和烧蓝",
+          "daerah": "Beijing"
+        },
+        {
+          "kegiatan": "打磨与镀金",
+          "daerah": "Beijing"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kerajinan ini memperlihatkan bagaimana ketelitian teknis dan kepekaan artistik dapat dipadukan dalam satu benda. Pewarisan keterampilan juga menuntut latihan panjang serta kerja antargenerasi.",
+      "variasi_daerah": "Entri ini berfokus pada 景泰蓝制作技艺 yang tercatat untuk Beijing. Terdapat pula proyek perluasan dan pusat produksi enamel lain, termasuk di Hebei; variasi tersebut tidak disamakan begitu saja dengan proyek Beijing yang menjadi fokus entri."
+    },
+    {
+      "id": "FT-557",
+      "kategori": "FT",
+      "hanzi": "万安罗盘制作技艺",
+      "hanzi_tradisional": "萬安羅盤製作技藝",
+      "pinyin": "wàn ān luó pán zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kompas Wanan",
+      "makna": "万安罗盘制作技艺 adalah tradisi pembuatan kompas secara manual yang berpusat di Wanan, Kabupaten Xiuning, Provinsi Anhui. Kompas Wanan dibuat melalui pengerjaan badan dan permukaan kompas, pembagian skala, penulisan tanda, pelapisan, serta pemasangan jarum magnet. Instrumen ini secara historis digunakan dalam pengamatan arah dan berbagai praktik navigasi serta penentuan lokasi; penjelasan ini tidak mengesahkan klaim metafisik yang mungkin dikaitkan dengan penggunaan kompas.",
+      "asal_usul": "Menurut basis data warisan budaya takbenda Tiongkok, usaha pembuatan kompas Wanan telah muncul paling lambat pada akhir Dinasti Yuan, berkembang pada masa Ming, dan mencapai masa makmur pada pertengahan Qing. Kegiatan produksinya sempat merosot pada akhir Qing, bangkit kembali pada awal Republik Tiongkok, lalu terhenti hampir dua puluh tahun sebelum dipulihkan pada 1982. Proyek dari Kabupaten Xiuning tercantum dalam daftar nasional gelombang pertama tahun 2006.",
+      "contoh": [
+        {
+          "hanzi": "万安罗盘产自安徽休宁",
+          "pinyin": "wàn ān luó pán chǎn zì ān huī xiū níng",
+          "arti": "Kompas Wanan berasal dari Xiuning, Anhui."
+        },
+        {
+          "hanzi": "匠人需要细心安装磁针",
+          "pinyin": "jiàng rén xū yào xì xīn ān zhuāng cí zhēn",
+          "arti": "Perajin perlu memasang jarum magnet dengan cermat."
+        },
+        {
+          "hanzi": "罗盘曾用于航海和地理测量",
+          "pinyin": "luó pán céng yòng yú háng hǎi hé dì lǐ cè liáng",
+          "arti": "Kompas pernah digunakan untuk pelayaran dan pengukuran geografis."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "罗经",
+          "pinyin": "luó jīng",
+          "id": "kompas tradisional"
+        },
+        {
+          "hanzi": "磁针",
+          "pinyin": "cí zhēn",
+          "id": "jarum magnet"
+        },
+        {
+          "hanzi": "分格",
+          "pinyin": "fēn gé",
+          "id": "pembagian skala"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Lokasi utama tradisi ini adalah 万安老街 di Kota Wanan, Kabupaten Xiuning, Huangshan, Anhui. Sumber resmi menyebut kompas Wanan sebagai tradisi pembuatan kompas manual yang masih bertahan dan mencatat pemulihan produksi pada 1982. Kompas digunakan dalam bidang astronomi, geografi, militer, pelayaran, dan penentuan lokasi bangunan atau makam; penggunaan historis tersebut dijelaskan secara deskriptif, bukan sebagai pembenaran klaim ramalan.",
+      "catatan_bunyi": "万安 dibaca wàn ān; 罗盘 dibaca luó pán. Bedakan 罗盘 luó pán (kompas) dari 罗盘针 cí zhēn (jarum magnet) dalam konteks teknis.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14356.html",
+        "https://www.ihchina.cn/zhengce_details/11546.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 万安罗盘制作技艺, proyek nasional 2006",
+        "中国非物质文化遗产网 — daftar proyek warisan budaya takbenda nasional gelombang pertama"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak dicantumkan legenda penciptaan tunggal. Sumber resmi memberikan kronologi perkembangan produksi kompas Wanan, tetapi tidak menetapkan seorang pencipta tertentu sebagai pembuat pertamanya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取制作材料",
+          "daerah": "万安镇, 休宁县, 安徽"
+        },
+        {
+          "kegiatan": "制作罗盘盘体",
+          "daerah": "万安镇, 休宁县, 安徽"
+        },
+        {
+          "kegiatan": "绘制盘面与分格",
+          "daerah": "万安镇, 休宁县, 安徽"
+        },
+        {
+          "kegiatan": "书写盘面文字",
+          "daerah": "万安镇, 休宁县, 安徽"
+        },
+        {
+          "kegiatan": "安装磁针并校验",
+          "daerah": "万安镇, 休宁县, 安徽"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pembuatan kompas menunjukkan hubungan antara pengetahuan arah, keterampilan tangan, dan kebutuhan manusia untuk memahami ruang serta melakukan perjalanan. Ketelitian menjadi syarat penting karena kesalahan kecil pada skala atau jarum dapat mengurangi kegunaan instrumen.",
+      "variasi_daerah": "Entri ini secara khusus membahas tradisi kompas buatan tangan Wanan di Xiuning, Anhui. Kompas dan instrumen penunjuk arah lain berkembang di berbagai wilayah Tiongkok, tetapi tidak otomatis memakai bahan, pembagian skala, atau tata kerja yang sama."
+    },
+    {
+      "id": "FT-558",
+      "kategori": "FT",
+      "hanzi": "明式家具制作技艺",
+      "hanzi_tradisional": "明式家具製作技藝",
+      "pinyin": "míng shì jiā jù zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan furnitur gaya Ming",
+      "makna": "明式家具制作技艺 adalah tradisi pembuatan furnitur kayu keras yang berkembang sejak pertengahan Dinasti Ming dengan kawasan Suzhou dan Jiangnan sebagai pusat penting. Ciri yang dijelaskan sumber resmi meliputi struktur yang cermat, sambungan 榫卯 (pasak dan lubang kayu), proporsi seimbang, garis sederhana, serta pengerjaan kayu dan pelapisan yang teliti. Entri ini membahas furnitur, bukan teknik konstruksi bangunan kayu seperti FT-538.",
+      "asal_usul": "Sumber resmi Suzhou menjelaskan bahwa sejak pertengahan Dinasti Ming, perajin di kawasan Jiangnan yang berpusat di Suzhou mengembangkan furnitur kayu keras yang dikenal sebagai 苏州明式家具. Tekniknya mencakup perancangan, pertukangan, ukiran, dan pekerjaan pelapisan. 明式家具制作技艺 tercantum dalam daftar nasional gelombang pertama tahun 2006 dengan wilayah pengajuan Suzhou, Jiangsu.",
+      "contoh": [
+        {
+          "hanzi": "明式家具以苏州为中心",
+          "pinyin": "míng shì jiā jù yǐ sū zhōu wéi zhōng xīn",
+          "arti": "Furnitur gaya Ming berpusat di kawasan Suzhou."
+        },
+        {
+          "hanzi": "榫卯结构让家具连接稳固",
+          "pinyin": "sǔn mǎo jié gòu ràng jiā jù lián jiē wěn gù",
+          "arti": "Struktur pasak dan lubang membuat sambungan furnitur kokoh."
+        },
+        {
+          "hanzi": "匠人重视比例和线条",
+          "pinyin": "jiàng rén zhòng shì bǐ lì hé xiàn tiáo",
+          "arti": "Perajin memperhatikan proporsi dan garis bentuk."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "榫卯",
+          "pinyin": "sǔn mǎo",
+          "id": "sambungan pasak dan lubang kayu"
+        },
+        {
+          "hanzi": "硬木家具",
+          "pinyin": "yìng mù jiā jù",
+          "id": "furnitur kayu keras"
+        },
+        {
+          "hanzi": "苏作",
+          "pinyin": "sū zuò",
+          "id": "gaya pengerjaan khas Suzhou"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek 明式家具制作技艺 tercatat sebagai warisan budaya takbenda nasional gelombang pertama (2006), dengan Suzhou sebagai wilayah pengajuan. Sumber Suzhou menyebut persebaran tradisi di kota Suzhou dan kawasan sekitar seperti Mudu, Guangfu, Dongshan, serta Changshu. Penekanan pada struktur dan garis sederhana tidak berarti semua furnitur Ming memiliki bentuk identik.",
+      "catatan_bunyi": "明式家具 dibaca míng shì jiā jù. Istilah 榫卯 dibaca sǔn mǎo; kedua suku kata bernada ketiga dan dapat mengalami perubahan nada dalam ujaran bersambung.",
+      "sumber": [
+        "https://szfy.wglj.suzhou.com.cn/index.php/fy-project/13",
+        "https://www.ihchina.cn/art/detail/id/11546.html"
+      ],
+      "sumber_ref": [
+        "苏州非物质文化遗产信息网 — 明式家具制作技艺, proyek nasional GJ-01-Ⅷ-395",
+        "中国非物质文化遗产网 — daftar nasional gelombang pertama, nomor Ⅷ—45"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul tunggal yang digunakan. Sumber resmi menempatkan perkembangan gaya ini sejak pertengahan Dinasti Ming dan menguraikan konteks perajin Jiangnan; uraian tersebut diperlakukan sebagai sejarah kerajinan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选与配制木料",
+          "daerah": "苏州及江南地区"
+        },
+        {
+          "kegiatan": "设计家具结构",
+          "daerah": "苏州, 江苏"
+        },
+        {
+          "kegiatan": "制作榫卯构件",
+          "daerah": "苏州, 江苏"
+        },
+        {
+          "kegiatan": "雕刻与打磨木件",
+          "daerah": "苏州, 江苏"
+        },
+        {
+          "kegiatan": "髹漆与组装家具",
+          "daerah": "苏州及周边木作工坊"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Furnitur gaya Ming menonjolkan keselarasan antara fungsi, bahan, struktur, dan keindahan bentuk. Kesederhanaan tampilannya bukan berarti pengerjaan mudah, melainkan hasil perencanaan proporsi dan ketepatan sambungan.",
+      "variasi_daerah": "Tradisi yang menjadi fokus adalah gaya Suzhou/Jiangnan. Gaya furnitur Qing, termasuk gaya istana yang lebih berat dan kaya hiasan, memiliki ciri visual berbeda; wilayah lain juga mengembangkan tradisi pertukangan dan furnitur sendiri."
+    },
+    {
+      "id": "FT-559",
+      "kategori": "FT",
+      "hanzi": "雕漆技艺",
+      "hanzi_tradisional": "雕漆技藝",
+      "pinyin": "diāo qī jì yì",
+      "arti_harfiah": "teknik ukir lak",
+      "makna": "雕漆技艺 adalah teknik menghias benda dengan menumpuk lapisan lak alami pada permukaan dasar hingga terbentuk lapisan cukup tebal, kemudian mengukir pola atau relief pada lapisan tersebut. Hasilnya dapat berupa wadah, kotak, dan benda seni dengan permukaan berukir. Tradisi Beijing berkembang melalui beberapa periode dinasti; teknik ini berbeda dari 平遥推光漆器髹饰技艺 yang menonjolkan pelapisan, dekorasi, dan pemolesan hingga mengilap.",
+      "asal_usul": "Basis data warisan budaya takbenda Tiongkok menjelaskan bahwa teknik 雕漆 berawal pada masa Dinasti Tang dan berkembang pada masa Yuan, Ming, serta Qing sebelum tradisi Beijing terbentuk. Proyek 雕漆技艺 dari Beijing tercantum dalam daftar nasional gelombang pertama tahun 2006. Sumber juga mencatat perkembangan tradisi ukir lak di wilayah lain, sehingga istilah ini tidak harus dipahami sebagai satu-satunya gaya ukir lak di Tiongkok.",
+      "contoh": [
+        {
+          "hanzi": "北京雕漆以天然漆为材料",
+          "pinyin": "běi jīng diāo qī yǐ tiān rán qī wéi cái liào",
+          "arti": "Ukir lak Beijing menggunakan lak alami sebagai bahan."
+        },
+        {
+          "hanzi": "工匠反复髹漆形成厚胎",
+          "pinyin": "gōng jiàng fǎn fù xiū qī xíng chéng hòu tāi",
+          "arti": "Perajin melapiskan lak berulang kali hingga terbentuk lapisan tebal."
+        },
+        {
+          "hanzi": "漆胎干燥后才能雕刻纹样",
+          "pinyin": "qī tāi gān zào hòu cái néng diāo kè wén yàng",
+          "arti": "Pola baru dapat diukir setelah lapisan lak mengering."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "雕漆",
+          "pinyin": "diāo qī",
+          "id": "ukir lak"
+        },
+        {
+          "hanzi": "漆胎",
+          "pinyin": "qī tāi",
+          "id": "lapisan dasar lak"
+        },
+        {
+          "hanzi": "浮雕纹样",
+          "pinyin": "fú diāo wén yàng",
+          "id": "motif relief"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Teknik inti 雕漆 adalah membangun ketebalan lapisan lak pada benda dasar lalu mengukirnya; teknik ini tidak sama dengan sekadar melukis di atas permukaan lak. Sumber resmi menyebut perkembangan dari era Tang hingga dinasti-dinasti berikutnya dan pengembangan akhirnya di Beijing. Proyek Beijing tercatat dalam daftar nasional gelombang pertama 2006.",
+      "catatan_bunyi": "雕漆 dibaca diāo qī. Istilah 髹漆 xiū qī berarti melapiskan atau mengerjakan lak; 髹 xiū adalah istilah teknis kerajinan.",
+      "sumber": [
+        "https://www.ihchina.cn/search_result/order/2/p/1347.html",
+        "https://www.ihchina.cn/art/detail/id/11546.html",
+        "https://www.ihchina.cn/art/detail/id/24078.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — uraian 雕漆技艺, termasuk perkembangan sejarah dan proses ukir",
+        "中国非物质文化遗产网 — daftar nasional gelombang pertama, nomor Ⅷ—50",
+        "中国非物质文化遗产网 — laporan tradisi kerajinan 雕漆 dan 景泰蓝"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak dicantumkan legenda penciptaan. Sumber resmi menyebut asal teknik pada masa Tang dan perkembangan selanjutnya; kronologi tersebut disampaikan sebagai keterangan sejarah yang tercantum pada sumber, bukan cerita rakyat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "调制天然漆料",
+          "daerah": "北京"
+        },
+        {
+          "kegiatan": "在器胎上反复髹漆",
+          "daerah": "北京"
+        },
+        {
+          "kegiatan": "阴干漆层",
+          "daerah": "北京"
+        },
+        {
+          "kegiatan": "设计并雕刻纹样",
+          "daerah": "北京"
+        },
+        {
+          "kegiatan": "打磨与整理漆器",
+          "daerah": "北京"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Teknik ini memperlihatkan kesabaran dan pengendalian tangan karena pola dibuat dengan mengolah lapisan bahan secara bertahap. Kedalaman ukiran lahir dari perencanaan, ketelitian, dan pengalaman perajin.",
+      "variasi_daerah": "北京雕漆 merupakan fokus utama entri ini. Sumber nasional juga mencatat tradisi 雕漆 di Tianshui, Gansu; teknik, corak, dan pusat pewarisannya dapat berbeda menurut wilayah."
+    },
+    {
+      "id": "FT-560",
+      "kategori": "FT",
+      "hanzi": "平遥推光漆器髹饰技艺",
+      "hanzi_tradisional": "平遙推光漆器髹飾技藝",
+      "pinyin": "píng yáo tuī guāng qī qì xiū shì jì yì",
+      "arti_harfiah": "teknik pelapisan dan pemolesan pernis Pingyao",
+      "makna": "平遥推光漆器髹饰技艺 adalah tradisi pembuatan dan penghiasan benda lak dari Kabupaten Pingyao, Shanxi. Prosesnya mencakup pengolahan lak alami, persiapan badan kayu dengan lapisan kain dan bahan dasar, pelapisan berulang, pengeringan dalam ruang khusus, dekorasi seperti 描金 (hiasan garis atau bidang emas), lalu 推光, yaitu pemolesan bertahap hingga permukaan sangat mengilap. Fokus teknik ini adalah pelapisan, dekorasi, dan pemolesan; bukan ukiran lapisan tebal seperti 雕漆.",
+      "asal_usul": "Sumber resmi warisan budaya takbenda menyebut Pingyao sebagai tempat asal tradisi ini dan mencatat bahwa produk laknya telah dikenal luas sejak era Kaiyuan Dinasti Tang. Tradisi berkembang pesat pada masa Ming dan Qing, seiring pertumbuhan perdagangan Shanxi. Setelah masa kemunduran dan perubahan industri, produksi serta pewarisan keterampilan dilanjutkan melalui pabrik dan para perajin; proyek ini tercantum dalam daftar nasional gelombang pertama tahun 2006.",
+      "contoh": [
+        {
+          "hanzi": "平遥推光漆器产自山西",
+          "pinyin": "píng yáo tuī guāng qī qì chǎn zì shān xī",
+          "arti": "Kerajinan lak poles Pingyao berasal dari Shanxi."
+        },
+        {
+          "hanzi": "木胎经过披麻挂灰处理",
+          "pinyin": "mù tāi jīng guò pī má guà huī chǔ lǐ",
+          "arti": "Badan kayu dipersiapkan melalui pelapisan kain dan bahan dasar."
+        },
+        {
+          "hanzi": "工匠用多种材料反复推光",
+          "pinyin": "gōng jiàng yòng duō zhǒng cái liào fǎn fù tuī guāng",
+          "arti": "Perajin memoles berulang kali dengan beberapa bahan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "推光",
+          "pinyin": "tuī guāng",
+          "id": "pemolesan hingga mengilap"
+        },
+        {
+          "hanzi": "大漆",
+          "pinyin": "dà qī",
+          "id": "lak alami"
+        },
+        {
+          "hanzi": "描金",
+          "pinyin": "miáo jīn",
+          "id": "hiasan atau lukisan emas"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber resmi merinci tahapan pembuatan lak Pingyao, termasuk pengolahan 大漆, persiapan 木胎 (badan kayu), pengeringan, 描金, dan pemolesan dengan bahan seperti kertas abrasif, arang, rambut, serta bahan penggosok lain. Daftar teknik ini bersumber pada uraian proyek Pingyao; tidak semua produk harus memakai seluruh teknik dekorasi tambahan yang disebut.",
+      "catatan_bunyi": "平遥 dibaca píng yáo. 髹饰 dibaca xiū shì dan merupakan istilah teknis untuk pekerjaan pelapisan serta dekorasi lak; 推光 dibaca tuī guāng.",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14359.html",
+        "https://www.ihchina.cn/zhengce_details/11546.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 平遥推光漆器髹饰技艺, proses dan sejarah proyek",
+        "中国非物质文化遗产网 — daftar nasional gelombang pertama, nomor Ⅷ—51"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul tunggal yang digunakan. Sumber resmi memberikan keterangan sejarah mengenai ketenaran produk sejak era Tang dan perkembangan pada masa Ming-Qing; keterangan itu diperlakukan sebagai sejarah kerajinan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "炼制天然大漆",
+          "daerah": "平遥县, 山西"
+        },
+        {
+          "kegiatan": "制作木胎并披麻挂灰",
+          "daerah": "平遥县, 山西"
+        },
+        {
+          "kegiatan": "在阴房内阴干漆器",
+          "daerah": "平遥县, 山西"
+        },
+        {
+          "kegiatan": "描金彩绘与装饰",
+          "daerah": "平遥县, 山西"
+        },
+        {
+          "kegiatan": "用多种材料逐次推光",
+          "daerah": "平遥县, 山西"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kilap akhir yang halus merupakan hasil dari banyak lapisan kerja dan pemolesan yang sabar, sehingga keterampilan ini sering dipahami sebagai lambang ketekunan serta ketelitian. Nilai utamanya terletak pada pengetahuan bahan dan kesinambungan keterampilan antargenerasi.",
+      "variasi_daerah": "Tradisi ini berpusat di Pingyao, Shanxi, dan produknya pernah dipasarkan ke wilayah utara yang lebih luas. Tiongkok memiliki tradisi lak daerah lain, tetapi bahan, teknik dasar, dan ragam hiasnya tidak boleh disamakan dengan teknik khas Pingyao."
+    }
+  ]
+}
