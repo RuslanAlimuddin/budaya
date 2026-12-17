@@ -881,3 +881,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Setiap entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan berlokasi, dan 3 makanan khas daerah. Tanggal lunar dan tanggal Masehi diisi null karena entri merupakan tradisi kerajinan/teknik, bukan festival bertanggal.
 - Sumber utama: 中国非物质文化遗产网 (ihchina.cn); sumber pemerintah daerah digunakan untuk konteks tambahan FT-571 dan FT-572.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — Batch 116 FT-576–FT-580 dibuat
+- Atas persetujuan pengguna, dibuat `FT/batch_116_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-576 棠溪宝剑锻制技艺 — penempaan pedang Tangxi, berpusat di Xiping, Henan.
+- FT-577 平阳麻笺制作技艺 — pembuatan kertas rami Pingyang, berpusat di Dengzhuang, Xiangfen, Shanxi.
+- FT-578 稷山螺钿漆器髹饰技艺 — teknik lakir tatahan kerang Jishan, Shanxi.
+- FT-579 松花石砚制作技艺 — pembuatan batu tinta Songhua, Benxi, Liaoning.
+- FT-580 郯城木旋玩具 — mainan kayu bubut Tancheng, Shandong; klasifikasi resmi dipertahankan sebagai seni tradisional (传统美术), bukan teknik tradisional (传统技艺).
+- Setiap entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan khas daerah dengan lokasi. Kedua field tanggal bernilai null karena entri merupakan tradisi kerajinan/seni rakyat, bukan festival bertanggal.
+- Sumber utama kelima entri adalah 中国非物质文化遗产网 (ihchina.cn). Catatan membedakan tradisi Tangxi dari Longquan, kertas rami dari kertas bambu/kulit kayu, tatahan kerang Jishan dari teknik lakir lain, dan batu tinta Songhua dari jenis batu tinta daerah lain.
+- Validasi setelah unggah: JSON berhasil diparse; lima ID berurutan; seluruh 24 field sesuai skema; jumlah contoh, kata kunci, kegiatan, makanan, serta jumlah karakter Hanzi dan suku kata Pinyin pada judul dan contoh lulus pemeriksaan mesin.
+- Commit batch: `3477bd5edf76206cdd9786b74783a09017886e4b`. Pemeriksaan mesin tidak menggantikan kurasi manual atas nuansa bahasa, detail teknis, dan kecocokan setiap rincian tambahan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
