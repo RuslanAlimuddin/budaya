@@ -1,0 +1,504 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-605",
+  "entri": [
+    {
+      "id": "FT-601",
+      "kategori": "FT",
+      "hanzi": "端砚制作技艺",
+      "hanzi_tradisional": "端硯製作技藝",
+      "pinyin": "duān yàn zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan batu tinta Duan",
+      "makna": "端砚 adalah batu tinta tradisional dari Zhaoqing, Guangdong, dibuat dari batu Duanxi. Mutunya bergantung pada pemilihan batu, karakter permukaan untuk mengembangkan tinta, serta ukiran yang mengikuti pola alami batu. Proses tradisional meliputi penambangan, pemilahan, perancangan, pengukiran, pemolesan, dan pelapisan akhir.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini pada gelombang pertama tahun 2006. Pusat tradisinya berada di sekitar Baishi dan Binri, Huanggang, Zhaoqing; batu Duanxi berasal dari kawasan Gunung Fuke dan Beiling. Sumber resmi menyebut tradisi ini mulai berkembang pada awal Dinasti Tang dan dikenal luas pada pertengahan masa Tang.",
+      "contoh": [
+        {
+          "hanzi": "端砚的石料产自肇庆",
+          "pinyin": "duān yàn de shí liào chǎn zì zhào qìng",
+          "id": "Bahan batu untuk batu tinta Duan berasal dari Zhaoqing."
+        },
+        {
+          "hanzi": "工匠先选石再设计砚形",
+          "pinyin": "gōng jiàng xiān xuǎn shí zài shè jì yàn xíng",
+          "id": "Perajin memilih batu terlebih dahulu, lalu merancang bentuk batu tinta."
+        },
+        {
+          "hanzi": "雕刻要顺着石材的纹理",
+          "pinyin": "diāo kè yào shùn zhe shí cái de wén lǐ",
+          "id": "Pengukiran harus mengikuti pola alami batu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "端溪石",
+          "pinyin": "duān xī shí",
+          "id": "batu Duanxi sebagai bahan utama batu tinta Duan"
+        },
+        {
+          "hanzi": "砚璞",
+          "pinyin": "yàn pú",
+          "id": "bongkah batu pilihan sebelum dibentuk menjadi batu tinta"
+        },
+        {
+          "hanzi": "配盒",
+          "pinyin": "pèi hé",
+          "id": "pembuatan atau penyesuaian kotak pelindung batu tinta"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Batu Duanxi umumnya tidak tahan guncangan; tahapan produksi tradisional dilakukan secara manual. Sumber resmi juga mencatat penghormatan profesi kepada 伍丁 dan ritual kelompok perajin pada tanggal lunar empat bulan delapan; ini bukan tanggal festival umum.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 端砚制作技艺, 项目编号Ⅷ-75: https://www.ihchina.cn/project_details/19604",
+        "中国非物质文化遗产网 — 巧夺天工(十): https://www.ihchina.cn/Article/Index/detail?id=10751"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在斧柯山、北岭一带开采端溪石",
+          "daerah": "白石村、宾日村, 黄岗街道, 肇庆市, 广东省"
+        },
+        {
+          "kegiatan": "检查石质、石眼和天然纹理并选料制璞",
+          "daerah": "白石村、宾日村, 肇庆市, 广东省"
+        },
+        {
+          "kegiatan": "依据石形设计砚堂、砚池和装饰布局",
+          "daerah": "肇庆市, 广东省"
+        },
+        {
+          "kegiatan": "使用凿、锤等工具雕刻砚体和纹饰",
+          "daerah": "肇庆市, 广东省"
+        },
+        {
+          "kegiatan": "打磨、上蜡并配制砚盒",
+          "daerah": "肇庆市, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "裹蒸粽",
+          "pinyin": "guǒ zhēng zòng",
+          "id": "ketan berisi aneka bahan yang dibungkus daun dan dikukus, makanan khas Zhaoqing",
+          "daerah": "肇庆市, 广东省"
+        },
+        {
+          "hanzi": "鼎湖上素",
+          "pinyin": "dǐng hú shàng sù",
+          "id": "hidangan vegetarian tradisional kawasan Dinghu",
+          "daerah": "鼎湖区, 肇庆市, 广东省"
+        }
+      ],
+      "makna_filosofis": "Batu tinta Duan menunjukkan prinsip menyesuaikan karya dengan sifat bahan, bukan memaksakan bentuk seragam. Ketelitian memilih batu dan mengikuti urat alaminya mencerminkan hubungan antara keterampilan, kesabaran, dan penghormatan terhadap alam.",
+      "variasi_daerah": "Batu Duanxi memiliki variasi warna, pola, dan tanda alam menurut lokasi pengambilan. Perajin dapat mempertahankan pola batu sebagai unsur utama atau menggabungkannya dengan ukiran figuratif; bentuk akhir bergantung pada kualitas bongkah dan rancangan."
+    },
+    {
+      "id": "FT-602",
+      "kategori": "FT",
+      "hanzi": "绍兴黄酒酿制技艺",
+      "hanzi_tradisional": "紹興黃酒釀製技藝",
+      "pinyin": "shào xīng huáng jiǔ niàng zhì jì yì",
+      "arti_harfiah": "teknik fermentasi arak beras kuning Shaoxing",
+      "makna": "绍兴黄酒 adalah tradisi fermentasi minuman beras kuning dari Shaoxing, Zhejiang. Produksinya menggunakan beras ketan, 麦曲 (starter fermentasi berbasis gandum), 酒药 (starter fermentasi awal), dan air dari sistem Danau Jianhu. Sumber resmi membedakan dua aliran produksi berdasarkan lokasi bengkel dan kebiasaan kerja, yakni 东帮 di timur dan 西帮 di barat Shaoxing.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat teknik ini sebagai proyek nasional gelombang pertama tahun 2006. Catatan tertulis tentang arak Shaoxing ditelusuri hingga periode Musim Semi dan Musim Gugur serta Negara-Negara Berperang; sumber proyek menyebut tekniknya berkembang pada Song Utara dan tumbuh pesat pada Ming–Qing. Ini bukan penetapan satu tanggal pendirian.",
+      "contoh": [
+        {
+          "hanzi": "绍兴黄酒以糯米为主要原料",
+          "pinyin": "shào xīng huáng jiǔ yǐ nuò mǐ wéi zhǔ yào yuán liào",
+          "id": "Arak beras kuning Shaoxing menggunakan beras ketan sebagai bahan utama."
+        },
+        {
+          "hanzi": "酿酒师要控制发酵的温度",
+          "pinyin": "niàng jiǔ shī yào kòng zhì fā jiào de wēn dù",
+          "id": "Pembuat arak harus mengendalikan suhu fermentasi."
+        },
+        {
+          "hanzi": "东帮和西帮各有传统工序",
+          "pinyin": "dōng bāng hé xī bāng gè yǒu chuán tǒng gōng xù",
+          "id": "Aliran Timur dan Barat masing-masing memiliki tahapan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "麦曲",
+          "pinyin": "mài qū",
+          "id": "starter fermentasi berbasis gandum"
+        },
+        {
+          "hanzi": "鉴湖水",
+          "pinyin": "jiàn hú shuǐ",
+          "id": "air dari kawasan Danau Jianhu untuk pembuatan arak Shaoxing"
+        },
+        {
+          "hanzi": "淋饭",
+          "pinyin": "lín fàn",
+          "id": "tahap pengolahan nasi kukus untuk fermentasi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Siklus tradisional yang dicatat sumber resmi: 酒药 dibuat pada bulan lunar ketujuh, 麦曲 pada bulan kesembilan, dan 淋饭 pada bulan kesepuluh; fermentasi utama berlangsung sekitar 大雪 hingga 立春. Ini penjadwalan produksi musiman, bukan tanggal perayaan. Entri mendokumentasikan warisan budaya dan bukan anjuran konsumsi alkohol.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 绍兴黄酒酿制技艺, 项目编号Ⅷ-60: https://www.ihchina.cn/Article/Index/detail?id=14368",
+        "中国非物质文化遗产网 — 代表性传承人王阿牛: https://www.ihchina.cn/ccr_detail/3030.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在农历七月制作酒药并培育发酵菌种",
+          "daerah": "东浦、阮社、湖塘, 越城区, 绍兴市, 浙江省"
+        },
+        {
+          "kegiatan": "在农历九月制作麦曲并准备酿酒辅料",
+          "daerah": "绍兴市, 浙江省"
+        },
+        {
+          "kegiatan": "浸米、蒸饭、摊冷后加入酒药和麦曲",
+          "daerah": "鉴湖水系沿岸, 绍兴市, 浙江省"
+        },
+        {
+          "kegiatan": "进行主发酵、开耙和入坛后发酵",
+          "daerah": "东浦、斗门等传统酿坊, 绍兴市, 浙江省"
+        },
+        {
+          "kegiatan": "压榨、澄清、煎酒并装坛陈酿",
+          "daerah": "绍兴市, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "绍兴臭豆腐",
+          "pinyin": "shào xīng chòu dòu fu",
+          "id": "tahu fermentasi dan goreng yang dikenal sebagai jajanan khas Shaoxing",
+          "daerah": "绍兴市, 浙江省"
+        },
+        {
+          "hanzi": "梅干菜扣肉",
+          "pinyin": "méi gān cài kòu ròu",
+          "id": "hidangan daging babi kukus dengan sayuran asin kering yang populer di Shaoxing",
+          "daerah": "绍兴市, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Teknik fermentasi Shaoxing memperlihatkan pengetahuan tentang musim, air, bahan pangan, dan fermentasi yang dibangun lintas generasi. Dua aliran lokal menunjukkan tradisi yang sama dapat berkembang melalui kebiasaan bengkel dan lingkungan berbeda.",
+      "variasi_daerah": "东帮 mencakup Doumen, Mashan, Sunduan, Gaobu, Taoyan, dan Dongguan di timur; 西帮 mencakup Dongpu, Ruanshe, dan Hutang di barat. Produk meliputi 元红酒、加饭酒、善酿酒 dan 香雪酒."
+    },
+    {
+      "id": "FT-603",
+      "kategori": "FT",
+      "hanzi": "茶艺（潮州工夫茶艺）",
+      "hanzi_tradisional": "茶藝（潮州工夫茶藝）",
+      "pinyin": "chá yì cháo zhōu gōng fu chá yì",
+      "arti_harfiah": "seni teh (seni penyeduhan teh Gongfu Chaozhou)",
+      "makna": "潮州工夫茶艺 adalah tradisi menyeduh dan menyajikan teh di kawasan Chaoshan, Guangdong. Praktiknya memakai perangkat kecil, pemanasan air dengan tungku, dan terutama teh oolong. Tata caranya terdiri dari rangkaian tindakan teratur, mulai dari menyiapkan perlengkapan dan memanaskan air hingga membilas daun teh, menuang teh ke beberapa cangkir, dan menyajikannya kepada tamu. Tradisi ini merupakan adat sosial, bukan sekadar resep minuman.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat 茶艺（潮州工夫茶艺） sebagai proyek nasional kategori adat rakyat pada gelombang kedua tahun 2008, diajukan Kota Chaozhou. Sumber menyatakan tradisi ini bermula pada masa Song, berkembang luas pada pertengahan Qing, dan menyebar ke komunitas diaspora Asia Tenggara.",
+      "contoh": [
+        {
+          "hanzi": "潮州工夫茶以乌龙茶为主",
+          "pinyin": "cháo zhōu gōng fu chá yǐ wū lóng chá wéi zhǔ",
+          "id": "Teh Gongfu Chaozhou terutama menggunakan teh oolong."
+        },
+        {
+          "hanzi": "主人先温壶再冲泡茶叶",
+          "pinyin": "zhǔ rén xiān wēn hú zài chōng pào chá yè",
+          "id": "Tuan rumah menghangatkan teko terlebih dahulu, lalu menyeduh daun teh."
+        },
+        {
+          "hanzi": "客人围坐品茶聊天",
+          "pinyin": "kè rén wéi zuò pǐn chá liáo tiān",
+          "id": "Para tamu duduk bersama untuk menikmati teh dan berbincang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "关公巡城",
+          "pinyin": "guān gōng xún chéng",
+          "id": "teknik menuangkan teh secara berkeliling ke beberapa cangkir"
+        },
+        {
+          "hanzi": "韩信点兵",
+          "pinyin": "hán xìn diǎn bīng",
+          "id": "teknik membagi sisa tetesan teh secara merata ke cangkir"
+        },
+        {
+          "hanzi": "砂铫",
+          "pinyin": "shā diào",
+          "id": "wadah tradisional untuk memanaskan air"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "persahabatan",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Urutan rinci dalam sumber resmi adalah daftar istilah dan tahapan tradisi, bukan aturan tunggal yang harus dilakukan identik oleh setiap keluarga. Praktik masa kini sering disederhanakan. 工夫 dalam nama tradisi merujuk pada keterampilan, waktu, dan ketelitian penyeduhan; jangan disamakan dengan 功夫 yang lazim berarti seni bela diri.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 茶艺（潮州工夫茶艺）, 项目编号Ⅹ-107: https://www.ihchina.cn/project_details/15247",
+        "中国非物质文化遗产网 — 潮州非遗知多少: https://www.ihchina.cn/project_details/21784"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "陈列茶壶、茶杯、茶盘等茶具并净手",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        },
+        {
+          "kegiatan": "用泥炉和砂铫烧水并温热茶壶茶杯",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        },
+        {
+          "kegiatan": "将乌龙茶置入小壶并以热水洗茶",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        },
+        {
+          "kegiatan": "提铫高冲、刮沫并控制出汤",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        },
+        {
+          "kegiatan": "以关公巡城、韩信点兵等方式分茶敬客",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潮州蚝烙",
+          "pinyin": "cháo zhōu háo luò",
+          "id": "omelet tiram khas Chaozhou yang digoreng dengan tepung dan telur",
+          "daerah": "潮州市, 广东省"
+        },
+        {
+          "hanzi": "潮州粿条",
+          "pinyin": "cháo zhōu guǒ tiáo",
+          "id": "hidangan mi beras pipih populer di Chaozhou dan kawasan Chaoshan",
+          "daerah": "潮州市及潮汕地区, 广东省"
+        }
+      ],
+      "makna_filosofis": "Penyeduhan teh Gongfu menekankan perhatian pada detail, kesabaran, dan penghormatan kepada tamu. Pembagian teh dalam cangkir kecil menjadikan minum teh ruang percakapan dan hubungan sosial.",
+      "variasi_daerah": "Praktik Gongfu tea tersebar di kawasan Chaoshan dan komunitas diaspora. Peralatan, jenis oolong, dan panjang urutan penyajian berbeda menurut keluarga dan konteks; daftar resmi menggambarkan bentuk tradisi terdokumentasi di Chaozhou."
+    },
+    {
+      "id": "FT-604",
+      "kategori": "FT",
+      "hanzi": "竹刻（嘉定竹刻）",
+      "hanzi_tradisional": "竹刻（嘉定竹刻）",
+      "pinyin": "zhú kè jiā dìng zhú kè",
+      "arti_harfiah": "ukiran bambu (ukiran bambu Jiading)",
+      "makna": "嘉定竹刻 adalah seni ukir bambu dari Jiading, Shanghai. Perajin menggunakan pisau sebagai alat gambar untuk memadukan kaligrafi, lukisan, puisi, tulisan, dan seni segel pada batang, ruas, lembaran, atau akar bambu. Tekniknya mencakup ukiran dangkal dan dalam, relief, ukiran tembus, serta ukiran bulat; nilai estetis sering lebih diutamakan daripada fungsi benda.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini sebagai seni tradisional pada gelombang pertama tahun 2006, diajukan Distrik Jiading, Shanghai. Tradisi berkembang pada masa Zhengde dan Jiajing Dinasti Ming (1506–1566) melalui Zhu He. Putra dan cucunya, Zhu Ying dan Zhu Zhizheng, meneruskan serta mengembangkan gaya tersebut; tiga generasi ini dikenal sebagai 三朱.",
+      "contoh": [
+        {
+          "hanzi": "嘉定竹刻讲究以刀代笔",
+          "pinyin": "jiā dìng zhú kè jiǎng jiū yǐ dāo dài bǐ",
+          "id": "Ukiran bambu Jiading menekankan penggunaan pisau sebagai pengganti kuas."
+        },
+        {
+          "hanzi": "竹筒可以雕成精美的笔筒",
+          "pinyin": "zhú tǒng kě yǐ diāo chéng jīng měi de bǐ tǒng",
+          "id": "Ruas bambu dapat diukir menjadi tempat kuas yang indah."
+        },
+        {
+          "hanzi": "深雕和透雕形成不同层次",
+          "pinyin": "shēn diāo hé tòu diāo xíng chéng bù tóng céng cì",
+          "id": "Ukiran dalam dan ukiran tembus membentuk lapisan visual berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "透雕",
+          "pinyin": "tòu diāo",
+          "id": "teknik ukiran tembus yang menembus bahan"
+        },
+        {
+          "hanzi": "薄地阳文",
+          "pinyin": "báo dì yáng wén",
+          "id": "teknik relief timbul pada latar yang diturunkan tipis"
+        },
+        {
+          "hanzi": "三朱",
+          "pinyin": "sān zhū",
+          "id": "sebutan bagi tiga generasi Zhu He, Zhu Ying, dan Zhu Zhizheng"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi mencatat beberapa aliran dalam tradisi Jiading, termasuk teknik relief dan ukiran tembus keluarga Zhu, ukiran bulat keluarga Feng, serta gaya lain. Entri dibatasi pada tradisi Jiading dan tidak menyamakan semua tradisi ukir bambu Tiongkok.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 竹刻（嘉定竹刻）, 项目编号Ⅶ-46: https://www.ihchina.cn/Article/Index/detail?id=14031",
+        "中国非物质文化遗产网 — 巧夺天工(十一): https://www.ihchina.cn/project_details/10750"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选竹筒、竹片或竹根等适合雕刻的材料",
+          "daerah": "嘉定区, 上海市"
+        },
+        {
+          "kegiatan": "依据器物形制设计图案并处理竹材表面",
+          "daerah": "嘉定区, 上海市"
+        },
+        {
+          "kegiatan": "以浅刻、深刻或薄地阳文表现书画纹样",
+          "daerah": "嘉定区, 上海市"
+        },
+        {
+          "kegiatan": "采用浮雕、透雕或圆刻塑造立体层次",
+          "daerah": "嘉定区, 上海市"
+        },
+        {
+          "kegiatan": "修整刀痕并完成笔筒、香筒或陈设作品",
+          "daerah": "嘉定区, 上海市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南翔小笼",
+          "pinyin": "nán xiáng xiǎo lóng",
+          "id": "bakpao kukus kecil berisi kaldu dan daging dari kawasan Nanxiang",
+          "daerah": "南翔镇, 嘉定区, 上海市"
+        },
+        {
+          "hanzi": "嘉定白蒜",
+          "pinyin": "jiā dìng bái suàn",
+          "id": "bawang putih putih yang dikenal sebagai produk pertanian khas Jiading",
+          "daerah": "嘉定区, 上海市"
+        }
+      ],
+      "makna_filosofis": "嘉定竹刻 mempertemukan seni tulis dan seni pahat: pisau berfungsi seperti kuas, sementara serat bambu menjadi bidang ekspresi. Kehalusan karya lahir dari pengendalian alat, pembacaan bahan, dan dialog antara rancangan dengan bentuk alami bambu.",
+      "variasi_daerah": "Di dalam tradisi Jiading terdapat beberapa aliran teknik dan keluarga pewaris. Bentuk karya mencakup perlengkapan meja kaum terpelajar serta objek figuratif dari akar bambu; gaya berkisar dari relief tipis hingga ukiran tembus dan bulat."
+    },
+    {
+      "id": "FT-605",
+      "kategori": "FT",
+      "hanzi": "木版水印技艺",
+      "hanzi_tradisional": "木版水印技藝",
+      "pinyin": "mù bǎn shuǐ yìn jì yì",
+      "arti_harfiah": "teknik cetak air dengan blok kayu",
+      "makna": "木版水印 adalah teknik reproduksi lukisan dan kaligrafi menggunakan blok kayu dan pigmen berbasis air. Karya asli dianalisis dan dipisah menjadi lapisan warna atau garis; tiap lapisan dipindahkan ke blok kayu, diukir, lalu dicetak bertahap pada kertas atau sutra. 饾版 memungkinkan pencetakan banyak warna, sedangkan 拱花 menghasilkan efek timbul tanpa tinta.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini pada beberapa pusat pewarisan, termasuk Rongbaozhai Beijing (gelombang pertama 2006) dan Duoyunxuan Shanghai (gelombang kedua 2008). Sumber resmi menyebut teknik cetak blok kayu telah matang pada masa Tang, berkembang melalui ilustrasi buku Song–Yuan, dan memperoleh kemajuan melalui 饾版 dan 拱花 pada akhir Ming.",
+      "contoh": [
+        {
+          "hanzi": "木版水印能够复制传统书画",
+          "pinyin": "mù bǎn shuǐ yìn néng gòu fù zhì chuán tǒng shū huà",
+          "id": "Cetak air blok kayu dapat mereproduksi lukisan dan kaligrafi tradisional."
+        },
+        {
+          "hanzi": "刻版之前要先分辨画稿的层次",
+          "pinyin": "kè bǎn zhī qián yào xiān fēn biàn huà gǎo de céng cì",
+          "id": "Sebelum mengukir blok, lapisan pada rancangan gambar harus dibedakan."
+        },
+        {
+          "hanzi": "印工需要准确套合每一块印版",
+          "pinyin": "yìn gōng xū yào zhǔn què tào hé měi yí kuài yìn bǎn",
+          "id": "Pencetak harus memasangkan setiap blok cetak dengan tepat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "饾版",
+          "pinyin": "dòu bǎn",
+          "id": "teknik cetak warna dengan beberapa blok kayu yang ditumpuk bergantian"
+        },
+        {
+          "hanzi": "拱花",
+          "pinyin": "gǒng huā",
+          "id": "teknik membentuk efek timbul pada kertas tanpa tinta"
+        },
+        {
+          "hanzi": "套印",
+          "pinyin": "tào yìn",
+          "id": "pencetakan berlapis dengan menyelaraskan beberapa blok"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Proyek nasional 木版水印技艺 mencakup beberapa pusat pewarisan. Entri ini menjelaskan prinsip teknik secara umum dengan contoh Duoyunxuan di Shanghai; tidak menyamakan satu pusat dengan seluruh tradisi. Teknik ini berbeda dari cetak blok teks biasa karena tujuan utamanya mereproduksi sapuan, warna, dan nuansa karya lukis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 木版水印技艺（上海朵云轩）, 项目编号Ⅷ-77: https://www.ihchina.cn/project_details/14405",
+        "中国非物质文化遗产网 — 木版水印技艺（北京荣宝斋）: https://www.ihchina.cn/project_details/14404",
+        "中国非物质文化遗产网 — 朵云轩木版水印生产性保护见成效: https://www.ihchina.cn/project_details/10638"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "分析原作的笔触、墨色和色彩并进行分版勾描",
+          "daerah": "朵云轩, 黄浦区, 上海市"
+        },
+        {
+          "kegiatan": "将分版稿反贴于木板并刻制反向凸版",
+          "daerah": "朵云轩, 黄浦区, 上海市"
+        },
+        {
+          "kegiatan": "修整印版并准备宣纸、画绢和水性颜料",
+          "daerah": "上海市"
+        },
+        {
+          "kegiatan": "逐版上色、覆纸并用刷具施压完成水印",
+          "daerah": "上海市"
+        },
+        {
+          "kegiatan": "反复套印各色版次并整理、装裱成品",
+          "daerah": "上海市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "南翔小笼",
+          "pinyin": "nán xiáng xiǎo lóng",
+          "id": "bakpao kukus kecil yang terkenal di Shanghai",
+          "daerah": "南翔镇, 嘉定区, 上海市"
+        },
+        {
+          "hanzi": "上海生煎包",
+          "pinyin": "shàng hǎi shēng jiān bāo",
+          "id": "bakpao berisi daging yang bagian bawahnya digoreng kecokelatan",
+          "daerah": "上海市"
+        }
+      ],
+      "makna_filosofis": "木版水印 menggabungkan pembacaan karya seni, keterampilan mengukir, dan ketelitian mencetak. Proses reproduksi berusaha mempertahankan sapuan kuas, gradasi tinta, serta karakter artistik karya asal.",
+      "variasi_daerah": "Portal resmi membedakan tradisi Rongbaozhai di Beijing dan Duoyunxuan di Shanghai sebagai dua aliran penting. Pusat Shanghai dikenal melalui teknik cetak warna berlapis dan penggunaan air untuk menampilkan nuansa sapuan; bahan dan tahapan bengkel dapat berbeda antarpusat."
+    }
+  ]
+}
