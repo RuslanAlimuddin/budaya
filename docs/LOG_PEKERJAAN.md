@@ -857,3 +857,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi setelah unggah: JSON berhasil diparse; 5 ID berurutan; jumlah field, contoh, kata kunci, kegiatan, makanan, serta kesesuaian jumlah karakter Hanzi dan suku kata Pinyin lulus pemeriksaan mesin.
 - Commit file batch: `3d96a6cafeb3ad6e265f5889552a4f411b62c3a7`. Pemeriksaan mesin tidak menggantikan penilaian manual atas ketepatan nuansa bahasa, proses teknis, dan kecocokan setiap sumber.
 - Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — FT Batch 114 (FT-566–FT-570)
+- Atas persetujuan pengguna, dibuat `FT/batch_114_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Entri: FT-566 鲁派内画; FT-567 蓝印花布印染技艺; FT-568 竹编（东阳竹编）; FT-569 潮州木雕; FT-570 软木画.
+- Cakupan: lukisan bagian dalam botol Zibo; pencelupan tahan warna kain biru Tongxiang; anyaman bambu tiga dimensi Dongyang; ukiran kayu kawasan Chaoshan; dan lanskap mini dari gabus Fuzhou.
+- Nuansa wilayah penting: proyek nasional 潮州木雕 diajukan oleh Guangdong Jieyang, sementara tradisi historisnya mencakup kawasan Chaozhou–Shantou–Jieyang. Catatan entri menjelaskan perbedaan pengaju proyek dan cakupan tradisi.
+- Masing-masing entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, serta 3 makanan lokal dengan lokasi. Makanan dijelaskan sebagai kuliner daerah, bukan dipaksakan sebagai bagian dari proses kerajinan.
+- Sumber utama mencakup 中国非物质文化遗产网 dan instansi pemerintah daerah; tanggal festival tidak berlaku untuk tradisi kerajinan sehingga kedua field tanggal bernilai null.
+- Validasi setelah unggah: JSON berhasil diparse; 5 ID berurutan; jumlah field, contoh, kata kunci, kegiatan, makanan, serta kesesuaian jumlah karakter Hanzi dan suku kata Pinyin lulus pemeriksaan mesin.
+- Commit file batch: `71fe9dd64214c73c4b7390e623792dfba10a727a`. Pemeriksaan mesin tidak menggantikan penilaian manual atas ketepatan bahasa, teknik, dan kecocokan sumber.
+- Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
