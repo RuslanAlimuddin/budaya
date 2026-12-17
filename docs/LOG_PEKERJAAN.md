@@ -782,3 +782,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 106 selesai dibuat dan diverifikasi di branch kerja.**
+
+## 2026-12-17 — FT Batch 107 (FT-531–FT-535) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_107_hasil.json` berisi FT-531 南音; FT-532 太极拳; FT-533 中国书法; FT-534 中国篆刻; dan FT-535 呼麦.
+- Sumber utama: UNESCO Intangible Cultural Heritage. Rujukan mencakup halaman unsur budaya dan keputusan pencantuman; uraian dibatasi pada komunitas, wilayah, dan praktik yang didokumentasikan.
+- Batas klaim: FT-531 dibatasi pada tradisi musik Minnan dengan tiga komponen yang dijelaskan UNESCO; FT-532 mencatat asal yang dikaitkan UNESCO dengan Wenxian dan ragam alirannya; FT-533 membedakan lima gaya tulisan; FT-534 menjelaskan pengukiran terbalik pada batu; FT-535 dibatasi pada nominasi Khoomei Tiongkok tahun 2009 dan dibedakan dari tradisi Khöömei Mongolia yang didaftarkan terpisah pada 2010.
+- Kelima entri adalah tradisi seni, praktik, atau keterampilan, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null. `makanan_khas` kosong karena sumber yang digunakan tidak menetapkan makanan khas khusus.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-531–FT-535; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema sesuai daftar tema pada prompt Bagian 3.
+- Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 107 selesai dibuat dan diverifikasi di branch kerja.**
