@@ -743,3 +743,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Verifikasi pasca-unggah: batch dan log diambil ulang dari branch. JSON berhasil diparse; lima ID berurutan FT-506–FT-510; 24 field per entri; tiga contoh, tiga kata kunci, dan lima kegiatan/adat per entri; jumlah Hanzi dan suku kata pinyin pada judul, contoh, kata kunci, serta makanan cocok. Log memuat catatan Batch 102.
 - Status: **Batch 102 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 103 (FT-511–FT-515)
+- Setelah persetujuan pengguna, dibuat `FT/batch_103_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Entri: FT-511 韶州客家刺绣; FT-512 九十九节长龙; FT-513 亚婆髻（云髻山）传说; FT-514 黎族传统纺染织绣技艺; FT-515 赫哲族伊玛堪.
+- Sumber utama mencakup Pemerintah Kota Shaoguan, Nanfang+, China News Service, UNESCO, Kementerian Kebudayaan dan Pariwisata Tiongkok, Komisi Urusan Etnis Nasional, dan Departemen Kebudayaan dan Pariwisata Heilongjiang.
+- Batas klaim: asal-usul 九十九节长龙 sejak masa Zhou ditandai sebagai tradisi lisan; untuk 亚婆髻 sumber resmi mengonfirmasi penjelasan nama berdasarkan bentuk puncak tetapi tidak memastikan versi legenda panjang; teknik tekstil Li dibatasi pada proses yang tercatat; perubahan status UNESCO 伊玛堪 pada 2025 dicatat sesuai keputusan terbaru.
+- Pemeriksaan pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-511–FT-515; 24 field per entri; tiga contoh; tiga kata kunci; lima atau enam kegiatan/adat dengan lokasi; tema sesuai taksonomi. Pemeriksaan Hanzi-Pinyin juga dicatat terpisah sebagai hasil pemeriksaan struktur, bukan evaluasi ahli budaya.
+- Blob SHA batch: `eaf9ff7c55b6e5698429d481bd9762077a85b412`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 103 selesai dibuat dan diverifikasi di branch kerja.**
