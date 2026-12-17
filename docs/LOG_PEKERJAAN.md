@@ -696,3 +696,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File dibuat pada commit `d04ba996e92e62eeb9cd5e8002505d0cf3019b6a`; blob SHA setelah pengambilan ulang: `ac852842119b666af07a83aa429c7c910ce72f55`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 98 selesai dibuat dan diverifikasi di cabang kerja.**
+
+
+## 2026-12-17 — FT Batch 99 dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_99_hasil.json` berisi FT-491–FT-495: 五兽拳, 长乐黄酒酿造技艺, 泉州石花膏制作技艺, 福州温泉“洗汤”习俗, dan 沙县七夕蒙学式.
+- Kelima kandidat tercantum dalam daftar resmi proyek warisan budaya takbenda provinsi Fujian gelombang kedelapan. Uraian tiap entri dilengkapi dokumentasi pemerintah daerah, basis data warisan budaya Quanzhou, standar lokal DB3505/T 24—2024, laporan Fuzhou News/Fujian Daily, dan sumber lokal yang relevan.
+- Batas klaim dijaga: riwayat pendirian 五兽拳 dan simbolisme 沙县七夕蒙学式 diatribusikan sebagai narasi tradisi/wawancara; riwayat pemanfaatan air panas Fuzhou lebih dari 1.700 tahun tidak disamakan dengan usia setiap unsur layanan 洗汤; rincian fermentasi 长乐黄酒 dibatasi pada praktik pembuat yang diwawancarai; teknik 六晒六泡 dijelaskan khusus untuk 石花膏 Quanzhou.
+- Penanggalan hanya diisi untuk 沙县七夕蒙学式 dengan 七月初七 karena mengikuti Qixi. Tradisi 五兽拳, pembuatan 黄酒 dan 石花膏, serta kebiasaan pemandian 洗汤 tidak diberi tanggal festival yang tidak relevan. Makanan khas hanya diisi untuk 石花膏 dan 糖塔 karena disebut eksplisit oleh sumber.
+- Pemeriksaan mesin: JSON valid; lima ID berurutan FT-491–FT-495; setiap entri memiliki seluruh 24 field umum, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema sesuai taksonomi; jumlah Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan. Pemeriksaan ini tidak menggantikan evaluasi ahli atas seluruh klaim budaya.
+- File dibuat dan kemudian dikoreksi untuk menyelaraskan judul resmi 福州温泉“洗汤”习俗 serta menghapus satu rujukan yang tidak relevan dari daftar sumber FT-493. File akan diverifikasi ulang dari branch setelah pembaruan log.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 99 selesai dibuat; verifikasi akhir pasca-unggah dilakukan setelah pembaruan log.**
