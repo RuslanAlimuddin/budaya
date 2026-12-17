@@ -960,3 +960,18 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Setiap entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan daerah. Pemeriksaan tema menggunakan taksonomi resmi dan kecocokan jumlah Hanzi/Pinyin dijalankan sebelum unggah.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah menyusul.
+
+
+## 2026-12-17 — FT Batch 122 (FT-606–FT-610) dibuat dan diverifikasi
+- Setelah persetujuan pengguna atas daftar kandidat yang telah dikoreksi untuk menghindari duplikasi, dibuat `FT/batch_122_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-606 琉璃烧制技艺（曲阜琉璃瓦制作技艺） — teknik pembuatan genteng dan ornamen glasir arsitektur tradisional Qufu, Shandong.
+- FT-607 陶器烧制技艺（德州黑陶烧制技艺） — teknik tembikar hitam Dezhou, Shandong, dengan pemolesan tanpa glasir dan pembakaran reduktif berkarbon.
+- FT-608 醴陵釉下五彩瓷烧制技艺 — teknik porselen lima warna bawah glasir Liling, Hunan.
+- FT-609 临清贡砖烧制技艺 — teknik produksi bata upeti Linqing, Shandong, yang secara historis memasok bahan bangunan untuk kompleks kerajaan.
+- FT-610 钧瓷烧制技艺 — teknik pembakaran porselen Jun, Yuzhou, Henan, dengan ciri perubahan glasir selama pembakaran.
+- Pemeriksaan kandidat menemukan tiga judul awal yang telah ada: 蓝印花布印染技艺 (FT-567), 永靖生铁冶铸技艺 (FT-572), dan 小米醋酿造技艺 (FT-574). Ketiganya tidak dibuat ulang dan diganti dengan kandidat yang berbeda.
+- Sumber utama kelima entri adalah 中国非物质文化遗产网. Sumber Kementerian Kebudayaan dan Pariwisata serta pemerintah daerah digunakan untuk konteks kuliner dan wilayah. Makanan dicatat sebagai konteks kuliner daerah, bukan sebagai bagian dari proses kerajinan.
+- Kelima entri merupakan tradisi kerajinan/teknik, bukan festival dengan tanggal tetap; `tanggal_lunar` dan `tanggal_masehi_kira_kira` diisi null.
+- Pemeriksaan pra-unggah: lima ID berurutan, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dua makanan dengan lokasi, tema dari taksonomi resmi, serta kecocokan jumlah karakter Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah dilakukan setelah pengambilan ulang file.
