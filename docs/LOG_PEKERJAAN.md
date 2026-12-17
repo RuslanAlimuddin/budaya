@@ -741,4 +741,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Semua entri merupakan teknik kuliner, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null.
 - Pemeriksaan awal sebelum unggah: lima ID berurutan FT-506–FT-510; 24 field per entri; tiga contoh; tiga kata kunci; lima kegiatan/adat dengan lokasi; tema sesuai taksonomi.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
-- Status: **Batch 102 menunggu verifikasi pasca-unggah.**
+- Verifikasi pasca-unggah: batch dan log diambil ulang dari branch. JSON berhasil diparse; lima ID berurutan FT-506–FT-510; 24 field per entri; tiga contoh, tiga kata kunci, dan lima kegiatan/adat per entri; jumlah Hanzi dan suku kata pinyin pada judul, contoh, kata kunci, serta makanan cocok. Log memuat catatan Batch 102.
+- Status: **Batch 102 selesai dibuat dan diverifikasi di branch kerja.**
