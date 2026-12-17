@@ -846,3 +846,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-556–FT-560; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema menggunakan taksonomi resmi. Jumlah karakter Hanzi cocok dengan jumlah suku kata pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 112 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 113 (FT-561–FT-565)
+- Atas persetujuan pengguna, dibuat `FT/batch_113_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Entri: FT-561 宜兴紫砂陶制作技艺; FT-562 景德镇手工制瓷技艺; FT-563 德化瓷烧制技艺; FT-564 磁州窑烧制技艺; FT-565 唐三彩烧制技艺.
+- Kelima entri membedakan bahan, teknik pembentukan, glasir/dekorasi, wilayah, dan konteks sejarah. Hubungannya dengan FT-520 龙泉青瓷 adalah satu rumpun kerajinan keramik, tetapi bukan duplikasi: bahan/teknik dan pusat tradisi berbeda.
+- Masing-masing entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, serta 3 makanan lokal dengan lokasi. Makanan dicatat sebagai kuliner daerah, bukan dipaksakan sebagai bagian ritual atau proses kerajinan.
+- Sumber utama berasal dari 中国非物质文化遗产网; sumber pemerintah lokal digunakan untuk lokasi, teknik, atau daftar kuliner. Kedua field tanggal bernilai null karena entri ini adalah tradisi kerajinan, bukan festival bertanggal.
+- Validasi setelah unggah: JSON berhasil diparse; 5 ID berurutan; jumlah field, contoh, kata kunci, kegiatan, makanan, serta kesesuaian jumlah karakter Hanzi dan suku kata Pinyin lulus pemeriksaan mesin.
+- Commit file batch: `3d96a6cafeb3ad6e265f5889552a4f411b62c3a7`. Pemeriksaan mesin tidak menggantikan penilaian manual atas ketepatan nuansa bahasa, proses teknis, dan kecocokan setiap sumber.
+- Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
