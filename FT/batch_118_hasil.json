@@ -1,0 +1,503 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-586",
+      "kategori": "FT",
+      "hanzi": "藏族矿植物颜料制作技艺",
+      "hanzi_tradisional": null,
+      "pinyin": "zàng zú kuàng zhí wù yán liào zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan pigmen mineral dan tumbuhan Tibet",
+      "makna": "Keterampilan mengolah bahan mineral dan tumbuhan lokal menjadi pigmen untuk seni lukis tradisional Tibet. Pigmen ini digunakan antara lain pada lukisan dinding, thangka (lukisan religius Tibet di atas kain), arca, dan dekorasi bangunan. Ciri pentingnya adalah pemilihan bahan berdasarkan warna dan sifatnya, lalu pengolahan agar pigmen memiliki daya tutup dan ketahanan yang sesuai untuk karya seni.",
+      "asal_usul": "Database Warisan Budaya Takbenda Tiongkok mencatat proyek ini pada 2011 sebagai warisan tingkat nasional, diajukan oleh Kota Lhasa. Sumber resmi menyebut pembuatan dan penggunaan pigmen mineral-tumbuhan di Tibet telah memiliki sejarah lebih dari dua ribu tahun. Bahan pewarna tradisional berasal dari sumber lokal di dataran tinggi dan secara historis diolah oleh pelukis mural, pelukis thangka, keluarga, atau kelompok perajin. Tradisi ini sempat mengalami kemunduran pada pertengahan abad ke-20, kemudian upaya pelestarian dan produksi kembali dilakukan oleh para penerusnya.",
+      "contoh": [
+        {
+          "hanzi": "藏族画师使用天然颜料绘制唐卡",
+          "pinyin": "zàng zú huà shī shǐ yòng tiān rán yán liào huì zhì táng kǎ",
+          "id": "Pelukis Tibet menggunakan pigmen alami untuk membuat thangka."
+        },
+        {
+          "hanzi": "矿物颜料的颜色鲜艳而且耐久",
+          "pinyin": "kuàng wù yán liào de yán sè xiān yàn ér qiě nài jiǔ",
+          "id": "Warna pigmen mineral cerah dan tahan lama."
+        },
+        {
+          "hanzi": "修复壁画时要选择合适的传统颜料",
+          "pinyin": "xiū fù bì huà shí yào xuǎn zé hé shì de chuán tǒng yán liào",
+          "id": "Saat merestorasi mural, orang harus memilih pigmen tradisional yang sesuai."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "矿物颜料",
+          "pinyin": "kuàng wù yán liào",
+          "id": "pigmen mineral"
+        },
+        {
+          "hanzi": "植物颜料",
+          "pinyin": "zhí wù yán liào",
+          "id": "pigmen tumbuhan"
+        },
+        {
+          "hanzi": "唐卡",
+          "pinyin": "táng kǎ",
+          "id": "lukisan religius Tibet di atas kain"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Tradisi historisnya tersebar di Lhasa, Shigatse, Qamdo, dan Shannan. Pernyataan bahwa pigmen tertentu dapat bertahan sangat lama berasal dari deskripsi sumber warisan; ketahanan nyata tetap bergantung pada bahan, teknik, dan kondisi lingkungan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 藏族矿植物颜料制作技艺",
+        "中国非物质文化遗产网 — 阿旺晋美, 代表性传承人"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集适合制作颜料的矿物和植物原料",
+          "daerah": "拉萨、日喀则、昌都、山南, 西藏自治区"
+        },
+        {
+          "kegiatan": "挑选原料并按颜色和质地分类",
+          "daerah": "拉萨市, 西藏自治区"
+        },
+        {
+          "kegiatan": "加工矿石并研磨成细粉",
+          "daerah": "拉萨市, 西藏自治区"
+        },
+        {
+          "kegiatan": "处理植物材料并提取天然色料",
+          "daerah": "拉萨市, 西藏自治区"
+        },
+        {
+          "kegiatan": "调配颜料并用于壁画和唐卡绘制",
+          "daerah": "拉萨市及西藏自治区其他地区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh Tibet yang dicampur mentega yak dan garam",
+          "daerah": "西藏自治区"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "makanan pokok dari tepung jelai panggang",
+          "daerah": "西藏自治区"
+        }
+      ],
+      "makna_filosofis": "Keterampilan ini memperlihatkan hubungan antara pengetahuan bahan alam, praktik seni, dan lingkungan dataran tinggi. Penggunaan pigmen lokal juga menjaga kesinambungan estetika visual dalam tradisi seni Tibet.",
+      "variasi_daerah": "Pengolahan pigmen secara historis tercatat di Lhasa, Shigatse, Qamdo, dan Shannan. Jenis mineral dan tumbuhan yang tersedia dapat berbeda menurut wilayah; karena itu warna dan resep bahan tidak harus seragam."
+    },
+    {
+      "id": "FT-587",
+      "kategori": "FT",
+      "hanzi": "万安罗盘制作技艺",
+      "hanzi_tradisional": null,
+      "pinyin": "wàn ān luó pán zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kompas Wan'an",
+      "makna": "Keterampilan membuat kompas tradisional Wan'an secara manual di wilayah Xiuning, Anhui. Kompas ini memakai jarum magnet dan cakram bertingkat dengan penandaan arah serta sistem pengetahuan tradisional yang digunakan dalam geomansi, penentuan orientasi bangunan, dan praktik navigasi tertentu. Pembuatan alat menuntut ketelitian dalam pengerjaan badan kompas, penulisan lingkaran skala, serta penempatan dan keseimbangan jarum.",
+      "asal_usul": "Sumber resmi Warisan Budaya Takbenda Tiongkok mencatat 万安罗盘制作技艺 sebagai proyek nasional pada 2006 dengan wilayah pengusul Kabupaten Xiuning, Anhui. Produksi kompas Wan'an berkembang paling lambat sejak akhir Dinasti Yuan, berkembang pada masa Ming, dan mencapai masa ramai pada pertengahan Dinasti Qing. Industri ini mengalami kemunduran pada akhir Qing dan awal abad ke-20, lalu produksi kembali dipulihkan pada 1982 setelah sempat terhenti. Pusat tradisinya berada di Wan'an, Xiuning.",
+      "contoh": [
+        {
+          "hanzi": "万安工匠坚持手工制作传统罗盘",
+          "pinyin": "wàn ān gōng jiàng jiān chí shǒu gōng zhì zuò chuán tǒng luó pán",
+          "id": "Perajin Wan'an tetap membuat kompas tradisional dengan tangan."
+        },
+        {
+          "hanzi": "制作罗盘时必须准确标出方位",
+          "pinyin": "zhì zuò luó pán shí bì xū zhǔn què biāo chū fāng wèi",
+          "id": "Saat membuat kompas, arah harus ditandai dengan akurat."
+        },
+        {
+          "hanzi": "师傅仔细检查磁针是否转动灵活",
+          "pinyin": "shī fu zǐ xì jiǎn chá cí zhēn shì fǒu zhuǎn dòng líng huó",
+          "id": "Ahli memeriksa dengan teliti apakah jarum magnet bergerak lancar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "罗盘",
+          "pinyin": "luó pán",
+          "id": "kompas tradisional berlapis skala"
+        },
+        {
+          "hanzi": "磁针",
+          "pinyin": "cí zhēn",
+          "id": "jarum magnet"
+        },
+        {
+          "hanzi": "方位",
+          "pinyin": "fāng wèi",
+          "id": "arah atau posisi mata angin"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Kompas Wan'an digunakan dalam beberapa ranah, termasuk penentuan orientasi dan geomansi. Penjelasan mengenai fungsi budaya tersebut tidak berarti bahwa klaim geomansi merupakan fakta ilmiah. Sumber resmi menyebut Wan'an sebagai satu-satunya kompas yang masih dibuat dengan teknik tradisional manual di Tiongkok; klaim keunikan ini dipertahankan sebagai atribusi sumber.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 万安罗盘制作技艺",
+        "中国非物质文化遗产网 — 传统工艺振兴计划"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取木料并制作罗盘外框",
+          "daerah": "万安镇, 休宁县, 安徽省"
+        },
+        {
+          "kegiatan": "制作罗盘内盘并绘制分层刻度",
+          "daerah": "万安镇, 休宁县, 安徽省"
+        },
+        {
+          "kegiatan": "书写方位、干支和相关标记",
+          "daerah": "万安镇, 休宁县, 安徽省"
+        },
+        {
+          "kegiatan": "安装磁针并调整指针灵敏度",
+          "daerah": "万安镇, 休宁县, 安徽省"
+        },
+        {
+          "kegiatan": "装配罗盘并检查各层刻度和指向",
+          "daerah": "万安镇, 休宁县, 安徽省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "臭鳜鱼",
+          "pinyin": "chòu guì yú",
+          "id": "ikan mandarin fermentasi khas Huizhou dengan aroma kuat",
+          "daerah": "徽州地区, 安徽省"
+        },
+        {
+          "hanzi": "黄山烧饼",
+          "pinyin": "huáng shān shāo bǐng",
+          "id": "kue panggang berlapis dengan isian gurih khas Huangshan",
+          "daerah": "黄山市, 安徽省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan kompas memperlihatkan perpaduan keterampilan tangan, pengukuran arah, dan sistem pengetahuan tradisional. Ketelitian skala dan jarum menunjukkan pentingnya presisi dalam alat yang digunakan untuk membaca orientasi ruang.",
+      "variasi_daerah": "Tradisi ini berpusat di Wan'an, Kabupaten Xiuning, wilayah Huizhou, Anhui. Kompas dari daerah lain dapat memiliki bentuk dan sistem skala berbeda; entri ini khusus membahas tradisi Wan'an."
+    },
+    {
+      "id": "FT-588",
+      "kategori": "FT",
+      "hanzi": "蒙古族马具制作技艺",
+      "hanzi_tradisional": null,
+      "pinyin": "měng gǔ zú mǎ jù zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan perlengkapan kuda masyarakat Mongol",
+      "makna": "Keterampilan membuat perlengkapan berkuda tradisional masyarakat Mongol, terutama di Horqin Left Rear Banner, Mongolia Dalam. Produk yang dibuat meliputi pelana, sanggurdi, kekang, tali, cambuk, dan kantong pelana. Tradisi ini menggabungkan pengerjaan kayu, kulit, logam, sulaman, serta hiasan dari batu, tulang, atau cangkang.",
+      "asal_usul": "Proyek 蒙古族马具制作技艺 tercatat dalam daftar Warisan Budaya Takbenda Nasional Tiongkok pada 2008, diajukan oleh Horqin Left Rear Banner, Mongolia Dalam. Sumber resmi menjelaskan bahwa keterampilan tersebut berkembang dari kebutuhan masyarakat penggembala dan penunggang kuda dalam kehidupan produksi serta mobilitas di padang rumput. Pengetahuan pembuatannya mencakup berbagai bahan dan teknik yang diwariskan oleh para perajin setempat. Ciri khas perlengkapan dari Horqin Left Rear Banner antara lain pelana, sanggurdi, tali kekang, kantong pelana, dan tali kendali dengan pengerjaan lokal.",
+      "contoh": [
+        {
+          "hanzi": "蒙古族工匠制作的马鞍结实又美观",
+          "pinyin": "měng gǔ zú gōng jiàng zhì zuò de mǎ ān jiē shi yòu měi guān",
+          "id": "Pelana buatan perajin Mongol kuat sekaligus indah."
+        },
+        {
+          "hanzi": "骑手出发前要检查马具",
+          "pinyin": "qí shǒu chū fā qián yào jiǎn chá mǎ jù",
+          "id": "Penunggang harus memeriksa perlengkapan kuda sebelum berangkat."
+        },
+        {
+          "hanzi": "皮革和木料都要经过仔细加工",
+          "pinyin": "pí gé hé mù liào dōu yào jīng guò zǐ xì jiā gōng",
+          "id": "Kulit dan kayu harus diolah dengan teliti."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "马鞍",
+          "pinyin": "mǎ ān",
+          "id": "pelana kuda"
+        },
+        {
+          "hanzi": "马镫",
+          "pinyin": "mǎ dèng",
+          "id": "sanggurdi"
+        },
+        {
+          "hanzi": "马笼头",
+          "pinyin": "mǎ lóng tóu",
+          "id": "kekang atau tali pengendali kepala kuda"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "hewan",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Lokasi proyek nasional yang didaftarkan adalah Horqin Left Rear Banner di Mongolia Dalam. Perlengkapan yang disebut dalam sumber mencakup pelana, sanggurdi, tali kekang, tali kendali, cambuk, dan kantong pelana; bahan dan hiasannya dapat bervariasi menurut pembuat dan kegunaan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 蒙古族马具制作技艺",
+        "中国非物质文化遗产网 — 传统工艺振兴计划"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选柳木或榆木制作马鞍木胎",
+          "daerah": "科尔沁左翼后旗, 内蒙古自治区"
+        },
+        {
+          "kegiatan": "裁切皮革并制作马鞍、缰绳和笼头",
+          "daerah": "科尔沁左翼后旗, 内蒙古自治区"
+        },
+        {
+          "kegiatan": "锻制马镫、马环和金属扣件",
+          "daerah": "科尔沁左翼后旗, 内蒙古自治区"
+        },
+        {
+          "kegiatan": "在鞍垫和褡裢上刺绣吉祥纹样",
+          "daerah": "科尔沁左翼后旗, 内蒙古自治区"
+        },
+        {
+          "kegiatan": "镶嵌骨、石或贝壳装饰并完成组装",
+          "daerah": "科尔沁左翼后旗, 内蒙古自治区"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手把肉",
+          "pinyin": "shǒu bǎ ròu",
+          "id": "daging domba atau sapi rebus yang disantap dengan tangan",
+          "daerah": "内蒙古自治区"
+        },
+        {
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "id": "teh susu gurih khas masyarakat padang rumput",
+          "daerah": "内蒙古自治区"
+        }
+      ],
+      "makna_filosofis": "Perlengkapan kuda mencerminkan hubungan erat antara masyarakat padang rumput, hewan ternak, dan mobilitas. Keindahan ornamen hadir bersama fungsi praktis, sehingga keterampilan ini memadukan identitas budaya dengan kebutuhan sehari-hari.",
+      "variasi_daerah": "Kandidat ini khusus pada tradisi Mongol di Horqin Left Rear Banner, Mongolia Dalam. Bentuk pelana, bahan, pola hias, dan detail perlengkapan dapat berbeda di antara kelompok Mongol dan wilayah padang rumput lainnya."
+    },
+    {
+      "id": "FT-589",
+      "kategori": "FT",
+      "hanzi": "制扇技艺（王星记扇）",
+      "hanzi_tradisional": null,
+      "pinyin": "zhì shàn jì yì (wáng xīng jì shàn)",
+      "arti_harfiah": "teknik pembuatan kipas (kipas Wang Xingji)",
+      "makna": "Tradisi pembuatan kipas Wang Xingji di Hangzhou, Zhejiang, yang terkenal terutama melalui kipas kertas hitam dan kipas cendana. Pengerjaannya mencakup pemilihan serta pengolahan bahan untuk tulang kipas dan permukaan kipas, pelipatan, pelapisan, penghalusan, serta dekorasi melalui kaligrafi, lukisan, ukiran, dan teknik hias lainnya. Produk akhirnya menggabungkan fungsi sehari-hari dengan seni rupa dan kerajinan.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat 制扇技艺（王星记扇） sebagai proyek nasional pada 2008, diajukan oleh Hangzhou. Sumber tersebut menjelaskan bahwa Wang Xingzhai mendirikan usaha Wang Xingji di Hangzhou pada 1875, di kawasan yang telah lama menjadi pusat pembuatan kipas. Kipas kertas hitam Wang Xingji dikenal karena permukaannya dilapisi pernis kesemek sehingga tahan terhadap hujan dan panas dalam batas pemakaian tradisional. Keahlian ini berkembang melalui pewarisan antargenerasi dan menggabungkan berbagai keterampilan seperti lukisan, kaligrafi, ukiran, pelapisan, serta pemasangan.",
+      "contoh": [
+        {
+          "hanzi": "王星记扇以精细的手工闻名",
+          "pinyin": "wáng xīng jì shàn yǐ jīng xì de shǒu gōng wén míng",
+          "id": "Kipas Wang Xingji terkenal karena pengerjaan tangannya yang teliti."
+        },
+        {
+          "hanzi": "师傅先处理扇骨再装裱扇面",
+          "pinyin": "shī fu xiān chǔ lǐ shàn gǔ zài zhuāng biǎo shàn miàn",
+          "id": "Perajin mengolah tulang kipas terlebih dahulu, lalu memasang permukaan kipas."
+        },
+        {
+          "hanzi": "这把黑纸扇上画着传统山水",
+          "pinyin": "zhè bǎ hēi zhǐ shàn shàng huà zhe chuán tǒng shān shuǐ",
+          "id": "Kipas kertas hitam ini dihiasi lukisan pemandangan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "扇骨",
+          "pinyin": "shàn gǔ",
+          "id": "rangka atau tulang kipas"
+        },
+        {
+          "hanzi": "扇面",
+          "pinyin": "shàn miàn",
+          "id": "permukaan kipas"
+        },
+        {
+          "hanzi": "柿漆",
+          "pinyin": "shì qī",
+          "id": "lapisan pernis dari bahan kesemek"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "musik_lagu"
+      ],
+      "tingkat": "menengah",
+      "catatan": "王星记扇 adalah satu cabang khusus dalam kategori luas 制扇技艺. Sumber resmi menyebut kipas kertas hitam dan kipas cendana sebagai produk khasnya. Kipas kertas hitam memakai bahan kertas kulit murbei dan lapisan 柿漆; proses tradisional yang dijelaskan pada sumber lain mencakup banyak tahap pengerjaan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 制扇技艺（王星记扇）",
+        "中国非物质文化遗产网 — 巧夺天工(十三), 王星记扇"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选竹材并制作扇骨",
+          "daerah": "杭州市, 浙江省"
+        },
+        {
+          "kegiatan": "裁切和裱糊桑皮纸制作扇面",
+          "daerah": "杭州市, 浙江省"
+        },
+        {
+          "kegiatan": "折叠扇面并进行上色和研磨",
+          "daerah": "杭州市, 浙江省"
+        },
+        {
+          "kegiatan": "在扇面上进行书画、泥金或剪贴装饰",
+          "daerah": "杭州市, 浙江省"
+        },
+        {
+          "kegiatan": "安装扇骨、整形并检查开合效果",
+          "daerah": "杭州市, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "片儿川",
+          "pinyin": "piàn ér chuān",
+          "id": "mi kuah khas Hangzhou dengan rebung, sayuran asin, dan irisan daging",
+          "daerah": "杭州市, 浙江省"
+        },
+        {
+          "hanzi": "东坡肉",
+          "pinyin": "dōng pō ròu",
+          "id": "daging babi yang dimasak perlahan dengan kecap dan arak masak",
+          "daerah": "杭州市, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Kipas Wang Xingji memperlihatkan bagaimana benda sehari-hari dapat menjadi media seni. Keindahan permukaan, ketelitian rangka, dan fungsi praktis berpadu dalam satu benda yang mencerminkan kecakapan kerajinan Hangzhou.",
+      "variasi_daerah": "Wang Xingji merupakan tradisi kipas Hangzhou yang berbeda dari tradisi kipas lain seperti Gongshan dari Zigong, kipas Yuezhou dari Hunan, dan kipas lipat Rongchang dari Chongqing. Kesamaan fungsi tidak berarti bahan, proses, dan gaya hiasnya sama."
+    },
+    {
+      "id": "FT-590",
+      "kategori": "FT",
+      "hanzi": "剧装戏具制作技艺",
+      "hanzi_tradisional": null,
+      "pinyin": "jù zhuāng xì jù zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kostum dan perlengkapan opera",
+      "makna": "Keterampilan membuat kostum dan perlengkapan panggung untuk opera tradisional Beijing. Cakupannya meliputi pakaian tokoh, hiasan kepala dan helm, janggut panggung, sepatu, serta perlengkapan properti seperti senjata panggung. Desainnya menggunakan bentuk, warna, dan pola yang dibuat menonjol agar penonton dapat mengenali karakter serta kedudukan tokoh dari kejauhan.",
+      "asal_usul": "Sumber resmi Warisan Budaya Takbenda Tiongkok menyebut teknik pembuatan kostum dan perlengkapan panggung Beijing muncul pada pertengahan Dinasti Qing dan berkembang seiring kebangkitan opera Beijing. Sistem pengerjaannya secara tradisional dibagi menjadi empat kelompok: 衣 (pakaian panggung), 盔 (hiasan kepala dan helm), 杂 (perlengkapan seperti janggut dan sepatu), serta 把 (properti yang dipegang, termasuk senjata panggung). Sumber tersebut menyoroti kerumitan pembuatan hiasan kepala, kostum, dan sepatu. Proyek ini tercatat dalam daftar nasional pada 2008 dengan Beijing Theatre Costume Factory sebagai pengusul.",
+      "contoh": [
+        {
+          "hanzi": "京剧演员上台前要检查戏装",
+          "pinyin": "jīng jù yǎn yuán shàng tái qián yào jiǎn chá xì zhuāng",
+          "id": "Aktor opera Beijing harus memeriksa kostumnya sebelum naik panggung."
+        },
+        {
+          "hanzi": "这件戏衣的颜色和纹样十分醒目",
+          "pinyin": "zhè jiàn xì yī de yán sè hé wén yàng shí fēn xǐng mù",
+          "id": "Warna dan motif kostum panggung ini sangat mencolok."
+        },
+        {
+          "hanzi": "盔头师傅正在修整演员的头饰",
+          "pinyin": "kuī tóu shī fu zhèng zài xiū zhěng yǎn yuán de tóu shì",
+          "id": "Perajin hiasan kepala sedang merapikan aksesori kepala aktor."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "戏装",
+          "pinyin": "xì zhuāng",
+          "id": "kostum pertunjukan opera"
+        },
+        {
+          "hanzi": "盔头",
+          "pinyin": "kuī tóu",
+          "id": "hiasan kepala atau helm panggung opera"
+        },
+        {
+          "hanzi": "髯口",
+          "pinyin": "rán kǒu",
+          "id": "janggut atau kumis palsu untuk pertunjukan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Istilah empat kelompok dalam sumber adalah pembagian bidang perlengkapan panggung: 衣, 盔, 杂, 把. Kata 把 di sini bukan berarti pegangan umum, melainkan kelompok properti panggung yang dipegang atau digunakan aktor, seperti senjata properti.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 剧装戏具制作技艺"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "根据剧目和角色设计戏衣样式与纹样",
+          "daerah": "北京市"
+        },
+        {
+          "kegiatan": "裁剪、缝制并装饰京剧戏衣",
+          "daerah": "北京市"
+        },
+        {
+          "kegiatan": "制作盔头、帽饰和其他头面",
+          "daerah": "北京市"
+        },
+        {
+          "kegiatan": "制作髯口、靴鞋等舞台用品",
+          "daerah": "北京市"
+        },
+        {
+          "kegiatan": "制作刀枪把子等道具并检查舞台效果",
+          "daerah": "北京市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "北京烤鸭",
+          "pinyin": "běi jīng kǎo yā",
+          "id": "bebek panggang khas Beijing",
+          "daerah": "北京市"
+        },
+        {
+          "hanzi": "北京炸酱面",
+          "pinyin": "běi jīng zhá jiàng miàn",
+          "id": "mi dengan saus pasta kedelai khas Beijing",
+          "daerah": "北京市"
+        }
+      ],
+      "makna_filosofis": "Kostum dan perlengkapan panggung bukan hanya hiasan, tetapi bagian dari bahasa visual opera. Warna, pola, dan bentuk membantu menyampaikan karakter tokoh, status, serta suasana adegan kepada penonton.",
+      "variasi_daerah": "Entri ini khusus pada teknik pembuatan kostum dan perlengkapan opera Beijing yang terkait dengan 京剧. Opera daerah lain di Tiongkok memiliki sistem kostum, bentuk hiasan kepala, dan kebutuhan properti panggung yang dapat berbeda."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "剧装戏具制作技艺",
+  "catatan_batch": "Lima entri disusun berdasarkan sumber resmi Warisan Budaya Takbenda Tiongkok. Makanan khas dicantumkan sebagai konteks wilayah, bukan sebagai bagian dari teknik kerajinan."
+}
