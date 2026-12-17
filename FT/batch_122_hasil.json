@@ -1,0 +1,506 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-610",
+  "entri": [
+    {
+      "id": "FT-606",
+      "kategori": "FT",
+      "hanzi": "琉璃烧制技艺",
+      "hanzi_tradisional": "琉璃燒製技藝",
+      "pinyin": "liú lí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran glasir arsitektur tradisional",
+      "makna": "曲阜琉璃瓦制作技艺 adalah tradisi pembuatan genteng glasir dan ornamen bangunan kayu tradisional di Qufu, Shandong. Produk meliputi bubungan, ujung atap, ornamen hewan, dan hiasan arsitektur taman. Proses tradisional mencakup pemilihan dan pengolahan tanah, pembentukan, pembuatan glasir, pembakaran badan tanpa glasir, pelapisan glasir, lalu pembakaran warna. Teknik ini mempertahankan proses manual dan bentuk ornamen yang disesuaikan dengan bangunan tradisional.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat 琉璃烧制技艺 dengan wilayah pengajuan Qufu, Shandong, sebagai proyek perluasan gelombang keempat tahun 2014. Halaman proyek menyebut tradisi pembuatan genteng dan ornamen琉璃 di kawasan Dazhuang, Jalan Lucheng, Qufu, telah berlangsung lebih dari 600 tahun dan diwariskan keluarga Zhu. Klaim durasi dan silsilah ini mengikuti keterangan proyek resmi.",
+      "contoh": [
+        {
+          "hanzi": "曲阜琉璃瓦用于传统建筑",
+          "pinyin": "qū fù liú lí wǎ yòng yú chuán tǒng jiàn zhù",
+          "id": "Genteng glasir Qufu digunakan pada bangunan tradisional."
+        },
+        {
+          "hanzi": "工匠先选土再制作坯胎",
+          "pinyin": "gōng jiàng xiān xuǎn tǔ zài zhì zuò pēi tāi",
+          "id": "Perajin memilih tanah terlebih dahulu, lalu membuat badan benda."
+        },
+        {
+          "hanzi": "屋脊上的琉璃兽有装饰作用",
+          "pinyin": "wū jǐ shàng de liú lí shòu yǒu zhuāng shì zuò yòng",
+          "id": "Hewan glasir di bubungan atap berfungsi sebagai ornamen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "琉璃瓦",
+          "pinyin": "liú lí wǎ",
+          "id": "genteng arsitektur yang dilapisi glasir berwarna"
+        },
+        {
+          "hanzi": "宝顶",
+          "pinyin": "bǎo dǐng",
+          "id": "ornamen penutup puncak atap"
+        },
+        {
+          "hanzi": "素烧",
+          "pinyin": "sù shāo",
+          "id": "pembakaran awal badan keramik sebelum diberi glasir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Entri ini berfokus pada tradisi Qufu dan produk untuk arsitektur, bukan seluruh kerajinan kaca atau keramik berglasir di Tiongkok. Sumber resmi mencatat bahan tanah putih, tanah hitam, dan batu serpih merah muda setempat, kemudian proses penggilingan, pengayakan, pengendapan, pembentukan, dan pembakaran. Makanan yang dicantumkan adalah kuliner Qufu, bukan bagian dari proses kerajinan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 琉璃烧制技艺（曲阜市）, 项目编号Ⅷ-90: https://www.ihchina.cn/project_details/14446.html",
+        "济宁曲阜文化建设示范区 — 曲阜当地美食介绍: https://qfwhjssfq.jining.gov.cn/art/2016/4/21/art_31772_1469953.html",
+        "山东宣传网 — 曲阜老街地方美食: https://www.sdxc.gov.cn/fzgg/whzh/202603/t20260323_17566506.htm"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集白土、黑土和粉红色页岩等制坯原料",
+          "daerah": "大庄社区, 鲁城街道, 曲阜市, 山东省"
+        },
+        {
+          "kegiatan": "将原料碾细、过筛并浸泡沉淀制泥",
+          "daerah": "大庄社区, 曲阜市, 山东省"
+        },
+        {
+          "kegiatan": "手工制坯并塑造瓦当、屋脊和建筑饰件",
+          "daerah": "曲阜市, 山东省"
+        },
+        {
+          "kegiatan": "调配琉璃釉料并进行素烧、挂釉",
+          "daerah": "曲阜市, 山东省"
+        },
+        {
+          "kegiatan": "按颜色和器形进行复烧并检验成品",
+          "daerah": "曲阜市及兖州、邹城、泗水一带, 山东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "孔府菜",
+          "pinyin": "kǒng fǔ cài",
+          "id": "tradisi hidangan keluarga dan jamuan yang berkembang di lingkungan kediaman keluarga Kong di Qufu",
+          "daerah": "曲阜市, 山东省"
+        },
+        {
+          "hanzi": "煎饼卷大葱",
+          "pinyin": "jiān bǐng juǎn dà cōng",
+          "id": "panekuk tipis yang digulung bersama daun bawang, makanan lokal yang dikenal di Qufu dan Shandong",
+          "daerah": "曲阜市, 山东省"
+        }
+      ],
+      "makna_filosofis": "Genteng dan ornamen glasir Qufu menunjukkan bahwa kerajinan dapat menjadi bagian dari tata ruang dan simbol visual bangunan. Keterampilan memilih tanah, membentuk detail, serta mengendalikan warna dan pembakaran memperlihatkan hubungan antara pengetahuan bahan dan kebutuhan arsitektur.",
+      "variasi_daerah": "Tradisi Qufu berpusat di Dazhuang dan menyebar ke Yanzhou, Zoucheng, Sishui, serta Tengzhou. Bentuk produk menyesuaikan bagian bangunan: genteng, bubungan, ujung atap, ornamen hewan, dan hiasan taman; warna serta bentuk bergantung pada rancangan dan fungsi arsitektural."
+    },
+    {
+      "id": "FT-607",
+      "kategori": "FT",
+      "hanzi": "德州黑陶烧制技艺",
+      "hanzi_tradisional": "德州黑陶燒製技藝",
+      "pinyin": "dé zhōu hēi táo shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran tembikar hitam Dezhou",
+      "makna": "德州黑陶烧制技艺 adalah teknik pembuatan tembikar hitam tradisional yang berpusat di Dezhou, Shandong. Bahan utamanya adalah tanah liat merah setempat yang kaya unsur besi. Benda dibentuk dengan roda secara manual, dipadatkan dan dipoles tanpa glasir menggunakan alat halus, kemudian dikeringkan dan dibakar. Pada tahap pembakaran, kondisi reduktif dan infiltrasi karbon menghasilkan warna hitam khas; permukaan dapat tampak mengilap seperti batu giok hitam.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat proyek ini sebagai perluasan proyek nasional gelombang keempat tahun 2014, diajukan Kota Dezhou. Sumber menyebut tradisi tembikar hitam telah lama digunakan masyarakat dan mencatat silsilah keluarga perajin寇氏 pada masa Qing; pada 1970-an generasi ketiga keluarga tersebut mendirikan bengkel khusus di Dezhou. Riwayat yang lebih jauh hingga zaman prasejarah disampaikan sebagai dugaan sejarah dalam sumber, bukan tanggal pendirian yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "德州黑陶以红胶泥为原料",
+          "pinyin": "dé zhōu hēi táo yǐ hóng jiāo ní wéi yuán liào",
+          "id": "Tembikar hitam Dezhou menggunakan tanah liat merah sebagai bahan."
+        },
+        {
+          "hanzi": "工匠用陶轮手工拉坯",
+          "pinyin": "gōng jiàng yòng táo lún shǒu gōng lā pēi",
+          "id": "Perajin membentuk badan tembikar secara manual dengan roda."
+        },
+        {
+          "hanzi": "还原焰使陶器呈现黑色",
+          "pinyin": "huán yuán yàn shǐ táo qì chéng xiàn hēi sè",
+          "id": "Nyala reduktif membuat tembikar tampak berwarna hitam."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "红胶泥",
+          "pinyin": "hóng jiāo ní",
+          "id": "tanah liat merah yang digunakan sebagai bahan tembikar Dezhou"
+        },
+        {
+          "hanzi": "无釉压光",
+          "pinyin": "wú yòu yā guāng",
+          "id": "pemadatan dan pemolesan permukaan tanpa lapisan glasir"
+        },
+        {
+          "hanzi": "渗碳还原",
+          "pinyin": "shèn tàn huán yuán",
+          "id": "proses infiltrasi karbon dan pembakaran reduktif yang membentuk warna hitam"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menjelaskan bahwa permukaan hitam terbentuk melalui pembakaran suhu tinggi dengan pengendalian atmosfer tungku, bukan dengan mengoleskan glasir hitam. Delapan tahap yang dicatat meliputi pemilihan bahan, pembentukan, perapian badan, pemolesan tanpa glasir, pengukiran, pengeringan alami, penyusunan dalam tungku, dan pembakaran. Kuliner yang dicantumkan adalah konteks daerah Dezhou, bukan bagian tradisi tembikar.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 陶器烧制技艺（德州黑陶烧制技艺）, 项目编号Ⅷ-98: https://www.ihchina.cn/project_details/14466/",
+        "文化和旅游部 — 德州美食探源之旅: https://zhuanti.mct.gov.cn/xcss2024_xcygj/shandong/detail_g7yU_1048/7488.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选含铁量较高且可塑性适中的红胶泥",
+          "daerah": "德州市及运河沿岸地区, 山东省"
+        },
+        {
+          "kegiatan": "用陶轮手工拉坯并修整器物形状",
+          "daerah": "德州市, 山东省"
+        },
+        {
+          "kegiatan": "以兽骨或贝壳工具对坯体进行无釉压光",
+          "daerah": "德州市, 山东省"
+        },
+        {
+          "kegiatan": "在坯体表面雕刻纹样并自然阴干",
+          "daerah": "德州市, 山东省"
+        },
+        {
+          "kegiatan": "控制窑内氧气和火候进行高温渗碳还原焙烧",
+          "daerah": "德州市, 山东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "德州扒鸡",
+          "pinyin": "dé zhōu pá jī",
+          "id": "ayam rebus-braising berbumbu khas Dezhou yang dikenal sebagai makanan tradisional dan warisan kuliner daerah",
+          "daerah": "德城区, 德州市, 山东省"
+        },
+        {
+          "hanzi": "德州羊肠汤",
+          "pinyin": "dé zhōu yáng cháng tāng",
+          "id": "sup usus domba yang dicatat sebagai makanan khas dalam rute kuliner resmi Dezhou",
+          "daerah": "德州市, 山东省"
+        }
+      ],
+      "makna_filosofis": "Tembikar hitam Dezhou memperlihatkan bagaimana hasil akhir bergantung pada penguasaan proses yang tidak seluruhnya dapat dijelaskan dengan rumus tertulis. Pemilihan tanah, tekanan tangan, pemolesan, serta pengendalian api membentuk hubungan erat antara pengalaman perajin dan sifat bahan.",
+      "variasi_daerah": "Pusat tradisi berada di Dezhou dan menjangkau sejumlah kabupaten/kota sekitarnya. Variasi bentuk mencakup wadah sehari-hari, bejana, dan karya pajangan; kilap permukaan serta tingkat kehitaman bergantung pada pemolesan dan kondisi pembakaran."
+    },
+    {
+      "id": "FT-608",
+      "kategori": "FT",
+      "hanzi": "醴陵釉下五彩瓷烧制技艺",
+      "hanzi_tradisional": "醴陵釉下五彩瓷燒製技藝",
+      "pinyin": "lǐ líng yòu xià wǔ cǎi cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran porselen lima warna bawah glasir Liling",
+      "makna": "醴陵釉下五彩瓷烧制技艺 adalah tradisi pembuatan porselen berhias warna di bawah lapisan glasir dari Liling, Hunan. Perajin menggambar pola menggunakan pigmen bawah glasir yang diracik sendiri, termasuk teknik 双勾分水填色: garis kontur dibuat terlebih dahulu, lalu bidang warna diisi dengan gradasi dan pengaturan air. Setelah dilapisi glasir dan dibakar pada suhu tinggi, dekorasi menyatu di bawah permukaan kaca yang halus dan berkilau.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat teknik ini sebagai proyek nasional gelombang kedua tahun 2008, diajukan Kota Liling, Hunan. Sumber menyebut Liling mengembangkan teknik khasnya dengan bahan baku lokal dan pigmen oksida logam. Pembuatan dari bahan hingga produk jadi melalui hampir seratus tahapan manual menurut uraian proyek resmi. Tradisi ini dibedakan dari teknik dekorasi di atas glasir dan dari pusat porselen lain.",
+      "contoh": [
+        {
+          "hanzi": "醴陵瓷器以釉下彩闻名",
+          "pinyin": "lǐ líng cí qì yǐ yòu xià cǎi wén míng",
+          "id": "Porselen Liling terkenal dengan dekorasi warna bawah glasir."
+        },
+        {
+          "hanzi": "画工先勾线再填入颜色",
+          "pinyin": "huà gōng xiān gōu xiàn zài tián rù yán sè",
+          "id": "Pelukis membuat garis kontur terlebih dahulu, lalu mengisi warna."
+        },
+        {
+          "hanzi": "高温烧成后釉面光滑莹润",
+          "pinyin": "gāo wēn shāo chéng hòu yòu miàn guāng huá yíng rùn",
+          "id": "Setelah pembakaran suhu tinggi, permukaan glasir menjadi halus dan berkilau."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "釉下彩",
+          "pinyin": "yòu xià cǎi",
+          "id": "dekorasi pigmen yang berada di bawah lapisan glasir"
+        },
+        {
+          "hanzi": "双勾分水",
+          "pinyin": "shuāng gōu fēn shuǐ",
+          "id": "teknik membuat garis ganda lalu mengisi warna dengan pengaturan air"
+        },
+        {
+          "hanzi": "釉料",
+          "pinyin": "yòu liào",
+          "id": "bahan campuran untuk membentuk lapisan glasir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menyebut bahan baku badan porselen, glasir, dan pigmen dipilih dari bahan lokal berkualitas; pigmen memakai oksida logam sebagai pewarna. Uraian resmi menyatakan bahan fluksnya tidak mengandung timbal dan kadmium, tetapi entri ini tidak menggeneralisasi bahwa seluruh produk keramik masa kini memiliki komposisi identik. Kuliner yang disebut merupakan makanan khas Liling, bukan bagian dari upacara pembuatan porselen.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 醴陵釉下五彩瓷烧制技艺, 项目编号Ⅷ-95: https://www.ihchina.cn/Article/Index/detail?id=14451",
+        "湖南省农业农村厅 — 醴陵地方菜与特色食材: https://agri.hunan.gov.cn/agri/xxgk/gzdt/sxdt_1/202403/t20240315_33248605.html",
+        "湖南省文化和旅游厅 — 醴陵特色美食: https://whhlyt.hunan.gov.cn/whhlyt/news/mtjj/201909/t20190910_5465505.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取当地瓷土并加工制备瓷坯原料",
+          "daerah": "醴陵市, 株洲市, 湖南省"
+        },
+        {
+          "kegiatan": "制备坯体、釉料和釉下彩绘颜料",
+          "daerah": "醴陵市, 湖南省"
+        },
+        {
+          "kegiatan": "在坯体上绘制纹样并运用双勾分水填色",
+          "daerah": "醴陵市, 湖南省"
+        },
+        {
+          "kegiatan": "施透明釉覆盖彩绘纹样并检查坯体",
+          "daerah": "醴陵市, 湖南省"
+        },
+        {
+          "kegiatan": "入窑高温烧成并检验釉面和色彩效果",
+          "daerah": "醴陵市, 湖南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "醴陵小炒肉",
+          "pinyin": "lǐ líng xiǎo chǎo ròu",
+          "id": "hidangan tumis daging khas Liling yang menggunakan cabai dan bahan lokal",
+          "daerah": "醴陵市, 株洲市, 湖南省"
+        },
+        {
+          "hanzi": "醴陵炒粉",
+          "pinyin": "lǐ líng chǎo fěn",
+          "id": "mi beras tumis khas Liling yang menggunakan 粉条 lokal, telur, dan tauge",
+          "daerah": "醴陵市, 株洲市, 湖南省"
+        }
+      ],
+      "makna_filosofis": "Porselen lima warna bawah glasir Liling menggabungkan ketelitian gambar dengan pengendalian bahan dan api. Keindahan dekorasi tidak hanya berada pada warna, tetapi pada kemampuan perajin menempatkan pigmen agar tetap hidup setelah tertutup glasir dan mengalami pembakaran.",
+      "variasi_daerah": "Tradisi ini berpusat di Liling, Hunan. Motif mencakup bunga, burung, lanskap, dan pola dekoratif; variasi karya berkembang mengikuti bengkel, perajin, dan kebutuhan pemesan. Ciri utama yang membedakannya ialah penggunaan pigmen bawah glasir dan teknik pengisian warna dengan pengaturan air."
+    },
+    {
+      "id": "FT-609",
+      "kategori": "FT",
+      "hanzi": "临清贡砖烧制技艺",
+      "hanzi_tradisional": "臨清貢磚燒製技藝",
+      "pinyin": "lín qīng gòng zhuān shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran bata upeti Linqing",
+      "makna": "临清贡砖烧制技艺 adalah tradisi pembuatan bata bangunan berkualitas tinggi di Linqing, Shandong, yang pada masa kekaisaran dipasok untuk pembangunan kompleks istana dan bangunan penting. Tanah liat dipilih dan diolah menjadi adonan, dicetak menjadi bata berukuran besar, dikeringkan, lalu dibakar dalam tungku. Pengawasan produksi, mutu bata, dan jalur pengangkutan melalui Kanal Besar menjadi bagian penting dari sejarah tradisi ini.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat 临清贡砖烧制技艺 sebagai proyek nasional gelombang kedua tahun 2008. Sumber menyebut pada masa Yongle Dinasti Ming, ketika ibu kota dipindahkan ke Beijing, tungku resmi didirikan di Linqing untuk memproduksi bata bangunan bagi kompleks kerajaan. Produksi tungku resmi berlanjut hingga Dinasti Qing selama lebih dari lima abad menurut catatan proyek. Produk dikenal sebagai 临清贡砖.",
+      "contoh": [
+        {
+          "hanzi": "临清贡砖曾用于皇家建筑",
+          "pinyin": "lín qīng gòng zhuān céng yòng yú huáng jiā jiàn zhù",
+          "id": "Bata upeti Linqing pernah digunakan untuk bangunan kerajaan."
+        },
+        {
+          "hanzi": "制砖前要先挑选合适的黏土",
+          "pinyin": "zhì zhuān qián yào xiān tiāo xuǎn hé shì de nián tǔ",
+          "id": "Sebelum membuat bata, tanah liat yang sesuai harus dipilih."
+        },
+        {
+          "hanzi": "运河曾帮助贡砖运往北京",
+          "pinyin": "yùn hé céng bāng zhù gòng zhuān yùn wǎng běi jīng",
+          "id": "Kanal membantu mengangkut bata upeti menuju Beijing."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "贡砖",
+          "pinyin": "gòng zhuān",
+          "id": "bata bermutu tinggi yang dipersembahkan atau dipasok untuk bangunan kerajaan"
+        },
+        {
+          "hanzi": "官窑",
+          "pinyin": "guān yáo",
+          "id": "tungku atau fasilitas produksi yang berada di bawah pengawasan pemerintah"
+        },
+        {
+          "hanzi": "莲花土",
+          "pinyin": "lián huā tǔ",
+          "id": "sebutan tanah lokal yang digunakan dalam tradisi bata Linqing"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Tradisi ini adalah produksi bata arsitektur, bukan pembuatan porselen atau tembikar hias. Sumber resmi menghubungkan perkembangannya dengan pembangunan ibu kota Beijing dan pengawasan lembaga pekerjaan umum pada masa Ming–Qing. Daftar kuliner di bawah berasal dari rute wisata resmi Linqing dan tidak dimaksudkan sebagai makanan yang dikonsumsi pekerja tungku secara khusus.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 临清贡砖烧制技艺, 项目编号Ⅷ-91: https://www.ihchina.cn/project_details/14447.html",
+        "文化和旅游部 — 临清运河文化与特色美食: https://zhuanti.mct.gov.cn/mmyghcyt2023/hjgn/detail/4996.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在运河沿岸选择适宜制砖的黏土",
+          "daerah": "临清市运河沿岸, 聊城市, 山东省"
+        },
+        {
+          "kegiatan": "淘洗、沉淀并反复踩练黏土",
+          "daerah": "临清市, 山东省"
+        },
+        {
+          "kegiatan": "将泥料装入模具并制成大型砖坯",
+          "daerah": "临清市, 山东省"
+        },
+        {
+          "kegiatan": "把砖坯阴干并按规格码放入窑",
+          "daerah": "临清市, 山东省"
+        },
+        {
+          "kegiatan": "控制窑火烧制并检验砖体质量",
+          "daerah": "临清市, 山东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "临清什香面",
+          "pinyin": "lín qīng shí xiāng miàn",
+          "id": "mi khas Linqing dengan aneka bahan dan bumbu yang disajikan bersama",
+          "daerah": "临清市, 聊城市, 山东省"
+        },
+        {
+          "hanzi": "托板豆腐",
+          "pinyin": "tuō bǎn dòu fu",
+          "id": "olahan tahu lokal yang tercantum dalam daftar kuliner khas Linqing",
+          "daerah": "临清市, 聊城市, 山东省"
+        }
+      ],
+      "makna_filosofis": "临清贡砖 memperlihatkan hubungan antara keterampilan produksi lokal dan proyek pembangunan berskala negara. Mutu bata bergantung pada ketekunan mengolah tanah, keseragaman ukuran, pengendalian pembakaran, dan kemampuan mengatur distribusi melalui jaringan transportasi.",
+      "variasi_daerah": "Produksi historis tersebar di sepanjang tepian Kanal Besar Linqing, dengan tungku-tungku yang diawasi pemerintah pada masa Ming dan Qing. Bentuk bata dan standar mutunya disesuaikan dengan kebutuhan bangunan; tradisi modern berfokus pada pelestarian teknik dan demonstrasi pembakaran.",
+      "tanggal_masehi_kira_kira": null
+    },
+    {
+      "id": "FT-610",
+      "kategori": "FT",
+      "hanzi": "钧瓷烧制技艺",
+      "hanzi_tradisional": "鈞瓷燒製技藝",
+      "pinyin": "jūn cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran porselen Jun",
+      "makna": "钧瓷烧制技艺 adalah tradisi pembuatan porselen Jun yang berpusat di Yuzhou, Henan. Ciri utamanya ialah perubahan warna glasir selama pembakaran, terutama warna merah seperti 海棠红、朱砂红 dan 鸡血红 yang muncul dari glasir mengandung tembaga dan saling berbaur. Setiap benda dibuat melalui pemilihan bahan, pengolahan badan dan glasir, pembentukan, pelapisan, serta pembakaran yang menuntut kendali suhu dan atmosfer tungku.",
+      "asal_usul": "Portal resmi Warisan Budaya Takbenda Tiongkok mencatat 钧瓷烧制技艺 sebagai proyek nasional gelombang kedua tahun 2008, diajukan Kota Yuzhou, Henan. Sumber menyebut tradisi ini bermula pada masa Tang dan berkembang pesat pada Song Utara. Pada masa Kaisar Huizong, tungku resmi didirikan di sekitar Yuzhou untuk memproduksi porselen upeti. Setelah masa Song, teknik menyebar bersama perpindahan perajin dan kemudian dipulihkan pada masa Republik Rakyat Tiongkok.",
+      "contoh": [
+        {
+          "hanzi": "钧瓷以独特的窑变闻名",
+          "pinyin": "jūn cí yǐ dú tè de yáo biàn wén míng",
+          "id": "Porselen Jun terkenal karena perubahan glasir yang khas saat pembakaran."
+        },
+        {
+          "hanzi": "铜质釉料烧成后会呈现红色",
+          "pinyin": "tóng zhì yòu liào shāo chéng hòu huì chéng xiàn hóng sè",
+          "id": "Glasir yang mengandung tembaga dapat menghasilkan warna merah setelah dibakar."
+        },
+        {
+          "hanzi": "每件作品都要经过多道工序",
+          "pinyin": "měi jiàn zuò pǐn dōu yào jīng guò duō dào gōng xù",
+          "id": "Setiap karya harus melalui banyak tahapan pengerjaan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "窑变",
+          "pinyin": "yáo biàn",
+          "id": "perubahan warna dan efek glasir yang terjadi selama pembakaran"
+        },
+        {
+          "hanzi": "铜红釉",
+          "pinyin": "tóng hóng yòu",
+          "id": "glasir merah yang menggunakan tembaga sebagai unsur pewarna"
+        },
+        {
+          "hanzi": "钧台窑",
+          "pinyin": "jūn tái yáo",
+          "id": "nama tungku historis di kawasan Yuzhou yang terkait dengan porselen Jun"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menyebut satu benda dapat melalui 72 tahapan dari pemilihan bahan hingga pembakaran; angka ini dipertahankan sebagai keterangan sumber, bukan standar universal untuk setiap bengkel masa kini. Fenomena 窑变 dipengaruhi komposisi glasir dan kondisi pembakaran sehingga hasil warna tidak sepenuhnya dapat dipastikan sebelumnya. Porselen Jun dibedakan dari Longquan celadon, Xing ware, Jizhou ware, dan Dehua porcelain berdasarkan pusat tradisi, komposisi glasir, dan karakter pembakarannya.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 钧瓷烧制技艺, 项目编号Ⅷ-93: https://www.ihchina.cn/project_details/14449",
+        "许昌市文化广电和旅游局 — 禹州十三碗制作技艺: https://wgl.xuchang.gov.cn/zcfg/004003/20220908/92668023-1df1-4965-86bd-9d6a319da0c1.html",
+        "许昌市人民政府 — 禹州特色美食: https://www.xuchang.gov.cn/zjxc/005010/20260325/dfa0b4df-57ba-454e-bb88-cdc3dd046919.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集并筛选适合制作钧瓷的瓷土和矿物原料",
+          "daerah": "神垕镇及禹州市, 许昌市, 河南省"
+        },
+        {
+          "kegiatan": "加工胎土、配制釉料并试验釉色",
+          "daerah": "禹州市, 许昌市, 河南省"
+        },
+        {
+          "kegiatan": "拉坯、修坯并塑造器物造型",
+          "daerah": "神垕镇, 禹州市, 河南省"
+        },
+        {
+          "kegiatan": "施釉并按传统装窑方式安排器物位置",
+          "daerah": "神垕镇, 禹州市, 河南省"
+        },
+        {
+          "kegiatan": "控制窑温和气氛进行烧成并观察窑变效果",
+          "daerah": "神垕镇及禹州市, 河南省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "禹州十三碗",
+          "pinyin": "yǔ zhōu shí sān wǎn",
+          "id": "jamuan tradisional tiga belas hidangan dari kawasan barat pegunungan Yuzhou, biasanya untuk perayaan keluarga dan menjamu tamu",
+          "daerah": "禹州市西部山区, 许昌市, 河南省"
+        },
+        {
+          "hanzi": "禹州焖子",
+          "pinyin": "yǔ zhōu mèn zi",
+          "id": "hidangan lokal berbahan pati yang tercantum dalam daftar kuliner khas Yuzhou",
+          "daerah": "禹州市, 许昌市, 河南省"
+        }
+      ],
+      "makna_filosofis": "Porselen Jun memperlihatkan pertemuan antara perencanaan dan ketidakpastian alam: perajin menyiapkan bahan serta mengendalikan tungku, tetapi perubahan glasir tetap dapat menghasilkan corak yang tidak identik. Keahlian terletak pada kemampuan membaca bahan, mengatur proses, dan menerima variasi hasil pembakaran.",
+      "variasi_daerah": "Pusat tradisi berada di Yuzhou, terutama kawasan Shendou (神垕). Perbedaan komposisi glasir, bentuk wadah, dan kondisi tungku menghasilkan variasi warna dan pola; warna merah tembaga merupakan salah satu ciri penting, bukan satu-satunya hasil yang mungkin.",
+      "tanggal_masehi_kira_kira": null
+    }
+  ]
+}
