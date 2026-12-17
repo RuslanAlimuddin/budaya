@@ -920,3 +920,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-590 剧装戏具制作技艺 — kostum dan perlengkapan panggung opera Beijing.
 - Sumber utama kelima entri adalah halaman proyek dan daftar kerajinan resmi 中国非物质文化遗产网. Setiap entri memuat 24 field, tiga contoh, tiga kata kunci, lima kegiatan daerah, dan dua makanan khas wilayah sebagai konteks.
 - Validasi struktur dan kesesuaian jumlah Hanzi/Pinyin dilakukan setelah unggah; hasil rinci dicatat setelah pemeriksaan selesai.
+
+
+## 2026-12-17 — Batch 119 FT-591–FT-595 dibuat
+- Dibuat `FT/batch_119_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival` setelah pengguna menyetujui kelima kandidat.
+- FT-591 邢窑陶瓷烧制技艺 — teknik pembakaran keramik Xing, wilayah Xingtai, Hebei.
+- FT-592 吉州窑陶瓷烧制技艺 — teknik pembakaran keramik Jizhou, Yonghe, Ji'an, Jiangxi.
+- FT-593 一得阁墨汁制作技艺 — pembuatan tinta cair Yidege, Xicheng, Beijing.
+- FT-594 传统制糖技艺（义乌红糖制作技艺） — pembuatan gula merah tradisional Yiwu, Zhejiang.
+- FT-595 蒙自过桥米线制作技艺 — teknik pembuatan dan penyajian mi beras Guoqiao, Mengzi, Yunnan.
+- Sumber utama adalah halaman proyek resmi 中国非物质文化遗产网. Legenda asal-usul Guoqiao Mixian dipisahkan secara eksplisit dari fakta sejarah.
+- Validasi struktur: kelima entri memiliki 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan/konteks kuliner. Pemeriksaan jumlah Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan lulus untuk seluruh entri.
