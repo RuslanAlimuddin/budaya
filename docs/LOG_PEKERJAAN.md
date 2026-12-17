@@ -674,3 +674,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Seluruh entri memiliki 3 contoh, 3 kata kunci, dan 5 kegiatan/adat dengan lokasi. Pemeriksaan pasca-unggah: JSON berhasil diparse; lima ID sesuai; seluruh field wajib tersedia; tema sesuai taksonomi; hitungan Hanzi dan suku kata pinyin untuk judul, contoh, dan kata kunci lolos; tidak ditemukan kesalahan validasi mesin.
 - File diverifikasi ulang setelah koreksi nama field contoh. Blob SHA final: `2e07ef7f3221bdc5cb8edef1ed3fc9543b8be73c`; commit koreksi skema: `4e8584620e701ae23a9746a4d311a9446257b5b5`.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — FT Batch 97 dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_97_hasil.json` berisi FT-481–FT-485: 赵珮却金故事, 汀州客家童谣, 漳州吟诵, 漳平畲族山歌, dan 新店腰鼓.
+- Kandidat dipilih berdasarkan daftar resmi Pemerintah Provinsi Fujian untuk proyek warisan budaya takbenda provinsi gelombang kedelapan, dengan dukungan dokumentasi pemerintah daerah, pemerintah urusan etnis, Xinhua, dan laporan kebudayaan lokal. Pemeriksaan judul persis terhadap daftar induk FT-001–340 dan batch 61–96 tidak menemukan kecocokan; ini bukan klaim bahwa tidak ada tumpang tindih semantik.
+- Catatan kehati-hatian: kisah 赵珮却金 diposisikan sebagai kisah teladan lokal dan tidak semua rincian anekdot diklaim sebagai fakta arsip yang diverifikasi. 汀州客家童谣 dijelaskan sebagai tradisi lisan yang beragam tanpa mengklaim asal-usul tunggal atau menyalin lirik panjang. 漳州吟诵 dibedakan dari pelafalan Mandarin karena praktiknya memakai pelafalan sastra Minnan Zhangzhou. 漳平畲族山歌 dibatasi pada dokumentasi Zhangping/Desa Shanyang, bukan digeneralisasi ke semua komunitas She. 新店腰鼓 dijelaskan sebagai tradisi modern yang berkembang pada masa awal Republik Rakyat Tiongkok, bukan tari kuno.
+- Setiap entri memiliki seluruh field wajib, 3 contoh, 3 kata kunci, dan 5 kegiatan/adat dengan lokasi. Pemeriksaan pasca-unggah: JSON berhasil diparse; lima ID sesuai; tema sesuai taksonomi; hitungan karakter Hanzi dan suku kata pinyin pada judul, contoh, dan kata kunci lolos; tidak ditemukan kesalahan validasi mesin.
+- File diverifikasi ulang setelah unggah. Blob SHA final: `8ebaf20f72e8f4752b341f72b4f567251fae4abf`; commit pembuatan file: `a312dc8e465566843c473d3017ea7dec814eb1e0`.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 97 selesai dibuat dan diverifikasi di cabang kerja.**
