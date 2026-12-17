@@ -944,3 +944,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Setiap entri memuat 24 field, 3 contoh, 3 kata kunci, 5 kegiatan dengan lokasi, dan 2 makanan daerah. Validasi jumlah karakter Hanzi dan suku kata Pinyin untuk judul, contoh, kata kunci, dan makanan dijalankan sebelum unggah.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah menyusul.
+
+- Koreksi validasi: dua nilai tema non-taksonomi “seni” pada FT-596 dan FT-600 diganti menjadi “budaya_tradisi” sesuai daftar tema resmi. Perubahan hanya pada file Batch 120.
