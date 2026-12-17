@@ -1,0 +1,509 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "entri": [
+    {
+      "id": "FT-596",
+      "kategori": "FT",
+      "hanzi": "泥塑（天津泥人张）",
+      "hanzi_tradisional": "泥塑（天津泥人張）",
+      "pinyin": "ní sù tiān jīn ní rén zhāng",
+      "arti_harfiah": "seni membentuk patung dari tanah liat (Tianjin Niren Zhang)",
+      "makna": "天津泥人张彩塑 adalah tradisi seni patung tanah liat berwarna dari Tianjin yang dikenal karena kemampuannya menghadirkan ekspresi, postur, dan karakter manusia secara hidup. Karya-karyanya mengambil tema tokoh sejarah, cerita rakyat, kehidupan sehari-hari, serta figur panggung. Tradisi ini merupakan cabang khusus seni 泥塑 (patung tanah liat), bukan nama umum untuk semua patung tanah liat di Tiongkok.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat 天津泥人张 sebagai proyek nasional kategori seni tradisional pada gelombang pertama tahun 2006. Tradisi ini bermula pada masa Daoguang Dinasti Qing. Zhang Mingshan dikenal sebagai pendirinya dan mengembangkan bengkel keluarga 塑古斋. Karya-karya kemudian diteruskan oleh beberapa generasi keluarga Zhang; sumber resmi menyoroti karya Zhang Mingshan yang memperoleh penghargaan pada Pameran Dunia Panama 1915.",
+      "contoh": [
+        {
+          "hanzi": "泥人张的彩塑重视人物神态",
+          "pinyin": "ní rén zhāng de cǎi sù zhòng shì rén wù shén tài",
+          "id": "Patung berwarna Niren Zhang menaruh perhatian pada ekspresi tokoh."
+        },
+        {
+          "hanzi": "艺人先揉泥再塑造人物",
+          "pinyin": "yì rén xiān róu ní zài sù zào rén wù",
+          "id": "Perajin terlebih dahulu menguleni tanah liat, lalu membentuk figur manusia."
+        },
+        {
+          "hanzi": "这件作品表现了市井生活",
+          "pinyin": "zhè jiàn zuò pǐn biǎo xiàn le shì jǐng shēng huó",
+          "id": "Karya ini menggambarkan kehidupan masyarakat sehari-hari."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "彩塑",
+          "pinyin": "cǎi sù",
+          "id": "patung tanah liat berwarna"
+        },
+        {
+          "hanzi": "塑古斋",
+          "pinyin": "sù gǔ zhāi",
+          "id": "nama bengkel keluarga Zhang"
+        },
+        {
+          "hanzi": "传神",
+          "pinyin": "chuán shén",
+          "id": "kemampuan menangkap karakter atau ekspresi secara hidup"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menjelaskan tradisi Tianjin sebagai asal-usul seni Niren Zhang. Proyek perluasan 北京泥人张 yang dicatat pada 2021 merupakan perkembangan tersendiri di Beijing; entri ini dibatasi pada tradisi asal Tianjin. Uraian teknik tanah liat merah, serat kapas, pengulenan, dan penyimpanan lama berasal dari liputan resmi tentang praktik perajin generasi tua, sehingga tidak dianggap sebagai satu-satunya resep semua bengkel masa kini.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 泥塑（天津泥人张）, 项目编号Ⅶ-47: https://www.ihchina.cn/project_details/14039.html",
+        "中国非物质文化遗产网 — 《非遗里的中国》天津篇: https://www.ihchina.cn/art/detail/id/29506.html",
+        "天津市文化和旅游局 — 天津古文化街及地方美食: https://lyfw.mct.gov.cn/site/special/province?pkey=tianjin&type=0"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集并筛选适合塑形的红胶泥",
+          "daerah": "天津市西郊, 天津市"
+        },
+        {
+          "kegiatan": "将泥料反复揉练并加入适量纤维",
+          "daerah": "天津市南开区, 天津市"
+        },
+        {
+          "kegiatan": "用手和工具塑造人物的头部与身体",
+          "daerah": "天津市南开区, 天津市"
+        },
+        {
+          "kegiatan": "修整衣纹、面部和人物姿态",
+          "daerah": "天津市, 天津市"
+        },
+        {
+          "kegiatan": "为干燥后的彩塑分层施彩并描绘细节",
+          "daerah": "天津市, 天津市"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "狗不理包子",
+          "pinyin": "gǒu bù lǐ bāo zi",
+          "id": "bakpao kukus berisi daging yang menjadi salah satu makanan terkenal Tianjin",
+          "daerah": "天津市"
+        },
+        {
+          "hanzi": "十八街麻花",
+          "pinyin": "shí bā jiē má huā",
+          "id": "kue goreng berbentuk pilin yang dikenal sebagai oleh-oleh khas Tianjin",
+          "daerah": "天津市"
+        }
+      ],
+      "makna_filosofis": "Tradisi ini memperlihatkan bahwa pengamatan terhadap manusia dan kehidupan sehari-hari dapat diolah menjadi seni yang menyimpan ingatan sosial. Keahlian perajin tidak hanya terletak pada kemiripan bentuk, tetapi juga pada kemampuan menghadirkan watak dan suasana melalui bahan sederhana.",
+      "variasi_daerah": "Karya Tianjin Niren Zhang berkembang dalam lingkungan bengkel keluarga dan kemudian studio serta lembaga pendidikan seni. Tema, ukuran, dan gaya pewarnaan berubah mengikuti zaman; karya kontemporer dapat memakai bahan dan teknologi baru, tetapi tetap merujuk pada perhatian terhadap bentuk dan ekspresi."
+    },
+    {
+      "id": "FT-597",
+      "kategori": "FT",
+      "hanzi": "宣笔制作技艺",
+      "hanzi_tradisional": "宣筆製作技藝",
+      "pinyin": "xuān bǐ zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kuas Xuan",
+      "makna": "宣笔 adalah kuas tulis tradisional yang namanya berasal dari wilayah Xuanzhou, kini berpusat pada Kota Xuancheng di Anhui. Kualitas kuas bergantung pada pemilihan dan pengolahan bulu, penyusunan ujung kuas, serta keseimbangan antara daya menyimpan tinta dan kelenturan saat menulis atau melukis. Tradisi ini berbeda dari 湖笔 yang berpusat di Huzhou dan dari teknik pembuatan tinta.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat 宣笔制作技艺 sebagai proyek nasional kategori teknik tradisional pada gelombang kedua tahun 2008 dengan pengusul Kota Xuancheng. Sumber tersebut menyebut Xuanzhou sebagai pusat produksi kuas sejak masa Tang; kuas berbulu kelinci ungu dari Xuanzhou tercatat sebagai barang upeti pada tahun 743. Pada masa Song, tekniknya berkembang dan sejumlah pembuat kuas memperoleh reputasi luas.",
+      "contoh": [
+        {
+          "hanzi": "宣笔以笔锋圆健而受到书画家喜爱",
+          "pinyin": "xuān bǐ yǐ bǐ fēng yuán jiàn ér shòu dào shū huà jiā xǐ ài",
+          "id": "Kuas Xuan disukai penulis kaligrafi dan pelukis karena ujungnya bulat dan kuat."
+        },
+        {
+          "hanzi": "制笔师要仔细挑选动物毛",
+          "pinyin": "zhì bǐ shī yào zǐ xì tiāo xuǎn dòng wù máo",
+          "id": "Pembuat kuas harus memilih bulu hewan dengan cermat."
+        },
+        {
+          "hanzi": "一支好笔应该蓄墨而不滞笔",
+          "pinyin": "yì zhī hǎo bǐ yīng gāi xù mò ér bù zhì bǐ",
+          "id": "Kuas yang baik seharusnya mampu menyimpan tinta tanpa membuat gerakan kuas tersendat."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "紫毫",
+          "pinyin": "zǐ háo",
+          "id": "bulu kelinci berwarna keunguan yang digunakan untuk kuas"
+        },
+        {
+          "hanzi": "水盆工序",
+          "pinyin": "shuǐ pén gōng xù",
+          "id": "tahap pengolahan dan pemilahan bulu dalam wadah air"
+        },
+        {
+          "hanzi": "齐毫",
+          "pinyin": "qí háo",
+          "id": "proses merapikan panjang ujung bulu kuas"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menyebut bulu kelinci liar sebagai bahan utama pada tradisi awal, sedangkan sumber tentang pewaris masa kini mencatat pilihan bulu yang lebih beragam, antara lain bulu kelinci, kambing, dan ekor musang. Daftar bahan tidak boleh dianggap seragam untuk semua jenis kuas atau bengkel.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 宣笔制作技艺, 项目编号Ⅷ-130: https://www.ihchina.cn/art/detail/id/14555.html",
+        "中国非物质文化遗产网 — 国家非遗传承人张文年：宣笔的未来与危机并存: https://www.ihchina.cn/character_detail/8700.html",
+        "宣城市文化和旅游局 — 宣城美食与特产: https://wlj.xuancheng.gov.cn/Content/show/1598777.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "按用途挑选兔毛、羊毛等制笔材料",
+          "daerah": "宣城市, 安徽省"
+        },
+        {
+          "kegiatan": "在水盆中清洗、脱脂并整理笔毫",
+          "daerah": "宣城市, 安徽省"
+        },
+        {
+          "kegiatan": "将不同长度和性能的笔毫组合成笔头",
+          "daerah": "宣城市, 安徽省"
+        },
+        {
+          "kegiatan": "安装笔头并制作竹木等材质的笔杆",
+          "daerah": "宣城市, 安徽省"
+        },
+        {
+          "kegiatan": "齐毫、圆笔并逐支检查书写性能",
+          "daerah": "宣城市, 安徽省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "麻辣粉丝",
+          "pinyin": "má là fěn sī",
+          "id": "hidangan bihun berkuah pedas yang populer di Kota Xuancheng",
+          "daerah": "宣城市, 安徽省"
+        },
+        {
+          "hanzi": "水阳三宝",
+          "pinyin": "shuǐ yáng sān bǎo",
+          "id": "sebutan bagi tiga produk pangan khas kawasan Shuiyang di wilayah Xuancheng",
+          "daerah": "水阳镇, 宣城市, 安徽省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan kuas menggabungkan ketelitian memilih bahan dengan pemahaman terhadap gerak tangan penulis. Karakter kuas yang baik bukan sekadar lunak atau keras, melainkan seimbang sesuai tujuan pemakaiannya.",
+      "variasi_daerah": "Bentuk kuas Xuan dapat berbeda menurut bahan bulu, ukuran, dan tujuan penggunaan seperti kaligrafi atau lukisan. Produk modern juga memakai kombinasi bahan yang lebih luas daripada kuas tradisional berbulu kelinci."
+    },
+    {
+      "id": "FT-598",
+      "kategori": "FT",
+      "hanzi": "徽墨制作技艺",
+      "hanzi_tradisional": "徽墨製作技藝",
+      "pinyin": "huī mò zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan tinta batang Huizhou",
+      "makna": "徽墨 adalah tinta batang tradisional yang berkembang di kawasan Huizhou, terutama Shexian dan Jixi di Anhui. Tinta dibuat dari jelaga yang berasal dari pembakaran bahan seperti minyak atau kayu pinus, kemudian dicampur dengan perekat dan bahan tambahan, diuleni, dicetak, dikeringkan, serta dapat dihias dengan ukiran atau pelapisan. Ketika digunakan, batang tinta digosok dengan air pada batu tinta. Tradisi ini berbeda dari tinta cair Yidege FT-593.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok menyebut produksi Huimo dapat ditelusuri hingga akhir Dinasti Tang dan mencapai kemakmuran pada masa Song, Yuan, Ming, dan Qing. Di antara pembuat tinta terkenal pada masa Qing terdapat Wang Jinsheng dan Hu Kaiwen dari Jixi. Berbagai aliran memiliki teknik khusus dalam mengolah jelaga dari minyak tung, minyak wijen, atau kayu pinus serta dalam memilih dan memasak perekat.",
+      "contoh": [
+        {
+          "hanzi": "徽墨常被制成带有纹饰的墨锭",
+          "pinyin": "huī mò cháng bèi zhì chéng dài yǒu wén shì de mò dìng",
+          "id": "Tinta Huizhou sering dibuat menjadi batang tinta yang memiliki hiasan."
+        },
+        {
+          "hanzi": "制墨需要炼烟和调配胶料",
+          "pinyin": "zhì mò xū yào liàn yān hé tiáo pèi jiāo liào",
+          "id": "Pembuatan tinta memerlukan pengolahan jelaga dan pencampuran bahan perekat."
+        },
+        {
+          "hanzi": "使用墨锭时要在砚台上加水研磨",
+          "pinyin": "shǐ yòng mò dìng shí yào zài yàn tái shàng jiā shuǐ yán mó",
+          "id": "Saat memakai batang tinta, air ditambahkan dan tinta digosok di atas batu tinta."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "松烟",
+          "pinyin": "sōng yān",
+          "id": "jelaga dari pembakaran kayu pinus"
+        },
+        {
+          "hanzi": "油烟",
+          "pinyin": "yóu yān",
+          "id": "jelaga dari pembakaran minyak"
+        },
+        {
+          "hanzi": "墨模",
+          "pinyin": "mò mú",
+          "id": "cetakan untuk membentuk batang tinta"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "徽墨 adalah rumpun tradisi tinta batang yang memiliki beberapa pusat dan aliran, termasuk Jixi, Shexian, dan Tunxi. Entri ini tidak menyamakan semua resep atau mengklaim satu formula baku. FT-593 一得阁墨汁制作技艺 membahas tinta cair siap pakai di Beijing, sedangkan entri ini berfokus pada tinta padat yang digosok sebelum digunakan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 徽墨制作技艺, 项目编号Ⅷ-73: https://www.ihchina.cn/project_details/14397.html",
+        "中国非物质文化遗产网 — 徽墨制作技艺（绩溪）: https://www.ihchina.cn/project_details/19616",
+        "中国非物质文化遗产网 — 代表性传承人汪爱军: https://www.ihchina.cn/ccr_detail/3082.html",
+        "黄山市人民政府 — 2023年度优秀徽菜名店等称号的决定: https://www.huangshan.gov.cn/group1/M00/11/F6/wKiM92Wd-A6AJThsAANHfsBMfDQ232.pdf"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集松材或选择桐油等炼烟原料",
+          "daerah": "绩溪县、歙县, 黄山市, 安徽省"
+        },
+        {
+          "kegiatan": "控制火候炼制松烟或油烟并收集烟料",
+          "daerah": "绩溪县、歙县, 黄山市, 安徽省"
+        },
+        {
+          "kegiatan": "按流派配制胶料并与烟料反复和匀",
+          "daerah": "绩溪县、歙县, 黄山市, 安徽省"
+        },
+        {
+          "kegiatan": "将墨料入模压制成形并脱模",
+          "daerah": "绩溪县、歙县, 黄山市, 安徽省"
+        },
+        {
+          "kegiatan": "阴干、修整并为墨锭添加纹饰或包装",
+          "daerah": "徽州地区, 安徽省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "徽州臭鳜鱼",
+          "pinyin": "huī zhōu chòu guì yú",
+          "id": "hidangan ikan mandarin yang difermentasi secara terkendali dan menjadi salah satu masakan khas Huizhou",
+          "daerah": "歙县及黄山市, 安徽省"
+        },
+        {
+          "hanzi": "黄山烧饼",
+          "pinyin": "huáng shān shāo bǐng",
+          "id": "kue pipih panggang yang termasuk produk pangan khas Huangshan",
+          "daerah": "黄山市, 安徽省"
+        }
+      ],
+      "makna_filosofis": "Huimo memperlihatkan hubungan antara bahan alam, pengendalian proses, dan ketekunan. Nilai sebuah batang tinta tidak hanya ditentukan oleh warna hitamnya, tetapi juga tekstur, aroma, ketahanan, serta pengalaman saat digosok dan digunakan.",
+      "variasi_daerah": "Perbedaan aliran muncul dari bahan jelaga, cara membangun tungku, pengolahan perekat, komposisi, dan desain cetakan. Shexian, Jixi, dan Tunxi memiliki tradisi serta pewaris yang saling terkait, tetapi tidak seluruh tekniknya identik."
+    },
+    {
+      "id": "FT-599",
+      "kategori": "FT",
+      "hanzi": "藏族造纸技艺",
+      "hanzi_tradisional": "藏族造紙技藝",
+      "pinyin": "zàng zú zào zhǐ jì yì",
+      "arti_harfiah": "teknik pembuatan kertas masyarakat Tibet",
+      "makna": "藏纸 adalah kertas tradisional yang dibuat oleh komunitas Tibet dengan memanfaatkan bahan tumbuhan setempat. Sumber resmi menyebut beberapa bahan, termasuk 瑞香狼毒 dan jenis tumbuhan lokal lain. Tahap umum pembuatannya meliputi pengupasan, pemotongan atau pemukulan bahan, perebusan, perendaman, pencucian, penghalusan menjadi bubur, lalu pencetakan lembaran. Kertas ini memiliki fungsi penting dalam penulisan dan penyalinan naskah, termasuk teks keagamaan.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat bahwa teknik pembuatan kertas dari wilayah tengah Tiongkok telah masuk ke Tibet sejak masa awal hubungan antara Tang dan Tubo; kebutuhan penyalinan kitab mendorong masyarakat Tibet mempelajari dan mengadaptasi teknik tersebut. Sejak abad ke-8, pengrajin setempat memanfaatkan bahan tumbuhan lokal dan membentuk jenis kertas dengan ciri wilayah tersendiri. Karena bahan dan tekniknya berkembang di sejumlah daerah, tradisi ini tidak boleh dipersempit menjadi satu bengkel atau satu resep.",
+      "contoh": [
+        {
+          "hanzi": "藏纸使用当地植物纤维制成",
+          "pinyin": "zàng zhǐ shǐ yòng dāng dì zhí wù xiān wéi zhì chéng",
+          "id": "Kertas Tibet dibuat dengan menggunakan serat tumbuhan setempat."
+        },
+        {
+          "hanzi": "造纸工匠要经过蒸煮和捣料",
+          "pinyin": "zào zhǐ gōng jiàng yào jīng guò zhēng zhǔ hé dǎo liào",
+          "id": "Perajin kertas harus melalui tahap perebusan dan penumbukan bahan."
+        },
+        {
+          "hanzi": "传统藏纸曾用于书写经文",
+          "pinyin": "chuán tǒng zàng zhǐ céng yòng yú shū xiě jīng wén",
+          "id": "Kertas Tibet tradisional pernah digunakan untuk menulis kitab."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "藏纸",
+          "pinyin": "zàng zhǐ",
+          "id": "kertas tradisional Tibet"
+        },
+        {
+          "hanzi": "瑞香狼毒",
+          "pinyin": "ruì xiāng láng dú",
+          "id": "tumbuhan yang disebut sebagai salah satu bahan pembuatan kertas Tibet"
+        },
+        {
+          "hanzi": "抄造",
+          "pinyin": "chāo zào",
+          "id": "proses membentuk lembaran kertas dari bubur serat"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi mencantumkan beberapa jenis tumbuhan sebagai bahan, bukan satu bahan tunggal untuk semua lokasi. Keterangan tentang masuknya teknik dari wilayah tengah Tiongkok merupakan ringkasan sejarah yang disajikan portal resmi; adaptasi lokal dan perkembangan teknik berikutnya tetap menjadi bagian penting tradisi Tibet.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 藏族造纸技艺, 项目编号Ⅷ-69: https://www.ihchina.cn/project_details/19628.html",
+        "西藏自治区外事办公室 — 藏族民俗概述: https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100925.html",
+        "西藏自治区人民政府 — 舌尖上的雪域探寻三餐四季的味觉记忆: https://www.xizang.gov.cn/xwzx_406/bmkx/202505/t20250528_481144.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集适合造纸的当地植物原料",
+          "daerah": "西藏自治区, 西藏"
+        },
+        {
+          "kegiatan": "剥去植物外皮并切碎或捣制原料",
+          "daerah": "西藏自治区, 西藏"
+        },
+        {
+          "kegiatan": "蒸煮、沤制并漂洗植物纤维",
+          "daerah": "西藏自治区, 西藏"
+        },
+        {
+          "kegiatan": "反复捣料、打浆使纤维分散",
+          "daerah": "西藏自治区, 西藏"
+        },
+        {
+          "kegiatan": "抄造成纸并晾干、整理纸张",
+          "daerah": "西藏自治区, 西藏"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "makanan pokok dari jelai dataran tinggi yang disangrai dan digiling menjadi tepung",
+          "daerah": "西藏自治区及其他藏族聚居地区"
+        },
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "minuman teh yang dicampur mentega yak atau mentega susu dan garam",
+          "daerah": "西藏自治区及其他藏族聚居地区"
+        }
+      ],
+      "makna_filosofis": "Pembuatan kertas Tibet menunjukkan kemampuan masyarakat menyesuaikan teknologi yang datang dari luar dengan sumber daya dan kebutuhan lokal. Kertas menjadi medium pengetahuan, ingatan, dan praktik keagamaan yang menghubungkan keterampilan material dengan kehidupan intelektual.",
+      "variasi_daerah": "Bahan tumbuhan dan mutu kertas dapat berbeda menurut wilayah serta ketersediaan tanaman. Sumber resmi mengakui perkembangan beberapa jenis kertas Tibet; karena itu istilah 藏纸 lebih tepat dipahami sebagai rumpun tradisi, bukan satu produk yang sepenuhnya seragam."
+    },
+    {
+      "id": "FT-600",
+      "kategori": "FT",
+      "hanzi": "苏绣",
+      "hanzi_tradisional": "蘇繡",
+      "pinyin": "sū xiù",
+      "arti_harfiah": "sulaman Suzhou",
+      "makna": "苏绣 adalah tradisi sulaman sutra dari Suzhou, Jiangsu, yang dikenal melalui jahitan halus, susunan warna lembut, dan penggambaran objek yang rinci. Sumber resmi membedakan beberapa garis perkembangan, antara lain sulaman halus tradisional, 仿真绣 (sulaman bergaya realistis), dan 乱针绣 (sulaman dengan susunan tusuk yang lebih bebas). Tradisi ini merupakan salah satu dari empat tradisi sulaman terkenal di Tiongkok, tetapi tidak identik dengan sulaman Hakka atau sulaman Miao.",
+      "asal_usul": "Situs resmi Warisan Budaya Takbenda Tiongkok mencatat 苏绣 sebagai proyek nasional seni tradisional pada gelombang pertama tahun 2006, diajukan oleh Kota Suzhou. Asal mula tepatnya tidak diketahui, tetapi artefak dari masa Song hingga Yuan menunjukkan perkembangan teknik yang panjang. Pada masa Ming, karya sulaman Suzhou banyak menggunakan rancangan lukisan kaum terpelajar; pada masa Qing, kegiatan sulaman berkembang menjadi industri. Tokoh seperti Ding Pei dan Shen Shou turut merangkum serta mengembangkan pengetahuan tekniknya.",
+      "contoh": [
+        {
+          "hanzi": "苏绣以针脚细密和色彩雅洁著称",
+          "pinyin": "sū xiù yǐ zhēn jiǎo xì mì hé sè cǎi yǎ jié zhù chēng",
+          "id": "Sulaman Suzhou terkenal karena tusukannya rapat dan warnanya yang anggun."
+        },
+        {
+          "hanzi": "绣娘按照画稿安排丝线颜色",
+          "pinyin": "xiù niáng àn zhào huà gǎo ān pái sī xiàn yán sè",
+          "id": "Penyulam mengatur warna benang sutra mengikuti rancangan gambar."
+        },
+        {
+          "hanzi": "乱针绣丰富了苏绣的表现方式",
+          "pinyin": "luàn zhēn xiù fēng fù le sū xiù de biǎo xiàn fāng shì",
+          "id": "Sulaman tusuk bebas memperkaya cara ekspresi dalam sulaman Suzhou."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "仿真绣",
+          "pinyin": "fǎng zhēn xiù",
+          "id": "gaya sulaman yang mengejar kesan realistis"
+        },
+        {
+          "hanzi": "乱针绣",
+          "pinyin": "luàn zhēn xiù",
+          "id": "teknik sulaman dengan susunan tusuk bebas"
+        },
+        {
+          "hanzi": "绣谱",
+          "pinyin": "xiù pǔ",
+          "id": "karya tertulis yang merangkum teknik sulaman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "seni",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Portal resmi menyatakan asal mula Su Xiu tidak diketahui secara pasti. Bukti benda sulaman dari berbagai masa menunjukkan perkembangan teknik, tetapi tidak cukup untuk menetapkan satu tanggal pendirian. Entri ini berfokus pada tradisi Suzhou; istilah empat sulaman terkenal adalah klasifikasi budaya populer dan tidak berarti seluruh wilayah atau aliran sulaman lain kurang penting.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 苏绣, 项目编号Ⅶ-18: https://www.ihchina.cn/project_details/13978",
+        "苏州市地方志编纂委员会办公室 — 苏州的文化艺术——苏绣: https://dfzb.suzhou.gov.cn/dfzb/szdq/201812/84bb1cd237544d82968713e9464bd3dd.shtml",
+        "苏州市地方志编纂委员会办公室 — 松鹤楼及苏州饮食文化: https://dfzb.suzhou.gov.cn/dfzb/szdq/201511/16eff57279ec489487d8583568411cab.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "根据题材选择丝线、绣布和画稿",
+          "daerah": "苏州市, 江苏省"
+        },
+        {
+          "kegiatan": "分劈丝线并搭配不同深浅的颜色",
+          "daerah": "苏州市, 江苏省"
+        },
+        {
+          "kegiatan": "以平针、套针等针法逐步铺绣图案",
+          "daerah": "苏州市, 江苏省"
+        },
+        {
+          "kegiatan": "通过套色和针法变化表现光影与质感",
+          "daerah": "苏州市区及镇湖街道, 江苏省"
+        },
+        {
+          "kegiatan": "完成后整理绣面并装裱或制成日用品",
+          "daerah": "苏州市, 江苏省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "松鼠鳜鱼",
+          "pinyin": "sōng shǔ guì yú",
+          "id": "hidangan ikan mandarin khas Suzhou yang dipotong menyerupai tupai dan disajikan dengan saus",
+          "daerah": "姑苏区, 苏州市, 江苏省"
+        },
+        {
+          "hanzi": "藏书羊肉",
+          "pinyin": "cáng shū yáng ròu",
+          "id": "hidangan daging kambing tradisional kawasan Cangshu di Suzhou",
+          "daerah": "藏书镇, 吴中区, 苏州市, 江苏省"
+        }
+      ],
+      "makna_filosofis": "Sulaman Suzhou mengubah benang dan tusukan kecil menjadi gambaran yang kaya akan detail. Tradisi ini menuntut kesabaran, koordinasi mata dan tangan, serta kemampuan menerjemahkan rancangan visual menjadi tekstur yang hidup.",
+      "variasi_daerah": "Sumber resmi menyebut tiga garis besar yang memiliki karakter teknik berbeda: sulaman halus tradisional, sulaman realistis yang dikembangkan Shen Shou, dan sulaman tusuk bebas yang dikembangkan Yang Shouyu. Pusat kegiatan masa kini terutama berada di kawasan kota Suzhou dan Dongzhu–Zhenhu."
+    }
+  ],
+  "selesai": true,
+  "entri_terakhir": "FT-600"
+}
