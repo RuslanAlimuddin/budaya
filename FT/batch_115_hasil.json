@@ -1,0 +1,542 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-571",
+      "kategori": "FT",
+      "hanzi": "赣南客家围屋营造技艺",
+      "hanzi_tradisional": "贛南客家圍屋營造技藝",
+      "pinyin": "gàn nán kè jiā wéi wū yíng zào jì yì",
+      "arti_harfiah": "teknik pembangunan rumah kepung Hakka Gannan",
+      "makna": "赣南客家围屋营造技艺 adalah keterampilan membangun hunian komunal tertutup yang berkembang di Gannan, terutama Longnan, Jiangxi. Pembangun menyesuaikan lokasi dan bahan dengan lahan perbukitan, lalu menyusun rumah mengelilingi halaman atau ruang pusat. Susunan hunian, aula leluhur, dan unsur pertahanan mencerminkan kehidupan keluarga besar serta kebutuhan keamanan komunitas. Bentuknya beragam, antara lain persegi, melingkar, dan tidak beraturan.",
+      "asal_usul": "Situs resmi warisan budaya Tiongkok mencatat proyek ini sebagai perluasan daftar nasional pada 2014, diajukan oleh Longnan, Jiangxi. Sumber menyebut pemanfaatan lahan datar terbatas, bahan setempat, pemilihan tapak, dan rancangan pertahanan sebagai ciri teknik. Longnan memiliki ratusan rumah kepung dengan bentuk dan ukuran beragam; angka tersebut merujuk pada dokumentasi wilayah, bukan seluruh rumah Hakka di Tiongkok.",
+      "contoh": [
+        {
+          "hanzi": "客家工匠依山势修建围屋",
+          "pinyin": "kè jiā gōng jiàng yī shān shì xiū jiàn wéi wū",
+          "arti": "Perajin Hakka membangun rumah kepung dengan menyesuaikan bentuk lereng."
+        },
+        {
+          "hanzi": "围屋中央常设祖堂",
+          "pinyin": "wéi wū zhōng yāng cháng shè zǔ táng",
+          "arti": "Di bagian tengah rumah kepung biasanya terdapat aula leluhur."
+        },
+        {
+          "hanzi": "关西新围是龙南围屋代表",
+          "pinyin": "guān xī xīn wéi shì lóng nán wéi wū dài biǎo",
+          "arti": "Kuanxi Xinwei merupakan rumah kepung representatif di Longnan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "围屋",
+          "pinyin": "wéi wū",
+          "id": "rumah hunian komunal tertutup atau rumah kepung"
+        },
+        {
+          "hanzi": "祖堂",
+          "pinyin": "zǔ táng",
+          "id": "aula penghormatan leluhur"
+        },
+        {
+          "hanzi": "夯土",
+          "pinyin": "hāng tǔ",
+          "id": "teknik memadatkan tanah untuk membentuk dinding"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "kehati_hatian"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Entri ini khusus teknik rumah kepung Hakka Gannan, terutama Longnan, bukan semua rumah tradisional Hakka. 关西新围 merupakan contoh terkenal; bentuk, skala, bahan, dan tata ruang berbeda antarkomunitas.",
+      "catatan_bunyi": "赣南 dibaca gàn nán; 围屋 dibaca wéi wū. Perhatikan nada keempat pada gàn dan konsonan awal w.",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14310.html",
+        "https://www.jxln.gov.cn/lnxxxgk/jnjprg/202212/e50c68fb3b7a4503987dc98057fcf134.shtml"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 客家民居营造技艺（赣南客家围屋营造技艺）",
+        "龙南市人民政府 — daftar proyek warisan budaya"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan. Riwayat entri ini didasarkan pada dokumentasi proyek warisan budaya dan catatan sejarah lokal, bukan kisah legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "勘察山地并选择围屋建筑地点",
+          "daerah": "龙南市, 赣州市, 江西"
+        },
+        {
+          "kegiatan": "依照家族需求设计围屋平面与防卫结构",
+          "daerah": "龙南市, 赣州市, 江西"
+        },
+        {
+          "kegiatan": "就地选取石材、木材和夯土材料",
+          "daerah": "赣南客家地区, 江西"
+        },
+        {
+          "kegiatan": "营建围墙、房屋与中央祖堂",
+          "daerah": "龙南市, 赣州市, 江西"
+        },
+        {
+          "kegiatan": "修缮关西新围等传统围屋",
+          "daerah": "关西镇, 龙南市, 江西"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "客家酿豆腐",
+          "pinyin": "kè jiā niàng dòu fu",
+          "id": "tahu isi gaya Hakka dengan daging cincang",
+          "daerah": "赣南客家地区, 江西"
+        },
+        {
+          "hanzi": "南安板鸭",
+          "pinyin": "nán ān bǎn yā",
+          "id": "bebek asin-kering khas kawasan Gannan",
+          "daerah": "大余县及赣南地区, 江西"
+        },
+        {
+          "hanzi": "赣南脐橙",
+          "pinyin": "gàn nán qí chéng",
+          "id": "jeruk manis khas Gannan",
+          "daerah": "赣州市, 江西"
+        }
+      ],
+      "makna_filosofis": "Rumah kepung memperlihatkan hubungan kekerabatan, kerja kolektif, adaptasi lingkungan, dan perlindungan komunitas. Ini interpretasi sosial atas tata ruang dan fungsi bangunan, bukan doktrin seragam bagi semua keluarga Hakka.",
+      "variasi_daerah": "Longnan memiliki bentuk围屋 seperti 国字形、口字形 dan 回字形. Rumah Hakka di Meizhou dan Fujian memiliki sejarah serta bentuk tersendiri."
+    },
+    {
+      "id": "FT-572",
+      "kategori": "FT",
+      "hanzi": "永靖生铁冶铸技艺",
+      "hanzi_tradisional": "永靖生鐵冶鑄技藝",
+      "pinyin": "yǒng jìng shēng tiě yě zhù jì yì",
+      "arti_harfiah": "teknik peleburan dan pengecoran besi Yongjing",
+      "makna": "永靖生铁冶铸技艺 adalah teknik pengecoran tradisional di Yongjing, Gansu, terutama Taiji. Pasir Sungai Kuning digunakan untuk membuat cetakan, sedangkan besi, tembaga, atau aluminium dapat menjadi bahan cor. Tahapnya meliputi perancangan, pembuatan dan penyatuan cetakan, peleburan, penuangan, pemolesan, serta pewarnaan. Sistem satu benda satu cetakan memungkinkan bentuk disesuaikan dengan fungsi dan pesanan.",
+      "asal_usul": "Situs resmi warisan budaya mencatat tradisi ini sebagai proyek perluasan daftar nasional pada 2014, diajukan oleh Yongjing. Sumber pemerintah Linxia menjelaskan tradisi pengecoran keluarga Wang di Taiji dan riwayat lokalnya. Kisah perpindahan leluhur keluarga dari Shanxi merupakan riwayat keluarga yang dilaporkan sumber setempat, bukan bukti bahwa seluruh tradisi daerah berasal dari satu keluarga.",
+      "contoh": [
+        {
+          "hanzi": "工匠用黄河沙制作铸造模具",
+          "pinyin": "gōng jiàng yòng huáng hé shā zhì zuò zhù zào mó jù",
+          "arti": "Perajin menggunakan pasir Sungai Kuning untuk membuat cetakan cor."
+        },
+        {
+          "hanzi": "铁水冷却后才能取出器物",
+          "pinyin": "tiě shuǐ lěng què hòu cái néng qǔ chū qì wù",
+          "arti": "Benda baru dapat dikeluarkan setelah logam cair mendingin."
+        },
+        {
+          "hanzi": "永靖铸造品包括农具和法器",
+          "pinyin": "yǒng jìng zhù zào pǐn bāo kuò nóng jù hé fǎ qì",
+          "arti": "Hasil pengecoran Yongjing mencakup alat pertanian dan perlengkapan ritual."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "黄河沙",
+          "pinyin": "huáng hé shā",
+          "id": "pasir Sungai Kuning untuk bahan cetakan"
+        },
+        {
+          "hanzi": "合模",
+          "pinyin": "hé mó",
+          "id": "proses menyatukan bagian cetakan"
+        },
+        {
+          "hanzi": "浇铸",
+          "pinyin": "jiāo zhù",
+          "id": "menuangkan logam cair ke dalam cetakan"
+        }
+      ],
+      "tema": [
+        "kerja",
+        "budaya_tradisi",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi ini berpusat di Taiji, Yongjing. Bahan cor yang terdokumentasi bukan hanya besi, tetapi juga tembaga dan aluminium; nama 生铁冶铸技艺 tidak berarti semua produk selalu memakai besi.",
+      "catatan_bunyi": "永靖 dibaca yǒng jìng; 生铁 dibaca shēng tiě. 铁 memiliki nada ketiga.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14323/",
+        "https://www.linxia.gov.cn/lxz/lxly/lxwh/gjfwzwhyc/art/2022/art_a0bfcedc25634ef2b98f7cd1dd969209.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 生铁冶铸技艺",
+        "临夏州人民政府 — 永靖生铁冶铸技艺"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan. Riwayat entri ini didasarkan pada dokumentasi proyek warisan budaya dan catatan sejarah lokal, bukan kisah legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "根据器物用途设计铸件",
+          "daerah": "太极镇, 永靖县, 甘肃"
+        },
+        {
+          "kegiatan": "筛选黄河沙并制作内外模具",
+          "daerah": "太极镇, 永靖县, 甘肃"
+        },
+        {
+          "kegiatan": "合并模具并准备熔炼金属",
+          "daerah": "永靖县, 临夏回族自治州, 甘肃"
+        },
+        {
+          "kegiatan": "将熔融金属浇入模具",
+          "daerah": "永靖县, 临夏回族自治州, 甘肃"
+        },
+        {
+          "kegiatan": "冷却后脱模、打磨并彩绘器物",
+          "daerah": "太极镇, 永靖县, 甘肃"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "手抓羊肉",
+          "pinyin": "shǒu zhuā yáng ròu",
+          "id": "daging domba rebus yang disantap dengan tangan",
+          "daerah": "临夏回族自治州, 甘肃"
+        },
+        {
+          "hanzi": "河州包子",
+          "pinyin": "hé zhōu bāo zi",
+          "id": "bakpao berisi daging khas Hezhou",
+          "daerah": "临夏市及临夏州, 甘肃"
+        },
+        {
+          "hanzi": "黄河鲤鱼",
+          "pinyin": "huáng hé lǐ yú",
+          "id": "hidangan ikan karper Sungai Kuning",
+          "daerah": "永靖县及黄河沿岸, 甘肃"
+        }
+      ],
+      "makna_filosofis": "Pengecoran menuntut ketepatan desain, pengendalian panas, kesabaran menunggu pendinginan, dan keterampilan membaca sifat bahan. Nilai ketekunan ini merupakan interpretasi atas proses kerja perajin.",
+      "variasi_daerah": "Yongjing berciri penggunaan pasir Sungai Kuning dan pusat pengecoran di Taiji. Daerah lain dapat memiliki bahan cetakan, komposisi logam, dan fungsi produk berbeda."
+    },
+    {
+      "id": "FT-573",
+      "kategori": "FT",
+      "hanzi": "鹤庆银器锻制技艺",
+      "hanzi_tradisional": "鶴慶銀器鍛製技藝",
+      "pinyin": "hè qìng yín qì duàn zhì jì yì",
+      "arti_harfiah": "teknik penempaan dan pembuatan benda perak Heqing",
+      "makna": "鹤庆银器锻制技艺 adalah kerajinan pengolahan perak yang terutama diwariskan di Desa Xinhua, Kabupaten Heqing, Yunnan. Perajin mengolah perak melalui peleburan, pembentukan lembaran, penarikan kawat, pembuatan cetakan, pengecoran, penempaan, dan pengukiran. Teknik ukir tembus dan anyaman kawat perak menghasilkan peralatan minum, perlengkapan rumah tangga, perhiasan, serta benda upacara untuk berbagai komunitas.",
+      "asal_usul": "Situs resmi warisan budaya Tiongkok mencatat 银饰锻制技艺（鹤庆银器锻制技艺） sebagai proyek perluasan daftar nasional pada 2014, diajukan Kabupaten Heqing. Sumber menyebut Desa Xinhua sebagai pusat utama dan menyatakan keterampilan ini diwariskan selama beberapa abad. Ragam produk mencerminkan pemakaian lintas komunitas di Yunnan dan sekitarnya.",
+      "contoh": [
+        {
+          "hanzi": "新华村以传统银器制作闻名",
+          "pinyin": "xīn huá cūn yǐ chuán tǒng yín qì zhì zuò wén míng",
+          "arti": "Desa Xinhua terkenal dengan pembuatan benda perak tradisional."
+        },
+        {
+          "hanzi": "银匠先熔银再锻打成形",
+          "pinyin": "yín jiàng xiān róng yín zài duàn dǎ chéng xíng",
+          "arti": "Pandai perak melebur perak lalu menempa hingga berbentuk."
+        },
+        {
+          "hanzi": "錾花工艺让银壶呈现精细纹样",
+          "pinyin": "zàn huā gōng yì ràng yín hú chéng xiàn jīng xì wén yàng",
+          "arti": "Teknik ukir menghasilkan pola halus pada teko perak."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "錾花",
+          "pinyin": "zàn huā",
+          "id": "mengukir motif pada permukaan logam"
+        },
+        {
+          "hanzi": "抽丝",
+          "pinyin": "chōu sī",
+          "id": "menarik logam menjadi kawat tipis"
+        },
+        {
+          "hanzi": "镂雕",
+          "pinyin": "lòu diāo",
+          "id": "mengukir tembus sehingga membentuk pola terbuka"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "usaha_ketekunan",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pusat utama tradisi ini adalah 新华村 di 鹤庆县, bukan seluruh kerajinan perak Yunnan. Produk dibuat untuk beragam kelompok etnis; hal ini tidak berarti setiap bentuk benda digunakan semua komunitas dengan cara sama.",
+      "catatan_bunyi": "鹤庆 dibaca hè qìng; 银器 dibaca yín qì. Perhatikan qìng dan qì bernada keempat.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14338/",
+        "https://www.ynich.cn/item/2552.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 银饰锻制技艺（鹤庆银器锻制技艺）",
+        "云南非物质文化遗产保护网 — 鹤庆新华银器制作技艺"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan. Riwayat entri ini didasarkan pada dokumentasi proyek warisan budaya dan catatan sejarah lokal, bukan kisah legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "熔炼纯银并制成银片",
+          "daerah": "新华村, 鹤庆县, 大理白族自治州, 云南"
+        },
+        {
+          "kegiatan": "抽制银丝并按器物需要备料",
+          "daerah": "新华村, 鹤庆县, 云南"
+        },
+        {
+          "kegiatan": "制作模具并进行锻打成形",
+          "daerah": "新华村, 鹤庆县, 云南"
+        },
+        {
+          "kegiatan": "錾刻花纹或制作镂空装饰",
+          "daerah": "新华村, 鹤庆县, 云南"
+        },
+        {
+          "kegiatan": "组合、修整银器并展示传统作品",
+          "daerah": "新华村, 鹤庆县, 云南"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "鹤庆米糕",
+          "pinyin": "hè qìng mǐ gāo",
+          "id": "kue beras tradisional Heqing",
+          "daerah": "鹤庆县, 大理白族自治州, 云南"
+        },
+        {
+          "hanzi": "乳扇",
+          "pinyin": "rǔ shàn",
+          "id": "lembaran olahan susu khas wilayah Bai di Dali",
+          "daerah": "大理白族自治州, 云南"
+        },
+        {
+          "hanzi": "雕梅",
+          "pinyin": "diāo méi",
+          "id": "buah plum yang diukir dan diawetkan",
+          "daerah": "大理白族自治州, 云南"
+        }
+      ],
+      "makna_filosofis": "Pembuatan benda perak memperlihatkan hubungan keterampilan tangan, ketelitian, dan identitas komunitas. Motif dan fungsi benda dapat membawa makna sosial atau ritual tertentu, tetapi penafsirannya bergantung pada kelompok pemakai dan jenis benda.",
+      "variasi_daerah": "Tradisi Heqing terutama dikenal melalui pusat perajin Xinhua. Kerajinan perak Bai dan kelompok etnis lain di Yunnan memiliki bentuk serta fungsi beragam."
+    },
+    {
+      "id": "FT-574",
+      "kategori": "FT",
+      "hanzi": "小米醋酿造技艺",
+      "hanzi_tradisional": "小米醋釀造技藝",
+      "pinyin": "xiǎo mǐ cù niàng zào jì yì",
+      "arti_harfiah": "teknik fermentasi cuka millet",
+      "makna": "小米醋酿造技艺 adalah teknik pembuatan cuka tradisional yang diajukan Kabupaten Xiangfen, Shanxi, dan terutama tersebar di Fencheng. Millet menjadi bahan utama, malt jelai membantu sakarifikasi, sedangkan 大曲 atau starter fermentasi digunakan untuk memulai proses. Tahapnya meliputi pengukusan, sakarifikasi, penyaringan cairan gula, fermentasi alkohol dan asam asetat pada suhu rendah, lalu pematangan dalam wadah tertutup.",
+      "asal_usul": "Situs resmi warisan budaya mencatat 小米醋酿造技艺 sebagai bagian dari proyek 酿醋技艺, perluasan daftar nasional pada 2014 yang diajukan Xiangfen. Sumber resmi merinci pembuatan starter, perkecambahan jelai, pemasakan millet, sakarifikasi, fermentasi, dan penyimpanan hingga matang. Rincian proses lebih kuat sebagai bukti daripada klaim asal-usul tunggal yang tidak terdokumentasi.",
+      "contoh": [
+        {
+          "hanzi": "小米醋以小米为主要原料",
+          "pinyin": "xiǎo mǐ cù yǐ xiǎo mǐ wéi zhǔ yào yuán liào",
+          "arti": "Cuka millet menggunakan millet sebagai bahan baku utama."
+        },
+        {
+          "hanzi": "酿醋需要经过糖化和发酵",
+          "pinyin": "niàng cù xū yào jīng guò táng huà hé fā jiào",
+          "arti": "Pembuatan cuka memerlukan sakarifikasi dan fermentasi."
+        },
+        {
+          "hanzi": "封缸窖藏能让醋逐渐成熟",
+          "pinyin": "fēng gāng jiào cáng néng ràng cù zhú jiàn chéng shú",
+          "arti": "Penyimpanan dalam wadah tertutup memungkinkan cuka matang bertahap."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "糖化",
+          "pinyin": "táng huà",
+          "id": "proses mengubah pati menjadi gula yang dapat difermentasi"
+        },
+        {
+          "hanzi": "大曲",
+          "pinyin": "dà qū",
+          "id": "starter fermentasi tradisional berbahan campuran biji-bijian"
+        },
+        {
+          "hanzi": "封缸",
+          "pinyin": "fēng gāng",
+          "id": "menutup rapat tempayan untuk fermentasi atau pematangan"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi yang dimaksud adalah teknik 小米醋 di Xiangfen, terutama Fencheng, bukan semua jenis cuka Shanxi. Sumber nasional juga mencatat proyek cuka lain di Ningxia, Guizhou, Sichuan, dan Tianjin yang memiliki bahan serta proses lokal berbeda.",
+      "catatan_bunyi": "小米醋 dibaca xiǎo mǐ cù; 酿造 dibaca niàng zào. Cù dan zào bernada keempat.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14371.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 酿醋技艺（小米醋酿造技艺）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan. Riwayat entri ini didasarkan pada dokumentasi proyek warisan budaya dan catatan sejarah lokal, bukan kisah legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作大曲并培育大麦芽",
+          "daerah": "汾城镇, 襄汾县, 临汾市, 山西"
+        },
+        {
+          "kegiatan": "蒸煮小米并加入麦芽进行糖化",
+          "daerah": "汾城镇, 襄汾县, 山西"
+        },
+        {
+          "kegiatan": "将糖化液淋出并转入发酵缸",
+          "daerah": "襄汾县, 临汾市, 山西"
+        },
+        {
+          "kegiatan": "加入大曲进行酒精与醋酸发酵",
+          "daerah": "汾城镇, 襄汾县, 山西"
+        },
+        {
+          "kegiatan": "封缸并窖藏陈酿后整理成品",
+          "daerah": "襄汾县, 临汾市, 山西"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "汾城臊子面",
+          "pinyin": "fén chéng sào zi miàn",
+          "id": "mi kuah dengan topping cincangan berbumbu khas Fencheng",
+          "daerah": "汾城镇, 襄汾县, 山西"
+        },
+        {
+          "hanzi": "襄汾蒸肉",
+          "pinyin": "xiāng fén zhēng ròu",
+          "id": "hidangan daging kukus khas Xiangfen",
+          "daerah": "襄汾县, 临汾市, 山西"
+        },
+        {
+          "hanzi": "油糕",
+          "pinyin": "yóu gāo",
+          "id": "kue goreng berbahan tepung atau biji-bijian khas Shanxi selatan",
+          "daerah": "临汾市及晋南地区, 山西"
+        }
+      ],
+      "makna_filosofis": "Pembuatan cuka menggabungkan pengetahuan bahan pangan, pengamatan fermentasi, pengaturan waktu, dan keterampilan menjaga konsistensi rasa. Nilai ketekunan ini merupakan interpretasi atas proses panjang yang terdokumentasi.",
+      "variasi_daerah": "Sumber nasional menempatkan 小米醋 sebagai satu varian dalam rumpun 酿醋技艺. Wu Zhong, Chishui, Baoning, dan cuka tua Shanxi memiliki bahan serta sejarah lokal masing-masing."
+    },
+    {
+      "id": "FT-575",
+      "kategori": "FT",
+      "hanzi": "泽雅屏纸制作技艺",
+      "hanzi_tradisional": "澤雅屏紙製作技藝",
+      "pinyin": "zé yǎ píng zhǐ zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan kertas ping dari Zeya",
+      "makna": "泽雅屏纸制作技艺 adalah teknik pembuatan kertas tradisional berbahan bambu yang berkembang di Zeya, Ouhai, Wenzhou, Zhejiang. Bambu rumpun setempat diproses melalui rangkaian manual: pemotongan, pengolahan dan perendaman, perebusan, pencucian, penumbukan, pembentukan lembaran, pengepresan, pemisahan, dan penjemuran. Tradisi ini menghasilkan kertas untuk kebutuhan sehari-hari serta mempertahankan hubungan antara keterampilan rumah tangga, sumber daya bambu, dan lingkungan air pegunungan.",
+      "asal_usul": "Situs resmi warisan budaya Tiongkok mencatat 泽雅屏纸制作技艺 sebagai perluasan proyek nasional 竹纸制作技艺 pada 2014, diajukan Distrik Ouhai, Wenzhou. Sumber menyebut persebaran utama di 18 desa di Zeya dan menjelaskan 17 tahapan produksi. Catatan lokal menghubungkan pembuatan kertas di Wenzhou dengan sejarah panjang; tidak dapat disimpulkan bahwa proses sekarang persis sama dengan teknik pada setiap periode sejarah.",
+      "contoh": [
+        {
+          "hanzi": "泽雅屏纸以当地竹子为原料",
+          "pinyin": "zé yǎ píng zhǐ yǐ dāng dì zhú zi wéi yuán liào",
+          "arti": "Kertas ping Zeya menggunakan bambu setempat sebagai bahan baku."
+        },
+        {
+          "hanzi": "造纸工序包括捞纸和晒纸",
+          "pinyin": "zào zhǐ gōng xù bāo kuò lāo zhǐ hé shài zhǐ",
+          "arti": "Tahapan pembuatan kertas mencakup pembentukan lembaran dan penjemuran."
+        },
+        {
+          "hanzi": "手工造纸需要耐心和经验",
+          "pinyin": "shǒu gōng zào zhǐ xū yào nài xīn hé jīng yàn",
+          "arti": "Pembuatan kertas manual membutuhkan kesabaran dan pengalaman."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "屏纸",
+          "pinyin": "píng zhǐ",
+          "id": "jenis kertas tradisional yang dibuat di kawasan Zeya"
+        },
+        {
+          "hanzi": "捞纸",
+          "pinyin": "lāo zhǐ",
+          "id": "mengangkat bubur kertas dengan alat saring untuk membentuk lembaran"
+        },
+        {
+          "hanzi": "捣刷",
+          "pinyin": "dǎo shuā",
+          "id": "menumbuk dan mengolah serat bambu sebelum pembentukan kertas"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "泽雅屏纸 terutama tersebar di 18 desa di Zeya, termasuk 唐宅、西岸、横垟. Bahan utamanya bambu rumpun setempat. Angka 17 merujuk pada urutan proses yang dicatat sumber resmi; bengkel tidak harus selalu menjalankan setiap tahap dengan cara identik.",
+      "catatan_bunyi": "泽雅 dibaca zé yǎ; 屏纸 dibaca píng zhǐ. 屏 dalam nama kertas ini dibaca píng, bukan bǐng.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14392.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 竹纸制作技艺（泽雅屏纸制作技艺）"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan. Riwayat entri ini didasarkan pada dokumentasi proyek warisan budaya dan catatan sejarah lokal, bukan kisah legenda.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "砍伐丛生竹并进行原料处理",
+          "daerah": "泽雅镇, 瓯海区, 温州市, 浙江"
+        },
+        {
+          "kegiatan": "腌刷、煮料并洗涤竹纤维",
+          "daerah": "泽雅镇, 瓯海区, 温州市, 浙江"
+        },
+        {
+          "kegiatan": "捣刷竹料并制成适合抄纸的纸浆",
+          "daerah": "泽雅镇, 瓯海区, 温州市, 浙江"
+        },
+        {
+          "kegiatan": "在烹槽中捞纸并形成湿纸页",
+          "daerah": "泽雅镇, 瓯海区, 温州市, 浙江"
+        },
+        {
+          "kegiatan": "压纸、分纸、晒纸并整理成品",
+          "daerah": "泽雅镇, 瓯海区, 温州市, 浙江"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "温州鱼丸",
+          "pinyin": "wēn zhōu yú wán",
+          "id": "bakso ikan khas Wenzhou",
+          "daerah": "温州市, 浙江"
+        },
+        {
+          "hanzi": "灯盏糕",
+          "pinyin": "dēng zhǎn gāo",
+          "id": "kue goreng berisi lobak dan bahan gurih khas Wenzhou",
+          "daerah": "温州市, 浙江"
+        },
+        {
+          "hanzi": "猪脏粉",
+          "pinyin": "zhū zàng fěn",
+          "id": "mi beras berkuah dengan olahan jeroan babi khas Wenzhou",
+          "daerah": "温州市, 浙江"
+        }
+      ],
+      "makna_filosofis": "Pembuatan kertas Zeya memperlihatkan pengetahuan lokal tentang pengelolaan bambu dan air, pembagian kerja, serta keterampilan yang diwariskan melalui praktik. Hubungan dengan keberlanjutan lingkungan merupakan interpretasi yang sejalan dengan uraian sumber mengenai pemanfaatan bambu dan air setempat.",
+      "variasi_daerah": "泽雅屏纸 merupakan tradisi khusus Wenzhou selatan. Pembuatan kertas bambu di wilayah lain memiliki bahan, karakter produk, dan urutan kerja berbeda."
+    }
+  ]
+}
