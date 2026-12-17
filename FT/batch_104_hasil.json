@@ -1,0 +1,451 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-516",
+      "kategori": "FT",
+      "hanzi": "侗族大歌",
+      "hanzi_tradisional": "侗族大歌",
+      "pinyin": "dòng zú dà gē",
+      "arti_harfiah": "侗族大歌",
+      "makna": "Tradisi nyanyian polifonik masyarakat Dong di Guizhou, Hunan, dan Guangxi. Beberapa kelompok suara saling melengkapi tanpa alat musik dan tanpa konduktor. Repertoar diwariskan melalui praktik bernyanyi bersama.",
+      "asal_usul": "Berkembang dalam komunitas Dong dan diwariskan secara lisan; sumber tidak menetapkan pencipta atau tanggal asal tunggal.",
+      "contoh": [
+        {
+          "hanzi": "侗族大歌没有乐器伴奏。",
+          "pinyin": "dòng zú dà gē méi yǒu yuè qì bàn zòu",
+          "arti": "Nyanyian besar Dong tidak diiringi alat musik."
+        },
+        {
+          "hanzi": "歌队用不同声部合唱。",
+          "pinyin": "gē duì yòng bù tóng shēng bù hé chàng",
+          "arti": "Kelompok penyanyi bernyanyi dengan bagian suara berbeda."
+        },
+        {
+          "hanzi": "年轻人跟长辈学习唱歌。",
+          "pinyin": "nián qīng rén gēn zhǎng bèi xué xí chàng gē",
+          "arti": "Kaum muda belajar bernyanyi dari generasi tua."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "多声部",
+          "pinyin": "duō shēng bù",
+          "arti": "beberapa bagian suara"
+        },
+        {
+          "hanzi": "无伴奏",
+          "pinyin": "wú bàn zòu",
+          "arti": "tanpa iringan musik"
+        },
+        {
+          "hanzi": "口传",
+          "pinyin": "kǒu chuán",
+          "arti": "pewarisan lisan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Grand song of the Dong pada 2009 dalam Daftar Representatif Warisan Budaya Takbenda Kemanusiaan. Polifonik berarti beberapa garis melodi atau bagian suara terdengar bersamaan. Repertoar dan praktik bervariasi menurut komunitas.",
+      "catatan_bunyi": "侗族 dòng zú; 大歌 dà gē. Dalam 大歌, 大 dibaca dà.",
+      "sumber": [
+        "https://www.neac.gov.cn/seac/c103546/202305/1163432.shtml",
+        "https://ich.unesco.org/en/RL/00202"
+      ],
+      "sumber_ref": [
+        "Komisi Urusan Etnis Nasional Tiongkok: pengenalan nyanyian besar Dong.",
+        "UNESCO: pencantuman tradisi pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian tunggal yang dapat dipastikan; asal-usul dijelaskan sebagai tradisi komunal yang diwariskan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "多人分声部合唱",
+          "daerah": "贵州省黔东南苗族侗族自治州黎平县等侗族聚居区 — bernyanyi dalam beberapa bagian suara."
+        },
+        {
+          "kegiatan": "长辈教年轻人唱歌",
+          "daerah": "贵州、湖南、广西侗族社区 — generasi tua mengajarkan repertoar."
+        },
+        {
+          "kegiatan": "节庆期间演唱大歌",
+          "daerah": "贵州省黔东南苗族侗族自治州 — pertunjukan dalam perayaan."
+        },
+        {
+          "kegiatan": "在鼓楼等公共空间聚唱",
+          "daerah": "贵州省黎平县等侗族村寨 — berkumpul dan bernyanyi."
+        },
+        {
+          "kegiatan": "整理和传承传统曲目",
+          "daerah": "侗族聚居地区 — dokumentasi dan pewarisan lagu."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Bernyanyi dalam beberapa bagian suara menuntut saling mendengar dan menjaga keselarasan; ini pembacaan atas praktik kelompok, bukan aturan seragam.",
+      "variasi_daerah": "Tradisi terdapat di komunitas Dong di Guizhou, Hunan, dan Guangxi. Repertoar, susunan kelompok, dan cara pertunjukan berbeda antardesa."
+    },
+    {
+      "id": "FT-517",
+      "kategori": "FT",
+      "hanzi": "格萨尔史诗传统",
+      "hanzi_tradisional": "格萨尔史诗传统",
+      "pinyin": "gé sà ěr shǐ shī chuán tǒng",
+      "arti_harfiah": "格萨尔史诗传统",
+      "makna": "Tradisi epos lisan yang mengisahkan Raja Gesar, tokoh pahlawan dalam siklus cerita masyarakat Tibet dan komunitas terkait, termasuk sebagian masyarakat Mongol dan Tu. Kisah dituturkan atau dinyanyikan; isi dan bentuknya berbeda menurut wilayah.",
+      "asal_usul": "Berkembang melalui tradisi lisan di kawasan budaya Tibet dan sekitarnya. Tidak ada satu pengarang atau naskah asal yang mewakili seluruh versi.",
+      "contoh": [
+        {
+          "hanzi": "格萨尔史诗讲述英雄的故事。",
+          "pinyin": "gé sà ěr shǐ shī jiǎng shù yīng xióng de gù shì",
+          "arti": "Epos Gesar menceritakan kisah para pahlawan."
+        },
+        {
+          "hanzi": "艺人用歌声传唱史诗。",
+          "pinyin": "yì rén yòng gē shēng chuán chàng shǐ shī",
+          "arti": "Seniman mewariskan epos melalui nyanyian."
+        },
+        {
+          "hanzi": "不同地区有不同的版本。",
+          "pinyin": "bù tóng dì qū yǒu bù tóng de bǎn běn",
+          "arti": "Daerah berbeda memiliki versi berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "口头史诗",
+          "pinyin": "kǒu tóu shǐ shī",
+          "arti": "epos lisan"
+        },
+        {
+          "hanzi": "说唱艺人",
+          "pinyin": "shuō chàng yì rén",
+          "arti": "pelantun atau seniman tutur-nyanyi"
+        },
+        {
+          "hanzi": "传承",
+          "pinyin": "chuán chéng",
+          "arti": "pewarisan tradisi"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "budaya_tradisi",
+        "musik_lagu"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "UNESCO mencantumkan Gesar epic tradition pada 2009. Epos tersebar luas dan memiliki versi dalam beberapa komunitas bahasa dan etnis. Sumber Tiongkok juga menulis 格萨（斯）尔. Tidak semua versi memiliki alur, tokoh, atau gaya pertunjukan identik.",
+      "catatan_bunyi": "格萨尔 gé sà ěr adalah nama Gesar; 史诗 shǐ shī berarti epos. 格萨（斯）尔 merupakan variasi penulisan dalam sumber.",
+      "sumber": [
+        "https://www.neac.gov.cn/seac/c103546/202305/1163429.shtml",
+        "https://ich.unesco.org/en/RL/gesar-epic-tradition-00204?RL=00204",
+        "https://www.ihchina.cn/art/detail/id/12240.html"
+      ],
+      "sumber_ref": [
+        "Komisi Urusan Etnis Nasional Tiongkok: tradisi epos Gesar.",
+        "UNESCO: pengakuan tradisi epos pada 2009.",
+        "China ICH: informasi proyek epos Gesar."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah Raja Gesar merupakan tradisi epos yang memuat unsur legenda dan kepahlawanan, bukan kronik sejarah yang seluruh detailnya terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "说唱格萨尔史诗",
+          "daerah": "西藏自治区及青海、四川、甘肃等藏族聚居地区 — menuturkan atau menyanyikan epos."
+        },
+        {
+          "kegiatan": "艺人背诵史诗篇章",
+          "daerah": "青海省果洛藏族自治州等地 — pelantun menghafal bagian cerita."
+        },
+        {
+          "kegiatan": "师徒传授说唱技艺",
+          "daerah": "西藏、青海等相关社区 — keterampilan diturunkan melalui guru dan murid."
+        },
+        {
+          "kegiatan": "记录和整理口头版本",
+          "daerah": "西藏自治区及周边地区 — mendokumentasikan versi lisan."
+        },
+        {
+          "kegiatan": "举办史诗传承活动",
+          "daerah": "青海省果洛藏族自治州等地 — kegiatan pelestarian epos."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Cerita kepahlawanan sering mengangkat keberanian, keadilan, perlindungan komunitas, dan penolakan terhadap kekuatan merusak; penekanan berbeda ant versi.",
+      "variasi_daerah": "Versi Tibet, Mongol, Tu, dan komunitas lain berbeda dalam bahasa, tokoh, episode, serta cara pementasan."
+    },
+    {
+      "id": "FT-518",
+      "kategori": "FT",
+      "hanzi": "桦树皮制作技艺",
+      "hanzi_tradisional": "桦树皮制作技艺",
+      "pinyin": "huà shù pí zhì zuò jì yì",
+      "arti_harfiah": "桦树皮制作技艺",
+      "makna": "Kerajinan tradisional yang mengolah kulit pohon birch menjadi wadah dan benda pakai, terutama dikenal dalam komunitas Oroqen di timur laut Tiongkok. Kulit dipilih, dilunakkan, dipotong, dibentuk, lalu dijahit atau disatukan; sebagian benda dihias.",
+      "asal_usul": "Tumbuh dari pengetahuan material dan keterampilan hidup masyarakat di kawasan hutan birch. Kulit yang ringan dan dapat dibentuk dimanfaatkan untuk wadah serta perlengkapan; tidak ada pencipta atau tahun awal tunggal yang terverifikasi.",
+      "contoh": [
+        {
+          "hanzi": "桦树皮可以做成容器。",
+          "pinyin": "huà shù pí kě yǐ zuò chéng róng qì",
+          "arti": "Kulit birch dapat dibuat menjadi wadah."
+        },
+        {
+          "hanzi": "工匠先把树皮泡软。",
+          "pinyin": "gōng jiàng xiān bǎ shù pí pào ruǎn",
+          "arti": "Perajin merendam kulit kayu hingga lunak."
+        },
+        {
+          "hanzi": "这些器物体现传统技艺。",
+          "pinyin": "zhè xiē qì wù tǐ xiàn chuán tǒng jì yì",
+          "arti": "Benda-benda ini mencerminkan keterampilan tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "桦树皮",
+          "pinyin": "huà shù pí",
+          "arti": "kulit pohon birch"
+        },
+        {
+          "hanzi": "桦皮船",
+          "pinyin": "huà pí chuán",
+          "arti": "perahu kulit birch"
+        },
+        {
+          "hanzi": "手工制作",
+          "pinyin": "shǒu gōng zhì zuò",
+          "arti": "pembuatan dengan tangan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "China Intangible Cultural Heritage mendokumentasikan keterampilan pengolahan kulit birch dalam tradisi Oroqen. Tahapan dan jenis benda berbeda menurut komunitas serta kebutuhan; tidak semua masyarakat kawasan birch menggunakan teknik atau produk yang sama.",
+      "catatan_bunyi": "桦树皮 huà shù pí; 制作 zhì zuò; 技艺 jì yì. 桦 adalah pohon birch.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14420/"
+      ],
+      "sumber_ref": [
+        "China Intangible Cultural Heritage: proyek keterampilan pembuatan benda dari kulit birch."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul tunggal yang dapat diverifikasi; tradisi dijelaskan melalui pemanfaatan bahan alam dan pengetahuan kerajinan komunitas.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择和采集桦树皮",
+          "daerah": "内蒙古自治区呼伦贝尔市鄂伦春族聚居区 — memilih dan mengumpulkan kulit birch."
+        },
+        {
+          "kegiatan": "浸泡桦树皮使其变软",
+          "daerah": "内蒙古自治区鄂伦春自治旗等地 — merendam kulit agar lentur."
+        },
+        {
+          "kegiatan": "裁剪树皮并设计器形",
+          "daerah": "内蒙古自治区呼伦贝尔市 — memotong kulit dan merancang bentuk."
+        },
+        {
+          "kegiatan": "缝合或拼接树皮",
+          "daerah": "内蒙古自治区鄂伦春族社区 — menyatukan kulit menjadi wadah atau perlengkapan."
+        },
+        {
+          "kegiatan": "装饰桦树皮器物",
+          "daerah": "内蒙古自治区呼伦贝尔市 — menghias benda menurut gaya lokal."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Keterampilan ini memperlihatkan pengetahuan praktis tentang bahan alam dan penyesuaian hidup terhadap lingkungan hutan; ini interpretasi kontekstual.",
+      "variasi_daerah": "Entri berfokus pada proyek yang didokumentasikan di Tiongkok, terutama tradisi Oroqen; tidak menyamakan seluruh produk kulit birch lintas wilayah."
+    },
+    {
+      "id": "FT-519",
+      "kategori": "FT",
+      "hanzi": "德格印经院藏族雕版印刷技艺",
+      "hanzi_tradisional": "德格印经院藏族雕版印刷技艺",
+      "pinyin": "dé gé yìn jīng yuàn zàng zú diāo bǎn yìn shuā jì yì",
+      "arti_harfiah": "德格印经院藏族雕版印刷技艺",
+      "makna": "Tradisi pencetakan kitab dengan blok kayu di Percetakan Kitab Dege, Kabupaten Dege, Prefektur Otonom Tibet Garzê, Sichuan. Teks dan gambar diukir terbalik pada papan, diberi tinta, lalu dicetak. Lembaga ini dikenal karena koleksi dan produksi teks Buddhis Tibet serta karya budaya lainnya.",
+      "asal_usul": "Percetakan Kitab Dege didirikan pada abad ke-18 di bawah patronase penguasa lokal Dege. Tradisi berkembang melalui kerja pengukir, penyalin, pencetak, dan pengelola koleksi; ini bentuk lokal tradisi cetak blok kayu Tibet.",
+      "contoh": [
+        {
+          "hanzi": "德格印经院保存许多古籍。",
+          "pinyin": "dé gé yìn jīng yuàn bǎo cún xǔ duō gǔ jí",
+          "arti": "Percetakan Kitab Dege menyimpan banyak naskah klasik."
+        },
+        {
+          "hanzi": "工匠在木板上反刻文字。",
+          "pinyin": "gōng jiàng zài mù bǎn shàng fǎn kè wén zì",
+          "arti": "Perajin mengukir tulisan terbalik pada papan kayu."
+        },
+        {
+          "hanzi": "印刷前要给木版上墨。",
+          "pinyin": "yìn shuā qián yào gěi mù bǎn shàng mò",
+          "arti": "Sebelum mencetak, blok kayu diberi tinta."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "雕版",
+          "pinyin": "diāo bǎn",
+          "arti": "blok cetak yang diukir"
+        },
+        {
+          "hanzi": "木刻",
+          "pinyin": "mù kè",
+          "arti": "ukiran kayu"
+        },
+        {
+          "hanzi": "藏文典籍",
+          "pinyin": "zàng wén diǎn jí",
+          "arti": "naskah klasik berbahasa Tibet"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "Dege Parkhang (德格印经院) dikenal sebagai pusat percetakan kitab Tibet dan proyek warisan budaya takbenda nasional Tiongkok. Tulisan pada blok dibuat terbalik agar hasil cetak terbaca benar. Entri khusus tradisi Dege, bukan klaim bahwa semua percetakan Tibet identik.",
+      "catatan_bunyi": "德格 dé gé; 印经院 yìn jīng yuàn; 雕版 diāo bǎn. 印 pada 印刷 dibaca yìn.",
+      "sumber": [
+        "https://www.ihchina.cn/art/detail/id/14412.html",
+        "https://www.ihchina.cn/Article/Index/detail?id=11198"
+      ],
+      "sumber_ref": [
+        "China Intangible Cultural Heritage: proyek teknik cetak blok kayu Tibet di Dege.",
+        "China ICH: uraian proses pencetakan tradisional."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian yang terverifikasi. Sejarah lembaga dan patronase dibahas sebagai sejarah percetakan; isi religius naskah merupakan materi yang dicetak.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取适合雕刻的木板",
+          "daerah": "四川省甘孜藏族自治州德格县德格印经院 — memilih papan kayu."
+        },
+        {
+          "kegiatan": "在木板上反刻藏文",
+          "daerah": "四川省甘孜藏族自治州德格县 — mengukir aksara Tibet secara terbalik."
+        },
+        {
+          "kegiatan": "清理雕版并刷上墨汁",
+          "daerah": "四川省甘孜藏族自治州德格县德格印经院 — membersihkan dan memberi tinta."
+        },
+        {
+          "kegiatan": "铺纸拓印并揭取印张",
+          "daerah": "四川省甘孜藏族自治州德格县 — menempatkan kertas dan mengambil hasil cetak."
+        },
+        {
+          "kegiatan": "整理和保存印本文献",
+          "daerah": "四川省甘孜藏族自治州德格县德格印经院 — merawat hasil cetak dan koleksi."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pekerjaan ini menggabungkan ketelitian teknis, pelestarian pengetahuan tertulis, dan kesinambungan pembelajaran. Makna religius tertentu berasal dari isi naskah.",
+      "variasi_daerah": "Berpusat di Dege, Garzê, Sichuan. Koleksi, tata kerja, sejarah patronase, dan gaya ukiran Dege memiliki kekhasan lokal."
+    },
+    {
+      "id": "FT-520",
+      "kategori": "FT",
+      "hanzi": "龙泉青瓷传统烧制技艺",
+      "hanzi_tradisional": "龙泉青瓷传统烧制技艺",
+      "pinyin": "lóng quán qīng cí chuán tǒng shāo zhì jì yì",
+      "arti_harfiah": "龙泉青瓷传统烧制技艺",
+      "makna": "Tradisi pembuatan seladon Longquan di Zhejiang yang mencakup pengolahan bahan, pembentukan badan keramik, pelapisan glasir, dan pembakaran. Warna hijau kebiruan atau hijau zaitun dikenal sebagai ciri, tetapi hasil dipengaruhi komposisi glasir, ketebalan, atmosfer tungku, dan pembakaran.",
+      "asal_usul": "Longquan berkembang sebagai pusat produksi seladon sejak masa Song dan berpengaruh luas pada masa Song dan Yuan. Teknik diwariskan perajin dan berkembang menurut periode serta bengkel; produk modern tidak selalu identik dengan bentuk historis.",
+      "contoh": [
+        {
+          "hanzi": "龙泉青瓷以釉色闻名。",
+          "pinyin": "lóng quán qīng cí yǐ yòu sè wén míng",
+          "arti": "Seladon Longquan terkenal karena warna glasirnya."
+        },
+        {
+          "hanzi": "工匠仔细控制烧制温度。",
+          "pinyin": "gōng jiàng zǐ xì kòng zhì shāo zhì wēn dù",
+          "arti": "Perajin mengendalikan suhu pembakaran dengan cermat."
+        },
+        {
+          "hanzi": "每件瓷器都有细微差别。",
+          "pinyin": "měi jiàn cí qì dōu yǒu xì wēi chā bié",
+          "arti": "Setiap benda keramik memiliki perbedaan kecil."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "青瓷",
+          "pinyin": "qīng cí",
+          "arti": "keramik seladon"
+        },
+        {
+          "hanzi": "釉色",
+          "pinyin": "yòu sè",
+          "arti": "warna glasir"
+        },
+        {
+          "hanzi": "龙窑",
+          "pinyin": "lóng yáo",
+          "arti": "tungku panjang tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Traditional firing technology of Longquan celadon pada 2009. Warna dan tekstur dipengaruhi bahan glasir, aplikasi, bentuk benda, suhu, dan atmosfer pembakaran. Entri berfokus pada tradisi pembakaran Longquan, bukan seluruh industri keramik kontemporer.",
+      "catatan_bunyi": "龙泉 lóng quán; 青瓷 qīng cí; 烧制 shāo zhì. 青瓷 adalah seladon.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/traditional-firing-technology-of-longquan-celadon-00205?lang=en",
+        "https://ich.unesco.org/en/decisions/4.COM/13.24"
+      ],
+      "sumber_ref": [
+        "UNESCO: deskripsi dan pencantuman teknologi pembakaran tradisional seladon Longquan pada 2009.",
+        "UNESCO: keputusan Komite Antarpemerintah terkait pencantuman tradisi Longquan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul tunggal; sejarah ditelusuri melalui perkembangan pusat produksi keramik Longquan dan pewarisan keterampilan perajin.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取和处理制瓷原料",
+          "daerah": "浙江省丽水市龙泉市 — memilih dan mengolah bahan baku keramik."
+        },
+        {
+          "kegiatan": "拉坯或塑造成形",
+          "daerah": "浙江省丽水市龙泉市 — membentuk badan keramik."
+        },
+        {
+          "kegiatan": "调制并施加青瓷釉",
+          "daerah": "浙江省丽水市龙泉市 — menyiapkan dan mengaplikasikan glasir seladon."
+        },
+        {
+          "kegiatan": "装窑并控制烧成过程",
+          "daerah": "浙江省丽水市龙泉市 — menyusun benda dalam tungku dan mengendalikan pembakaran."
+        },
+        {
+          "kegiatan": "出窑检查器物釉色",
+          "daerah": "浙江省丽水市龙泉市 — memeriksa glasir hasil pembakaran."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Keterampilan ini memperlihatkan hubungan pengamatan alam, penguasaan api, bahan mineral, dan kesabaran perajin; ini interpretasi proses kerajinan.",
+      "variasi_daerah": "Berpusat di Longquan, Lishui, Zhejiang. Warna, bentuk, bahan glasir, dan teknik berbeda menurut periode, tungku, serta bengkel."
+    }
+  ]
+}
