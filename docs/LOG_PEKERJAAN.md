@@ -975,3 +975,18 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan pra-unggah: lima ID berurutan, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dua makanan dengan lokasi, tema dari taksonomi resmi, serta kecocokan jumlah karakter Hanzi dan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah dilakukan setelah pengambilan ulang file.
+
+
+## 2026-12-17 — FT Batch 123 (FT-611–FT-615) dibuat
+- Setelah persetujuan pengguna, dibuat `FT/batch_123_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-611 侗锦织造技艺 — tenun brokat Dong, terutama Kabupaten Otonom Dong Tongdao, Hunan.
+- FT-612 芜湖铁画锻制技艺 — seni lukisan dari besi tempa Wuhu, Anhui.
+- FT-613 定瓷烧制技艺 — teknik porselen Ding dari Quyang, Hebei.
+- FT-614 唐三彩烧制技艺 — teknik tembikar glasir warna-warni Tang, dengan pusat tradisi modern di Luoyang dan Mengjin, Henan.
+- FT-615 广彩瓷烧制技艺 — teknik dekorasi porselen lukis warna di atas glasir Guangzhou, Guangdong.
+- Sumber utama kelima entri adalah 中国非物质文化遗产网. Sumber pemerintah daerah dan lembaga budaya digunakan untuk menguatkan lokasi, proses, dan konteks kuliner. Makanan dicatat sebagai konteks kuliner setempat, bukan sebagai bagian dari proses kerajinan.
+- Batas pembedaan: FT-611 adalah tenun brokat, bukan sulaman; FT-612 adalah lukisan dari besi tempa, bukan lukisan tinta atau kerajinan tembaga; FT-613 dibedakan dari tradisi kiln Xing, Jizhou, Dehua, dan Jun melalui pusat Quyang serta teknik Ding; FT-614 adalah tembikar badan tanah dengan glasir suhu rendah dan pembakaran dua tahap; FT-615 adalah dekorasi lukis di atas glasir, berbeda dari porselen lima warna bawah glasir Liling dan genteng glasir arsitektur Qufu.
+- Kelima entri merupakan tradisi kerajinan, bukan festival dengan tanggal tertentu; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null.
+- Pemeriksaan pra-unggah: lima ID berurutan FT-611–FT-615; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan dengan lokasi; tema menggunakan taksonomi resmi; jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah dilakukan setelah pengambilan ulang file.
