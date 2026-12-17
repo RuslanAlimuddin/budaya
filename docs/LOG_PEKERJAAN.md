@@ -824,3 +824,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Status: file batch dibuat pada cabang kerja; verifikasi pasca-unggah dilakukan setelah log diperbarui.
 - Verifikasi pasca-unggah: file batch diambil ulang dari branch dan berhasil diparse sebagai JSON; lima ID FT-546–FT-550, tepat 24 field per entri, tiga contoh, tiga kata kunci, lima kegiatan/adat per entri, serta kesesuaian jumlah Hanzi dengan jumlah suku kata pinyin pada judul, contoh, dan kata kunci telah diperiksa. Log juga diambil ulang dan catatan Batch 110 terkonfirmasi. Blob SHA batch: 33fe42831ccbf71462950e8f795b9d2d1a732fa9.
 - Status: **Batch 110 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 111 (FT-551–FT-555) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_111_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival` berisi FT-551 中餐; FT-552 苗绣; FT-553 赤水竹编; FT-554 英歌; dan FT-555 福建木偶戏.
+- Sumber otoritatif: UNESCO dan Kementerian Kebudayaan dan Pariwisata Tiongkok untuk 中餐 (inskripsi UNESCO 2026); China Intangible Cultural Heritage Digital Museum dan pengumuman Dewan Negara untuk 苗绣; UNESCO International Centre for Creativity and Sustainable Development untuk status provinsi 赤水竹编; pengumuman Dewan Negara dan China Intangible Cultural Heritage Digital Museum untuk 英歌; UNESCO untuk strategi pelatihan generasi penerus 福建木偶戏 (Register of Good Safeguarding Practices, 2012).
+- Batas klaim: 中餐 adalah sistem pengetahuan kuliner luas, bukan satu hidangan/teknik; 苗绣 dibatasi terutama pada tradisi Taijiang dan tidak dicampur dengan tenun Miao atau sulaman Hakka FT-511; 赤水竹编 dinyatakan sebagai warisan tingkat provinsi, bukan nasional/UNESCO; 英歌 dibatasi pada variasi Puning dan Chaoyang; FT-555 membedakan pengakuan UNESCO atas program pelestarian dari Representative List.
+- Kelima entri bukan festival dengan satu tanggal lunar tetap; `tanggal_lunar` dan `tanggal_masehi_kira_kira` diisi null. FT-551 menyertakan empat hidangan regional sebagai contoh, bukan daftar wajib; entri lain tidak mencantumkan makanan khas khusus.
+- Pemeriksaan sebelum unggah: lima ID berurutan FT-551–FT-555; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema sesuai taksonomi resmi; jumlah Hanzi cocok dengan jumlah suku kata pinyin pada judul, contoh, kata kunci, dan makanan.
+- Pemeriksaan duplikasi nama kandidat pada pencarian repo tidak menemukan hasil; ini bukan bukti seluruh file cabang terindeks. Kurasi juga mempertimbangkan inventaris batch terdahulu yang telah dipindai; tidak ada duplikasi tepat yang teridentifikasi.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah menyusul.
