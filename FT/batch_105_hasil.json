@@ -1,0 +1,450 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-521",
+      "kategori": "FT",
+      "hanzi": "西安鼓乐",
+      "hanzi_tradisional": "西安鼓樂",
+      "pinyin": "xī ān gǔ yuè",
+      "arti_harfiah": "Musik genderang dan tiup Xi’an.",
+      "makna": "Tradisi musik ansambel dari Xi’an, Shaanxi, yang memadukan instrumen tiup dan perkusi; dalam sejumlah pertunjukan dapat disertai nyanyian. Repertoarnya mencakup bentuk musik duduk dan musik berjalan, dengan notasi serta pola pewarisan yang khas.",
+      "asal_usul": "UNESCO menyebut tradisi ini telah dimainkan lebih dari seribu tahun di Xi’an. Klaim durasi tersebut merujuk pada sejarah tradisi musik yang didokumentasikan, bukan penanggalan pasti setiap repertoar atau kelompok yang masih aktif.",
+      "contoh": [
+        {
+          "hanzi": "西安鼓乐历史悠久。",
+          "pinyin": "xī ān gǔ yuè lì shǐ yōu jiǔ",
+          "arti": "Musik Xi’an memiliki sejarah panjang."
+        },
+        {
+          "hanzi": "乐队使用鼓和管乐器。",
+          "pinyin": "yuè duì shǐ yòng gǔ hé guǎn yuè qì",
+          "arti": "Ansambel menggunakan genderang dan alat musik tiup."
+        },
+        {
+          "hanzi": "师傅把曲谱传给学生。",
+          "pinyin": "shī fu bǎ qǔ pǔ chuán gěi xué sheng",
+          "arti": "Guru mewariskan notasi musik kepada murid."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "坐乐",
+          "pinyin": "zuò yuè",
+          "arti": "musik duduk"
+        },
+        {
+          "hanzi": "行乐",
+          "pinyin": "xíng yuè",
+          "arti": "musik berjalan"
+        },
+        {
+          "hanzi": "工尺谱",
+          "pinyin": "gōng chě pǔ",
+          "arti": "sistem notasi musik tradisional"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Xi’an wind and percussion ensemble pada 2009. Sumber UNESCO membagi repertoar menjadi 坐乐 (musik duduk) dan 行乐 (musik berjalan); penampilan musik berjalan dapat mencakup nyanyian. Musik ini juga terdokumentasi dalam konteks keagamaan dan kegiatan komunitas, sehingga tidak tepat digambarkan hanya sebagai hiburan panggung.",
+      "catatan_bunyi": "西安 xī ān adalah nama kota Xi’an; 鼓乐 gǔ yuè berarti musik genderang. 乐 dibaca yuè dalam konteks musik.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/xi-an-wind-and-percussion-ensemble-00212",
+        "https://ich.unesco.org/en/decisions/4.COM/13.26"
+      ],
+      "sumber_ref": [
+        "UNESCO: uraian ansambel, bentuk musik duduk/berjalan, instrumen, dan pewarisan.",
+        "UNESCO: keputusan pencantuman pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian tunggal yang dapat diverifikasi; sejarahnya dijelaskan sebagai tradisi musik yang berkembang dan diwariskan di Xi’an.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "演奏坐乐",
+          "daerah": "陕西省西安市及周边 — memainkan bentuk musik duduk."
+        },
+        {
+          "kegiatan": "演奏行乐",
+          "daerah": "陕西省西安市及周边 — memainkan bentuk musik berjalan."
+        },
+        {
+          "kegiatan": "在庙会等场合演奏",
+          "daerah": "陕西省西安市 — pertunjukan dalam kegiatan komunitas dan perayaan kuil yang didokumentasikan UNESCO."
+        },
+        {
+          "kegiatan": "师徒传授曲目和技法",
+          "daerah": "陕西省西安市 — pewarisan repertoar dan keterampilan melalui guru-murid."
+        },
+        {
+          "kegiatan": "整理和保存工尺谱",
+          "daerah": "陕西省西安市 — menjaga notasi musik tradisional dan manuskrip repertoar."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Latihan ansambel menuntut koordinasi, ingatan kolektif, dan kepatuhan pada pola musik bersama; ini merupakan pembacaan atas praktik, bukan doktrin yang dinyatakan semua kelompok.",
+      "variasi_daerah": "Entri berfokus pada ansambel Xi’an dan distrik sekitarnya di Shaanxi. Susunan instrumen, repertoar, dan konteks pertunjukan dapat berbeda antarkelompok."
+    },
+    {
+      "id": "FT-522",
+      "kategori": "FT",
+      "hanzi": "南京云锦织造技艺",
+      "hanzi_tradisional": "南京雲錦織造技藝",
+      "pinyin": "nán jīng yún jǐn zhī zào jì yì",
+      "arti_harfiah": "Teknik menenun brokat Yunjin Nanjing.",
+      "makna": "Teknik tradisional pembuatan brokat Yunjin di Nanjing, Jiangsu. Dua perajin mengoperasikan bagian atas dan bawah alat tenun besar yang rumit untuk menghasilkan kain bermotif dengan bahan seperti sutra, benang emas, dan benang bulu merak. Prosesnya melibatkan banyak tahapan persiapan alat dan penenunan.",
+      "asal_usul": "Tradisi tenun Yunjin berkembang di Nanjing dan pernah digunakan untuk membuat pakaian resmi istana. UNESCO mencatat keterampilan ini sebagai tradisi yang terutama dilestarikan di Provinsi Jiangsu; rincian sejarah tiap bengkel dan pola tidak disamaratakan.",
+      "contoh": [
+        {
+          "hanzi": "南京云锦需要精细的织造技术。",
+          "pinyin": "nán jīng yún jǐn xū yào jīng xì de zhī zào jì shù",
+          "arti": "Brokat Yunjin Nanjing memerlukan teknik tenun yang teliti."
+        },
+        {
+          "hanzi": "两名工匠合作操作织机。",
+          "pinyin": "liǎng míng gōng jiàng hé zuò cāo zuò zhī jī",
+          "arti": "Dua perajin bekerja sama mengoperasikan alat tenun."
+        },
+        {
+          "hanzi": "织工按照图案编织锦缎。",
+          "pinyin": "zhī gōng àn zhào tú àn biān zhī jǐn duàn",
+          "arti": "Penenun membuat kain brokat mengikuti pola."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "云锦",
+          "pinyin": "yún jǐn",
+          "arti": "brokat Yunjin"
+        },
+        {
+          "hanzi": "提花织机",
+          "pinyin": "tí huā zhī jī",
+          "arti": "alat tenun jacquard"
+        },
+        {
+          "hanzi": "织造工序",
+          "pinyin": "zhī zào gōng xù",
+          "arti": "tahapan proses menenun"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Craftsmanship of Nanjing Yunjin brocade pada 2009. Uraian UNESCO menyebut dua perajin mengoperasikan bagian atas dan bawah alat tenun besar, serta lebih dari seratus prosedur yang dapat mencakup pembuatan alat, rancangan pola, kartu jacquard, pemasangan benang, dan penenunan. Istilah jacquard merujuk pada mekanisme/kartu pengendali pola tenun; rincian tahapan dapat berbeda menurut bengkel.",
+      "catatan_bunyi": "南京 nán jīng adalah Nanjing; 云锦 yún jǐn adalah nama brokat yang berarti kira-kira brokat seperti awan.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/craftsmanship-of-nanjing-yunjin-brocade-00200?RL=00200",
+        "https://ich.unesco.org/en/Decisions/4.COM/13.11"
+      ],
+      "sumber_ref": [
+        "UNESCO: bahan, operasi alat tenun oleh dua perajin, penggunaan historis, dan tahapan produksi.",
+        "UNESCO: keputusan pencantuman pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul tunggal yang dapat diverifikasi; uraian ini berfokus pada sejarah keterampilan tenun dan pemakaiannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计锦缎纹样",
+          "daerah": "江苏省南京市 — merancang motif brokat."
+        },
+        {
+          "kegiatan": "制作提花织机和花本",
+          "daerah": "江苏省南京市 — menyiapkan alat tenun dan kartu/pola pengendali motif."
+        },
+        {
+          "kegiatan": "两名工匠协作织造",
+          "daerah": "江苏省南京市 — dua perajin bekerja bersama mengoperasikan alat tenun."
+        },
+        {
+          "kegiatan": "传唱织造口诀",
+          "daerah": "江苏省南京市相关织造作坊 — penenun melantunkan nyanyian pengingat teknik sebagaimana dicatat UNESCO."
+        },
+        {
+          "kegiatan": "复制和研究传统丝织品",
+          "daerah": "江苏省南京市 — membuat replika kain sutra historis untuk penelitian dan museum."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kerja dua operator dan keterampilan yang diwariskan menunjukkan hubungan antara koordinasi, ketekunan, dan pengetahuan teknis lintas generasi; ini interpretasi atas proses kerja.",
+      "variasi_daerah": "Teknik yang dibahas adalah Yunjin Nanjing, terutama dilestarikan di Jiangsu. Motif, bahan, dan penerapan kontemporer dapat berbeda menurut perajin dan bengkel."
+    },
+    {
+      "id": "FT-523",
+      "kategori": "FT",
+      "hanzi": "宣纸传统制作技艺",
+      "hanzi_tradisional": "宣紙傳統製作技藝",
+      "pinyin": "xuān zhǐ chuán tǒng zhì zuò jì yì",
+      "arti_harfiah": "Teknik tradisional pembuatan kertas Xuan.",
+      "makna": "Kerajinan pembuatan kertas Xuan secara manual yang berkembang di Kabupaten Jing, Provinsi Anhui. Bahan utamanya mencakup kulit kayu qingtan (Pteroceltis tatarinowii) dan jerami padi. Proses tradisional terdiri atas banyak tahapan pengolahan serat hingga pembentukan, pengeringan, dan pemotongan lembaran.",
+      "asal_usul": "Tradisi ini tumbuh di Jing County, yang kondisi air dan iklimnya mendukung pengolahan kertas. Pengetahuan proses diwariskan secara lisan dari generasi ke generasi; sumber UNESCO menyebut lebih dari seratus tahapan dan waktu pengerjaan dapat berlangsung lebih dari dua tahun.",
+      "contoh": [
+        {
+          "hanzi": "宣纸常用于书法和绘画。",
+          "pinyin": "xuān zhǐ cháng yòng yú shū fǎ hé huì huà",
+          "arti": "Kertas Xuan sering digunakan untuk kaligrafi dan lukisan."
+        },
+        {
+          "hanzi": "工匠手工制作宣纸。",
+          "pinyin": "gōng jiàng shǒu gōng zhì zuò xuān zhǐ",
+          "arti": "Perajin membuat kertas Xuan dengan tangan."
+        },
+        {
+          "hanzi": "制作过程需要很多步骤。",
+          "pinyin": "zhì zuò guò chéng xū yào hěn duō bù zhòu",
+          "arti": "Proses pembuatannya memerlukan banyak tahapan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "宣纸",
+          "pinyin": "xuān zhǐ",
+          "arti": "kertas Xuan"
+        },
+        {
+          "hanzi": "青檀皮",
+          "pinyin": "qīng tán pí",
+          "arti": "kulit kayu qingtan"
+        },
+        {
+          "hanzi": "手工抄纸",
+          "pinyin": "shǒu gōng chāo zhǐ",
+          "arti": "pembentukan lembaran kertas secara manual"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Traditional handicrafts of making Xuan paper pada 2009. Sumber menyebut bahan utama berupa kulit kayu yang disebut Tara Wing-Celtis/Blue Sandalwood dan jerami padi; proses manualnya mencakup perendaman, pencucian, fermentasi, pemutihan, penggilingan serat, penjemuran, dan pemotongan. Penamaan botani serta istilah lokal bahan dapat berbeda dalam terjemahan; uraian tidak menganggap semua kertas tradisional Tiongkok sebagai kertas Xuan.",
+      "catatan_bunyi": "宣纸 xuān zhǐ adalah nama jenis kertas; 青檀 qīng tán adalah nama pohon yang kulitnya digunakan sebagai bahan serat.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/traditional-handicrafts-of-making-xuan-paper-00201",
+        "https://ich.unesco.org/en/decisions/4.COM/13.25"
+      ],
+      "sumber_ref": [
+        "UNESCO: bahan, lokasi Jing County, penggunaan, dan lebih dari seratus tahapan pembuatan manual.",
+        "UNESCO: keputusan pencantuman pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian yang dapat diverifikasi; asal-usul dijelaskan melalui perkembangan keterampilan produksi kertas di Jing County.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集和处理青檀树皮",
+          "daerah": "安徽省宣城市泾县 — mengumpulkan dan mengolah kulit kayu qingtan."
+        },
+        {
+          "kegiatan": "浸泡和清洗造纸纤维",
+          "daerah": "安徽省宣城市泾县 — merendam dan mencuci serat."
+        },
+        {
+          "kegiatan": "发酵和漂白纸浆原料",
+          "daerah": "安徽省宣城市泾县 — memfermentasi dan memutihkan bahan serat."
+        },
+        {
+          "kegiatan": "手工抄造纸张",
+          "daerah": "安徽省宣城市泾县 — membentuk lembaran kertas secara manual."
+        },
+        {
+          "kegiatan": "晒纸、剪纸和整理成品",
+          "daerah": "安徽省宣城市泾县 — menjemur, memotong, dan merapikan kertas."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pembuatan kertas Xuan memperlihatkan hubungan antara pengetahuan bahan, ketelitian, dan pewarisan keterampilan dalam jangka panjang; ini interpretasi, bukan ajaran filosofis formal.",
+      "variasi_daerah": "Entri berfokus pada tradisi Xuan paper di Jing County, Anhui. Bahan, teknik, dan produk kertas dari daerah lain di Tiongkok tidak otomatis termasuk tradisi yang sama."
+    },
+    {
+      "id": "FT-524",
+      "kategori": "FT",
+      "hanzi": "热贡艺术",
+      "hanzi_tradisional": "熱貢藝術",
+      "pinyin": "rè gòng yì shù",
+      "arti_harfiah": "Seni Regong.",
+      "makna": "Kelompok seni rupa tradisional yang berkembang di kawasan Lembah Sungai Longwu, Qinghai. Bentuk utamanya meliputi lukisan thangka (gulungan lukis keagamaan), mural, 堆绣 (sulaman timbul dari potongan kain), dan seni pahat. Tradisi ini dijalankan oleh seniman rakyat dan biarawan dari komunitas Tibet dan Tu.",
+      "asal_usul": "Seni Regong berkembang di desa dan biara sekitar Lembah Sungai Longwu. Keterampilan diwariskan terutama melalui keluarga dan hubungan guru-murid, dengan buku panduan lukis tradisional yang mengatur garis, figur, warna, dan pola.",
+      "contoh": [
+        {
+          "hanzi": "热贡艺术包括唐卡绘画。",
+          "pinyin": "rè gòng yì shù bāo kuò táng kǎ huì huà",
+          "arti": "Seni Regong mencakup lukisan thangka."
+        },
+        {
+          "hanzi": "艺人学习传统绘画技法。",
+          "pinyin": "yì rén xué xí chuán tǒng huì huà jì fǎ",
+          "arti": "Seniman mempelajari teknik lukis tradisional."
+        },
+        {
+          "hanzi": "堆绣使用不同颜色的丝绸。",
+          "pinyin": "duī xiù shǐ yòng bù tóng yán sè de sī chóu",
+          "arti": "Sulaman timbul menggunakan kain sutra dengan warna berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "唐卡",
+          "pinyin": "táng kǎ",
+          "arti": "thangka, lukisan gulung keagamaan"
+        },
+        {
+          "hanzi": "堆绣",
+          "pinyin": "duī xiù",
+          "arti": "sulaman timbul dari potongan kain"
+        },
+        {
+          "hanzi": "壁画",
+          "pinyin": "bì huà",
+          "arti": "mural atau lukisan dinding"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Regong arts pada 2009. Uraian UNESCO menyebut lukisan thangka dan mural, pembuatan barbola/堆绣 dari potongan kain sutra, serta patung dari kayu, tanah liat, batu, atau bata. Istilah thangka dijelaskan sebagai lukisan gulung keagamaan. Seni ini memiliki konteks Buddhis Tibet, tetapi tidak semua karya atau pelaku harus diasumsikan memiliki fungsi ritual yang sama.",
+      "catatan_bunyi": "热贡 rè gòng adalah nama kawasan/tradisi Regong; 唐卡 táng kǎ adalah istilah thangka; 堆绣 duī xiù berarti teknik sulaman timbul.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/regong-arts-00207",
+        "https://ich.unesco.org/en/decisions/4.COM/13.21"
+      ],
+      "sumber_ref": [
+        "UNESCO: bentuk seni, bahan, komunitas Tibet dan Tu, serta pewarisan keterampilan.",
+        "UNESCO: keputusan pencantuman pada 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan satu legenda pendirian yang dapat diverifikasi; uraian berfokus pada perkembangan tradisi seni rupa di kawasan Longwu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "绘制唐卡",
+          "daerah": "青海省黄南藏族自治州同仁市及隆务河流域 — melukis thangka."
+        },
+        {
+          "kegiatan": "绘制寺院和村落壁画",
+          "daerah": "青海省黄南藏族自治州同仁市周边 — membuat mural di biara dan desa."
+        },
+        {
+          "kegiatan": "制作堆绣作品",
+          "daerah": "青海省黄南藏族自治州同仁市 — menyusun potongan kain menjadi karya timbul."
+        },
+        {
+          "kegiatan": "雕刻木、石或泥塑作品",
+          "daerah": "青海省黄南藏族自治州隆务河流域 — membuat patung dari beragam bahan."
+        },
+        {
+          "kegiatan": "师徒传授绘画和造型技法",
+          "daerah": "青海省黄南藏族自治州同仁市及周边村落 — mewariskan teknik melalui guru-murid."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Karya Regong memadukan keterampilan visual, simbol, dan pengetahuan yang diwariskan; makna religius spesifik bergantung pada subjek karya dan konteks pembuatannya.",
+      "variasi_daerah": "Tradisi yang dicatat UNESCO berpusat di Lembah Sungai Longwu, Qinghai, terutama komunitas Tibet dan Tu. Jenis karya, bahan, dan gaya dapat bervariasi menurut desa, biara, dan keluarga perajin."
+    },
+    {
+      "id": "FT-525",
+      "kategori": "FT",
+      "hanzi": "玛纳斯",
+      "hanzi_tradisional": "瑪納斯",
+      "pinyin": "mǎ nà sī",
+      "arti_harfiah": "Manas (nama tokoh epos).",
+      "makna": "Epos lisan masyarakat Kirgiz yang mengisahkan pahlawan Manas, keturunannya, dan peristiwa penting dalam ingatan budaya komunitas. Tradisi ini biasanya dilantunkan oleh Manaschi, yaitu pelantun epos, dan memiliki banyak variasi wilayah. UNESCO mencatat tradisi Manas di kalangan masyarakat Kirgiz di Xinjiang, Tiongkok.",
+      "asal_usul": "Manas berkembang sebagai tradisi lisan masyarakat Kirgiz dan diwariskan melalui pelantun. Epos ini menyimpan nilai sosial, kepercayaan, dan ingatan sejarah komunitas, tetapi tidak boleh dibaca sebagai catatan sejarah faktual untuk setiap episode atau tokohnya.",
+      "conto例": [],
+      "contoh": [
+        {
+          "hanzi": "玛纳斯是吉尔吉斯族的英雄史诗。",
+          "pinyin": "mǎ nà sī shì jí ěr jí sī zú de yīng xióng shǐ shī",
+          "arti": "Manas adalah epos kepahlawanan masyarakat Kirgiz."
+        },
+        {
+          "hanzi": "玛纳斯奇演唱英雄故事。",
+          "pinyin": "mǎ nà sī qí yǎn chàng yīng xióng gù shì",
+          "arti": "Manaschi melantunkan kisah kepahlawanan."
+        },
+        {
+          "hanzi": "不同地区有不同的玛纳斯版本。",
+          "pinyin": "bù tóng dì qū yǒu bù tóng de mǎ nà sī bǎn běn",
+          "arti": "Daerah berbeda memiliki versi Manas yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "玛纳斯奇",
+          "pinyin": "mǎ nà sī qí",
+          "arti": "pelantun epos Manas"
+        },
+        {
+          "hanzi": "口头史诗",
+          "pinyin": "kǒu tóu shǐ shī",
+          "arti": "epos lisan"
+        },
+        {
+          "hanzi": "英雄叙事",
+          "pinyin": "yīng xióng xù shì",
+          "arti": "narasi kepahlawanan"
+        }
+      ],
+      "tema": [
+        "cerita_rakyat",
+        "budaya_tradisi",
+        "musik_lagu"
+      ],
+      "tingkat": "lanjutan",
+      "catatan": "UNESCO mencantumkan Manas pada 2009. Uraiannya menyatakan bahwa epos secara tradisional dilantunkan tanpa iringan musik oleh Manaschi pada pertemuan sosial, perayaan komunitas, upacara seperti pernikahan dan pemakaman, serta konser khusus. Variasi regional banyak ditemukan. Entri ini dibatasi pada tradisi Kirgiz yang didokumentasikan di Xinjiang, Tiongkok, bukan semua tradisi epos Asia Tengah.",
+      "catatan_bunyi": "玛纳斯 mǎ nà sī adalah nama epos dan tokoh utama; 玛纳斯奇 mǎ nà sī qí berarti pelantun epos Manas.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/manas-00209"
+      ],
+      "sumber_ref": [
+        "UNESCO: tradisi Manas, komunitas Kirgiz di Xinjiang, pelantun Manaschi, konteks pertunjukan, dan variasi regional."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah Manas merupakan epos kepahlawanan yang memuat unsur legenda, ingatan komunitas, dan nilai budaya; detail narasinya tidak diperlakukan sebagai fakta sejarah yang seluruhnya terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "玛纳斯奇无伴奏演唱史诗",
+          "daerah": "新疆维吾尔自治区克孜勒苏柯尔克孜自治州等吉尔吉斯族聚居区 — pelantun menyanyikan epos tanpa iringan."
+        },
+        {
+          "kegiatan": "在社区聚会中讲唱玛纳斯",
+          "daerah": "新疆维吾尔自治区吉尔吉斯族社区 — pertunjukan pada pertemuan sosial."
+        },
+        {
+          "kegiatan": "在婚礼和葬礼等仪式中演唱",
+          "daerah": "新疆维吾尔自治区相关社区 — pelantunan dalam upacara komunitas yang dicatat UNESCO."
+        },
+        {
+          "kegiatan": "举办玛纳斯史诗专场演出",
+          "daerah": "新疆维吾尔自治区 — pertunjukan khusus epos."
+        },
+        {
+          "kegiatan": "向年轻一代传授史诗",
+          "daerah": "新疆维吾尔自治区吉尔吉斯族社区 — pewarisan tradisi kepada generasi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Epos ini berfungsi sebagai sarana menyampaikan nilai sosial, pengetahuan, dan ingatan budaya kepada generasi berikutnya; penekanan tiap versi tidak selalu sama.",
+      "variasi_daerah": "UNESCO menegaskan adanya banyak variasi regional. Entri ini berfokus pada komunitas Kirgiz di Xinjiang, sedangkan tradisi Manas juga dikenal di negara-negara Asia Tengah lain dengan konteks dan praktik yang tidak identik."
+    }
+  ]
+}
