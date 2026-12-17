@@ -772,3 +772,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - File batch dibuat dan dikoreksi satu kali untuk memastikan FT-525 tetap memiliki tepat 24 field; kemudian diperiksa kembali dari branch aktif. Log pekerjaan diperbarui pada branch yang sama.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 105 selesai dibuat dan diverifikasi di branch kerja.**
+
+## 2026-12-17 — FT Batch 106 (FT-526–FT-530) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_106_hasil.json` berisi FT-526 藏戏; FT-527 中国皮影戏; FT-528 中国剪纸; FT-529 中国木活字印刷; dan FT-530 中国木拱桥传统营造技艺.
+- Sumber utama: UNESCO Intangible Cultural Heritage dan China Intangible Cultural Heritage. Uraian dibatasi pada cakupan dan komunitas yang didokumentasikan sumber.
+- Batas klaim: FT-526 tidak menyamaratakan ragam opera Tibet; FT-527 membedakan variasi bahan, figur, musik, dan gaya daerah; FT-528 diperlakukan sebagai kategori luas dengan ragam lokal; FT-529 secara khusus membahas tradisi huruf lepas kayu Rui’an dan membedakannya dari cetak blok Dege; FT-530 mencatat perpindahan status UNESCO dari daftar pelindungan mendesak ke Daftar Representatif pada 2024.
+- Kelima entri merupakan tradisi seni, kerajinan, atau teknik konstruksi, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null. `makanan_khas` kosong karena sumber yang digunakan tidak menetapkan makanan khas khusus.
+- Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-526–FT-530; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema menggunakan taksonomi yang disetujui.
+- Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, seluruh contoh, dan seluruh kata kunci.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 106 selesai dibuat dan diverifikasi di branch kerja.**
