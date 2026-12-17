@@ -812,3 +812,13 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-pembuatan dan pengambilan ulang: JSON berhasil diparse; lima ID berurutan FT-541–FT-545; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi. Jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, semua contoh, dan semua kata kunci; tema menggunakan taksonomi 28 nilai pada prompt Bagian 3.
 - Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
 - Status: **Batch 109 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-17 — FT Batch 110 (FT-546–FT-550) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat FT/batch_110_hasil.json pada branch audit-bagian3-v1.6-penanggalan-festival berisi FT-546 珠算; FT-547 藏医药浴法; FT-548 送王船; FT-549 中国传统制茶技艺及习俗; dan FT-550 中医针灸.
+- Sumber primer utama adalah UNESCO Intangible Cultural Heritage: 珠算 (2013), 藏医药浴法 (2018), 送王船 (2020), teknik pengolahan teh (2022), serta akupunktur dan moksibusi (2010). Setiap entri mencantumkan tautan sumber UNESCO yang sesuai.
+- Batas klaim dijaga: FT-547 dan FT-550 dijelaskan sebagai warisan budaya/pengetahuan tradisional, bukan rekomendasi atau bukti khasiat klinis; FT-548 ditandai sebagai tradisi lintas Tiongkok–Malaysia yang berakar pada komunitas Minnan dan tanggal ritual tidak disamaratakan; FT-549 dibedakan dari FT-499 (贡茶 北苑) dan FT-470 (rumah teh Chengdu); FT-546 berfokus pada pengetahuan berhitung dengan sempoa.
+- Kelima unsur bukan festival dengan satu tanggal lunar baku; tanggal_lunar dan tanggal_masehi_kira_kira diisi null. makanan_khas kosong karena sumber primer yang digunakan tidak menetapkan sajian khusus sebagai bagian wajib.
+- Pemeriksaan struktur sebelum unggah: lima ID berurutan FT-546–FT-550; setiap entri memiliki tepat 24 field umum, tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; tema dipilih dari taksonomi resmi Bagian 3.
+- Tidak ada perubahan pada main, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo mandarin_app.
+- Status: file batch dibuat pada cabang kerja; verifikasi pasca-unggah dilakukan setelah log diperbarui.
