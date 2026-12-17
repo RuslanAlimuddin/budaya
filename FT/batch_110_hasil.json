@@ -1,0 +1,441 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-546",
+      "kategori": "FT",
+      "hanzi": "珠算",
+      "hanzi_tradisional": "珠算",
+      "pinyin": "zhū suàn",
+      "arti_harfiah": "perhitungan dengan sempoa",
+      "makna": "Pengetahuan dan praktik berhitung menggunakan sempoa Tiongkok (算盘, suànpán), termasuk gerakan manik-manik, rumus lisan, dan strategi perhitungan mental. Tradisi ini merupakan keterampilan matematika praktis yang diwariskan melalui pengajaran dan latihan.",
+      "asal_usul": "Sempoa berkembang dalam sejarah perdagangan, administrasi, dan pendidikan Tiongkok. Bentuk dan metode penggunaannya disempurnakan dalam beberapa periode. UNESCO mencatat pengetahuan dan praktik 珠算 pada 2013; sumber tidak menetapkan satu pencipta tunggal.",
+      "contoh": [
+        {
+          "hanzi": "算盘可以帮助人们进行计算。",
+          "pinyin": "suàn pán kě yǐ bāng zhù rén men jìn xíng jì suàn",
+          "arti": "Sempoa dapat membantu orang melakukan perhitungan."
+        },
+        {
+          "hanzi": "老师教学生用口诀拨动算珠。",
+          "pinyin": "lǎo shī jiāo xué shēng yòng kǒu jué bō dòng suàn zhū",
+          "arti": "Guru mengajari murid menggunakan rumus lisan untuk menggerakkan manik-manik sempoa."
+        },
+        {
+          "hanzi": "熟练以后，有些计算可以在脑中完成。",
+          "pinyin": "shú liàn yǐ hòu yǒu xiē jì suàn kě yǐ zài nǎo zhōng wán chéng",
+          "arti": "Setelah terampil, sebagian perhitungan dapat diselesaikan dalam pikiran。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "算盘",
+          "pinyin": "suàn pán",
+          "id": "sempoa"
+        },
+        {
+          "hanzi": "算珠",
+          "pinyin": "suàn zhū",
+          "id": "manik-manik sempoa"
+        },
+        {
+          "hanzi": "口诀",
+          "pinyin": "kǒu jué",
+          "id": "rumus lisan"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan unsur ini pada 2013. Tradisi berhitung sempoa hidup melalui pendidikan, perkumpulan, demonstrasi, dan kompetisi. Teknik serta tingkat penggunaannya berbeda menurut komunitas.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-zhusuan-knowledge-and-practices-of-mathematical-calculation-through-the-abacus-00853"
+      ],
+      "sumber_ref": [
+        "UNESCO — Chinese Zhusuan"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Terdapat cerita populer yang menghubungkan sempoa dengan tokoh atau masa tertentu, tetapi sumber utama yang digunakan tidak menetapkan satu legenda penciptaan sebagai fakta; karena itu tidak dicantumkan kisah yang belum terverifikasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "算盘演示",
+          "daerah": "berbagai daerah di Tiongkok"
+        },
+        {
+          "kegiatan": "珠算教学",
+          "daerah": "sekolah dan lembaga pendidikan di berbagai daerah"
+        },
+        {
+          "kegiatan": "口诀练习",
+          "daerah": "komunitas pembelajar 珠算"
+        },
+        {
+          "kegiatan": "珠算比赛",
+          "daerah": "kegiatan pendidikan dan perkumpulan di berbagai daerah"
+        },
+        {
+          "kegiatan": "心算训练",
+          "daerah": "kelas dan kelompok latihan sempoa"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Praktik ini mencerminkan ketekunan, ketelitian, konsentrasi, dan pewarisan pengetahuan melalui latihan berulang.",
+      "variasi_daerah": "Teknik, istilah, dan bentuk pengajaran dapat berbeda antaraliran dan wilayah; prinsip dasarnya tetap penggunaan manik-manik pada batang sempoa."
+    },
+    {
+      "id": "FT-547",
+      "kategori": "FT",
+      "hanzi": "藏医药浴法",
+      "hanzi_tradisional": "藏医药浴法",
+      "pinyin": "zàng yī yào yù fǎ",
+      "arti_harfiah": "metode mandi pengobatan tradisional Tibet",
+      "makna": "Tradisi mandi dalam sistem Sowa Rigpa, yaitu pengetahuan pengobatan tradisional Tibet. Praktik yang didokumentasikan mencakup penggunaan air panas alami atau ramuan tumbuhan, mandi atau berendam, serta penguapan. Entri ini menjelaskan warisan budaya, bukan membuktikan khasiat klinis atau memberi petunjuk pengobatan.",
+      "asal_usul": "Praktik ini tumbuh dalam lingkungan budaya Tibet dan terkait dengan Sowa Rigpa. UNESCO memasukkannya pada 2018 sebagai pengetahuan dan praktik terkait kehidupan, kesehatan, pencegahan penyakit, dan perawatan di kalangan masyarakat Tibet di Tiongkok. Pengakuan warisan budaya tidak sama dengan pengesahan medis atas setiap klaim khasiat.",
+      "contoh": [
+        {
+          "hanzi": "藏医药浴法是传统文化的一部分。",
+          "pinyin": "zàng yī yào yù fǎ shì chuán tǒng wén huà de yí bù fen",
+          "arti": "Metode mandi pengobatan Tibet merupakan bagian dari budaya tradisional."
+        },
+        {
+          "hanzi": "一些传统浴法使用草本材料。",
+          "pinyin": "yì xiē chuán tǒng yù fǎ shǐ yòng cǎo běn cái liào",
+          "arti": "Sejumlah metode mandi tradisional menggunakan bahan tumbuhan."
+        },
+        {
+          "hanzi": "不同地区的实践方式并不完全相同。",
+          "pinyin": "bù tóng dì qū de shí jiàn fāng shì bìng bù wán quán xiāng tóng",
+          "arti": "Praktik di berbagai daerah tidak sepenuhnya sama。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "藏医",
+          "pinyin": "zàng yī",
+          "id": "pengobatan tradisional Tibet"
+        },
+        {
+          "hanzi": "药浴",
+          "pinyin": "yào yù",
+          "id": "mandi dengan ramuan"
+        },
+        {
+          "hanzi": "草本",
+          "pinyin": "cǎo běn",
+          "id": "berbahan tumbuhan"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencatat unsur ini pada 2018. Klaim pencegahan atau penanganan penyakit dipahami sebagai bagian dari pengetahuan tradisional yang didokumentasikan, bukan kesimpulan uji klinis. Berbeda dari kebiasaan mandi air panas Fuzhou FT-494.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/lum-medicinal-bathing-of-sowa-rigpa-knowledge-and-practices-concerning-life-health-and-illness-prevention-and-treatment-among-the-tibetan-people-in-china-01386"
+      ],
+      "sumber_ref": [
+        "UNESCO — Lum medicinal bathing of Sowa Rigpa"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Pengetahuan ini diwariskan dalam komunitas melalui pengalaman, pengajaran, dan praktik tradisional; sumber utama tidak menetapkan legenda penciptaan tunggal.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "药浴知识传授",
+          "daerah": "komunitas Tibet di wilayah Himalaya Tiongkok"
+        },
+        {
+          "kegiatan": "草药材料辨识",
+          "daerah": "komunitas praktisi Sowa Rigpa"
+        },
+        {
+          "kegiatan": "温泉浴传统",
+          "daerah": "wilayah Tibet yang memiliki sumber air panas alami"
+        },
+        {
+          "kegiatan": "浴法示范",
+          "daerah": "komunitas dan pusat pelestarian pengetahuan Tibet"
+        },
+        {
+          "kegiatan": "传统医学学习",
+          "daerah": "lembaga dan komunitas Sowa Rigpa"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menampilkan hubungan manusia dengan alam, penghormatan pada pengetahuan leluhur, dan gagasan menjaga keseimbangan hidup dalam pandangan tradisional Tibet.",
+      "variasi_daerah": "Praktik bervariasi menurut lingkungan alam, bahan lokal, dan garis pewarisan komunitas; tidak tepat menyamaratakan satu formula atau tata cara."
+    },
+    {
+      "id": "FT-548",
+      "kategori": "FT",
+      "hanzi": "送王船",
+      "hanzi_tradisional": "送王船",
+      "pinyin": "sòng wáng chuán",
+      "arti_harfiah": "upacara mengantar kapal Wangchuan",
+      "makna": "Ritual komunitas pesisir untuk mengantar kapal ritual yang berkaitan dengan kepercayaan kepada 王爷 (Wángyé). Prosesi dapat mencakup penyambutan, arak-arakan, pertunjukan, doa, dan pelayaran atau pembakaran replika kapal sesuai tradisi setempat. UNESCO mengakui praktik lintas komunitas Tiongkok–Malaysia pada 2020.",
+      "asal_usul": "Tradisi ini berakar pada komunitas Minnan di pesisir Fujian dan menyebar melalui migrasi serta hubungan maritim ke Malaysia. Praktik dan penjadwalan ditentukan komunitas lokal; UNESCO menekankan dimensi ritual, sosial, dan keterhubungan manusia dengan samudra.",
+      "contoh": [
+        {
+          "hanzi": "送王船是沿海社区的重要传统仪式。",
+          "pinyin": "sòng wáng chuán shì yán hǎi shè qū de zhòng yào chuán tǒng yí shì",
+          "arti": "Mengantar kapal Wangchuan merupakan ritual tradisional penting bagi komunitas pesisir."
+        },
+        {
+          "hanzi": "仪式中常有巡游和民间表演。",
+          "pinyin": "yí shì zhōng cháng yǒu xún yóu hé mín jiān biǎo yǎn",
+          "arti": "Dalam ritual sering terdapat arak-arakan dan pertunjukan rakyat."
+        },
+        {
+          "hanzi": "各地举行仪式的时间由当地社区安排。",
+          "pinyin": "gè dì jǔ xíng yí shì de shí jiān yóu dāng dì shè qū ān pái",
+          "arti": "Waktu pelaksanaan ritual di setiap tempat diatur komunitas setempat。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "王船",
+          "pinyin": "wáng chuán",
+          "id": "kapal Wangchuan"
+        },
+        {
+          "hanzi": "王爷",
+          "pinyin": "wáng yé",
+          "id": "figur dewa dalam kepercayaan rakyat"
+        },
+        {
+          "hanzi": "巡境",
+          "pinyin": "xún jìng",
+          "id": "prosesi mengelilingi wilayah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "送王船 tercatat UNESCO pada 2020 sebagai warisan bersama Tiongkok dan Malaysia. Waktu upacara dipilih menurut kalender dan keputusan komunitas; tidak ada satu hari lunar universal. Tradisi ini berkaitan dengan kepercayaan 王爷 dan berbeda dari penghormatan kepada Mazu pada FT-138.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/ong-chun-wangchuan-wangkang-ceremony-rituals-and-related-practices-for-maintaining-the-sustainable-connection-between-man-and-the-ocean-01608"
+      ],
+      "sumber_ref": [
+        "UNESCO — Ong Chun/Wangchuan/Wangkang ceremony"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer di sejumlah komunitas mengaitkan kapal ritual dengan pengantaran roh atau wabah menjauh dari permukiman; rincian narasi berbeda menurut tempat dan bukan satu catatan sejarah pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "迎王仪式",
+          "daerah": "komunitas Minnan di pesisir Fujian"
+        },
+        {
+          "kegiatan": "王船巡游",
+          "daerah": "Xiamen dan Quanzhou, Fujian"
+        },
+        {
+          "kegiatan": "王船制作",
+          "daerah": "komunitas pembuat kapal ritual di Fujian dan Malaysia"
+        },
+        {
+          "kegiatan": "民俗表演",
+          "daerah": "komunitas penyelenggara di Fujian dan Malaysia"
+        },
+        {
+          "kegiatan": "送王船仪式",
+          "daerah": "komunitas pesisir Fujian serta komunitas terkait di Malaysia"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual ini mengungkapkan rasa hormat terhadap laut, ingatan kolektif, solidaritas komunitas, dan harapan keselamatan dalam kehidupan maritim.",
+      "variasi_daerah": "Tradisi berasal dari lingkungan Minnan tetapi berkembang dalam komunitas pesisir Tiongkok dan Malaysia. Bentuk kapal, prosesi, figur yang dihormati, dan jadwal berbeda menurut komunitas."
+    },
+    {
+      "id": "FT-549",
+      "kategori": "FT",
+      "hanzi": "中国传统制茶技艺及习俗",
+      "hanzi_tradisional": "中国传统制茶技艺及习俗",
+      "pinyin": "zhōng guó chuán tǒng zhì chá jì yì jí xí sú",
+      "arti_harfiah": "teknik dan kebiasaan tradisional pengolahan teh Tiongkok",
+      "makna": "Mencakup pengetahuan pengelolaan kebun teh, pemetikan daun, pengolahan tradisional, serta kebiasaan menyajikan dan berbagi teh. UNESCO mendokumentasikan ragam teh dan teknik yang berkembang dalam lingkungan ekologis serta budaya berbeda, termasuk teh hijau, kuning, gelap, putih, oolong, dan teh merah dalam klasifikasi Tiongkok.",
+      "asal_usul": "Pengolahan teh berkembang selama berabad-abad melalui pengetahuan petani, pengolah, pedagang, dan peminum teh. UNESCO memasukkan teknik pengolahan teh tradisional beserta praktik sosial terkait pada 2022. Entri ini membahas tradisi nasional, bukan menganggap semua daerah menggunakan teknik identik.",
+      "contoh": [
+        {
+          "hanzi": "采茶要根据茶树的生长情况进行。",
+          "pinyin": "cǎi chá yào gēn jù chá shù de shēng zhǎng qíng kuàng jìn xíng",
+          "arti": "Pemetikan teh dilakukan dengan memperhatikan kondisi pertumbuhan tanaman teh."
+        },
+        {
+          "hanzi": "不同茶类有不同的加工方法。",
+          "pinyin": "bù tóng chá lèi yǒu bù tóng de jiā gōng fāng fǎ",
+          "arti": "Jenis teh yang berbeda memiliki metode pengolahan yang berbeda."
+        },
+        {
+          "hanzi": "人们常以茶待客，也与亲友分享茶。",
+          "pinyin": "rén men cháng yǐ chá dài kè, yě yǔ qīn yǒu fēn xiǎng chá",
+          "arti": "Orang sering menyambut tamu dengan teh dan berbagi teh bersama kerabat serta teman。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "制茶",
+          "pinyin": "zhì chá",
+          "id": "pengolahan teh"
+        },
+        {
+          "hanzi": "采茶",
+          "pinyin": "cǎi chá",
+          "id": "pemetikan daun teh"
+        },
+        {
+          "hanzi": "茶俗",
+          "pinyin": "chá sú",
+          "id": "kebiasaan sosial minum teh"
+        }
+      ],
+      "tema": [
+        "alam",
+        "makanan",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencatat unsur ini pada 2022. Enam kelompok teh mengikuti pengelompokan dalam sumber UNESCO; 红茶 dalam klasifikasi Tiongkok berbeda penamaannya dari black tea pada sebagian sistem Barat. Tradisi ini lebih luas daripada teknik贡茶 北苑 FT-499 dan berbeda dari kebiasaan rumah teh Chengdu FT-470.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/traditional-tea-processing-techniques-and-associated-social-practices-in-china-01884"
+      ],
+      "sumber_ref": [
+        "UNESCO — Traditional tea processing techniques"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sejumlah cerita populer mengaitkan asal-usul teh dengan Kaisar Shennong, tetapi kisah itu merupakan legenda budaya, bukan bukti sejarah tentang satu penemu atau satu tanggal awal pengolahan teh.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "茶园管理",
+          "daerah": "kawasan penghasil teh di berbagai provinsi Tiongkok"
+        },
+        {
+          "kegiatan": "采茶",
+          "daerah": "perkebunan teh di Zhejiang, Fujian, Yunnan, Anhui, dan daerah penghasil lain"
+        },
+        {
+          "kegiatan": "传统制茶",
+          "daerah": "berbagai kawasan teh; teknik berbeda menurut jenis dan daerah"
+        },
+        {
+          "kegiatan": "茶艺展示",
+          "daerah": "rumah teh, pusat budaya, dan komunitas di berbagai daerah"
+        },
+        {
+          "kegiatan": "以茶待客",
+          "daerah": "komunitas keluarga dan sosial di seluruh Tiongkok dengan tata cara lokal"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pengolahan dan berbagi teh menghubungkan manusia dengan lingkungan, musim, keterampilan tangan, keramahan, dan hubungan sosial antargenerasi.",
+      "variasi_daerah": "Teknik berbeda menurut jenis teh dan wilayah; Longjing di Zhejiang, Tieguanyin di Fujian, dan Pu'er di Yunnan memiliki lingkungan serta tahapan khas."
+    },
+    {
+      "id": "FT-550",
+      "kategori": "FT",
+      "hanzi": "中医针灸",
+      "hanzi_tradisional": "中医针灸",
+      "pinyin": "zhōng yī zhēn jiǔ",
+      "arti_harfiah": "akupunktur dan moksibusi pengobatan tradisional Tiongkok",
+      "makna": "Mencakup 针刺 (zhēn cì), stimulasi menggunakan jarum, dan 艾灸 (ài jiǔ), praktik moksibusi menggunakan mugwort/艾草. Pengetahuan diwariskan melalui pengajaran, demonstrasi, praktik, dan pendidikan formal. Entri ini menjelaskan tradisi budaya dan sejarahnya, bukan diagnosis, prosedur, atau rekomendasi medis.",
+      "asal_usul": "Akupunktur dan moksibusi berkembang dalam tradisi pengobatan Tiongkok dan tercatat dalam literatur medis klasik. UNESCO memasukkan unsur ini pada 2010 dengan penekanan pada pengetahuan, keterampilan, pewarisan, dan praktik sosial. Pengakuan warisan budaya tidak membuktikan efektivitas klinis setiap indikasi atau metode.",
+      "contoh": [
+        {
+          "hanzi": "针灸是中国传统医学中的一种实践。",
+          "pinyin": "zhēn jiǔ shì zhōng guó chuán tǒng yī xué zhōng de yì zhǒng shí jiàn",
+          "arti": "Akupunktur dan moksibusi merupakan salah satu praktik dalam pengobatan tradisional Tiongkok."
+        },
+        {
+          "hanzi": "传统知识通过教学和实践传承。",
+          "pinyin": "chuán tǒng zhī shi tōng guò jiào xué hé shí jiàn chuán chéng",
+          "arti": "Pengetahuan tradisional diwariskan melalui pengajaran dan praktik."
+        },
+        {
+          "hanzi": "不同流派对理论和方法有不同解释。",
+          "pinyin": "bù tóng liú pài duì lǐ lùn hé fāng fǎ yǒu bù tóng jiě shì",
+          "arti": "Aliran berbeda memiliki penjelasan berbeda mengenai teori dan metode。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "针刺",
+          "pinyin": "zhēn cì",
+          "id": "praktik penusukan jarum"
+        },
+        {
+          "hanzi": "艾灸",
+          "pinyin": "ài jiǔ",
+          "id": "moksibusi dengan mugwort"
+        },
+        {
+          "hanzi": "经络",
+          "pinyin": "jīng luò",
+          "id": "meridian dalam teori tradisional"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "belajar",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencatat unsur ini pada 2010. Istilah dan teori seperti 经络 merupakan bagian dari kerangka konseptual pengobatan tradisional; uraian budaya ini tidak menyatakan bahwa teori tersebut identik dengan anatomi modern atau bahwa terapi tertentu cocok bagi semua orang.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/acupuncture-and-moxibustion-of-traditional-chinese-medicine-00425"
+      ],
+      "sumber_ref": [
+        "UNESCO — Acupuncture and moxibustion"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tradisi populer menghubungkan perkembangan akupunktur dengan tokoh legendaris dan kisah kuno; sumber utama tidak membuktikan satu pencipta tunggal, sehingga kisah tersebut tidak dinyatakan sebagai fakta sejarah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "针灸知识讲授",
+          "daerah": "lembaga pendidikan pengobatan tradisional di berbagai wilayah Tiongkok"
+        },
+        {
+          "kegiatan": "师徒传承",
+          "daerah": "komunitas praktisi dan jaringan guru-murid"
+        },
+        {
+          "kegiatan": "经典研读",
+          "daerah": "sekolah dan kelompok kajian pengobatan tradisional Tiongkok"
+        },
+        {
+          "kegiatan": "艾灸文化展示",
+          "daerah": "museum, pusat budaya, dan kegiatan edukasi"
+        },
+        {
+          "kegiatan": "传统医学交流",
+          "daerah": "forum pendidikan dan pertukaran budaya di berbagai daerah"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini mencerminkan sejarah pengetahuan tubuh, pewarisan keterampilan, serta hubungan antara teori, praktik, dan komunitas. Pemahaman budaya harus dibedakan dari penilaian medis modern atas keamanan dan efektivitas intervensi.",
+      "variasi_daerah": "Bentuk pengajaran, istilah, dan penekanan teori berbeda antaraliran dan daerah. Praktik ini berkembang pula di luar Tiongkok melalui pertukaran budaya; entri membatasi cakupan pada tradisi Tiongkok yang didaftarkan UNESCO."
+    }
+  ]
+}
