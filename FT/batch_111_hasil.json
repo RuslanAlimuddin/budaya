@@ -1,0 +1,482 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-551",
+      "kategori": "FT",
+      "hanzi": "中餐",
+      "hanzi_tradisional": "中餐",
+      "pinyin": "zhōng cān",
+      "arti_harfiah": "masakan Tiongkok",
+      "makna": "中餐 adalah sistem pengetahuan dan praktik masyarakat Tiongkok mengenai pemilihan, pengolahan, penggabungan, dan pemasakan bahan pangan, serta cara menikmati dan berbagi makanan. Cakupannya meliputi keterampilan pisau, pengasinan, fermentasi, pengeringan, menumis, mengukus, dan merebus perlahan, juga tata penyajian dan kebiasaan makan bersama. UNESCO menginskripsikannya pada 2026 sebagai warisan budaya takbenda, bukan satu hidangan atau teknik tunggal.",
+      "asal_usul": "Pengetahuan kuliner berkembang dari hubungan masyarakat dengan bahan pangan musiman, lingkungan, teknologi dapur, perdagangan, dan kebiasaan keluarga. Praktik memasak dan berbagi makanan diwariskan melalui rumah tangga, komunitas, serta pelatihan profesional. Pada 1 Desember 2026, unsur bernama “中餐——中国人关于食物烹饪及享用的知识和实践” masuk Daftar Representatif Warisan Budaya Takbenda Kemanusiaan UNESCO.",
+      "contoh": [
+        {
+          "hanzi": "中餐重视食材的新鲜和季节性。",
+          "pinyin": "zhōng cān zhòng shì shí cái de xīn xiān hé jì jié xìng",
+          "arti": "Masakan Tiongkok memperhatikan kesegaran dan sifat musiman bahan pangan."
+        },
+        {
+          "hanzi": "不同地区有不同的烹调方法。",
+          "pinyin": "bù tóng dì qū yǒu bù tóng de pēng tiáo fāng fǎ",
+          "arti": "Daerah berbeda memiliki metode memasak yang berbeda."
+        },
+        {
+          "hanzi": "家人常常一起准备和分享饭菜。",
+          "pinyin": "jiā rén cháng cháng yì qǐ zhǔn bèi hé fēn xiǎng fàn cài",
+          "arti": "Anggota keluarga sering menyiapkan dan berbagi hidangan bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "烹调",
+          "pinyin": "pēng tiáo",
+          "id": "teknik memasak"
+        },
+        {
+          "hanzi": "刀工",
+          "pinyin": "dāo gōng",
+          "id": "keterampilan mengolah bahan dengan pisau"
+        },
+        {
+          "hanzi": "五味调和",
+          "pinyin": "wǔ wèi tiáo hé",
+          "id": "harmoni lima rasa"
+        }
+      ],
+      "tema": [
+        "makanan",
+        "budaya_tradisi",
+        "keluarga"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO menginskripsikan 中餐 pada 2026. Unsur ini mencakup pengetahuan dan praktik luas, bukan daftar tertutup “delapan masakan” atau satu hidangan. Teknik 腌制 (pengasinan), 发酵 (fermentasi), 风干 (pengeringan), 炒 (menumis), 蒸 (mengukus), dan 炖 (merebus perlahan) disebut dalam dokumentasi nominasi. Hidangan di bawah hanya contoh regional, bukan daftar wajib.",
+      "catatan_bunyi": "Pelafalan 中餐 adalah zhōng cān; bedakan cān (nada pertama) dari chǎn. Istilah kuliner lain ditulis dengan pinyin bertanda nada.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-cuisine-knowledge-and-practices-of-the-chinese-people-regarding-the-preparation-and-enjoyment-of-food-02444",
+        "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/jiaodianxinwen/202612/t20261201_967823.html",
+        "https://english.www.gov.cn/news/202612/01/content_WS6b0ea034c6d00ca5f9a0eaf8.html"
+      ],
+      "sumber_ref": [
+        "UNESCO — Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food",
+        "Kementerian Kebudayaan dan Pariwisata Tiongkok — 中餐列入联合国教科文组织人类非物质文化遗产代表作名录",
+        "State Council of the PRC / Xinhua — Chinese cuisine enters UNESCO intangible cultural heritage list"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer mengaitkan pengetahuan kuliner kuno dengan kisah Shennong yang mencicipi tumbuhan; kisah ini merupakan legenda budaya dan bukan bukti bahwa satu tokoh menciptakan seluruh masakan Tiongkok.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "食材选择与搭配",
+          "daerah": "berbagai daerah di Tiongkok; bahan dipilih mengikuti musim dan lingkungan setempat"
+        },
+        {
+          "kegiatan": "刀工与备料",
+          "daerah": "dapur keluarga dan dapur profesional di berbagai daerah"
+        },
+        {
+          "kegiatan": "传统烹调技艺",
+          "daerah": "berbagai daerah; teknik memasak berbeda menurut tradisi lokal"
+        },
+        {
+          "kegiatan": "家宴与节庆宴席",
+          "daerah": "keluarga dan komunitas di berbagai daerah; termasuk jamuan pernikahan dan perayaan"
+        },
+        {
+          "kegiatan": "师徒传艺与家庭传承",
+          "daerah": "rumah tangga, sekolah kuliner, dan dapur profesional di berbagai daerah"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "饺子",
+          "pinyin": "jiǎo zi",
+          "id": "pangsit/dumpling Tiongkok",
+          "daerah": "Tiongkok utara; juga dimakan di wilayah lain"
+        },
+        {
+          "hanzi": "火锅",
+          "pinyin": "huǒ guō",
+          "id": "hot pot",
+          "daerah": "Sichuan dan Chongqing; terdapat ragam lokal di wilayah lain"
+        },
+        {
+          "hanzi": "北京烤鸭",
+          "pinyin": "běi jīng kǎo yā",
+          "id": "bebek panggang Beijing",
+          "daerah": "Beijing"
+        },
+        {
+          "hanzi": "麻婆豆腐",
+          "pinyin": "má pó dòu fu",
+          "id": "tahu Mapo",
+          "daerah": "Sichuan, khususnya Chengdu"
+        }
+      ],
+      "makna_filosofis": "Memasak dan makan bersama menegaskan hubungan keluarga, keramahan, keseimbangan rasa, penghormatan pada musim, serta pewarisan pengetahuan lintas generasi.",
+      "variasi_daerah": "Ragam kuliner berbeda menurut iklim, hasil pertanian, sejarah, etnis, dan kebiasaan lokal. Hidangan Beijing, Sichuan, Guangdong, Fujian, Xinjiang, dan wilayah lain tidak mewakili satu pola rasa atau teknik yang seragam."
+    },
+    {
+      "id": "FT-552",
+      "kategori": "FT",
+      "hanzi": "苗绣",
+      "hanzi_tradisional": "苗绣",
+      "pinyin": "miáo xiù",
+      "arti_harfiah": "sulaman tradisional masyarakat Miao",
+      "makna": "苗绣 adalah tradisi sulaman masyarakat Miao yang menggunakan beragam tusuk, komposisi warna, dan motif pada pakaian serta perlengkapan tekstil. Motif dapat menggambarkan hewan, tumbuhan, serangga, dan bentuk geometris, sekaligus menyampaikan identitas komunitas dan ingatan sejarah. Entri ini menyoroti tradisi sulaman Miao, bukan seluruh teknik tekstil atau tenun Miao.",
+      "asal_usul": "Sulaman Miao berkembang dalam komunitas-komunitas Miao di beberapa wilayah Tiongkok. Salah satu pusat yang terdokumentasi adalah Taijiang, Prefektur Otonom Miao dan Dong Qiandongnan, Guizhou, terutama kawasan Shidong. 苗绣 tercantum dalam daftar proyek warisan budaya takbenda nasional Tiongkok; proyek Taijiang tercatat pada gelombang ketiga tahun 2011.",
+      "contoh": [
+        {
+          "hanzi": "苗绣是苗族服饰的重要组成部分。",
+          "pinyin": "miáo xiù shì miáo zú fú shì de zhòng yào zǔ chéng bù fen",
+          "arti": "Sulaman Miao merupakan bagian penting dari busana masyarakat Miao."
+        },
+        {
+          "hanzi": "绣娘用不同针法表现花鸟和动物。",
+          "pinyin": "xiù niáng yòng bù tóng zhēn fǎ biǎo xiàn huā niǎo hé dòng wù",
+          "arti": "Para penyulam menggunakan berbagai teknik tusuk untuk menggambarkan bunga, burung, dan hewan."
+        },
+        {
+          "hanzi": "每个地方的纹样和颜色都有自己的特点。",
+          "pinyin": "měi ge dì fang de wén yàng hé yán sè dōu yǒu zì jǐ de tè diǎn",
+          "arti": "Motif dan warna di setiap daerah memiliki ciri khasnya sendiri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "苗绣",
+          "pinyin": "miáo xiù",
+          "id": "sulaman Miao"
+        },
+        {
+          "hanzi": "针法",
+          "pinyin": "zhēn fǎ",
+          "id": "teknik tusuk sulam"
+        },
+        {
+          "hanzi": "纹样",
+          "pinyin": "wén yàng",
+          "id": "motif hias"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek 苗绣 Taijiang tercantum dalam daftar warisan budaya takbenda nasional Tiongkok. Sumber resmi menggambarkan sulaman sebagai bagian busana Miao dan menyebut motif yang berkaitan dengan sejarah migrasi. Sumber juga mencatat ragam teknik tusuk; daftar itu tidak berarti setiap komunitas memakai seluruh teknik yang sama. Berbeda dari sulaman Hakka FT-511.",
+      "catatan_bunyi": "Miáo xiù terdiri dari dua suku kata. Dalam pinyin, xiù memakai nada keempat; jangan tertukar dengan xiū (nada pertama).",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/13991",
+        "https://zwgk.mct.gov.cn/zfxxgkml/fwzwhyc/202012/t20201206_916812.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 苗绣, proyek nasional Taijiang",
+        "国务院 — daftar gelombang ketiga proyek warisan budaya takbenda nasional, proyek 苗绣 nomor 321"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda asal-usul 苗绣 yang dapat dipastikan berlaku bagi semua komunitas Miao. Cerita motif dan ingatan migrasi diwariskan dalam tradisi lokal; kisah tertentu harus diatribusikan pada komunitas yang menuturkannya, bukan digeneralisasi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选丝线与配色",
+          "daerah": "Taijiang, Guizhou"
+        },
+        {
+          "kegiatan": "刺绣练习",
+          "daerah": "Shidong, Taijiang, Guizhou"
+        },
+        {
+          "kegiatan": "制作节庆与日常服饰",
+          "daerah": "komunitas Miao di Taijiang, Guizhou"
+        },
+        {
+          "kegiatan": "准备嫁妆绣品",
+          "daerah": "komunitas Miao Taijiang; seperangkat sulaman mas kawin dapat memerlukan beberapa tahun"
+        },
+        {
+          "kegiatan": "展示传统纹样",
+          "daerah": "Taijiang dan komunitas Miao lain yang melestarikan sulaman"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Motif dan keterampilan sulam berfungsi sebagai penanda identitas, memori komunitas, kecakapan tangan, dan kesinambungan antargenerasi.",
+      "variasi_daerah": "苗绣 bukan satu gaya tunggal. Sumber resmi mencatat Taijiang serta proyek terkait di Kaili, Songtao, Xiangxi, Leishan, Jianhe, dan Huaxi; motif, jenis pakaian, serta teknik berbeda menurut komunitas. Uraian rinci di entri ini terutama merujuk pada tradisi Taijiang."
+    },
+    {
+      "id": "FT-553",
+      "kategori": "FT",
+      "hanzi": "赤水竹编",
+      "hanzi_tradisional": "赤水竹编",
+      "pinyin": "chì shuǐ zhú biān",
+      "arti_harfiah": "anyaman bambu Chishui",
+      "makna": "赤水竹编 adalah tradisi kerajinan menganyam bambu di Chishui, Guizhou. Perajin mengolah bambu menjadi bilah atau pita yang kemudian dianyam menjadi benda pakai maupun karya kerajinan. Tradisi ini memanfaatkan sumber daya bambu setempat dan keterampilan tangan yang diwariskan. Status yang didukung sumber adalah warisan budaya takbenda tingkat provinsi Guizhou, bukan pengakuan UNESCO atau daftar nasional.",
+      "asal_usul": "Chishui berada di barat laut Provinsi Guizhou dan memiliki kawasan hutan bambu yang luas. Tradisi 竹编 berkembang dalam konteks pemanfaatan bambu oleh masyarakat setempat. Pusat Internasional UNESCO untuk Kreativitas dan Pembangunan Berkelanjutan menyebut 赤水竹编 sebagai proyek warisan budaya takbenda tingkat provinsi dalam publikasi tahun 2024.",
+      "contoh": [
+        {
+          "hanzi": "赤水竹编利用当地丰富的竹资源。",
+          "pinyin": "chì shuǐ zhú biān lì yòng dāng dì fēng fù de zhú zī yuán",
+          "arti": "Anyaman bambu Chishui memanfaatkan sumber daya bambu setempat yang melimpah."
+        },
+        {
+          "hanzi": "工匠先把竹子加工成细竹篾。",
+          "pinyin": "gōng jiàng xiān bǎ zhú zi jiā gōng chéng xì zhú miè",
+          "arti": "Perajin terlebih dahulu mengolah bambu menjadi bilah-bilah tipis."
+        },
+        {
+          "hanzi": "竹编作品既实用，也有装饰价值。",
+          "pinyin": "zhú biān zuò pǐn jì shí yòng, yě yǒu zhuāng shì jià zhí",
+          "arti": "Karya anyaman bambu memiliki kegunaan sekaligus nilai dekoratif."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "竹编",
+          "pinyin": "zhú biān",
+          "id": "anyaman bambu"
+        },
+        {
+          "hanzi": "竹篾",
+          "pinyin": "zhú miè",
+          "id": "bilah bambu tipis"
+        },
+        {
+          "hanzi": "编织",
+          "pinyin": "biān zhī",
+          "id": "teknik menganyam"
+        }
+      ],
+      "tema": [
+        "alam",
+        "kerja",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Sumber Pusat Internasional UNESCO untuk Kreativitas dan Pembangunan Berkelanjutan menyebut 赤水竹编 sebagai warisan budaya takbenda tingkat provinsi. Sumber membedakan proyek ini dari 赤水独竹漂 yang berstatus nasional. Dokumentasi yang tersedia tidak merinci satu pola anyaman tunggal, sehingga entri ini tidak mengklaim teknik tertentu sebagai satu-satunya teknik Chishui.",
+      "catatan_bunyi": "Chì shuǐ zhú biān memiliki empat suku kata. Perhatikan kontras zh pada zhú dengan z biasa dalam pinyin.",
+      "sumber": [
+        "https://city.cri.cn/20240415/1f44c860-2d1e-f8b7-9d90-6c32852e1c6a.html",
+        "https://articles.unesco.org/sites/default/files/medias/fichiers/2024/04/1.2a%20final%20bamboo%20leaflet%20CN.pdf"
+      ],
+      "sumber_ref": [
+        "UNESCO International Centre for Creativity and Sustainable Development — publikasi tentang warisan bambu dan inovasi anyaman, 15 April 2024",
+        "UNESCO — Chinese bamboo intangible cultural heritage and bamboo weaving innovation knowledge atlas"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda penciptaan khusus 赤水竹编 yang dinyatakan oleh sumber yang digunakan. Asal-usulnya dijelaskan dalam konteks pemanfaatan bambu lokal dan keterampilan kerajinan yang berkembang di masyarakat Chishui.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选竹与备料",
+          "daerah": "Chishui, Guizhou"
+        },
+        {
+          "kegiatan": "剖竹与制篾",
+          "daerah": "komunitas perajin bambu di Chishui, Guizhou"
+        },
+        {
+          "kegiatan": "竹篾编织",
+          "daerah": "bengkel kerajinan dan rumah perajin di Chishui"
+        },
+        {
+          "kegiatan": "制作竹编器物",
+          "daerah": "Chishui, Guizhou; jenis benda mengikuti kebutuhan dan kreativitas perajin"
+        },
+        {
+          "kegiatan": "竹编展示与传习",
+          "daerah": "kegiatan pelestarian dan pengembangan kerajinan di Chishui"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kerajinan ini mencerminkan pemanfaatan sumber daya alam secara kreatif, ketekunan, keterampilan tangan, dan hubungan ekonomi-budaya masyarakat dengan lingkungan bambu.",
+      "variasi_daerah": "Entri ini dibatasi pada Chishui, Guizhou. Tidak boleh disamakan dengan anyaman bambu nasional dari wilayah lain seperti Dongyang, Qingshen, Shucheng, atau Ruichang; masing-masing memiliki sejarah dan ciri lokal sendiri."
+    },
+    {
+      "id": "FT-554",
+      "kategori": "FT",
+      "hanzi": "英歌",
+      "hanzi_tradisional": "英歌",
+      "pinyin": "yīng gē",
+      "arti_harfiah": "tari rakyat Yingge",
+      "makna": "英歌 adalah pertunjukan tari rakyat yang menggabungkan gerak kelompok, pola pukulan tongkat, irama genderang, serta unsur seni bela diri dan peran teatrikal. Dua cabang yang diakui dalam daftar nasional adalah 普宁英歌 dan 潮阳英歌, masing-masing terkait dengan wilayah Jieyang dan Shantou di Guangdong. Pertunjukan biasanya berlangsung dalam perayaan dan kegiatan komunitas, tetapi tidak memiliki satu tanggal tahunan yang seragam untuk seluruh kelompok.",
+      "asal_usul": "英歌 tercantum dalam daftar pertama proyek warisan budaya takbenda nasional Tiongkok pada 2006 dengan nama proyek payung 英歌 dan dua bentuk yang disebut eksplisit: 普宁英歌 serta 潮阳英歌. Sumber museum digital khusus Yingge menerangkan bahwa komunitas, garis perguruan, gaya irama, peran, dan bentuk pertunjukan dapat berbeda bahkan di antara kelompok dalam satu kota.",
+      "contoh": [
+        {
+          "hanzi": "英歌把舞蹈和武术动作结合起来。",
+          "pinyin": "yīng gē bǎ wǔ dǎo hé wǔ shù dòng zuò jié hé qǐ lái",
+          "arti": "Yingge menggabungkan tarian dengan gerakan seni bela diri."
+        },
+        {
+          "hanzi": "表演者随着锣鼓节奏挥动彩色木棒。",
+          "pinyin": "biǎo yǎn zhě suí zhe luó gǔ jié zòu huī dòng cǎi sè mù bàng",
+          "arti": "Para penampil mengayunkan tongkat kayu berwarna mengikuti irama gong dan genderang."
+        },
+        {
+          "hanzi": "普宁英歌和潮阳英歌各有自己的风格。",
+          "pinyin": "pǔ níng yīng gē hé cháo yáng yīng gē gè yǒu zì jǐ de fēng gé",
+          "arti": "Yingge Puning dan Yingge Chaoyang masing-masing memiliki gayanya sendiri."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "英歌",
+          "pinyin": "yīng gē",
+          "id": "tari Yingge"
+        },
+        {
+          "hanzi": "锣鼓",
+          "pinyin": "luó gǔ",
+          "id": "gong dan genderang"
+        },
+        {
+          "hanzi": "槌法",
+          "pinyin": "chuí fǎ",
+          "id": "pola teknik pukulan tongkat"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "budaya_tradisi",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "英歌 tercantum sebagai proyek nasional pada 2006, dengan dua bentuk dalam daftar resmi: 普宁英歌 dan 潮阳英歌. Sumber daerah menggambarkannya sebagai perpaduan tari, unsur 南拳 (seni bela diri selatan), dan ekspresi teatrikal. Jangan menggeneralisasi jumlah penari, tempo, susunan peran, atau pola formasi dari satu kelompok ke semua kelompok Yingge.",
+      "catatan_bunyi": "Yīng gē memiliki dua suku kata. Nada pertama pada yīng dan gē harus dipertahankan; istilah 潮阳 dibaca cháo yáng.",
+      "sumber": [
+        "https://zwgk.mct.gov.cn/zfxxgkml/fwzwhyc/202012/t20201206_916788.html",
+        "https://www.ihchina.cn/search_result/order/1/p/1116.html",
+        "https://yinggemus.cn/regions.html"
+      ],
+      "sumber_ref": [
+        "国务院 — daftar pertama proyek warisan budaya takbenda nasional, 英歌 (普宁英歌、潮阳英歌)",
+        "中国非物质文化遗产网 — keterangan 英歌 (潮阳英歌) dan 英歌 (普宁英歌)",
+        "英歌舞数字博物馆 — perbandingan variasi regional Yingge"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer menghubungkan beberapa pementasan dengan kisah para pahlawan Liangshan dalam novel 水浒传; sumber resmi menyajikannya sebagai salah satu penjelasan asal-usul yang beredar, bukan fakta sejarah tunggal yang telah dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "英歌队排练",
+          "daerah": "Puning, Jieyang, Guangdong"
+        },
+        {
+          "kegiatan": "锣鼓伴奏",
+          "daerah": "Chaoyang, Shantou, Guangdong; pola irama mengikuti kelompok setempat"
+        },
+        {
+          "kegiatan": "持棒起舞",
+          "daerah": "Puning dan Chaoyang, Guangdong; koreografi tidak seragam"
+        },
+        {
+          "kegiatan": "节庆巡演",
+          "daerah": "komunitas di Jieyang dan Shantou, Guangdong; waktu mengikuti agenda lokal"
+        },
+        {
+          "kegiatan": "英歌传习",
+          "daerah": "kelompok pewaris dan pusat pelestarian di Puning serta Chaoyang"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pertunjukan ini memperkuat identitas komunitas, keberanian, kerja sama, disiplin gerak, dan ingatan bersama melalui seni pertunjukan.",
+      "variasi_daerah": "普宁英歌 dan 潮阳英歌 adalah cabang yang berbeda. Tempo, formasi, jumlah pemain, karakter tokoh, dan gaya tongkat dapat bervariasi antarkelompok; variasi tersebut tidak boleh diratakan menjadi satu standar."
+    },
+    {
+      "id": "FT-555",
+      "kategori": "FT",
+      "hanzi": "福建木偶戏",
+      "hanzi_tradisional": "福建木偶戏",
+      "pinyin": "fú jiàn mù ǒu xì",
+      "arti_harfiah": "seni pertunjukan boneka Fujian",
+      "makna": "福建木偶戏 adalah seni pertunjukan tradisional di Provinsi Fujian yang terutama mencakup boneka tali dan boneka tangan. Tradisi ini memiliki teknik khusus dalam memainkan dan membuat boneka, repertoar cerita, serta iringan musik. Entri ini membahas seni pertunjukannya sekaligus strategi pewarisan generasi penerus yang diakui UNESCO pada 2012; strategi pelestarian tersebut bukan pengakuan bahwa semua bentuk teater boneka di Fujian identik.",
+      "asal_usul": "Komunitas, kelompok, dan pelaku seni Fujian merancang strategi 2008–2020 untuk menanggapi berkurangnya generasi muda yang mempelajari seni boneka dan lamanya masa latihan keterampilan. Pada 2012 UNESCO memilih “Strategy for training coming generations of Fujian puppetry practitioners” ke Register of Good Safeguarding Practices. Programnya menggabungkan magang, pendidikan formal, pelatihan profesional, materi ajar, tempat pertunjukan, dan kerja sama.",
+      "contoh": [
+        {
+          "hanzi": "福建木偶戏有提线木偶和掌中木偶等形式。",
+          "pinyin": "fú jiàn mù ǒu xì yǒu tí xiàn mù ǒu hé zhǎng zhōng mù ǒu děng xíng shì",
+          "arti": "Seni boneka Fujian memiliki bentuk seperti boneka tali dan boneka tangan."
+        },
+        {
+          "hanzi": "演员需要练习操纵木偶的技巧。",
+          "pinyin": "yǎn yuán xū yào liàn xí cāo zòng mù ǒu de jì qiǎo",
+          "arti": "Pemain perlu berlatih keterampilan mengendalikan boneka."
+        },
+        {
+          "hanzi": "师傅通过教学把传统技艺传给年轻人。",
+          "pinyin": "shī fu tōng guò jiào xué bǎ chuán tǒng jì yì chuán gěi nián qīng rén",
+          "arti": "Guru mewariskan keterampilan tradisional kepada generasi muda melalui pengajaran."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "提线木偶",
+          "pinyin": "tí xiàn mù ǒu",
+          "id": "boneka tali"
+        },
+        {
+          "hanzi": "掌中木偶",
+          "pinyin": "zhǎng zhōng mù ǒu",
+          "id": "boneka tangan"
+        },
+        {
+          "hanzi": "传承人",
+          "pinyin": "chuán chéng rén",
+          "id": "pewaris atau pelaku tradisi"
+        }
+      ],
+      "tema": [
+        "musik_lagu",
+        "belajar",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pada 2012 UNESCO memilih strategi pelatihan generasi penerus 福建木偶戏 ke Register of Good Safeguarding Practices. Ini adalah pengakuan atas program pelestarian, bukan pencantuman seni boneka Fujian sebagai satu unsur tunggal dalam Representative List. Bentuk utama yang disebut UNESCO adalah boneka tali dan boneka tangan; berbeda dari 中国皮影戏 FT-527 yang menggunakan bayangan pada layar.",
+      "catatan_bunyi": "Fú jiàn mù ǒu xì memiliki lima suku kata. Bedakan mù ǒu (boneka) dengan artikulasi kedua suku kata yang jelas; ǒu memakai nada ketiga.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/strategy-for-training-coming-generations-of-fujian-puppetry-practitioners-00624",
+        "https://ich.unesco.org/en/decisions/7.COM/9.1",
+        "https://zfgb.fujian.gov.cn/1016"
+      ],
+      "sumber_ref": [
+        "UNESCO — Strategy for training coming generations of Fujian puppetry practitioners",
+        "UNESCO — Decision 7.COM 9.1",
+        "Pemerintah Provinsi Fujian — keputusan penghargaan kepada unit pelaksana strategi pelatihan penerus Fujian puppetry"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda penciptaan 福建木偶戏 yang ditetapkan sumber utama. Repertoar pertunjukan dapat mengolah cerita sejarah, legenda, dan kisah rakyat; cerita panggung tertentu harus dibedakan dari sejarah perkembangan seni boneka itu sendiri.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "木偶制作",
+          "daerah": "Quanzhou, Zhangzhou, dan komunitas boneka Fujian lain yang terdokumentasi"
+        },
+        {
+          "kegiatan": "提线木偶操演",
+          "daerah": "kelompok pertunjukan boneka tali di Fujian"
+        },
+        {
+          "kegiatan": "掌中木偶表演",
+          "daerah": "kelompok pertunjukan boneka tangan di Fujian"
+        },
+        {
+          "kegiatan": "师徒传艺",
+          "daerah": "kelompok pewaris dan pelaku seni di Fujian"
+        },
+        {
+          "kegiatan": "木偶戏进校园",
+          "daerah": "sekolah, komunitas, dan lembaga pelatihan di Fujian"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Tradisi ini menekankan ketekunan, koordinasi tangan dan musik, kreativitas panggung, serta tanggung jawab komunitas untuk memastikan keterampilan tidak terputus antargenerasi.",
+      "variasi_daerah": "Fujian memiliki beragam pusat dan kelompok boneka, termasuk tradisi di Quanzhou, Zhangzhou, dan Jinjiang. Teknik manipulasi, bentuk boneka, repertoar, dan musik dapat berbeda menurut kelompok; tidak semua pertunjukan mengikuti satu gaya."
+    }
+  ]
+}
