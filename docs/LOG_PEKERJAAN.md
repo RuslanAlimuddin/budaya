@@ -869,3 +869,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi setelah unggah: JSON berhasil diparse; 5 ID berurutan; jumlah field, contoh, kata kunci, kegiatan, makanan, serta kesesuaian jumlah karakter Hanzi dan suku kata Pinyin lulus pemeriksaan mesin.
 - Commit file batch: `71fe9dd64214c73c4b7390e623792dfba10a727a`. Pemeriksaan mesin tidak menggantikan penilaian manual atas ketepatan bahasa, teknik, dan kecocokan sumber.
 - Tidak ada perubahan pada `main`, prompt resmi, batch terdahulu, register master, atau repo `mandarin_app`.
+
+
+## 2026-12-17 — Batch 115 FT-571–FT-575 dibuat
+- Dibuat `FT/batch_115_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival` setelah persetujuan pengguna.
+- FT-571 赣南客家围屋营造技艺 — teknik pembangunan rumah kepung Hakka Gannan, terutama Longnan, Jiangxi.
+- FT-572 永靖生铁冶铸技艺 — teknik pengecoran tradisional Yongjing, Gansu, dengan pasir Sungai Kuning untuk cetakan.
+- FT-573 鹤庆银器锻制技艺 — teknik pengolahan dan penempaan perak Heqing, terutama Desa Xinhua, Yunnan.
+- FT-574 小米醋酿造技艺 — teknik fermentasi cuka millet Xiangfen, Shanxi.
+- FT-575 泽雅屏纸制作技艺 — teknik pembuatan kertas bambu Zeya, Wenzhou, Zhejiang.
+- Setiap entri memiliki 24 field, 3 contoh, 3 kata kunci, 5 kegiatan berlokasi, dan 3 makanan khas daerah. Tanggal lunar dan tanggal Masehi diisi null karena entri merupakan tradisi kerajinan/teknik, bukan festival bertanggal.
+- Sumber utama: 中国非物质文化遗产网 (ihchina.cn); sumber pemerintah daerah digunakan untuk konteks tambahan FT-571 dan FT-572.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
