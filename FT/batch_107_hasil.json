@@ -1,0 +1,447 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-531",
+      "kategori": "FT",
+      "hanzi": "南音",
+      "hanzi_tradisional": "南音",
+      "pinyin": "nán yīn",
+      "arti_harfiah": "Musik Nanyin.",
+      "makna": "Seni pertunjukan musik tradisional yang berakar pada masyarakat Minnan di Fujian selatan dan komunitas Minnan perantauan. Repertoarnya mencakup musik instrumental, bagian vokal, serta balada yang dinyanyikan dengan dialek Quanzhou, diiringi instrumen seperti seruling dongxiao dan pipa.",
+      "asal_usul": "UNESCO menggambarkan Nanyin sebagai tradisi musik yang berpusat pada budaya Minnan di Fujian selatan. Tradisi ini juga hidup dalam komunitas Minnan di Asia Tenggara. Sumber tersebut menjelaskan kesinambungan repertoar dan praktiknya, bukan satu tanggal pendirian yang pasti.",
+      "contoh": [
+        {
+          "hanzi": "南音是闽南传统音乐。",
+          "pinyin": "nán yīn shì mǐn nán chuán tǒng yīn yuè",
+          "arti": "Nanyin adalah musik tradisional Minnan."
+        },
+        {
+          "hanzi": "乐师用洞箫和琵琶演奏。",
+          "pinyin": "yuè shī yòng dòng xiāo hé pí pá yǎn zòu",
+          "arti": "Pemusik memainkan dongxiao dan pipa."
+        },
+        {
+          "hanzi": "歌者用泉州方言演唱。",
+          "pinyin": "gē zhě yòng quán zhōu fāng yán yǎn chàng",
+          "arti": "Penyanyi melantunkan lagu dengan dialek Quanzhou."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "洞箫",
+          "pinyin": "dòng xiāo",
+          "arti": "seruling bambu vertikal"
+        },
+        {
+          "hanzi": "琵琶",
+          "pinyin": "pí pá",
+          "arti": "alat musik petik pipa"
+        },
+        {
+          "hanzi": "闽南",
+          "pinyin": "mǐn nán",
+          "arti": "wilayah dan budaya Minnan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Nanyin pada 2009. Uraiannya membedakan tiga komponen: musik instrumental, bagian yang melibatkan suara, dan balada yang diiringi ansambel serta dinyanyikan dalam dialek Quanzhou. Pertunjukan terdokumentasi dalam upacara musim semi dan gugur, pernikahan, pemakaman, serta perayaan; praktiknya tidak harus sama di setiap komunitas Minnan.",
+      "catatan_bunyi": "南音 nán yīn berarti 'musik selatan'. 闽南 Mǐnnán merujuk pada kawasan dan komunitas Minnan di Fujian selatan; 洞箫 dòngxiāo adalah seruling bambu yang dimainkan vertikal.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/nanyin-00199",
+        "https://ich.unesco.org/en/video/1189"
+      ],
+      "sumber_ref": [
+        "UNESCO: instrumen, tiga komponen musik, dialek Quanzhou, konteks sosial, dan pencantuman 2009.",
+        "UNESCO: dokumentasi audiovisual Nanyin."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak dicantumkan legenda pendirian tunggal. Penjelasan asal-usul dibatasi pada sejarah perkembangan tradisi musik Minnan sebagaimana didokumentasikan UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "演奏南音器乐曲",
+          "daerah": "福建省泉州市及闽南地区 — memainkan repertoar instrumental Nanyin."
+        },
+        {
+          "kegiatan": "演唱泉州方言曲词",
+          "daerah": "福建省泉州市 — menyanyikan balada dengan dialek Quanzhou."
+        },
+        {
+          "kegiatan": "春秋祭祀时演奏",
+          "daerah": "福建省闽南地区 — pertunjukan pada upacara musim semi dan gugur yang didokumentasikan UNESCO."
+        },
+        {
+          "kegiatan": "婚礼和丧礼中演奏",
+          "daerah": "福建省闽南社区 — pertunjukan dalam konteks pernikahan dan pemakaman."
+        },
+        {
+          "kegiatan": "在节庆和街市演出",
+          "daerah": "福建省泉州及闽南社区 — pertunjukan dalam perayaan, halaman rumah, pasar, atau jalan."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Nanyin menjadi sarana menjaga bahasa, puisi, dan ingatan musikal Minnan. Makna identitas komunitas dan hubungan dengan tanah leluhur terutama tampak pada praktik komunitas perantauan, sebagaimana dijelaskan UNESCO.",
+      "variasi_daerah": "Pusat tradisi yang didokumentasikan UNESCO berada di Quanzhou dan Fujian selatan. Komunitas Minnan di Asia Tenggara turut memeliharanya; susunan pemain, konteks acara, dan kebiasaan kelompok dapat bervariasi."
+    },
+    {
+      "id": "FT-532",
+      "kategori": "FT",
+      "hanzi": "太极拳",
+      "hanzi_tradisional": "太極拳",
+      "pinyin": "tài jí quán",
+      "arti_harfiah": "Tinju Taiji.",
+      "makna": "Praktik fisik tradisional yang menggunakan gerakan rileks dan melingkar, pengaturan napas, rangkaian gerakan, latihan dasar, serta latihan berpasangan tuishou atau 'mendorong tangan'. Berbagai aliran berkembang dengan nama keluarga atau guru yang mewariskan tradisinya.",
+      "asal_usul": "UNESCO mengaitkan asal Taijiquan yang didaftarkan dengan Wenxian, Provinsi Henan, pada pertengahan abad ke-17. Tradisi ini kemudian menyebar luas dan berkembang menjadi beberapa aliran. Klaim tersebut merujuk pada unsur warisan yang didaftarkan, bukan pernyataan bahwa semua praktik modern berasal dari satu garis tunggal.",
+      "contoh": [
+        {
+          "hanzi": "太极拳动作缓慢而连贯。",
+          "pinyin": "tài jí quán dòng zuò huǎn màn ér lián guàn",
+          "arti": "Gerakan Taijiquan lambat dan berkesinambungan."
+        },
+        {
+          "hanzi": "练习时要注意呼吸。",
+          "pinyin": "liàn xí shí yào zhù yì hū xī",
+          "arti": "Saat berlatih, kita perlu memperhatikan pernapasan."
+        },
+        {
+          "hanzi": "他们正在练习推手。",
+          "pinyin": "tā men zhèng zài liàn xí tuī shǒu",
+          "arti": "Mereka sedang berlatih tuishou."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "推手",
+          "pinyin": "tuī shǒu",
+          "arti": "latihan berpasangan mendorong tangan"
+        },
+        {
+          "hanzi": "套路",
+          "pinyin": "tào lù",
+          "arti": "rangkaian gerakan baku"
+        },
+        {
+          "hanzi": "师徒传承",
+          "pinyin": "shī tú chuán chéng",
+          "arti": "pewarisan guru dan murid"
+        }
+      ],
+      "tema": [
+        "kesehatan",
+        "budaya_tradisi",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Taijiquan pada 2020. Uraian resminya menyebut lima langkah (五步 wubu), delapan teknik (八法 bafa), rangkaian gerakan, latihan, dan tuishou. Praktik berkembang di berbagai komunitas dan kelompok etnis; tidak tepat menyamakan satu gaya dengan seluruh Taijiquan. Taijiquan bukan pengganti diagnosis atau perawatan medis.",
+      "catatan_bunyi": "太极拳 tài jí quán: 太极 (taiji) merujuk pada konsep kosmologis 'Taiji'; 拳 quán berarti tinju atau seni bela diri. 推手 tuī shǒu secara harfiah berarti 'mendorong tangan'.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/taijiquan-00424",
+        "https://ich.unesco.org/en/USL/tai-chi-and-taiji-quan-00424"
+      ],
+      "sumber_ref": [
+        "UNESCO: sejarah yang tercatat, ciri gerakan, latihan, aliran, dan pewarisan.",
+        "UNESCO: halaman daftar dan status pencantuman Taijiquan pada 2020."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Sejumlah cerita populer menghubungkan penciptaan Taijiquan dengan tokoh legendaris Zhang Sanfeng. Cerita tersebut tidak diperlakukan sebagai fakta sejarah; entri ini memakai keterangan asal-usul Wenxian yang dicatat UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "练习基本步法和手法",
+          "daerah": "河南省温县及各地太极拳社区 — melatih langkah dan teknik dasar."
+        },
+        {
+          "kegiatan": "练习太极拳套路",
+          "daerah": "河南省陈家沟及其他流派传承地 — berlatih rangkaian gerakan."
+        },
+        {
+          "kegiatan": "进行推手练习",
+          "daerah": "中国各地太极拳社群 — latihan berpasangan."
+        },
+        {
+          "kegiatan": "举行拜师仪式",
+          "daerah": "各地传统师徒传承社群 — upacara penerimaan murid dalam tradisi guru-murid."
+        },
+        {
+          "kegiatan": "在学校和社区开展教学",
+          "daerah": "中国各地学校、公园和社区 — pembelajaran di sekolah dan komunitas."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "UNESCO mengaitkan Taijiquan dengan gagasan yin-yang serta kesatuan manusia dan alam. Pemaknaan tersebut merupakan landasan budaya yang dijelaskan dalam pencatatan warisan, bukan klaim bahwa semua praktisi memiliki keyakinan atau tujuan yang identik.",
+      "variasi_daerah": "Terdapat aliran yang dinamai menurut keluarga atau guru, antara lain Chen, Yang, Wu, dan Sun. Bentuk gerakan, tempo, metode pengajaran, serta penekanan latihan berbeda antarsekolah."
+    },
+    {
+      "id": "FT-533",
+      "kategori": "FT",
+      "hanzi": "中国书法",
+      "hanzi_tradisional": "中國書法",
+      "pinyin": "zhōng guó shū fǎ",
+      "arti_harfiah": "Seni tulis Tiongkok.",
+      "makna": "Seni membentuk karakter Tionghoa dengan kuas dan tinta, yang memadukan keterbacaan tulisan dengan komposisi garis, ruang, ritme, dan ekspresi. Lima gaya utama yang disebut UNESCO adalah zhuan, li, cao, xing, dan kai.",
+      "asal_usul": "Kaligrafi berkembang bersama sejarah sistem tulisan Tionghoa, bahan tulis, kuas, dan praktik administrasi serta kesusastraan. Bentuk dan gaya berubah sepanjang dinasti; tidak ada satu masa atau tokoh tunggal yang dapat dianggap sebagai pencipta seluruh kaligrafi Tiongkok.",
+      "contoh": [
+        {
+          "hanzi": "中国书法讲究笔画。",
+          "pinyin": "zhōng guó shū fǎ jiǎng jiū bǐ huà",
+          "arti": "Kaligrafi Tiongkok memperhatikan goresan kuas."
+        },
+        {
+          "hanzi": "书法家用毛笔写字。",
+          "pinyin": "shū fǎ jiā yòng máo bǐ xiě zì",
+          "arti": "Kaligrafer menulis karakter dengan kuas."
+        },
+        {
+          "hanzi": "楷书的结构比较端正。",
+          "pinyin": "kǎi shū de jié gòu bǐ jiào duān zhèng",
+          "arti": "Struktur tulisan kaishu relatif tegak dan teratur."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "毛笔",
+          "pinyin": "máo bǐ",
+          "arti": "kuas tulis"
+        },
+        {
+          "hanzi": "笔画",
+          "pinyin": "bǐ huà",
+          "arti": "goresan karakter"
+        },
+        {
+          "hanzi": "楷书",
+          "pinyin": "kǎi shū",
+          "arti": "gaya tulisan reguler"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "budaya_tradisi",
+        "sifat_watak"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Chinese calligraphy pada 2009. Lima gaya yang disebut dalam uraian UNESCO adalah seal script (篆书), clerical script (隶书), cursive script (草书), running script (行书), dan regular script (楷书). Kaligrafi kini dipelajari oleh perajin profesional dan peminat, serta diajarkan di sekolah. Penamaan gaya dalam bahasa Indonesia di sini merupakan padanan penjelas, bukan nama aliran baru.",
+      "catatan_bunyi": "书法 shū fǎ berarti seni kaligrafi. 毛笔 máo bǐ adalah kuas berbulu untuk menulis; 篆、隶、草、行、楷 adalah nama lima gaya tulisan yang disebut UNESCO.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-calligraphy-00216"
+      ],
+      "sumber_ref": [
+        "UNESCO: lima gaya tulisan, penggunaan kuas, konteks sosial, pembelajaran, dan pencantuman 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda penciptaan tunggal. Sejarah kaligrafi dipahami sebagai perkembangan panjang praktik tulis dan seni karakter Tionghoa.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "临摹传统书法范本",
+          "daerah": "中国各地书法学习社群 — menyalin contoh karya kaligrafi klasik untuk belajar."
+        },
+        {
+          "kegiatan": "练习篆书和隶书",
+          "daerah": "中国各地书法学校与社团 — berlatih gaya zhuanshu dan lishu."
+        },
+        {
+          "kegiatan": "创作行书和楷书作品",
+          "daerah": "中国各地书法工作室 — membuat karya gaya xingshu dan kaishu."
+        },
+        {
+          "kegiatan": "参加书法展览",
+          "daerah": "中国各地美术馆和文化机构 — mengikuti pameran kaligrafi."
+        },
+        {
+          "kegiatan": "在学校教授毛笔书写",
+          "daerah": "中国各地学校 — mengajarkan penulisan dengan kuas."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Kaligrafi memberi ruang bagi pengendalian gerak, konsentrasi, dan ekspresi pribadi melalui tulisan. Nilai estetika dan tafsir karakter dapat berbeda menurut tradisi, karya, dan pembaca.",
+      "variasi_daerah": "Gaya kaligrafi dipengaruhi zaman, aliran, seniman, dan media. Perbedaan tampak pada struktur karakter, sapuan kuas, komposisi, serta pilihan gaya; lima gaya yang disebut UNESCO tidak menghapus variasi internal masing-masing."
+    },
+    {
+      "id": "FT-534",
+      "kategori": "FT",
+      "hanzi": "中国篆刻",
+      "hanzi_tradisional": "中國篆刻",
+      "pinyin": "zhōng guó zhuàn kè",
+      "arti_harfiah": "Seni ukir cap Tiongkok.",
+      "makna": "Seni merancang dan mengukir tulisan atau motif pada permukaan bahan cap, terutama batu. Rancangan digambar terlebih dahulu lalu diukir terbalik, sehingga ketika dicapkan menghasilkan tulisan yang terbaca. Seni ini memerlukan pemahaman kaligrafi sekaligus keterampilan mengukir presisi.",
+      "asal_usul": "Cap di Tiongkok pada awalnya digunakan sebagai tanda tangan atau lambang kewenangan, kemudian digunakan oleh berbagai lapisan masyarakat. Tradisi seni ukir cap berkembang menjadi bidang seni tersendiri; UNESCO menyoroti peran Xiling Seal Engravers’ Society di Zhejiang dalam pelestariannya.",
+      "contoh": [
+        {
+          "hanzi": "篆刻家先设计印稿。",
+          "pinyin": "zhuàn kè jiā xiān shè jì yìn gǎo",
+          "arti": "Seniman ukir cap terlebih dahulu merancang pola cap."
+        },
+        {
+          "hanzi": "工匠把文字反刻在石头上。",
+          "pinyin": "gōng jiàng bǎ wén zì fǎn kè zài shí tou shàng",
+          "arti": "Perajin mengukir tulisan secara terbalik pada batu."
+        },
+        {
+          "hanzi": "印章可以用于书画作品。",
+          "pinyin": "yìn zhāng kě yǐ yòng yú shū huà zuò pǐn",
+          "arti": "Cap dapat digunakan pada karya kaligrafi dan lukisan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "印章",
+          "pinyin": "yìn zhāng",
+          "arti": "cap atau stempel"
+        },
+        {
+          "hanzi": "印稿",
+          "pinyin": "yìn gǎo",
+          "arti": "rancangan pola cap"
+        },
+        {
+          "hanzi": "刻刀",
+          "pinyin": "kè dāo",
+          "arti": "pisau ukir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Art of Chinese Seal Engraving pada 2009. Proses yang dijelaskan mencakup membuat rancangan di atas kertas dan mengukirnya secara terbalik pada batu. Xiling Seal Engravers’ Society di Provinsi Zhejiang disebut sebagai lembaga penting pelestarian. Penggunaan cap resmi dan pribadi memiliki konteks yang berbeda.",
+      "catatan_bunyi": "篆刻 zhuàn kè berarti seni mengukir cap. 印稿 yìn gǎo adalah rancangan yang dipindahkan ke permukaan cap; 反刻 fǎn kè berarti mengukir dalam orientasi terbalik.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/art-of-chinese-seal-engraving-00217"
+      ],
+      "sumber_ref": [
+        "UNESCO: fungsi historis cap, proses rancangan dan ukiran terbalik, Xiling Seal Engravers’ Society, serta pencantuman 2009."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul. Keterangan sejarah dibatasi pada fungsi cap sebagai tanda tangan atau lambang kewenangan dan perkembangan seni ukir yang dijelaskan UNESCO.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "设计印章文字和构图",
+          "daerah": "浙江省杭州市西泠印社及各地篆刻社群 — merancang tulisan dan komposisi cap."
+        },
+        {
+          "kegiatan": "在纸上绘制印稿",
+          "daerah": "中国各地篆刻工作室 — menggambar rancangan pada kertas."
+        },
+        {
+          "kegiatan": "把印稿反刻在石面",
+          "daerah": "浙江省及各地篆刻传承社群 — mengukir rancangan secara terbalik pada batu."
+        },
+        {
+          "kegiatan": "钤印于书画作品",
+          "daerah": "中国各地书画创作与收藏场景 — membubuhkan cap pada karya kaligrafi dan lukisan."
+        },
+        {
+          "kegiatan": "举办篆刻展览和教学",
+          "daerah": "浙江省杭州市及中国各地文化机构 — menyelenggarakan pameran dan pembelajaran."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Cap dapat menjadi tanda identitas, kewenangan, dan penutup artistik pada karya. Dalam seni ukir, ruang kecil menuntut keseimbangan antara bentuk tulisan, ruang kosong, dan ketepatan tangan.",
+      "variasi_daerah": "Bentuk karakter, gaya ukiran, bahan cap, dan fungsi berbeda menurut zaman serta seniman. Xiling di Zhejiang merupakan pusat pelestarian penting, tetapi seni ukir cap tidak terbatas pada satu lembaga atau satu gaya."
+    },
+    {
+      "id": "FT-535",
+      "kategori": "FT",
+      "hanzi": "呼麦",
+      "hanzi_tradisional": "呼麥",
+      "pinyin": "hū mài",
+      "arti_harfiah": "Nyanyian tenggorokan (Khoomei).",
+      "makna": "Teknik nyanyian tradisional Mongolia yang memungkinkan satu penyanyi menghasilkan beberapa lapisan bunyi vokal sekaligus, termasuk nada dasar berkelanjutan dan nada harmonik yang terdengar seperti melodi tambahan. Teknik ini dipraktikkan oleh komunitas Mongolia, termasuk di Mongolia Dalam, Tiongkok.",
+      "asal_usul": "UNESCO mencatat tradisi Khoomei yang diajukan Tiongkok sebagai praktik komunitas Mongolia di beberapa negara, terutama Mongolia Dalam di Tiongkok utara, Mongolia barat, dan Republik Tuva di Rusia. Entri ini membatasi fokus pada unsur yang didaftarkan Tiongkok pada 2009, bukan unsur Khöömei yang didaftarkan Mongolia pada 2010.",
+      "contoh": [
+        {
+          "hanzi": "呼麦能产生多层声音。",
+          "pinyin": "hū mài néng chǎn shēng duō céng shēng yīn",
+          "arti": "Khoomei dapat menghasilkan beberapa lapisan suara."
+        },
+        {
+          "hanzi": "歌手用喉咙控制低音。",
+          "pinyin": "gē shǒu yòng hóu lóng kòng zhì dī yīn",
+          "arti": "Penyanyi mengendalikan nada rendah dengan tenggorokan."
+        },
+        {
+          "hanzi": "牧民在草原上唱呼麦。",
+          "pinyin": "mù mín zài cǎo yuán shàng chàng hū mài",
+          "arti": "Para penggembala menyanyikan Khoomei di padang rumput."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "喉音",
+          "pinyin": "hóu yīn",
+          "arti": "bunyi tenggorokan"
+        },
+        {
+          "hanzi": "泛音",
+          "pinyin": "fàn yīn",
+          "arti": "nada harmonik"
+        },
+        {
+          "hanzi": "蒙古族",
+          "pinyin": "měng gǔ zú",
+          "arti": "etnis Mongolia"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Mongolian art of singing: Khoomei (China) pada 2009. Satu penyanyi menghasilkan harmoni beberapa bagian suara, termasuk unsur nada rendah berkelanjutan dari tenggorokan. UNESCO menyebut praktik di komunitas Mongolia di Mongolia Dalam, Mongolia barat, dan Tuva. Jangan mencampurkannya dengan Mongolian traditional art of Khöömei yang didaftarkan Mongolia pada 2010: keduanya berkerabat, tetapi merupakan nominasi dan konteks negara yang berbeda.",
+      "catatan_bunyi": "呼麦 hū mài adalah sebutan Tionghoa untuk Khoomei. 喉音 hóu yīn berarti bunyi tenggorokan; 泛音 fàn yīn adalah nada harmonik yang muncul di atas nada dasar.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/mongolian-art-of-singing-khoomei-00210",
+        "https://ich.unesco.org/en/decisions/4.COM/13.19"
+      ],
+      "sumber_ref": [
+        "UNESCO: teknik vokal, komunitas di beberapa negara, konteks sosial, dan pencantuman China pada 2009.",
+        "UNESCO: keputusan 4.COM 13.19 yang memuat uraian nominasi Tiongkok."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "UNESCO mencatat hubungan lagu dengan penghormatan kepada alam, leluhur, dan pahlawan Mongolia. Entri ini tidak menetapkan satu legenda sebagai asal historis teknik Khoomei.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "在仪式场合演唱呼麦",
+          "daerah": "中国内蒙古自治区蒙古族社区 — menyanyikan Khoomei dalam upacara."
+        },
+        {
+          "kegiatan": "在赛马活动中演唱",
+          "daerah": "中国内蒙古自治区蒙古族社区 — pertunjukan dalam kegiatan pacuan kuda."
+        },
+        {
+          "kegiatan": "在摔跤和射箭活动中演唱",
+          "daerah": "中国内蒙古自治区蒙古族社区 — menyanyi dalam kegiatan gulat dan panahan tradisional."
+        },
+        {
+          "kegiatan": "在宴会和集体活动中演唱",
+          "daerah": "中国内蒙古自治区蒙古族社区 — pertunjukan dalam jamuan dan kegiatan kelompok."
+        },
+        {
+          "kegiatan": "向年轻歌者传授发声技巧",
+          "daerah": "中国内蒙古自治区蒙古族社区 — mewariskan teknik vokal kepada penyanyi muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Lirik dan konteks pertunjukan yang dicatat UNESCO mengungkapkan penghormatan kepada alam, leluhur, dan tokoh pahlawan. Makna tersebut merujuk pada tradisi komunitas yang terdokumentasi, bukan keyakinan seragam semua penyanyi.",
+      "variasi_daerah": "Khoomei dipraktikkan oleh komunitas Mongolia di Mongolia Dalam, Mongolia barat, dan Tuva. Teknik vokal, konteks pertunjukan, dan repertoar dapat berbeda; entri ini berfokus pada nominasi Tiongkok tahun 2009."
+    }
+  ]
+}
