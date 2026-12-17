@@ -1,0 +1,554 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-561",
+      "kategori": "FT",
+      "hanzi": "宜兴紫砂陶制作技艺",
+      "hanzi_tradisional": "宜興紫砂陶製作技藝",
+      "pinyin": "yí xīng zǐ shā táo zhì zuò jì yì",
+      "arti_harfiah": "teknik pembuatan tembikar tanah ungu Yixing",
+      "makna": "宜兴紫砂陶制作技艺 adalah tradisi pembuatan wadah keramik dari tanah liat ungu khas Yixing, terutama di 丁蜀镇. Bahan 紫砂 dipilih dan diolah menjadi lempung, lalu dibentuk secara manual dengan teknik seperti 拍身筒 (membentuk badan melalui pukulan alat) atau 镶身筒 (menyambung lembaran lempung). Setelah dirapikan dan dikeringkan, benda dibakar di kiln. Produk yang paling dikenal ialah teko dan perangkat minum teh, tetapi tradisi ini juga mencakup bentuk artistik lain.",
+      "asal_usul": "Sumber warisan budaya takbenda mendokumentasikan tradisi 紫砂 Yixing dan perkembangan kerajinannya pada masa Ming dan Qing. Pusat produksinya berada di 丁蜀镇, Yixing, Jiangsu. Entri ini merujuk pada proyek 宜兴紫砂陶制作技艺, bukan semua tembikar yang dipasarkan dengan nama Yixing.",
+      "contoh": [
+        {
+          "hanzi": "宜兴紫砂壶常用来泡茶",
+          "pinyin": "yí xīng zǐ shā hú cháng yòng lái pào chá",
+          "arti": "Teko tanah ungu Yixing sering digunakan untuk menyeduh teh."
+        },
+        {
+          "hanzi": "制壶师傅先挑选紫砂泥",
+          "pinyin": "zhì hú shī fu xiān tiāo xuǎn zǐ shā ní",
+          "arti": "Perajin teko terlebih dahulu memilih tanah liat ungu."
+        },
+        {
+          "hanzi": "手工成型需要长期练习",
+          "pinyin": "shǒu gōng chéng xíng xū yào cháng qī liàn xí",
+          "arti": "Pembentukan dengan tangan membutuhkan latihan jangka panjang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "紫砂泥",
+          "pinyin": "zǐ shā ní",
+          "id": "tanah liat ungu khas Yixing"
+        },
+        {
+          "hanzi": "拍身筒",
+          "pinyin": "pāi shēn tǒng",
+          "id": "teknik membentuk badan wadah dengan pukulan alat"
+        },
+        {
+          "hanzi": "镶身筒",
+          "pinyin": "xiāng shēn tǒng",
+          "id": "teknik menyambung lembaran lempung"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "usaha_ketekunan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi berpusat di 丁蜀镇, 宜兴市, 江苏省. 紫砂 merujuk pada bahan tanah liat khas, bukan satu warna yang seragam; warna hasil akhir dapat bervariasi. Tidak semua produk berlabel Yixing otomatis memakai bahan autentik atau dibuat dengan teknik tradisional.",
+      "catatan_bunyi": "Perhatikan nada ketiga pada zǐ dan nada pertama pada shā. Pada 紫砂壶, 壶 hú bernada kedua.",
+      "sumber": [
+        "https://www.ihchina.cn/ccr_detail/14261/",
+        "https://www.itaodu.cn/taste.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 宜兴紫砂陶制作技艺",
+        "氿城·陶都宜兴 — kuliner lokal Yixing"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan teknik ini. Uraian sejarah disampaikan sebagai riwayat kerajinan berdasarkan dokumentasi, bukan sebagai legenda atau fakta yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选并处理紫砂矿料",
+          "daerah": "丁蜀镇, 宜兴, 江苏"
+        },
+        {
+          "kegiatan": "练泥与陈腐",
+          "daerah": "丁蜀镇, 宜兴, 江苏"
+        },
+        {
+          "kegiatan": "拍身筒或镶身筒",
+          "daerah": "丁蜀镇, 宜兴, 江苏"
+        },
+        {
+          "kegiatan": "修坯并制作壶嘴壶把",
+          "daerah": "丁蜀镇, 宜兴, 江苏"
+        },
+        {
+          "kegiatan": "阴干后入窑烧制",
+          "daerah": "丁蜀镇, 宜兴, 江苏"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌米饭",
+          "pinyin": "wū mǐ fàn",
+          "id": "nasi ketan hitam musiman khas Yixing",
+          "daerah": "宜南山区, 宜兴, 江苏"
+        },
+        {
+          "hanzi": "和桥豆腐干",
+          "pinyin": "hé qiáo dòu fu gān",
+          "id": "tahu kering berbumbu khas Heqiao",
+          "daerah": "和桥镇, 宜兴, 江苏"
+        },
+        {
+          "hanzi": "徐舍小酥糖",
+          "pinyin": "xú shè xiǎo sū táng",
+          "id": "kue gula wijen berlapis yang renyah",
+          "daerah": "徐舍镇, 宜兴, 江苏"
+        }
+      ],
+      "makna_filosofis": "Pembuatan 紫砂陶 memperlihatkan hubungan antara pemahaman bahan, keterampilan tangan, dan fungsi benda sehari-hari. Keindahannya bergantung pada kesabaran menguasai proses teknis yang berulang.",
+      "variasi_daerah": "Entri ini khusus pada tradisi 紫砂 Yixing, terutama 丁蜀镇. Daerah lain juga memiliki tradisi teko dan keramik teh, tetapi bahan dan tekniknya tidak otomatis sama dengan 紫砂."
+    },
+    {
+      "id": "FT-562",
+      "kategori": "FT",
+      "hanzi": "景德镇手工制瓷技艺",
+      "hanzi_tradisional": "景德鎮手工製瓷技藝",
+      "pinyin": "jǐng dé zhèn shǒu gōng zhì cí jì yì",
+      "arti_harfiah": "teknik pembuatan porselen manual Jingdezhen",
+      "makna": "景德镇手工制瓷技艺 mencakup keterampilan tradisional membuat porselen Jingdezhen: mengolah bahan, membentuk dengan roda putar atau cetakan, memangkas badan dan kaki benda, mengeringkan, memberi glasir, mendekorasi, lalu membakar di kiln. Prosesnya melibatkan tahapan dan spesialisasi berbeda, dari benda pakai sehari-hari hingga karya seni. Istilah 手工 tidak berarti semua tahap dilakukan satu orang tanpa alat bantu.",
+      "asal_usul": "Jingdezhen telah menjadi pusat produksi keramik sejak masa dinasti awal; produksi porselen berkembang pada masa Song dan Yuan, lalu kota ini dikenal sebagai pusat porselen pada masa Ming dan Qing. Sumber resmi warisan budaya takbenda mencatat teknik pembuatan porselen tangan Jingdezhen sebagai proyek kerajinan tersendiri.",
+      "contoh": [
+        {
+          "hanzi": "景德镇以传统瓷器闻名",
+          "pinyin": "jǐng dé zhèn yǐ chuán tǒng cí qì wén míng",
+          "arti": "Jingdezhen terkenal karena porselen tradisionalnya."
+        },
+        {
+          "hanzi": "工匠用陶轮拉坯",
+          "pinyin": "gōng jiàng yòng táo lún lā pī",
+          "arti": "Perajin membentuk badan keramik dengan roda putar."
+        },
+        {
+          "hanzi": "瓷器烧成后才能检验",
+          "pinyin": "cí qì shāo chéng hòu cái néng jiǎn yàn",
+          "arti": "Porselen baru dapat diperiksa setelah selesai dibakar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "拉坯",
+          "pinyin": "lā pī",
+          "id": "membentuk badan keramik dengan roda putar"
+        },
+        {
+          "hanzi": "修坯",
+          "pinyin": "xiū pī",
+          "id": "merapikan badan keramik sebelum dibakar"
+        },
+        {
+          "hanzi": "施釉",
+          "pinyin": "shī yòu",
+          "id": "mengaplikasikan glasir"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "景德镇 berada di Jiangxi dan dikenal sebagai 瓷都, 'ibu kota porselen'. Makanan pada kolom terkait menggambarkan kuliner lokal, bukan hidangan ritual dalam proses pembuatan porselen.",
+      "catatan_bunyi": "景德镇 dibaca jǐng dé zhèn; nada ketiga, kedua, lalu keempat. Bedakan cí pada 瓷器 dari karakter lain yang memiliki ejaan pinyin sama.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14270/",
+        "https://jdz.gov.cn/zjcd/mljdz/",
+        "https://credit.jdz.gov.cn/cms/content/queryOfPreview.action?contentId=654"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 景德镇手工制瓷技艺",
+        "景德镇市人民政府 — kuliner khas Jingdezhen",
+        "信用中国（江西景德镇） — 碱水粑 dan 饺子粑"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan teknik ini. Uraian sejarah disampaikan sebagai riwayat kerajinan berdasarkan dokumentasi, bukan sebagai legenda atau fakta yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "淘洗和配制制瓷原料",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "kegiatan": "拉坯或模制成型",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "kegiatan": "修坯并晾坯",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "kegiatan": "施釉与绘制装饰",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "kegiatan": "装窑并控制烧成",
+          "daerah": "景德镇, 江西"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "碱水粑",
+          "pinyin": "jiǎn shuǐ bā",
+          "id": "kue beras air alkali yang biasanya diiris dan ditumis",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "hanzi": "饺子粑",
+          "pinyin": "jiǎo zi bā",
+          "id": "kue beras kukus berisi sayuran atau bahan gurih",
+          "daerah": "景德镇, 江西"
+        },
+        {
+          "hanzi": "景德镇冷粉",
+          "pinyin": "jǐng dé zhèn lěng fěn",
+          "id": "mi beras khas Jingdezhen dengan bumbu",
+          "daerah": "景德镇, 江西"
+        }
+      ],
+      "makna_filosofis": "Mutu porselen lahir dari ketelitian setiap tahap, mulai pemilihan bahan hingga pembakaran. Pembagian kerja dan pewarisan keterampilan menghubungkan keahlian individu dengan ekosistem perajin.",
+      "variasi_daerah": "Jingdezhen memiliki ragam bentuk, glasir, dan dekorasi. Tradisinya berbeda dari tembikar 紫砂 Yixing, porselen putih Dehua, dan keramik Cizhou."
+    },
+    {
+      "id": "FT-563",
+      "kategori": "FT",
+      "hanzi": "德化瓷烧制技艺",
+      "hanzi_tradisional": "德化瓷燒製技藝",
+      "pinyin": "dé huà cí shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran porselen Dehua",
+      "makna": "德化瓷烧制技艺 adalah tradisi porselen Dehua, Fujian, yang terkenal dengan porselen putih berwarna lembut dan sebutan 中国白. Kaolin lokal diolah menjadi massa keramik, dibentuk dengan tangan, cetakan, atau teknik tuang, kemudian dikeringkan, dirapikan, dan dibakar pada suhu tinggi. Tradisi ini menghasilkan benda pakai dan patung keramik; karya figuratif menuntut penguasaan bentuk, ekspresi, dan detail. Warna putihnya berkaitan dengan komposisi bahan dan pembakaran, bukan sekadar cat putih.",
+      "asal_usul": "Dehua berkembang sebagai pusat produksi keramik sejak masa Song dan Yuan, dengan perdagangan yang meluas pada periode berikutnya. Porselen putih Dehua memperoleh reputasi melalui bahan lokal dan hasil pembakaran khas; seni patung porselennya juga dikenal dalam sejarah keramik Tiongkok. Proyek 德化瓷烧制技艺 tercatat dalam sistem warisan budaya takbenda nasional.",
+      "contoh": [
+        {
+          "hanzi": "德化白瓷颜色温润",
+          "pinyin": "dé huà bái cí yán sè wēn rùn",
+          "arti": "Porselen putih Dehua memiliki warna yang lembut."
+        },
+        {
+          "hanzi": "工匠细心塑造人物面部",
+          "pinyin": "gōng jiàng xì xīn sù zào rén wù miàn bù",
+          "arti": "Perajin dengan teliti membentuk wajah figur manusia."
+        },
+        {
+          "hanzi": "高温烧制影响瓷器的质地",
+          "pinyin": "gāo wēn shāo zhì yǐng xiǎng cí qì de zhì dì",
+          "arti": "Pembakaran bersuhu tinggi memengaruhi tekstur porselen."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "中国白",
+          "pinyin": "zhōng guó bái",
+          "id": "sebutan reputasi porselen putih Dehua"
+        },
+        {
+          "hanzi": "高岭土",
+          "pinyin": "gāo lǐng tǔ",
+          "id": "kaolin, bahan mineral utama keramik"
+        },
+        {
+          "hanzi": "瓷塑",
+          "pinyin": "cí sù",
+          "id": "patung atau seni bentuk dari porselen"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "sifat_watak",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Dehua berada di Quanzhou, Fujian. 中国白 adalah sebutan reputasi porselen putih Dehua, bukan istilah bagi semua keramik putih Tiongkok. Makanan yang dicatat adalah kuliner Kabupaten Dehua, bukan bagian ritual pembuatan porselen.",
+      "catatan_bunyi": "德化 dibaca dé huà, nada kedua lalu keempat. Pada 高岭土 gāo lǐng tǔ, nada berturut-turut pertama, ketiga, ketiga.",
+      "sumber": [
+        "https://www.ihchina.cn/Article/Index/detail?id=14274",
+        "https://www.dehua.gov.cn/cydh/",
+        "https://www.dehua.gov.cn/cydh/lyxl/202204/t20220419_2718599.htm"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 德化瓷烧制技艺",
+        "德化县人民政府 — makanan khas Dehua",
+        "德化县人民政府 — rekomendasi kuliner lokal"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan teknik ini. Uraian sejarah disampaikan sebagai riwayat kerajinan berdasarkan dokumentasi, bukan sebagai legenda atau fakta yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采选并加工高岭土",
+          "daerah": "德化县, 泉州, 福建"
+        },
+        {
+          "kegiatan": "练泥并制备坯料",
+          "daerah": "德化县, 泉州, 福建"
+        },
+        {
+          "kegiatan": "手工塑形或模具成型",
+          "daerah": "德化县, 泉州, 福建"
+        },
+        {
+          "kegiatan": "修坯并施釉",
+          "daerah": "德化县, 泉州, 福建"
+        },
+        {
+          "kegiatan": "入窑高温烧制",
+          "daerah": "德化县, 泉州, 福建"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "茶油炒黑鸡",
+          "pinyin": "chá yóu chǎo hēi jī",
+          "id": "ayam hitam Dehua yang ditumis dengan minyak teh",
+          "daerah": "德化县, 泉州, 福建"
+        },
+        {
+          "hanzi": "水口鲶鱼",
+          "pinyin": "shuǐ kǒu nián yú",
+          "id": "hidangan ikan lele kawasan Shuikou",
+          "daerah": "水口镇, 德化, 福建"
+        },
+        {
+          "hanzi": "过饥草汤",
+          "pinyin": "guò jī cǎo tāng",
+          "id": "sup lokal berbahan tumbuhan guojicao",
+          "daerah": "德化县, 泉州, 福建"
+        }
+      ],
+      "makna_filosofis": "Porselen putih Dehua memperlihatkan keselarasan antara bahan, api, dan keterampilan pembentuk. Karya yang tampak sederhana dapat memerlukan pengendalian teknis dan kepekaan artistik tinggi.",
+      "variasi_daerah": "Dehua dikenal melalui porselen putih dan seni patung porselen. Jingdezhen memiliki ragam dekorasi berbeda, sedangkan Cizhou dikenal dengan dekorasi kontras seperti putih-hitam."
+    },
+    {
+      "id": "FT-564",
+      "kategori": "FT",
+      "hanzi": "磁州窑烧制技艺",
+      "hanzi_tradisional": "磁州窯燒製技藝",
+      "pinyin": "cí zhōu yáo shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran keramik kiln Cizhou",
+      "makna": "磁州窑烧制技艺 adalah tradisi keramik yang berpusat di Pengcheng, Distrik Fengfeng, Handan, serta kawasan Guantai di Kabupaten Ci, Hebei. Ciri pentingnya ialah penggunaan 化妆土, lapisan tanah liat putih sebagai dasar dekorasi, lalu hiasan melalui teknik gores, ukir, lukis, dan glasir. Motif 白地黑花 (hiasan hitam di atas dasar putih) dan 黑地白花 (hiasan putih di atas dasar hitam) mudah dikenali. Tradisi ini menggunakan bahan lokal dan menghasilkan peralatan rumah tangga maupun benda dekoratif.",
+      "asal_usul": "Sumber pemerintah Handan menyebut sistem kiln Cizhou mulai dibakar pada akhir masa Dinasti Utara dan berlanjut hingga kini; pusatnya berada di Pengcheng, Fengfeng, dan sekitar Guantai, Kabupaten Ci. Tradisi berkembang luas pada masa Song dan menjadi salah satu sistem keramik rakyat penting di Tiongkok utara.",
+      "contoh": [
+        {
+          "hanzi": "磁州窑以白地黑花著称",
+          "pinyin": "cí zhōu yáo yǐ bái dì hēi huā zhù chēng",
+          "arti": "Kiln Cizhou terkenal dengan hiasan hitam di atas dasar putih."
+        },
+        {
+          "hanzi": "工匠先在坯体上施化妆土",
+          "pinyin": "gōng jiàng xiān zài pī tǐ shàng shī huà zhuāng tǔ",
+          "arti": "Perajin mengoleskan lapisan tanah liat putih pada badan keramik."
+        },
+        {
+          "hanzi": "刻花和剔花需要控制力度",
+          "pinyin": "kè huā hé tī huā xū yào kòng zhì lì dù",
+          "arti": "Teknik ukir dan kerok motif membutuhkan kendali tekanan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "化妆土",
+          "pinyin": "huà zhuāng tǔ",
+          "id": "lapisan tanah liat putih untuk dasar dekorasi"
+        },
+        {
+          "hanzi": "白地黑花",
+          "pinyin": "bái dì hēi huā",
+          "id": "hiasan hitam pada latar putih"
+        },
+        {
+          "hanzi": "剔花",
+          "pinyin": "tī huā",
+          "id": "teknik mengerok permukaan untuk membentuk motif"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pusat kiln yang dijelaskan dokumen perlindungan budaya berada di 彭城镇, 峰峰矿区 dan 观台镇, 磁县. 磁州窑 merujuk pada sistem tradisi kiln yang lebih luas. Makanan dalam entri adalah kuliner kawasan, bukan sajian khusus dalam proses pembakaran.",
+      "catatan_bunyi": "磁州窑 dibaca cí zhōu yáo dengan nada kedua, pertama, dan kedua. Perhatikan bunyi zh pada zhōu.",
+      "sumber": [
+        "https://www.ihchina.cn/project_details/14273.html",
+        "https://www.hdrd.gov.cn/h-nd-9612.html",
+        "https://whly.hebei.gov.cn/c/2024-05-28/576594.html",
+        "https://yjzx.hdyz.edu.cn/info/1258/1851.htm"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 磁州窑烧制技艺",
+        "邯郸市人大常委会 — peraturan perlindungan budaya kiln Cizhou",
+        "河北省文化和旅游厅 — kuliner kawasan Fengfeng",
+        "邯郸幼儿师范高等专科学校 — kuliner Fengfeng"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan teknik ini. Uraian sejarah disampaikan sebagai riwayat kerajinan berdasarkan dokumentasi, bukan sebagai legenda atau fakta yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采集并处理当地陶土",
+          "daerah": "彭城镇, 峰峰矿区, 河北"
+        },
+        {
+          "kegiatan": "施用化妆土形成装饰底层",
+          "daerah": "彭城镇及观台镇, 河北"
+        },
+        {
+          "kegiatan": "剔花、刻花或划花",
+          "daerah": "磁州窑传统产区, 河北"
+        },
+        {
+          "kegiatan": "绘制白地黑花纹样",
+          "daerah": "彭城镇, 峰峰矿区, 河北"
+        },
+        {
+          "kegiatan": "装窑并控制烧成",
+          "daerah": "磁州窑传统产区, 河北"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "彭城三下锅",
+          "pinyin": "péng chéng sān xià guō",
+          "id": "hidangan tiga bahan daging dan tiga bahan sayur khas Pengcheng",
+          "daerah": "彭城镇, 峰峰矿区, 河北"
+        },
+        {
+          "hanzi": "和村熏肉",
+          "pinyin": "hé cūn xūn ròu",
+          "id": "daging asap khas Hecun",
+          "daerah": "和村镇, 峰峰矿区, 河北"
+        },
+        {
+          "hanzi": "鼓楼焖子",
+          "pinyin": "gǔ lóu mèn zi",
+          "id": "hidangan olahan pati khas Kabupaten Ci",
+          "daerah": "磁县, 邯郸, 河北"
+        }
+      ],
+      "makna_filosofis": "Keramik Cizhou menunjukkan kreativitas yang tumbuh dari bahan lokal dan kebutuhan masyarakat. Dekorasi ekspresif memperlihatkan bahwa benda pakai juga dapat menjadi media seni dan pencatatan kehidupan sosial.",
+      "variasi_daerah": "Pengcheng dan Guantai merupakan pusat utama yang disebut dalam dokumen perlindungan budaya. Bentuk dan dekorasi berbeda menurut lokasi kiln, periode, dan bengkel; keduanya terkait dalam tradisi Cizhou, tetapi bukan satu bengkel identik."
+    },
+    {
+      "id": "FT-565",
+      "kategori": "FT",
+      "hanzi": "唐三彩烧制技艺",
+      "hanzi_tradisional": "唐三彩燒製技藝",
+      "pinyin": "táng sān cǎi shāo zhì jì yì",
+      "arti_harfiah": "teknik pembakaran keramik glasir tiga warna Dinasti Tang",
+      "makna": "唐三彩烧制技艺 adalah teknik pembuatan keramik berlapis glasir timbal bersuhu relatif rendah yang berkembang pada masa Dinasti Tang. 三彩 berarti 'tiga warna', tetapi karya tidak selalu hanya memakai tiga warna; kuning, hijau, dan putih sering dijumpai bersama warna lain. Proses umumnya mencakup pembentukan badan, pembakaran awal, pengaplikasian glasir warna, lalu pembakaran glasir. Benda yang dihasilkan antara lain figur manusia, hewan, unta, kuda, dan perlengkapan makam. Istilah ini merujuk pada tradisi keramik historis Tang, bukan semua keramik warna masa kini.",
+      "asal_usul": "Keramik 唐三彩 berkembang pada masa Dinasti Tang (618–907), dengan temuan penting dari kawasan makam dan situs arkeologi di sekitar Luoyang serta Chang'an. Luoyang merupakan salah satu pusat penting temuan dan pelestarian tradisi tersebut. Proyek 唐三彩烧制技艺 dari Luoyang tercatat dalam daftar warisan budaya takbenda nasional.",
+      "contoh": [
+        {
+          "hanzi": "唐三彩常见黄绿白三色",
+          "pinyin": "táng sān cǎi cháng jiàn huáng lǜ bái sān sè",
+          "arti": "Keramik Tang sancai sering menampilkan warna kuning, hijau, dan putih."
+        },
+        {
+          "hanzi": "工匠先制作陶器坯体",
+          "pinyin": "gōng jiàng xiān zhì zuò táo qì pī tǐ",
+          "arti": "Perajin terlebih dahulu membuat badan keramik."
+        },
+        {
+          "hanzi": "彩釉烧成后呈现流动效果",
+          "pinyin": "cǎi yòu shāo chéng hòu chéng xiàn liú dòng xiào guǒ",
+          "arti": "Setelah glasir warna dibakar, permukaannya dapat memperlihatkan efek aliran."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "铅釉",
+          "pinyin": "qiān yòu",
+          "id": "glasir berbasis timbal"
+        },
+        {
+          "hanzi": "二次烧成",
+          "pinyin": "èr cì shāo chéng",
+          "id": "proses pembakaran dua tahap"
+        },
+        {
+          "hanzi": "随葬明器",
+          "pinyin": "suí zàng míng qì",
+          "id": "benda perlengkapan simbolis yang ditempatkan dalam makam"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "politik_sejarah",
+        "belajar"
+      ],
+      "tingkat": "menengah",
+      "catatan": "三彩 adalah sebutan konvensional, bukan ketentuan bahwa setiap benda harus memuat tepat tiga warna. Benda 唐三彩 banyak ditemukan dalam konteks pemakaman. Karena glasir tradisionalnya berbasis timbal, benda arkeologis dan replika dekoratif tidak boleh diasumsikan aman untuk wadah makanan atau minuman.",
+      "catatan_bunyi": "唐三彩 dibaca táng sān cǎi: nada kedua, pertama, ketiga. Pada 铅釉 qiān yòu, nada pertama diikuti nada keempat.",
+      "sumber": [
+        "https://www.ihchina.cn/ccr_detail/14450/",
+        "https://wui.nwupl.edu.cn/202302/wujun/food.html"
+      ],
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 唐三彩烧制技艺",
+        "洛阳旅游 — panduan kuliner lokal Luoyang"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada legenda asal-usul yang diperlukan untuk menjelaskan teknik ini. Uraian sejarah disampaikan sebagai riwayat kerajinan berdasarkan dokumentasi, bukan sebagai legenda atau fakta yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "塑造成型并修整陶坯",
+          "daerah": "洛阳及唐代三彩传统产区, 河南"
+        },
+        {
+          "kegiatan": "进行素烧",
+          "daerah": "洛阳, 河南"
+        },
+        {
+          "kegiatan": "施加不同颜色的铅釉",
+          "daerah": "洛阳, 河南"
+        },
+        {
+          "kegiatan": "再次入窑烧制彩釉",
+          "daerah": "洛阳, 河南"
+        },
+        {
+          "kegiatan": "制作人物、动物等陶塑器物",
+          "daerah": "洛阳, 河南"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "洛阳水席",
+          "pinyin": "luò yáng shuǐ xí",
+          "id": "jamuan tradisional Luoyang dengan rangkaian hidangan berkuah",
+          "daerah": "洛阳, 河南"
+        },
+        {
+          "hanzi": "洛阳牛肉汤",
+          "pinyin": "luò yáng niú ròu tāng",
+          "id": "sup daging sapi khas Luoyang",
+          "daerah": "洛阳, 河南"
+        },
+        {
+          "hanzi": "不翻汤",
+          "pinyin": "bù fān tāng",
+          "id": "sup Luoyang dengan lembaran adonan kacang hijau yang dimasak tanpa dibalik",
+          "daerah": "洛阳, 河南"
+        }
+      ],
+      "makna_filosofis": "唐三彩 merekam selera estetika dan praktik pemakaman masa Tang, sekaligus menunjukkan penguasaan bahan dan glasir. Benda-benda ini membantu memahami kehidupan material dan representasi sosial pada zamannya.",
+      "variasi_daerah": "Temuan 唐三彩 terdapat di beberapa wilayah Tiongkok, termasuk Luoyang dan kawasan bekas ibu kota Tang lainnya. Entri ini berfokus pada proyek teknik pembakaran yang dikaitkan dengan Luoyang; bentuk dan konteks temuan dapat berbeda menurut situs dan periode."
+    }
+  ]
+}
