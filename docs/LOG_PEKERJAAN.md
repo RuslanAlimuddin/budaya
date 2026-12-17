@@ -761,3 +761,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi bahasa: jumlah karakter Hanzi dan suku kata Pinyin cocok untuk judul, semua contoh, dan semua kata kunci.
 - Batas klaim dijaga: tradisi lisan tidak diperlakukan sebagai kronik sejarah; teknik Dege dibedakan dari cetak blok kayu Tibet secara umum; kerajinan kulit birch dan seladon Longquan dijelaskan dalam konteks daerahnya.
 - Batch dibuat pada cabang `audit-bagian3-v1.6-penanggalan-festival`; tidak ada perubahan pada `main`, prompt resmi, master registry, batch sebelumnya, atau repo `mandarin_app`.
+
+## 2026-12-17 — FT Batch 105 (FT-521–FT-525) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_105_hasil.json` berisi FT-521 西安鼓乐; FT-522 南京云锦织造技艺; FT-523 宣纸传统制作技艺; FT-524 热贡艺术; dan FT-525 玛纳斯.
+- Sumber utama: UNESCO Intangible Cultural Heritage untuk ansambel musik Xi’an, brokat Yunjin Nanjing, kertas Xuan, seni Regong, dan epos Manas; rujukan UNESCO mencatat kelima unsur pada 2009. Uraian kerajinan kulit birch tidak dipakai dalam batch ini.
+- Batas klaim dijaga: FT-521 membedakan musik duduk dan musik berjalan; FT-522 menjelaskan kerja dua operator alat tenun serta tahapan yang disebut UNESCO; FT-523 membatasi kertas Xuan pada tradisi Jing County dan bahan yang didokumentasikan UNESCO; FT-524 menyebut komunitas Tibet dan Tu serta jenis seni yang dijelaskan UNESCO; FT-525 membatasi cakupan pada tradisi Kirgiz yang didokumentasikan di Xinjiang dan membedakan epos dari kronik sejarah.
+- Kelima entri merupakan tradisi seni, kerajinan, atau epos, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` diisi null. `makanan_khas` kosong karena sumber yang digunakan tidak menetapkan makanan khas khusus untuk unsur budaya tersebut.
+- Validasi struktur pasca-pembuatan: JSON berhasil diparse; lima ID berurutan FT-521–FT-525; setiap entri memiliki tepat 24 field; masing-masing memiliki tiga contoh, tiga kata kunci, dan lima kegiatan/adat dengan lokasi; seluruh tema sesuai daftar 28 tema pada prompt Bagian 3.
+- Validasi bahasa: jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin untuk judul, semua contoh, dan semua kata kunci. Tidak ada makanan yang dicantumkan sehingga pemeriksaan pinyin makanan tidak berlaku.
+- File batch dibuat dan dikoreksi satu kali untuk memastikan FT-525 tetap memiliki tepat 24 field; kemudian diperiksa kembali dari branch aktif. Log pekerjaan diperbarui pada branch yang sama.
+- Tidak ada perubahan pada `main`, prompt resmi, daftar induk relasi, batch sebelumnya, atau repo `mandarin_app`.
+- Status: **Batch 105 selesai dibuat dan diverifikasi di branch kerja.**
