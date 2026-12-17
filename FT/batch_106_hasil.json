@@ -1,0 +1,451 @@
+{
+  "kategori": "FT",
+  "mode": "hasil",
+  "entri": [
+    {
+      "id": "FT-526",
+      "kategori": "FT",
+      "hanzi": "藏戏",
+      "hanzi_tradisional": "藏戲",
+      "pinyin": "zàng xì",
+      "arti_harfiah": "Opera Tibet.",
+      "makna": "Tradisi teater Tibet yang menggabungkan nyanyian, tari, dialog, penceritaan, gerak akrobatik, dan penggunaan topeng. Bentuk serta repertoarnya beragam menurut komunitas dan wilayah Tibet.",
+      "asal_usul": "Sumber warisan budaya Tiongkok mengaitkan perkembangan bentuk opera Tibet dengan abad ke-14 dan tokoh Thangtong Gyalpo. Hubungan tersebut merupakan riwayat tradisi yang dicatat sumber, bukan bukti bahwa seluruh bentuk opera Tibet bermula serentak pada satu waktu.",
+      "contoh": [
+        {
+          "hanzi": "藏戏融合歌舞和故事。",
+          "pinyin": "zàng xì róng hé gē wǔ hé gù shi",
+          "arti": "Opera Tibet memadukan nyanyian, tari, dan cerita."
+        },
+        {
+          "hanzi": "演员戴着面具表演。",
+          "pinyin": "yǎn yuán dài zhe miàn jù biǎo yǎn",
+          "arti": "Para pemain tampil dengan mengenakan topeng."
+        },
+        {
+          "hanzi": "村民一起观看藏戏。",
+          "pinyin": "cūn mín yì qǐ guān kàn zàng xì",
+          "arti": "Warga desa menonton opera Tibet bersama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "面具",
+          "pinyin": "miàn jù",
+          "arti": "topeng"
+        },
+        {
+          "hanzi": "歌舞",
+          "pinyin": "gē wǔ",
+          "arti": "nyanyian dan tari"
+        },
+        {
+          "hanzi": "戏班",
+          "pinyin": "xì bān",
+          "arti": "rombongan teater"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Tibetan opera pada 2009. Tradisi ini tersebar di berbagai komunitas Tibet; kostum, dialek, cerita, dan bentuk pementasan tidak seragam. Deskripsi ini tidak menganggap satu gaya sebagai representasi semua wilayah.",
+      "catatan_bunyi": "藏戏 zàng xì berarti opera Tibet. 藏 zàng di sini merujuk pada Tibet; 戏 xì berarti drama atau pertunjukan.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/tibetan-opera-00208?RL=00208",
+        "https://www.ihchina.cn/directory_details/11832"
+      ],
+      "sumber_ref": [
+        "UNESCO: unsur pertunjukan, pewarisan, dan pencantuman 2009.",
+        "China ICH: keterangan sejarah dan bentuk tradisi opera Tibet."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ada satu legenda pendirian tunggal yang dapat mewakili semua aliran. Kisah tokoh dan asal-usul tertentu harus dibaca sebagai riwayat tradisi setempat.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "戴面具演出",
+          "daerah": "西藏自治区及藏族聚居地区 — pementasan dengan topeng."
+        },
+        {
+          "kegiatan": "演唱传统唱腔",
+          "daerah": "西藏自治区 — membawakan pola nyanyian tradisional."
+        },
+        {
+          "kegiatan": "表演传统舞蹈",
+          "daerah": "西藏自治区及周边藏族社区 — menampilkan tari yang terkait dengan repertoar."
+        },
+        {
+          "kegiatan": "讲述历史和民间故事",
+          "daerah": "西藏自治区及藏族聚居地区 — menyampaikan kisah sejarah dan cerita rakyat."
+        },
+        {
+          "kegiatan": "师徒传授表演技艺",
+          "daerah": "西藏自治区 — pewarisan kemampuan melalui hubungan guru-murid."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pementasan menjadi ruang pewarisan ingatan, nilai komunitas, dan ekspresi artistik. Makna keagamaan maupun sosial berbeda menurut repertoar dan komunitas.",
+      "variasi_daerah": "Terdapat ragam opera Tibet di Tibet dan komunitas Tibet di wilayah lain, termasuk gaya, bahasa, kostum, serta cerita yang berbeda."
+    },
+    {
+      "id": "FT-527",
+      "kategori": "FT",
+      "hanzi": "中国皮影戏",
+      "hanzi_tradisional": "中國皮影戲",
+      "pinyin": "zhōng guó pí yǐng xì",
+      "arti_harfiah": "Wayang bayangan Tiongkok.",
+      "makna": "Seni pertunjukan yang menggerakkan figur pipih dari kulit atau bahan lain di belakang layar tembus cahaya. Gerak tokoh dipadukan dengan suara narator, nyanyian, dan musik; bentuk figur dan gaya musikal berbeda antardaerah.",
+      "asal_usul": "Wayang bayangan berkembang dalam sejarah pertunjukan rakyat Tiongkok selama berabad-abad. Cerita tentang asal mula pada masa Dinasti Han beredar dalam tradisi, tetapi tidak cukup untuk menetapkan satu tanggal kelahiran yang pasti bagi seluruh bentuknya.",
+      "contoh": [
+        {
+          "hanzi": "皮影戏在幕布后表演。",
+          "pinyin": "pí yǐng xì zài mù bù hòu biǎo yǎn",
+          "arti": "Wayang bayangan dipentaskan di belakang layar."
+        },
+        {
+          "hanzi": "艺人用竹竿操纵影人。",
+          "pinyin": "yì rén yòng zhú gān cāo zòng yǐng rén",
+          "arti": "Seniman menggerakkan figur wayang dengan tongkat bambu."
+        },
+        {
+          "hanzi": "锣鼓伴随着唱腔。",
+          "pinyin": "luó gǔ bàn suí zhe chàng qiāng",
+          "arti": "Gong dan genderang mengiringi nyanyian."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "影人",
+          "pinyin": "yǐng rén",
+          "arti": "figur wayang bayangan"
+        },
+        {
+          "hanzi": "幕布",
+          "pinyin": "mù bù",
+          "arti": "layar pertunjukan"
+        },
+        {
+          "hanzi": "操纵杆",
+          "pinyin": "cāo zòng gǎn",
+          "arti": "tongkat penggerak"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan Chinese shadow puppetry pada 2011. Figur dapat dibuat dari kulit atau kertas; bahan, teknik pewarnaan, ukuran tokoh, musik, dan repertoar bervariasi. Tidak semua kelompok menggunakan bahan dan gaya yang sama.",
+      "catatan_bunyi": "皮影戏 pí yǐng xì secara harfiah berarti pertunjukan bayangan kulit; istilah ini dipakai luas untuk seni wayang bayangan Tiongkok.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421",
+        "https://www.ihchina.cn/Article/Index/detail?id=11504"
+      ],
+      "sumber_ref": [
+        "UNESCO: bahan figur, teknik pertunjukan, pewarisan, dan pencantuman 2011.",
+        "China ICH: keterangan praktik dan transmisi tradisi wayang bayangan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Legenda asal-usul yang menghubungkan wayang bayangan dengan kisah istana Dinasti Han dikenal luas, tetapi tidak diperlakukan di sini sebagai kronologi sejarah yang telah terbukti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "雕刻皮影人物",
+          "daerah": "陕西省华县及其他传统皮影地区 — mengukir figur wayang."
+        },
+        {
+          "kegiatan": "操纵影人进行演出",
+          "daerah": "河北省唐山及其他传统皮影地区 — menggerakkan figur dalam pementasan."
+        },
+        {
+          "kegiatan": "演唱地方曲调",
+          "daerah": "陕西、河北、甘肃等地 — menyanyikan lagu sesuai tradisi lokal."
+        },
+        {
+          "kegiatan": "制作影窗和灯光",
+          "daerah": "各地皮影戏班 — menyiapkan layar dan pencahayaan."
+        },
+        {
+          "kegiatan": "师徒或家族传承技艺",
+          "daerah": "各地皮影戏社区 — mewariskan keterampilan melalui keluarga atau guru-murid."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Seni ini menunjukkan kerja kolektif antara pembuat figur, pemain, pemusik, dan pencerita; layar sederhana menjadi ruang untuk menghidupkan kisah komunitas.",
+      "variasi_daerah": "Gaya Shaanxi, Hebei, Gansu, dan daerah lain berbeda dalam bentuk figur, teknik gerak, dialek, musik pengiring, serta cerita."
+    },
+    {
+      "id": "FT-528",
+      "kategori": "FT",
+      "hanzi": "中国剪纸",
+      "hanzi_tradisional": "中國剪紙",
+      "pinyin": "zhōng guó jiǎn zhǐ",
+      "arti_harfiah": "Seni gunting kertas Tiongkok.",
+      "makna": "Seni memotong atau mengukir kertas menjadi pola dekoratif dan simbolik. Karya dipakai untuk menghias rumah, jendela, pintu, hadiah, dan kegiatan sosial; motif serta tekniknya beragam menurut daerah.",
+      "asal_usul": "Pemanfaatan kertas untuk seni hias berkembang setelah kertas dikenal luas di Tiongkok. Praktik剪纸 memiliki sejarah panjang, tetapi tanggal awal dan jalur perkembangan setiap gaya daerah tidak dapat disederhanakan menjadi satu asal tunggal.",
+      "contoh": [
+        {
+          "hanzi": "她用红纸剪花。",
+          "pinyin": "tā yòng hóng zhǐ jiǎn huā",
+          "arti": "Dia menggunting bunga dari kertas merah."
+        },
+        {
+          "hanzi": "窗户上贴着剪纸。",
+          "pinyin": "chuāng hu shàng tiē zhe jiǎn zhǐ",
+          "arti": "Seni gunting kertas ditempel di jendela."
+        },
+        {
+          "hanzi": "不同地方有不同图案。",
+          "pinyin": "bù tóng dì fang yǒu bù tóng tú àn",
+          "arti": "Tempat yang berbeda memiliki pola yang berbeda."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "红纸",
+          "pinyin": "hóng zhǐ",
+          "arti": "kertas merah"
+        },
+        {
+          "hanzi": "窗花",
+          "pinyin": "chuāng huā",
+          "arti": "hiasan kertas jendela"
+        },
+        {
+          "hanzi": "剪刀",
+          "pinyin": "jiǎn dāo",
+          "arti": "gunting"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "sifat_watak"
+      ],
+      "tingkat": "pemula",
+      "catatan": "UNESCO mencantumkan Chinese paper-cut pada 2009.剪纸 adalah kategori luas; karya utara dan selatan maupun komunitas lokal dapat berbeda pada simetri, warna, motif, bahan, dan cara memotong. Motif keberuntungan bukan makna universal untuk setiap karya.",
+      "catatan_bunyi": "剪纸 jiǎn zhǐ berarti seni memotong kertas. 窗花 chuāng huā adalah potongan kertas hias yang lazim ditempel pada jendela.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/chinese-paper-cut-00219",
+        "https://www.ihchina.cn/project_details/9489/"
+      ],
+      "sumber_ref": [
+        "UNESCO: fungsi sosial, variasi, dan pencantuman 2009.",
+        "China ICH: uraian proyek warisan budaya剪纸."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah rakyat dapat mengaitkan motif tertentu dengan harapan dan perlindungan, tetapi tidak ada satu legenda asal-usul yang terbukti berlaku bagi seluruh tradisi剪纸.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "剪制窗花",
+          "daerah": "陕西省、山西省等北方地区 — membuat hiasan kertas jendela."
+        },
+        {
+          "kegiatan": "制作节庆装饰",
+          "daerah": "河北省蔚县及其他地区 — membuat dekorasi perayaan."
+        },
+        {
+          "kegiatan": "剪出花鸟和人物图案",
+          "daerah": "江苏省扬州等地 — memotong pola bunga, burung, dan tokoh."
+        },
+        {
+          "kegiatan": "张贴红色剪纸",
+          "daerah": "中国各地家庭 — menempel karya kertas merah sebagai hiasan."
+        },
+        {
+          "kegiatan": "向儿童传授剪纸",
+          "daerah": "各地学校和文化活动场所 — mengajarkan teknik kepada anak-anak."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Motif tertentu menyampaikan harapan akan kebahagiaan, umur panjang, atau keharmonisan, tetapi tafsirnya bergantung pada simbol dan konteks pemakaian.",
+      "variasi_daerah": "Yuxian di Hebei dikenal dengan剪纸 berwarna dan teknik ukir; Shaanxi dan Shanxi memiliki tradisi potongan kertas yang kuat; Yangzhou memiliki gaya tersendiri. Contoh ini bukan daftar lengkap."
+    },
+    {
+      "id": "FT-529",
+      "kategori": "FT",
+      "hanzi": "中国木活字印刷",
+      "hanzi_tradisional": "中國木活字印刷",
+      "pinyin": "zhōng guó mù huó zì yìn shuā",
+      "arti_harfiah": "Percetakan huruf lepas kayu Tiongkok.",
+      "makna": "Teknik cetak yang menggunakan karakter kayu individual yang dapat disusun ulang untuk membentuk halaman. Praktik yang diakui UNESCO berpusat pada Rui’an, Zhejiang, terutama pencetakan silsilah keluarga; teknik ini berbeda dari cetak blok yang mengukir satu halaman utuh pada satu papan.",
+      "asal_usul": "Tradisi huruf lepas kayu di Rui’an dipertahankan oleh komunitas perajin dan keluarga yang mencetak silsilah. Sejarah percetakan huruf lepas Tiongkok lebih luas dan kompleks; entri ini secara khusus membahas praktik Rui’an yang didokumentasikan UNESCO.",
+      "contoh": [
+        {
+          "hanzi": "木活字可以重新排列。",
+          "pinyin": "mù huó zì kě yǐ chóng xīn pái liè",
+          "arti": "Huruf lepas kayu dapat disusun ulang."
+        },
+        {
+          "hanzi": "工匠把字模排成一页。",
+          "pinyin": "gōng jiàng bǎ zì mó pái chéng yí yè",
+          "arti": "Perajin menyusun cetakan huruf menjadi satu halaman."
+        },
+        {
+          "hanzi": "族谱记录家族的历史。",
+          "pinyin": "zú pǔ jì lù jiā zú de lì shǐ",
+          "arti": "Silsilah mencatat sejarah keluarga."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木活字",
+          "pinyin": "mù huó zì",
+          "arti": "huruf lepas kayu"
+        },
+        {
+          "hanzi": "排版",
+          "pinyin": "pái bǎn",
+          "arti": "penyusunan huruf"
+        },
+        {
+          "hanzi": "族谱",
+          "pinyin": "zú pǔ",
+          "arti": "silsilah keluarga"
+        }
+      ],
+      "tema": [
+        "belajar",
+        "keluarga",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO memasukkan wooden movable-type printing of China ke Daftar Warisan Budaya Takbenda yang Memerlukan Pelindungan Mendesak pada 2010. Fokus tradisi yang didokumentasikan adalah Rui’an, Zhejiang. Jangan samakan dengan teknik cetak blok kayu Dege (FT-519): pada cetak blok, teks/halaman diukir sebagai satu bidang; huruf lepas disusun dari karakter terpisah.",
+      "catatan_bunyi": "木活字 mù huó zì berarti huruf cetak kayu yang dapat dipindah; 印刷 yìn shuā berarti mencetak.",
+      "sumber": [
+        "https://ich.unesco.org/en/USL/wooden-movable-type-printing-of-china-00322",
+        "https://www.ihchina.cn/printing_overview.html"
+      ],
+      "sumber_ref": [
+        "UNESCO: tradisi Rui’an, teknik huruf lepas, silsilah, dan status 2010.",
+        "China ICH: gambaran tradisi percetakan Tiongkok."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak digunakan legenda asal-usul; fokus entri adalah praktik percetakan Rui’an yang tercatat dan upaya pewarisannya.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "雕刻木活字",
+          "daerah": "浙江省温州市瑞安市 — mengukir karakter kayu."
+        },
+        {
+          "kegiatan": "检字和拣字",
+          "daerah": "浙江省温州市瑞安市 — mencari dan memilih karakter yang diperlukan."
+        },
+        {
+          "kegiatan": "排列活字版面",
+          "daerah": "浙江省温州市瑞安市 — menyusun huruf menjadi halaman."
+        },
+        {
+          "kegiatan": "刷墨和拓印",
+          "daerah": "浙江省温州市瑞安市 — memberi tinta dan mencetak."
+        },
+        {
+          "kegiatan": "印制宗族族谱",
+          "daerah": "浙江省温州市瑞安市 — mencetak silsilah keluarga."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Karakter yang dapat disusun ulang memperlihatkan hubungan antara keterampilan tangan, ketelitian, dan pemeliharaan ingatan keluarga lintas generasi.",
+      "variasi_daerah": "Entri ini terbatas pada tradisi Rui’an di Zhejiang. Teknik huruf lepas kayu di tempat lain dapat berbeda dalam bentuk karakter, alat, tata kerja, dan tujuan cetaknya."
+    },
+    {
+      "id": "FT-530",
+      "kategori": "FT",
+      "hanzi": "中国木拱桥传统营造技艺",
+      "hanzi_tradisional": "中國木拱橋傳統營造技藝",
+      "pinyin": "zhōng guó mù gǒng qiáo chuán tǒng yíng zào jì yì",
+      "arti_harfiah": "Teknik pembangunan tradisional jembatan lengkung kayu Tiongkok.",
+      "makna": "Pengetahuan dan praktik membangun jembatan lengkung kayu tradisional dengan sistem susunan balok saling mengunci (编梁) dan sambungan pasak-tanggam (榫卯). Tradisi yang diakui terutama ditemukan di komunitas Fujian dan Zhejiang.",
+      "asal_usul": "Jembatan kayu lengkung berkembang sebagai teknologi lokal untuk menyeberangi sungai dan menghubungkan permukiman. Teknik dan sejarah setiap jembatan berbeda; pengetahuan diwariskan oleh tukang kayu dan komunitas setempat.",
+      "contoh": [
+        {
+          "hanzi": "木拱桥横跨小河。",
+          "pinyin": "mù gǒng qiáo héng kuà xiǎo hé",
+          "arti": "Jembatan lengkung kayu membentang di atas sungai kecil."
+        },
+        {
+          "hanzi": "工匠用榫卯连接木材。",
+          "pinyin": "gōng jiàng yòng sǔn mǎo lián jiē mù cái",
+          "arti": "Perajin menyambungkan kayu dengan teknik pasak dan tanggam."
+        },
+        {
+          "hanzi": "村民一起保护古桥。",
+          "pinyin": "cūn mín yì qǐ bǎo hù gǔ qiáo",
+          "arti": "Warga desa bersama-sama melindungi jembatan tua."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "木拱桥",
+          "pinyin": "mù gǒng qiáo",
+          "arti": "jembatan lengkung kayu"
+        },
+        {
+          "hanzi": "编梁",
+          "pinyin": "biān liáng",
+          "arti": "susunan balok saling mengunci"
+        },
+        {
+          "hanzi": "榫卯",
+          "pinyin": "sǔn mǎo",
+          "arti": "sambungan pasak dan tanggam"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "menengah",
+      "catatan": "UNESCO mencantumkan tradisi desain dan praktik pembangunan jembatan lengkung kayu Tiongkok pada 2009 dalam daftar pelindungan mendesak, lalu memindahkannya ke Daftar Representatif pada 2024. Teknik utama mencakup 编梁 dan 榫卯; istilah teknis ini tidak berarti semua jembatan kayu di Tiongkok dibangun dengan bentuk identik.",
+      "catatan_bunyi": "木拱桥 mù gǒng qiáo berarti jembatan lengkung kayu. 榫卯 sǔn mǎo adalah sistem sambungan kayu berupa tonjolan dan lubang yang saling mengunci.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/traditional-design-and-practices-for-building-chinese-wooden-arch-bridges-02156",
+        "https://www.ihchina.cn/mugongqiao.html"
+      ],
+      "sumber_ref": [
+        "UNESCO: teknik konstruksi, komunitas pewaris, dan perubahan status 2024.",
+        "China ICH: gambaran teknik dan distribusi jembatan kayu lengkung."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah lokal tentang pendiri jembatan dapat berbeda antardesa. Tidak ada satu legenda yang digunakan sebagai penjelasan sejarah umum untuk seluruh tradisi.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择和加工木材",
+          "daerah": "福建省寿宁县及其他传统村落 — memilih dan mengolah kayu."
+        },
+        {
+          "kegiatan": "编梁搭建拱架",
+          "daerah": "福建省屏南县及其他传统村落 — menyusun balok untuk membentuk rangka lengkung."
+        },
+        {
+          "kegiatan": "使用榫卯连接构件",
+          "daerah": "浙江省庆元县及福建省传统木拱桥社区 — menyambungkan bagian kayu."
+        },
+        {
+          "kegiatan": "维修和加固古桥",
+          "daerah": "福建省、浙江省木拱桥村落 — merawat dan memperkuat jembatan lama."
+        },
+        {
+          "kegiatan": "向年轻工匠传授技艺",
+          "daerah": "福建省、浙江省相关社区 — mewariskan teknik kepada perajin muda."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Pembangunan jembatan mencerminkan pengetahuan ekologis dan kerja bersama: bahan lokal, kondisi sungai, keterampilan tukang, serta kebutuhan mobilitas masyarakat dipertimbangkan secara terpadu.",
+      "variasi_daerah": "Tradisi yang tercatat terutama berada di Fujian dan Zhejiang. Bentuk lengkung, susunan balok, ukuran, dan praktik perawatan dapat berbeda sesuai lokasi serta kondisi geografis."
+    }
+  ]
+}
