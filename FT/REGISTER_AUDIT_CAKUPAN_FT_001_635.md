@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.9 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.0 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -136,7 +136,7 @@ Konsolidasi ini menggunakan nama, makna, catatan, dan sumber_ref yang sudah terc
 | FT-082 | 壮族霜降节 | PERTAHANKAN | Festival panen Zhuang yang berlangsung dalam rangkaian waktu setelah istilah matahari 霜降. |
 | FT-083 | 仫佬族走坡节 | PERTAHANKAN | Perayaan sosial Mulao dengan pertemuan kaum muda dan nyanyian berbalasan. |
 | FT-084 | 土家年 | PERTAHANKAN | Tahun Baru tradisional Tujia dengan jamuan, kunjungan, dan kegiatan keluarga. |
-| FT-085 | 仡佬族吃虫节 | VERIFIKASI | Bentuknya dapat berupa praktik pertanian/makanan musiman dan bukti keberlanjutan serta struktur perayaannya belum cukup jelas. |
+| FT-085 | 仡佬族吃虫节 | KELUARKAN sementara | Sumber yang dapat ditelusuri justru mengidentifikasi 吃虫节/驱虫保苗节 sebagai tradisi 仫佬族, bukan bukti kuat untuk identitas 仡佬族 pada entri ini. Jangan mempertahankan atribusi etnis tanpa sumber Gelao yang independen. |
 | FT-086 | 塔吉克族引水节和播种节 | PERTAHANKAN bersyarat | Dua perayaan agraris komunal; pertahankan bila entri menjelaskan kegiatan bersama sebagai perayaan, bukan pekerjaan pertanian biasa. |
 | FT-087 | 热贡六月会 | PERTAHANKAN | Perayaan multi-hari lintas desa dengan ritual, tari, dan kegiatan komunal. |
 | FT-088 | 瑶族耍歌堂 | PERTAHANKAN | Festival Yao dengan penghormatan leluhur, nyanyian, tari, dan pertemuan sosial. |
@@ -150,7 +150,7 @@ Konsolidasi ini menggunakan nama, makna, catatan, dan sumber_ref yang sudah terc
 | FT-096 | 普米族转山会 | PERTAHANKAN | Pertemuan/perayaan ziarah gunung tahunan dengan kegiatan sosial dan olahraga. |
 | FT-097 | 羌族夬儒节 | PERTAHANKAN | Festival musim semi lokal Qiang dengan kegiatan ritual dan komunal yang memiliki tanggal perayaan berulang. |
 | FT-098 | 藏族雅敦节 | PERTAHANKAN | Perayaan musim panas Tibet selama beberapa hari dengan tenda, pertemuan, nyanyian, tari, dan olahraga. |
-| FT-099 | 藏族桑祭插箭节 | VERIFIKASI | Ritual gunung berulang dengan variasi desa; perlu dipastikan apakah struktur perayaan publik menjadi inti, bukan sekadar persembahan ritual. |
+| FT-099 | 藏族桑祭插箭节 | PERTAHANKAN bersyarat | Pemerintah Ruoergai menyebutnya sebagai 节 dan menjelaskan partisipasi warga desa, prosesi 插箭/煨桑, jamuan, pacuan kuda, menembak, gulat, serta kegiatan seni. Batasi pada komunitas Ruoergai dan jelaskan variasi kalender Tibet serta altar tiap desa/kelompok. |
 | FT-100 | 毛南族肥套 | KELUARKAN | Sumber batch menggambarkannya sebagai rangkaian ritual membayar nazar tanpa satu festival atau jadwal perayaan yang jelas; konsisten dengan batasan FT-369. |
 
 ### 4.0B FT-101–150 — keputusan cakupan individual
@@ -174,14 +174,14 @@ Keputusan ini dikonsolidasikan dari nama, makna, catatan, dan sumber_ref yang te
 | FT-113 | 水族洗澡节 | KELUARKAN sementara | Deskripsi lebih menonjolkan kebiasaan mandi dan berkumpul di mata air panas; struktur festival publik belum jelas. |
 | FT-114 | 仡佬族祭山节 | PERTAHANKAN bersyarat | Ritual gunung tahunan satu desa; hanya layak bila uraian menunjukkan partisipasi dan struktur perayaan komunal. |
 | FT-115 | 鄂温克族火神节 | PERTAHANKAN bersyarat | Perayaan komunitas untuk api; perlu membedakan perayaan publik dari penghormatan rumah tangga. |
-| FT-116 | 畲族招兵节 | VERIFIKASI | Ritual berkala setiap beberapa tahun; perlu bukti apakah bentuknya festival publik atau upacara ritual terbatas. |
+| FT-116 | 畲族招兵节 | PERTAHANKAN bersyarat | Sumber budaya resmi dan liputan lokal menggambarkan pertemuan komunal tiga hari, warga desa ikut serta, dan tradisi berulang tiap 2–5 tahun di komunitas She tertentu. Batasi pada desa-desa 凤凰山/粤东 yang terdokumentasi; jangan generalisasi ke semua masyarakat She. |
 | FT-117 | 仡佬族灯杆节 | PERTAHANKAN | Perayaan Gelao dengan tiang lampion, perkumpulan keluarga, dan permainan rakyat. |
 | FT-118 | 门巴族十二月新年 | PERTAHANKAN | Perayaan Tahun Baru Monpa selama beberapa hari dengan jamuan dan kegiatan desa. |
 | FT-119 | 侗族斗牛节 | PERTAHANKAN | Festival Dong dengan pertandingan dan pertemuan antardesa sebagai kegiatan utama. |
 | FT-120 | 仡佬族拜树节 | PERTAHANKAN bersyarat | Bagian penghormatan pohon leluhur secara kolektif dapat masuk; praktik pohon keluarga tidak otomatis menjadi festival. |
 | FT-121 | 佤族新火节 | PERTAHANKAN | Perayaan Tahun Baru Wa dengan pengambilan api baru dan kegiatan komunitas. |
 | FT-122 | 佤族播种节 | PERTAHANKAN | Perayaan awal musim tanam dengan kegiatan bersama, jamuan, nyanyian, dan tari. |
-| FT-123 | 纳西族祭天节 | VERIFIKASI | Identitas utamanya ritual penghormatan langit; perlu bukti bahwa bentuk yang dimaksud merupakan festival komunal, bukan upacara ritual mandiri. |
+| FT-123 | 纳西族祭天节 | KELUARKAN sementara | Sumber etnografis menjelaskan upacara dilakukan per keluarga/kelompok garis keturunan di tempat祭天, pada musim semi dan gugur; ini adalah ritus Dongba kelompok kekerabatan, bukan festival publik atau perayaan komunal terbuka yang teridentifikasi. |
 | FT-124 | 纳西族棒棒会 | PERTAHANKAN | Pasar tradisional tahunan yang menjadi pertemuan publik dan penanda siklus musim tanam. |
 | FT-125 | 彝族插花节 | PERTAHANKAN | Festival Yi dengan bunga, penghormatan leluhur, doa panen, nyanyian, dan tarian. |
 | FT-126 | 傣族关门节 | PERTAHANKAN | Perayaan kalender Dai yang menandai awal masa retret Buddhis dan mengatur siklus sosial komunitas. |
@@ -195,7 +195,7 @@ Keputusan ini dikonsolidasikan dari nama, makna, catatan, dan sumber_ref yang te
 | FT-134 | 布朗族桑康节 | PERTAHANKAN | Perayaan Tahun Baru Blang dengan kunjungan, jamuan, kegiatan desa, dan seni. |
 | FT-135 | 彝族花脸节 | PERTAHANKAN | Festival Yi dengan tradisi mengoles wajah dan kegiatan sosial serta seni. |
 | FT-136 | 都江堰放水节 | PERTAHANKAN | Festival tahunan pembukaan aliran air setelah pemeliharaan sistem irigasi. |
-| FT-137 | 祭孔大典 | VERIFIKASI | Upacara penghormatan Konfusius tahunan; perlu memastikan cakupan sebagai festival publik, bukan hanya upacara seremonial. |
+| FT-137 | 祭孔大典 | PERTAHANKAN bersyarat | Upacara tahunan di Qufu merupakan kegiatan inti 中国国际孔子文化节, melibatkan perwakilan berbagai kalangan, publikasi/siaran lintas lembaga, serta rangkaian budaya publik. Entri harus dibatasi sebagai upacara peringatan publik di Qufu dalam konteks festival budaya, bukan menyebut semua 祭孔 di seluruh Tiongkok sebagai satu festival seragam. |
 | FT-138 | 妈祖祭典 | PERTAHANKAN bersyarat | Perayaan hari kelahiran Mazu hanya dipertahankan bila entri mencakup partisipasi publik/pilgrimage, bukan tata persembahan saja. |
 | FT-139 | 太昊伏羲祭典 | PERTAHANKAN bersyarat | Peringatan budaya tahunan dapat masuk bila kegiatan publik dan partisipasi masyarakat menjadi bagian inti. |
 | FT-140 | 女娲祭典 | PERTAHANKAN | Perayaan ritual yang disertai periode kunjungan peziarah dan 庙会, sehingga memiliki struktur pertemuan publik. |
@@ -300,7 +300,7 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 | FT-232 | 立春 | PERTAHANKAN bersyarat | Jangan jadikan istilah matahari sebagai festival. Pertahankan hanya setelah fokus entri dibatasi pada tradisi 迎春 yang hidup dan terlokalisasi, seperti 九华立春祭 atau 班春劝农; jangan menggeneralisasi satu praktik ke seluruh Tiongkok. |
 | FT-233 | 二月二龙抬头 | PERTAHANKAN | Perayaan kalender tradisional. |
 | FT-234 | 腊日 | KELUARKAN | Sumber menjelaskan 腊日 sebagai ritual/節俗 akhir tahun kuno yang berubah menurut masa dan kemudian berpisah dari tradisi 腊八节; tidak terbukti sebagai festival tersendiri yang masih hidup. |
-| FT-235 | 观音诞 | VERIFIKASI | Sumber Pemerintah Distrik Huadu mengonfirmasi empat tanggal peringatan lokal, tetapi belum menjelaskan apakah terdapat perayaan publik/komunal yang terstruktur. Jangan menganggap kalender pemujaan sebagai festival tanpa bukti kegiatan bersama. |
+| FT-235 | 观音诞 | KELUARKAN sementara | Sumber Pemerintah Distrik Huadu hanya mengonfirmasi tanggal dan praktik penghormatan kepada Guanyin; belum ada bukti spesifik untuk entri ini tentang 庙会 atau perayaan publik terstruktur. Kegiatan庙会 di wilayah Guangzhou lain tidak boleh dipakai untuk menggeneralisasi Huadu. Dapat diajukan kembali bila ada sumber lokal yang jelas. |
 | FT-236–243 | — | PERTAHANKAN | Perayaan/observansi komunitas yang telah dikenali. |
 | FT-244 | 水族敬霞节 | KELUARKAN sementara | Ritual permohonan hujan/hasil pertanian; belum terbukti sebagai festival komunal berulang. |
 | FT-245 | 畲族打尘日 | PERTAHANKAN | Adat persiapan Tahun Baru yang terikat jelas pada perayaan. |
@@ -499,14 +499,16 @@ Daftar lengkap 60 ID harus tetap dipertahankan sebagai satu kelompok keputusan d
 - **FT-334 迎城隍 — PERTAHANKAN bersyarat.** Sumber resmi menyebut kegiatan tahunan pada bulan 1, 2, dan 10 lunar di berbagai komunitas Xi'an, berupa prosesi dan perayaan kepercayaan publik berskala luas. Jadwal bervariasi antarkuil dan wilayah. Sumber: https://www.ihchina.cn/Article/Index/detail?id=15176.
 - **FT-412 歌会（瑞云四月八） — PERTAHANKAN.** Sumber resmi mengidentifikasi kegiatan sebagai節俗 penting masyarakat She yang berlangsung setiap tahun pada tanggal 8 bulan 4 lunar, dengan 赛歌会 dan 火头旺 serta nyanyian dan tarian komunal. Sumber: https://www.ihchina.cn/project_details/15292/.
 
-## 5. Kasus verifikasi yang masih terbuka
+## 5. Penyelesaian kasus verifikasi dan catatan sumber
 
-Kasus berikut jangan diputuskan hanya berdasarkan nama atau label ritual:
-- FT-232: pastikan entri final hanya membahas praktik 迎春 yang hidup, bukan definisi 节气.
-- FT-235: perlu bukti tambahan tentang struktur perayaan publik/komunal, bukan sekadar tanggal pemujaan.
-- Kasus lain yang ditandai sementara pada tabel di atas.
+Pemeriksaan lanjutan atas sumber_ref batch dan sumber pemerintah/kelembagaan menyelesaikan enam kasus yang sebelumnya berstatus VERIFIKASI. Status kerja diperbarui sebagai berikut:
 
-Verifikasi harus merujuk pada `sumber_ref` yang sudah ada terlebih dahulu, kemudian sumber resmi/akademik bila diperlukan. Klaim yang belum diverifikasi tidak boleh dinaikkan menjadi fakta.
+- **FT-085 仡佬族吃虫节 — KELUARKAN sementara.** Sumber Minzu Language Resources Monitoring and Research Center serta Shaanxi Normal University justru mengidentifikasi 驱虫保苗节/吃虫节 sebagai tradisi 仫佬族, dengan kegiatan warga satu desa ke sawah dan ritual di 吃虫庙. Ini tidak membuktikan identitas 仡佬族 pada entri FT-085. Karena tidak ada sumber independen yang cukup untuk atribusi Gelao, entri ini tidak boleh dipertahankan dengan atribusi yang meragukan. Sumber: https://nmlr.muc.edu.cn/info/1120/1334.htm; https://www.xsc.snnu.edu.cn/info/1030/8257.htm.
+- **FT-099 藏族桑祭插箭节 — PERTAHANKAN bersyarat.** Pemerintah Kabupaten Ruoergai secara eksplisit menyebutnya sebagai 节/传统节日. Uraian resmi menyebut warga dari desa dan kelompok kekerabatan berkumpul pada altar masing-masing, melakukan 煨桑 dan 插箭, lalu makan bersama serta mengadakan pacuan kuda, menembak, gulat, dan kegiatan seni. Ini lebih dari ritual keluarga privat, tetapi cakupan harus dibatasi pada komunitas Ruoergai. Tanggal berbeda antara komunitas agraris dan pastoral serta kalender yang digunakan adalah kalender Tibet, bukan tanggal lunar Tiongkok. Sumber: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/30b076cbab974afeb7075bdfe3380dbc.shtml.
+- **FT-116 畲族招兵节 — PERTAHANKAN bersyarat.** China Civilization Network dan sumber kebudayaan lokal Guangdong menjelaskan tradisi yang berlangsung tiga hari, diikuti warga desa, serta berulang dengan siklus berbeda—umumnya dua hingga lima tahun—di komunitas She tertentu. Unsur ritual memang dominan, tetapi struktur pertemuan komunal dan partisipasi seluruh desa cukup jelas. Batasi entri pada komunitas 凤凰山/粤东 yang terdokumentasi; variasi frekuensi dan waktu harus disebutkan. Sumber: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_sz/201108/t20110826_96139.html; https://static.nfnews.com/content/202104/19/c5134857.html; https://culture.southcn.com/node_cef89b1023/745317fa2d.shtml.
+- **FT-123 纳西族祭天节 — KELUARKAN sementara.** Sumber etnografis menyebut祭天 dilaksanakan pada musim semi dan gugur oleh keluarga atau kelompok kekerabatan di tempat ritual tetap; setiap kelompok memiliki jadwal sendiri. Ini adalah ritus Dongba yang penting, tetapi bukti yang tersedia tidak menunjukkan festival publik atau perayaan terbuka yang memenuhi batas kategori FT. Sumber: https://yn.weather.com.cn/ynly/yngdfq/05/496376.shtml; https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_nxz/201108/t20110826_96113.html.
+- **FT-137 祭孔大典 — PERTAHANKAN bersyarat.** Sumber resmi kelembagaan budaya Konfusius menyebut upacara tahunan di Qufu sebagai kegiatan inti 中国国际孔子文化节, dengan perwakilan berbagai kalangan, rangkaian ritual publik, pertunjukan musik/tari, serta siaran lintas lembaga. Entri harus dibatasi pada upacara publik di Qufu dalam konteks festival budaya; jangan menggeneralisasi semua upacara 祭孔 di seluruh Tiongkok menjadi satu festival yang seragam. Sumber: https://www.chinakongzi.org/content/4267_589727.html; https://www.sdxc.gov.cn/whql/nslt/202609/t20260922_18142003.htm.
+- **FT-235 观音诞 — KELUARKAN sementara.** Sumber Pemerintah Distrik Huadu hanya mengonfirmasi empat tanggal peringatan dan praktik penghormatan Guanyin. Belum ada bukti spesifik bahwa entri lokal ini memiliki 庙会 atau kegiatan publik terstruktur. Adanya 庙会 di wilayah Guangzhou lain tidak membuktikan bahwa perayaan serupa berlangsung di Huadu. Entri dapat diajukan kembali bila ditemukan sumber lokal yang menjelaskan perayaan publik secara konkret. Sumber awal: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html. Sumber pembanding mengenai kegiatan庙会 di Guangzhou, yang tidak dipakai sebagai bukti untuk Huadu: https://huacheng.gz-cmc.com/pages/2023/11/28/e0aa4c4344fa47e29db3f5231f70c184.html.
 
 ### Catatan verifikasi FT-490 — 大田赛猪节
 
@@ -527,7 +529,7 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 ## 8. Langkah berikutnya
 
 1. Keputusan cakupan individual FT-001–213 telah dikonsolidasikan. Tahap berikutnya adalah menuntaskan kasus VERIFIKASI dan menyesuaikan keputusan dengan audit relasi/duplikasi yang sudah tersedia, tanpa mengulang audit tersebut.
-2. Tuntaskan kasus VERIFIKASI yang tersisa memakai `sumber_ref` terlebih dahulu, lalu sumber resmi/akademik bila diperlukan; catat dasar keputusan.
+2. Enam kasus VERIFIKASI eksplisit FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah ditelaah dan diputuskan pada §5; status sementara dan bersyarat tetap harus dibatasi sesuai bukti sumber.
 3. Cocokkan keputusan cakupan dengan hasil relasi/duplikasi FT-001–340 agar duplikat tidak dihitung sebagai identitas festival aktif terpisah.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
 5. Ajukan rencana perubahan data terpisah untuk persetujuan; jangan mengedit batch historis secara langsung.
