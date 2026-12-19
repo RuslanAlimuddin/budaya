@@ -1108,3 +1108,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Sumber pemerintah/ICH diperiksa untuk FT-092, FT-099, FT-114, FT-116, FT-137, FT-139, FT-181, FT-201, FT-307, dan FT-309.
 - Hasil utama: FT-092 terbukti sebagai kegiatan kolektif desa yang menjadi inti 昂玛突节; FT-099 dan FT-114 harus menyebut pembatasan partisipasi laki-laki; FT-116 memiliki struktur tiga hari dan cakupan 凤凰山/粤东; FT-137 dan FT-139 didukung sebagai upacara publik dalam konteks festival budaya; FT-181 memiliki dua 庙会 komunal 春社/秋社; FT-201 adalah pertunjukan penyerta 元宵节; FT-307 dan FT-309 didukung sebagai kegiatan ziarah/庙会 dengan partisipasi luas.
 - Dokumen review dan status sumber pada manifest diperbarui. Pemeriksaan sumber ini tidak mengubah batch historis.
+
+
+## 2026-12-19 — Verifikasi sumber tambahan FT-120, FT-138, FT-163, FT-334, FT-490
+- FT-120: sumber pemerintah/media membedakan ritual pohon keluarga pada 正月十四 dari perayaan kolektif kelompok klan di 祖宗树 pada 八月十五; keluaran FT harus fokus pada bagian kolektif.
+- FT-138 dan FT-163: sumber ICH mengonfirmasi upacara Mazu di ruang publik dengan peziarah luas serta 庙会 宝顶架香 berskala besar.
+- FT-334: sumber ICH dan provinsi mengonfirmasi beberapa tradisi迎城隍 di Xi'an; tanggal dan bentuk harus tetap dibatasi per komunitas.
+- FT-490: sumber 2026 mengonfirmasi 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三, dengan kegiatan komunal, pemilihan猪王, pengunjung, dan 全猪宴.
+- Dokumen review dan manifest diperbarui. Tidak ada batch historis yang diubah.
