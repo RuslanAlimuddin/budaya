@@ -108,3 +108,14 @@ Pemeriksaan ini mengubah triase menjadi 13 penajaman terbatas, 14 koreksi wajib,
 - **FT-309 岷县青苗会:** sumber ICH nasional mengonfirmasi kegiatan di sepuluh desa dalam 锁龙五大会, partisipasi luas warga, prosesi, dan hiburan. Rekaman harus mencantumkan cakupan sepuluh desa dan unsur komunalnya. Sumber: https://www.ihchina.cn/project_details/15177.html
 
 Pemeriksaan ini mendukung beberapa syarat bersyarat yang sebelumnya hanya tercatat dalam register. Pemeriksaan tidak mengubah batch dan tidak berarti semua 31 entri telah diverifikasi penuh.
+
+
+### Pemeriksaan sumber tambahan FT-120, FT-138, FT-163, FT-334, dan FT-490
+
+- **FT-120 仡佬族拜树节:** sumber pemerintah Guangxi dan laporan Guangxi Daily membedakan kegiatan 14 bulan pertama yang dilakukan per rumah tangga dari kegiatan 15 bulan kedelapan yang dilakukan bersama kelompok klan di “祖宗树”. Karena itu, entri FT hanya dapat menonjolkan upacara komunal bulan kedelapan; ritual pohon keluarga bulan pertama harus dipisahkan sebagai praktik keluarga. Sumber: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw/ftrq/t1003600.shtml dan https://sub.gxnews.com.cn/subject/2021/2021asfy/article.php?id=21822717
+- **FT-138 妈祖祭典:** sumber ICH nasional menjelaskan upacara tahunan di alun-alun Kuil Leluhur Mazu dan menyebut besarnya partisipasi peziarah yang datang ke Meizhou. Ini mendukung status bersyarat, tetapi rekaman harus menyebut konteks publik/pilgrimage, bukan hanya urutan persembahan. Sumber: https://www.ihchina.cn/project_details/14984.html
+- **FT-163 宝顶架香庙会:** sumber ICH nasional menyebut masa kegiatan saat ini sekitar 3–7 hari dan jumlah peziarah dapat mencapai ratusan ribu, mendukungnya sebagai 庙会 publik terorganisasi. Sumber: https://www.ihchina.cn/project_details/15141
+- **FT-334 迎城隍:** sumber ICH nasional dan sumber budaya provinsi mengonfirmasi tradisi lokal di Xi'an, termasuk 王曲 dan 都城隍庙, dengan kegiatan dan jadwal yang berbeda menurut komunitas. Rekaman perlu menghindari kesan satu tanggal atau satu prosesi tunggal untuk seluruh Xi'an. Sumber: https://www.ihchina.cn/project_details/15176.html dan https://www.sxfycc.com/home/Index/library_detail.html?id=203
+- **FT-490 大田赛猪节:** laporan 三明日报 yang dimuat 三明文明网 (2026) mengonfirmasi dua penyelenggaraan tahunan yang berbeda: 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三; warga membawa babi ke 祖祠, memilih 猪王, dan kegiatan menarik pengunjung serta berlanjut ke 全猪宴. Sumber: https://fjsm.wenming.cn/wmsm/202605/t20260515_9244255.shtml. Pemerintah Kota Sanming juga mendeskripsikan upacara, pemilihan 猪王, dan jamuan. Sumber: https://www.sm.gov.cn/zw/ztzl/xxwltjg/zs_38163/202402/t20240229_2004809.htm
+
+Pemeriksaan ini menguatkan dasar untuk mempertahankan FT-120 secara terbatas, FT-138/163 sebagai kegiatan ziarah publik, FT-334 sebagai tradisi lokal dengan variasi, dan FT-490 sebagai dua perayaan desa dengan tanggal berbeda. Uraian batch tetap memerlukan koreksi sesuai batasan di atas.
