@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.2 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.3 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -35,6 +35,63 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 | FT-576–635 | Seluruh 60 entri batch 116–127 ditinjau per nama; semuanya kerajinan, teknik produksi, seni terapan, pengetahuan teknis, atau konservasi/restorasi, bukan festival. Daftar ID dan nama dicantumkan di §4.5. | KELUARKAN DARI FT |
 
 ## 4. Keputusan individual yang sudah tercatat
+
+### 4.0 FT-001–050 — keputusan cakupan individual
+
+Keputusan berikut didasarkan pada nama dan ringkasan isi batch. PERTAHANKAN berarti identitasnya memang festival/perayaan; untuk beberapa entri ritual, statusnya tetap mensyaratkan uraian menonjolkan perayaan komunal, bukan sekadar ritual terpisah. Tidak ada fakta historis baru yang diverifikasi ulang dalam langkah konsolidasi ini.
+
+| ID | Hanzi | Keputusan kerja | Alasan cakupan |
+|---|---|---|---|
+| FT-001 | 春节 | PERTAHANKAN | Tahun Baru Imlek, perayaan kalender utama. |
+| FT-002 | 清明节 | PERTAHANKAN | Hari raya/observansi tahunan dengan tradisi komunal mengenang leluhur dan kegiatan musim semi. |
+| FT-003 | 端午节 | PERTAHANKAN | Festival kalender dengan perlombaan perahu naga dan tradisi lokal. |
+| FT-004 | 中秋节 | PERTAHANKAN | Festival panen/bulan purnama dan reuni keluarga. |
+| FT-005 | 七夕 | PERTAHANKAN | Festival kalender dengan tradisi 乞巧 dan perayaan lokal. |
+| FT-006 | 元宵节 | PERTAHANKAN | Festival lampion penutup rangkaian Tahun Baru. |
+| FT-007 | 重阳节 | PERTAHANKAN | Festival kalender dengan tradisi 登高 dan penghormatan lansia. |
+| FT-008 | 腊八节 | PERTAHANKAN | Festival kalender menjelang Tahun Baru Imlek. |
+| FT-009 | 冬至 | PERTAHANKAN | Observansi musiman yang memiliki tradisi jamuan dan penghormatan leluhur; uraian harus membahas tradisi, bukan definisi astronomi semata. |
+| FT-010 | 中元节 | PERTAHANKAN | Festival kalender dengan tradisi komunal dan ritual tahunan. |
+| FT-011 | 泼水节 | PERTAHANKAN | Tahun Baru Dai dan festival air komunal. |
+| FT-012 | 火把节 | PERTAHANKAN | Festival api/obor dengan rangkaian kegiatan komunitas. |
+| FT-013 | 那达慕 | PERTAHANKAN | Festival tradisional Mongol dengan olahraga dan pertemuan komunitas. |
+| FT-014 | 三月三 | PERTAHANKAN | Festival lagu/pertemuan masyarakat Zhuang. |
+| FT-015 | 雪顿节 | PERTAHANKAN | Festival tradisional Tibet. |
+| FT-016 | 三月街 | PERTAHANKAN | Pekan raya/pertemuan tahunan komunitas Bai. |
+| FT-017 | 目瑙纵歌节 | PERTAHANKAN | Festival tari dan pertemuan Jingpo. |
+| FT-018 | 盘王节 | PERTAHANKAN | Festival Yao untuk leluhur dan identitas komunitas. |
+| FT-019 | 望果节 | PERTAHANKAN | Perayaan menjelang panen masyarakat Tibet. |
+| FT-020 | 阿露窝罗节 | PERTAHANKAN | Festival tahunan Achang dengan pertemuan antardesa. |
+| FT-021 | 姊妹节 | PERTAHANKAN | Festival Miao dengan kegiatan sosial dan pertemuan komunitas. |
+| FT-022 | 水族端节 | PERTAHANKAN | Tahun Baru/panen Shui dengan kegiatan keluarga dan komunitas. |
+| FT-023 | 侗年 | PERTAHANKAN | Tahun Baru Dong; hubungan cakupan lokal dengan FT-216 dicatat di audit duplikasi/relasi. |
+| FT-024 | 羌年 | PERTAHANKAN | Tahun Baru Qiang dan perayaan panen; duplikasi identitas dengan FT-219 dicatat di audit relasi. |
+| FT-025 | 查白歌节 | PERTAHANKAN | Festival lagu Buyi dengan kegiatan ritual dan sosial komunal. |
+| FT-026 | 刀杆节 | PERTAHANKAN | Perayaan tradisional Lisu dengan rangkaian pertunjukan dan ritual publik. |
+| FT-027 | 舍巴节 | PERTAHANKAN | Festival Tujia dengan penghormatan leluhur dan tarian komunitas. |
+| FT-028 | 牛王节 | PERTAHANKAN | Hari perayaan tahunan komunitas Gelao untuk menghormati sapi; cakupan lokal harus disebutkan. |
+| FT-029 | 开斋节 | PERTAHANKAN | Hari raya keagamaan tahunan dengan salat dan pertemuan komunitas. |
+| FT-030 | 卡雀哇节 | PERTAHANKAN | Tahun Baru Dulong dengan rangkaian perayaan antarkeluarga dan kegiatan bersama. |
+| FT-031 | 三朵节 | PERTAHANKAN | Perayaan tahunan Naxi di Lijiang; penghormatan Sanduo berlangsung dalam konteks festival komunitas. |
+| FT-032 | 矻扎扎节 | PERTAHANKAN | Festival agraris Hani dengan kegiatan desa dan perayaan musim tanam. |
+| FT-033 | 佤族新米节 | PERTAHANKAN | Festival panen padi baru Wa dengan jamuan dan kegiatan komunal. |
+| FT-034 | 葫芦节 | PERTAHANKAN | Festival budaya Lahu dengan pertemuan dan kegiatan publik. |
+| FT-035 | 大十五节 | PERTAHANKAN | Perayaan tahunan Pumi dengan api unggun, doa, nyanyian, dan tarian. |
+| FT-036 | 怒族仙女节 | PERTAHANKAN | Festival Nu dengan pertemuan publik dan rangkaian kegiatan. |
+| FT-037 | 特懋克节 | PERTAHANKAN | Festival Tahun Baru Jino; identitas duplikat dengan FT-271 dicatat di audit relasi. |
+| FT-038 | 仫佬族依饭节 | PERTAHANKAN | Perayaan ritual kolektif Mulao yang memiliki siklus dan partisipasi komunitas. |
+| FT-039 | 瑶族祝著节 | PERTAHANKAN | Festival panen dan leluhur Yao dengan kegiatan sosial komunal. |
+| FT-040 | 毛南族分龙节 | PERTAHANKAN | Festival Maonan dengan rangkaian doa, pertunjukan, dan kegiatan komunitas. |
+| FT-041 | 仡佬族吃新节 | PERTAHANKAN | Perayaan panen pertama dan makan bersama komunitas. |
+| FT-042 | 鄂伦春族古伦木沓节 | PERTAHANKAN | Festival tradisional Oroqen dengan kegiatan ritual, seni, dan olahraga komunal. |
+| FT-043 | 满族颁金节 | PERTAHANKAN | Hari peringatan identitas Manchu yang dirayakan melalui kegiatan komunitas. |
+| FT-044 | 鄂温克族瑟宾节 | PERTAHANKAN | Festival Ewenki dengan upacara, pertunjukan, olahraga, dan jamuan publik. |
+| FT-045 | 赫哲族乌日贡节 | PERTAHANKAN | Festival panen dan budaya Hezhe. |
+| FT-046 | 京族哈节 | PERTAHANKAN | Festival Jing dengan upacara laut, jamuan, nyanyian, dan tari komunal. |
+| FT-047 | 俄罗斯族巴斯克节 | PERTAHANKAN | Perayaan Paskah Ortodoks dalam komunitas Rusia di Tiongkok. |
+| FT-048 | 土族纳顿节 | PERTAHANKAN | Rangkaian perayaan panen Tu yang berlangsung bergiliran antardesa. |
+| FT-049 | 达斡尔族库木勒节 | PERTAHANKAN | Festival musim semi Daur dengan pertemuan dan kegiatan komunitas. |
+| FT-050 | 裕固族东迁节 | PERTAHANKAN | Festival tahunan Yugur untuk mengenang migrasi leluhur melalui upacara dan kegiatan komunitas. |
 
 ### 4.1 FT-214–245
 
@@ -262,7 +319,7 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 
 ### Catatan cakupan audit relasi/duplikasi
 
-`FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–213 tetap berstatus BELUM DINILAI INDIVIDUAL untuk audit cakupan FT sampai klasifikasi per-ID dikonsolidasikan.
+`FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan per-ID pada §4.0. FT-051–213 masih BELUM DINILAI INDIVIDUAL untuk audit cakupan FT sampai klasifikasi per-ID diselesaikan.
 
 ---
-Register v0.2 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v0.3 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
