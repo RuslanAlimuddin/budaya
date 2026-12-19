@@ -1086,3 +1086,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Kolom review pada 31 baris terkait di manifest diperbarui menjadi `DITINJAU_REKAMAN_BATCH;SUMBER_PRIMER_BELUM_DIVERIFIKASI_ULANG`.
 - Ini bukan verifikasi ulang sumber primer. Tidak ada batch historis atau data entri yang diubah.
 - Commit review: `780f12273b3ecf839efbf9a1d9610c681c5c29f0`.
+
+
+## 2026-12-19 — Pemeriksaan sumber terarah FT-109, FT-206, FT-256
+- FT-109: portal Pemerintah Kota Huaihua mengonfirmasi tradisi tahunan lokal, tetapi uraian yang tersedia lebih berfokus pada kegiatan rumah tangga dan persembahan leluhur; bukti struktur komunal belum cukup. Tetap ditahan.
+- FT-206: sumber resmi ICH nasional menjelaskan partisipasi komunal pada desa berbasis klan, termasuk upacara, pertunjukan, penghormatan lansia, dan jamuan. Status “tahan” diubah menjadi penajaman terbatas: pertahankan hanya dalam cakupan desa/klan yang terdokumentasi.
+- FT-256: sumber yang tersedia belum cukup memastikan atribusi Gelao dan struktur komunal; uraian 春社 yang lebih rinci dalam sumber pembanding merujuk Mulao. Tetap ditahan sampai atribusi Gelao dapat dibuktikan.
+- Triase 31 entri bersyarat diperbarui: 15 koreksi wajib, 13 penajaman terbatas, 2 ditahan (FT-109 dan FT-256), 1 identitas perlu ditentukan ulang (FT-232).
+- Dokumen review dan kolom manifest diperbarui. Tidak ada batch historis yang diubah.
