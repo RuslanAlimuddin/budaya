@@ -1102,3 +1102,9 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-115: sumber yang ditemukan menggambarkan persembahan api pada tingkat rumah tangga/keluarga; belum ditemukan bukti struktur festival publik. Entri ditahan dari rilis FT sampai ada bukti komunal tambahan.
 - Triase 31 entri bersyarat kini: 14 koreksi wajib, 13 penajaman terbatas, 3 ditahan (FT-109, FT-115, FT-256), dan 1 identitas perlu ditentukan ulang (FT-232).
 - Dokumen review dan manifest diperbarui; tidak ada batch historis yang diubah.
+
+
+## 2026-12-19 — Verifikasi sumber terarah sepuluh entri FT bersyarat
+- Sumber pemerintah/ICH diperiksa untuk FT-092, FT-099, FT-114, FT-116, FT-137, FT-139, FT-181, FT-201, FT-307, dan FT-309.
+- Hasil utama: FT-092 terbukti sebagai kegiatan kolektif desa yang menjadi inti 昂玛突节; FT-099 dan FT-114 harus menyebut pembatasan partisipasi laki-laki; FT-116 memiliki struktur tiga hari dan cakupan 凤凰山/粤东; FT-137 dan FT-139 didukung sebagai upacara publik dalam konteks festival budaya; FT-181 memiliki dua 庙会 komunal 春社/秋社; FT-201 adalah pertunjukan penyerta 元宵节; FT-307 dan FT-309 didukung sebagai kegiatan ziarah/庙会 dengan partisipasi luas.
+- Dokumen review dan status sumber pada manifest diperbarui. Pemeriksaan sumber ini tidak mengubah batch historis.
