@@ -1046,3 +1046,16 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Pemeriksaan struktur pra-unggah: lima ID berurutan FT-631–FT-635; masing-masing 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan berlokasi. Pemeriksaan bahasa dan konsistensi rincian tetap memerlukan telaah manual.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: file batch dibuat; verifikasi pasca-unggah dilakukan dengan mengambil ulang file.
+
+
+## 2026-12-19 — Audit cakupan FT-001–635 dikonsolidasikan dan diperiksa konsistensinya
+- Register pusat: `FT/REGISTER_AUDIT_CAKUPAN_FT_001_635.md`, versi **v1.7 — BELUM FINAL**, branch `audit-bagian3-v1.6-penanggalan-festival`.
+- Cakupan register: seluruh 635 ID memiliki keputusan kategori FT. FT-001–213 dicatat dengan keputusan individual; FT-214–635 dicakup oleh keputusan rentang/kelompok, dengan tambahan keputusan individual untuk FT-249 dan FT-251–260 setelah pemeriksaan batch 50–52.
+- Audit konsistensi FT-001–213: 213/213 baris individual, tidak ada ID hilang atau ganda. Komposisi: 182 PERTAHANKAN, 23 PERTAHANKAN bersyarat, 5 KELUARKAN sementara, 3 KELUARKAN.
+- Audit konsistensi FT-214–635: seluruh 422 ID tercakup oleh baris keputusan; duplikasi pencatatan FT-253 dibersihkan. Status FT-235 diselaraskan menjadi KELUARKAN sementara di seluruh catatan.
+- Sepuluh ID yang sebelumnya belum memiliki keputusan eksplisit (FT-249 dan FT-251–260) kini diputuskan pada §4.2A berdasarkan isi batch dan sumber_ref. Sebagian dipertahankan, sebagian dikeluarkan sementara; batas wilayah dan tingkat bukti dicatat.
+- Audit relasi/duplikasi tidak diulang. Sepuluh kelompok duplikasi, REL-001, SEM-001–047, dan delapan kelompok festival induk/adat lokal tetap diperlakukan sebagai relasi, bukan alasan otomatis untuk mengubah kelayakan kategori.
+- Batas epistemik: keputusan register adalah audit cakupan kategori FT; bukan verifikasi ulang seluruh fakta historis pada 635 entri dan bukan persetujuan untuk menghapus/memindahkan data.
+- Batch historis, prompt resmi, master registry, repo `mandarin_app`, dan branch `main` tidak diubah.
+- Commit register final audit: `061880d682f4e0c668b35adf4f1e8a7ebd5e052d`; content SHA `4efa2eceb344a68f59ac29a481ba3e24afc8ce02`.
+- Status: **register cakupan lengkap dan audit konsistensi selesai; perubahan data menunggu rencana terpisah dan persetujuan.**
