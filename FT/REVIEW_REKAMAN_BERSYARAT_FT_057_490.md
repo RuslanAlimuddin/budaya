@@ -9,8 +9,8 @@
 | Hasil pemeriksaan rekaman | Jumlah |
 |---|---:|
 | Sudah relatif sesuai; perlu penajaman terbatas | 13 |
-| Perlu koreksi uraian/cakupan sebelum rilis | 15 |
-| Tahan sampai bukti tambahan tersedia | 2 |
+| Perlu koreksi uraian/cakupan sebelum rilis | 14 |
+| Tahan sampai bukti tambahan tersedia | 3 |
 | Identitas entri perlu ditentukan ulang agar tidak salah kategori | 1 |
 | **Total** | **31** |
 
@@ -24,11 +24,11 @@ Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaia
 | FT-072 蒙古族祭敖包 | Makna sudah menyebut doa, pertemuan sosial, olahraga dan kegiatan komunal; catatan membatasi variasi waktu lokal. | **Penajaman ringan.** Pastikan fokus FT adalah pertemuan/perayaan publik; ritual persembahan ovoo saja tidak cukup. |
 | FT-086 塔吉克族引水节和播种节 | Dua tradisi agraris disebut sebagai perayaan, tetapi kegiatan kerja membuka air dan menabur benih dapat terbaca sebagai pekerjaan pertanian biasa. | **Koreksi uraian.** Bedakan kegiatan kerja sehari-hari dari perayaan komunal, pembagian benih, simbolisasi, dan kegiatan bersama yang benar-benar terdokumentasi. |
 | FT-092 祭寨神林 | Makna berfokus pada ritual tahunan hutan keramat menjelang pertanian; hubungan dengan 昂玛突节 belum dinyatakan tegas. | **Koreksi wajib.** Hanya pertahankan sebagai unsur inti perayaan komunal 昂玛突节 pada komunitas yang terdokumentasi. Jangan menyajikan ritual hutan mandiri sebagai festival. |
-| FT-099 藏族桑祭插箭节 | Makna menyebut warga berkumpul, 煨桑 dan 插箭, tetapi belum mencakup rangkaian kegiatan publik yang menjadi dasar keputusan bersyarat. | **Koreksi wajib.** Tambahkan hanya kegiatan komunal yang didukung sumber (mis. jamuan, pacuan kuda, panahan, gulat atau seni setempat); batasi pada komunitas Ruoergai dan variasi kalender Tibet/desa. |
+| FT-099 藏族桑祭插箭节 | Makna menyebut warga berkumpul, 煨桑 dan 插箭, tetapi belum mencakup rangkaian kegiatan publik yang menjadi dasar keputusan bersyarat. Sumber pemerintah juga menyebut perempuan tidak mengikuti kegiatan 桑祭. | **Koreksi wajib.** Tambahkan kegiatan komunal yang didukung sumber (jamuan, pacuan kuda, menembak, gulat atau seni setempat) dan nyatakan pembatasan partisipasi gender yang tercatat; batasi pada komunitas Ruoergai dan variasi kalender Tibet/desa. |
 | FT-109 瑶乡老鼠年 | Makna menekankan perayaan keluarga dan penghormatan leluhur di komunitas Yao tertentu. Struktur publik/komunal belum jelas dari uraian. | **Tahan untuk bukti tambahan.** Pastikan ada perayaan komunitas yang melampaui praktik rumah tangga; jika tidak, keluarkan dari FT. |
 | FT-111 水族苏宁喜节 | Sudah membatasi lokasi pada desa tertentu di Sandu dan Dushan serta menjelaskan kalender Shui. | **Penajaman ringan.** Tambahkan bentuk partisipasi komunal yang benar-benar terdokumentasi; jangan menyamaratakan ke semua masyarakat Shui. |
-| FT-114 仡佬族祭山节 | Makna memakai generalisasi “banyak komunitas Gelao”; register meminta bukti struktur perayaan komunal lokal dan pengecualian wilayah. | **Koreksi wajib.** Batasi ke komunitas/desa yang sumbernya jelas; jelaskan partisipasi warga dan variasi tata ritual. |
-| FT-115 鄂温克族火神节 | Sudah dibatasi ke Solun, Hulunbuir, tetapi uraian belum cukup membedakan perayaan publik dari penghormatan api dalam rumah tangga. | **Koreksi wajib.** Nyatakan hanya bentuk perayaan komunal yang didukung sumber dan jangan menggeneralisasi semua kelompok Ewenki. |
+| FT-114 仡佬族祭山节 | Makna memakai generalisasi “banyak komunitas Gelao”; sumber NEAC menyebut di banyak wilayah kegiatan adalah seluruh desa, tetapi pesertanya laki-laki dan ada pengecualian wilayah. | **Koreksi wajib.** Batasi ke komunitas/desa yang sumbernya jelas; nyatakan pembatasan partisipasi laki-laki dan pengecualian wilayah. |
+| FT-115 鄂温克族火神节 | Sumber yang ditemukan menggambarkan setiap keluarga melakukan persembahan api dan seluruh anggota keluarga memberi hormat; belum ditemukan bukti pertemuan atau struktur festival publik. | **Tahan untuk bukti tambahan.** Jangan masukkan ke rilis FT kecuali ada sumber yang membuktikan struktur komunal di luar praktik rumah tangga. |
 | FT-116 畲族招兵节 | Catatan menyebut siklus 3–5 tahun dan hari baik lokal, tetapi cakupan komunitas perlu lebih ketat. | **Koreksi wajib.** Batasi pada komunitas She di 凤凰山/粤东 yang terdokumentasi; jelaskan bentuk pertemuan tiga hari dan partisipasi warga jika sumber mendukung. |
 | FT-120 仡佬族拜树节 | Rekaman mencampur penghormatan pohon keluarga dan pohon leluhur kolektif. | **Koreksi wajib.** Hanya kegiatan penghormatan pohon leluhur bersama yang dapat dipertimbangkan sebagai observansi komunal; praktik keluarga tidak otomatis festival. |
 | FT-132 彝族密枝节 | Sudah menyebut masyarakat Yi Sani, beberapa desa, hutan keramat dan kegiatan tahunan. | **Penajaman ringan.** Sebut variasi waktu/desa secara jelas dan pastikan bentuk yang ditampilkan adalah perayaan bersama, bukan hanya ritual hutan tertutup. |
@@ -55,10 +55,10 @@ Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaia
 ## Prioritas perbaikan
 
 ### A. Koreksi cakupan sebelum rilis
-FT-086, FT-092, FT-099, FT-114, FT-115, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
+FT-086, FT-092, FT-099, FT-114, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
 
 ### B. Perlu bukti tambahan sebelum keputusan final
-FT-109, FT-256.
+FT-109, FT-115, FT-256.
 
 ### C. Perlu penentuan identitas entri
 FT-232. Jangan mengganti objek tanpa keputusan tersendiri dan pemeriksaan duplikasi.
@@ -84,4 +84,11 @@ Pemeriksaan sumber publik dilakukan khusus untuk tiga entri yang semula ditahan:
 - **FT-206 三门祭冬:** portal ICH nasional menyebut tradisi ini diwariskan di desa-desa yang dihuni berdasarkan kelompok klan, berlangsung pada 冬至, dan mencakup doa, penghormatan leluhur, pertunjukan 祝寿戏, penghormatan lansia, serta jamuan lansia. Deskripsi ICH dan liputan kegiatan menunjukkan partisipasi anggota klan dari beberapa desa. Bukti ini cukup untuk menghapus status “tahan”, tetapi entri harus tetap dibatasi sebagai observansi komunal berbasis desa/klan, bukan festival publik universal. Sumber: https://www.ihchina.cn/project_details/15063 dan https://www.ihchina.cn/solarname_details/50.html
 - **FT-256 仡佬族春社节:** sumber yang tercantum dalam batch adalah tabel ringkas pada artikel jurnal *体育科技* 2016 yang mengelompokkan 春社节 sebagai tradisi Gelao pada 二月初二 dengan 枞树粑 dan 祭社王. Penelusuran tambahan menemukan uraian 春社/社节 yang lebih rinci pada sumber lain justru merujuk kepada masyarakat 仫佬族 (Mulao), bukan 仡佬族 (Gelao). Karena identitas etnis dan struktur komunal belum cukup terkonfirmasi melalui sumber yang kuat, status tahan tetap berlaku. Sumber awal: https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例&rid=197121#page=3; pembanding atribusi Mulao: https://www.xsc.snnu.edu.cn/info/1030/8257.htm
 
-Pemeriksaan ini mengubah triase menjadi 13 penajaman terbatas, 15 koreksi wajib, 2 entri ditahan (FT-109 dan FT-256), dan 1 identitas entri perlu ditentukan ulang (FT-232). Sumber FT-109 dan FT-206 sudah diperiksa; FT-256 belum memperoleh sumber primer/etnografis kuat yang memastikan atribusi Gelao.
+Pemeriksaan ini mengubah triase menjadi 13 penajaman terbatas, 14 koreksi wajib, 3 entri ditahan (FT-109, FT-115, FT-256), dan 1 identitas entri perlu ditentukan ulang (FT-232). Sumber FT-109, FT-115, dan FT-206 sudah diperiksa; FT-256 belum memperoleh sumber primer/etnografis kuat yang memastikan atribusi Gelao.
+
+
+### Pemeriksaan tambahan FT-099, FT-114, dan FT-115
+
+- **FT-099:** Pemerintah Kabupaten Ruoergai menyebut peserta 桑祭插箭主要为 laki-laki; setelah ritual ada jamuan dan kegiatan pacuan kuda, menembak, serta gulat. Sumber lain menyatakan perempuan tidak boleh mengikuti 桑祭. Rekaman harus memuat batasan ini, bukan menyebut partisipasi tanpa kualifikasi. Sumber: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/891934a1108f41d8bdbebb46f5596ab6.shtml dan https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/30b076cbab974afeb7075bdfe3380dbc.shtml
+- **FT-114:** Komisi Urusan Etnis Nasional menyebut 祭山神 pada 三月初三 di banyak komunitas Gelao, umumnya sebagai kegiatan seluruh desa, tetapi pesertanya laki-laki dan ada pengecualian wilayah. Sumber: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml
+- **FT-115:** Sumber yang ditemukan untuk 火神节 di kawasan Solun menggambarkan tiap keluarga menyiapkan domba/persembahan dan anggota keluarga memberi hormat kepada api. Bukti yang tersedia belum menunjukkan pertemuan publik atau struktur festival komunal. Karena definisi FT mensyaratkan struktur perayaan/observansi komunal, entri ini ditahan. Sumber: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_ewkz/201108/t20110825_95170.html dan https://jingxuan.dzwww.com/2011/dqmjzgh/cfzz/nmgewk/emzjr/201112/t20111227_6839789.htm
