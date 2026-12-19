@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.1 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.2 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -524,7 +524,37 @@ Sumber resmi Pemerintah Kota Sanming menjelaskan kegiatan tahunan 正月十四 o
 
 ## 6. Deduplikasi dan relasi
 
-Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/audit_duplikasi_001_340.json` dan usulan konsolidasi terkait tetap menjadi acuan untuk identitas duplikat, varian lokal, dan relasi induk-adat. Jangan menggabungkan dua entri hanya karena tema atau tanggalnya mirip.
+Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/audit_duplikasi_001_340.json` tetap menjadi acuan untuk identitas duplikat, varian lokal, dan relasi induk-adat. Jangan menggabungkan dua entri hanya karena tema atau tanggalnya mirip.
+
+### Rekonsiliasi kelompok duplikasi identitas yang sudah tercatat
+
+Pencocokan keputusan cakupan dengan 10 kelompok duplikasi berkeyakinan tinggi menunjukkan bahwa semua ID di bawah ini saat ini masih layak dipertahankan dari sisi cakupan FT. Namun, setiap kelompok hanya boleh dihitung sebagai satu identitas festival aktif; catatan historis dan rincian lokal masing-masing ID tetap disimpan.
+
+| Kelompok audit | ID terkait | Rekonsiliasi keputusan cakupan |
+|---|---|---|
+| DUP-001 | FT-024 / FT-219 | Keduanya PERTAHANKAN; satu identitas 羌年, rincian sumber digabung sebagai variasi. |
+| DUP-002 | FT-058 / FT-220 / FT-295 | Ketiganya PERTAHANKAN; satu identitas perayaan 畲族三月三, 乌饭节 menjadi penekanan lokal/makanan. |
+| DUP-003 | FT-066 / FT-218 | Keduanya PERTAHANKAN; satu identitas 彝族年. |
+| DUP-004 | FT-037 / FT-271 | Keduanya PERTAHANKAN; satu identitas 特懋克节. |
+| DUP-005 | FT-203 / FT-272 | Keduanya PERTAHANKAN; satu identitas 泮村灯会. |
+| DUP-006 | FT-206 / FT-273 | FT-206 PERTAHANKAN bersyarat dan FT-273 PERTAHANKAN; satu identitas 三门祭冬. Syarat cakupan FT-206—menjelaskan perayaan komunal 冬至, bukan ritual marga tertutup—harus berlaku pada uraian identitas gabungan. |
+| DUP-007 | FT-101 / FT-274 | Keduanya PERTAHANKAN; satu identitas 佤族木鼓节, variasi komunitas tetap dicatat. |
+| DUP-008 | FT-069 / FT-275 | Keduanya PERTAHANKAN; satu identitas 米阔鲁节/米阔勒节 dengan varian nama. |
+| DUP-009 | FT-162 / FT-311 | Keduanya PERTAHANKAN; satu identitas 泰伯庙会. |
+| DUP-010 | FT-174 / FT-335 | FT-174 PERTAHANKAN dan FT-335 PERTAHANKAN sementara; satu identitas 张山寨七七会. Catatan sementara FT-335 tidak dinaikkan menjadi final hanya karena duplikatnya telah dikenali. |
+
+### Relasi identitas yang sama dengan cakupan lokal
+
+| Kelompok audit | ID terkait | Rekonsiliasi |
+|---|---|---|
+| REL-001 | FT-023 / FT-216 | Keduanya PERTAHANKAN dan mengacu pada 侗年; FT-216 adalah dokumentasi cakupan lokal Rongjiang. Simpan satu identitas festival dengan catatan variasi wilayah, bukan dua festival aktif terpisah. |
+
+### Relasi semantik yang bukan duplikasi
+
+- **SEM-031 (FT-163 / FT-235):** hubungan melalui penghormatan kepada Guanyin. FT-163 adalah tradisi ziarah/庙会 lokal di Baodingshan; FT-235 merupakan catatan peringatan Guanyin yang lebih luas. Hubungan ini bukan identitas yang sama dan tidak membuktikan FT-235 memenuhi cakupan FT di Huadu. Status FT-235 tetap KELUARKAN sementara sampai ada bukti perayaan lokal yang terstruktur.
+- **SEM-035 (termasuk FT-099):** hubungan tematik penghormatan bentang alam/tempat suci. FT-099 tetap tradisi Ruoergai yang berbeda dari ritual gunung/ziarah komunitas lain; status PERTAHANKAN bersyarat tetap berlaku sesuai §5.
+
+Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 relasi induk/adat lokal. Angka-angka tersebut adalah hasil audit relasi FT-001–340, bukan bukti bahwa semua fakta historis telah diverifikasi ulang. Batch historis tidak diubah dan tidak ada penghapusan data yang dilakukan.
 
 ## 7. Batas keputusan
 
@@ -536,7 +566,7 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 
 ## 8. Langkah berikutnya
 
-1. Keputusan cakupan individual FT-001–213 telah dikonsolidasikan. Tahap berikutnya adalah menuntaskan kasus VERIFIKASI dan menyesuaikan keputusan dengan audit relasi/duplikasi yang sudah tersedia, tanpa mengulang audit tersebut.
+1. Keputusan individual FT-001–213 telah dikonsolidasikan; kelompok duplikasi/relasi FT-001–340 yang sudah tercatat telah direkonsiliasi pada §6 tanpa mengulang audit semantik.
 2. Enam kasus VERIFIKASI eksplisit FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah ditelaah dan diputuskan pada §5; status sementara dan bersyarat tetap harus dibatasi sesuai bukti sumber.
 3. Cocokkan keputusan cakupan dengan hasil relasi/duplikasi FT-001–340 agar duplikat tidak dihitung sebagai identitas festival aktif terpisah.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
