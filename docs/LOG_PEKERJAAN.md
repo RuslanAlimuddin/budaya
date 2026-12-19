@@ -1077,3 +1077,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Jumlah keputusan sama dengan register v1.7: 332 PERTAHANKAN, 31 PERTAHANKAN bersyarat, 41 PERTAHANKAN sementara, 58 KELUARKAN sementara, dan 173 KELUARKAN.
 - Manifest adalah alat pelacakan keputusan, bukan bukti verifikasi konten per entri. Rekaman batch belum diperiksa satu per satu; tidak ada batch JSON yang diubah.
 - Commit manifest: `7c6a655006e7ff57f30a703e9a2bcb9f0e1fae39`.
+
+
+## 2026-12-19 — Review rekaman batch untuk 31 entri FT bersyarat
+- Dokumen baru: `FT/REVIEW_REKAMAN_BERSYARAT_FT_057_490.md`.
+- Seluruh 31 entri PERTAHANKAN bersyarat dicocokkan dengan rekaman batch aktual dan syarat register.
+- Triase editorial: 15 perlu koreksi cakupan sebelum rilis; 3 ditahan untuk bukti tambahan (FT-109, FT-206, FT-256); 1 perlu penentuan ulang identitas objek (FT-232); 12 memerlukan penajaman terbatas.
+- Kolom review pada 31 baris terkait di manifest diperbarui menjadi `DITINJAU_REKAMAN_BATCH;SUMBER_PRIMER_BELUM_DIVERIFIKASI_ULANG`.
+- Ini bukan verifikasi ulang sumber primer. Tidak ada batch historis atau data entri yang diubah.
+- Commit review: `780f12273b3ecf839efbf9a1d9610c681c5c29f0`.
