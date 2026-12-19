@@ -1,0 +1,507 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-625",
+  "entri": [
+    {
+      "id": "FT-621",
+      "kategori": "FT",
+      "hanzi": "武夷岩茶（大红袍）制作技艺",
+      "hanzi_tradisional": "武夷岩茶（大紅袍）製作技藝",
+      "pinyin": "wǔ yí yán chá dà hóng páo zhì zuò jì yì",
+      "arti_harfiah": "keterampilan mengolah teh batu Wuyi (Da Hong Pao)",
+      "makna": "Tradisi pengolahan teh oolong yang berpusat di Wuyishan, Fujian. Daun teh mengalami rangkaian proses yang mencakup pemetikan, pelayuan berulang, penggoyangan dan pengistirahatan daun untuk membentuk aroma, pemanasan, penggulungan, serta pemanggangan bertahap. Karakter teh yang dikenal sebagai aroma bunga dan kesan mineral khas pegunungan terbentuk dari gabungan lingkungan tumbuh dan keterampilan pengolahan.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat proyek ini sebagai warisan nasional nomor Ⅷ-63, diumumkan pada gelombang pertama tahun 2006 dengan wilayah pengajuan Kota Wuyishan. Deskripsi resmi menelusuri perkembangan teh batu hingga masa awal, sementara teknik pengolahannya mencapai bentuk yang matang pada awal Dinasti Qing. Karena kronologi awal tersebut merupakan keterangan dalam deskripsi proyek, ia tidak diperlakukan sebagai tanggal pasti lahirnya seluruh teknik modern.",
+      "contoh": [
+        {
+          "hanzi": "武夷岩茶需要经过多道工序",
+          "pinyin": "wǔ yí yán chá xū yào jīng guò duō dào gōng xù",
+          "id": "Teh batu Wuyi harus melalui banyak tahapan pengolahan."
+        },
+        {
+          "hanzi": "制茶师傅正在观察茶叶的变化",
+          "pinyin": "zhì chá shī fu zhèng zài guān chá chá yè de biàn huà",
+          "id": "Perajin teh sedang mengamati perubahan daun teh."
+        },
+        {
+          "hanzi": "这批大红袍已经完成复焙",
+          "pinyin": "zhè pī dà hóng páo yǐ jīng wán chéng fù bèi",
+          "id": "Da Hong Pao kelompok ini sudah selesai menjalani pemanggangan ulang."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "做青",
+          "pinyin": "zuò qīng",
+          "id": "tahap pengolahan daun untuk membentuk aroma khas oolong"
+        },
+        {
+          "hanzi": "复焙",
+          "pinyin": "fù bèi",
+          "id": "pemanggangan ulang untuk mengeringkan dan memantapkan karakter teh"
+        },
+        {
+          "hanzi": "岩骨花香",
+          "pinyin": "yán gǔ huā xiāng",
+          "id": "ungkapan karakter teh Wuyi yang menggambarkan kesan mineral dan aroma bunga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "武夷岩茶 termasuk teh oolong yang mengalami oksidasi parsial, bukan teh hijau atau teh hitam penuh. Urutan dan durasi pengolahan dapat disesuaikan dengan kondisi daun, cuaca, kultivar, dan gaya perajin. Kuliner yang dicantumkan merupakan konteks Wuyishan, bukan bagian dari proses pembuatan teh.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 武夷岩茶（大红袍）制作技艺（Ⅷ-63）: https://www.ihchina.cn/project_details/14373/",
+        "中国非物质文化遗产网 — 武夷岩茶制作流程: https://www.ihchina.cn/project_details/26457/",
+        "文化和旅游部 — 福建·武夷山春季民俗体验及特色美食: https://zhuanti.mct.gov.cn/xcss2024_shjlzzxc/fujian/detail/6822.html"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采摘适制武夷岩茶的鲜叶",
+          "daerah": "武夷山市武夷山风景名胜区及周边茶区, 福建省"
+        },
+        {
+          "kegiatan": "将鲜叶摊放并进行复式萎凋",
+          "daerah": "武夷山市各岩茶制作作坊, 福建省"
+        },
+        {
+          "kegiatan": "摇青、静置交替以形成香气",
+          "daerah": "武夷山市武夷岩茶产区, 福建省"
+        },
+        {
+          "kegiatan": "炒青后揉捻并进行初次烘焙",
+          "daerah": "武夷山市星村镇及周边茶村, 福建省"
+        },
+        {
+          "kegiatan": "低温复焙、拣剔并整理成茶",
+          "daerah": "武夷山市岩茶制作与精制场所, 福建省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "岚谷熏鹅",
+          "pinyin": "lán gǔ xūn é",
+          "id": "angsa asap khas kawasan Langu, dibumbui dan diasapi dengan bahan seperti teh dan beras ketan",
+          "daerah": "岚谷乡, 武夷山市, 福建省"
+        },
+        {
+          "hanzi": "紫溪粉",
+          "pinyin": "zǐ xī fěn",
+          "id": "mi beras khas Wuyishan yang disajikan dengan kuah dan pelengkap",
+          "daerah": "武夷山市, 福建省"
+        }
+      ],
+      "makna_filosofis": "Pengolahan teh Wuyi memperlihatkan hubungan antara lingkungan pegunungan, pengamatan terhadap perubahan bahan, dan pengetahuan yang diwariskan melalui pengalaman. Mutu tidak hanya bergantung pada resep tetap, tetapi juga pada kemampuan perajin membaca kondisi daun dan menyesuaikan perlakuan.",
+      "variasi_daerah": "Beragam kultivar dan lokasi kebun di kawasan Wuyishan menghasilkan karakter bahan baku yang berlainan. Gaya pemanggangan dan intensitas pengolahan juga bervariasi antarpembuat; Da Hong Pao merupakan nama yang sangat dikenal dalam kelompok teh batu Wuyi."
+    },
+    {
+      "id": "FT-622",
+      "kategori": "FT",
+      "hanzi": "镇江恒顺香醋酿制技艺",
+      "hanzi_tradisional": "鎮江恆順香醋釀製技藝",
+      "pinyin": "zhèn jiāng héng shùn xiāng cù niàng zhì jì yì",
+      "arti_harfiah": "keterampilan memfermentasi cuka harum Hengshun dari Zhenjiang",
+      "makna": "Tradisi pembuatan cuka beras aromatik yang berkembang di Zhenjiang, Jiangsu, dan terkait dengan rumah produksi Hengshun. Bahan utamanya beras ketan yang dimasak dan difermentasi menjadi cairan beralkohol, kemudian dicampur bahan padat seperti bekatul dan sekam untuk fermentasi bertingkat dengan bantuan bakteri asam asetat. Cuka yang dihasilkan disaring, dipanaskan, lalu disimpan dalam wadah keramik untuk pematangan sehingga rasanya menjadi lebih bulat dan aromanya berkembang.",
+      "asal_usul": "Sumber resmi mencatat usaha Hengshun bermula pada 1840 dan tekniknya masuk daftar warisan budaya takbenda nasional pada gelombang pertama tahun 2006 dengan nomor Ⅷ-62. Tradisi ini berkembang dari produksi cuka setempat menjadi sistem fermentasi padat bertingkat dengan proses pematangan yang panjang. Angka tahun 1840 merujuk pada awal usaha Hengshun, bukan klaim bahwa semua teknik cuka Zhenjiang baru muncul pada tahun tersebut.",
+      "contoh": [
+        {
+          "hanzi": "镇江香醋闻起来很香",
+          "pinyin": "zhèn jiāng xiāng cù wén qǐ lái hěn xiāng",
+          "id": "Cuka aromatik Zhenjiang memiliki aroma yang kuat."
+        },
+        {
+          "hanzi": "酿醋需要控制发酵温度",
+          "pinyin": "niàng cù xū yào kòng zhì fā jiào wēn dù",
+          "id": "Pembuatan cuka membutuhkan pengendalian suhu fermentasi."
+        },
+        {
+          "hanzi": "这坛香醋已经陈放了很久",
+          "pinyin": "zhè tán xiāng cù yǐ jīng chén fàng le hěn jiǔ",
+          "id": "Guci cuka aromatik ini sudah disimpan untuk pematangan cukup lama."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "固态分层发酵",
+          "pinyin": "gù tài fēn céng fā jiào",
+          "id": "fermentasi padat bertingkat"
+        },
+        {
+          "hanzi": "醋醅",
+          "pinyin": "cù pēi",
+          "id": "campuran bahan padat yang sedang difermentasi menjadi cuka"
+        },
+        {
+          "hanzi": "淋醋",
+          "pinyin": "lín cù",
+          "id": "tahap menyiram atau mengekstraksi cuka dari bahan fermentasi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "makanan",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Teknik khas Hengshun menggunakan fermentasi padat bertingkat, berbeda dari pembuatan cuka melalui fermentasi cair sederhana. Sumber resmi menyebut pematangan dalam wadah keramik yang dapat berlangsung setidaknya beberapa bulan dan dalam praktik tertentu jauh lebih lama. Kuliner yang dicantumkan merupakan pasangan makanan lokal Zhenjiang, bukan bahan wajib pembuatan cuka.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 镇江恒顺香醋酿制技艺（Ⅷ-62）: https://www.ihchina.cn/project_details/14372",
+        "商务部 — 恒顺老字号数字博物馆及制作工艺: https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/63ca59f94a0e44629c30f3234f2019df",
+        "金山网 — 镇江地方美食锅盖面与肴肉: https://www.jsw.com.cn/2023/0520/1787202.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "精选优质糯米并蒸熟",
+          "daerah": "镇江市恒顺传统酿造作坊, 江苏省"
+        },
+        {
+          "kegiatan": "加入麦曲进行糖化和酒化",
+          "daerah": "镇江市恒顺酿造生产区, 江苏省"
+        },
+        {
+          "kegiatan": "拌入麸皮和稻糠制成醋醅",
+          "daerah": "镇江市恒顺酿造生产区, 江苏省"
+        },
+        {
+          "kegiatan": "分层翻醅并控制温度和通气",
+          "daerah": "镇江市恒顺固态发酵车间, 江苏省"
+        },
+        {
+          "kegiatan": "淋醋、过滤、煎煮并装坛陈酿",
+          "daerah": "镇江市丹徒区及润州区恒顺传统生产场所, 江苏省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "锅盖面",
+          "pinyin": "guō gài miàn",
+          "id": "mi khas Zhenjiang yang dimasak dengan tutup panci kecil di dalam panci perebus",
+          "daerah": "镇江市, 江苏省"
+        },
+        {
+          "hanzi": "水晶肴肉",
+          "pinyin": "shuǐ jīng yáo ròu",
+          "id": "olahan daging kaki babi yang dimasak dan disajikan dengan tampilan bening seperti kristal",
+          "daerah": "镇江市, 江苏省"
+        }
+      ],
+      "makna_filosofis": "Proses panjang pembuatan cuka menunjukkan nilai ketelitian, pengendalian kondisi, dan kesabaran dalam mengolah bahan pangan. Pematangan menjadi bagian penting dari mutu, sehingga hasil akhir dibentuk bukan hanya oleh fermentasi awal tetapi juga oleh waktu.",
+      "variasi_daerah": "Cuka Zhenjiang dikenal sebagai salah satu gaya cuka hitam Tiongkok. Teknik Hengshun memiliki identitas perusahaan dan wilayah tersendiri; ia tidak mewakili seluruh metode pembuatan cuka di Jiangsu maupun Tiongkok."
+    },
+    {
+      "id": "FT-623",
+      "kategori": "FT",
+      "hanzi": "彩带编织技艺（畲族彩带编织技艺）",
+      "hanzi_tradisional": "彩帶編織技藝（畬族彩帶編織技藝）",
+      "pinyin": "cǎi dài biān zhī jì yì shē zú cǎi dài biān zhī jì yì",
+      "arti_harfiah": "keterampilan menenun pita berwarna masyarakat She",
+      "makna": "Teknik menenun pita tradisional masyarakat She yang terutama tersebar di desa-desa She di Kabupaten Otonom She Jingning, Lishui, Zhejiang. Bahan yang digunakan meliputi benang kapas, rami China, dan kadang-kadang benang sutra. Penenun menyiapkan rangka, mengatur benang lungsi, memasang alat tenun, lalu membentuk pita dan motif melalui pengaturan benang yang teliti. Pita dipakai sebagai hiasan pakaian, ikat pinggang, tali gendong, serta benda bermakna sosial dan simbolis.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat teknik ini sebagai proyek nasional nomor Ⅷ-247, diumumkan pada gelombang kelima tahun 2021 dengan wilayah pengajuan Kabupaten Otonom She Jingning. Deskripsi proyek menyebut tradisi menenun pita tumbuh dalam kehidupan masyarakat She setelah komunitas mereka bermigrasi ke Jingning sejak masa Dinasti Tang. Pita diwariskan terutama melalui pembelajaran keluarga dan praktik sehari-hari, termasuk pembelajaran sejak usia muda.",
+      "contoh": [
+        {
+          "hanzi": "畲族姑娘会亲手编织彩带",
+          "pinyin": "shē zú gū niang huì qīn shǒu biān zhī cǎi dài",
+          "id": "Perempuan muda She dapat menenun pita berwarna dengan tangan sendiri."
+        },
+        {
+          "hanzi": "这条彩带的花纹很精细",
+          "pinyin": "zhè tiáo cǎi dài de huā wén hěn jīng xì",
+          "id": "Motif pada pita ini sangat halus."
+        },
+        {
+          "hanzi": "奶奶把编织技艺教给孙女",
+          "pinyin": "nǎi nai bǎ biān zhī jì yì jiāo gěi sūn nǚ",
+          "id": "Nenek mengajarkan keterampilan menenun kepada cucunya."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "苎麻",
+          "pinyin": "zhù má",
+          "id": "rami China, tanaman serat yang digunakan sebagai bahan tekstil"
+        },
+        {
+          "hanzi": "整经",
+          "pinyin": "zhěng jīng",
+          "id": "proses menata dan menyiapkan benang lungsi"
+        },
+        {
+          "hanzi": "挑花",
+          "pinyin": "tiǎo huā",
+          "id": "teknik membentuk atau mengangkat motif pada tenunan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Pita She juga dikenal dengan sebutan 山哈带 atau 字带. Motif dapat berupa bentuk tumbuhan, kupu-kupu, pola geometris, dan karakter; makna simbolisnya berkaitan dengan komunitas serta penggunaan setempat. Sebagian pita digunakan sebagai tanda kasih dalam hubungan muda-mudi, tetapi fungsi dan motif tidak selalu sama pada semua desa.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 彩带编织技艺（畲族彩带编织技艺）（Ⅷ-247）: https://www.ihchina.cn/art/detail/id/23560.html",
+        "国家民族事务委员会 — 景宁畲乡文化与地方饮食: https://www.neac.gov.cn/seac/c103534/202410/1177362.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选择棉纱、苎麻纤维或丝线作为原料",
+          "daerah": "东弄村、岗石村、安亭村, 景宁畲族自治县, 浙江省"
+        },
+        {
+          "kegiatan": "纺线并准备织带所需的线材",
+          "daerah": "景宁畲族自治县畲族村寨, 浙江省"
+        },
+        {
+          "kegiatan": "选框、架杆并配置织带框架",
+          "daerah": "景宁畲族自治县畲族村寨, 浙江省"
+        },
+        {
+          "kegiatan": "整经、做综、上架并安排经线",
+          "daerah": "东弄村及周边畲村, 景宁畲族自治县, 浙江省"
+        },
+        {
+          "kegiatan": "织带、挑花并将成品用于服饰和生活用品",
+          "daerah": "景宁畲族自治县畲族村寨, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "乌米饭",
+          "pinyin": "wū mǐ fàn",
+          "id": "nasi ketan hitam yang dikenal dalam tradisi kuliner masyarakat She",
+          "daerah": "景宁畲族自治县, 浙江省"
+        },
+        {
+          "hanzi": "畲家豆腐娘",
+          "pinyin": "shē jiā dòu fu niáng",
+          "id": "hidangan olahan kedelai khas rumah tangga masyarakat She",
+          "daerah": "景宁畲族自治县, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Pita tradisional menjadi ruang tempat keterampilan tangan, identitas kelompok, dan hubungan antargenerasi bertemu. Motif serta penggunaannya memperlihatkan bagaimana benda sehari-hari dapat membawa ingatan budaya dan makna sosial.",
+      "variasi_daerah": "Pusat utama yang tercatat dalam proyek nasional berada di Jingning, terutama Dongnong, Gangshi, dan Anting. Jumlah benang lungsi, bahan, susunan warna, dan motif menghasilkan jenis pita yang beragam."
+    },
+    {
+      "id": "FT-624",
+      "kategori": "FT",
+      "hanzi": "赫哲族鱼皮制作技艺",
+      "hanzi_tradisional": "赫哲族魚皮製作技藝",
+      "pinyin": "hè zhé zú yú pí zhì zuò jì yì",
+      "arti_harfiah": "keterampilan mengolah kulit ikan masyarakat Hezhe",
+      "makna": "Tradisi pengolahan kulit ikan masyarakat Hezhe di Heilongjiang, terutama kawasan Jiejinkou di Kota Tongjiang. Kulit ikan dari jenis ikan air dingin dipilih karena relatif tebal dan kuat, lalu dikupas, dikeringkan, dilunakkan, dipotong, disambung, dijahit, dan dihias. Hasilnya dahulu digunakan untuk pakaian, alas kaki, perlengkapan rumah tangga, serta benda budaya. Tradisi ini berkaitan erat dengan kehidupan masyarakat yang secara historis mengandalkan perikanan dan perburuan.",
+      "asal_usul": "Proyek ini tercatat dalam daftar warisan budaya takbenda nasional pada gelombang pertama tahun 2006 dengan nomor Ⅷ-85 dan wilayah pengajuan Provinsi Heilongjiang; pusat perlindungannya berada di Tongjiang. Deskripsi resmi menerangkan bahwa masyarakat Hezhe memanfaatkan ikan untuk pangan sekaligus bahan bangunan perahu, pakaian, dan perlengkapan hidup. Seiring bahan modern menggantikan produk kulit ikan pada abad ke-20, keterampilan tersebut menyusut dan kemudian menjadi fokus upaya pelestarian.",
+      "contoh": [
+        {
+          "hanzi": "赫哲族过去会用鱼皮做衣服",
+          "pinyin": "hè zhé zú guò qù huì yòng yú pí zuò yī fu",
+          "id": "Pada masa lalu, masyarakat Hezhe menggunakan kulit ikan untuk membuat pakaian."
+        },
+        {
+          "hanzi": "鱼皮要经过干燥和熟软处理",
+          "pinyin": "yú pí yào jīng guò gān zào hé shú ruǎn chǔ lǐ",
+          "id": "Kulit ikan harus melalui proses pengeringan dan pelunakan."
+        },
+        {
+          "hanzi": "师傅正在把鱼皮拼接起来",
+          "pinyin": "shī fu zhèng zài bǎ yú pí pīn jiē qǐ lái",
+          "id": "Perajin sedang menyambungkan potongan-potongan kulit ikan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "熟软",
+          "pinyin": "shú ruǎn",
+          "id": "proses melunakkan kulit agar lentur dan dapat dikerjakan"
+        },
+        {
+          "hanzi": "拼剪缝合",
+          "pinyin": "pīn jiǎn féng hé",
+          "id": "memotong, menyusun, dan menjahit potongan bahan menjadi satu"
+        },
+        {
+          "hanzi": "鱼皮衣",
+          "pinyin": "yú pí yī",
+          "id": "pakaian tradisional yang dibuat dari kulit ikan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Sumber resmi menyebut kulit ikan dari ikan air dingin sebagai bahan utama karena ketebalan dan ketahanannya. Praktik tradisional pernah mencakup pembuatan pakaian, perahu, dan perlengkapan hidup; produk kontemporer juga dapat berupa karya seni dan suvenir. Tidak semua produk kulit ikan modern dapat dianggap mewakili teknik tradisional secara utuh.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 赫哲族鱼皮制作技艺（Ⅷ-85）: https://www.ihchina.cn/Article/Index/detail?id=14425",
+        "同江市人民政府 — 赫哲族风味鱼宴与地方饮食: https://www.tongjiang.gov.cn/tjs/c100005/202605/c04_300087.shtml"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "捕捞并选择适合加工的北方冷水鱼",
+          "daerah": "街津口赫哲族乡, 同江市, 黑龙江省"
+        },
+        {
+          "kegiatan": "从鱼体上完整剥取鱼皮",
+          "daerah": "街津口赫哲族乡, 同江市, 黑龙江省"
+        },
+        {
+          "kegiatan": "将鱼皮晾干并进行熟软处理",
+          "daerah": "同江市赫哲族传统技艺传习场所, 黑龙江省"
+        },
+        {
+          "kegiatan": "按服饰或器物形状剪裁并拼接鱼皮",
+          "daerah": "街津口赫哲族乡, 同江市, 黑龙江省"
+        },
+        {
+          "kegiatan": "缝合、装饰并制作鱼皮衣或工艺品",
+          "daerah": "同江市赫哲族文化展示与传承场所, 黑龙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "刹生鱼",
+          "pinyin": "shā shēng yú",
+          "id": "hidangan ikan mentah khas masyarakat Hezhe yang diolah dengan bumbu dan irisan bahan pendamping",
+          "daerah": "同江市, 黑龙江省"
+        },
+        {
+          "hanzi": "塔拉哈",
+          "pinyin": "tǎ lā hā",
+          "id": "hidangan ikan bakar tradisional masyarakat Hezhe",
+          "daerah": "同江市及街津口赫哲族乡, 黑龙江省"
+        }
+      ],
+      "makna_filosofis": "Pemanfaatan kulit ikan memperlihatkan pengetahuan ekologis masyarakat Hezhe dan kemampuan mengolah hasil tangkapan secara menyeluruh. Bahan yang berasal dari lingkungan sungai diubah menjadi perlengkapan hidup, sehingga keterampilan ini merekam hubungan antara alam, mata pencaharian, dan identitas komunitas.",
+      "variasi_daerah": "Tradisi kulit ikan Hezhe terutama terdokumentasi di kawasan Tongjiang, termasuk Jiejinkou. Jenis ikan, ketebalan kulit, bentuk pakaian, dan hiasan dapat berbeda sesuai bahan yang tersedia serta kebutuhan keluarga atau perajin."
+    },
+    {
+      "id": "FT-625",
+      "kategori": "FT",
+      "hanzi": "木活字印刷技术",
+      "hanzi_tradisional": "木活字印刷技術",
+      "pinyin": "mù huó zì yìn shuā jì shù",
+      "arti_harfiah": "teknik pencetakan menggunakan huruf lepas dari kayu",
+      "makna": "Teknik cetak tradisional yang menggunakan satu balok kayu untuk setiap karakter, bukan satu papan utuh untuk seluruh halaman. Tradisi yang masih hidup di Desa Dongyuan, Kota Rui'an, Zhejiang, dikenal terutama melalui pencetakan silsilah keluarga. Perajin menyiapkan dan mengukir huruf, mencari karakter yang diperlukan, menyusun serta mengunci huruf pada bingkai, mengoreksi susunan, memberi tinta, mencetak lembaran, lalu melipat dan menjilid hasilnya.",
+      "asal_usul": "Portal Warisan Budaya Takbenda Tiongkok mencatat 木活字印刷技术 sebagai proyek nasional nomor Ⅷ-135, diumumkan pada gelombang kedua tahun 2008 dengan wilayah pengajuan Kota Rui'an. Menurut keterangan silsilah keluarga Wang yang dikutip portal tersebut, Wang Famao memperkenalkan teknik ini untuk penyusunan silsilah pada awal Dinasti Yuan; keturunannya kemudian membawa tradisi itu ke Dongyuan pada 1736. Riwayat keluarga tersebut merupakan sumber sejarah lokal yang dikutip oleh deskripsi proyek, bukan bukti bahwa seluruh teknologi huruf lepas kayu pertama kali diciptakan di Dongyuan.",
+      "contoh": [
+        {
+          "hanzi": "师傅正在挑选木活字",
+          "pinyin": "shī fu zhèng zài tiāo xuǎn mù huó zì",
+          "id": "Perajin sedang memilih huruf-huruf kayu lepas."
+        },
+        {
+          "hanzi": "排版以后还要仔细校对",
+          "pinyin": "pái bǎn yǐ hòu hái yào zǐ xì jiào duì",
+          "id": "Setelah penyusunan huruf, hasilnya masih harus diperiksa dengan teliti."
+        },
+        {
+          "hanzi": "这本族谱是用木活字印刷的",
+          "pinyin": "zhè běn zú pǔ shì yòng mù huó zì yìn shuā de",
+          "id": "Silsilah keluarga ini dicetak menggunakan huruf lepas dari kayu."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "活字",
+          "pinyin": "huó zì",
+          "id": "huruf cetak lepas yang dapat disusun ulang"
+        },
+        {
+          "hanzi": "排版",
+          "pinyin": "pái bǎn",
+          "id": "penyusunan huruf atau elemen cetak menjadi halaman"
+        },
+        {
+          "hanzi": "宗谱",
+          "pinyin": "zōng pǔ",
+          "id": "silsilah atau catatan garis keturunan suatu marga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "keluarga"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Di Dongyuan, teknik ini terutama digunakan untuk mencetak 宗谱, yaitu catatan silsilah keluarga dan cabang keturunan. Bentuk huruf kayu yang digunakan dalam tradisi setempat mengikuti gaya Song tradisional; karena itu, hasil cetaknya dapat berbeda dari tipografi digital modern. Tradisi ini tidak sama dengan 木版水印 (cetak blok kayu untuk reproduksi gambar dan kaligrafi) yang sudah dicatat pada FT-605.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "中国非物质文化遗产网 — 木活字印刷技术（Ⅷ-135）: https://www.ihchina.cn/project_details/14566.html",
+        "中国非物质文化遗产网 — 木活字印刷术的传承: https://www.ihchina.cn/printing_inherit.html",
+        "中国非物质文化遗产网 — 木活字印刷技术特色与工序: https://www.ihchina.cn/printing_skill.html",
+        "天瑞地安 — 瑞安地方美食: https://vapp.tmuyun.com/webDetails/news?id=7214865&tenantId=48"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "选取木料并制作单字木字模",
+          "daerah": "东源村, 平阳坑镇, 瑞安市, 浙江省"
+        },
+        {
+          "kegiatan": "写样、刻字并按部首或类别收纳木活字",
+          "daerah": "东源村王氏木活字传承作坊, 瑞安市, 浙江省"
+        },
+        {
+          "kegiatan": "根据宗谱内容捡字并排列版面",
+          "daerah": "东源村及浙南闽北宗族修谱场所, 浙江省"
+        },
+        {
+          "kegiatan": "校对版面、研墨并在字版上刷墨",
+          "daerah": "东源村传统印刷作坊, 瑞安市, 浙江省"
+        },
+        {
+          "kegiatan": "刷印、折页、切谱并进行线装装订",
+          "daerah": "东源村及周边宗祠修谱场所, 瑞安市, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "莘塍五香干",
+          "pinyin": "shēn chéng wǔ xiāng gān",
+          "id": "tahu kering berbumbu lima rempah khas kawasan Shencheng",
+          "daerah": "莘塍街道, 瑞安市, 浙江省"
+        },
+        {
+          "hanzi": "瑞安熏鹅",
+          "pinyin": "ruì ān xūn é",
+          "id": "angsa asap khas Rui'an dengan aroma rempah dan proses pengasapan",
+          "daerah": "瑞安市, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Huruf lepas memungkinkan karakter yang sama digunakan berulang kali dan disusun ulang untuk naskah berbeda. Dalam tradisi Dongyuan, teknologi cetak menjadi sarana menjaga ingatan keluarga dan kesinambungan hubungan antargenerasi melalui silsilah tertulis.",
+      "variasi_daerah": "Pusat pelestarian yang paling dikenal berada di Desa Dongyuan, Pingyangkeng, Rui'an. Di tempat lain, teknik huruf lepas kayu dapat memiliki sistem huruf, bahan, dan tujuan penerbitan berbeda; tradisi Dongyuan menonjol karena keberlanjutan pencetakan silsilah keluarga."
+    }
+  ]
+}
