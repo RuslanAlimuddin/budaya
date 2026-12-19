@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.0 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.1 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -510,6 +510,14 @@ Pemeriksaan lanjutan atas sumber_ref batch dan sumber pemerintah/kelembagaan men
 - **FT-137 祭孔大典 — PERTAHANKAN bersyarat.** Sumber resmi kelembagaan budaya Konfusius menyebut upacara tahunan di Qufu sebagai kegiatan inti 中国国际孔子文化节, dengan perwakilan berbagai kalangan, rangkaian ritual publik, pertunjukan musik/tari, serta siaran lintas lembaga. Entri harus dibatasi pada upacara publik di Qufu dalam konteks festival budaya; jangan menggeneralisasi semua upacara 祭孔 di seluruh Tiongkok menjadi satu festival yang seragam. Sumber: https://www.chinakongzi.org/content/4267_589727.html; https://www.sdxc.gov.cn/whql/nslt/202609/t20260922_18142003.htm.
 - **FT-235 观音诞 — KELUARKAN sementara.** Sumber Pemerintah Distrik Huadu hanya mengonfirmasi empat tanggal peringatan dan praktik penghormatan Guanyin. Belum ada bukti spesifik bahwa entri lokal ini memiliki 庙会 atau kegiatan publik terstruktur. Adanya 庙会 di wilayah Guangzhou lain tidak membuktikan bahwa perayaan serupa berlangsung di Huadu. Entri dapat diajukan kembali bila ditemukan sumber lokal yang menjelaskan perayaan publik secara konkret. Sumber awal: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html. Sumber pembanding mengenai kegiatan庙会 di Guangzhou, yang tidak dipakai sebagai bukti untuk Huadu: https://huacheng.gz-cmc.com/pages/2023/11/28/e0aa4c4344fa47e29db3f5231f70c184.html.
 
+
+### Rekonsiliasi dengan audit relasi/duplikasi
+
+Pencocokan enam ID yang baru diputuskan terhadap `FT/audit_duplikasi_001_340.json` tidak menemukan satu pun dari keenamnya di kelompok duplikasi identitas berkeyakinan tinggi. Dua ID memiliki hubungan semantik yang perlu dipertahankan sebagai tautan, bukan sebagai alasan penggabungan atau perubahan status cakupan:
+- **FT-099** tercantum dalam SEM-035 bersama tradisi penghormatan bentang alam/tempat suci lain. Audit relasi menyatakan objek, komunitas, kalender, dan tata ritualnya tetap berbeda; hubungan tematik ini tidak membatalkan keputusan PERTAHANKAN bersyarat.
+- **FT-235** tercantum dalam SEM-031 bersama FT-163 melalui figur Guanyin. Audit relasi membedakan pekan ziarah lokal FT-163 dari catatan peringatan Guanyin yang lebih luas FT-235. Hubungan figur/tema tidak membuktikan FT-235 memiliki struktur perayaan publik di Huadu; keputusan KELUARKAN sementara tetap berdasar bukti cakupan yang tersedia.
+
+Dengan demikian, audit relasi/duplikasi tetap dipakai sebagai peta hubungan semantik, bukan sebagai pengganti uji kelayakan kategori FT.
 ### Catatan verifikasi FT-490 — 大田赛猪节
 
 Sumber resmi Pemerintah Kota Sanming menjelaskan kegiatan tahunan 正月十四 oleh keturunan keluarga Su, persembahan babi, pemilihan 猪王, dan jamuan 全猪宴. Laporan Sanming Daily tahun 2026 yang diterbitkan melalui Sanming Civilization Network memperjelas bahwa 内洋村 dan 美阳村 masing-masing menyelenggarakan赛猪会 pada tanggal berbeda: 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三. Laporan tersebut juga menyebut kegiatan terbuka bagi pengunjung dan menarik ribuan orang. Dengan demikian, entri ini sesuai FT sebagai perayaan komunal lokal, tetapi wajib membatasi variasi desa dan tanggal serta tidak menggambarkannya sebagai satu jadwal seragam. Sumber: Pemerintah Kota Sanming (2024), https://www.sm.gov.cn/zw/ztzl/xxwltjg/zs_38163/202402/t20240229_2004809.htm; Sanming Civilization Network / Sanming Daily (2026-05-15), https://fjsm.wenming.cn/wmsm/202605/t20260515_9244255.shtml.
