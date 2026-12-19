@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.8 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.9 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -295,12 +295,12 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 
 | ID | Hanzi | Keputusan kerja | Catatan |
 |---|---|---|---|
-| FT-214 | 河东劝耕节 | PERTAHANKAN sementara | Tradisi musiman pertanian; status sebagai perayaan perlu dijelaskan. |
+| FT-214 | 河东劝耕节 | KELUARKAN | Sumber hanya mencatat praktik historis pejabat membajak sawah pada 二月初二; tidak membuktikan festival yang masih berlangsung atau rangkaian perayaan komunitas kontemporer. |
 | FT-215–231 | — | PERTAHANKAN | Festival/observansi kalender yang telah dikenali; nama per ID perlu dikonsolidasikan dari batch. |
-| FT-232 | 立春 | PERTAHANKAN bersyarat | Istilah matahari; pertahankan bila entri membahas observansi dan tradisi menyambut musim semi, bukan sekadar definisi kalender. |
+| FT-232 | 立春 | PERTAHANKAN bersyarat | Jangan jadikan istilah matahari sebagai festival. Pertahankan hanya setelah fokus entri dibatasi pada tradisi 迎春 yang hidup dan terlokalisasi, seperti 九华立春祭 atau 班春劝农; jangan menggeneralisasi satu praktik ke seluruh Tiongkok. |
 | FT-233 | 二月二龙抬头 | PERTAHANKAN | Perayaan kalender tradisional. |
-| FT-234 | 腊日 | VERIFIKASI / cenderung KELUARKAN | Ritual akhir tahun kuno tidak otomatis festival yang masih hidup; perlu melihat fokus entri. |
-| FT-235 | 观音诞 | PERTAHANKAN bersyarat | Observansi tahunan; pastikan cakupan perayaan publik, bukan praktik pemujaan sehari-hari. |
+| FT-234 | 腊日 | KELUARKAN | Sumber menjelaskan 腊日 sebagai ritual/節俗 akhir tahun kuno yang berubah menurut masa dan kemudian berpisah dari tradisi 腊八节; tidak terbukti sebagai festival tersendiri yang masih hidup. |
+| FT-235 | 观音诞 | VERIFIKASI | Sumber Pemerintah Distrik Huadu mengonfirmasi empat tanggal peringatan lokal, tetapi belum menjelaskan apakah terdapat perayaan publik/komunal yang terstruktur. Jangan menganggap kalender pemujaan sebagai festival tanpa bukti kegiatan bersama. |
 | FT-236–243 | — | PERTAHANKAN | Perayaan/observansi komunitas yang telah dikenali. |
 | FT-244 | 水族敬霞节 | KELUARKAN sementara | Ritual permohonan hujan/hasil pertanian; belum terbukti sebagai festival komunal berulang. |
 | FT-245 | 畲族打尘日 | PERTAHANKAN | Adat persiapan Tahun Baru yang terikat jelas pada perayaan. |
@@ -335,16 +335,17 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 | FT-301–302 | KELUARKAN sementara | Ritual mandiri; belum terbukti sebagai perayaan. |
 | FT-303–305 | PERTAHANKAN | Adat yang secara eksplisit terkait Tahun Baru Imlek. |
 | FT-306 | PERTAHANKAN | 军坡节 merupakan perayaan komunal. |
-| FT-307 | VERIFIKASI | 青苗水会; perlu memastikan karakter perayaan publik. |
+| FT-307 | PERTAHANKAN bersyarat | 同心莲花山青苗水会 berlangsung tahunan selama tiga hari, menarik peserta lintas wilayah dan memadukan ritual dengan kegiatan budaya/perdagangan. Uraian harus menyebutnya sebagai pertemuan ziarah/庙会 lokal, bukan festival umum tanpa konteks keagamaan. |
 | FT-308 | KELUARKAN sementara | Ritual gunung mandiri. |
-| FT-309–310 | VERIFIKASI | Pertemuan/ritual komunal; batas festival perlu bukti. |
+| FT-309 | PERTAHANKAN bersyarat | 岷县青苗会 merupakan kegiatan tahunan lintas sepuluh desa, dengan partisipasi luas dan unsur hiburan; jelaskan sebagai 庙会/ritual komunitas setempat, bukan festival umum. |
+| FT-310 | PERTAHANKAN | 钦州跳岭头 berlangsung bergiliran setiap tahun di desa-desa pada bulan 8–10 lunar, disertai jamuan bagi tamu dan pertunjukan semalam suntuk; memenuhi ciri perayaan komunal berulang. |
 | FT-311–313 | PERTAHANKAN | Pekan raya kuil/perayaan publik. |
 | FT-314–324 | KELUARKAN sementara | Sebagian besar berupa pemujaan atau ritual mandiri, bukan festival yang teridentifikasi. |
 | FT-325 | PERTAHANKAN | Pertemuan ziarah tahunan dengan dimensi komunal. |
 | FT-326–328 | KELUARKAN sementara | Kepercayaan/pemujaan mandiri. |
-| FT-329 | VERIFIKASI | Prosesi tradisional; perlu memastikan konteks perayaan. |
+| FT-329 | PERTAHANKAN | 屯堡抬亭子 diadakan setiap bulan pertama lunar di banyak desa dan secara eksplisit digabungkan dengan kegiatan menyambut Tahun Baru sebagai 迎春盛会. Tetap bingkai sebagai prosesi dalam perayaan musim semi, bukan pemujaan mandiri. |
 | FT-330–333 | KELUARKAN sementara | Ritual/pemujaan mandiri. |
-| FT-334 | VERIFIKASI | Prosesi penyambutan Chenghuang; perlu bukti festival tahunan. |
+| FT-334 | PERTAHANKAN bersyarat | 迎城隍 berlangsung berulang setiap tahun pada bulan 1, 2, dan 10 di berbagai komunitas Xi'an, dengan prosesi dan kegiatan publik berskala luas. Jelaskan variasi lokal; jangan menyatukan semua jadwal kuil menjadi satu tanggal universal. |
 | FT-335 | PERTAHANKAN sementara | Pertemuan/perayaan komunal. |
 | FT-336 | KELUARKAN sementara | Kepercayaan mandiri. |
 | FT-337 | PERTAHANKAN sementara | Festival komunitas. |
@@ -361,7 +362,9 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 | FT-403–405 | KELUARKAN sementara | Pemujaan/ritual mandiri. |
 | FT-406–408 | PERTAHANKAN | Festival dan Tahun Baru komunitas. |
 | FT-409 | KELUARKAN | Upacara penghormatan Laozi, bukan festival yang jelas. |
-| FT-410–413 | PERTAHANKAN sementara | Festival/pertemuan lagu dan budaya; FT-412 masih perlu verifikasi. |
+| FT-410–411 | PERTAHANKAN | Festival/pertemuan komunitas. |
+| FT-412 | PERTAHANKAN | 瑞云四月八歌会 merupakan節俗 tahunan masyarakat She pada tanggal 8 bulan 4 lunar, dengan 赛歌会, 火头旺, nyanyian dan tarian komunal. |
+| FT-413 | PERTAHANKAN sementara | Pertemuan lagu tahunan; rincian pelaksanaan tetap dibatasi pada lokasi. |
 | FT-414 | KELUARKAN | Ritual leluhur mandiri. |
 | FT-415–417 | PERTAHANKAN | Pekan raya kuil. |
 | FT-418–419 | KELUARKAN sementara | Praktik pemujaan mandiri. |
@@ -483,12 +486,24 @@ Contoh yang mewakili kelompok:
 
 Daftar lengkap 60 ID harus tetap dipertahankan sebagai satu kelompok keputusan dan tidak ditafsirkan sebagai penghapusan data historis.
 
+### Catatan verifikasi sumber primer — FT-214–235 dan FT-307–412
+
+- **FT-214 河东劝耕节 — KELUARKAN.** Artikel 中国非物质文化遗产网《河东传统节俗述略》 (2020-07-08) menyebut 劝耕节 pada 二月初二 dan menjelaskan pejabat kuno turun membajak sawah sebagai teladan. Uraian itu bersifat historis; tidak ada keterangan penyelenggaraan festival kontemporer. Sumber: https://www.ihchina.cn/Article/Index/detail?id=21332.
+- **FT-232 立春 — PERTAHANKAN bersyarat.** Sumber resmi menjelaskan tradisi 迎春, 鞭春牛, dan kegiatan lokal yang diwariskan, termasuk 九华立春祭 dan 班春劝农. Objek FT harus berupa praktik perayaan lokal tersebut, bukan istilah matahari 立春 sebagai definisi kalender. Sumber: https://www.ihchina.cn/art/detail/id/10142.html; https://www.ihchina.cn/project_details/15060.html; https://www.ihchina.cn/project_details/15061.
+- **FT-234 腊日 — KELUARKAN.** Kajian folklor yang diterbitkan 中国非物质文化遗产网 menerangkan 腊日 sebagai ritual akhir tahun kuno, perubahan penanggalannya, dan pemisahannya dari 腊八节 pada perkembangan berikutnya. Tidak ada dasar untuk memperlakukannya sebagai festival hidup tersendiri. Sumber: https://www.ihchina.cn/art/detail/id/7475.html.
+- **FT-235 观音诞 — tetap VERIFIKASI.** Pemerintah Distrik Huadu mengonfirmasi empat tanggal peringatan Guanyin dalam tradisi lokal Huadu, tetapi halaman tersebut hanya menyatakan kebiasaan供奉 dan tanggal; belum menunjukkan kegiatan perayaan publik yang terstruktur. Sumber: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html.
+- **FT-307 同心莲花山青苗水会 — PERTAHANKAN bersyarat.** Daftar warisan budaya takbenda nasional menyebut kegiatan tahunan mulai tanggal 15 bulan 4 lunar selama tiga hari, peserta dari berbagai lapisan masyarakat dan wilayah, serta unsur ritual, budaya, hiburan, dan perdagangan. Kategorikan secara terbatas sebagai pertemuan ziarah/庙会 lokal. Sumber: https://www.ihchina.cn/project_details/15178.html.
+- **FT-309 岷县青苗会 — PERTAHANKAN bersyarat.** Sumber resmi menyebut kegiatan tahunan lintas sepuluh desa, partisipasi masyarakat luas, prosesi, jamuan, dan hiburan. Karena pusatnya ritual pemujaan lokal, nama dan konteks 庙会 harus dipertahankan dalam uraian. Sumber: https://www.ihchina.cn/project_details/15177.html.
+- **FT-310 钦州跳岭头 — PERTAHANKAN.** Sumber resmi menyebut desa-desa Zhuang dan Han menyelenggarakannya bergiliran setiap tahun pada bulan 8–10 lunar; keluarga menjamu tamu, warga berkumpul, dan pertunjukan berlangsung semalam. Ini memenuhi ciri perayaan komunal berulang, walaupun memiliki unsur ritual. Sumber: https://www.ihchina.cn/project_details/15168.html.
+- **FT-329 屯堡抬亭子 — PERTAHANKAN.** Sumber resmi menyatakan prosesi diadakan setiap bulan pertama lunar di banyak desa dan digabung dengan penyambutan Tahun Baru sebagai 迎春盛会. Sumber: https://www.ihchina.cn/project_details/15173.html.
+- **FT-334 迎城隍 — PERTAHANKAN bersyarat.** Sumber resmi menyebut kegiatan tahunan pada bulan 1, 2, dan 10 lunar di berbagai komunitas Xi'an, berupa prosesi dan perayaan kepercayaan publik berskala luas. Jadwal bervariasi antarkuil dan wilayah. Sumber: https://www.ihchina.cn/Article/Index/detail?id=15176.
+- **FT-412 歌会（瑞云四月八） — PERTAHANKAN.** Sumber resmi mengidentifikasi kegiatan sebagai節俗 penting masyarakat She yang berlangsung setiap tahun pada tanggal 8 bulan 4 lunar, dengan 赛歌会 dan 火头旺 serta nyanyian dan tarian komunal. Sumber: https://www.ihchina.cn/project_details/15292/.
+
 ## 5. Kasus verifikasi yang masih terbuka
 
 Kasus berikut jangan diputuskan hanya berdasarkan nama atau label ritual:
-- FT-214, FT-232, FT-234–235: observansi musiman/keagamaan dan status perayaan.
-- FT-307, FT-309–310, FT-329, FT-334: pertemuan/ritual/prosesi komunal.
-- FT-412: pertemuan lokal 4 bulan 8.
+- FT-232: pastikan entri final hanya membahas praktik 迎春 yang hidup, bukan definisi 节气.
+- FT-235: perlu bukti tambahan tentang struktur perayaan publik/komunal, bukan sekadar tanggal pemujaan.
 - Kasus lain yang ditandai sementara pada tabel di atas.
 
 Verifikasi harus merujuk pada `sumber_ref` yang sudah ada terlebih dahulu, kemudian sumber resmi/akademik bila diperlukan. Klaim yang belum diverifikasi tidak boleh dinaikkan menjadi fakta.
