@@ -28,7 +28,7 @@ Terakhir diperbarui: 2026-12-19
 - Bagian 4 (kategori 13–16): belum dikembangkan dalam struktur kategori yang telah dikonfirmasi; direncanakan setelah Bagian 3 ditutup.
 
 ### Prioritas langsung
-1. Susun usulan perubahan data FT secara terpisah berdasarkan register v1.7: entri yang dipertahankan, perlu dibatasi/diperbaiki, dikeluarkan, atau perlu verifikasi sumber tambahan. Jangan mengubah batch historis sebelum usulan diperiksa dan disetujui.
+1. Tinjau dan putuskan draf `FT/USULAN_KURASI_DATA_FT_001_635.md`. Setelah persetujuan, siapkan manifest perubahan per ID dan diff keluaran kurasi; jangan mengubah batch historis.
 2. Lanjutkan temuan Bagian 3 yang masih terbuka pada kategori TK/FL/SM; jangan mengulang audit relasi FT-001–FT-340 atau audit cakupan FT-001–635 tanpa temuan baru.
 3. Setelah Bagian 3 benar-benar ditutup, rancang prompt dan uji kategori 13–16.
 4. Jaga konsistensi blueprint, status, log, dan panduan serah-terima.
