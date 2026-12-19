@@ -1,6 +1,6 @@
 # STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
 
-Terakhir diperbarui: 2026-12-13
+Terakhir diperbarui: 2026-12-19
 
 ## STATUS TERKINI — SUMBER KEBENARAN
 - Blueprint induk: `docs/BLUEPRINT_INDUK.md` (arah jangka panjang, tahap, gerbang mutu, dan urutan prioritas).
@@ -11,11 +11,20 @@ Terakhir diperbarui: 2026-12-13
 - Prompt resmi tidak diubah tanpa persetujuan. Batch historis dipertahankan. Tidak ada merge ke `main` tanpa instruksi eksplisit.
 - Prinsip efisiensi: tidak mengulang audit/batch yang sudah selesai kecuali ada temuan baru yang relevan.
 
+### Audit cakupan kategori FT — selesai 2026-12-19
+- Register pusat: `FT/REGISTER_AUDIT_CAKUPAN_FT_001_635.md`, versi **v1.7 — BELUM FINAL**.
+- Seluruh FT-001–635 kini memiliki keputusan cakupan: FT-001–213 dicatat individual; FT-214–635 dicatat melalui baris rentang/kelompok, dengan keputusan individual tambahan FT-249 dan FT-251–260.
+- Konsistensi diperiksa: tidak ada ID terlewat. FT-001–213 memiliki 213 keputusan individual tanpa duplikasi. FT-214–635 mencakup 422 ID; satu baris duplikat FT-253 telah dibersihkan.
+- FT-001–213: 182 PERTAHANKAN, 23 PERTAHANKAN bersyarat, 5 KELUARKAN sementara, 3 KELUARKAN.
+- Enam kasus verifikasi khusus FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah diputuskan dan diselaraskan dengan catatan relasi.
+- Batas penting: register ini menyelesaikan klasifikasi kesesuaian kategori FT, bukan validasi ulang seluruh klaim historis/sumber primer untuk semua 635 entri. Tidak ada batch historis yang dihapus, dipindahkan, atau diubah.
+- Langkah berikutnya: susun usulan perubahan data terpisah berdasarkan keputusan register; jangan menerapkan penghapusan/pemindahan sebelum rencana diperiksa dan disetujui.
+
 ### Posisi kategori
 - Bagian 1 (CY/YY/GY/GE): dinyatakan memenuhi standar berdasarkan hasil evaluasi historis. Tidak perlu retest penuh.
 - Bagian 2 (YU/ER/XH/MG): dinyatakan memenuhi standar; batch 01b memperoleh 22 DITERIMA, 3 PERLU PERBAIKAN, 0 DITOLAK. Tiga catatan minor dilaporkan ditangani saat kurasi; retest penuh tidak diperlukan.
 - Bagian 3 (TK/FL/SM/FT): prompt v2.0 tersedia. Pekerjaan lanjutan telah berlangsung pada branch aktif; gunakan batch dan checkpoint terbaru sebagai titik lanjut, bukan langkah berikutnya yang tertulis dalam catatan 10 Desember.
-- FT-001–FT-340: 68 batch. Register relasi/duplikasi mencakup 340 ID unik, dengan 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Pemeriksaan relasi/duplikasi ini bukan verifikasi ulang seluruh fakta terhadap sumber primer.
+- Audit relasi/duplikasi FT-001–340: 340 ID unik, 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi identitas yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Ini adalah audit relasi, bukan verifikasi ulang seluruh fakta sumber primer.
 - Bagian 4 (kategori 13–16): belum dikembangkan dalam struktur kategori yang telah dikonfirmasi; direncanakan setelah Bagian 3 ditutup.
 
 ### Prioritas langsung
