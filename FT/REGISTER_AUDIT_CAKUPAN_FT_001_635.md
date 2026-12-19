@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.3 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.4 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -554,6 +554,46 @@ Pencocokan keputusan cakupan dengan 10 kelompok duplikasi berkeyakinan tinggi me
 - **SEM-031 (FT-163 / FT-235):** hubungan melalui penghormatan kepada Guanyin. FT-163 adalah tradisi ziarah/庙会 lokal di Baodingshan; FT-235 merupakan catatan peringatan Guanyin yang lebih luas. Hubungan ini bukan identitas yang sama dan tidak membuktikan FT-235 memenuhi cakupan FT di Huadu. Status FT-235 tetap KELUARKAN sementara sampai ada bukti perayaan lokal yang terstruktur.
 - **SEM-035 (termasuk FT-099):** hubungan tematik penghormatan bentang alam/tempat suci. FT-099 tetap tradisi Ruoergai yang berbeda dari ritual gunung/ziarah komunitas lain; status PERTAHANKAN bersyarat tetap berlaku sesuai §5.
 
+
+### Rekonsiliasi seluruh relasi semantik SEM-001–SEM-047
+
+Seluruh 47 relasi semantik dalam audit FT-001–340 telah dipetakan terhadap keputusan cakupan. Hasil pemetaan tidak menunjukkan alasan untuk menggabungkan festival yang berbeda hanya karena kesamaan tanggal, tokoh/dewa yang dihormati, simbol, genre seni, fungsi sosial, atau tema ritual. Relasi dipertahankan sebagai tautan pengetahuan dan navigasi, bukan sebagai identitas festival baru.
+
+Kelompok relasi telah diperiksa dalam cakupan berikut:
+- **Induk kalender dan adat lokal:** SEM-001, SEM-011–014, SEM-033–034, SEM-040–042, SEM-046–047. Hubungkan ke festival/penanda kalender induk, tetapi pertahankan nama, komunitas, lokasi, dan bentuk adat lokal.
+- **Musim, pertanian, panen, dan siklus ritual:** SEM-002, SEM-005, SEM-007–009, SEM-023–024, SEM-030, SEM-043–045. Kesamaan fungsi agraris atau posisi dalam satu siklus tidak otomatis menjadikan dua kegiatan satu festival.
+- **Kemiripan praktik atau simbol lintas komunitas:** SEM-003–004, SEM-006, SEM-010, SEM-020–022, SEM-025–029, SEM-032, SEM-037. Kesamaan lagu, genderang, burung, air, api, gunung, hutan, atau pertemuan sosial dicatat sebagai hubungan tema; identitas etnis dan lokal tetap terpisah.
+- **Pekan kuil, tempat suci, figur penghormatan, dan tradisi maritim:** SEM-015–018, SEM-031, SEM-035–039. Kesamaan figur atau lokasi suci tidak cukup untuk menyatukan organisasi, kalender, atau identitas perayaan.
+- **Tradisi lampion dan bentuk perayaan lokal:** SEM-019. Kelompok besar ini tetap berupa tradisi lokal yang berbeda; tautan ke 元宵节/灯会 hanya digunakan bila tanggal dan sumber setiap entri mendukung.
+
+#### Catatan konflik antara rekomendasi relasi dan kelayakan kategori
+
+Audit relasi/duplikasi menilai hubungan identitas atau kemiripan tradisi. Ia bukan putusan otomatis bahwa semua ID terkait layak berada dalam kategori FT. Karena itu, rekomendasi relasi yang memakai kata “pertahankan” tidak membatalkan hasil audit cakupan yang menilai bahwa suatu entri hanya ritual privat, praktik melaut, atau pertunjukan mandiri.
+
+Kasus yang secara eksplisit harus dibaca dengan pemisahan dua lapis tersebut:
+- **FT-093 仡佬毛龙节 (SEM-014):** relasi dengan 元宵节 hanya menunjukkan konteks kalender pertunjukan naga. Register cakupan tetap KELUARKAN karena uraian mengidentifikasi pertunjukan yang tampil pada festival lain, bukan festival mandiri.
+- **FT-080 渔民开洋谢洋节 (SEM-036):** relasi tema maritim/kepercayaan laut tidak membuktikan struktur festival publik. Status KELUARKAN sementara tetap berlaku.
+- **FT-214 河东劝耕节 (SEM-044):** kesamaan tanggal dengan 二月二龙抬头 tidak membuktikan festival kontemporer; status KELUARKAN tetap berlaku berdasarkan bukti yang tersedia.
+- **FT-235 观音诞 (SEM-031):** hubungan figur Guanyin dengan FT-163 tidak membuktikan adanya perayaan publik terstruktur di lokasi cakupan FT-235; status KELUARKAN sementara tetap berlaku.
+- **FT-308、FT-321、FT-330、FT-332、FT-265 (SEM-035):** hubungan tematik bentang alam/tempat suci tidak mengubah status entri yang dinilai sebagai ritual gunung/pohon mandiri tanpa struktur festival publik.
+- **FT-099 (SEM-035):** tetap PERTAHANKAN bersyarat sebagaimana §5 karena bukti Ruoergai menunjukkan rangkaian komunal yang lebih luas daripada ritus privat.
+
+Dengan demikian, 47 relasi semantik sudah direkonsiliasi sebagai hubungan pengetahuan. Tidak ada keputusan kategori yang dinaikkan hanya karena rekomendasi relasi, dan tidak ada entri yang digabung atau dihapus.
+
+### Rekonsiliasi delapan kelompok festival induk/adat lokal
+
+Delapan kelompok dalam `related_but_not_automatically_duplicate` telah diperiksa:
+1. **春节:** adat lokal dan pekan kuil yang berlangsung sebelum atau selama Tahun Baru ditautkan ke kalender 春节; Xiaonian, 送穷, tradisi She, pekan kuil, dan Tahun Baru Mongol tetap memiliki identitas masing-masing.
+2. **元宵节 (FT-006 / FT-312):** praktik 黄河阵 ditautkan ke festival induk; bukan duplikasi 元宵节.
+3. **重阳节:** FT-298 dan FT-299 dipertahankan sebagai adat lokal berbeda dan ditautkan ke 重阳节.
+4. **冬至:** FT-206 dan FT-273 adalah satu identitas lokal 三门祭冬 yang harus dikonsolidasikan; tautkan ke FT-009 冬至 sebagai konteks kalender. Syarat cakupan komunal pada FT-206 tetap berlaku.
+5. **三月三:** FT-014 adalah kerangka kalender umum; FT-058/FT-220 adalah satu identitas perayaan She menurut DUP-002; FT-090 adalah tradisi Li yang berbeda. Kesamaan tanggal tidak menyatukan identitas etnis.
+6. **端午节:** FT-286 hingga FT-289 ditautkan sebagai tradisi lokal terkait budaya 端午; pertahankan bentuk dan komunitas masing-masing, bukan duplikasi otomatis.
+7. **中秋节:** FT-296 dan FT-297 adalah tradisi regional berbeda yang ditautkan ke festival induk 中秋节.
+8. **元宵节 (FT-006 / FT-290):** FT-290 dipertahankan sebagai dokumentasi perayaan Yuanxiao regional Hakka dan ditautkan ke festival induk.
+
+Kelompok induk/adat lokal ini beririsan dengan relasi SEM dan kelompok DUP; jangan menghitung satu ID lebih dari sekali sebagai identitas aktif. Jika sebuah adat lokal juga tercantum sebagai varian nama/duplikat identitas, keputusan DUP yang spesifik mengatur konsolidasi identitas, sementara tautan festival induk tetap menjadi relasi kalender.
+
 Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 relasi induk/adat lokal. Angka-angka tersebut adalah hasil audit relasi FT-001–340, bukan bukti bahwa semua fakta historis telah diverifikasi ulang. Batch historis tidak diubah dan tidak ada penghapusan data yang dilakukan.
 
 ## 7. Batas keputusan
@@ -568,7 +608,7 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 
 1. Keputusan individual FT-001–213 telah dikonsolidasikan. Sepuluh kelompok duplikasi berkeyakinan tinggi dan REL-001 telah dicocokkan dengan keputusan cakupan; SEM-031 dan SEM-035 juga telah diperiksa khusus karena beririsan dengan kasus verifikasi yang baru diputuskan.
 2. Enam kasus VERIFIKASI eksplisit FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah ditelaah dan diputuskan pada §5; status sementara dan bersyarat tetap harus dibatasi sesuai bukti sumber.
-3. Lanjutkan pemetaan silang atas relasi semantik lain dan delapan kelompok relasi induk/adat lokal dalam audit FT-001–340. Fokus pada dampaknya terhadap cakupan, bukan mengulang pemeriksaan duplikasi atau menggabungkan tradisi yang berbeda.
+3. Seluruh SEM-001–047 dan delapan kelompok festival induk/adat lokal FT-001–340 telah direkonsiliasi pada §6. Tahap berikutnya adalah pemeriksaan konsistensi register untuk rentang FT-214–635 dan memastikan tidak ada keputusan cakupan yang tertinggal atau bertentangan.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
 5. Ajukan rencana perubahan data terpisah untuk persetujuan; jangan mengedit batch historis secara langsung.
 
@@ -577,4 +617,4 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. FT-201–213 telah dikonsolidasikan secara individual pada §4.0D.
 
 ---
-Register v1.3 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v1.4 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
