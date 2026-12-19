@@ -1094,3 +1094,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-256: sumber yang tersedia belum cukup memastikan atribusi Gelao dan struktur komunal; uraian 春社 yang lebih rinci dalam sumber pembanding merujuk Mulao. Tetap ditahan sampai atribusi Gelao dapat dibuktikan.
 - Triase 31 entri bersyarat diperbarui: 15 koreksi wajib, 13 penajaman terbatas, 2 ditahan (FT-109 dan FT-256), 1 identitas perlu ditentukan ulang (FT-232).
 - Dokumen review dan kolom manifest diperbarui. Tidak ada batch historis yang diubah.
+
+
+## 2026-12-19 — Pemeriksaan sumber tambahan FT-099, FT-114, FT-115
+- FT-099: sumber resmi Ruoergai mengonfirmasi kegiatan komunal dan hiburan setelah ritual, sekaligus mencatat pembatasan partisipasi perempuan. Koreksi entri wajib mencatat batasan gender dan komunitas lokal.
+- FT-114: sumber NEAC menyebut 祭山神 pada 三月初三 sebagai kegiatan seluruh desa di banyak komunitas Gelao, tetapi pesertanya laki-laki dan ada pengecualian wilayah. Koreksi entri wajib menyatakan batasan tersebut.
+- FT-115: sumber yang ditemukan menggambarkan persembahan api pada tingkat rumah tangga/keluarga; belum ditemukan bukti struktur festival publik. Entri ditahan dari rilis FT sampai ada bukti komunal tambahan.
+- Triase 31 entri bersyarat kini: 14 koreksi wajib, 13 penajaman terbatas, 3 ditahan (FT-109, FT-115, FT-256), dan 1 identitas perlu ditentukan ulang (FT-232).
+- Dokumen review dan manifest diperbarui; tidak ada batch historis yang diubah.
