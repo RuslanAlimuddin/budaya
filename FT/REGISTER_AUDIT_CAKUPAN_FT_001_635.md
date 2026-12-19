@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.2 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.3 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -566,15 +566,15 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 
 ## 8. Langkah berikutnya
 
-1. Keputusan individual FT-001–213 telah dikonsolidasikan; kelompok duplikasi/relasi FT-001–340 yang sudah tercatat telah direkonsiliasi pada §6 tanpa mengulang audit semantik.
+1. Keputusan individual FT-001–213 telah dikonsolidasikan. Sepuluh kelompok duplikasi berkeyakinan tinggi dan REL-001 telah dicocokkan dengan keputusan cakupan; SEM-031 dan SEM-035 juga telah diperiksa khusus karena beririsan dengan kasus verifikasi yang baru diputuskan.
 2. Enam kasus VERIFIKASI eksplisit FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah ditelaah dan diputuskan pada §5; status sementara dan bersyarat tetap harus dibatasi sesuai bukti sumber.
-3. Cocokkan keputusan cakupan dengan hasil relasi/duplikasi FT-001–340 agar duplikat tidak dihitung sebagai identitas festival aktif terpisah.
+3. Lanjutkan pemetaan silang atas relasi semantik lain dan delapan kelompok relasi induk/adat lokal dalam audit FT-001–340. Fokus pada dampaknya terhadap cakupan, bukan mengulang pemeriksaan duplikasi atau menggabungkan tradisi yang berbeda.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
 5. Ajukan rencana perubahan data terpisah untuk persetujuan; jangan mengedit batch historis secara langsung.
 
 ### Catatan cakupan audit relasi/duplikasi
 
-`FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. Rentang FT-201–213 masih menunggu keputusan per-ID.
+`FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. FT-201–213 telah dikonsolidasikan secara individual pada §4.0D.
 
 ---
-Register v0.8 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v1.3 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
