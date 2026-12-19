@@ -1059,3 +1059,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Batch historis, prompt resmi, master registry, repo `mandarin_app`, dan branch `main` tidak diubah.
 - Commit register final audit: `061880d682f4e0c668b35adf4f1e8a7ebd5e052d`; content SHA `4efa2eceb344a68f59ac29a481ba3e24afc8ce02`.
 - Status: **register cakupan lengkap dan audit konsistensi selesai; perubahan data menunggu rencana terpisah dan persetujuan.**
+
+
+## 2026-12-19 — Draf usulan kurasi data FT-001–635 dibuat
+- Dokumen baru: `FT/USULAN_KURASI_DATA_FT_001_635.md`.
+- Acuan: register cakupan FT v1.7. Klasifikasi 635 ID diringkas menjadi 332 PERTAHANKAN, 31 PERTAHANKAN bersyarat, 41 PERTAHANKAN sementara, 58 KELUARKAN sementara, dan 173 KELUARKAN.
+- Usulan memisahkan pengeluaran dari kategori FT dari penghapusan arsip: batch historis tetap utuh; tidak ada perpindahan otomatis ke kategori lain.
+- Urutan penerapan, syarat perbaikan, verifikasi tertunda, validasi, dan gerbang persetujuan dicatat dalam dokumen.
+- Dokumen berstatus **DRAF USULAN — BELUM DISETUJUI, BELUM DITERAPKAN**. Tidak ada batch JSON, prompt resmi, master registry, atau `main` yang diubah.
+- Commit dokumen usulan: `96dda2574866eee52e8f2794fa2860be1eb5f8e8`; content SHA terverifikasi: `3f5c4c0b25262d97fa50034108200102cac06daf`.
