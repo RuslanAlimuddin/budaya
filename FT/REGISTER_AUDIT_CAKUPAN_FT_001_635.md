@@ -388,7 +388,7 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 | Rentang/ID | Keputusan kerja | Catatan |
 |---|---|---|
 | FT-471–489 | KELUARKAN, kecuali yang dinyatakan berikut | Cerita rakyat, lagu, tarian, seni pertunjukan, atau kebiasaan/teknik kuliner; bukan festival mandiri. |
-| FT-490 | PERTAHANKAN sementara | 大田赛猪节; festival komunitas, perlu mempertahankan bukti dan konteks lokal. |
+| FT-490 | PERTAHANKAN bersyarat | 大田赛猪节 memiliki struktur perayaan komunal yang terdokumentasi, tetapi pelaksanaan dan tanggal berbeda menurut desa: 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三. Uraian wajib membatasi lokasi, penyelenggara, dan tanggal; jangan menggeneralisasi satu jadwal untuk seluruh Datian. |
 | FT-491–494 | KELUARKAN | Seni bela diri, teknik produksi, atau kebiasaan mandi. |
 | FT-495 | PERTAHANKAN | Upacara pendidikan anak yang secara eksplisit terikat Qixi. |
 | FT-496–500 | KELUARKAN | Teknik tata rias, kuliner, teh, atau pembuatan kapal. |
@@ -489,11 +489,14 @@ Kasus berikut jangan diputuskan hanya berdasarkan nama atau label ritual:
 - FT-214, FT-232, FT-234–235: observansi musiman/keagamaan dan status perayaan.
 - FT-307, FT-309–310, FT-329, FT-334: pertemuan/ritual/prosesi komunal.
 - FT-412: pertemuan lokal 4 bulan 8.
-- FT-490: rincian bukti festival komunitas.
-- FT-214, FT-232, FT-234–235: observansi musiman/keagamaan dan status perayaan.
+- FT-490 telah diverifikasi dan diputuskan PERTAHANKAN bersyarat; lihat catatan verifikasi pada §4.4.
 - Kasus lain yang ditandai sementara pada tabel di atas.
 
 Verifikasi harus merujuk pada `sumber_ref` yang sudah ada terlebih dahulu, kemudian sumber resmi/akademik bila diperlukan. Klaim yang belum diverifikasi tidak boleh dinaikkan menjadi fakta.
+
+### Catatan verifikasi FT-490 — 大田赛猪节
+
+Sumber resmi Pemerintah Kota Sanming menjelaskan kegiatan tahunan 正月十四 oleh keturunan keluarga Su, persembahan babi, pemilihan 猪王, dan jamuan 全猪宴. Laporan Sanming Daily tahun 2026 yang diterbitkan melalui Sanming Civilization Network memperjelas bahwa 内洋村 dan 美阳村 masing-masing menyelenggarakan赛猪会 pada tanggal berbeda: 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三. Laporan tersebut juga menyebut kegiatan terbuka bagi pengunjung dan menarik ribuan orang. Dengan demikian, entri ini sesuai FT sebagai perayaan komunal lokal, tetapi wajib membatasi variasi desa dan tanggal serta tidak menggambarkannya sebagai satu jadwal seragam. Sumber: Pemerintah Kota Sanming (2024), https://www.sm.gov.cn/zw/ztzl/xxwltjg/zs_38163/202402/t20240229_2004809.htm; Sanming Civilization Network / Sanming Daily (2026-05-15), https://fjsm.wenming.cn/wmsm/202605/t20260515_9244255.shtml.
 
 ## 6. Deduplikasi dan relasi
 
