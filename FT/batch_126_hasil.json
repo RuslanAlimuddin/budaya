@@ -1,0 +1,503 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-630",
+  "entri": [
+    {
+      "id": "FT-626",
+      "kategori": "FT",
+      "hanzi": "香云纱染整技艺",
+      "hanzi_tradisional": "香雲紗染整技藝",
+      "pinyin": "xiāng yún shā rǎn zhěng jì yì",
+      "arti_harfiah": "keterampilan pewarnaan dan penyempurnaan kain Xiangyunsha",
+      "makna": "Teknik penyempurnaan kain sutra yang berkembang di Shunde, Guangdong. Kain dicelup dengan ekstrak 薯莨 (umbi tanaman pewarna dan penyamak), dijemur, lalu dilapisi lumpur sungai tertentu. Setelah lumpur dibersihkan, proses dapat diulang hingga kain memperoleh warna gelap berkilau dan tekstur khas. Teknik ini memadukan pengetahuan tanaman, tanah, air, cuaca, dan serat sutra.",
+      "asal_usul": "Xiangyunsha berkembang di Delta Sungai Mutiara, khususnya Shunde dan wilayah sekitarnya. Teknik ini dikenal karena memanfaatkan ekstrak 薯莨 dan lumpur sungai dalam penyempurnaan sutra. Asal nama 香云纱 memiliki beberapa penjelasan populer sehingga tidak ditetapkan satu etimologi tunggal.",
+      "contoh": [
+        {
+          "hanzi": "香云纱需要经过多次染整",
+          "pinyin": "xiāng yún shā xū yào jīng guò duō cì rǎn zhěng",
+          "id": "Kain Xiangyunsha melalui proses penyempurnaan berkali-kali."
+        },
+        {
+          "hanzi": "工匠把薯莨汁涂在丝绸上",
+          "pinyin": "gōng jiàng bǎ shǔ liáng zhī tú zài sī chóu shàng",
+          "id": "Perajin mengoleskan sari shuliang pada sutra."
+        },
+        {
+          "hanzi": "河泥使布料形成独特的光泽",
+          "pinyin": "hé ní shǐ bù liào xíng chéng dú tè de guāng zé",
+          "id": "Lumpur sungai memberi kain kilau khas."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "薯莨",
+          "pinyin": "shǔ liáng",
+          "id": "tanaman penghasil sari pewarna dan penyamak"
+        },
+        {
+          "hanzi": "过泥",
+          "pinyin": "guò ní",
+          "id": "tahap melapisi kain dengan lumpur sungai"
+        },
+        {
+          "hanzi": "晒莨",
+          "pinyin": "shài liáng",
+          "id": "menjemur kain setelah diberi sari tanaman"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "alam"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Xiangyunsha bukan teknik menenun sutra dan bukan batik tahan-lilin. Identitasnya terletak pada penyempurnaan kain melalui sari 薯莨 dan lumpur sungai. Kondisi lumpur, cuaca, dan jumlah pengulangan memengaruhi hasil.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14349/",
+        "https://whly.gd.gov.cn/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选适合染整的桑蚕丝坯绸",
+          "daerah": "伦教街道, 顺德区, 佛山市, 广东省"
+        },
+        {
+          "kegiatan": "处理薯莨块茎并提取染液",
+          "daerah": "顺德区伦教传统作坊, 佛山市, 广东省"
+        },
+        {
+          "kegiatan": "浸染薯莨汁并反复晾晒",
+          "daerah": "顺德区伦教街道, 佛山市, 广东省"
+        },
+        {
+          "kegiatan": "在布面涂覆河泥并静置",
+          "daerah": "珠江三角洲传统香云纱染整场地, 广东省"
+        },
+        {
+          "kegiatan": "清洗泥层、继续晾晒并整理成品",
+          "daerah": "顺德区伦教街道, 佛山市, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "双皮奶",
+          "pinyin": "shuāng pí nǎi",
+          "id": "puding susu khas Shunde dengan lapisan kulit susu",
+          "daerah": "顺德区, 佛山市, 广东省"
+        },
+        {
+          "hanzi": "伦教糕",
+          "pinyin": "lún jiào gāo",
+          "id": "kue fermentasi beras khas Lunjiao",
+          "daerah": "伦教街道, 顺德区, 佛山市, 广东省"
+        }
+      ],
+      "makna_filosofis": "Teknik ini menunjukkan keterampilan yang tumbuh dari pengamatan hubungan bahan alam dan lingkungan. Keahlian perajin terletak pada membaca kondisi kain, sari tanaman, lumpur, dan cuaca.",
+      "variasi_daerah": "Pusat tradisi yang paling dikenal berada di Shunde, terutama Lunjiao. Praktik di Delta Sungai Mutiara dapat berbeda dalam pemilihan bahan, sumber lumpur, jumlah pencelupan, dan penyelesaian permukaan."
+    },
+    {
+      "id": "FT-627",
+      "kategori": "FT",
+      "hanzi": "潮州嵌瓷",
+      "hanzi_tradisional": "潮州嵌瓷",
+      "pinyin": "cháo zhōu qiàn cí",
+      "arti_harfiah": "seni menyisipkan dan menempelkan porselen Chaozhou",
+      "makna": "Seni dekorasi arsitektur tradisional kawasan Chaoshan, Guangdong, yang memakai pecahan porselen berwarna untuk membentuk ornamen timbul pada bubungan atap, kuil, balai leluhur, dan bangunan tradisional. Perajin memotong pecahan keramik, menyusunnya di atas dasar perekat, lalu membangun komposisi bunga, burung, hewan, tokoh cerita, atau adegan opera.",
+      "asal_usul": "嵌瓷 berkembang dalam tradisi arsitektur Chaozhou dan Chaoshan. Sumber warisan budaya takbenda mencatatnya sebagai kerajinan lokal yang terkait dengan dekorasi bangunan keagamaan dan rumah tradisional. Perkembangannya berlangsung bertahap; tanggal tunggal penciptaannya tidak dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "潮州嵌瓷装饰着传统屋脊",
+          "pinyin": "cháo zhōu qiàn cí zhuāng shì zhe chuán tǒng wū jǐ",
+          "id": "Mosaik porselen Chaozhou menghiasi bubungan atap."
+        },
+        {
+          "hanzi": "师傅把彩色瓷片剪成花瓣",
+          "pinyin": "shī fu bǎ cǎi sè cí piàn jiǎn chéng huā bàn",
+          "id": "Perajin memotong pecahan porselen menjadi kelopak."
+        },
+        {
+          "hanzi": "屋顶上的龙形作品十分醒目",
+          "pinyin": "wū dǐng shàng de lóng xíng zuò pǐn shí fēn xǐng mù",
+          "id": "Karya naga di atap sangat mencolok."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "瓷片",
+          "pinyin": "cí piàn",
+          "id": "pecahan porselen"
+        },
+        {
+          "hanzi": "屋脊",
+          "pinyin": "wū jǐ",
+          "id": "bubungan atap"
+        },
+        {
+          "hanzi": "立体造型",
+          "pinyin": "lì tǐ zào xíng",
+          "id": "pembentukan ornamen tiga dimensi"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "cerita_rakyat"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "嵌瓷 merupakan dekorasi arsitektur berbasis pecahan keramik, bukan proses membuat porselen baru. Motif dapat mengambil tema cerita rakyat, tokoh opera, tumbuhan, dan hewan. Tidak semua bangunan memakai susunan yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14092/",
+        "https://whly.gd.gov.cn/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选颜色和厚度合适的彩瓷片",
+          "daerah": "湘桥区及潮安区传统作坊, 潮州市, 广东省"
+        },
+        {
+          "kegiatan": "按照图样把瓷片剪切成所需形状",
+          "daerah": "湘桥区, 潮州市, 广东省"
+        },
+        {
+          "kegiatan": "在屋脊或墙面制作承托底层",
+          "daerah": "潮州市古建筑修缮现场, 广东省"
+        },
+        {
+          "kegiatan": "逐片拼贴并塑造花鸟、人物和瑞兽",
+          "daerah": "潮州古城及周边祠堂、庙宇, 广东省"
+        },
+        {
+          "kegiatan": "补缝、固定并检查整体结构",
+          "daerah": "潮安区及湘桥区, 潮州市, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "潮州蚝烙",
+          "pinyin": "cháo zhōu háo luò",
+          "id": "omelet tiram khas Chaozhou",
+          "daerah": "潮州市, 广东省"
+        },
+        {
+          "hanzi": "潮州牛肉丸",
+          "pinyin": "cháo zhōu niú ròu wán",
+          "id": "bakso daging sapi khas Chaozhou",
+          "daerah": "潮州市, 广东省"
+        }
+      ],
+      "makna_filosofis": "Pecahan bahan yang tidak lagi digunakan diubah menjadi karya dekoratif. Teknik ini mencerminkan kecermatan dan kreativitas dalam memperindah ruang hidup serta bangunan komunitas.",
+      "variasi_daerah": "Teknik tersebar di Chaozhou dan kawasan Chaoshan. Perbedaan tampak pada dasar konstruksi, kepadatan pecahan, pilihan warna, tema ornamen, dan tingkat relief."
+    },
+    {
+      "id": "FT-628",
+      "kategori": "FT",
+      "hanzi": "广州榄雕",
+      "hanzi_tradisional": "廣州欖雕",
+      "pinyin": "guǎng zhōu lǎn diāo",
+      "arti_harfiah": "seni ukir biji zaitun hitam Guangzhou",
+      "makna": "Seni ukir mikro yang menggunakan biji 乌榄 (zaitun hitam Tiongkok) sebagai bahan utama. Biji dipilih menurut bentuk dan kepadatan, dibersihkan, diberi pola, lalu diukir dengan pahat kecil menjadi figur, perahu, bangunan, atau adegan berongga. Ukuran bahan yang kecil menuntut pengendalian tangan, alat tajam, dan perencanaan bentuk yang cermat.",
+      "asal_usul": "广州榄雕 tumbuh di Guangdong sebagai kerajinan ukir yang memanfaatkan biji 乌榄. Catatan warisan budaya takbenda menghubungkan kerajinan ini dengan kawasan Guangzhou dan tradisi benda hias berukuran kecil. Riwayat lokal menyebut pewarisan antargenerasi; tanggal awal tunggal tidak dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "这件榄雕作品刻着一艘小船",
+          "pinyin": "zhè jiàn lǎn diāo zuò pǐn kè zhe yì sōu xiǎo chuán",
+          "id": "Karya ukir biji zaitun ini menggambarkan perahu kecil."
+        },
+        {
+          "hanzi": "工匠先挑选形状完整的乌榄核",
+          "pinyin": "gōng jiàng xiān tiāo xuǎn xíng zhuàng wán zhěng de wū lǎn hé",
+          "id": "Perajin memilih biji zaitun hitam yang utuh."
+        },
+        {
+          "hanzi": "微雕需要稳定而细致的手法",
+          "pinyin": "wēi diāo xū yào wěn dìng ér xì zhì de shǒu fǎ",
+          "id": "Ukiran mikro membutuhkan teknik tangan stabil dan teliti."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "乌榄核",
+          "pinyin": "wū lǎn hé",
+          "id": "biji zaitun hitam Tiongkok untuk bahan ukiran"
+        },
+        {
+          "hanzi": "镂空",
+          "pinyin": "lòu kōng",
+          "id": "teknik membuat bagian ukiran berongga"
+        },
+        {
+          "hanzi": "微雕",
+          "pinyin": "wēi diāo",
+          "id": "seni ukir berukuran sangat kecil"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Bahan 榄雕 adalah biji 乌榄, bukan zaitun Eropa. Ukiran dapat dibuat sebagai karya tunggal atau objek rumit. Biji yang kecil dan rapuh membatasi kesalahan saat pengerjaan.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14219/",
+        "https://wglj.gz.gov.cn/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "采收乌榄并挑选成熟完整的果核",
+          "daerah": "增城区新塘镇及广州周边产区, 广东省"
+        },
+        {
+          "kegiatan": "清理果核并进行干燥和表面处理",
+          "daerah": "增城区传统榄雕作坊, 广州市, 广东省"
+        },
+        {
+          "kegiatan": "在果核表面描绘微型图样",
+          "daerah": "增城区新塘镇, 广州市, 广东省"
+        },
+        {
+          "kegiatan": "使用细小刻刀雕刻人物、舟船或建筑",
+          "daerah": "增城区榄雕传习场所, 广州市, 广东省"
+        },
+        {
+          "kegiatan": "进行镂空、打磨并制作底座",
+          "daerah": "增城区传统工艺工作室, 广州市, 广东省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "挂绿荔枝",
+          "pinyin": "guà lǜ lì zhī",
+          "id": "varietas leci terkenal dari Zengcheng",
+          "daerah": "增城区, 广州市, 广东省"
+        },
+        {
+          "hanzi": "丝苗米",
+          "pinyin": "sī miáo mǐ",
+          "id": "beras lokal berbutir ramping dari kawasan Guangzhou",
+          "daerah": "增城区, 广州市, 广东省"
+        }
+      ],
+      "makna_filosofis": "Seni ini memperlihatkan bagaimana biji buah dapat menjadi karya bernilai melalui ketekunan dan kecermatan. Keahlian perajin terletak pada membayangkan bentuk utuh di dalam bahan yang terbatas.",
+      "variasi_daerah": "Tradisi Guangzhou 榄雕 berhubungan erat dengan Zengcheng dan wilayah sekitar Guangzhou. Bentuk karya, kerumitan, dan gaya ukiran berbeda menurut perajin serta ukuran alami biji."
+    },
+    {
+      "id": "FT-629",
+      "kategori": "FT",
+      "hanzi": "苗族蜡染技艺",
+      "hanzi_tradisional": "苗族蠟染技藝",
+      "pinyin": "miáo zú là rǎn jì yì",
+      "arti_harfiah": "keterampilan batik lilin masyarakat Miao",
+      "makna": "Teknik pewarnaan kain tahan-lilin yang dipraktikkan komunitas Miao, termasuk di Danzhai, Guizhou. Perajin menggambar pola dengan alat khusus dan lilin panas. Bagian tertutup lilin menahan pewarna, sedangkan bagian terbuka menyerap warna indigo. Setelah pencelupan, lilin dilepaskan melalui perebusan sehingga pola tampak. Retakan kecil pada lilin dapat menghasilkan garis khas 冰纹 (pola retak seperti es).",
+      "asal_usul": "蜡染 merupakan teknik tekstil lama yang berkembang di sejumlah komunitas etnis Tiongkok barat daya. Di Danzhai, Guizhou, teknik ini menjadi bagian penting tradisi tekstil Miao dan diwariskan dalam keluarga serta komunitas. Cerita lokal sering menghubungkannya dengan masa sangat lampau, tetapi tanggal pasti penciptaannya tidak dapat ditetapkan.",
+      "contoh": [
+        {
+          "hanzi": "苗族蜡染常用蓝白两种颜色",
+          "pinyin": "miáo zú là rǎn cháng yòng lán bái liǎng zhǒng yán sè",
+          "id": "Batik lilin Miao sering memakai warna biru dan putih."
+        },
+        {
+          "hanzi": "蜡液可以保护布料上的图案",
+          "pinyin": "là yè kě yǐ bǎo hù bù liào shàng de tú àn",
+          "id": "Lilin melindungi pola pada kain."
+        },
+        {
+          "hanzi": "染色以后要把蜡质清除",
+          "pinyin": "rǎn sè yǐ hòu yào bǎ là zhì qīng chú",
+          "id": "Setelah pewarnaan, lapisan lilin harus dihilangkan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "蜡刀",
+          "pinyin": "là dāo",
+          "id": "alat untuk menggambar dengan lilin panas"
+        },
+        {
+          "hanzi": "防染",
+          "pinyin": "fáng rǎn",
+          "id": "teknik menahan pewarna pada bagian tertentu"
+        },
+        {
+          "hanzi": "冰纹",
+          "pinyin": "bīng wén",
+          "id": "pola retakan halus pada lapisan lilin"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "keluarga"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Batik Miao memiliki variasi antarkomunitas. Di Danzhai, pola dan penggunaan kain berhubungan dengan pakaian serta ekspresi budaya setempat. Berbeda dari Xiangyunsha FT-626, teknik ini menggunakan lilin sebagai perintang warna.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14306/",
+        "https://whhly.guizhou.gov.cn/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备棉布、蜂蜡和蓝靛染料",
+          "daerah": "排调镇及周边苗族村寨, 丹寨县, 贵州省"
+        },
+        {
+          "kegiatan": "加热蜂蜡并用蜡刀描绘纹样",
+          "daerah": "丹寨县苗族传统蜡染作坊, 贵州省"
+        },
+        {
+          "kegiatan": "将布料浸入蓝靛染液并控制时间",
+          "daerah": "丹寨县排调镇, 贵州省"
+        },
+        {
+          "kegiatan": "晾晒布料并按需要重复浸染",
+          "daerah": "丹寨县苗族村寨, 贵州省"
+        },
+        {
+          "kegiatan": "煮布脱蜡、清洗并晾干成品",
+          "daerah": "丹寨县传统蜡染传习场所, 贵州省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酸汤鱼",
+          "pinyin": "suān tāng yú",
+          "id": "hidangan ikan dengan kuah asam fermentasi khas Guizhou tenggara",
+          "daerah": "丹寨县及黔东南州, 贵州省"
+        },
+        {
+          "hanzi": "糯米饭",
+          "pinyin": "nuò mǐ fàn",
+          "id": "nasi ketan yang menjadi bagian sajian masyarakat setempat",
+          "daerah": "丹寨县苗族村寨, 贵州省"
+        }
+      ],
+      "makna_filosofis": "Batik lilin menjadi media untuk menyimpan pengetahuan motif, teknik, dan identitas komunitas. Proses menggambar, menahan warna, dan mencelup memperlihatkan hubungan ketelitian kerja dengan pewarisan pengetahuan.",
+      "variasi_daerah": "Danzhai merupakan salah satu pusat batik Miao di Guizhou. Komunitas Miao di Anshun dan Rongjiang memiliki gaya motif, warna, serta fungsi kain yang berbeda."
+    },
+    {
+      "id": "FT-630",
+      "kategori": "FT",
+      "hanzi": "郎卡杰唐卡绘画技艺",
+      "hanzi_tradisional": "郎卡傑唐卡繪畫技藝",
+      "pinyin": "láng kǎ jié táng kǎ huì huà jì yì",
+      "arti_harfiah": "keterampilan melukis Thangka aliran Langkajie",
+      "makna": "Tradisi lukisan Thangka yang dikaitkan dengan pelukis Tibet Langkajie dan berkembang di kawasan Luhuo, Ganzi, Sichuan. Gaya ini dikenal melalui komposisi yang memperhatikan ruang, bentuk arsitektur, pemandangan, serta figur rinci. Perajin menyiapkan dasar kain, membuat sketsa, menerapkan warna, membangun gradasi dan garis, lalu menyelesaikan detail serta ornamen. Tradisi ini menggabungkan kaidah ikonografi Buddhis Tibet dengan ciri artistik aliran setempat.",
+      "asal_usul": "Sumber warisan budaya Sichuan menghubungkan gaya ini dengan Langkajie, pelukis Tibet yang secara tradisional ditempatkan pada abad ke-17. Gaya lukisan diwariskan oleh penerusnya di wilayah Ganzi. Uraian tentang pengaruh perspektif dan seni lukis luar Tibet lebih tepat dipahami sebagai percampuran artistik, bukan penggantian kaidah ikonografi Buddhis.",
+      "contoh": [
+        {
+          "hanzi": "唐卡画师正在绘制佛像",
+          "pinyin": "táng kǎ huà shī zhèng zài huì zhì fó xiàng",
+          "id": "Pelukis Thangka sedang menggambar figur Buddha."
+        },
+        {
+          "hanzi": "郎卡杰画派重视画面的空间感",
+          "pinyin": "láng kǎ jié huà pài zhòng shì huà miàn de kōng jiān gǎn",
+          "id": "Aliran Langkajie memperhatikan kesan ruang dalam lukisan."
+        },
+        {
+          "hanzi": "绘制唐卡需要耐心和专注",
+          "pinyin": "huì zhì táng kǎ xū yào nài xīn hé zhuān zhù",
+          "id": "Melukis Thangka membutuhkan kesabaran dan konsentrasi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "唐卡",
+          "pinyin": "táng kǎ",
+          "id": "lukisan gulung religius dalam tradisi Buddhisme Tibet"
+        },
+        {
+          "hanzi": "矿物颜料",
+          "pinyin": "kuàng wù yán liào",
+          "id": "pigmen yang berasal dari bahan mineral"
+        },
+        {
+          "hanzi": "画派",
+          "pinyin": "huà pài",
+          "id": "aliran atau gaya seni lukis"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "moral"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Thangka merupakan karya religius yang mengikuti kaidah ikonografi dan proporsi tertentu. Entri ini membahas gaya Langkajie di Ganzi, bukan seluruh tradisi Thangka Tibet. Jenis pigmen dan bahan pengikat dapat berbeda menurut periode dan bengkel.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.sccich.cn/",
+        "https://wlt.sc.gov.cn/"
+      ],
+      "keyakinan": "sedang",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备画布、木框并涂制绘画底层",
+          "daerah": "霍尔章谷地区, 炉霍县, 甘孜州, 四川省"
+        },
+        {
+          "kegiatan": "依照图像规范绘制底稿和轮廓",
+          "daerah": "炉霍县藏族唐卡传习场所, 四川省"
+        },
+        {
+          "kegiatan": "研磨矿物颜料并调配颜色",
+          "daerah": "炉霍县传统唐卡绘画作坊, 四川省"
+        },
+        {
+          "kegiatan": "分层着色、塑造明暗并描绘细节",
+          "daerah": "炉霍县及甘孜州唐卡传承工作室, 四川省"
+        },
+        {
+          "kegiatan": "完成金线装饰并装裱唐卡",
+          "daerah": "炉霍县藏族寺院周边传承场所, 四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega tradisional yang umum diminum di kawasan Tibet",
+          "daerah": "炉霍县及甘孜藏族自治州, 四川省"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "makanan dari tepung jelai dataran tinggi",
+          "daerah": "炉霍县及甘孜藏族自治州, 四川省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan Thangka menggabungkan disiplin artistik, pengetahuan simbol, dan praktik keagamaan. Prosesnya menuntut kesabaran serta ketepatan karena gambar menjadi sarana visual untuk menyampaikan ajaran dalam tradisi Buddhisme Tibet.",
+      "variasi_daerah": "Aliran Langkajie dikaitkan terutama dengan Luhuo dan wilayah Ganzi di Sichuan. Thangka dari daerah Tibet lain dapat berbeda dalam komposisi, garis, warna, proporsi figur, dan lanskap."
+    }
+  ]
+}
