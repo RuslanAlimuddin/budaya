@@ -8,9 +8,9 @@
 
 | Hasil pemeriksaan rekaman | Jumlah |
 |---|---:|
-| Sudah relatif sesuai; perlu penajaman terbatas | 12 |
+| Sudah relatif sesuai; perlu penajaman terbatas | 13 |
 | Perlu koreksi uraian/cakupan sebelum rilis | 15 |
-| Tahan sampai bukti tambahan tersedia | 3 |
+| Tahan sampai bukti tambahan tersedia | 2 |
 | Identitas entri perlu ditentukan ulang agar tidak salah kategori | 1 |
 | **Total** | **31** |
 
@@ -41,7 +41,7 @@ Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaia
 | FT-180 药王山庙会 | Rekaman menyebut ziarah gunung dan pertunjukan seni rakyat pada pekan kuil. | **Penajaman ringan.** Pastikan pertemuan rakyat dan kegiatan publik menjadi inti uraian, bukan pemujaan Yaowang saja. |
 | FT-181 赶茶场 | Makna masih sangat umum; catatan menyebut 春社 dan 秋社 dengan perbedaan tanggal sumber. | **Koreksi wajib.** Uraikan pertemuan komunal berulang pada 春社/秋社, lokasi Yushan, Pan'an, dan variasi tanggal. Jika bukti hanya ritual persembahan, tidak cukup. |
 | FT-201 苇子灯阵 | Rekaman menyebut pertunjukan lampion pada malam Tahun Baru dengan puncak sekitar 正月十五. | **Koreksi wajib.** Tegaskan ini tradisi pertunjukan penyerta dalam rangkaian Tahun Baru/Festival Lentera, bukan festival mandiri. |
-| FT-206 三门祭冬 | Rekaman sudah menguraikan Winter Solstice, doa, penghormatan leluhur, pertunjukan, lansia dan jamuan; komunitas desa terkait ikatan marga. | **Tahan untuk bukti tambahan.** Pastikan partisipasi komunalnya tidak terbatas pada ritual marga tertutup; jelaskan cakupan desa dan akses masyarakat. |
+| FT-206 三门祭冬 | Rekaman menguraikan Winter Solstice, doa, penghormatan leluhur, pertunjukan, penghormatan lansia dan jamuan; sumber resmi ICH menjelaskan tradisi ini berlangsung di desa-desa berbasis klan dan melibatkan anggota klan dari beberapa desa. | **Penajaman ringan setelah pemeriksaan sumber.** Pertahankan sebagai perayaan komunal berbasis desa/klan dengan batas wilayah dan komunitas yang jelas; jangan menggambarkannya sebagai festival publik universal. |
 | FT-211 下元节 | Sudah ditempatkan sebagai perayaan kalender pada 十月十五 dan menyebut praktik di beberapa daerah. | **Penajaman ringan.** Pertahankan variasi regional dan hindari menggeneralisasi kegiatan kuil tertentu kepada seluruh Tiongkok. |
 | FT-232 立春 | Subjek entri adalah istilah matahari 立春, bukan festival; kegiatan 迎春 disebut secara umum. | **Identitas perlu ditentukan ulang.** Jangan merilis entri generik 立春 sebagai festival. Hanya pertimbangkan entri baru/terpisah untuk satu tradisi 迎春 yang spesifik dan terdokumentasi (mis. 九华立春祭 atau 班春劝农), setelah pemeriksaan duplikasi dan sumber. |
 | FT-252 仡佬族敬雀节 | Rekaman mencampur ritual keluarga tahunan dan 大祭 komunal dalam siklus 12 tahunan. | **Koreksi wajib.** Fokus pada perayaan besar komunal di 尧上村; bedakan secara eksplisit ritual kecil keluarga tahunan dan festival besar berkala. |
@@ -58,13 +58,13 @@ Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaia
 FT-086, FT-092, FT-099, FT-114, FT-115, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
 
 ### B. Perlu bukti tambahan sebelum keputusan final
-FT-109, FT-206, FT-256.
+FT-109, FT-256.
 
 ### C. Perlu penentuan identitas entri
 FT-232. Jangan mengganti objek tanpa keputusan tersendiri dan pemeriksaan duplikasi.
 
 ### D. Penajaman terbatas
-FT-057, FT-072, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-211, FT-284, FT-307, FT-334.
+FT-057, FT-072, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-334.
 
 ## Batas dan langkah berikutnya
 
@@ -74,3 +74,14 @@ FT-057, FT-072, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-211, FT-284, 
 4. FT-232 harus diputuskan terpisah karena masalahnya adalah identitas objek, bukan sekadar redaksi.
 
 **Kesimpulan:** status bersyarat tidak otomatis berarti isi rekaman sudah memenuhi syarat. Tiga entri ditahan, satu perlu penentuan ulang identitas, dan 15 memerlukan koreksi sebelum rilis. Tidak ada batch historis yang diubah.
+
+
+## Addendum pemeriksaan sumber terarah — 2026-12-19
+
+Pemeriksaan sumber publik dilakukan khusus untuk tiga entri yang semula ditahan:
+
+- **FT-109 瑶乡老鼠年:** portal Pemerintah Kota Huaihua mengonfirmasi tradisi tahunan pada malam tanggal 11 bulan ke-11 lunar di komunitas Yao Hongjiang, terutama Longchuantang dan Dashong. Deskripsi menekankan aturan rumah tangga, jamuan keluarga, dan persembahan leluhur; belum cukup menjelaskan kegiatan publik atau pertemuan komunal lintas rumah tangga. Status tahan tetap berlaku. Sumber: https://www.huaihua.gov.cn/huaihua/c100196/202307/9fc36e3647404d7ca9b4fa77e94a424f.shtml
+- **FT-206 三门祭冬:** portal ICH nasional menyebut tradisi ini diwariskan di desa-desa yang dihuni berdasarkan kelompok klan, berlangsung pada 冬至, dan mencakup doa, penghormatan leluhur, pertunjukan 祝寿戏, penghormatan lansia, serta jamuan lansia. Deskripsi ICH dan liputan kegiatan menunjukkan partisipasi anggota klan dari beberapa desa. Bukti ini cukup untuk menghapus status “tahan”, tetapi entri harus tetap dibatasi sebagai observansi komunal berbasis desa/klan, bukan festival publik universal. Sumber: https://www.ihchina.cn/project_details/15063 dan https://www.ihchina.cn/solarname_details/50.html
+- **FT-256 仡佬族春社节:** sumber yang tercantum dalam batch adalah tabel ringkas pada artikel jurnal *体育科技* 2016 yang mengelompokkan 春社节 sebagai tradisi Gelao pada 二月初二 dengan 枞树粑 dan 祭社王. Penelusuran tambahan menemukan uraian 春社/社节 yang lebih rinci pada sumber lain justru merujuk kepada masyarakat 仫佬族 (Mulao), bukan 仡佬族 (Gelao). Karena identitas etnis dan struktur komunal belum cukup terkonfirmasi melalui sumber yang kuat, status tahan tetap berlaku. Sumber awal: https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=传播学视角下的湖南省体育舞蹈推广策略研究——以长沙株潭为例&rid=197121#page=3; pembanding atribusi Mulao: https://www.xsc.snnu.edu.cn/info/1030/8257.htm
+
+Pemeriksaan ini mengubah triase menjadi 13 penajaman terbatas, 15 koreksi wajib, 2 entri ditahan (FT-109 dan FT-256), dan 1 identitas entri perlu ditentukan ulang (FT-232). Sumber FT-109 dan FT-206 sudah diperiksa; FT-256 belum memperoleh sumber primer/etnografis kuat yang memastikan atribusi Gelao.
