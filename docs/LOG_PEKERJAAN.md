@@ -1068,3 +1068,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Urutan penerapan, syarat perbaikan, verifikasi tertunda, validasi, dan gerbang persetujuan dicatat dalam dokumen.
 - Dokumen berstatus **DRAF USULAN — BELUM DISETUJUI, BELUM DITERAPKAN**. Tidak ada batch JSON, prompt resmi, master registry, atau `main` yang diubah.
 - Commit dokumen usulan: `96dda2574866eee52e8f2794fa2860be1eb5f8e8`; content SHA terverifikasi: `3f5c4c0b25262d97fa50034108200102cac06daf`.
+
+
+## 2026-12-19 — Manifest draf kurasi FT per ID dibuat
+- Dokumen baru: `FT/MANIFEST_KURASI_FT_001_635_DRAF.csv`, 635 baris data, satu baris untuk setiap ID FT-001–635.
+- Kolom mencatat ID, batch sumber, keputusan register, tindakan yang diusulkan, dan status bahwa rekaman sumber belum ditinjau per ID.
+- Pemetaan batch mengikuti lima entri per batch; spot-check batch 2, 3, 61, 69, 79, 96, dan 127 cocok dengan ID aktual.
+- Jumlah keputusan sama dengan register v1.7: 332 PERTAHANKAN, 31 PERTAHANKAN bersyarat, 41 PERTAHANKAN sementara, 58 KELUARKAN sementara, dan 173 KELUARKAN.
+- Manifest adalah alat pelacakan keputusan, bukan bukti verifikasi konten per entri. Rekaman batch belum diperiksa satu per satu; tidak ada batch JSON yang diubah.
+- Commit manifest: `7c6a655006e7ff57f30a703e9a2bcb9f0e1fae39`.
