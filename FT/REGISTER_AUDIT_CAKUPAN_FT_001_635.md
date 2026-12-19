@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.6 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.7 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -645,4 +645,4 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. FT-201–213 telah dikonsolidasikan secara individual pada §4.0D.
 
 ---
-Register v1.6 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v1.7 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
