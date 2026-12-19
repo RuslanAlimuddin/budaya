@@ -1,0 +1,505 @@
+{
+  "kategori": "FT",
+  "mode": "produksi",
+  "selesai": true,
+  "entri_terakhir": "FT-635",
+  "entri": [
+    {
+      "id": "FT-631",
+      "kategori": "FT",
+      "hanzi": "南京云锦木机妆花手工织造技艺",
+      "hanzi_tradisional": "南京雲錦木機妝花手工織造技藝",
+      "pinyin": "nán jīng yún jǐn mù jī zhuāng huā shǒu gōng zhī zào jì yì",
+      "arti_harfiah": "keterampilan menenun brokat Yunjin Nanjing dengan alat tenun kayu dan teknik hias tangan",
+      "makna": "Tradisi tenun brokat mewah Nanjing yang menggunakan alat tenun kayu besar. Penenunan pola rumit dilakukan melalui koordinasi dua perajin: seorang pengendali alat tenun dan seorang pembuat pola yang mengangkat serta mengatur benang lusi. Teknik 通经断纬 memungkinkan benang pakan berwarna disisipkan secara terputus sesuai bidang motif; benang sutra, benang emas, dan benang berbahan bulu merak dapat digunakan pada karya tertentu.",
+      "asal_usul": "Yunjin berkembang di Nanjing dan berkaitan dengan pusat produksi tekstil istana pada masa kekaisaran. Tradisi ini memiliki sejarah panjang, tetapi rincian awal kemunculannya berubah menurut periode dan sumber. Pengakuan internasionalnya mencakup pencantuman dalam Daftar Representatif Warisan Budaya Takbenda Kemanusiaan UNESCO pada 2009.",
+      "contoh": [
+        {
+          "hanzi": "南京云锦以复杂的纹样和华丽的色彩闻名",
+          "pinyin": "nán jīng yún jǐn yǐ fù zá de wén yàng hé huá lì de sè cǎi wén míng",
+          "id": "Brokat Yunjin Nanjing dikenal karena pola rumit dan warnanya yang mewah."
+        },
+        {
+          "hanzi": "两名织工需要密切配合操作大木机",
+          "pinyin": "liǎng míng zhī gōng xū yào mì qiè pèi hé cāo zuò dà mù jī",
+          "id": "Dua penenun perlu bekerja sama erat untuk mengoperasikan alat tenun kayu besar."
+        },
+        {
+          "hanzi": "妆花织造可以表现不同颜色的花纹",
+          "pinyin": "zhuāng huā zhī zào kě yǐ biǎo xiàn bù tóng yán sè de huā wén",
+          "id": "Teknik tenun zhuanghua dapat menampilkan motif dengan beragam warna."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "妆花",
+          "pinyin": "zhuāng huā",
+          "id": "teknik hias brokat dengan penyisipan benang warna menurut motif"
+        },
+        {
+          "hanzi": "通经断纬",
+          "pinyin": "tōng jīng duàn wěi",
+          "id": "teknik pakan terputus yang membentuk bidang warna dan motif"
+        },
+        {
+          "hanzi": "大花楼木织机",
+          "pinyin": "dà huā lóu mù zhī jī",
+          "id": "alat tenun kayu besar untuk pola brokat kompleks"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Yunjin berbeda dari kesi Suzhou FT-617: Yunjin merupakan brokat yang dibangun melalui sistem lusi-pakan dan alat tenun besar, sedangkan kesi memakai teknik pakan terputus untuk membentuk gambar. Tidak semua produk memakai benang emas atau bulu merak; bahan tersebut digunakan pada jenis karya tertentu.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihchina.cn/project_details/14277/",
+        "https://www.ihchina.cn/yunjinzhizao.html",
+        "https://ich.unesco.org/en/RL/nanjing-yunjin-brocade-weaving-with-jacquard-loom-002006"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选丝线并设计织物纹样",
+          "daerah": "南京市秦淮区, 江苏省"
+        },
+        {
+          "kegiatan": "准备经线并装配大花楼木织机",
+          "daerah": "南京云锦传统织造作坊, 南京市, 江苏省"
+        },
+        {
+          "kegiatan": "由拽花工与织手配合提花织造",
+          "daerah": "南京市云锦研究与生产机构, 江苏省"
+        },
+        {
+          "kegiatan": "按纹样需要穿插彩色纬线和装饰线",
+          "daerah": "南京市秦淮区传统织造作坊, 江苏省"
+        },
+        {
+          "kegiatan": "整理织物并检查纹样与织造质量",
+          "daerah": "南京市云锦生产与展示场所, 江苏省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "盐水鸭",
+          "pinyin": "yán shuǐ yā",
+          "id": "bebek asin rebus khas Nanjing",
+          "daerah": "南京市, 江苏省"
+        },
+        {
+          "hanzi": "鸭血粉丝汤",
+          "pinyin": "yā xiě fěn sī tāng",
+          "id": "sup bihun dengan darah bebek khas Nanjing",
+          "daerah": "南京市, 江苏省"
+        }
+      ],
+      "makna_filosofis": "Yunjin memperlihatkan hubungan antara ketelitian teknis, kerja sama manusia, dan penciptaan keindahan. Pola rumitnya lahir bukan dari satu gerak individual, melainkan koordinasi dan pengetahuan yang diwariskan antargenerasi.",
+      "variasi_daerah": "Yunjin secara khusus berpusat di Nanjing. Ragam pola, bahan, dan tingkat kemewahan berbeda menurut fungsi kain, periode sejarah, serta pesanan; kain untuk busana seremonial tidak selalu sama dengan produk dekoratif masa kini."
+    },
+    {
+      "id": "FT-632",
+      "kategori": "FT",
+      "hanzi": "宁波骨木镶嵌制作技艺",
+      "hanzi_tradisional": "寧波骨木鑲嵌製作技藝",
+      "pinyin": "níng bō gǔ mù xiāng qiàn zhì zuò jì yì",
+      "arti_harfiah": "keterampilan membuat tatahan tulang dan kayu Ningbo",
+      "makna": "Kerajinan dekoratif Ningbo yang menanam potongan tulang hewan—umumnya tulang sapi—dan bahan kayu berwarna ke permukaan benda kayu. Perajin memotong bahan menjadi bentuk kecil, membuat alur pada bidang dasar, memasang potongan dengan perekat, lalu meratakan dan menyelesaikan permukaannya. Gaya tatahan dapat berupa tatahan tinggi, datar, atau kombinasi.",
+      "asal_usul": "Tradisi ini berkembang di Ningbo, Zhejiang, sebagai bagian dari kerajinan kayu dan dekorasi perabot. Bahan tulang dan kayu dipilih untuk menghasilkan kontras warna serta tekstur. Tekniknya diwariskan melalui bengkel perajin dan kemudian didokumentasikan sebagai warisan budaya takbenda nasional.",
+      "contoh": [
+        {
+          "hanzi": "宁波骨木镶嵌常用于装饰木制家具",
+          "pinyin": "níng bō gǔ mù xiāng qiàn cháng yòng yú zhuāng shì mù zhì jiā jù",
+          "id": "Tatahan tulang dan kayu Ningbo sering digunakan untuk menghias perabot kayu."
+        },
+        {
+          "hanzi": "工匠先把骨片切成需要的形状",
+          "pinyin": "gōng jiàng xiān bǎ gǔ piàn qiē chéng xū yào de xíng zhuàng",
+          "id": "Perajin terlebih dahulu memotong kepingan tulang menjadi bentuk yang diperlukan."
+        },
+        {
+          "hanzi": "镶嵌完成后还要打磨和修整表面",
+          "pinyin": "xiāng qiàn wán chéng hòu hái yào dǎ mó hé xiū zhěng biǎo miàn",
+          "id": "Setelah penataan selesai, permukaan masih harus diamplas dan dirapikan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "骨木镶嵌",
+          "pinyin": "gǔ mù xiāng qiàn",
+          "id": "teknik tatahan tulang dan kayu"
+        },
+        {
+          "hanzi": "嵌片",
+          "pinyin": "qiàn piàn",
+          "id": "potongan bahan yang ditanam ke permukaan dasar"
+        },
+        {
+          "hanzi": "起线",
+          "pinyin": "qǐ xiàn",
+          "id": "pembuatan garis atau alur untuk membatasi dan menempatkan tatahan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "sifat_watak"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Fokus teknik ini adalah tatahan bahan ke dalam bidang kayu, bukan sekadar ukiran atau tempelan permukaan. Bahan tulang, kayu, dan pola dapat bervariasi menurut bengkel serta jenis benda; jangan menganggap semua karya memakai spesies kayu yang sama.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.ihningbo.cn/directory/show/29",
+        "https://www.ihchina.cn/Article/Index/detail?id=14210"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选牛骨和适用的木材",
+          "daerah": "宁波市传统骨木镶嵌作坊, 浙江省"
+        },
+        {
+          "kegiatan": "把骨料与木料切割成细小嵌片",
+          "daerah": "宁波市海曙区及传统工艺作坊, 浙江省"
+        },
+        {
+          "kegiatan": "在木器表面描样并开出嵌槽",
+          "daerah": "宁波市传统木作工坊, 浙江省"
+        },
+        {
+          "kegiatan": "将嵌片粘入槽内并调整图案",
+          "daerah": "宁波市传统骨木镶嵌作坊, 浙江省"
+        },
+        {
+          "kegiatan": "打磨、修线并完成表面处理",
+          "daerah": "宁波市传统工艺作坊, 浙江省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "宁波汤圆",
+          "pinyin": "níng bō tāng yuán",
+          "id": "bola ketan berisi manis khas Ningbo",
+          "daerah": "宁波市, 浙江省"
+        },
+        {
+          "hanzi": "红膏炝蟹",
+          "pinyin": "hóng gāo qiàng xiè",
+          "id": "kepiting asin berbumbu khas Ningbo",
+          "daerah": "宁波市, 浙江省"
+        }
+      ],
+      "makna_filosofis": "Kerajinan ini menonjolkan kesabaran, presisi, dan kemampuan menyatukan bahan berbeda menjadi satu komposisi. Keindahan muncul dari hubungan antara bidang dasar, warna bahan, dan ketepatan sambungan.",
+      "variasi_daerah": "Tradisi ini dikenal sebagai kerajinan Ningbo. Perbedaan gaya tampak pada tinggi-rendah tatahan, pilihan tulang dan kayu, kepadatan pola, serta jenis benda yang dihias."
+    },
+    {
+      "id": "FT-633",
+      "kategori": "FT",
+      "hanzi": "乡城白藏房营造技艺",
+      "hanzi_tradisional": "鄉城白藏房營造技藝",
+      "pinyin": "xiāng chéng bái zàng fáng yíng zào jì yì",
+      "arti_harfiah": "keterampilan membangun rumah Tibet putih Xiangcheng",
+      "makna": "Pengetahuan pembangunan rumah tradisional masyarakat Tibet di Xiangcheng, Ganzi, Sichuan. Ciri bangunannya mencakup dinding tanah padat yang tebal dan cenderung menyempit ke atas, susunan kayu yang menopang lantai dan atap, serta penyesuaian terhadap iklim dan kondisi lereng setempat. Bentuk dan detail bangunan memperlihatkan pertemuan unsur arsitektur Tibet dengan pengaruh regional sekitarnya.",
+      "asal_usul": "白藏房 atau rumah Tibet putih merupakan ciri permukiman tradisional Xiangcheng. Tekniknya berkembang melalui pengalaman tukang bangunan lokal yang memahami tanah, kayu, kemiringan lahan, dan kebutuhan rumah tangga. Dokumentasi pemerintah kabupaten menggambarkan bangunan ini sebagai identitas arsitektur setempat; status warisan budaya daerahnya tercatat dalam daftar provinsi Sichuan yang diumumkan pada 2025.",
+      "contoh": [
+        {
+          "hanzi": "乡城白藏房的墙体通常厚实而稳固",
+          "pinyin": "xiāng chéng bái zàng fáng de qiáng tǐ tōng cháng hòu shi ér wěn gù",
+          "id": "Dinding rumah Tibet putih Xiangcheng biasanya tebal dan kokoh."
+        },
+        {
+          "hanzi": "当地工匠根据地形选择建房位置",
+          "pinyin": "dāng dì gōng jiàng gēn jù dì xíng xuǎn zé jiàn fáng wèi zhì",
+          "id": "Tukang setempat memilih lokasi rumah berdasarkan bentuk medan."
+        },
+        {
+          "hanzi": "木构架和夯土墙共同支撑房屋",
+          "pinyin": "mù gòu jià hé hāng tǔ qiáng gòng tóng zhī chēng fáng wū",
+          "id": "Rangka kayu dan dinding tanah padat bersama-sama menopang rumah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "白藏房",
+          "pinyin": "bái zàng fáng",
+          "id": "rumah tradisional Tibet berciri dinding putih di Xiangcheng"
+        },
+        {
+          "hanzi": "夯土墙",
+          "pinyin": "hāng tǔ qiáng",
+          "id": "dinding yang dibentuk dengan memadatkan tanah berlapis"
+        },
+        {
+          "hanzi": "木构架",
+          "pinyin": "mù gòu jià",
+          "id": "rangka bangunan dari susunan elemen kayu"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "keluarga"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Rincian bentuk dan bahan rumah dapat berbeda antardesa serta menurut kondisi lahan. Penyebutan pengaruh Tibet, Han, atau Naxi harus dipahami sebagai pertemuan unsur regional, bukan klaim bahwa setiap rumah menggabungkan ketiganya secara identik. Makanan yang dicantumkan adalah konteks kuliner lokal, bukan bahan konstruksi.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.xcx.gov.cn/xcxrmzf/c100438/202012/757f7a16ebee4ae1b1170983324c05c6.shtml",
+        "https://ganzi.scol.com.cn/xsztc/202512/83183444.html"
+      ],
+      "keyakinan": "sedang",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "勘察地形并选择适合建房的地点",
+          "daerah": "香城县各传统村落, 甘孜藏族自治州, 四川省"
+        },
+        {
+          "kegiatan": "采集并筛选适用的木料和建筑土料",
+          "daerah": "香城县传统村落周边, 甘孜藏族自治州, 四川省"
+        },
+        {
+          "kegiatan": "分层夯筑厚实的土墙",
+          "daerah": "香格里拉镇及香城县传统村落, 四川省"
+        },
+        {
+          "kegiatan": "安装木构架并搭建楼层和屋顶",
+          "daerah": "香城县传统白藏房建造现场, 四川省"
+        },
+        {
+          "kegiatan": "修整外墙并维护房屋日常结构",
+          "daerah": "香城县各白藏房聚落, 甘孜藏族自治州, 四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "酥油茶",
+          "pinyin": "sū yóu chá",
+          "id": "teh mentega tradisional masyarakat Tibet",
+          "daerah": "乡城县, 甘孜藏族自治州, 四川省"
+        },
+        {
+          "hanzi": "糌粑",
+          "pinyin": "zān ba",
+          "id": "tepung jelai panggang yang menjadi makanan pokok Tibet",
+          "daerah": "乡城县, 甘孜藏族自治州, 四川省"
+        }
+      ],
+      "makna_filosofis": "Rumah tradisional ini memperlihatkan pengetahuan arsitektur yang tumbuh dari adaptasi terhadap alam dan kehidupan keluarga. Keterampilan membangun diwariskan sebagai pengetahuan kolektif yang menghubungkan bahan setempat, kerja bersama, dan keberlanjutan permukiman.",
+      "variasi_daerah": "白藏房 terutama dikaitkan dengan Xiangcheng. Bentuk, ukuran, jumlah lantai, tata ruang, dan detail kayu dapat berubah mengikuti desa, kondisi keluarga, kemiringan lahan, serta kemampuan pemilik."
+    },
+    {
+      "id": "FT-634",
+      "kategori": "FT",
+      "hanzi": "江油铁锅制作技艺",
+      "hanzi_tradisional": "江油鐵鍋製作技藝",
+      "pinyin": "jiāng yóu tiě guō zhì zuò jì yì",
+      "arti_harfiah": "keterampilan membuat wajan besi Jiangyou",
+      "makna": "Teknik pembuatan wajan besi tradisional di Jiangyou, Sichuan. Proses yang dilaporkan mencakup pemilihan dan peleburan besi, pembuatan cetakan dari bahan tanah setempat, penuangan logam cair, pendinginan, pelepasan cetakan, pemangkasan tepi, dan pemolesan. Ciri produk yang dijelaskan pengrajin mencakup dasar relatif tebal dan dinding lebih tipis; permukaan dapat memperlihatkan pola retak alami setelah proses produksi.",
+      "asal_usul": "Pembuatan wajan besi berkembang sebagai kerajinan logam yang melayani kebutuhan memasak rumah tangga. Tradisi Jiangyou berpusat di kawasan Qinglian, Mianyang, Sichuan. Teknik ini dimasukkan ke dalam daftar warisan budaya takbenda provinsi Sichuan pada 2025; sumber lokal juga mendokumentasikan proses dan upaya perlindungannya.",
+      "contoh": [
+        {
+          "hanzi": "江油铁锅采用传统铸造方法制作",
+          "pinyin": "jiāng yóu tiě guō cǎi yòng chuán tǒng zhù zào fāng fǎ zhì zuò",
+          "id": "Wajan besi Jiangyou dibuat dengan metode pengecoran tradisional."
+        },
+        {
+          "hanzi": "工匠先制作耐火泥质铸模",
+          "pinyin": "gōng jiàng xiān zhì zuò nài huǒ ní zhì zhù mú",
+          "id": "Perajin terlebih dahulu membuat cetakan tahan panas dari bahan tanah."
+        },
+        {
+          "hanzi": "铁锅冷却后还要修整锅沿",
+          "pinyin": "tiě guō lěng què hòu hái yào xiū zhěng guō yán",
+          "id": "Setelah wajan mendingin, bagian bibirnya masih harus dirapikan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "铸锅",
+          "pinyin": "zhù guō",
+          "id": "membuat wajan melalui proses pengecoran"
+        },
+        {
+          "hanzi": "铸模",
+          "pinyin": "zhù mú",
+          "id": "cetakan untuk menuangkan logam cair"
+        },
+        {
+          "hanzi": "锅沿",
+          "pinyin": "guō yán",
+          "id": "bibir atau tepian wajan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "kerja",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Teknik ini adalah pengecoran peralatan masak, bukan penempaan senjata FT-576 atau seni lukisan besi FT-612. Detail pola permukaan dan ketebalan dapat bervariasi menurut cetakan serta pembuat. Jangan menyamakan pola retak yang terlihat dengan cacat produk tanpa penilaian teknis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.myrb.net/html/2026/news/8/454776.html",
+        "https://m.sohu.com/a/950852710_121123790/",
+        "https://static.cdsb.com/micropub/Articles/202501/a17bf435bf1521f9ed7b3f60f352cea5.html"
+      ],
+      "keyakinan": "sedang",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "挑选适合铸造铁锅的生铁原料",
+          "daerah": "青莲镇, 江油市, 绵阳市, 四川省"
+        },
+        {
+          "kegiatan": "用当地黏土制作并晾干铸模",
+          "daerah": "青莲镇传统铁锅作坊, 江油市, 四川省"
+        },
+        {
+          "kegiatan": "熔化铁料并将铁液浇入铸模",
+          "daerah": "青莲镇传统铸锅作坊, 江油市, 四川省"
+        },
+        {
+          "kegiatan": "冷却后脱模并清理锅体",
+          "daerah": "青莲镇传统铁锅作坊, 江油市, 四川省"
+        },
+        {
+          "kegiatan": "修整锅沿、打磨并检查成品",
+          "daerah": "江油市青莲镇, 绵阳市, 四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "江油肥肠",
+          "pinyin": "jiāng yóu féi cháng",
+          "id": "hidangan usus babi berbumbu khas Jiangyou",
+          "daerah": "江油市, 绵阳市, 四川省"
+        },
+        {
+          "hanzi": "绵阳米粉",
+          "pinyin": "mián yáng mǐ fěn",
+          "id": "mi beras khas Mianyang",
+          "daerah": "绵阳市, 四川省"
+        }
+      ],
+      "makna_filosofis": "Pembuatan wajan menghubungkan keahlian mengolah logam dengan kebutuhan sehari-hari. Nilai kerajinannya terletak pada ketepatan membaca suhu, cetakan, dan perilaku logam, serta kemampuan mempertahankan keterampilan produksi lokal.",
+      "variasi_daerah": "Tradisi yang dibahas berpusat di Qinglian, Jiangyou. Ukuran, bentuk, pola permukaan, komposisi bahan, dan tahap penyelesaian dapat berbeda menurut bengkel serta kebutuhan pengguna."
+    },
+    {
+      "id": "FT-635",
+      "kategori": "FT",
+      "hanzi": "四川青铜器修复技艺",
+      "hanzi_tradisional": "四川青銅器修復技藝",
+      "pinyin": "sì chuān qīng tóng qì xiū fù jì yì",
+      "arti_harfiah": "keterampilan restorasi benda perunggu Sichuan",
+      "makna": "Keahlian konservasi dan restorasi benda perunggu arkeologis di Sichuan, dikembangkan oleh tenaga profesional lembaga pelestarian peninggalan budaya. Penanganan diawali dengan pemeriksaan kondisi dan diagnosis kerusakan, kemudian memilih metode stabilisasi, pembentukan kembali bagian yang berubah bentuk, penguatan, penyambungan, serta evaluasi hasil. Metode yang diberitakan mencakup teknik khusus untuk benda berdinding tipis dan benda yang mengalami korosi atau mineralisasi.",
+      "asal_usul": "Kebutuhan restorasi perunggu arkeologis di Sichuan dipengaruhi oleh temuan penting dari situs-situs kuno dan kondisi lingkungan lembap yang dapat mempercepat korosi. Lembaga arkeologi dan konservasi setempat mengembangkan pendekatan yang disesuaikan dengan kondisi artefak, termasuk teknik pembentukan suhu rendah, penguatan, dan penyambungan. Keterampilan ini tercantum dalam daftar warisan budaya takbenda provinsi Sichuan yang diumumkan pada 2025.",
+      "contoh": [
+        {
+          "hanzi": "四川青铜器修复首先要进行科学检测",
+          "pinyin": "sì chuān qīng tóng qì xiū fù shǒu xiān yào jìn xíng kē xué jiǎn cè",
+          "id": "Restorasi perunggu Sichuan harus diawali pemeriksaan ilmiah."
+        },
+        {
+          "hanzi": "修复人员根据器物病害选择合适的方法",
+          "pinyin": "xiū fù rén yuán gēn jù qì wù bìng hài xuǎn zé hé shì de fāng fǎ",
+          "id": "Petugas restorasi memilih metode yang sesuai berdasarkan kerusakan artefak."
+        },
+        {
+          "hanzi": "完成修复后还要评估文物的稳定性",
+          "pinyin": "wán chéng xiū fù hòu hái yào píng gū wén wù de wěn dìng xìng",
+          "id": "Setelah restorasi selesai, kestabilan benda cagar budaya masih harus dievaluasi."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "青铜器",
+          "pinyin": "qīng tóng qì",
+          "id": "benda atau artefak perunggu"
+        },
+        {
+          "hanzi": "矿化",
+          "pinyin": "kuàng huà",
+          "id": "proses mineralisasi pada material artefak"
+        },
+        {
+          "hanzi": "文物修复",
+          "pinyin": "wén wù xiū fù",
+          "id": "konservasi dan restorasi benda cagar budaya"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "belajar",
+        "politik_sejarah"
+      ],
+      "tingkat": "lanjut",
+      "catatan": "Restorasi harus dibedakan dari rekonstruksi spekulatif: tindakan konservasi ditentukan oleh diagnosis kondisi, bukti material, dan prinsip perlindungan artefak. Penggunaan pemindaian digital, pencetakan 3D, atau pemodelan virtual merupakan alat bantu pada kasus tertentu, bukan pengganti pemeriksaan dan keputusan konservator. Teknik ini berbeda dari restorasi jam mekanis FT-581 karena berfokus pada material perunggu arkeologis.",
+      "catatan_bunyi": null,
+      "sumber": "data_internet",
+      "sumber_ref": [
+        "https://www.sckg.com/dynamics/4593.html",
+        "https://www.ihchina.cn/"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "对出土青铜器进行登记和状态检测",
+          "daerah": "四川省文物考古研究院相关实验室, 成都市, 四川省"
+        },
+        {
+          "kegiatan": "分析腐蚀、矿化和结构变形情况",
+          "daerah": "四川省文物保护与考古实验场所, 四川省"
+        },
+        {
+          "kegiatan": "制定稳定、整形和加固方案",
+          "daerah": "四川省文物保护修复机构, 四川省"
+        },
+        {
+          "kegiatan": "采用适当方法进行拼接和缺损处理",
+          "daerah": "四川省文物考古研究院相关修复场所, 成都市, 四川省"
+        },
+        {
+          "kegiatan": "记录修复过程并评估文物稳定性",
+          "daerah": "四川省文物保护修复实验室, 四川省"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "担担面",
+          "pinyin": "dàn dàn miàn",
+          "id": "mi dengan saus pedas gurih khas Sichuan",
+          "daerah": "成都市, 四川省"
+        },
+        {
+          "hanzi": "钟水饺",
+          "pinyin": "zhōng shuǐ jiǎo",
+          "id": "pangsit rebus saus merah manis-pedas khas Chengdu",
+          "daerah": "成都市, 四川省"
+        }
+      ],
+      "makna_filosofis": "Konservasi menekankan tanggung jawab menjaga bukti sejarah tanpa menghapus jejak material yang autentik. Keahlian teknis harus berjalan bersama kehati-hatian ilmiah, dokumentasi, dan penghormatan terhadap nilai artefak.",
+      "variasi_daerah": "Entri ini merangkum tradisi dan keahlian institusional di tingkat Sichuan, bukan satu bengkel atau satu situs tunggal. Prosedur dipilih menurut bentuk artefak, tingkat korosi, ketebalan dinding, kondisi mineralisasi, dan kebutuhan penelitian."
+    }
+  ]
+}
