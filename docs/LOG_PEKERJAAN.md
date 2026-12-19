@@ -1004,3 +1004,18 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah: JSON berhasil diparse; lima ID berurutan FT-616–FT-620; setiap entri tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan dengan lokasi, dan dua makanan dengan lokasi; tema menggunakan taksonomi resmi; jumlah karakter Hanzi cocok dengan jumlah suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: **Batch 124 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+
+## 2026-12-19 — FT Batch 125 (FT-621–FT-625) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_125_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-621 武夷岩茶（大红袍）制作技艺 — teknik pengolahan teh batu Wuyi/Da Hong Pao, Wuyishan, Fujian; dibedakan dari tradisi teh upeti Beiyuan dan upacara teh Chaozhou.
+- FT-622 镇江恒顺香醋酿制技艺 — fermentasi cuka aromatik Hengshun, Zhenjiang, Jiangsu; ciri utama fermentasi padat bertingkat dan pematangan dalam wadah keramik.
+- FT-623 彩带编织技艺（畲族彩带编织技艺） — tenun pita tradisional masyarakat She di Jingning, Zhejiang; berbeda dari brokat dan sulaman.
+- FT-624 赫哲族鱼皮制作技艺 — pengolahan kulit ikan masyarakat Hezhe di kawasan Tongjiang, Heilongjiang.
+- FT-625 木活字印刷技术 — teknik cetak huruf lepas kayu di Dongyuan, Rui'an, Zhejiang; terutama digunakan untuk pencetakan silsilah keluarga dan dibedakan dari cetak blok kayu FT-605.
+- Sumber utama kelima entri berasal dari 中国非物质文化遗产网. Sumber pemerintah dan lembaga resmi daerah digunakan untuk memeriksa kuliner lokal serta konteks wilayah. Makanan dicatat sebagai konteks daerah, bukan bagian dari proses kerajinan.
+- Kelima entri merupakan tradisi kerajinan/teknik, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` diisi null.
+- Validasi pasca-unggah dilakukan dengan mengambil ulang JSON dari GitHub: lima ID berurutan FT-621–FT-625; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan berlokasi; tema sesuai taksonomi resmi; jumlah Hanzi cocok dengan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: **Batch 125 selesai dibuat dan diverifikasi di branch kerja.**
