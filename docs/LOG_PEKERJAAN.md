@@ -1033,3 +1033,16 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah dilakukan dengan mengambil ulang JSON dari GitHub: lima ID FT-626–FT-630; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan; tema sesuai taksonomi resmi; jumlah Hanzi cocok dengan jumlah suku kata Pinyin untuk judul, contoh, kata kunci, dan makanan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: **Batch 126 selesai dibuat dan diverifikasi di branch kerja.**
+
+## 2026-12-19 — FT Batch 127 (FT-631–FT-635) dibuat
+- Setelah persetujuan pengguna, dibuat `FT/batch_127_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-631 南京云锦木机妆花手工织造技艺 — tenun brokat Yunjin Nanjing dengan alat tenun kayu besar.
+- FT-632 宁波骨木镶嵌制作技艺 — tatahan tulang dan kayu tradisional Ningbo.
+- FT-633 乡城白藏房营造技艺 — teknik pembangunan rumah Tibet putih Xiangcheng, Ganzi.
+- FT-634 江油铁锅制作技艺 — teknik pengecoran wajan besi tradisional Jiangyou.
+- FT-635 四川青铜器修复技艺 — konservasi dan restorasi artefak perunggu arkeologis Sichuan.
+- Sumber utama meliputi portal warisan budaya takbenda Tiongkok, UNESCO, pemerintah Xiangcheng, media pemerintah daerah, dan lembaga arkeologi Sichuan. Makanan dicatat sebagai konteks kuliner wilayah, bukan bahan atau bagian dari proses kerajinan.
+- Semua entri merupakan tradisi/keahlian kerajinan atau konservasi, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` bernilai null.
+- Pemeriksaan struktur pra-unggah: lima ID berurutan FT-631–FT-635; masing-masing 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan berlokasi. Pemeriksaan bahasa dan konsistensi rincian tetap memerlukan telaah manual.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: file batch dibuat; verifikasi pasca-unggah dilakukan dengan mengambil ulang file.
