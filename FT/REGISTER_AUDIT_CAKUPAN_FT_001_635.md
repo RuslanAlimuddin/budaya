@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.6 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.7 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -29,7 +29,7 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 | FT-001–100 | Keputusan cakupan individual FT-001–050 dan FT-051–100 telah dikonsolidasikan di §4.0 dan §4.0A. Keputusan ini berbasis nama, makna, catatan, dan sumber_ref batch; bukan verifikasi ulang seluruh sumber primer. | CAMPURAN |
 | FT-101–150 | Keputusan cakupan individual telah dikonsolidasikan di §4.0B. Klasifikasi berbasis isi batch dan bukan verifikasi ulang seluruh sumber primer. | CAMPURAN |
 | FT-151–200 | Keputusan cakupan individual telah dikonsolidasikan di §4.0C. Klasifikasi berbasis isi batch historis; bukan verifikasi ulang seluruh sumber primer. | CAMPURAN (46 dipertahankan; 4 bersyarat) |
-| FT-201–213 | Belum dikonsolidasikan per-ID. | BELUM DINILAI INDIVIDUAL |
+| FT-201–213 | Keputusan cakupan individual telah dikonsolidasikan di §4.0D. | CAMPURAN (10 dipertahankan; 3 bersyarat) |
 | FT-214–245 | Ditinjau per nama. Beberapa observansi/ritual perlu batasan atau bukti tambahan; keputusan awal tercatat pada §4. | CAMPURAN |
 | FT-246–300 | Ditinjau per nama. Ada festival jelas, adat yang terikat festival, ritual mandiri, dan kasus yang perlu verifikasi. | CAMPURAN |
 | FT-301–470 | Ditinjau per nama. Banyak entri festival dan adat festival, tetapi juga sejumlah ritual mandiri, pemujaan, seni/performance, serta duplikasi. | CAMPURAN |
@@ -269,6 +269,28 @@ Keputusan dikonsolidasikan dari makna, catatan, adat/kegiatan, dan sumber_ref pa
 
 **Catatan batas cakupan:** FT-163, FT-172, FT-180, dan FT-181 dipertahankan bersyarat. Keempatnya tidak boleh ditulis sebagai ritual pemujaan saja; uraian harus membuktikan atau menjelaskan dimensi pertemuan/perayaan komunal yang menjadi alasan keberadaannya dalam FT. FT-152 merupakan pekan kuil di Tai'an dan tidak boleh disatukan dengan FT-143 di Beijing hanya karena sama-sama bertema Dongyue. FT-195 tetap relevan karena kegiatan perahu secara eksplisit terikat pada Qingming, bukan sekadar keterampilan mendayung yang berdiri sendiri.
 
+### 4.0D FT-201–213 — keputusan cakupan individual
+
+Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasarkan pada isi batch historis (makna, catatan, kegiatan, dan sumber_ref) untuk menentukan kesesuaian kategori. Ini bukan audit ulang penuh atas semua klaim sejarah di sumber primer.
+
+| ID | Hanzi | Keputusan kerja | Alasan cakupan |
+|---|---|---|---|
+| FT-201 | 苇子灯阵 | PERTAHANKAN bersyarat | Pertunjukan lampion yang berlangsung dalam rangkaian Tahun Baru hingga Festival Lentera; pertahankan sebagai tradisi penyerta festival, bukan sebagai festival mandiri. |
+| FT-202 | 南安英都拔拔灯 | PERTAHANKAN | Rangkaian Tahun Baru terjadwal dengan prosesi lampion antardesa, penghormatan, musik, dan partisipasi keluarga/komunitas. |
+| FT-203 | 泮村灯会 | PERTAHANKAN | Perayaan lampion komunal lintas desa; frekuensi tiga tahunan sejak 2005 tetap memenuhi sifat festival berkala. |
+| FT-204 | 胜芳灯会 | PERTAHANKAN | Perayaan Tahun Baru dan Festival Lentera dengan lampion, kelompok seni rakyat, parade, dan pasar publik. |
+| FT-205 | 河曲河灯会 | PERTAHANKAN | Festival tiga hari pada Zhongyuan dengan ritual lampion sungai, pertemuan lintas wilayah, opera, dan musik rakyat. |
+| FT-206 | 三门祭冬 | PERTAHANKAN bersyarat | Pertahankan sebagai observansi komunal Winter Solstice yang mencakup upacara desa, pertunjukan, penghormatan lansia, dan jamuan; jangan direduksi menjadi ritual marga tertutup. |
+| FT-207 | 安仁赶分社 | PERTAHANKAN | Pertemuan musim semi sekitar 春分/春社 dengan pasar, pertukaran pertanian, kegiatan warga, dan pertunjukan publik. |
+| FT-208 | 泽林旱龙舟 | PERTAHANKAN | Rangkaian 大端午 beberapa hari dengan prosesi perahu naga darat, kegiatan warga, dan penutupan komunal. |
+| FT-209 | 吉安中秋烧塔习俗 | PERTAHANKAN | Adat pembakaran menara yang jelas terikat pada malam Mid-Autumn dan dilaksanakan sebagai kegiatan komunitas. |
+| FT-210 | 大坑舞火龙 | PERTAHANKAN | Perayaan Mid-Autumn tiga malam dengan pembuatan, prosesi, dan tarian naga api di lingkungan Tai Hang. |
+| FT-211 | 下元节 | PERTAHANKAN bersyarat | Termasuk kalender perayaan tradisional pada tanggal tetap; uraian harus menyebut variasi praktik regional dan tidak menggeneralisasi ritual kuil tertentu sebagai kebiasaan seluruh Tiongkok. |
+| FT-212 | 云丘山中和节 | PERTAHANKAN | Festival lokal pada tanggal tetap dengan pertemuan desa, ziarah, prosesi, Yangge, genderang, dan pasar/kegiatan publik. |
+| FT-213 | 土族鸡蛋会节 | PERTAHANKAN | Perayaan komunitas Tu dengan pertemuan di tempat ibadah, tarian, permainan telur, dan jamuan; tanggal berbeda menurut desa sehingga cakupan harus menyebut komunitas setempat. |
+
+**Catatan batas cakupan:** FT-201 dipertahankan bersyarat karena identitas utamanya adalah formasi/pertunjukan lampion yang menjadi bagian dari rangkaian Tahun Baru dan Festival Lentera, bukan festival mandiri. FT-206 juga bersyarat: alasan masuk FT adalah observansi Winter Solstice tingkat komunitas beserta kegiatan sosialnya, bukan ritual leluhur tertutup semata. FT-211 adalah perayaan tradisional yang diakui dalam kalender budaya, tetapi praktiknya beragam dan tidak boleh dipukulratakan. FT-213 harus dikaitkan dengan komunitas Tu dan desa penyelenggara, bukan digeneralisasi untuk semua masyarakat Tu.
+
 ### 4.1 FT-214–245
 
 | ID | Hanzi | Keputusan kerja | Catatan |
@@ -487,7 +509,7 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 
 ## 8. Langkah berikutnya
 
-1. Lengkapi keputusan cakupan per-ID untuk FT-001–213; FT-001–200 telah dikonsolidasikan, sehingga tersisa FT-201–213. Gunakan batch historis tanpa mengulang audit relasi/duplikasi yang sudah selesai.
+1. Keputusan cakupan individual FT-001–213 telah dikonsolidasikan. Tahap berikutnya adalah menuntaskan kasus VERIFIKASI dan menyesuaikan keputusan dengan audit relasi/duplikasi yang sudah tersedia, tanpa mengulang audit tersebut.
 2. Tuntaskan kasus VERIFIKASI yang tersisa memakai `sumber_ref` terlebih dahulu, lalu sumber resmi/akademik bila diperlukan; catat dasar keputusan.
 3. Cocokkan keputusan cakupan dengan hasil relasi/duplikasi FT-001–340 agar duplikat tidak dihitung sebagai identitas festival aktif terpisah.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
@@ -498,4 +520,4 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. Rentang FT-201–213 masih menunggu keputusan per-ID.
 
 ---
-Register v0.6 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v0.7 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
