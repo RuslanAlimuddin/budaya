@@ -1,0 +1,76 @@
+# Review Rekaman Batch — 31 Entri FT Bersyarat
+
+**Status:** pemeriksaan struktur/isi rekaman batch terhadap syarat register; belum merupakan verifikasi ulang sumber primer.  
+**Acuan:** `FT/REGISTER_AUDIT_CAKUPAN_FT_001_635.md` v1.7 dan rekaman aktual batch FT.  
+**Tujuan:** menentukan apakah uraian saat ini sudah memenuhi syarat cakupan dan perubahan minimum apa yang diperlukan sebelum rilis.
+
+## Ringkasan
+
+| Hasil pemeriksaan rekaman | Jumlah |
+|---|---:|
+| Sudah relatif sesuai; perlu penajaman terbatas | 12 |
+| Perlu koreksi uraian/cakupan sebelum rilis | 15 |
+| Tahan sampai bukti tambahan tersedia | 3 |
+| Identitas entri perlu ditentukan ulang agar tidak salah kategori | 1 |
+| **Total** | **31** |
+
+Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaian kebenaran seluruh klaim sejarah. Sumber yang tercantum pada rekaman belum semuanya dibuka dan diverifikasi ulang.
+
+## Hasil per ID
+
+| ID / entri | Temuan pada rekaman aktual | Tindakan yang disarankan |
+|---|---|---|
+| FT-057 苗族鼓藏节 | Sudah menyebut upacara besar, genderang leluhur, siklus sekitar 13 tahun, dan lokasi Dongliujiang/Rongjiang. | **Penajaman ringan.** Tegaskan perayaan bersama komunitas dan partisipasi desa; jangan memberi kesan ritual privat atau jadwal seluruh kelompok Miao. |
+| FT-072 蒙古族祭敖包 | Makna sudah menyebut doa, pertemuan sosial, olahraga dan kegiatan komunal; catatan membatasi variasi waktu lokal. | **Penajaman ringan.** Pastikan fokus FT adalah pertemuan/perayaan publik; ritual persembahan ovoo saja tidak cukup. |
+| FT-086 塔吉克族引水节和播种节 | Dua tradisi agraris disebut sebagai perayaan, tetapi kegiatan kerja membuka air dan menabur benih dapat terbaca sebagai pekerjaan pertanian biasa. | **Koreksi uraian.** Bedakan kegiatan kerja sehari-hari dari perayaan komunal, pembagian benih, simbolisasi, dan kegiatan bersama yang benar-benar terdokumentasi. |
+| FT-092 祭寨神林 | Makna berfokus pada ritual tahunan hutan keramat menjelang pertanian; hubungan dengan 昂玛突节 belum dinyatakan tegas. | **Koreksi wajib.** Hanya pertahankan sebagai unsur inti perayaan komunal 昂玛突节 pada komunitas yang terdokumentasi. Jangan menyajikan ritual hutan mandiri sebagai festival. |
+| FT-099 藏族桑祭插箭节 | Makna menyebut warga berkumpul, 煨桑 dan 插箭, tetapi belum mencakup rangkaian kegiatan publik yang menjadi dasar keputusan bersyarat. | **Koreksi wajib.** Tambahkan hanya kegiatan komunal yang didukung sumber (mis. jamuan, pacuan kuda, panahan, gulat atau seni setempat); batasi pada komunitas Ruoergai dan variasi kalender Tibet/desa. |
+| FT-109 瑶乡老鼠年 | Makna menekankan perayaan keluarga dan penghormatan leluhur di komunitas Yao tertentu. Struktur publik/komunal belum jelas dari uraian. | **Tahan untuk bukti tambahan.** Pastikan ada perayaan komunitas yang melampaui praktik rumah tangga; jika tidak, keluarkan dari FT. |
+| FT-111 水族苏宁喜节 | Sudah membatasi lokasi pada desa tertentu di Sandu dan Dushan serta menjelaskan kalender Shui. | **Penajaman ringan.** Tambahkan bentuk partisipasi komunal yang benar-benar terdokumentasi; jangan menyamaratakan ke semua masyarakat Shui. |
+| FT-114 仡佬族祭山节 | Makna memakai generalisasi “banyak komunitas Gelao”; register meminta bukti struktur perayaan komunal lokal dan pengecualian wilayah. | **Koreksi wajib.** Batasi ke komunitas/desa yang sumbernya jelas; jelaskan partisipasi warga dan variasi tata ritual. |
+| FT-115 鄂温克族火神节 | Sudah dibatasi ke Solun, Hulunbuir, tetapi uraian belum cukup membedakan perayaan publik dari penghormatan api dalam rumah tangga. | **Koreksi wajib.** Nyatakan hanya bentuk perayaan komunal yang didukung sumber dan jangan menggeneralisasi semua kelompok Ewenki. |
+| FT-116 畲族招兵节 | Catatan menyebut siklus 3–5 tahun dan hari baik lokal, tetapi cakupan komunitas perlu lebih ketat. | **Koreksi wajib.** Batasi pada komunitas She di 凤凰山/粤东 yang terdokumentasi; jelaskan bentuk pertemuan tiga hari dan partisipasi warga jika sumber mendukung. |
+| FT-120 仡佬族拜树节 | Rekaman mencampur penghormatan pohon keluarga dan pohon leluhur kolektif. | **Koreksi wajib.** Hanya kegiatan penghormatan pohon leluhur bersama yang dapat dipertimbangkan sebagai observansi komunal; praktik keluarga tidak otomatis festival. |
+| FT-132 彝族密枝节 | Sudah menyebut masyarakat Yi Sani, beberapa desa, hutan keramat dan kegiatan tahunan. | **Penajaman ringan.** Sebut variasi waktu/desa secara jelas dan pastikan bentuk yang ditampilkan adalah perayaan bersama, bukan hanya ritual hutan tertutup. |
+| FT-137 祭孔大典 | Rekaman berfokus pada upacara di Kuil Konfusius Qufu, tetapi belum menyatakan keterkaitan inti dengan 中国国际孔子文化节. | **Koreksi wajib.** Batasi sebagai upacara publik Qufu dalam konteks festival budaya tersebut; jangan menggeneralisasi seluruh upacara 祭孔 di Tiongkok. |
+| FT-138 妈祖祭典 | Rekaman merinci tata persembahan di Kuil Leluhur Mazu, Meizhou; dimensi partisipasi publik/pilgrimage belum cukup tampak. | **Koreksi wajib.** Tambahkan prosesi, peziarah, atau partisipasi publik yang didukung sumber; bila hanya tata persembahan, tidak cukup untuk FT. |
+| FT-139 太昊伏羲祭典 | Rekaman menjelaskan upacara tahunan di Kuil Fuxi, Tianshui, tetapi belum cukup menampilkan kegiatan publik dan partisipasi masyarakat. | **Koreksi wajib.** Tegaskan peringatan budaya publik dan kegiatan masyarakat yang dapat dibuktikan; jangan hanya menguraikan tata ritual. |
+| FT-141 黄帝陵祭典 | Catatan sudah membedakan 公祭 dan 民祭 serta waktu sekitar Qingming. | **Penajaman ringan.** Pertahankan fokus pada upacara publik tahunan di Huangling; pisahkan dari praktik penghormatan privat. |
+| FT-163 宝顶架香庙会 | Rekaman sudah menyebut rombongan peziarah, kegiatan terorganisasi, kunjungan kuil/situs, dan masa penyelenggaraan. | **Penajaman ringan.** Pertahankan sebagai pekan ziarah/庙会 publik; jaga agar bukan sekadar deskripsi persembahan. |
+| FT-172 汉阳归元庙会 | Rekaman menyebut kunjungan Tahun Baru, puncak 正月初九, dan perpaduan kegiatan keagamaan-sosial. | **Penajaman ringan.** Tegaskan konteks pertemuan musim perayaan; jangan menyamakan kunjungan ziarah biasa dengan festival. |
+| FT-180 药王山庙会 | Rekaman menyebut ziarah gunung dan pertunjukan seni rakyat pada pekan kuil. | **Penajaman ringan.** Pastikan pertemuan rakyat dan kegiatan publik menjadi inti uraian, bukan pemujaan Yaowang saja. |
+| FT-181 赶茶场 | Makna masih sangat umum; catatan menyebut 春社 dan 秋社 dengan perbedaan tanggal sumber. | **Koreksi wajib.** Uraikan pertemuan komunal berulang pada 春社/秋社, lokasi Yushan, Pan'an, dan variasi tanggal. Jika bukti hanya ritual persembahan, tidak cukup. |
+| FT-201 苇子灯阵 | Rekaman menyebut pertunjukan lampion pada malam Tahun Baru dengan puncak sekitar 正月十五. | **Koreksi wajib.** Tegaskan ini tradisi pertunjukan penyerta dalam rangkaian Tahun Baru/Festival Lentera, bukan festival mandiri. |
+| FT-206 三门祭冬 | Rekaman sudah menguraikan Winter Solstice, doa, penghormatan leluhur, pertunjukan, lansia dan jamuan; komunitas desa terkait ikatan marga. | **Tahan untuk bukti tambahan.** Pastikan partisipasi komunalnya tidak terbatas pada ritual marga tertutup; jelaskan cakupan desa dan akses masyarakat. |
+| FT-211 下元节 | Sudah ditempatkan sebagai perayaan kalender pada 十月十五 dan menyebut praktik di beberapa daerah. | **Penajaman ringan.** Pertahankan variasi regional dan hindari menggeneralisasi kegiatan kuil tertentu kepada seluruh Tiongkok. |
+| FT-232 立春 | Subjek entri adalah istilah matahari 立春, bukan festival; kegiatan 迎春 disebut secara umum. | **Identitas perlu ditentukan ulang.** Jangan merilis entri generik 立春 sebagai festival. Hanya pertimbangkan entri baru/terpisah untuk satu tradisi 迎春 yang spesifik dan terdokumentasi (mis. 九华立春祭 atau 班春劝农), setelah pemeriksaan duplikasi dan sumber. |
+| FT-252 仡佬族敬雀节 | Rekaman mencampur ritual keluarga tahunan dan 大祭 komunal dalam siklus 12 tahunan. | **Koreksi wajib.** Fokus pada perayaan besar komunal di 尧上村; bedakan secara eksplisit ritual kecil keluarga tahunan dan festival besar berkala. |
+| FT-256 仡佬族春社节 | Uraian menyebut 枞树粑 dan 社王, tetapi sumber yang tercantum masih ringkas dan tidak menunjukkan struktur komunal secara kuat. | **Tahan untuk bukti tambahan.** Cari sumber pemerintah/ICH atau kajian etnografi yang relevan. Jangan menambahkan prosesi atau kegiatan publik yang tidak terdokumentasi. |
+| FT-284 彝族阿细祭火 | Sudah membatasi upacara utama pada Hongwan, Maitreya dan menyebut demonstrasi membuat api, nyanyian serta tarian bersama. | **Penajaman ringan.** Pertahankan fokus pada kegiatan komunal Hongwan dan bedakan tanggal dari kegiatan terkait di desa lain. |
+| FT-307 同心莲花山青苗水会 | Rekaman menyebut ziarah, prosesi air dan pertemuan rakyat tiga hari; konteks keagamaan sudah tampak. | **Penajaman ringan.** Tegaskan ini 庙会/ziarah lokal dengan peserta lintas wilayah; jangan digeneralisasi sebagai festival umum. |
+| FT-309 岷县青苗会 | Rekaman menjelaskan rangkaian ritual beberapa hari dan lokasi Suolong, tetapi belum menyebut secara jelas cakupan lintas sepuluh desa dan unsur hiburan/partisipasi luas. | **Koreksi wajib.** Tambahkan cakupan sepuluh desa dan kegiatan komunal yang didukung sumber; pertahankan sebagai 庙会/ritual komunitas lokal. |
+| FT-334 迎城隍 | Sudah menyebut ritual penyambutan/pengantaran, variasi waktu, dan beberapa pusat ritual Xi'an. | **Penajaman ringan.** Tampilkan prosesi publik dan variasi komunitas; jangan menyatukan semua jadwal kuil menjadi satu tanggal universal. |
+| FT-490 大田赛猪节 | Rekaman menyebut 正月十四 dan variasi antardesa, tetapi belum menuliskan tanggal spesifik 美阳村 yang menjadi syarat register. | **Koreksi wajib.** Nyatakan lokasi, penyelenggara, dan tanggal terpisah untuk 内洋村 dan 美阳村; jangan menggeneralisasi satu tanggal bagi seluruh Datian. |
+
+## Prioritas perbaikan
+
+### A. Koreksi cakupan sebelum rilis
+FT-086, FT-092, FT-099, FT-114, FT-115, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
+
+### B. Perlu bukti tambahan sebelum keputusan final
+FT-109, FT-206, FT-256.
+
+### C. Perlu penentuan identitas entri
+FT-232. Jangan mengganti objek tanpa keputusan tersendiri dan pemeriksaan duplikasi.
+
+### D. Penajaman terbatas
+FT-057, FT-072, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-211, FT-284, FT-307, FT-334.
+
+## Batas dan langkah berikutnya
+
+1. Hasil ini hanya pemeriksaan rekaman batch terhadap register; belum menyatakan sumber primer untuk 31 entri sudah diverifikasi ulang.
+2. Jangan mengedit batch historis. Koreksi yang disetujui kelak harus dibuat sebagai keluaran kurasi baru.
+3. Tahap lanjutan yang paling efisien adalah memeriksa sumber primer hanya untuk tiga entri yang ditahan (FT-109, FT-206, FT-256), lalu menyiapkan perubahan terarah untuk 15 entri yang jelas memerlukan koreksi cakupan.
+4. FT-232 harus diputuskan terpisah karena masalahnya adalah identitas objek, bukan sekadar redaksi.
+
+**Kesimpulan:** status bersyarat tidak otomatis berarti isi rekaman sudah memenuhi syarat. Tiga entri ditahan, satu perlu penentuan ulang identitas, dan 15 memerlukan koreksi sebelum rilis. Tidak ada batch historis yang diubah.
