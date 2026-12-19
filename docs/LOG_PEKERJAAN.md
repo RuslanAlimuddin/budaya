@@ -1019,3 +1019,17 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi pasca-unggah dilakukan dengan mengambil ulang JSON dari GitHub: lima ID berurutan FT-621–FT-625; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan berlokasi; tema sesuai taksonomi resmi; jumlah Hanzi cocok dengan suku kata Pinyin pada judul, contoh, kata kunci, dan makanan.
 - Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
 - Status: **Batch 125 selesai dibuat dan diverifikasi di branch kerja.**
+
+
+## 2026-12-19 — FT Batch 126 (FT-626–FT-630) dibuat dan diverifikasi
+- Setelah persetujuan pengguna, dibuat `FT/batch_126_hasil.json` pada branch `audit-bagian3-v1.6-penanggalan-festival`.
+- FT-626 香云纱染整技艺 — teknik penyempurnaan sutra Xiangyunsha di Shunde, Guangdong; dibedakan dari batik tahan-lilin karena menggunakan sari 薯莨 dan lumpur sungai.
+- FT-627 潮州嵌瓷 — dekorasi arsitektur Chaozhou menggunakan pecahan porselen berwarna yang disusun menjadi ornamen timbul.
+- FT-628 广州榄雕 — seni ukir mikro menggunakan biji 乌榄, terutama di kawasan Zengcheng/Guangzhou.
+- FT-629 苗族蜡染技艺 — teknik tekstil tahan-lilin masyarakat Miao, dengan fokus wilayah Danzhai, Guizhou.
+- FT-630 郎卡杰唐卡绘画技艺 — tradisi lukisan Thangka aliran Langkajie di Luhuo, Ganzi, Sichuan.
+- Sumber utama yang dicantumkan adalah portal warisan budaya takbenda dan lembaga kebudayaan daerah; makanan dicatat sebagai konteks kuliner wilayah, bukan bagian dari proses kerajinan.
+- Kelima entri merupakan teknik/tradisi kerajinan, bukan festival bertanggal; `tanggal_lunar` dan `tanggal_masehi_kira_kira` diisi null.
+- Validasi pasca-unggah dilakukan dengan mengambil ulang JSON dari GitHub: lima ID FT-626–FT-630; setiap entri memiliki tepat 24 field, tiga contoh, tiga kata kunci, lima kegiatan berlokasi, dan dua makanan; tema sesuai taksonomi resmi; jumlah Hanzi cocok dengan jumlah suku kata Pinyin untuk judul, contoh, kata kunci, dan makanan.
+- Tidak ada perubahan pada `main`, prompt resmi, batch sebelumnya, register master, atau repo `mandarin_app`.
+- Status: **Batch 126 selesai dibuat dan diverifikasi di branch kerja.**
