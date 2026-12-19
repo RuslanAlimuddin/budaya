@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.4 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.5 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -307,6 +307,34 @@ Keputusan berikut menutup konsolidasi individual FT-001–213. Penilaian didasar
 
 ### 4.2 FT-246–300
 
+### 4.2A FT-249 dan FT-251–260 — keputusan tambahan setelah pemeriksaan batch asli
+
+Sepuluh ID yang sebelumnya tidak memiliki keputusan eksplisit dalam tabel §4.2 kini diperiksa langsung terhadap batch 50–52 dan sumber_ref-nya. Keputusan berikut melengkapi—bukan menggantikan—baris rentang yang sudah ada.
+
+| ID | Hanzi | Keputusan kerja | Alasan cakupan |
+|---|---|---|---|
+| FT-249 | 傈僳族澡塘会 | PERTAHANKAN | 澡塘会/春浴节 bukan sekadar mandi air panas: sumber resmi NEAC menjelaskan pertemuan beberapa hari di sumber air panas, dengan赛诗/对歌, jamuan, dan kegiatan sosial. Batasi pada komunitas Lisu Nujiang dan kaitannya dengan rangkaian 阔时节; jangan membuat klaim khasiat medis. |
+| FT-251 | 瑶族洗泥节 | PERTAHANKAN | Pemerintah Hunan dan Pemerintah Jiangyong menyebutnya sebagai 农耕庆典/传统节日 tahunan setelah musim tanam semi, dengan ritual, hiburan, jamuan, pertemuan kerabat, dan kegiatan komunal. Batasi terutama pada 平地瑶/勾蓝瑶 di Jiangyong serta wilayah yang terdokumentasi; jangan menyamaratakan semua Yao. |
+| FT-252 | 仡佬族敬雀节 | PERTAHANKAN bersyarat | Sumber Guizhou menyebutnya sebagai festival tradisional Gelao di 尧上村. Ritual kecil tahunan berlangsung pada tingkat keluarga, sedangkan setiap tahun Ayam (siklus 12 tahun) terdapat 大祭 tingkat desa/kelompok marga dengan pertunjukan. Dalam FT, fokuskan entri pada perayaan besar komunal dan jelaskan bahwa praktik kecil tahunan bersifat keluarga. |
+| FT-253 | 布依族祭老人房 | KELUARKAN sementara | Sumber menggambarkan ritual penghormatan leluhur di bangunan 老人房 oleh anggota laki-laki desa; belum ada bukti rangkaian festival publik atau kegiatan perayaan yang terpisah dari ritus leluhur. |
+| FT-254 | 仡佬族祭婆王节 | KELUARKAN sementara | Sumber utama batch yang tersedia hanya berupa satu tabel akademik ringkas yang mencatat 做红蛋祭婆王 pada 三月初三; belum cukup menjelaskan struktur perayaan publik atau memastikan cakupan lokalnya. Jangan mencampurkannya dengan 仫佬族花婆节/婆王节 yang memiliki dokumentasi dan konteks etnis tersendiri. Dapat diajukan kembali jika ditemukan sumber Gelao lokal yang lebih kuat. |
+| FT-255 | 瑶族牛节 | KELUARKAN sementara | Sumber resmi Yao menjelaskan praktik terutama pada tingkat rumah tangga: sapi diistirahatkan, dibersihkan, diberi makanan khusus, dan didoakan. Belum ada bukti yang cukup tentang rangkaian perayaan publik/komunal untuk entri ini. Jangan menyamakan dengan 牛王节 komunitas Zhuang atau 牛魂节 Gelao hanya karena tanggal dan tema sapi serupa. |
+| FT-256 | 仡佬族春社节 | PERTAHANKAN bersyarat | Daftar tradisi Gelao mencatat 春社节 pada 二月初二, dengan pembuatan 枞树粑 dan penghormatan kepada 社王. Pertahankan hanya sebagai observansi musim semi lokal yang disiapkan/dijalankan bersama warga desa; sumber yang tersedia masih ringkas sehingga jangan menambahkan prosesi atau kegiatan publik yang tidak terdokumentasi. Tautkan secara tematik ke 春社日 (FT-223), tetapi jangan menyamakan identitasnya. |
+| FT-257 | 仡佬族祭三界公 | KELUARKAN sementara | Sumber hanya mencatat ritual 六月初二 untuk mengusir hama di lahan; tidak menunjukkan struktur festival atau perayaan komunal. |
+| FT-258 | 仡佬族保苗节 | KELUARKAN sementara | Sumber hanya mencatat persembahan kepada 保苗神 pada 六月初八; rincian dan struktur kegiatan publik tidak tersedia. Fungsi agraris saja tidak cukup untuk menjadikannya festival FT. |
+| FT-259 | 仡佬族六月初六敬秧苗土地 | KELUARKAN sementara | Sumber pemerintah mencatat persembahan ayam dan arak kepada 秧苗土地 di sejumlah wilayah Gelao; ini merupakan praktik ritual lokal, bukan bukti festival publik. Bedakan dari FT-258 yang tercatat pada tanggal berbeda. |
+| FT-260 | 仡佬年 | PERTAHANKAN | Tahun Baru tradisional Gelao dengan rangkaian kegiatan selama pergantian tahun, termasuk tari naga rumput/singa, permainan ayam, jamuan, dan kegiatan keluarga/komunitas. Tanggal serta praktik berbeda menurut wilayah dan periode sejarah; jangan tetapkan satu kalender universal. |
+
+#### Sumber yang diperiksa untuk FT-249 dan FT-251–260
+
+- FT-249: 国家民族事务委员会, 傈僳族《风俗习惯》, https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml ; 维西傈僳族自治县人民政府《傈僳族的风俗》, https://www.weixi.gov.cn/mlwx/wxgs/201305/20130527_127661.html.
+- FT-251: 湖南省人民政府《洗泥节》, https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685345.html ; 永州市江永县政府《瑶文化》, https://www.jh.gov.cn/jh/yzwh/202302/21bd39fb4e404c90832c6063e41a7289.shtml ; 湖南省文化和旅游厅关于勾蓝瑶寨洗泥节, https://whhlyt.hunan.gov.cn/whhlyt/news/tpxw/201909/t20190910_5481342.html.
+- FT-252: 贵州广播电视台《大美非遗丨仡佬族敬雀节》, https://www.gzstv.com/a/d31ba7edba28446588dd45cf5513ee4e ; 铜仁市人民政府《2024年石阡仡佬“敬雀节”迎春活动》, https://www.tongren.gov.cn/2024/0308/314703.shtml.
+- FT-253: 云南非物质文化遗产保护网《鲁布革乡腊者村布依族传统文化保护区》, https://www.ynich.cn/item/75.html ; 国家民族事务委员会《风俗习惯：布依族》, https://www.neac.gov.cn/seac/ztzl/byz/fsxg.shtml.
+- FT-254、FT-256、FT-257、FT-258、FT-260: 《体育科技》2016年第37卷第5期表7《仡佬族传统节日表》, https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B9%96%E5%8D%97%E7%9C%81%E4%BD%93%E8%82%B2%E8%88%9E%E8%B9%88%E6%8E%A8%E5%B9%BF%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E2%80%94%E2%80%94%E4%BB%A5%E9%95%BF%E6%A0%AA%E6%BD%AD%E4%B8%BA%E4%BE%8B&rid=197121 ; 中国民族文化资源库《仡佬族节日》, https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html ; 国家民族事务委员会《风俗习惯：仡佬族》, https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml.
+- FT-255: 永州市江华瑶族自治县人民政府《瑶文化》, https://www.jh.gov.cn/jh/yzwh/202302/21bd39fb4e404c90832c6063e41a7289.shtml ; 永州市地情网《节庆习俗》, https://dsfz.yzcity.gov.cn/yzdqw/msfq/202005/665529c30fac42fb93823c79d8e6abab.shtml.
+- FT-259: 国家民族事务委员会《风俗习惯：仡佬族》, https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; 人民日报海外版《仡佬族风俗习惯》, https://paper.people.com.cn/rmrbhwb/html/2017-10/28/content_1813163.htm.
+
 | ID | Hanzi | Keputusan kerja | Catatan |
 |---|---|---|---|
 | FT-246 | 查干淖尔冬捕习俗 | KELUARKAN sementara | Praktik penangkapan ikan musim dingin; festival wisata modern harus dibedakan dari tradisi yang dijelaskan entri. |
@@ -491,7 +519,7 @@ Daftar lengkap 60 ID harus tetap dipertahankan sebagai satu kelompok keputusan d
 - **FT-214 河东劝耕节 — KELUARKAN.** Artikel 中国非物质文化遗产网《河东传统节俗述略》 (2020-07-08) menyebut 劝耕节 pada 二月初二 dan menjelaskan pejabat kuno turun membajak sawah sebagai teladan. Uraian itu bersifat historis; tidak ada keterangan penyelenggaraan festival kontemporer. Sumber: https://www.ihchina.cn/Article/Index/detail?id=21332.
 - **FT-232 立春 — PERTAHANKAN bersyarat.** Sumber resmi menjelaskan tradisi 迎春, 鞭春牛, dan kegiatan lokal yang diwariskan, termasuk 九华立春祭 dan 班春劝农. Objek FT harus berupa praktik perayaan lokal tersebut, bukan istilah matahari 立春 sebagai definisi kalender. Sumber: https://www.ihchina.cn/art/detail/id/10142.html; https://www.ihchina.cn/project_details/15060.html; https://www.ihchina.cn/project_details/15061.
 - **FT-234 腊日 — KELUARKAN.** Kajian folklor yang diterbitkan 中国非物质文化遗产网 menerangkan 腊日 sebagai ritual akhir tahun kuno, perubahan penanggalannya, dan pemisahannya dari 腊八节 pada perkembangan berikutnya. Tidak ada dasar untuk memperlakukannya sebagai festival hidup tersendiri. Sumber: https://www.ihchina.cn/art/detail/id/7475.html.
-- **FT-235 观音诞 — tetap VERIFIKASI.** Pemerintah Distrik Huadu mengonfirmasi empat tanggal peringatan Guanyin dalam tradisi lokal Huadu, tetapi halaman tersebut hanya menyatakan kebiasaan供奉 dan tanggal; belum menunjukkan kegiatan perayaan publik yang terstruktur. Sumber: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html.
+- **FT-235 观音诞 — KELUARKAN sementara.** Pemerintah Distrik Huadu mengonfirmasi empat tanggal peringatan Guanyin dalam tradisi lokal Huadu, tetapi halaman tersebut hanya menyatakan kebiasaan供奉 dan tanggal; belum menunjukkan kegiatan perayaan publik yang terstruktur. Sumber: https://www.huadu.gov.cn/zjhd/hdgs/ftrq/content/mpost_8531885.html. Keputusan ini telah diselesaikan pada §5; statusnya bukan lagi VERIFIKASI.
 - **FT-307 同心莲花山青苗水会 — PERTAHANKAN bersyarat.** Daftar warisan budaya takbenda nasional menyebut kegiatan tahunan mulai tanggal 15 bulan 4 lunar selama tiga hari, peserta dari berbagai lapisan masyarakat dan wilayah, serta unsur ritual, budaya, hiburan, dan perdagangan. Kategorikan secara terbatas sebagai pertemuan ziarah/庙会 lokal. Sumber: https://www.ihchina.cn/project_details/15178.html.
 - **FT-309 岷县青苗会 — PERTAHANKAN bersyarat.** Sumber resmi menyebut kegiatan tahunan lintas sepuluh desa, partisipasi masyarakat luas, prosesi, jamuan, dan hiburan. Karena pusatnya ritual pemujaan lokal, nama dan konteks 庙会 harus dipertahankan dalam uraian. Sumber: https://www.ihchina.cn/project_details/15177.html.
 - **FT-310 钦州跳岭头 — PERTAHANKAN.** Sumber resmi menyebut desa-desa Zhuang dan Han menyelenggarakannya bergiliran setiap tahun pada bulan 8–10 lunar; keluarga menjamu tamu, warga berkumpul, dan pertunjukan berlangsung semalam. Ini memenuhi ciri perayaan komunal berulang, walaupun memiliki unsur ritual. Sumber: https://www.ihchina.cn/project_details/15168.html.
@@ -608,7 +636,7 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 
 1. Keputusan individual FT-001–213 telah dikonsolidasikan. Sepuluh kelompok duplikasi berkeyakinan tinggi dan REL-001 telah dicocokkan dengan keputusan cakupan; SEM-031 dan SEM-035 juga telah diperiksa khusus karena beririsan dengan kasus verifikasi yang baru diputuskan.
 2. Enam kasus VERIFIKASI eksplisit FT-085, FT-099, FT-116, FT-123, FT-137, dan FT-235 telah ditelaah dan diputuskan pada §5; status sementara dan bersyarat tetap harus dibatasi sesuai bukti sumber.
-3. Seluruh SEM-001–047 dan delapan kelompok festival induk/adat lokal FT-001–340 telah direkonsiliasi pada §6. Tahap berikutnya adalah pemeriksaan konsistensi register untuk rentang FT-214–635 dan memastikan tidak ada keputusan cakupan yang tertinggal atau bertentangan.
+3. Seluruh SEM-001–047 dan delapan kelompok festival induk/adat lokal FT-001–340 telah direkonsiliasi pada §6. Sepuluh ID yang sebelumnya tidak memiliki keputusan eksplisit (FT-249 dan FT-251–260) kini telah dinilai pada §4.2A. Tahap berikutnya adalah audit konsistensi akhir atas semua keputusan rentang dan catatan sumber, bukan mengulang klasifikasi yang sudah tercatat.
 4. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
 5. Ajukan rencana perubahan data terpisah untuk persetujuan; jangan mengedit batch historis secara langsung.
 
@@ -617,4 +645,4 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. FT-201–213 telah dikonsolidasikan secara individual pada §4.0D.
 
 ---
-Register v1.4 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v1.5 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
