@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.7 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.8 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -489,7 +489,6 @@ Kasus berikut jangan diputuskan hanya berdasarkan nama atau label ritual:
 - FT-214, FT-232, FT-234–235: observansi musiman/keagamaan dan status perayaan.
 - FT-307, FT-309–310, FT-329, FT-334: pertemuan/ritual/prosesi komunal.
 - FT-412: pertemuan lokal 4 bulan 8.
-- FT-490 telah diverifikasi dan diputuskan PERTAHANKAN bersyarat; lihat catatan verifikasi pada §4.4.
 - Kasus lain yang ditandai sementara pada tabel di atas.
 
 Verifikasi harus merujuk pada `sumber_ref` yang sudah ada terlebih dahulu, kemudian sumber resmi/akademik bila diperlukan. Klaim yang belum diverifikasi tidak boleh dinaikkan menjadi fakta.
@@ -523,4 +522,4 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. Rentang FT-201–213 masih menunggu keputusan per-ID.
 
 ---
-Register v0.7 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v0.8 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
