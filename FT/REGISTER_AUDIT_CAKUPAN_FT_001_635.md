@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.3 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.4 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -26,7 +26,8 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 
 | Rentang ID | Hasil pemeriksaan saat ini | Status register |
 |---|---|---|
-| FT-001–213 | Secara umum berisi festival/hari raya/perayaan; daftar nama batch tersedia. Namun keputusan cakupan per-ID dan pengecualian belum dikonsolidasikan di register ini. Audit relasi/duplikasi terpisah mencakup seluruh FT-001–340 (340/340), tetapi bukan verifikasi ulang fakta atau keputusan kategori. | BELUM DINILAI INDIVIDUAL |
+| FT-001–100 | Keputusan cakupan individual FT-001–050 dan FT-051–100 telah dikonsolidasikan di §4.0 dan §4.0A. Keputusan ini berbasis nama, makna, catatan, dan sumber_ref batch; bukan verifikasi ulang seluruh sumber primer. | CAMPURAN |
+| FT-101–213 | Secara umum berisi festival/hari raya/perayaan; keputusan cakupan per-ID belum dikonsolidasikan di register ini. Audit relasi/duplikasi terpisah mencakup FT-001–340, tetapi bukan verifikasi ulang fakta atau keputusan kategori. | BELUM DINILAI INDIVIDUAL |
 | FT-214–245 | Ditinjau per nama. Beberapa observansi/ritual perlu batasan atau bukti tambahan; keputusan awal tercatat pada §4. | CAMPURAN |
 | FT-246–300 | Ditinjau per nama. Ada festival jelas, adat yang terikat festival, ritual mandiri, dan kasus yang perlu verifikasi. | CAMPURAN |
 | FT-301–470 | Ditinjau per nama. Banyak entri festival dan adat festival, tetapi juga sejumlah ritual mandiri, pemujaan, seni/performance, serta duplikasi. | CAMPURAN |
@@ -92,6 +93,63 @@ Keputusan berikut didasarkan pada nama dan ringkasan isi batch. PERTAHANKAN bera
 | FT-048 | 土族纳顿节 | PERTAHANKAN | Rangkaian perayaan panen Tu yang berlangsung bergiliran antardesa. |
 | FT-049 | 达斡尔族库木勒节 | PERTAHANKAN | Festival musim semi Daur dengan pertemuan dan kegiatan komunitas. |
 | FT-050 | 裕固族东迁节 | PERTAHANKAN | Festival tahunan Yugur untuk mengenang migrasi leluhur melalui upacara dan kegiatan komunitas. |
+
+### 4.0A FT-051–100 — keputusan cakupan individual
+
+Konsolidasi ini menggunakan nama, makna, catatan, dan sumber_ref yang sudah tercantum dalam batch historis. Ini adalah keputusan cakupan kategori, bukan verifikasi ulang isi sumber primer. Kasus ritual diberi batasan ketat: harus jelas menjadi perayaan komunal berulang atau bagian dari festival tertentu; sekadar ritual tahunan tidak otomatis cukup.
+
+| ID | Hanzi | Keputusan kerja | Alasan cakupan |
+|---|---|---|---|
+| FT-051 | 壮族侬峒节 | PERTAHANKAN | Perayaan musiman antarkomunitas Zhuang dengan pertemuan, nyanyian, perdagangan, dan hiburan. |
+| FT-052 | 秀山苗族羊马节 | PERTAHANKAN | Festival komunitas Miao dengan ritual, pasar, nyanyian, tari, dan jamuan. |
+| FT-053 | 德昂族浇花节 | PERTAHANKAN | Perayaan tahunan De'ang dengan rangkaian ritual dan kegiatan komunal. |
+| FT-054 | 塔塔尔族撒班节 | PERTAHANKAN | Festival agraris Tatar dengan kegiatan sosial, permainan, musik, dan olahraga. |
+| FT-055 | 江孜达玛节 | PERTAHANKAN | Festival tradisional dengan pacuan kuda, panahan, gulat, dan pertemuan masyarakat. |
+| FT-056 | 侗族萨玛节 | PERTAHANKAN | Rangkaian perayaan desa Dong yang berulang dengan ritual, nyanyian, dan tarian. |
+| FT-057 | 苗族鼓藏节 | PERTAHANKAN bersyarat | Siklus upacara leluhur komunal sekitar 13 tahunan; uraian harus menonjolkan perayaan bersama, bukan ritual privat. |
+| FT-058 | 畲族三月三 | PERTAHANKAN | Hari raya tradisional She dengan nyanyian, makanan, dan kegiatan komunitas. |
+| FT-059 | 白族绕三灵 | PERTAHANKAN | Perayaan komunal beberapa hari dengan perjalanan antarkuil, nyanyian, tari, dan pertemuan sosial. |
+| FT-060 | 傈僳族阔时节 | PERTAHANKAN | Perayaan Tahun Baru Lisu dengan kunjungan, jamuan, seni, dan kegiatan keluarga/komunitas. |
+| FT-061 | 锡伯族西迁节 | PERTAHANKAN | Hari peringatan migrasi Xibe yang dirayakan sebagai kegiatan identitas dan budaya komunitas. |
+| FT-062 | 苗族四月八姑娘节 | PERTAHANKAN | Festival Miao dengan kunjungan keluarga, penghormatan leluhur, nyanyian, dan tari. |
+| FT-063 | 苗族独木龙舟节 | PERTAHANKAN | Festival perahu naga Miao dengan perlombaan dan rangkaian kegiatan komunal. |
+| FT-064 | 苗族花山节 | PERTAHANKAN | Perayaan Miao dengan rangkaian ritual, nyanyian, tarian, dan pertemuan sosial. |
+| FT-065 | 苗族跳花节 | PERTAHANKAN | Perayaan desa Miao dengan kegiatan sosial dan tradisi pohon bunga. |
+| FT-066 | 彝族年 | PERTAHANKAN | Tahun Baru Yi setelah panen dengan jamuan, kunjungan, dan penghormatan leluhur. |
+| FT-067 | 哈尼族十月年 | PERTAHANKAN | Tahun Baru Hani pascapanen dengan jamuan dan pertemuan keluarga/desa. |
+| FT-068 | 侗族花炮节 | PERTAHANKAN | Festival Dong dengan permainan beregu dan pertemuan antardesa. |
+| FT-069 | 鄂温克族米阔鲁节 | PERTAHANKAN | Perayaan peternakan Ewenki yang menandai pertambahan ternak dan pertemuan komunitas. |
+| FT-070 | 水族卯节 | PERTAHANKAN | Perayaan pascapanen dan musim tanam Shui dengan doa, nyanyian, serta pertemuan antardesa. |
+| FT-071 | 恩施土家女儿会 | PERTAHANKAN | Perayaan sosial tahunan Tujia dengan pasar dan pertemuan muda-mudi. |
+| FT-072 | 蒙古族祭敖包 | PERTAHANKAN bersyarat | Hanya layak sebagai tradisi perayaan bila uraian menekankan pertemuan komunal dan kegiatan publik; ritual penghormatan ovoo semata tidak cukup. |
+| FT-073 | 达斡尔族沃其贝节 | PERTAHANKAN | Perayaan Daur dengan kegiatan komunal, pertunjukan, olahraga, dan tarian. |
+| FT-074 | 青海老爷山花儿会 | PERTAHANKAN | Pertemuan nyanyian rakyat tahunan yang menggabungkan ziarah dan pertemuan lintas komunitas. |
+| FT-075 | 甘肃莲花山花儿会 | PERTAHANKAN | Festival nyanyian rakyat tahunan dengan perjalanan, jamuan, dan kompetisi menyanyi. |
+| FT-076 | 禾丰布依族六月六歌节 | PERTAHANKAN | Festival lagu lokal Buyi dengan kegiatan antarkampung dan tradisi perayaan. |
+| FT-077 | 苗族赶秋节 | PERTAHANKAN | Festival musim gugur Miao dengan kegiatan sosial, nyanyian, permainan, dan pertunjukan. |
+| FT-078 | 壮族蚂虫另节 | PERTAHANKAN | Perayaan Zhuang dengan rangkaian ritual, nyanyian, dan tarian komunal. |
+| FT-079 | 宾阳炮龙节 | PERTAHANKAN | Perayaan rakyat Binyang dalam rangkaian Tahun Baru Imlek. |
+| FT-080 | 渔民开洋谢洋节 | KELUARKAN sementara | Uraian utamanya adalah ritual sebelum dan sesudah melaut yang mengikuti musim serta jadwal pelabuhan; belum jelas sebagai festival publik. |
+| FT-081 | 羌族瓦尔俄足节 | PERTAHANKAN | Festival Qiang tahunan dengan penghormatan, nyanyian, dan tari komunal. |
+| FT-082 | 壮族霜降节 | PERTAHANKAN | Festival panen Zhuang yang berlangsung dalam rangkaian waktu setelah istilah matahari 霜降. |
+| FT-083 | 仫佬族走坡节 | PERTAHANKAN | Perayaan sosial Mulao dengan pertemuan kaum muda dan nyanyian berbalasan. |
+| FT-084 | 土家年 | PERTAHANKAN | Tahun Baru tradisional Tujia dengan jamuan, kunjungan, dan kegiatan keluarga. |
+| FT-085 | 仡佬族吃虫节 | VERIFIKASI | Bentuknya dapat berupa praktik pertanian/makanan musiman dan bukti keberlanjutan serta struktur perayaannya belum cukup jelas. |
+| FT-086 | 塔吉克族引水节和播种节 | PERTAHANKAN bersyarat | Dua perayaan agraris komunal; pertahankan bila entri menjelaskan kegiatan bersama sebagai perayaan, bukan pekerjaan pertanian biasa. |
+| FT-087 | 热贡六月会 | PERTAHANKAN | Perayaan multi-hari lintas desa dengan ritual, tari, dan kegiatan komunal. |
+| FT-088 | 瑶族耍歌堂 | PERTAHANKAN | Festival Yao dengan penghormatan leluhur, nyanyian, tari, dan pertemuan sosial. |
+| FT-089 | 苗族系列坡会群 | PERTAHANKAN | Rangkaian perayaan desa Miao dengan pertemuan, nyanyian, tari, dan kegiatan sosial. |
+| FT-090 | 黎族三月三节 | PERTAHANKAN | Festival kalender Li dengan nyanyian, tari, musik, dan pertemuan komunitas. |
+| FT-091 | 诺茹孜节 | PERTAHANKAN | Perayaan Tahun Baru musim semi Kazakh dengan kunjungan, doa baik, lagu, dan hidangan khas. |
+| FT-092 | 祭寨神林 | PERTAHANKAN bersyarat | Dapat dipertahankan hanya ketika dijelaskan sebagai bagian inti perayaan komunal 昂玛突节; ritual hutan desa yang berdiri sendiri bukan festival. |
+| FT-093 | 仡佬毛龙节 | KELUARKAN | Identitas yang dijelaskan adalah tradisi pertunjukan naga yang tampil pada festival lain, bukan festival mandiri. |
+| FT-094 | 侗族月也 | PERTAHANKAN | Tradisi kunjungan antardesa yang terjadwal dan berulang dengan sambutan, jamuan, nyanyian, serta kegiatan sosial. |
+| FT-095 | 成吉思汗祭典 | KELUARKAN | Rangkaian ritual harian dan upacara khusus sepanjang tahun, bukan satu perayaan/festival yang terdefinisi. |
+| FT-096 | 普米族转山会 | PERTAHANKAN | Pertemuan/perayaan ziarah gunung tahunan dengan kegiatan sosial dan olahraga. |
+| FT-097 | 羌族夬儒节 | PERTAHANKAN | Festival musim semi lokal Qiang dengan kegiatan ritual dan komunal yang memiliki tanggal perayaan berulang. |
+| FT-098 | 藏族雅敦节 | PERTAHANKAN | Perayaan musim panas Tibet selama beberapa hari dengan tenda, pertemuan, nyanyian, tari, dan olahraga. |
+| FT-099 | 藏族桑祭插箭节 | VERIFIKASI | Ritual gunung berulang dengan variasi desa; perlu dipastikan apakah struktur perayaan publik menjadi inti, bukan sekadar persembahan ritual. |
+| FT-100 | 毛南族肥套 | KELUARKAN | Sumber batch menggambarkannya sebagai rangkaian ritual membayar nazar tanpa satu festival atau jadwal perayaan yang jelas; konsisten dengan batasan FT-369. |
 
 ### 4.1 FT-214–245
 
