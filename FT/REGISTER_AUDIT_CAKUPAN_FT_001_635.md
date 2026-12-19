@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v0.4 — BELUM FINAL**
+- Status: **REGISTER KERJA v0.5 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -27,7 +27,8 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 | Rentang ID | Hasil pemeriksaan saat ini | Status register |
 |---|---|---|
 | FT-001–100 | Keputusan cakupan individual FT-001–050 dan FT-051–100 telah dikonsolidasikan di §4.0 dan §4.0A. Keputusan ini berbasis nama, makna, catatan, dan sumber_ref batch; bukan verifikasi ulang seluruh sumber primer. | CAMPURAN |
-| FT-101–213 | Secara umum berisi festival/hari raya/perayaan; keputusan cakupan per-ID belum dikonsolidasikan di register ini. Audit relasi/duplikasi terpisah mencakup FT-001–340, tetapi bukan verifikasi ulang fakta atau keputusan kategori. | BELUM DINILAI INDIVIDUAL |
+| FT-101–150 | Keputusan cakupan individual telah dikonsolidasikan di §4.0B. Klasifikasi berbasis isi batch dan bukan verifikasi ulang seluruh sumber primer. | CAMPURAN |
+| FT-151–213 | Secara umum berisi festival/hari raya/perayaan; keputusan cakupan per-ID belum dikonsolidasikan di register ini. Audit relasi/duplikasi terpisah mencakup FT-001–340, tetapi bukan verifikasi ulang fakta atau keputusan kategori. | BELUM DINILAI INDIVIDUAL |
 | FT-214–245 | Ditinjau per nama. Beberapa observansi/ritual perlu batasan atau bukti tambahan; keputusan awal tercatat pada §4. | CAMPURAN |
 | FT-246–300 | Ditinjau per nama. Ada festival jelas, adat yang terikat festival, ritual mandiri, dan kasus yang perlu verifikasi. | CAMPURAN |
 | FT-301–470 | Ditinjau per nama. Banyak entri festival dan adat festival, tetapi juga sejumlah ritual mandiri, pemujaan, seni/performance, serta duplikasi. | CAMPURAN |
@@ -150,6 +151,63 @@ Konsolidasi ini menggunakan nama, makna, catatan, dan sumber_ref yang sudah terc
 | FT-098 | 藏族雅敦节 | PERTAHANKAN | Perayaan musim panas Tibet selama beberapa hari dengan tenda, pertemuan, nyanyian, tari, dan olahraga. |
 | FT-099 | 藏族桑祭插箭节 | VERIFIKASI | Ritual gunung berulang dengan variasi desa; perlu dipastikan apakah struktur perayaan publik menjadi inti, bukan sekadar persembahan ritual. |
 | FT-100 | 毛南族肥套 | KELUARKAN | Sumber batch menggambarkannya sebagai rangkaian ritual membayar nazar tanpa satu festival atau jadwal perayaan yang jelas; konsisten dengan batasan FT-369. |
+
+### 4.0B FT-101–150 — keputusan cakupan individual
+
+Keputusan ini dikonsolidasikan dari nama, makna, catatan, dan sumber_ref yang telah tercantum dalam batch historis. Konsolidasi kategori ini bukan verifikasi ulang seluruh sumber primer. Entri ritual dan observansi keagamaan dibatasi pada bentuk yang jelas memiliki partisipasi publik/perayaan komunal; label festival pada nama tidak cukup sebagai satu-satunya dasar.
+
+| ID | Hanzi | Keputusan kerja | Alasan cakupan |
+|---|---|---|---|
+| FT-101 | 佤族木鼓节 | PERTAHANKAN | Festival Wa yang berpusat pada genderang kayu dan kegiatan komunal desa. |
+| FT-102 | 珞巴族旭独龙节 | PERTAHANKAN | Perayaan Tahun Baru Lhoba dengan rasa syukur, harapan panen, dan kegiatan komunitas. |
+| FT-103 | 畲族会亲节 | PERTAHANKAN | Perayaan pertemuan kerabat dan antarkampung menjelang musim semi. |
+| FT-104 | 阿昌族会街节 | PERTAHANKAN | Perayaan pasar Achang dengan pertukaran barang dan pertemuan sosial. |
+| FT-105 | 拉祜族扩塔节 | PERTAHANKAN | Rangkaian Tahun Baru Lahu dengan dua hari perayaan dan kegiatan keluarga. |
+| FT-106 | 藏族沐浴节 | PERTAHANKAN | Festival mandi tahunan selama beberapa hari dengan kegiatan sosial di tepi air. |
+| FT-107 | 侗族扶罗尝新节 | PERTAHANKAN | Perayaan hasil padi baru dengan persembahan dan pertemuan antardesa. |
+| FT-108 | 瑶族敬鸟节 | PERTAHANKAN | Hari tradisional Yao dengan praktik dan kegiatan komunal terkait perlindungan tanaman. |
+| FT-109 | 瑶乡老鼠年 | PERTAHANKAN bersyarat | Tahun Baru lokal komunitas Yao; pertahankan dengan batasan wilayah yang jelas. |
+| FT-110 | 藏族央勒节 | PERTAHANKAN | Periode keagamaan yang berkembang menjadi perayaan rakyat dengan pertunjukan dan pertemuan. |
+| FT-111 | 水族苏宁喜节 | PERTAHANKAN bersyarat | Observansi komunal untuk keselamatan ibu dan anak; cakupan harus dibatasi pada desa yang terdokumentasi. |
+| FT-112 | 水族铜鼓节 | PERTAHANKAN | Perayaan komunitas Shui dengan pertemuan dan pertunjukan genderang perunggu. |
+| FT-113 | 水族洗澡节 | KELUARKAN sementara | Deskripsi lebih menonjolkan kebiasaan mandi dan berkumpul di mata air panas; struktur festival publik belum jelas. |
+| FT-114 | 仡佬族祭山节 | PERTAHANKAN bersyarat | Ritual gunung tahunan satu desa; hanya layak bila uraian menunjukkan partisipasi dan struktur perayaan komunal. |
+| FT-115 | 鄂温克族火神节 | PERTAHANKAN bersyarat | Perayaan komunitas untuk api; perlu membedakan perayaan publik dari penghormatan rumah tangga. |
+| FT-116 | 畲族招兵节 | VERIFIKASI | Ritual berkala setiap beberapa tahun; perlu bukti apakah bentuknya festival publik atau upacara ritual terbatas. |
+| FT-117 | 仡佬族灯杆节 | PERTAHANKAN | Perayaan Gelao dengan tiang lampion, perkumpulan keluarga, dan permainan rakyat. |
+| FT-118 | 门巴族十二月新年 | PERTAHANKAN | Perayaan Tahun Baru Monpa selama beberapa hari dengan jamuan dan kegiatan desa. |
+| FT-119 | 侗族斗牛节 | PERTAHANKAN | Festival Dong dengan pertandingan dan pertemuan antardesa sebagai kegiatan utama. |
+| FT-120 | 仡佬族拜树节 | PERTAHANKAN bersyarat | Bagian penghormatan pohon leluhur secara kolektif dapat masuk; praktik pohon keluarga tidak otomatis menjadi festival. |
+| FT-121 | 佤族新火节 | PERTAHANKAN | Perayaan Tahun Baru Wa dengan pengambilan api baru dan kegiatan komunitas. |
+| FT-122 | 佤族播种节 | PERTAHANKAN | Perayaan awal musim tanam dengan kegiatan bersama, jamuan, nyanyian, dan tari. |
+| FT-123 | 纳西族祭天节 | VERIFIKASI | Identitas utamanya ritual penghormatan langit; perlu bukti bahwa bentuk yang dimaksud merupakan festival komunal, bukan upacara ritual mandiri. |
+| FT-124 | 纳西族棒棒会 | PERTAHANKAN | Pasar tradisional tahunan yang menjadi pertemuan publik dan penanda siklus musim tanam. |
+| FT-125 | 彝族插花节 | PERTAHANKAN | Festival Yi dengan bunga, penghormatan leluhur, doa panen, nyanyian, dan tarian. |
+| FT-126 | 傣族关门节 | PERTAHANKAN | Perayaan kalender Dai yang menandai awal masa retret Buddhis dan mengatur siklus sosial komunitas. |
+| FT-127 | 傣族开门节 | PERTAHANKAN | Perayaan kalender Dai yang menandai berakhirnya masa retret dan kembalinya kegiatan sosial. |
+| FT-128 | 蒙古族珠拉格节 | PERTAHANKAN | Perayaan pastoral Mongol dengan jamuan hasil ternak, olahraga, dan pertemuan sosial. |
+| FT-129 | 藏族甘丹安曲节 | PERTAHANKAN | Hari peringatan keagamaan tahunan yang dirayakan secara luas melalui lampu mentega. |
+| FT-130 | 藏族萨嘎达瓦节 | PERTAHANKAN | Festival Buddhis Tibet selama satu bulan dengan puncak perayaan, ziarah, doa, dan amal. |
+| FT-131 | 彝族赛装节 | PERTAHANKAN | Festival pakaian Yi dengan pameran, perlombaan, musik, tari, dan pergaulan. |
+| FT-132 | 彝族密枝节 | PERTAHANKAN bersyarat | Ritual hutan keramat hanya dipertahankan bila jelas merupakan perayaan komunal tahunan; variasi desa harus disebut. |
+| FT-133 | 朝鲜族百种节 | PERTAHANKAN | Perayaan pascakerja pertanian dengan pasar, permainan, olahraga, dan kegiatan komunitas. |
+| FT-134 | 布朗族桑康节 | PERTAHANKAN | Perayaan Tahun Baru Blang dengan kunjungan, jamuan, kegiatan desa, dan seni. |
+| FT-135 | 彝族花脸节 | PERTAHANKAN | Festival Yi dengan tradisi mengoles wajah dan kegiatan sosial serta seni. |
+| FT-136 | 都江堰放水节 | PERTAHANKAN | Festival tahunan pembukaan aliran air setelah pemeliharaan sistem irigasi. |
+| FT-137 | 祭孔大典 | VERIFIKASI | Upacara penghormatan Konfusius tahunan; perlu memastikan cakupan sebagai festival publik, bukan hanya upacara seremonial. |
+| FT-138 | 妈祖祭典 | PERTAHANKAN bersyarat | Perayaan hari kelahiran Mazu hanya dipertahankan bila entri mencakup partisipasi publik/pilgrimage, bukan tata persembahan saja. |
+| FT-139 | 太昊伏羲祭典 | PERTAHANKAN bersyarat | Peringatan budaya tahunan dapat masuk bila kegiatan publik dan partisipasi masyarakat menjadi bagian inti. |
+| FT-140 | 女娲祭典 | PERTAHANKAN | Perayaan ritual yang disertai periode kunjungan peziarah dan 庙会, sehingga memiliki struktur pertemuan publik. |
+| FT-141 | 黄帝陵祭典 | PERTAHANKAN bersyarat | Peringatan publik tahunan Qingming dapat masuk; bedakan upacara resmi dan praktik privat. |
+| FT-142 | 炎帝陵祭典 | KELUARKAN sementara | Deskripsi berpusat pada tata ritual makam tanpa tanggal/perayaan komunal yang terdefinisi. |
+| FT-143 | 东岳庙庙会 | PERTAHANKAN | 庙会 dengan pasar, amal, pertunjukan, dan pertemuan masyarakat. |
+| FT-144 | 妙峰山庙会 | PERTAHANKAN | Perayaan ziarah dan庙会 dengan perkumpulan, seni rakyat, serta layanan bagi peziarah. |
+| FT-145 | 丫髻山庙会 | PERTAHANKAN | Perayaan gunung dengan ziarah, pertunjukan rakyat, dan pasar kuil. |
+| FT-146 | 晋祠庙会 | PERTAHANKAN | 庙会 dengan kegiatan ritual, pertunjukan, dan pertemuan masyarakat. |
+| FT-147 | 上海龙华庙会 | PERTAHANKAN | Perayaan rakyat yang menggabungkan kegiatan keagamaan, pasar, kuliner, dan hiburan. |
+| FT-148 | 武当山庙会 | PERTAHANKAN | Rangkaian perayaan ziarah berkala dengan kegiatan budaya dan pertemuan umat. |
+| FT-149 | 秦淮灯会 | PERTAHANKAN | Festival lampion tradisional dalam rangkaian Tahun Baru Imlek dan Festival Lentera. |
+| FT-150 | 豫园灯会 | PERTAHANKAN | Festival lampion Tahun Baru Imlek dengan ruang pertemuan publik. |
 
 ### 4.1 FT-214–245
 
