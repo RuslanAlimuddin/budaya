@@ -1,6 +1,6 @@
 # REGISTER AUDIT CAKUPAN KATEGORI FT (FT-001–FT-635)
 
-- Status: **REGISTER KERJA v1.5 — BELUM FINAL**
+- Status: **REGISTER KERJA v1.6 — BELUM FINAL**
 - Repo: `RuslanAlimuddin/budaya`
 - Branch: `audit-bagian3-v1.6-penanggalan-festival`
 - Acuan kategori: Prompt resmi Bagian 3, C12 (FT — Festival dan Tradisi)
@@ -31,7 +31,7 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 | FT-151–200 | Keputusan cakupan individual telah dikonsolidasikan di §4.0C. Klasifikasi berbasis isi batch historis; bukan verifikasi ulang seluruh sumber primer. | CAMPURAN (46 dipertahankan; 4 bersyarat) |
 | FT-201–213 | Keputusan cakupan individual telah dikonsolidasikan di §4.0D. | CAMPURAN (10 dipertahankan; 3 bersyarat) |
 | FT-214–245 | Ditinjau per nama. Beberapa observansi/ritual perlu batasan atau bukti tambahan; keputusan awal tercatat pada §4. | CAMPURAN |
-| FT-246–300 | Ditinjau per nama. Ada festival jelas, adat yang terikat festival, ritual mandiri, dan kasus yang perlu verifikasi. | CAMPURAN |
+| FT-246–300 | Seluruh ID 246–300 memiliki keputusan cakupan melalui tabel rentang dan tambahan individual §4.2A. Sepuluh ID yang sebelumnya tidak tercatat eksplisit (FT-249 dan FT-251–260) telah diperiksa terhadap batch 50–52 dan sumber_ref. | CAMPURAN |
 | FT-301–470 | Ditinjau per nama. Banyak entri festival dan adat festival, tetapi juga sejumlah ritual mandiri, pemujaan, seni/performance, serta duplikasi. | CAMPURAN |
 | FT-471–500 | Ditinjau per nama. Rentang ini memperlihatkan pergeseran kategori yang nyata; mayoritas cerita, lagu, seni, kerajinan, teknik atau kuliner tidak sesuai FT. | CAMPURAN |
 | FT-501–575 | Ditinjau per nama. Terdapat festival/prosesi yang sesuai, tetapi mayoritas kelompok FT-513–547 dan FT-549–575 merupakan praktik nonfestival. | CAMPURAN |
@@ -341,7 +341,7 @@ Sepuluh ID yang sebelumnya tidak memiliki keputusan eksplisit dalam tabel §4.2 
 | FT-247 | — | PERTAHANKAN | Festival Lusheng masyarakat Miao. |
 | FT-248 | — | PERTAHANKAN | Festival hasil panen baru. |
 | FT-250 | — | PERTAHANKAN | Festival panen Lisu. |
-| FT-253 | 布依族祭老人房 | KELUARKAN sementara | Ritual leluhur; belum terbukti bagian dari festival tertentu. |
+
 | FT-261–263 | — | PERTAHANKAN | Pekan raya/observansi/perayaan komunitas. |
 | FT-264–265 | — | KELUARKAN sementara | Praktik penghormatan/ritual mandiri. |
 | FT-266–268 | — | PERTAHANKAN sementara | Festival/pertemuan komunitas; sumber dan identitas lokal tetap perlu dicatat. |
@@ -645,4 +645,4 @@ Audit relasi mencatat 10 kelompok duplikasi/varian berkeyakinan tinggi, 1 relasi
 `FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 10 kelompok duplikasi/varian nama berkeyakinan tinggi, 1 relasi identitas festival yang sama dengan cakupan lokal, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–050 telah dikonsolidasikan pada §4.0; FT-051–100 pada §4.0A; FT-101–150 pada §4.0B; dan FT-151–200 pada §4.0C. FT-201–213 telah dikonsolidasikan secara individual pada §4.0D.
 
 ---
-Register v1.5 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
+Register v1.6 diperbarui sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
