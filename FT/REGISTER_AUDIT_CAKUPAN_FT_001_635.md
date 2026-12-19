@@ -26,13 +26,13 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 
 | Rentang ID | Hasil pemeriksaan saat ini | Status register |
 |---|---|---|
-| FT-001–213 | Mayoritas telah ditinjau sebelumnya dan secara umum merupakan festival, hari raya, observansi musiman, pekan raya, atau perayaan komunitas. Register per-ID dan pengecualian belum dikonsolidasikan di dokumen ini. | BELUM DINILAI INDIVIDUAL |
+| FT-001–213 | Secara umum berisi festival/hari raya/perayaan; daftar nama batch tersedia. Namun keputusan cakupan per-ID dan pengecualian belum dikonsolidasikan di register ini. Audit relasi/duplikasi terpisah mencakup seluruh FT-001–340 (340/340), tetapi bukan verifikasi ulang fakta atau keputusan kategori. | BELUM DINILAI INDIVIDUAL |
 | FT-214–245 | Ditinjau per nama. Beberapa observansi/ritual perlu batasan atau bukti tambahan; keputusan awal tercatat pada §4. | CAMPURAN |
 | FT-246–300 | Ditinjau per nama. Ada festival jelas, adat yang terikat festival, ritual mandiri, dan kasus yang perlu verifikasi. | CAMPURAN |
 | FT-301–470 | Ditinjau per nama. Banyak entri festival dan adat festival, tetapi juga sejumlah ritual mandiri, pemujaan, seni/performance, serta duplikasi. | CAMPURAN |
 | FT-471–500 | Ditinjau per nama. Rentang ini memperlihatkan pergeseran kategori yang nyata; mayoritas cerita, lagu, seni, kerajinan, teknik atau kuliner tidak sesuai FT. | CAMPURAN |
 | FT-501–575 | Ditinjau per nama. Terdapat festival/prosesi yang sesuai, tetapi mayoritas kelompok FT-513–547 dan FT-549–575 merupakan praktik nonfestival. | CAMPURAN |
-| FT-576–635 | Seluruh 60 entri batch 116–127 ditinjau; isinya kerajinan, teknik produksi, seni terapan, pengetahuan teknis, atau konservasi/restorasi, bukan festival. | KELUARKAN DARI FT |
+| FT-576–635 | Seluruh 60 entri batch 116–127 ditinjau per nama; semuanya kerajinan, teknik produksi, seni terapan, pengetahuan teknis, atau konservasi/restorasi, bukan festival. Daftar ID dan nama dicantumkan di §4.5. | KELUARKAN DARI FT |
 
 ## 4. Keputusan individual yang sudah tercatat
 
@@ -137,7 +137,7 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 | FT-491–494 | KELUARKAN | Seni bela diri, teknik produksi, atau kebiasaan mandi. |
 | FT-495 | PERTAHANKAN | Upacara pendidikan anak yang secara eksplisit terikat Qixi. |
 | FT-496–500 | KELUARKAN | Teknik tata rias, kuliner, teh, atau pembuatan kapal. |
-| FT-501–505 | PERTAHANKAN untuk 501, 502, 504; VERIFIKASI 505; KELUARKAN 503 | Prosesi/perayaan lampion dan adat Qixi; 503 upacara bakti bukan festival; 505 tradisi 林公 perlu klasifikasi sebagai perayaan komunal. |
+| FT-501–505 | PERTAHANKAN 501, 502, 504, 505; KELUARKAN 503 | Prosesi/perayaan lampion dan adat Qixi; FT-505 闽东林公祈福习俗 didukung sumber resmi sebagai kegiatan tahunan lintas desa dengan prosesi dan partisipasi komunal. |
 | FT-506–511 | KELUARKAN | Teknik kuliner dan kerajinan. |
 | FT-512 | PERTAHANKAN | Prosesi naga komunal. |
 | FT-513–547 | KELUARKAN | Cerita rakyat, seni, kerajinan, teknik, pengetahuan, atau praktik sosial nonfestival. |
@@ -149,6 +149,71 @@ Register ini memusatkan keputusan cakupan untuk FT-001–FT-635 agar inventaris 
 ### 4.5 FT-576–635
 
 **Keputusan kelompok: KELUARKAN DARI FT (60/60).** Semua entri dalam batch 116–127 merupakan teknik produksi/kerajinan, seni terapan, pengetahuan teknis, atau konservasi/restorasi; bukan festival atau tradisi perayaan.
+
+Daftar individual (nama asli dipertahankan untuk mencegah salah identifikasi):
+
+| ID | Nama entri | Keputusan |
+|---|---|---|
+| FT-576 | 棠溪宝剑锻制技艺 | KELUARKAN |
+| FT-577 | 平阳麻笺制作技艺 | KELUARKAN |
+| FT-578 | 稷山螺钿漆器髹饰技艺 | KELUARKAN |
+| FT-579 | 松花石砚制作技艺 | KELUARKAN |
+| FT-580 | 郯城木旋玩具 | KELUARKAN |
+| FT-581 | 古代钟表修复技艺 | KELUARKAN |
+| FT-582 | 传统香制作技艺（莞香制作技艺） | KELUARKAN |
+| FT-583 | 坎儿井开凿技艺 | KELUARKAN |
+| FT-584 | 传统造园技艺（扬州园林营造技艺） | KELUARKAN |
+| FT-585 | 铜器制作技艺（大同铜器制作技艺） | KELUARKAN |
+| FT-586 | 藏族矿植物颜料制作技艺 | KELUARKAN |
+| FT-587 | 万安罗盘制作技艺 | KELUARKAN |
+| FT-588 | 蒙古族马具制作技艺 | KELUARKAN |
+| FT-589 | 制扇技艺（王星记扇） | KELUARKAN |
+| FT-590 | 剧装戏具制作技艺 | KELUARKAN |
+| FT-591 | 邢窑陶瓷烧制技艺 | KELUARKAN |
+| FT-592 | 吉州窑陶瓷烧制技艺 | KELUARKAN |
+| FT-593 | 一得阁墨汁制作技艺 | KELUARKAN |
+| FT-594 | 传统制糖技艺（义乌红糖制作技艺） | KELUARKAN |
+| FT-595 | 蒙自过桥米线制作技艺 | KELUARKAN |
+| FT-596 | 泥塑（天津泥人张） | KELUARKAN |
+| FT-597 | 宣笔制作技艺 | KELUARKAN |
+| FT-598 | 徽墨制作技艺 | KELUARKAN |
+| FT-599 | 藏族造纸技艺 | KELUARKAN |
+| FT-600 | 苏绣 | KELUARKAN |
+| FT-601 | 端砚制作技艺 | KELUARKAN |
+| FT-602 | 绍兴黄酒酿制技艺 | KELUARKAN |
+| FT-603 | 茶艺（潮州工夫茶艺） | KELUARKAN |
+| FT-604 | 竹刻（嘉定竹刻） | KELUARKAN |
+| FT-605 | 木版水印技艺 | KELUARKAN |
+| FT-606 | 琉璃烧制技艺 | KELUARKAN |
+| FT-607 | 德州黑陶烧制技艺 | KELUARKAN |
+| FT-608 | 醴陵釉下五彩瓷烧制技艺 | KELUARKAN |
+| FT-609 | 临清贡砖烧制技艺 | KELUARKAN |
+| FT-610 | 钧瓷烧制技艺 | KELUARKAN |
+| FT-611 | 侗锦织造技艺 | KELUARKAN |
+| FT-612 | 芜湖铁画锻制技艺 | KELUARKAN |
+| FT-613 | 定瓷烧制技艺 | KELUARKAN |
+| FT-614 | 唐三彩烧制技艺 | KELUARKAN |
+| FT-615 | 广彩瓷烧制技艺 | KELUARKAN |
+| FT-616 | 风筝制作技艺（潍坊风筝） | KELUARKAN |
+| FT-617 | 苏州缂丝织造技艺 | KELUARKAN |
+| FT-618 | 傣族慢轮制陶技艺 | KELUARKAN |
+| FT-619 | 灯彩（泉州花灯） | KELUARKAN |
+| FT-620 | 银饰锻制技艺（苗族银饰锻制技艺） | KELUARKAN |
+| FT-621 | 武夷岩茶（大红袍）制作技艺 | KELUARKAN |
+| FT-622 | 镇江恒顺香醋酿制技艺 | KELUARKAN |
+| FT-623 | 彩带编织技艺（畲族彩带编织技艺） | KELUARKAN |
+| FT-624 | 赫哲族鱼皮制作技艺 | KELUARKAN |
+| FT-625 | 木活字印刷技术 | KELUARKAN |
+| FT-626 | 香云纱染整技艺 | KELUARKAN |
+| FT-627 | 潮州嵌瓷 | KELUARKAN |
+| FT-628 | 广州榄雕 | KELUARKAN |
+| FT-629 | 苗族蜡染技艺 | KELUARKAN |
+| FT-630 | 郎卡杰唐卡绘画技艺 | KELUARKAN |
+| FT-631 | 南京云锦木机妆花手工织造技艺 | KELUARKAN |
+| FT-632 | 宁波骨木镶嵌制作技艺 | KELUARKAN |
+| FT-633 | 乡城白藏房营造技艺 | KELUARKAN |
+| FT-634 | 江油铁锅制作技艺 | KELUARKAN |
+| FT-635 | 四川青铜器修复技艺 | KELUARKAN |
 
 Contoh yang mewakili kelompok:
 - FT-579 — 松花砚制作技艺: teknik pembuatan batu tinta.
@@ -170,7 +235,7 @@ Kasus berikut jangan diputuskan hanya berdasarkan nama atau label ritual:
 - FT-307, FT-309–310, FT-329, FT-334: pertemuan/ritual/prosesi komunal.
 - FT-412: pertemuan lokal 4 bulan 8.
 - FT-490: rincian bukti festival komunitas.
-- FT-505: tradisi 林公祈福.
+- FT-214, FT-232, FT-234–235: observansi musiman/keagamaan dan status perayaan.
 - Kasus lain yang ditandai sementara pada tabel di atas.
 
 Verifikasi harus merujuk pada `sumber_ref` yang sudah ada terlebih dahulu, kemudian sumber resmi/akademik bila diperlukan. Klaim yang belum diverifikasi tidak boleh dinaikkan menjadi fakta.
@@ -195,6 +260,10 @@ Register cakupan ini tidak menggantikan register relasi/duplikasi. Dokumen `FT/a
 4. Cocokkan keputusan cakupan dengan register duplikasi FT-001–340.
 5. Setelah register lengkap dan diverifikasi, perbarui `docs/LOG_PEKERJAAN.md` dan `docs/STATUS_PROYEK.md` sesuai hasil aktual.
 6. Ajukan rencana perubahan data terpisah untuk persetujuan; jangan mengedit batch historis secara langsung.
+
+### Catatan cakupan audit relasi/duplikasi
+
+`FT/audit_duplikasi_001_340.json` menyatakan `reviewed_id_count: 340` dan `semantic_review_status: complete`, dengan cakupan pemeriksaan relasi/duplikasi terarah atas FT-001–340. Audit tersebut mencatat 11 kelompok identitas duplikat, 47 relasi semantik, dan 8 kelompok relasi induk/lokal. Cakupan ini **tidak** berarti seluruh fakta historis setiap entri telah diverifikasi ulang dari sumber primer, dan **tidak** menggantikan keputusan kesesuaian kategori FT pada register ini. Karena itu, FT-001–213 tetap berstatus BELUM DINILAI INDIVIDUAL untuk audit cakupan FT sampai klasifikasi per-ID dikonsolidasikan.
 
 ---
 Register v0.1 dibuat sebagai dokumen kerja terpusat. Tidak ada batch sumber, prompt, master registry, atau branch `main` yang diubah.
