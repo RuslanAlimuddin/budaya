@@ -1198,3 +1198,10 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi dataset: 420 rekaman, 420 ID unik, tanpa duplikasi; 635 baris manifest; 420 kandidat; lima ID ditahan/dikeluarkan tetap tidak masuk. Seluruh 15 rekaman sasaran memiliki daftar kegiatan dan variasi daerah.
 - Batas: 26 rekaman lain pada kelompok FT-226–FT-270 masih memakai daftar string pada `adat_dan_kegiatan`, dan FT-413 masih memiliki field typo `conto例` berdampingan dengan `contoh`. Tidak diperbaiki karena di luar patch saat ini. 332 kandidat awal belum diverifikasi satu per satu; dataset belum siap produksi.
 - Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
+
+## 2026-12-21 — Koreksi terarah 14 rekaman FT berikutnya
+- Diselaraskan field `adat_dan_kegiatan` dan `variasi_daerah` untuk FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, dan FT-334.
+- Fokus koreksi: FT-092 sebagai bagian 昂玛突节, bukan festival mandiri; pembatasan komunitas dan siklus FT-116; pembedaan upacara publik Qufu/Meizhou/Tianshui; struktur pekan ziarah FT-163/172/180; cakupan desa/klan FT-206; variasi dan pemudaran praktik FT-211; cakupan komunitas Axi FT-284; durasi/partisipasi FT-307 dan cakupan sepuluh desa FT-309; variasi lokal Wangqu dan 都城隍庙 pada FT-334.
+- Validasi: 420 rekaman, 420 ID unik, tanpa duplikasi; manifest 635 baris dan 420 kandidat; tidak ada ID yang ditahan/dikeluarkan masuk ke kandidat. Seluruh 14 target memiliki daftar kegiatan berbentuk objek `kegiatan`/`daerah` dan variasi daerah.
+- Batas: koreksi ini bersifat editorial terarah berdasarkan hasil review yang sudah ada, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi. Dataset tetap belum siap produksi; 332 kandidat awal belum diperiksa per ID.
+
