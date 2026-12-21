@@ -1365,3 +1365,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-100 毛南族肥套: tetap di luar FT setelah review. China ICH mendefinisikannya sebagai sebutan umum kegiatan membayar nazar dan ritual Maonan yang memadukan seni Nuo, bukan satu festival mandiri dengan struktur perayaan komunal yang jelas. Arsip historis tidak dihapus.
 - Manifest diperbarui untuk FT-096, FT-097, FT-098, dan FT-100. FT-099 tidak diubah.
 - Pemeriksaan ini bersifat terarah terhadap rekaman sumber dan rujukan resmi, bukan verifikasi menyeluruh semua klaim historis.
+
+
+## 2026-12-21 — Review sumber FT-101–105
+- FT-101 佤族木鼓节: dipertahankan dan diperjelas. Kalender ICH menyebut 格瑞月 sekitar Desember; sumber lokal Kabupaten Mojiang menyebut 拉木鼓节 pada 瑞月 sekitar pertengahan Desember, berlangsung 3–5 hari. Rangkaian lokal meliputi pemulangan genderang ke desa, ritual 剽牛, nyanyian 司岗里, tarian dan jamuan. Perbedaan istilah bulan dicatat, dan contoh Mojiang tidak digeneralisasi ke seluruh Wa.
+- FT-102 珞巴族旭独龙节: dipertahankan. Kalender ICH membedakan perayaan Luoyu barat pada bulan kedua kalender Tibet dari 洞更谷乳木 di Ximeng timur pada tanggal 15 bulan kedua belas kalender Tibet. Kandidat sudah membedakan keduanya.
+- FT-103 畲族会亲节: dipertahankan. Kalender ICH dan Museum Adat Rakyat Fujian mendukung pertemuan kerabat komunitas She di Zhejiang selatan/Fujian timur pada tanggal 2 bulan kedua lunar. Bentuk kegiatan dapat berbeda antardesa.
+- FT-104 阿昌族会街节: dipertahankan. Kalender ICH mencatat perayaan pasar Dehong selama lima hari mulai tanggal 10 bulan kesembilan lunar, termasuk pertukaran barang, interaksi sosial, serta hiburan 青龙 dan 白象.
+- FT-105 拉祜族扩塔节: dipertahankan dan diberi klarifikasi. Kalender ICH mencatat 大年 pada 正月初一 dan 小年 pada 正月十五; sumber Southwest University mencatat jadwal lokal berbeda menurut kalender Lahu. Uraian kini menegaskan variasi dan tidak menyatakan satu jadwal universal.
+- Kandidat JSON bagian 02 diperbarui pada FT-101 dan FT-105; manifest review FT-101–105 dicatat. Pemeriksaan ini terarah dan tidak mengklaim verifikasi menyeluruh semua klaim sejarah.
