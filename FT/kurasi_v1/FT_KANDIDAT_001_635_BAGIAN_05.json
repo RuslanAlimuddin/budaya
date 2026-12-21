@@ -1831,33 +1831,29 @@
       "asal_usul_legenda": "Cerita perpindahan leluhur Pumi dari Qinghai dan Gansu ke Sichuan serta Yunnan menjadi bagian penuturan tradisi. Cerita itu tidak diperlakukan sebagai bukti tunggal asal-usul ritual.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "竖立拈达树并布置祭坛",
+          "kegiatan": "竖立拈达树并布置祭坛，作为三日节祭的准备。",
           "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "kegiatan": "焚香祭龙神、诵念拈达经",
+          "kegiatan": "焚香祭龙神、诵念拈达经并举行祈福仪式。",
           "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "kegiatan": "制作面偶并举行传统祈福仪式",
+          "kegiatan": "制作面偶、煮制草药汤并按仪式程序洒向参与者。",
           "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "kegiatan": "煮制草药汤并洒向参与者",
+          "kegiatan": "举行种树、放生等赎还仪式，表达对自然的敬畏。",
           "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         },
         {
-          "kegiatan": "举行种树、放生等赎还仪式",
-          "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
-        },
-        {
-          "kegiatan": "宣布封山期并遵守村寨禁伐禁猎约定",
+          "kegiatan": "节祭结束后进入封山期，按村寨约定禁伐大树、禁猎；此保护期延续至农历八月十五前后，不等同于三日节庆本身。",
           "daerah": "Masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan."
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Ritual menyatukan doa keselamatan dengan aturan sosial yang membatasi eksploitasi alam. Penutupan gunung mengingatkan masyarakat bahwa kelangsungan hidup manusia bergantung pada hutan, air, satwa, dan tanah.",
-      "variasi_daerah": "Terdokumentasi pada masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan. Tata ritual dan partisipasi komunitas dapat berbeda; sumber resmi menempatkan Ninglang sebagai wilayah pewarisan utama."
+      "variasi_daerah": "Sumber yang ditinjau menempatkan tradisi ini pada masyarakat Pumi di Kabupaten Ninglang, Lijiang, Yunnan. Rangkaian 拈达则节祭 berlangsung sekitar tiga hari pada bulan ketiga lunar, sedangkan 封山 merupakan periode perlindungan hutan yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar. Rincian aturan dan pelaksanaan dapat berbeda menurut desa; jangan menyamakan durasi festival dengan masa封山."
     },
     {
       "id": "FT-303",
