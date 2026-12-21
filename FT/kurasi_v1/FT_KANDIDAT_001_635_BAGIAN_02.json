@@ -536,9 +536,9 @@
           "id": "Orang-orang menyanyikan lagu rakyat di tepi sungai."
         },
         {
-          "hanzi": "大家一起庆祝丰收。",
-          "pinyin": "dà jiā yì qǐ qìng zhù fēng shōu",
-          "id": "Semua orang bersama-sama merayakan hasil panen."
+          "hanzi": "大家祈求庄稼丰收。",
+          "pinyin": "dà jiā qí qiú zhuāng jia fēng shōu",
+          "id": "Semua orang memohon agar hasil panen melimpah."
         }
       ],
       "kata_kunci": [
@@ -716,9 +716,9 @@
       "kategori": "FT",
       "hanzi": "壮族蚂虫另节",
       "hanzi_tradisional": null,
-      "pinyin": "zhuàng zú mǎ chóng lìng jié",
+      "pinyin": "zhuàng zú mǎ guǎi jié",
       "arti_harfiah": "Festival Katak masyarakat Zhuang.",
-      "makna": "Perayaan tradisional masyarakat Zhuang di kawasan Sungai Hongshui, Guangxi, yang berpusat pada penghormatan terhadap katak, disebut 蚂虫另 dalam istilah setempat. Rangkaian ritual, nyanyian, dan tarian katak mengungkapkan harapan akan hujan yang cukup, panen melimpah, serta kesejahteraan manusia dan ternak.",
+      "makna": "Perayaan tradisional masyarakat Zhuang di kawasan Sungai Hongshui, Guangxi, yang berpusat pada penghormatan terhadap katak, disebut 蚂虫另 (mǎ guǎi) dalam istilah setempat. Rangkaian ritual, nyanyian, dan tarian katak mengungkapkan harapan akan hujan yang cukup, panen melimpah, serta kesejahteraan manusia dan ternak.",
       "asal_usul": "Menurut kepercayaan rakyat di kawasan Hongshui, katak dikaitkan dengan kekuatan yang mengatur hujan dan kesuburan. Komunitas membangun亭 atau tempat ritual untuk menghormati katak. Perayaan berkembang menjadi rangkaian upacara dan pertunjukan yang diwariskan antargenerasi; penjelasan mitologis ini merupakan kepercayaan lokal, bukan pernyataan ilmiah.",
       "contoh": [
         {
@@ -740,17 +740,17 @@
       "kata_kunci": [
         {
           "hanzi": "蚂虫另",
-          "pinyin": "mǎ chóng lìng",
+          "pinyin": "mǎ guǎi",
           "id": "sebutan lokal Zhuang untuk katak; karakter terakhir ditulis dengan radikal serangga"
         },
         {
           "hanzi": "蚂虫另亭",
-          "pinyin": "mǎ chóng lìng tíng",
+          "pinyin": "mǎ guǎi tíng",
           "id": "bangunan atau tempat ritual untuk menghormati katak"
         },
         {
           "hanzi": "蚂虫另舞",
-          "pinyin": "mǎ chóng lìng wǔ",
+          "pinyin": "mǎ guǎi wǔ",
           "id": "tarian yang menirukan gerak katak"
         }
       ],
@@ -914,7 +914,7 @@
       "hanzi_tradisional": null,
       "pinyin": "yú mín kāi yáng xiè yáng jié",
       "arti_harfiah": "Festival Nelayan Berangkat Melaut dan Bersyukur kepada Laut.",
-      "makna": "Rangkaian tradisi pesisir yang terdiri atas 开洋节, ritual sebelum kapal berangkat melaut untuk memohon keselamatan dan hasil tangkapan, serta 谢洋节, ungkapan syukur setelah nelayan pulang dengan selamat. Tradisi ini berpusat pada penghormatan kepada laut dan dewa pelindung pelayaran. Cakupan kurasi: pertahankan sebagai perayaan komunal nelayan dengan bagian 开洋 dan 谢洋. Bentuk dan tanggal dibatasi per pelabuhan; jangan membuat satu jadwal seragam. Prosesi, pertunjukan rakyat/opera, dan kegiatan pelabuhan hanya dicantumkan sesuai sumber lokal.",
+      "makna": "Rangkaian tradisi pesisir yang terdiri atas 开洋节, ritual sebelum kapal berangkat melaut untuk memohon keselamatan dan hasil tangkapan, serta 谢洋节, ungkapan syukur setelah nelayan pulang dengan selamat. Tradisi ini berpusat pada penghormatan kepada laut dan dewa pelindung pelayaran.",
       "asal_usul": "Tradisi ini berkembang di komunitas nelayan pesisir Zhejiang dan Shandong. Di Xiangshan, catatan lokal menyebut sejarahnya telah berlangsung lebih dari seribu tahun. Bentuk ritual berbeda menurut pelabuhan dan komunitas, tetapi umumnya menggabungkan persembahan, doa, prosesi, dan seni pertunjukan rakyat.",
       "contoh": [
         {
@@ -956,7 +956,7 @@
         "hewan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 开洋、谢洋. Di Xiangshan dan Daishan, ritual mengikuti awal dan akhir musim penangkapan ikan serta jadwal komunitas pelabuhan; di sejumlah lokasi Shandong,祭海 terkait dengan 谷雨 atau tanggal lokal lain. Karena itu tanggal_lunar diisi null dan tanggal aktual harus dibedakan menurut daerah. Batas cakupan kurasi: pertahankan sebagai perayaan komunal nelayan dengan bagian 开洋 dan 谢洋. Bentuk dan tanggal dibatasi per pelabuhan; jangan membuat satu jadwal seragam. Prosesi, pertunjukan rakyat/opera, dan kegiatan pelabuhan hanya dicantumkan sesuai sumber lokal.",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 开洋、谢洋. Di Xiangshan, sumber warisan budaya Ningbo mencatat 开洋 umumnya berlangsung antara 三月十五至二十三 (dengan keberangkatan pada hari terpilih, sering 三月二十三), sedangkan 谢洋 berlangsung sekitar 六月二十至二十三 setelah musim 黄鱼 berakhir. Jadwal ini khusus untuk tradisi Xiangshan/Dongmen–Shipu; Daishan dan komunitas Shandong memiliki waktu serta bentuk lokal berbeda. Karena itu tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 渔民开洋、谢洋节: https://www.ihchina.cn/ccr_detail/15089/; Ningbo Intangible Cultural Heritage Network, 渔民开洋节、谢洋节: https://www.ihningbo.cn/directory/show/24; Ministry of Culture and Tourism, 第一批国家级非物质文化遗产名录: https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694679.htm",
@@ -979,7 +979,7 @@
         },
         {
           "kegiatan": "Mengadakan祭海 sekitar 谷雨 sebagai waktu tradisional menjelang kegiatan penangkapan ikan di perairan setempat.",
-          "daerah": "Yuanqiang Village, Rongcheng, Shandong; praktik ini berbeda dari jadwal Zhejiang"
+          "daerah": "院夼村, Rongcheng, Shandong; praktik祭海 sekitar 谷雨 ini berbeda dari jadwal Zhejiang."
         }
       ],
       "makanan_khas": [
