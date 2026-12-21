@@ -17,7 +17,7 @@ Terakhir diperbarui: 2026-12-19
 - FT-338 dikembalikan sebagai tradisi lintas komunitas yang terkait dengan China Fishing Festival. FT-463 tetap di luar FT sebagai ritual agraris; FT-254 menunggu bukti lokal yang lebih kuat.
 - Total 130/635 rekaman telah memiliki catatan review sumber/rekaman: 31 bersyarat + 41 pertahankan sementara + 58 keluarkan sementara. Ini bukan verifikasi penuh semua 635 entri.
 - Tidak ada batch historis atau prompt resmi diubah; belum ada perubahan data kurasi yang diterapkan.
-- Prioritas berikutnya: konsolidasi rekomendasi dan minta persetujuan sebelum membuat keluaran kurasi baru.
+- Usulan kurasi dan laporan review telah diselaraskan; manifest mempertahankan keputusan awal register serta mencatat rekomendasi hasil review. Tahap berikutnya adalah pemeriksaan konsistensi lintas dokumen/ID sebelum menyusun diff keluaran kurasi baru. Belum ada penerapan data.
 
 ### Review 41 entri PERTAHANKAN sementara — selesai 2026-12-21
 - Laporan: `FT/REVIEW_REKAMAN_PERTAHANKAN_SEMENTARA_FT_266_413.md`.
@@ -178,3 +178,10 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Temuan skema: `kitab_sumber` FL sebaiknya mengizinkan null bila sumber tidak diketahui; status `tidak_pasti` tidak seharusnya memaksa objek kosong yang tampak seperti atribusi. `jawaban` TK perlu aturan tipe eksplisit (objek untuk jenis berjawaban, null untuk 绕口令/对联). `tanggal_lunar` FT perlu contoh/validasi format yang tidak ambigu.
 - Temuan hak cipta/epistemik: kutipan teks klasik dapat domain publik, tetapi terjemahan modern tetap dapat dilindungi; terjemahan harus orisinal. Legenda dan kepercayaan populer perlu tetap ditandai sebagai versi/kepercayaan, bukan fakta universal.
 - Keputusan: audit awal selesai, prompt resmi tidak diubah. Minta klarifikasi sebelum batch uji Bagian 3. Repo `mandarin_app` tetap baca-saja.
+
+
+### Rekonsiliasi dokumen kurasi FT — 2026-12-21
+- Laporan 58 entri dan usulan kurasi diselaraskan. Bagian duplikat diperbaiki menjadi 8 ID (bukan 7).
+- Perlakuan hasil review: 20 kembali ke PERTAHANKAN; 29 tetap di luar FT; 8 duplikat/relasi tidak dirilis terpisah; FT-254 ditahan.
+- Manifest tetap menyimpan status keputusan awal register KELUARKAN sementara untuk jejak audit, sedangkan proposed_action dan source_record_review merekam hasil pemeriksaan aktual.
+- Tidak ada batch historis, prompt resmi, master registry, atau branch main diubah. Belum ada keluaran kurasi baru yang dibuat.
