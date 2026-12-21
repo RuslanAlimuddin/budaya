@@ -1454,7 +1454,7 @@
       "hanzi_tradisional": null,
       "pinyin": "sān yuè jiē",
       "arti_harfiah": "Pasar/Perayaan Bulan Ketiga",
-      "makna": "Perayaan dan pasar rakyat besar masyarakat Bai di Dali, Yunnan, yang berlangsung mulai hari kelima belas bulan lunar ketiga. Tradisi ini memadukan perdagangan, pertunjukan budaya, olahraga rakyat, dan pertemuan antarkomunitas.",
+      "makna": "Perayaan dan pasar rakyat besar masyarakat Bai di Dali, Yunnan, yang berlangsung mulai hari kelima belas bulan lunar ketiga. Tradisi ini memadukan perdagangan, pertunjukan budaya, olahraga rakyat, dan pertemuan antarkomunitas. Penyelenggaraan tradisional berlangsung sekitar tujuh hingga sepuluh hari, meskipun jadwal dan program tahunan dapat berubah.",
       "asal_usul": "三月街 berkembang sebagai pertemuan keagamaan dan pasar berkala di Dali. Sumber pemerintah daerah mengaitkan asal-usul lamanya dengan pertemuan atau pasar yang berhubungan dengan pemujaan Guanyin; kisah Guanyin menaklukkan raksasa Luocha merupakan legenda populer, bukan fakta sejarah yang dapat dipastikan.",
       "contoh": [
         {
@@ -1496,7 +1496,7 @@
         "uang"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal dimulai pada 三月十五 (hari kelima belas bulan lunar ketiga); lama kegiatan dapat berbeda menurut penyelenggaraan tahunan. Festival ini berpusat di Dali dan tidak mewakili seluruh tradisi Bai di semua wilayah.",
+      "catatan": "Tanggal dimulai pada 三月十五 (hari kelima belas bulan lunar ketiga). Sumber Komisi Urusan Etnis Nasional mencatat masa pasar tradisional sekitar tujuh hingga sepuluh hari; susunan acara dan jadwal penyelenggaraan tahunan dapat berubah. Festival ini berpusat di Dali dan tidak mewakili seluruh tradisi Bai di semua wilayah.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 白族风俗习惯 (tanggal dan kegiatan 三月街): https://www.neac.gov.cn/seac/ztzl/bz/fsxg.shtml; Yunnan United Front Work Department, 2026年大理“三月街”民族节将于5月1日至5月7日举办 (tanggal lunar dan jadwal 2026): https://www.ynswtzb.gov.cn/info/26864; Yunnan Propaganda Network, 穿越千年的大理“三月街” (sejarah pasar dan legenda Guanyin sebagai narasi populer): https://www.ynxc.gov.cn/html/2025/shouyewenrunyunnan_0407/3022377.html; Yunnan Propaganda Network, 大理三月街：热闹集市感受云南美好生活 (makanan lokal seperti 鸡丝凉米线 dan 烤乳扇): https://www.ynxc.gov.cn/html/2024/whxdfocus_0326/11179.html",
@@ -1734,7 +1734,7 @@
       "hanzi_tradisional": null,
       "pinyin": "wàng guǒ jié",
       "arti_harfiah": "Festival Mengelilingi Ladang",
-      "makna": "Tradisi masyarakat Tibet di wilayah pertanian untuk mengelilingi ladang menjelang panen, mengungkapkan harapan akan hasil panen yang baik, dan merayakan kematangan tanaman seperti jelai dataran tinggi.",
+      "makna": "Tradisi masyarakat Tibet di wilayah pertanian untuk mengelilingi ladang menjelang panen, mengungkapkan harapan akan hasil panen yang baik, dan merayakan kematangan tanaman seperti jelai dataran tinggi. Rangkaian festival umumnya berlangsung satu hingga tiga hari dan waktu pelaksanaannya disepakati warga desa berdasarkan kematangan tanaman.",
       "asal_usul": "望果节 telah lama berkembang sebagai tradisi agraris di wilayah Tibet. Kegiatan mengelilingi ladang dan memohon hasil panen yang baik kemudian berpadu dengan unsur keagamaan dan pertunjukan masyarakat setempat; waktu pelaksanaannya mengikuti kematangan tanaman dan tidak seragam di seluruh Tibet.",
       "contoh": [
         {
@@ -1776,7 +1776,7 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival ini mengikuti kalender Tibet dan siklus pertanian lokal, bukan kalender lunar Tiongkok. Karena tanggalnya ditentukan oleh kematangan tanaman dan keputusan komunitas setempat, tanggal_lunar diisi null. Di banyak wilayah berlangsung pada bulan kalender Tibet ketujuh atau kedelapan, tetapi waktu Masehi dapat berbeda menurut ketinggian dan musim panen.",
+      "catatan": "Festival ini mengikuti kalender Tibet dan siklus pertanian lokal, bukan kalender lunar Tiongkok. Sumber ICH nasional mencatat pelaksanaan umumnya pada bulan ketujuh atau kedelapan kalender Tibet, satu hingga tiga hari, dan waktunya ditentukan bersama oleh warga desa menurut kematangan tanaman. Karena itu tanggal_lunar diisi null; waktu Masehi dapat berbeda menurut ketinggian dan musim panen.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 望果节 (cakupan wilayah, arti, kalender Tibet, dan penentuan tanggal): https://www.ihchina.cn/project_details/15315/; Shannan Municipal Culture and Tourism Bureau, 望果节 (periode menjelang panen dan kegiatan): https://www.shannan.gov.cn/zjsn/snly/mfms/202601/t20260112_162900.html; Tibet Autonomous Region Department of Culture and Tourism, 藏族群众欢庆丰收的望果节 (wilayah dan variasi tanggal): https://wlt.xizang.gov.cn/xwzx_69/jdxw/201708/t20170831_114334.html; Tibet Autonomous Region Department of Culture and Tourism, 从一粒青稞寻觅故乡 (糌粑 dan 青稞酒 dalam kehidupan serta perayaan Tibet): https://wlt.xizang.gov.cn/xccx/lytg/202410/t20241022_442557.html",
@@ -1864,13 +1864,13 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal resmi perayaan bersama ditetapkan pada 20–21 Maret (kalender Masehi) di Dehong; kegiatan komunitas tertentu dapat berlangsung pada tanggal lain sesuai penyelenggara lokal. Karena tanggal tetapnya menggunakan kalender Masehi, tanggal_lunar diisi null. Makanan yang dicantumkan adalah kuliner Achang regional, bukan menu wajib festival.",
+      "catatan": "Tanggal tradisional bersama ditetapkan sekitar 20–21 Maret (kalender Masehi) di Dehong. Namun, jadwal acara publik tahunan dapat digeser ke tanggal berdekatan oleh penyelenggara lokal; kegiatan komunitas tertentu juga dapat berlangsung pada tanggal lain. Karena tanggal tetapnya menggunakan kalender Masehi, tanggal_lunar diisi null. Makanan yang dicantumkan adalah kuliner Achang regional, bukan menu wajib festival.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 阿昌族风俗习惯 (makanan dan kehidupan tradisional Achang): https://www.neac.gov.cn/seac/ztzl/acz/fsxg.shtml; People's Daily Overseas Edition, 阿昌族 (penyatuan tradisi dan tanggal 20–21 Maret): https://paper.people.com.cn/rmrbhwb/html/2017-11/18/content_1817826.htm; Yunnan Dehong Mangshi Statistical Yearbook (tanggal dan bentuk tradisi): https://www.dhms.gov.cn/tjj/Attach/2403/28D01W0W7K2403141544450341C6DE.pdf; Tengchong Municipal Government, 腾冲市新华乡2026年阿露窝罗节圆满收官 (kegiatan dan tarian Wolo): https://www.tengchong.gov.cn/info/9771/5828313.htm; Longling County Government, 春约龙山 窝罗踏歌 (kegiatan dan tradisi lokal): https://www.longling.gov.cn/info/25984/4361169.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "20–21 Maret (tanggal resmi festival bersama di Prefektur Dehong; acara desa dapat berbeda)",
+      "tanggal_masehi_kira_kira": "20–21 Maret menurut penetapan tradisional bersama; acara publik tahunan dapat dijadwalkan pada tanggal berdekatan.",
       "asal_usul_legenda": "Versi populer: festival mengenang kisah Zhepaima dan Zhemima, tokoh leluhur dalam cerita Achang yang dikisahkan membawa ketertiban dan manfaat bagi manusia. Kisah tersebut merupakan tradisi lisan dan keyakinan budaya, bukan biografi sejarah yang dapat diverifikasi.",
       "adat_dan_kegiatan": [
         {
