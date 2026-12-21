@@ -23,7 +23,7 @@ Prinsip pelaksanaan yang diusulkan:
 | PERTAHANKAN | 332 | Masuk daftar kandidat FT hasil kurasi tanpa perubahan kategori; pemeriksaan struktur tetap mengikuti prompt. |
 | PERTAHANKAN bersyarat | 31 | Masuk setelah batas wilayah, konteks festival, variasi lokal, atau sifat komunal diperjelas. |
 | PERTAHANKAN sementara | 41 | Ditahan sebagai kandidat; perlu pemeriksaan tambahan sebelum masuk rilis FT. |
-| KELUARKAN sementara | 58 | Tidak dimasukkan ke rilis FT sampai ada bukti baru yang mengubah keputusan. |
+| KELUARKAN sementara (status awal register) | 58 | Setelah review rekaman: 20 kembali dipertahankan, 29 tetap di luar FT, 8 tidak dirilis terpisah karena duplikasi/relasi, dan 1 ditahan. |
 | KELUARKAN | 173 | Tidak dimasukkan ke rilis FT; arsip sumber tetap disimpan. |
 | **Total** | **635** | Seluruh ID terpetakan tepat satu kali. |
 
@@ -54,11 +54,40 @@ FT-266–268, FT-335, FT-337, FT-348–350, FT-371–402, FT-413.
 
 Perlakuan: tahan sebagai kandidat sementara. Sebelum masuk rilis, lakukan pemeriksaan terarah atas identitas lokal, kegiatan komunal yang benar-benar berlangsung, keterikatan pada festival induk, serta kemungkinan duplikasi/relasi yang sudah dicatat. Jangan menganggap status sementara sebagai keputusan final.
 
-### 3.4 KELUARKAN sementara — 58 ID
+### 3.4 Rekonsiliasi 58 entri KELUARKAN sementara — hasil review rekaman
 
-FT-80, FT-85, FT-113, FT-123, FT-142, FT-235, FT-244, FT-246, FT-253–255, FT-257–259, FT-264–265, FT-269, FT-301–302, FT-308, FT-314–324, FT-326–328, FT-330–333, FT-336, FT-338–341, FT-343–345, FT-370, FT-403–405, FT-418–419, FT-439–442, FT-445, FT-463.
+Status **KELUARKAN sementara** di register tetap dipertahankan sebagai jejak keputusan awal. Untuk rencana keluaran kurasi, gunakan rekomendasi hasil review berikut:
 
-Perlakuan: jangan dimasukkan ke rilis FT saat ini. Status dapat ditinjau ulang hanya bila ada bukti baru yang spesifik mengenai festival/observansi publik berulang, partisipasi komunal, atau atribusi etnis/lokal yang benar. Khusus FT-085, bukti atribusi Gelao harus dibuktikan secara independen; FT-235 memerlukan bukti kegiatan publik di Huadu, bukan bukti dari wilayah Guangzhou lain.
+**A. Kembalikan ke PERTAHANKAN — 20 ID**
+
+FT-80, FT-142, FT-264, FT-301, FT-315–317, FT-319–321, FT-323, FT-326–327, FT-331, FT-338–340, FT-343–344, FT-405.
+
+Perlakuan: kandidat masuk kembali ke FT, tetapi batas lokal/komunal dan kaitan dengan festival induk pada laporan review wajib dipertahankan. FT-343 dan FT-344 adalah tradisi penyerta perayaan, bukan festival mandiri; FT-338 terkait China Fishing Festival dan tidak boleh digeneralisasi sebagai festival terpisah.
+
+**B. Tetap di luar FT — 29 ID**
+
+FT-85, FT-113, FT-123, FT-235, FT-244, FT-246, FT-253, FT-255, FT-257–259, FT-265, FT-269, FT-302, FT-308, FT-314, FT-318, FT-322, FT-324, FT-328, FT-330, FT-332–333, FT-336, FT-345, FT-370, FT-403–404, FT-463.
+
+Perlakuan: tidak dimasukkan ke keluaran FT. Ini bukan penghapusan dari arsip dan bukan penetapan kategori pengganti. Perhatian khusus: FT-85 memiliki masalah atribusi etnis; FT-235 belum memiliki bukti festival publik spesifik di Huadu; FT-463 adalah ritual agraris yang melekat pada proses produksi.
+
+**C. Duplikat/relasi sangat mirip — 8 ID tidak dirilis terpisah**
+
+| ID | Pembanding | Perlakuan |
+|---|---|---|
+| FT-341 | FT-302 | Jangan rilis terpisah; relasi/identitas perlu ditinjau saat penataan arsip. |
+| FT-418 | FT-332 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-419 | FT-331 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-439 | FT-320 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-440 | FT-323 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-441 | FT-324 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-442 | FT-326 | Jangan rilis terpisah; inti tradisi sama. |
+| FT-445 | FT-327 | Jangan rilis terpisah; inti tradisi sama. |
+
+**D. Ditahan untuk bukti tambahan — 1 ID**
+
+FT-254 仡佬族祭婆王节. Jangan masukkan ke keluaran FT sebelum atribusi komunitas dan struktur perayaannya didukung sumber lokal/etnografis yang mengidentifikasi tradisi spesifik ini.
+
+Rekonsiliasi ini tepat berjumlah 58: 20 kembali dipertahankan + 29 di luar FT + 8 tidak dirilis terpisah + 1 ditahan. Rincian alasan dan batas bukti ada di FT/REVIEW_REKAMAN_KELUARKAN_SEMENTARA_FT_080_463.md.
 
 ### 3.5 KELUARKAN — 173 ID
 
@@ -71,7 +100,7 @@ Perlakuan: keluarkan dari himpunan FT hasil kurasi. Jangan otomatis menghapus da
 1. **Bekukan sumber historis.** Pastikan batch 01–127 tetap tidak berubah dan gunakan sebagai sumber pembanding.
 2. **Buat manifest kurasi.** Bentuk satu daftar terstruktur per ID berisi: `id`, `source_batch`, `decision`, `action`, `condition`, `evidence_note`, dan `review_status`. Manifest harus mempertahankan tautan balik ke batch asal.
 3. **Tangani 173 entri KELUARKAN.** Keluarkan hanya dari keluaran FT hasil kurasi; jangan hapus atau pindahkan otomatis ke kategori lain.
-4. **Tangani 58 entri KELUARKAN sementara.** Tahan dari keluaran FT sampai keputusan baru didukung bukti.
+4. **Terapkan rekomendasi review 58 entri.** Kembalikan 20 sebagai kandidat PERTAHANKAN dengan batasan laporan; tetap keluarkan 29; jangan rilis 8 duplikat/relasi sebagai entri terpisah; tahan FT-254 sampai bukti tambahan tersedia. Register awal tetap menjadi jejak audit.
 5. **Perbaiki 31 entri bersyarat.** Revisi makna, cakupan, tanggal, variasi, dan/atau hubungan festival sesuai syarat register. Jangan menambah fakta tanpa sumber.
 6. **Verifikasi 41 entri PERTAHANKAN sementara.** Ubah menjadi PERTAHANKAN atau KELUARKAN hanya setelah pemeriksaan terarah.
 7. **Validasi keluaran.** Periksa ID unik, tidak ada entri yatim, jumlah per status, kesesuaian schema prompt, pinyin, contoh, sumber, tanggal, serta hubungan induk/adat penyerta.
