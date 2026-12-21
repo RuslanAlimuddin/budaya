@@ -1122,7 +1122,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tidak seragam untuk semua kelompok. Entri ini menggunakan tanggal yang umum bagi sebagian komunitas Yi di Yunnan dan Sichuan, sekitar hari ke-24 bulan keenam lunar; kelompok lain dapat merayakannya pada tanggal berbeda. Jangan menyamaratakan semua adat 火把节.",
+      "catatan": "Tanggal tidak seragam untuk semua kelompok dan daerah. Entri ini menggunakan 24 bulan keenam lunar sebagai penanda yang terdokumentasi di Chuxiong, Yunnan; perayaan di Chuxiong berlangsung sekitar tanggal 24–26. Komunitas Yi di daerah lain dapat memiliki tanggal dan rangkaian berbeda. Jangan menyamaratakan seluruh adat 火把节.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 彝族风俗习惯 (tanggal dan kegiatan 火把节 menurut wilayah): https://www.neac.gov.cn/seac/ztzl/201806/1066827.shtml; Chuxiong Municipal Government, 楚雄彝族火把节 (24–26 bulan keenam lunar, sejarah dan variasi penjelasan): https://www.cxs.gov.cn/info/2914/103919.htm; Shanghai Ethnic and Religious Affairs Bureau, 火把节 (variasi tanggal dan legenda antar-etnis): https://mzzj.sh.gov.cn/2021xwzx_rdyw/20230814/9c84d99afaf8481ea8170cf0a7698d5a.html; Yunnan Provincial United Front Work Department, 少数民族传统节日推动铸牢中华民族共同体意识 (hubungan api dengan kepercayaan alam dan perlindungan tanaman): https://ynswtzb.gov.cn/info/26516; Chuxiong Municipal Government, 国家级非遗—彝族火把节 (jamuan keluarga dengan daging ternak dan ritual festival): https://www.cxs.gov.cn/info/2914/103913.htm; 彝族人网, 彝族“坨坨肉”食俗文化 (menjelaskan坨坨肉 sebagai bagian jamuan 火把节 dan hidangan bersama keluarga): https://m.yizuren.com/yistudy/yxyjjx/46136.html; 彝族人网, 楚雄市彝族民俗 (makanan tradisional Yi dan penggunaan坨坨肉 pada pesta): https://www.yizuren.com/tradition/gdyzctms/19903.html",
@@ -1163,7 +1163,7 @@
         }
       ],
       "makna_filosofis": "Api menjadi lambang kehidupan, perlindungan, dan hubungan manusia dengan alam. Perayaan juga menjadi ruang untuk memperkuat solidaritas komunitas dan menyampaikan harapan atas hasil pertanian yang baik.",
-      "variasi_daerah": "Komunitas Yi di Yunnan dan Sichuan umumnya mengaitkan perayaan dengan hari ke-24 atau 25 bulan keenam lunar, sedangkan kelompok Yi di Guizhou dan kelompok etnis lain memiliki tanggal serta adat tersendiri. Isi kegiatan dan makanan juga berbeda menurut wilayah."
+      "variasi_daerah": "Di Chuxiong, Yunnan, perayaan utama berlangsung sekitar tanggal 24–26 bulan keenam lunar. Di daerah Yi lain di Yunnan, Sichuan, dan Guizhou, tanggal serta adat dapat berbeda; kelompok etnis lain juga memiliki festival api dengan bentuk lokal tersendiri."
     },
     {
       "id": "FT-013",
@@ -1404,13 +1404,13 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "雪顿节 mengikuti kalender Tibet; tanggalnya tidak boleh dipaksakan menjadi tanggal lunar Tiongkok yang sama. Tanggal Tibet yang digunakan dalam sumber lokal dapat dinyatakan berbeda menurut tahun dan lokasi; rentang Masehi umumnya sekitar Agustus. 酸奶 adalah unsur utama nama dan jamuan festival, sedangkan makanan piknik lain bukan hidangan wajib yang seragam. Kalender Tibet tidak boleh disamakan dengan kalender lunar Tiongkok; tanggal kalender Tibet 七月初一 digunakan dalam sumber lokal.",
+      "catatan": "雪顿节 mengikuti kalender Tibet; tanggalnya tidak boleh dipaksakan menjadi tanggal lunar Tiongkok yang sama. Tanggal Tibet yang digunakan dalam sumber lokal adalah 七月初一; konversi Masehinya berubah setiap tahun dan umumnya jatuh sekitar Juli–Agustus. 酸奶 adalah unsur utama nama dan jamuan festival, sedangkan makanan piknik lain bukan hidangan wajib yang seragam.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Lhasa National High-tech Industrial Development Zone Government, 关于雪顿节 (asal-usul abad ke-11, masa tinggal musim panas biksu, yogurt dan展佛): https://lwxq.lasa.gov.cn/lwxqgwh/mfms/201911/6bb274ad52c64c99bc987d7faf107ba6.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal kalender Tibet, perkembangan opera Tibet dan tradisi yogurt): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; Xinhua via State Council Information Office, China's Xizang celebrates traditional Yogurt Festival (thangka, opera Tibet, piknik dan yogurt): https://english.scio.gov.cn/chinavoices/2025-08/25/content_118040814.html; Xinhua via State Council Information Office, Shoton Festival injects new vitality into Tibet's tourism (ritual展佛 dan kegiatan festival): https://english.scio.gov.cn/chinavoices/2023-08/23/content_106556784.htm; Lhasa National High-tech Industrial Development Zone Government, 雪顿节限定快乐：品酸奶、看藏戏、过林卡 (yogurt, 糌粑, dan jamuan festival): https://lwxq.lasa.gov.cn/lwxqgwh/ztbd/202508/9431b776d9ae4e07bb5d2e1651314734.shtml; Tibet Autonomous Region Foreign Affairs Office, 雪顿节 (tanggal Tibet 七月初一 dan urutan kegiatan di Lhasa): https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100935.html; China Intangible Cultural Heritage Digital Museum, 雪顿节 (asal-usul, yogurt,展佛 dan藏戏): https://www.ihchina.cn/project_details/14974/",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "umumnya Agustus–September; tanggal tepat mengikuti kalender Tibet dan pengumuman lokal",
+      "tanggal_masehi_kira_kira": "sekitar Juli–Agustus; tanggal tepat mengikuti kalender Tibet dan pengumuman lokal",
       "asal_usul_legenda": "Versi populer: setelah masa tinggal musim panas berakhir dan para biksu kembali keluar dari biara, masyarakat menyambut mereka dengan menyajikan yogurt. Tradisi jamuan ini menjadi penjelasan nama dan salah satu asal penting festival; perkembangan berikutnya menambahkan pertunjukan opera Tibet dan ritual展佛.",
       "adat_dan_kegiatan": [
         {
