@@ -458,3 +458,7 @@ Review sumber terarah FT-146–150 selesai. Kelima entri dipertahankan sebagai k
 
 ## Pembaruan 2026-12-21 — Review kandidat FT-151–155
 Review sumber terarah FT-151–155 selesai. Kelima entri dipertahankan sebagai kandidat. Perbaikan utama: sejarah dan tanggal tradisional青羊宫花会; pembedaan tanggal lunar泰山东岳庙会 dari jadwal pemulihan 1986; urutan asal浴佛 dan penghormatan Jin Qi pada金村庙会; atribusi cerita kepercayaan lokal pada苏州轧神仙庙会; serta rentang dan puncak社火浚县正月古庙会. Manifest, README, dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
+
+
+## Pembaruan 2026-12-21 — Review kandidat FT-156–160
+Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembaruan penting: jadwal festival peony Luoyang dibedakan dari masa mekarnya bunga dan ditambahkan jadwal resmi edisi 2026; kronologi Weifang dan Harbin dikonfirmasi sumber pemerintah; jadwal edisi ke-43 festival begonia Mochou Lake dikonfirmasi; serta sejarah pemulihan Baiyun Temple Fair pada 1987 diperhalus agar tidak menyatakan seluruh bentuk lama pulih sekaligus. Manifest dan dokumentasi diperbarui; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
