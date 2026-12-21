@@ -257,3 +257,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Hasil: kelimanya tetap dipertahankan tanpa patch editorial; batas penting tentang legenda, asal-usul multi-teori, kalender, dan variasi lokal sudah tercermin dalam data.
 - Manifest menandai lima ID sebagai `MASUK_KANDIDAT_SETELAH_REVIEW`.
 - Review ini terarah dan tidak sama dengan verifikasi menyeluruh seluruh klaim sejarah atau seluruh referensi.
+
+
+### Review sumber FT-026–FT-030 — 2026-12-21
+- FT-026: perbedaan tanggal antar-sumber 刀杆节 diperjelas; tanggal Diantan tidak digeneralisasi.
+- FT-027: diverifikasi secara terarah; tidak perlu patch substantif.
+- FT-028: cakupan 牛王节 dipersempit pada komunitas Gelao terdokumentasi di Renhuai/Zunyi.
+- FT-029: diverifikasi; kalender Hijriah 1 Syawal dibedakan dari kalender lunar Tiongkok.
+- FT-030: durasi dikoreksi menjadi 3–9 hari dan urutan perayaan antardesa dicatat sesuai ICH nasional.
+- Lima ID telah ditandai selesai direview di manifest. Dataset kandidat tetap 420 entri dan bukan rilis produksi.
