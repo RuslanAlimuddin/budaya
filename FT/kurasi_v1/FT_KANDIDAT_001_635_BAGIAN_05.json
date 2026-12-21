@@ -328,7 +328,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Ritual utama di Desa Hongwan, Kota Maitreya, berlangsung pada 农历二月初三. Pemerintah Maitreya juga mencatat kegiatan terkait pada tanggal dua bulan kedua di desa lain, sehingga tanggal pada entri ini merujuk pada upacara Hongwan, bukan semua kegiatan Axi di wilayah tersebut.",
+      "catatan": "Ritual utama di Desa Hongwan, Kota Maitreya, berlangsung pada 农历二月初三. Pemerintah Maitreya juga mencatat kegiatan terkait pada tanggal dua bulan kedua di desa lain, sehingga tanggal pada entri ini merujuk pada upacara Hongwan, bukan semua kegiatan Axi di wilayah tersebut. Batas cakupan kurasi: khusus komunitas Axi di Hongwan, Maitreya. Jelaskan kegiatan komunal pada 二月初三 dan bedakan tanggal/kegiatan terkait di desa lain.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "红河哈尼族彝族自治州人民政府《彝族阿细祭火》https://www.hh.gov.cn/info/11931/737572.htm；红河哈尼族彝族自治州人民政府《弥勒红万阿细祭火节等你赴约》https://www.hh.gov.cn/info/9021/1250932.htm；弥勒市人民政府《彝族阿细祭火》https://www.hhml.gov.cn/info/2901/457462.htm",
@@ -2254,7 +2254,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Persiapan dimulai pada tanggal 13 bulan keempat lunar. Upacara utama dimulai tanggal 15 dan berlangsung tiga hari; kegiatan persiapan pengambilan air dilakukan pada tanggal 13–14. Air yang digunakan merupakan bagian dari tata ritual setempat; penjelasan tentang air suci adalah keyakinan peserta, bukan klaim medis.",
+      "catatan": "Persiapan dimulai pada tanggal 13 bulan keempat lunar. Upacara utama dimulai tanggal 15 dan berlangsung tiga hari; kegiatan persiapan pengambilan air dilakukan pada tanggal 13–14. Air yang digunakan merupakan bagian dari tata ritual setempat; penjelasan tentang air suci adalah keyakinan peserta, bukan klaim medis. Batas cakupan kurasi: tegaskan sebagai pertemuan ziarah/庙会 lokal tahunan selama tiga hari dengan partisipasi lintas wilayah serta unsur ritual dan perdagangan. Jangan digeneralisasi sebagai festival umum.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（同心莲花山青苗水会）》https://www.ihchina.cn/project_details/15178.html",
@@ -2341,7 +2341,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Tahap 坐床 berlangsung pada tanggal 6–12 bulan keenam lunar. 取水 menyusul setelahnya; sumber menjelaskan prosesi dan jadwal lokal, bukan satu tanggal nasional. Tokoh yang dipilih menjalankan peran ritual menurut aturan komunitas.",
+      "catatan": "Tahap 坐床 berlangsung pada tanggal 6–12 bulan keenam lunar. 取水 menyusul setelahnya; sumber menjelaskan prosesi dan jadwal lokal, bukan satu tanggal nasional. Tokoh yang dipilih menjalankan peran ritual menurut aturan komunitas. Batas cakupan kurasi: batasi pada sepuluh desa dalam 锁龙五大会 yang terdokumentasi. Tonjolkan prosesi, hiburan, dan partisipasi luas yang didukung sumber ICH; jangan digeneralisasi ke seluruh Gansu.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（岷县青苗会）》https://www.ihchina.cn/project_details/15177.html",
@@ -3853,7 +3853,7 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 迎城隍 di Xi'an. Sumber resmi menyebut ritual penyambutan dan pengantaran di wilayah Xi'an pada bulan pertama, kedua, dan kesepuluh lunar; jadwal tiap pusat ritual berbeda. Catatan lokal lain menyebut tanggal khusus untuk kuil atau desa tertentu, sehingga tanggal_lunar dibiarkan null.",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 迎城隍 di Xi'an. Sumber resmi menyebut ritual penyambutan dan pengantaran di wilayah Xi'an pada bulan pertama, kedua, dan kesepuluh lunar; jadwal tiap pusat ritual berbeda. Catatan lokal lain menyebut tanggal khusus untuk kuil atau desa tertentu, sehingga tanggal_lunar dibiarkan null. Batas cakupan kurasi: tampilkan prosesi publik dan variasi komunitas setempat di Xi'an, termasuk 王曲 dan 都城隍庙. Jangan satukan jadwal dan bentuk berbeda menjadi satu tanggal/prosesi universal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（迎城隍）》 https://www.ihchina.cn/Article/Index/detail?id=15176；西安市人民政府《西安市非物质文化遗产项目名录》 https://www.xa.gov.cn/gk/wtly/ssml/6261100af8fd1c0bdc90f772.html；陕西省非物质文化遗产网《非遗智库》 https://www.sxfycc.com/home/Index/library_detail.html?id=203",
