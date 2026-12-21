@@ -478,3 +478,10 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - Koreksi isi: rentang lunar FT-166 dibuat eksplisit; FT-168 diperluas ke rentang tradisional 3/26–28 dengan puncak prosesi dibedakan; kronologi FT-170 diperjelas.
 - FT-167 dan FT-169 tidak memerlukan koreksi substantif selain pencatatan hasil review.
 - Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
+
+
+### Review sumber FT-171–175 — 2026-12-21
+- Selesai memeriksa FT-171–175 terhadap batch 35 dan sumber ICH nasional.
+- FT-171, FT-173, FT-174, dan FT-175 dipertahankan; jadwal musiman/rentang panjang dibedakan dari tanggal puncak.
+- FT-172 direkonsiliasi dengan review bersyarat sebelumnya dan dikoreksi: tahun pendirian Guiyuan Temple 1685, bukan 1658.
+- Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
