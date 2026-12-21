@@ -3214,13 +3214,13 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival berlangsung sekitar tujuh hari pada awal bulan ketujuh kalender Tibet, dengan awal periode dikaitkan dengan kemunculan bintang tertentu. Karena dasar waktunya kalender Tibet dan pengamatan langit, tanggal_lunar diisi null; jangan dikonversi menjadi tanggal lunar Tiongkok yang tetap.",
+      "catatan": "Sumber ICH nasional menyebut沐浴节 pada藏历七月初六至十二, sedangkan Pemerintah Kabupaten Zogong menjelaskan masa mandi dimulai saat启明星 muncul pada awal bulan ketujuh kalender Tibet dan berlangsung sekitar satu minggu. Ini kalender Tibet, bukan kalender lunar Tiongkok; tanggal_lunar tetap null. Jangan menyamakan hitungan awal kemunculan bintang dengan tanggal lunar Tiongkok.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Kantor Urusan Luar Negeri Daerah Otonom Tibet, 沐浴节: https://wsb.xizang.gov.cn/xzjx/mzfq/201107/t20110713_100940.html; Pemerintah Daerah Otonom Tibet, 西藏“沐浴节”: https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/201809/t20180912_120393.html",
+      "sumber_ref": "China ICH, 藏医药浴法: https://www.ihchina.cn/luntan_details/18145.html; Pemerintah Kabupaten Zogong, 节庆: https://zuogong.changdu.gov.cn/zgx/c105861/202006/254471f8ba094525ac9056546455bb00.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Umumnya pada awal musim gugur, sekitar periode kalender Tibet bulan ketujuh; tanggal Gregorian berubah menurut kalender dan penentuan astronomis setempat.",
+      "tanggal_masehi_kira_kira": "Berlangsung sekitar satu minggu pada awal bulan ketujuh kalender Tibet; ICH nasional mencatat藏历七月初六至十二. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Dalam kepercayaan setempat, air pada masa kemunculan bintang tertentu dianggap sangat baik untuk membersihkan tubuh dan memohon kesehatan. Keyakinan tentang khasiat air tersebut dicatat sebagai tradisi budaya, bukan klaim medis yang terbukti.",
       "adat_dan_kegiatan": [
         {
@@ -3261,7 +3261,7 @@
         }
       ],
       "makna_filosofis": "Festival ini memperlihatkan hubungan antara manusia, musim, air, kebersihan, dan kebersamaan. Makna kesehatannya harus dipahami sebagai keyakinan dan praktik budaya komunitas, bukan pengganti perawatan medis.",
-      "variasi_daerah": "Waktu dan cara merayakan dapat berbeda menurut wilayah dan kondisi geografis Tibet. Sumber resmi menyebut Lhasa, Shigatse, dan Shannan sebagai kawasan tempat tradisi ini dikenal; jangan menganggap seluruh komunitas Tibet menjalankan kegiatan dengan cara identik."
+      "variasi_daerah": "Sumber ICH nasional menyebut rentang藏历七月初六至十二. Catatan Kabupaten Zogong mengaitkan awal masa mandi dengan kemunculan启明星 pada awal bulan ketujuh dan menyebut durasi sekitar satu minggu. Waktu dapat mengikuti pengamatan langit dan kalender lokal; jangan dipaksakan menjadi tanggal lunar Tiongkok."
     },
     {
       "id": "FT-107",
@@ -3368,8 +3368,8 @@
       "hanzi_tradisional": null,
       "pinyin": "yáo zú jìng niǎo jié",
       "arti_harfiah": "Festival Menghormati Burung masyarakat Yao.",
-      "makna": "Hari tradisional pertanian masyarakat Yao yang juga disebut 禁鸟节、忌鸟节 atau 赶鸟节 di sejumlah tempat. Burung dipandang memiliki hubungan dengan tanaman dan hasil panen; kegiatan tradisi mengekspresikan penghormatan terhadap burung serta harapan agar tanaman terlindungi.",
-      "asal_usul": "Catatan kebudayaan Yao dari Pemerintah Yongzhou menyebut perayaan ini berlangsung pada hari pertama bulan lunar kedua. Masyarakat mengenakan pakaian tradisional dan melakukan kegiatan memberi makan burung, mengamati atau membandingkan burung, serta menyanyikan lagu tentang burung.",
+      "makna": "Perayaan pertanian tradisional pada sebagian komunitas Yao di Yongzhou, juga disebut 禁鸟节、忌鸟节 atau 赶鸟节. Warga memberi persembahan makanan kepada burung atau dewa burung, menyanyikan lagu tentang burung, dan mengadakan pertemuan komunitas. Tradisi ini mengungkapkan harapan agar burung tidak merusak tanaman serta agar keseimbangan pertanian dan alam terjaga.",
+      "asal_usul": "Pemerintah Yongzhou mencatat敬鸟节 pada tanggal pertama bulan kedua lunar. Tradisi lokal menghubungkan penghormatan kepada burung dengan harapan agar burung tidak merusak tanaman dan agar hasil panen terlindungi. Sumber tersebut memuat lebih dari satu cerita asal-usul; tidak ada satu versi yang dapat dinyatakan sebagai sejarah pasti.",
       "contoh": [
         {
           "hanzi": "敬鸟节是瑶族的农事节日。",
@@ -3410,30 +3410,30 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber Pemerintah Yongzhou menyebut tanggal 农历二月初一 (hari pertama bulan lunar kedua). Karena tanggal ini ditetapkan secara langsung dalam kalender lunar Tiongkok, tanggal_lunar ditulis 二月初一. Perayaan ini merupakan tradisi Yao setempat dan tidak boleh dianggap seragam untuk seluruh kelompok Yao.",
+      "catatan": "Pemerintah Yongzhou mencatat tanggal 农历二月初一. Tanggal ini merujuk pada tradisi lokal yang dideskripsikan di Yongzhou, bukan kalender universal semua kelompok Yao. Nama dan rangkaian kegiatan berbeda antarkomunitas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Pemerintah Yongzhou, 瑶文化—敬鸟节: https://yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml",
+      "sumber_ref": "Pemerintah Yongzhou, 瑶文化—敬鸟节: https://www.yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml; 永州市地情网, 节庆习俗: https://dsfz.yzcity.gov.cn/yzdqw/msfq/202005/665529c30fac42fb93823c79d8e6abab.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "二月初一",
       "tanggal_masehi_kira_kira": "Hari pertama bulan kedua kalender lunar Tiongkok; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Tradisi ini berakar pada pandangan agraris yang menghubungkan burung, tanaman, dan keseimbangan alam. Sumber yang digunakan menjelaskan praktik dan makna pertanian, tetapi tidak menetapkan satu legenda asal-usul tunggal.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga mengenakan pakaian tradisional untuk memperingati hari tersebut.",
-          "daerah": "Komunitas Yao di wilayah Yongzhou, Hunan"
+          "kegiatan": "Keluarga menyiapkan 糍粑 dan persembahan untuk burung atau dewa burung, yang diletakkan di pintu, altar keluarga, dapur, lumbung, atau area ladang.",
+          "daerah": "Komunitas Yao di Yongzhou, Hunan; bentuk persembahan bervariasi"
         },
         {
-          "kegiatan": "Masyarakat memberi makan burung sebagai bentuk penghormatan.",
-          "daerah": "Desa-desa Yao di wilayah Yongzhou"
+          "kegiatan": "Warga memberi makan burung dan menghindari tindakan menyakiti burung selama perayaan, sebagai bagian dari pantangan tradisional.",
+          "daerah": "Komunitas Yao yang menjalankan 敬鸟节 di Yongzhou"
         },
         {
-          "kegiatan": "Warga mengadakan kegiatan mengamati, membandingkan, atau memuji burung melalui nyanyian.",
-          "daerah": "Komunitas Yao yang melestarikan 敬鸟节 di Hunan"
+          "kegiatan": "Pertemuan atau 鸟会 dapat mencakup kegiatan membandingkan burung dan menyanyikan lagu tentang burung.",
+          "daerah": "Sejumlah komunitas Yao di Yongzhou; bentuk kegiatan tidak seragam"
         },
         {
-          "kegiatan": "Keluarga dan warga berkumpul untuk menyampaikan harapan atas perlindungan tanaman dan hasil panen.",
-          "daerah": "Wilayah pedesaan Yao di Yongzhou"
+          "kegiatan": "Kaum muda dapat saling berbalas lagu Yao dalam pertemuan, sehingga festival juga menjadi ruang interaksi sosial.",
+          "daerah": "Sejumlah komunitas Yao di Yongzhou, termasuk tradisi赶鸟会"
         }
       ],
       "makanan_khas": [
@@ -3457,7 +3457,7 @@
         }
       ],
       "makna_filosofis": "敬鸟节 menampilkan penghargaan terhadap makhluk hidup dan kesadaran bahwa pertanian bergantung pada hubungan yang rumit antara manusia, hewan, dan lingkungan. Nilai ekologis tersebut dijelaskan sebagai makna budaya, bukan penyederhanaan bahwa semua burung selalu menguntungkan tanaman.",
-      "variasi_daerah": "Nama lain seperti 禁鸟节、忌鸟节 dan 赶鸟节 digunakan di sejumlah tempat. Tanggal dan bentuk kegiatan dapat berbeda menurut komunitas; tanggal 二月初一 di sini merujuk pada catatan tradisi Yao yang dikutip Pemerintah Yongzhou."
+      "variasi_daerah": "敬鸟节 juga disebut 禁鸟节、忌鸟节 atau 赶鸟节. Pemerintah Yongzhou mendokumentasikan bentuk lokal berupa persembahan makanan kepada burung/dewa burung dan kegiatan鸟会; sumber daerah lain mencatat pertemuan besar di Jiangyong Songbai. Tanggal 二月初一 merujuk pada tradisi lokal Yongzhou; jangan digeneralisasi ke seluruh kelompok Yao."
     },
     {
       "id": "FT-110",
@@ -3466,8 +3466,8 @@
       "hanzi_tradisional": null,
       "pinyin": "zàng zú yāng lè jié",
       "arti_harfiah": "Festival Yangle masyarakat Tibet.",
-      "makna": "Periode kegiatan keagamaan dan kemasyarakatan yang berkembang menjadi perayaan budaya rakyat di wilayah Zogong, Tibet. Dalam catatan lokal, kegiatan awalnya berkaitan dengan masa retret dan pembacaan kitab oleh komunitas biara; setelah masa tersebut selesai, masyarakat berkumpul untuk menyaksikan pertunjukan, menari, bernyanyi, dan menikmati pertemuan sosial.",
-      "asal_usul": "Pemerintah Kabupaten Zogong mencatat bahwa sebelum perubahan sosial modern, biara-biara di wilayah tersebut mengadakan pembacaan kitab secara bersama selama pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet. Setelah kegiatan berakhir, para biksu turun ke desa; rangkaian kegiatan itu kemudian dikenal sebagai 央勒节 dan berkembang menjadi perayaan rakyat.",
+      "makna": "Perayaan rakyat di Zogong yang berkembang dari berakhirnya masa retret dan pembacaan kitab di biara-biara Tibet. Setelah para biksu turun ke desa pada hari pertama bulan ketujuh kalender Tibet, warga berkumpul untuk menyaksikan ritual dan pertunjukan, menari, bernyanyi, berkemah, serta melakukan pertukaran barang.",
+      "asal_usul": "Pemerintah Kabupaten Zogong mencatat bahwa sebelum 1950-an, biara-biara setempat menjalankan pembacaan kitab bersama dari pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet. Pada hari pertama bulan ketujuh, para biksu turun dari biara untuk mengajar, menerima persembahan, dan mengadakan kegiatan keagamaan di desa. Pertemuan masyarakat yang menyertai kegiatan itu berkembang menjadi 央勒节.",
       "contoh": [
         {
           "hanzi": "央勒节是当地的传统活动。",
@@ -3508,30 +3508,30 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Kegiatan awal yang mendasari 央勒节 berlangsung dari pertengahan bulan kelima sampai akhir bulan keenam kalender Tibet. Karena mengikuti kalender Tibet dan sumber tidak memberikan satu tanggal lunar Tiongkok atau tanggal Gregorian yang pasti, tanggal_lunar diisi null. Bentuk perayaan rakyat modern dapat memiliki jadwal lokal tersendiri.",
+      "catatan": "Perlu dibedakan antara masa pembacaan kitab/retret biara (pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet) dan dimulainya kegiatan setelah para biksu turun ke desa pada tanggal satu bulan ketujuh kalender Tibet. Tanggal ini bukan kalender lunar Tiongkok; tanggal_lunar diisi null. Bentuk festival rakyat modern dapat memiliki jadwal setempat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Pemerintah Kabupaten Zogong, 节庆: https://zuogong.changdu.gov.cn/zgx/c105861/202006/254471f8ba094525ac9056546455bb00.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Masa tradisionalnya berlangsung dari pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet; tidak ada konversi Gregorian tunggal yang ditetapkan dalam sumber.",
+      "tanggal_masehi_kira_kira": "Kegiatan rakyat secara tradisional dimulai sekitar tanggal satu bulan ketujuh kalender Tibet, setelah masa pembacaan kitab dari pertengahan bulan kelima sampai akhir bulan keenam; tanggal Gregorian berubah.",
       "asal_usul_legenda": "Sumber pemerintah Zogong menjelaskan perkembangan historis kegiatan dari masa pembacaan kitab di biara menjadi pertemuan budaya rakyat. Tidak ditemukan satu legenda pendirian khusus; karena itu asal-usul ditulis berdasarkan catatan sejarah lokal, bukan cerita rekaan.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pada masa tradisional, komunitas biara mengadakan pembacaan kitab secara bersama selama periode tertentu.",
-          "daerah": "Biara-biara di wilayah Zogong, Changdu, Tibet"
+          "kegiatan": "Biara-biara setempat mengadakan pembacaan kitab bersama selama masa retret, sebelum kegiatan rakyat dimulai.",
+          "daerah": "Biara-biara di Kabupaten Zogong, Changdu, Tibet"
         },
         {
-          "kegiatan": "Setelah masa kegiatan biara selesai, para biksu turun ke desa dan masyarakat berkumpul.",
-          "daerah": "Desa-desa di wilayah Zogong, Tibet"
+          "kegiatan": "Pada tanggal satu bulan ketujuh kalender Tibet, para biksu turun ke desa untuk mengajar, mengadakan kegiatan ritual, dan memberi pemberkatan kepada umat.",
+          "daerah": "Desa-desa di Kabupaten Zogong, Tibet"
         },
         {
-          "kegiatan": "Warga mengenakan pakaian tradisional, mendirikan tenda, dan berkumpul di padang rumput.",
-          "daerah": "Kawasan padang rumput dan hutan di Zogong"
+          "kegiatan": "Warga berkumpul, mendirikan tenda, membawa makanan, dan mengadakan pertemuan sosial di padang rumput atau kawasan berhutan.",
+          "daerah": "Komunitas lokal Zogong"
         },
         {
-          "kegiatan": "Pertunjukan tarian Guozhuang, musik Xianzi, dan hiburan rakyat menjadi bagian dari bentuk perayaan yang berkembang.",
-          "daerah": "Komunitas lokal Zogong, Changdu, Tibet"
+          "kegiatan": "Pertunjukan ritual 跳神, tarian 锅庄, musik/tarian 弦子, serta pasar dan pertukaran barang menjadi bagian dari perayaan rakyat.",
+          "daerah": "Kabupaten Zogong, Changdu, Tibet"
         }
       ],
       "makanan_khas": [
@@ -3555,7 +3555,7 @@
         }
       ],
       "makna_filosofis": "Perubahan 央勒节 dari kegiatan biara menjadi pertemuan rakyat menunjukkan hubungan historis antara kalender keagamaan, kehidupan desa, dan ekspresi budaya. Tarian, musik, serta pertemuan bersama menjadi sarana membangun ikatan sosial.",
-      "variasi_daerah": "Deskripsi ini khusus merujuk pada catatan Kabupaten Zogong. Bentuk dan makna kegiatan dapat berubah antarwilayah Tibet; jangan menyamakannya dengan festival Tibet lain atau menganggap seluruh biara menjalankan jadwal dan rangkaian yang sama."
+      "variasi_daerah": "Catatan ini khusus untuk tradisi Zogong. Masa retret biara berlangsung sebelum tanggal satu bulan ketujuh kalender Tibet; kegiatan publik 央勒节 berkembang setelah para biksu turun ke desa. Jangan menyamakan seluruh masa retret dengan festival rakyat atau menggeneralisasi jadwal Zogong ke wilayah Tibet lain."
     },
     {
       "id": "FT-111",
