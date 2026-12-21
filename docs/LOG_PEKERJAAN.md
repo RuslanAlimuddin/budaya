@@ -1116,3 +1116,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-334: sumber ICH dan provinsi mengonfirmasi beberapa tradisi迎城隍 di Xi'an; tanggal dan bentuk harus tetap dibatasi per komunitas.
 - FT-490: sumber 2026 mengonfirmasi 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三, dengan kegiatan komunal, pemilihan猪王, pengunjung, dan 全猪宴.
 - Dokumen review dan manifest diperbarui. Tidak ada batch historis yang diubah.
+
+
+## 2026-12-21 — Penyelesaian pemeriksaan sumber 31 entri FT bersyarat
+- Pemeriksaan sumber terarah untuk 12 ID tersisa selesai: FT-057, FT-072, FT-086, FT-111, FT-132, FT-141, FT-172, FT-180, FT-211, FT-232, FT-252, FT-284.
+- FT-086: sumber ICH secara eksplisit mendukung kegiatan komunal seluruh desa; pindah dari koreksi wajib ke penajaman terbatas.
+- FT-132: sumber pemerintah mengonfirmasi perayaan komunitas, sementara ritual inti di hutan keramat memiliki pembatasan peserta; keluaran harus membedakan festival publik dan ritual sakral.
+- FT-232: sumber ICH memastikan 立春 adalah 节气, bukan satu festival spesifik. Usulan editorial: keluarkan objek generik ini dari FT; 九华立春祭 atau 班春劝农 hanya dapat dipertimbangkan sebagai entri baru setelah pemeriksaan duplikasi dan persetujuan.
+- FT-252: sumber pemerintah mendukung perayaan komunitas, tetapi uraian harus membedakan ritual keluarga tahunan, upacara besar berkala, dan acara publik kontemporer.
+- Hasil akhir pemeriksaan bersyarat: 31/31 rekaman batch diperiksa; 31/31 mendapat pemeriksaan sumber terarah. Triase: 13 koreksi wajib, 14 penajaman terbatas, 3 ditahan (FT-109, FT-115, FT-256), 1 identitas dikeluarkan dari FT (FT-232).
+- Dokumen review dan manifest diperbarui. Tidak ada batch historis yang diubah.
+- Commit review: `7b38f55938318faebfc9b5f6e008d06f0a4e0d5d`; commit manifest: `70c98d58d25b7689360aff02fbabbdeb74fd325c`.
