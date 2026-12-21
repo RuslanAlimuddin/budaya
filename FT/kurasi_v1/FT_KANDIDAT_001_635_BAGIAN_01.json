@@ -3038,7 +3038,7 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada satu tanggal untuk semua Hani. Yuanjiang mencatat kelompok Nuobi memulai pada hari 申 pertama bulan kelima; sumber lain menyebut sekitar 24 bulan keenam lunar atau hari 辰 pertama bulan keenam untuk kelompok tertentu. Tanggal lunar dibiarkan null.",
+      "catatan": "Tidak ada satu tanggal atau pola durasi untuk semua kelompok Hani. Di Yuanyang, pemerintah kabupaten mencatat rangkaian tiga hari. Kelompok Hani Nuobi di Yuanjiang memulai pada hari 申 pertama bulan kelima dan merayakan sekitar tiga hingga lima hari; tanggal dan pilihan hari berbeda antardesa. Karena itu tanggal_lunar tetap null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Yuanyang County Government: https://www.hhyy.gov.cn/info/3841/311651.htm; NEAC: https://www.neac.gov.cn/seac/ztzl/hnz/fsxg.shtml; Yuanjiang County Government: https://www.yjx.gov.cn/yjxzfxxgk/gzdt10732/20190527/1048969.html; Xinping County Government: https://www.xinping.gov.cn/xpxzfxxgk/gzdt9986/20240718/1543481.html",
@@ -3085,7 +3085,7 @@
         }
       ],
       "makna_filosofis": "Festival mengungkapkan ketergantungan masyarakat agraris pada alam, rasa syukur atas kerja bersama, dan harapan akan panen serta kehidupan desa yang aman.",
-      "variasi_daerah": "Nama lokal mencakup 矻扎扎, 惹矻扎, dan 六月节. Waktu ditentukan menurut kalender lokal, kondisi pertanian, dan tradisi subkelompok."
+      "variasi_daerah": "Nama lokal mencakup 矻扎扎、惹矻扎 dan 六月节. Yuanyang mendokumentasikan rangkaian tiga hari, sedangkan kelompok Nuobi di Yuanjiang memulai pada hari 申 pertama bulan kelima dan berlangsung tiga hingga lima hari. Waktu, ritual, dan kegiatan mengikuti kalender pertanian serta tradisi subkelompok."
     },
     {
       "id": "FT-033",
@@ -3136,7 +3136,7 @@
         "kerja"
       ],
       "tingkat": "pemula",
-      "catatan": "NEAC menyebut sekitar pertengahan bulan kedelapan lunar; Kementerian Pertanian menyebut tanggal 13–15 bulan kedelapan di sejumlah wilayah. Sumber pemerintah Tengchong mencatat desa yang menghidupkan kembali perayaan sekitar Oktober. Tidak ada tanggal universal.",
+      "catatan": "NEAC menyebut perayaan sekitar pertengahan bulan kedelapan lunar; Kementerian Pertanian mencatat jadwal 13–15 bulan kedelapan untuk kegiatan Wa di wilayah Pu'er. Kalender ICH juga mencatat 14 bulan kedelapan sebagai tanggal resmi di Cangyuan. Dalam tradisi desa, waktu makan beras baru dahulu mengikuti kematangan padi dan kesepakatan tetua. Tidak ada satu tanggal universal untuk seluruh komunitas Wa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/wz/fsxg.shtml; Ministry of Agriculture: https://nmfsj.moa.gov.cn/fswhz/ctxs/201909/t20190918_6328165.htm; Baoshan CPPCC: https://www.bszx.gov.cn/info/1021/4924.htm",
@@ -3187,7 +3187,7 @@
         }
       ],
       "makna_filosofis": "Makan hasil panen baru menyatakan rasa terima kasih kepada alam, leluhur, dan komunitas yang menjaga keberlangsungan pangan.",
-      "variasi_daerah": "Tanggal ditentukan menurut panen atau rentang lokal; bentuk ritual dan penggunaan genderang kayu berbeda menurut desa."
+      "variasi_daerah": "Di Pu'er, jadwal kegiatan yang dicatat Kementerian Pertanian adalah lunar 8/13–15; Cangyuan menetapkan lunar 8/14 sebagai tanggal perayaan kabupaten. Dalam praktik desa tradisional, tanggal dapat dipilih menurut kematangan padi. Ritual, jamuan, dan bentuk kegiatan berbeda menurut komunitas."
     },
     {
       "id": "FT-034",
@@ -3196,8 +3196,8 @@
       "hanzi_tradisional": null,
       "pinyin": "hú lú jié",
       "arti_harfiah": "Festival Labu Botol",
-      "makna": "Perayaan budaya Lahu yang dikenal sebagai 阿朋阿龙尼, dengan labu botol sebagai simbol penting dalam kisah asal-usul dan identitas kelompok. Festival resmi di Lancang menggabungkan kegiatan budaya, pertunjukan, dan pertemuan masyarakat.",
-      "asal_usul": "Kabupaten Otonom Lahu Lancang menyetujui tanggal 15–17 bulan kesepuluh lunar pada 1992, lalu mengubahnya pada 2006 menjadi 8–10 April agar bertepatan dengan hari jadi kabupaten. Jadwal resmi saat ini menggunakan kalender Masehi.",
+      "makna": "Festival budaya Lahu 阿朋阿龙尼, yang dikenal sebagai 葫芦节, menjadikan labu botol simbol penting dalam kisah asal-usul dan identitas kelompok. Perayaan resmi Kabupaten Otonom Lahu Lancang merupakan festival kontemporer yang menggabungkan kegiatan budaya, pertunjukan, dan pertemuan masyarakat; jadwal resminya 8–10 April.",
+      "asal_usul": "阿朋阿龙尼 sebagai 葫芦节 ditetapkan melalui keputusan pemerintah Kabupaten Lancang pada 1992 dengan jadwal awal lunar bulan kesepuluh tanggal 15–17. Pada 2006 jadwal resmi diubah menjadi 8–10 April dan digabungkan dengan peringatan hari jadi kabupaten. Labu botol sendiri memiliki tempat penting dalam tradisi lisan asal-usul Lahu; kisah tersebut merupakan tradisi budaya, bukan sejarah literal yang dipastikan.",
       "contoh": [
         {
           "hanzi": "葫芦节是拉祜族的文化节日。",
@@ -3238,7 +3238,7 @@
         "keluarga"
       ],
       "tingkat": "pemula",
-      "catatan": "Jadwal lama 1992 adalah lunar bulan 10 tanggal 15–17; keputusan 2006 memindahkan festival resmi Lancang menjadi 8–10 April. Ini bukan tanggal universal bagi semua komunitas Lahu.",
+      "catatan": "Festival 阿朋阿龙尼 ditetapkan di Kabupaten Lancang pada 1992; jadwal awalnya lunar 10/15–17 dan sejak keputusan 2006 menjadi 8–10 April. Tanggal tersebut berlaku untuk festival resmi Lancang, bukan kalender universal semua komunitas Lahu.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/lhz/fsxg.shtml; Yunnan Ethnic and Religious Affairs Commission: https://mzzj.yn.gov.cn/html/2015/dashiji_0702/9773.html",
@@ -3285,7 +3285,7 @@
         }
       ],
       "makna_filosofis": "Labu botol menjadi lambang ingatan asal-usul dan kesinambungan budaya. Festival memperkuat identitas, hubungan keluarga, serta pewarisan seni dan bahasa.",
-      "variasi_daerah": "Tanggal 8–10 April berlaku untuk festival resmi Lancang sejak 2006. Komunitas Lahu di luar Lancang dapat memiliki tradisi berbeda."
+      "variasi_daerah": "Jadwal 8–10 April berlaku untuk perayaan resmi Kabupaten Otonom Lahu Lancang sejak 2006. Komunitas Lahu di luar Lancang memiliki tradisi lokal lain; 葫芦节 tidak boleh digeneralisasi sebagai festival seragam bagi semua komunitas Lahu."
     },
     {
       "id": "FT-035",
