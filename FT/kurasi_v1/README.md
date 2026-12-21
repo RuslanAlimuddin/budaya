@@ -170,3 +170,9 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - Pemeriksaan terarah FT-001–FT-100 telah diselesaikan; FT-099 memakai hasil review bersyarat terdahulu dan tidak diulang.
 - FT-096, FT-097, dan FT-098 dipertahankan setelah pemeriksaan sumber; FT-100 tetap di luar FT karena sumber resmi mendefinisikannya sebagai rangkaian ritual membayar nazar, bukan festival mandiri.
 - FT-093 telah dikembalikan ke kandidat setelah bukti baru; jumlah kandidat aktif saat ini 421. Review terarah bukan verifikasi menyeluruh seluruh klaim historis.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-101–105)
+- FT-101 dan FT-105 memperoleh klarifikasi editorial berdasarkan sumber lokal/akademis tentang variasi kalender dan praktik.
+- FT-102–104 dipertahankan tanpa patch isi setelah pemeriksaan terarah.
+- Kelima ID tetap menjadi kandidat FT; jumlah kandidat tidak berubah dari 421.
