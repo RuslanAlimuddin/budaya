@@ -11,6 +11,14 @@ Terakhir diperbarui: 2026-12-19
 - Prompt resmi tidak diubah tanpa persetujuan. Batch historis dipertahankan. Tidak ada merge ke `main` tanpa instruksi eksplisit.
 - Prinsip efisiensi: tidak mengulang audit/batch yang sudah selesai kecuali ada temuan baru yang relevan.
 
+### Review 58 entri KELUARKAN sementara — selesai 2026-12-21
+- Laporan: `FT/REVIEW_REKAMAN_KELUARKAN_SEMENTARA_FT_080_463.md`.
+- Hasil: 20 kembali ke PERTAHANKAN; 29 tetap di luar FT; 8 duplikat/relasi sangat mirip tidak dirilis terpisah; 1 ditahan untuk bukti tambahan (FT-254).
+- FT-338 dikembalikan sebagai tradisi lintas komunitas yang terkait dengan China Fishing Festival. FT-463 tetap di luar FT sebagai ritual agraris; FT-254 menunggu bukti lokal yang lebih kuat.
+- Total 130/635 rekaman telah memiliki catatan review sumber/rekaman: 31 bersyarat + 41 pertahankan sementara + 58 keluarkan sementara. Ini bukan verifikasi penuh semua 635 entri.
+- Tidak ada batch historis atau prompt resmi diubah; belum ada perubahan data kurasi yang diterapkan.
+- Prioritas berikutnya: konsolidasi rekomendasi dan minta persetujuan sebelum membuat keluaran kurasi baru.
+
 ### Review 41 entri PERTAHANKAN sementara — selesai 2026-12-21
 - Laporan: `FT/REVIEW_REKAMAN_PERTAHANKAN_SEMENTARA_FT_266_413.md`.
 - Seluruh 41 rekaman batch telah diperiksa dan sumber terarah dicatat. Hasil: 38 dipertahankan sebagai perayaan/pertemuan/pekan kuil komunal; 3 dipertahankan sebagai unsur penyerta festival induk (FT-376, FT-382, FT-395).
