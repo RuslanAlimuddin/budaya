@@ -45,3 +45,11 @@ Batch historis, prompt resmi, master registry, manifest audit awal, dan branch `
 
 ### Tahap koreksi terarah berikutnya — 2026-12-21
 Sebanyak 14 rekaman tambahan diselaraskan pada `adat_dan_kegiatan` dan `variasi_daerah`: FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, dan FT-334. Fokusnya adalah membatasi objek festival induk, membedakan ritual publik dari praktik lokal, memperjelas rentang dan hari puncak, serta menyebut komunitas/lokasi yang benar-benar tercakup. Validasi tetap menunjukkan 420 rekaman unik dan cocok dengan 420 kandidat manifest. Koreksi ini bukan verifikasi seluruh klaim sejarah dan bukan penyuntingan penuh semua field.
+
+
+### Koreksi terarah — 2026-12-21
+- FT-142: kegiatan dan variasi daerah diperjelas untuk membedakan 公祭/告祭 sebagai penghormatan publik resmi yang jadwalnya mengikuti penyelenggara, dari 民祭 sebagai praktik masyarakat. Tidak lagi memberi kesan siklus resmi selalu tahunan.
+- FT-301: kegiatan dan variasi daerah diperjelas untuk memisahkan 拈达则三日节祭 pada bulan ketiga lunar dari periode 封山 yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar; larangan yang disebut dibatasi pada penebangan pohon besar dan perburuan sesuai catatan rekaman.
+- Koreksi hanya menyelaraskan kegiatan/variasi dengan hasil review rekaman dan batas yang sudah tercantum; bukan verifikasi menyeluruh semua klaim sejarah atau etnografi.
+
+Validasi tahap ini tetap mengacu pada dataset 420 rekaman; koreksi terarah tambahan pada FT-142 dan FT-301. Dataset masih kandidat kerja, bukan rilis produksi.
