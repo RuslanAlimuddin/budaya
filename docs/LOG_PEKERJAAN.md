@@ -1174,3 +1174,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi: 635 baris manifest; 420 rekaman kandidat; 420 ID unik; tidak ada ID kandidat yang hilang/berlebih dibanding manifest; seluruh rekaman memiliki field hanzi. Delapan bagian berisi 70, 62, 70, 55, 56, 62, 38, dan 7 rekaman.
 - Batas: teks asli dari batch sumber belum diedit di JSON kandidat. Patch editorial per ID tetap menjadi instruksi terpisah pada `FT/USULAN_PATCH_KURASI_FT_92_ENTRI.md`; dataset belum siap produksi dan bukan rilis aplikasi.
 - Batch historis, manifest awal, prompt resmi, master registry, repo aplikasi, dan branch `main` tidak diubah.
+
+## 2026-12-21 — Penerapan catatan editorial 88 kandidat FT
+- Setelah persetujuan pengguna atas arah patch, menerapkan catatan batas editorial pada field `catatan` untuk 88 rekaman kandidat: 27 entri bersyarat, 20 entri yang dikembalikan, dan 41 entri yang dipertahankan dengan pembatasan.
+- Catatan mencakup pembatasan lokasi/komunitas, struktur kegiatan komunal, variasi kalender/tanggal, dan keterkaitan dengan festival induk. FT-376, FT-382, dan FT-395 ditandai eksplisit sebagai unsur festival, bukan festival mandiri.
+- Validasi ulang: delapan JSON tetap berisi 420 rekaman dan 420 ID unik; tidak ada ID ganda; himpunan ID cocok persis dengan 420 status kandidat pada manifest 635 baris; seluruh 88 ID sasaran memiliki catatan editorial; FT-109, FT-115, FT-256, FT-254, dan FT-232 tetap tidak masuk kandidat.
+- Ditemukan anomali lama pada FT-413: field `conto例` ada berdampingan dengan `contoh`. Tidak dinormalisasi pada tahap ini karena perubahan skema perlu pemeriksaan tersendiri.
+- Batas: yang diterapkan adalah catatan pembatasan editorial di field `catatan`, bukan penulisan ulang menyeluruh field makna/asal-usul/kegiatan. 332 entri awal PERTAHANKAN belum ditinjau satu per satu; dataset tetap kandidat kerja, bukan rilis produksi.
+- Batch historis, prompt resmi, master registry, manifest audit awal, repo aplikasi, dan branch `main` tidak diubah.
