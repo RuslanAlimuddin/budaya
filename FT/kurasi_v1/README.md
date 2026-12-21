@@ -79,3 +79,7 @@ Lima entri awal diperiksa terhadap rekaman batch dan rujukan pemerintah/ICH/akad
 Review terarah terhadap lima rekaman awal batch 02 selesai. FT-006 元宵节, FT-007 重阳节, FT-009 冬至, dan FT-010 中元节 dipertahankan tanpa perubahan substansi karena cakupan, tanggal, serta batas legenda/variasi dinilai memadai berdasarkan pemeriksaan sumber ICH dan pemerintah. FT-008 腊八节 diperjelas: 腊八豆腐 dibatasi ke 黟县, Anhui, dan 腊八面 ditambahkan untuk 澄城, Shaanxi. Ini merupakan review terarah, bukan verifikasi menyeluruh seluruh klaim atau seluruh referensi.
 
 Status review per ID dicatat di MANIFEST_KANDIDAT_FT_V1.csv. Jumlah kandidat tetap 420; lima ID pertama dari batch 02 kini berstatus telah direview.
+
+### Review sumber FT-011–FT-015
+
+Review terarah lima entri batch 03 selesai. FT-011 泼水节, FT-013 那达慕, dan FT-014 三月三 dipertahankan tanpa perubahan substansi setelah pemeriksaan sumber pemerintah/otoritatif. FT-012 火把节 dipertajam agar tanggal 24–26 bulan keenam lunar secara eksplisit merujuk pada praktik Chuxiong, bukan seluruh komunitas Yi. FT-015 雪顿节 dipersempit rentang Masehinya menjadi sekitar Juli–Agustus; tanggal tepat mengikuti kalender Tibet. Status review dicatat dalam manifest. Ini bukan verifikasi menyeluruh setiap klaim historis/etnografis.
