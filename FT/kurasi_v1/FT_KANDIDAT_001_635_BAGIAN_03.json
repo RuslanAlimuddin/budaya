@@ -4036,7 +4036,7 @@
         }
       ],
       "makna_filosofis": "Tradisi 赶茶场 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
-      "variasi_daerah": "Praktik ini khusus terkait Yushan, Pan'an, Zhejiang; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+      "variasi_daerah": "赶茶场 berpusat di 玉山, Pan'an, Zhejiang, dan terdiri atas dua pertemuan komunal yang berbeda: 春社 sekitar 正月十五 dengan penghormatan kepada dewa teh, 社戏, lampion, dan naga lampion; 秋社 sekitar 十月十五 dengan pasar/perdagangan teh serta pertunjukan rakyat. Tanggal dan rincian 秋社 harus mengikuti variasi sumber lokal. Kedua pertemuan ini tidak mewakili seluruh Zhejiang."
     },
     {
       "id": "FT-182",
@@ -5974,20 +5974,16 @@
       "asal_usul_legenda": "Versi populer menyebut warga Dongwangkan mempelajari seni lampion dengan mengamati pertunjukan di Jia bi. Kisah ini merupakan ingatan asal-usul lokal, bukan catatan sejarah yang sepenuhnya terverifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga membeli minyak lampu, kertas merah dan hijau, serta bahan kerangka sejak 腊月.",
-          "daerah": "Dongwangkan, Yijing, Fengfeng, Handan, Hebei"
+          "kegiatan": "Dalam rangkaian 春节 dan 灯会, kelompok penampil membawa lampion gelagah berukuran besar dan kecil untuk pertunjukan komunal.",
+          "daerah": "Desa Dongwangkan, Yijing, Fengfeng, Handan, Hebei"
         },
         {
-          "kegiatan": "Perajin merangkai 24 lampion gelagah dan delapan lampion kecil.",
-          "daerah": "Dongwangkan, Fengfeng"
-        },
-        {
-          "kegiatan": "Pada malam perayaan, 24 penampil membawa lampion besar dan delapan orang membawa lampion kecil.",
-          "daerah": "Dongwangkan, Fengfeng"
-        },
-        {
-          "kegiatan": "Rombongan bergerak mengikuti irama drum dan gong untuk membentuk lingkaran, pola, serta aksara seperti 天下太平.",
+          "kegiatan": "Penampil bergerak mengikuti irama drum dan gong untuk membentuk lingkaran, pola, serta aksara seperti 天下太平.",
           "daerah": "Jalan dan lapangan Desa Dongwangkan, Fengfeng"
+        },
+        {
+          "kegiatan": "Pertunjukan 苇子灯阵 menjadi salah satu kegiatan penyerta perayaan yang mencapai puncak sekitar 元宵节.",
+          "daerah": "Desa Dongwangkan, Fengfeng"
         }
       ],
       "makanan_khas": [
@@ -6011,7 +6007,7 @@
         }
       ],
       "makna_filosofis": "Gerak lampion yang membentuk pola bersama melambangkan keteraturan, kerja kolektif, dan harapan panen serta cuaca baik. Dua puluh empat lampion menghubungkan seni pertunjukan dengan pengetahuan kalender agraris.",
-      "variasi_daerah": "Tradisi yang didokumentasikan berpusat di Desa Dongwangkan, Yijing, Fengfeng; jumlah lampion dan pola geraknya tidak mewakili semua pertunjukan lampion Hebei."
+      "variasi_daerah": "苇子灯阵 dipertahankan hanya sebagai pertunjukan penyerta dalam rangkaian 春节/灯会 di Desa Dongwangkan, Yijing, Fengfeng. Jumlah lampion dan pola geraknya merupakan ciri dokumentasi lokal, bukan bentuk umum semua pertunjukan lampion Hebei. Objek ini bukan festival mandiri."
     },
     {
       "id": "FT-202",
