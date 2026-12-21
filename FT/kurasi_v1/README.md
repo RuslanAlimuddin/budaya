@@ -6,7 +6,7 @@
 
 ## Isi
 
-- `FT_KANDIDAT_001_635_BAGIAN_01.json` sampai `BAGIAN_08.json`: 420 rekaman kandidat yang dipertahankan, dipisahkan agar mudah diperiksa.
+- `FT_KANDIDAT_001_635_BAGIAN_01.json` sampai `BAGIAN_08.json`: 421 rekaman kandidat yang dipertahankan, dipisahkan agar mudah diperiksa.
 - `MANIFEST_KANDIDAT_FT_V1.csv`: seluruh 635 ID, asal batch, keputusan register, hasil review, dan status kandidat.
 
 ## Komposisi
@@ -15,7 +15,7 @@
 - 27 entri hasil review bersyarat yang dipertahankan setelah catatan editorial cakupan diterapkan.
 - 20 entri yang dikembalikan ke PERTAHANKAN setelah review, dengan catatan editorial.
 - 41 entri hasil review yang dipertahankan dengan pembatasan cakupan.
-- Total kandidat: **420 rekaman**.
+- Total kandidat: **421 rekaman**.
 
 Tidak masuk kandidat:
 - 173 entri dengan keputusan register KELUARKAN yang belum ditinjau per ID.
@@ -164,3 +164,9 @@ Perubahan JSON kandidat diterapkan pada FT-087, FT-088, dan FT-090. FT-086 hanya
 ### Review sumber FT-091–FT-095 — 2026-12-21
 
 FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat ekuinoks, tata cara tradisional sekitar dua minggu, hidangan tujuh bahan, kunjungan antarkampung, doa 巴塔, dan kegiatan komunitas. Kandidat diperjelas tentang durasi tradisional. FT-092 祭寨神林: rekonsiliasi review terdahulu; tetap sebagai komponen 昂玛突节, bukan festival mandiri, dengan variasi desa dan praktik Habo dibatasi. FT-093 仡佬毛龙节: keputusan register KELUARKAN dikoreksi setelah pemeriksaan ICH nasional dan sumber pemerintah Tongren. ICH mencatat proyek ini sebagai tradisi 民俗 Gelao Shiqian yang aktif pada 元宵节; pemerintah Tongren juga mendokumentasikan acara publik kabupaten tahunan 正月十一 dengan parade kelompok dari berbagai desa. Entri dikembalikan ke kandidat sebagai festival lokal Shiqian, dengan tanggal praktik desa dibedakan dari acara kabupaten modern. FT-094 侗族月也: ICH nasional mengonfirmasi kunjungan kolektif antardesa Dong, umumnya pada bulan lunar pertama dan kedelapan, durasi tiga sampai lima hari; tidak perlu patch. FT-095 成吉思汗祭典: ICH nasional mengonfirmasi ritual mausoleum harian dan lebih dari 60 upacara khusus setahun; tetap di luar FT karena bukan satu festival komunal tahunan. Perubahan JSON kandidat: FT-091 diperjelas tentang durasi tradisional dua minggu; FT-093 dikembalikan sebagai kandidat dengan batas cakupan dan pemisahan jadwal desa/kabupaten. FT-092/094 tidak memerlukan patch tambahan; FT-095 tetap di luar kandidat. Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## Review sumber per ID — pembaruan 2026-12-21
+- Pemeriksaan terarah FT-001–FT-100 telah diselesaikan; FT-099 memakai hasil review bersyarat terdahulu dan tidak diulang.
+- FT-096, FT-097, dan FT-098 dipertahankan setelah pemeriksaan sumber; FT-100 tetap di luar FT karena sumber resmi mendefinisikannya sebagai rangkaian ritual membayar nazar, bukan festival mandiri.
+- FT-093 telah dikembalikan ke kandidat setelah bukti baru; jumlah kandidat aktif saat ini 421. Review terarah bukan verifikasi menyeluruh seluruh klaim historis.
