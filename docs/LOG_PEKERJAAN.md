@@ -1464,3 +1464,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-150 豫园灯会: pola tradisional lunar 1/1–1/18, 上灯日 1/13 dan 落灯日 1/18 dikonfirmasi; edisi 2026 berlangsung 36 hari dan mencakup enam zona.
 - Kandidat bagian 03 dan manifest diperbarui; register_decision serta batch historis tidak diubah. FT-146–150 dicatat telah ditinjau.
 - Pemeriksaan ini terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-151–155
+- FT-151 青羊宫花会: dikonfirmasi tanggal tradisional lunar 2/15 dan lokasi 青羊宫/二仙庵; perkembangan dari pasar bunga ke pameran perdagangan diperjelas memakai sumber museum dan dokumentasi Sichuan.
+- FT-152 泰山东岳庙会: hari tradisional lunar 3/28 sejak Song; rentang 6–12 Mei dipastikan hanya merujuk pemulihan edisi 1986, bukan tanggal tahunan tetap.
+- FT-153 金村庙会: urutan asal浴佛 lalu penghormatan kepada Jin Qi pada lunar 4/8 diperjelas; perayaan tiga hari dan peran organisasi warga desa didukung ICH nasional.
+- FT-154 苏州轧神仙庙会: tanggal lunar 4/14 dan durasi tiga hari; narasi penyembuhan Lü Dongbin dinyatakan sebagai kepercayaan/cerita lokal.
+- FT-155 浚县正月古庙会: rentang tradisional lunar 1/1–2/2 dan puncak社火朝顶 1/9 serta 1/15–16 diperjelas.
+- Kandidat bagian 03 dan manifest diperbarui; register_decision serta batch historis tidak diubah. FT-151–155 dicatat telah ditinjau.
+- Pemeriksaan ini terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
