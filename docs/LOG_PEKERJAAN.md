@@ -1182,3 +1182,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Ditemukan anomali lama pada FT-413: field `conto例` ada berdampingan dengan `contoh`. Tidak dinormalisasi pada tahap ini karena perubahan skema perlu pemeriksaan tersendiri.
 - Batas: yang diterapkan adalah catatan pembatasan editorial di field `catatan`, bukan penulisan ulang menyeluruh field makna/asal-usul/kegiatan. 332 entri awal PERTAHANKAN belum ditinjau satu per satu; dataset tetap kandidat kerja, bukan rilis produksi.
 - Batch historis, prompt resmi, master registry, manifest audit awal, repo aplikasi, dan branch `main` tidak diubah.
+
+## 2026-12-21 — Penyelarasan deskripsi utama 88 kandidat FT
+- Meringkas catatan batas editorial yang sudah disetujui ke field `makna` pada 88 rekaman yang sama (27 bersyarat, 20 dikembalikan, 41 dengan batasan). Ringkasan diambil dari catatan per ID yang telah diterapkan; tidak menambahkan klaim sejarah baru.
+- Tujuan perubahan: batas lokasi/komunitas, bentuk komunal, variasi kalender, dan hubungan dengan festival induk tampak langsung pada deskripsi utama, bukan hanya di field catatan.
+- Validasi: 420 rekaman/420 ID unik; cocok persis dengan manifest 635 baris dan 420 status kandidat; 88/88 rekaman sasaran memiliki ringkasan editorial di makna; lima ID yang ditahan/dikeluarkan tetap tidak masuk; FT-376/382/395 tetap ditandai sebagai unsur festival.
+- Batas: belum dilakukan penulisan ulang menyeluruh field asal_usul, adat_dan_kegiatan, makanan_khas, dan variasi_daerah. Sebanyak 332 entri awal PERTAHANKAN belum diverifikasi satu per satu. Dataset tetap kandidat kerja, bukan rilis produksi.
+- Anomali FT-413 (`conto例` berdampingan dengan `contoh`) tetap dicatat dan belum dinormalisasi.
+- Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
