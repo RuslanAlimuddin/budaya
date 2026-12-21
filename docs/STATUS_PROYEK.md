@@ -247,3 +247,7 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-335 ditinjau ulang dan tidak diubah karena makna, kegiatan, lokasi, dan pengelolaan bergilir desa sudah selaras dengan uraian resmi ICH.
 - Perubahan merupakan penyelarasan editorial berdasarkan rekaman dan sumber resmi yang ditinjau; bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
 
+### Normalisasi anomali skema FT-413 — 2026-12-21
+- Field typo `conto例` yang kosong dihapus; field standar `contoh` tetap dipertahankan.
+- Pemeriksaan lanjutan FT-348–350 dan FT-371–412 tidak menghasilkan koreksi tambahan yang perlu diterapkan; data yang ada sudah memuat pembatasan cakupan yang diperlukan.
+- Perubahan terbatas pada satu field kosong; dataset tetap kandidat kerja, bukan rilis produksi.
