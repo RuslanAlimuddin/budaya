@@ -1205,3 +1205,10 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Validasi: 420 rekaman, 420 ID unik, tanpa duplikasi; manifest 635 baris dan 420 kandidat; tidak ada ID yang ditahan/dikeluarkan masuk ke kandidat. Seluruh 14 target memiliki daftar kegiatan berbentuk objek `kegiatan`/`daerah` dan variasi daerah.
 - Batas: koreksi ini bersifat editorial terarah berdasarkan hasil review yang sudah ada, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi. Dataset tetap belum siap produksi; 332 kandidat awal belum diperiksa per ID.
 
+
+
+### Koreksi terarah — 2026-12-21
+- FT-142: kegiatan dan variasi daerah diperjelas untuk membedakan 公祭/告祭 sebagai penghormatan publik resmi yang jadwalnya mengikuti penyelenggara, dari 民祭 sebagai praktik masyarakat. Tidak lagi memberi kesan siklus resmi selalu tahunan.
+- FT-301: kegiatan dan variasi daerah diperjelas untuk memisahkan 拈达则三日节祭 pada bulan ketiga lunar dari periode 封山 yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar; larangan yang disebut dibatasi pada penebangan pohon besar dan perburuan sesuai catatan rekaman.
+- Koreksi hanya menyelaraskan kegiatan/variasi dengan hasil review rekaman dan batas yang sudah tercantum; bukan verifikasi menyeluruh semua klaim sejarah atau etnografi.
+
