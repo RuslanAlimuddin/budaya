@@ -4494,13 +4494,13 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal mengikuti kalender gerejawi Kristen Ortodoks, bukan kalender lunar Tiongkok; karena itu tanggal_lunar null. Sumber ICH menyebut umumnya akhir April hingga awal Mei, tetapi tanggal berubah setiap tahun dan dapat berbeda dari Paskah Barat. Entri dibatasi pada komunitas Rusia yang terdokumentasi di Ergun, Mongolia Dalam.",
+      "catatan": "Tanggal mengikuti kalender gerejawi Kristen Ortodoks, bukan kalender lunar Tiongkok; karena itu tanggal_lunar null. Sumber ICH menyebut umumnya akhir April hingga awal Mei, dengan rangkaian perayaan sekitar satu minggu. Tanggal tepat berubah setiap tahun dan dapat berbeda dari Paskah Barat. Entri dibatasi pada komunitas Rusia yang terdokumentasi di Ergun, Mongolia Dalam.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15281/ ; Orthodox Church in America: https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/pascha",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Umumnya akhir April hingga awal Mei menurut sumber ICH untuk komunitas Rusia di Ergun; tanggal tepat berubah setiap tahun menurut kalender gerejawi Ortodoks.",
+      "tanggal_masehi_kira_kira": "Umumnya akhir April hingga awal Mei; rangkaian perayaan sekitar satu minggu menurut dokumentasi ICH. Tanggal tepat berubah setiap tahun menurut kalender gerejawi Ortodoks.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
