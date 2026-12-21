@@ -415,3 +415,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-116 dan FT-120: hasil review bersyarat sebelumnya telah diterapkan pada isi kandidat.
 - FT-117–119: dipertahankan setelah pemeriksaan kalender ICH, sumber NEAC, dan sumber budaya; tidak diperlukan patch isi.
 - Manifest dan catatan kerja diperbarui; total kandidat aktif tetap 421.
+
+
+### Review sumber FT-121–125 — 2026-12-21
+- Selesai: pemeriksaan sumber FT-121–125.
+- FT-121 dan FT-122 dipertahankan berdasarkan NEAC tanpa perubahan isi.
+- FT-123 tetap di luar FT; hasil review cakupan sebelumnya tidak berubah.
+- FT-124 diperjelas mengenai beberapa versi asal-usul dan perkembangan lokasi pasar.
+- FT-125 dipersempit ke komunitas Tanhua, Dayao; festival lokal di Bendantshan tidak disamakan tanpa bukti.
+- Total kandidat aktif tetap 421.
