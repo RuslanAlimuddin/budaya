@@ -242,3 +242,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-140 女娲祭典: ICH nasional mengonfirmasi庙会 Wahuanggong berlangsung lunar 3/1–18, mencakup民祭、公祭 dan朝拜; lunar 3/18 sebagai hari lahir Nüwa ditandai sebagai kepercayaan setempat. Cakupan hanya Shexian, Hebei.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah yang relevan, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-141–145 — 2026-12-21
+- FT-141 黄帝陵祭典: peraturan Shaanxi 2025 menetapkan 公祭 resmi tahunan pada Qingming; 民祭 dibedakan sebagai praktik masyarakat yang waktunya bervariasi.
+- FT-142 炎帝陵祭典: jawaban resmi Hunan 2023 menyebut 公祭 diselenggarakan 11 kali sejak 1993; penyelenggaraan tahunan memerlukan persetujuan tersendiri. Kandidat tidak menyebutnya festival tahunan.
+- FT-143 东岳庙庙会: sejarah ICH membedakan jadwal historis dengan kegiatan modern yang terutama berlangsung saat Tahun Baru Imlek.
+- FT-144 妙峰山庙会: 春香 lunar 4/1–15 dan 秋香 lunar 7/25–8/1 dikonfirmasi sumber ICH/pemerintah.
+- FT-145 丫髻山庙会: catatan Ming/Qing dibedakan dari jadwal kontemporer; pelaksanaan 2026 tercatat lunar 4/1–18.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
