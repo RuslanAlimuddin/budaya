@@ -2682,8 +2682,8 @@
       "hanzi_tradisional": null,
       "pinyin": "wǎ zú mù gǔ jié",
       "arti_harfiah": "Festival genderang kayu masyarakat Wa.",
-      "makna": "Perayaan tradisional masyarakat Wa yang berpusat pada 木鼓, genderang kayu yang ditempatkan di rumah genderang desa. Genderang digunakan dalam upacara, pengumpulan warga, penyampaian tanda bahaya, dan kegiatan komunal. Tradisi festival berkaitan dengan penghormatan leluhur dan perlindungan kampung.",
-      "asal_usul": "Dalam kalender adat yang diterbitkan China ICH, 木鼓节 berlangsung pada bulan 格瑞 dalam kalender Wa, kira-kira bertepatan dengan Desember. Genderang kayu memiliki fungsi ritual dan sosial penting di desa-desa Wa.",
+      "makna": "Perayaan komunal masyarakat Wa yang berpusat pada penarikan atau pemindahan 木鼓 kembali ke desa dan upacara penghormatan terhadap genderang kayu. Di sejumlah desa, warga berkumpul untuk ritual, jamuan, nyanyian dan tarian; bentuk serta pelaksanaannya mengikuti tradisi lokal.",
+      "asal_usul": "China ICH mengaitkan 木鼓节 dengan penghormatan leluhur dan tradisi totemik masyarakat Wa. Sumber lokal Kabupaten Mojiang menyebut kegiatan 拉木鼓节 berlangsung pada 瑞月, sekitar pertengahan Desember, saat genderang kayu dibawa kembali ke desa. Istilah dan kalender dapat berbeda menurut sumber serta komunitas.",
       "contoh": [
         {
           "hanzi": "木鼓是佤族文化的重要象征。",
@@ -2724,30 +2724,30 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Kalender Wa menempatkan 格瑞月 sekitar Desember. Karena sumber tidak menetapkan tanggal lunar Tiongkok atau satu hari Gregorian tertentu, tanggal_lunar diisi null. Penjelasan kalender etnis dipertahankan.",
+      "catatan": "Kalender adat China ICH menempatkan 木鼓节 pada bulan 格瑞月 yang kira-kira bertepatan dengan Desember. Sumber lokal Kabupaten Mojiang menyebut 拉木鼓节 pada 瑞月, sekitar pertengahan Desember, dan berlangsung 3–5 hari. Karena sumber tidak menetapkan tanggal lunar Tiongkok atau satu hari Gregorian yang seragam, tanggal_lunar diisi null. Jangan menganggap istilah bulan atau jadwalnya identik di semua komunitas Wa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "China ICH, 2019年民俗年历—佤族木鼓节: https://www.ihchina.cn/project_details/18325.html",
+      "sumber_ref": "China ICH, 2019年民俗年历—佤族木鼓节: https://www.ihchina.cn/project_details/18325.html; 墨江县党史研究室,《方志里的普洱》第二十二期：佤族: https://www.peds.gov.cn/mj/zx_nr.asp?id=7039",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Bulan Desember, bertepatan dengan bulan 格瑞 dalam kalender Wa; tanggal spesifik tidak ditetapkan sebagai tanggal lunar Tiongkok.",
       "asal_usul_legenda": "China ICH mengaitkan asal-usul festival dengan penghormatan leluhur dan tradisi totemik yang berkembang dalam masyarakat Wa. Penjelasan ini merupakan catatan sumber budaya, bukan klaim sejarah arkeologis yang telah dibuktikan secara independen.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga desa mengadakan kegiatan bersama yang berkaitan dengan pemindahan atau penggunaan genderang kayu.",
-          "daerah": "Desa-desa Wa, Cangyuan dan wilayah Wa di Yunnan"
+          "kegiatan": "Warga desa bersama-sama menarik atau membawa 木鼓 kembali ke kampung; hari pemulangan genderang menjadi titik penting perayaan.",
+          "daerah": "Komunitas Wa, termasuk wilayah 墨江县，云南省"
         },
         {
-          "kegiatan": "Genderang dipukul untuk kegiatan ritual dan mengumpulkan warga desa.",
-          "daerah": "Desa-desa Wa, Yunnan"
+          "kegiatan": "Satu atau dua keluarga dapat menjadi penyelenggara utama ritual 剽牛 untuk menghormati genderang kayu; rincian persembahan mengikuti adat setempat.",
+          "daerah": "Desa-desa Wa di 墨江县，云南省"
         },
         {
-          "kegiatan": "Genderang digunakan sebagai tanda peringatan atau pemberitahuan dalam kehidupan komunitas.",
-          "daerah": "Permukiman Wa, Yunnan"
+          "kegiatan": "Warga berkumpul di rumah penyelenggara, dipimpin tokoh ritual, untuk minum 水酒, menyanyikan 司岗里 dan lagu genderang serta menari.",
+          "daerah": "Desa-desa Wa di 墨江县，云南省"
         },
         {
-          "kegiatan": "Pertunjukan musik dan kegiatan sosial dapat menyertai perayaan sesuai tradisi desa setempat.",
-          "daerah": "Komunitas Wa, Yunnan"
+          "kegiatan": "Rangkaian perayaan berlangsung sekitar 3–5 hari menurut sumber lokal; durasi dapat bervariasi menurut desa.",
+          "daerah": "Komunitas Wa di 墨江县，云南省"
         }
       ],
       "makanan_khas": [
@@ -2771,7 +2771,7 @@
         }
       ],
       "makna_filosofis": "木鼓 menjadi penghubung simbolis antara leluhur, perlindungan kampung, komunikasi, dan kehidupan bersama. Fungsi sosial genderang menunjukkan bahwa benda budaya dapat sekaligus menjadi sarana ritual dan komunikasi komunitas.",
-      "variasi_daerah": "Waktu dan bentuk kegiatan bergantung pada kalender dan kebiasaan desa Wa. Catatan bulan 格瑞月 sekitar Desember tidak boleh diubah menjadi tanggal lunar Tiongkok atau dianggap sebagai tanggal yang seragam di semua desa."
+      "variasi_daerah": "China ICH menyebut 格瑞月 yang bertepatan dengan Desember, sedangkan sumber Kabupaten Mojiang menyebut 瑞月 sekitar pertengahan Desember. Sumber lokal menggambarkan 拉木鼓节 selama 3–5 hari dengan pemulangan genderang dan ritual desa. Gunakan perincian Mojiang sebagai contoh lokal, bukan pola universal seluruh masyarakat Wa."
     },
     {
       "id": "FT-102",
@@ -3116,7 +3116,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber kalender adat mencatat dua hari perayaan terpisah, yaitu 正月初一 dan 正月十五. Karena tidak ada satu tanggal tunggal untuk keseluruhan festival, tanggal_lunar diisi null dan kedua tanggal dijelaskan secara eksplisit.",
+      "catatan": "Kalender adat China ICH mencatat dua puncak perayaan: 正月初一 sebagai 大年 dan 正月十五 sebagai 小年. Namun sumber universitas tentang adat Lahu mencatat komunitas tertentu menjalankan 大年 selama empat hari dan 小年 pada rentang hari berbeda menurut kalender Lahu. Kedua tanggal dalam kalender ICH tidak boleh dianggap sebagai jadwal seragam seluruh komunitas; tanggal_lunar tetap null untuk keseluruhan festival yang memiliki dua puncak.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 2019年民俗年历—拉祜族扩塔节: https://www.ihchina.cn/project_details/18325.html",
@@ -3163,7 +3163,7 @@
         }
       ],
       "makna_filosofis": "Pembagian tahun besar dan tahun kecil mencerminkan struktur perayaan yang khas dalam tradisi Lahu. Kegiatan saling mengunjungi meneguhkan hubungan keluarga dan komunitas pada awal tahun.",
-      "variasi_daerah": "Sumber kalender adat menyebut tahun besar sebagai tahun perempuan dan tahun kecil sebagai tahun laki-laki. Catatan ini dipertahankan sebagai keterangan sumber, bukan ditafsirkan sebagai aturan sosial yang berlaku universal bagi seluruh komunitas Lahu."
+      "variasi_daerah": "Kalender adat China ICH mencatat 大年 pada 正月初一 dan 小年 pada 正月十五 serta menyebutnya tahun perempuan dan tahun laki-laki. Sumber Southwest University mendokumentasikan jadwal lokal berbeda menurut kalender Lahu: 大年 dari hari pertama hingga keempat dan 小年 pada hari ketujuh hingga kesembilan. Variasi ini perlu dibaca menurut komunitas dan sistem kalender, bukan dipaksakan menjadi satu jadwal universal."
     },
     {
       "id": "FT-106",
