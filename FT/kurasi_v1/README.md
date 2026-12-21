@@ -292,3 +292,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber pemer
 - FT-165 千军台庄户幡会: ICH nasional dan pemerintah Mentougou mengonfirmasi prosesi pada lunar 1/15–16. Sumber pemerintah daerah 2026 memperjelas bahwa kegiatan utama berlangsung di Qianjuntai pada tanggal 15 dan Zhuanghu pada tanggal 16; uraian kandidat diperbaiki untuk menegaskan pergiliran tuan rumah.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-166–170 — 2026-12-21
+- FT-166 贵德六月庙会: ICH nasional mengonfirmasi perayaan bersama Zhou Tun dan Liu Tun pada lunar 六月十九至二十五; rentang tanggal kini dicatat langsung di field tanggal_lunar.
+- FT-167 茶园游会: ICH nasional dan pemerintah Chashan mengonfirmasi东岳庙会 komunal pada lunar 三月二十五至二十八 dengan prosesi antardesa dan rangkaian ritual.
+- FT-168 圣堂庙会: sumber ICH Suzhou memperjelas rentang tradisional 三月二十六至二十八; puncak prosesi sore 27 hingga pagi 28 dibedakan dari keseluruhan pekan kuil.
+- FT-169 天成观庙会: ICH nasional mengonfirmasi asal penghormatan kepada孙思邈 dan peralihan jadwal dari sekitar lunar 四月二十八 ke 正月十五.
+- FT-170 厂甸庙会: ICH nasional mengonfirmasi sejarah sejak masa Jiajing, penetapan jadwal 1918, jeda dan pembukaan kembali 1963, serta pemulihan 2001; urutan kronologi diperjelas.
+
+Review terarah terhadap rekaman batch 34 dan sumber ICH/pemerintah; kelima entri tetap berada dalam cakupan FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
