@@ -2453,7 +2453,7 @@
         "usaha_ketekunan"
       ],
       "tingkat": "menengah",
-      "catatan": "Penanggalan berbeda menurut lokasi dan sumber. Pemerintah Nujiang menyebut umumnya tanggal 15 bulan pertama atau tanggal 8 bulan kedua lunar; catatan pemerintah Tengchong untuk Diantan menyebut kegiatan pada tanggal 7–8 bulan kedua. Entri ini memakai tanggal lokal Diantan sebagai rujukan, bukan tanggal universal semua komunitas Lisu.",
+      "catatan": "Penanggalan berbeda menurut lokasi dan sumber. Uraian NEAC tentang Dehong/Tengchong mencatat tanggal lunar 二月十七, sedangkan pemerintah Tengchong untuk Diantan mendokumentasikan rangkaian pada 二月初七至初八. Tanggal 二月初八 pada entri ini merujuk khusus pada puncak kegiatan lokal Diantan, bukan tanggal universal semua komunitas Lisu.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 傈僳族风俗习惯: https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml; Tengchong Municipal Government, 滇滩镇农历二月初七、初八举行的刀杆节: https://www.tengchong.gov.cn/info/1015/12070.htm; Yunnan People's Congress, 非物质文化遗产如何保护？怒江州这样做: https://www.ynrd.gov.cn/html/2020/gedirenda_1026/9882.html",
@@ -2500,7 +2500,7 @@
         }
       ],
       "makna_filosofis": "Dalam pemaknaan komunitas, pertunjukan ini dapat melambangkan keberanian, ketangkasan, dan keteguhan menghadapi kesulitan. Penafsiran tersebut merupakan pembacaan budaya, bukan makna tunggal yang berlaku bagi semua kelompok.",
-      "variasi_daerah": "Sumber resmi mencatat tanggal 15 bulan pertama atau tanggal 8 bulan kedua di wilayah Nujiang, sementara Diantan, Tengchong, melaksanakan rangkaian pada tanggal 7–8 bulan kedua. Jumlah bilah, bentuk rangka, dan tata upacara juga bervariasi."
+      "variasi_daerah": "Sumber resmi berbeda dalam pencatatan tanggal: uraian NEAC menyebut 二月十七 untuk Dehong/Tengchong, sedangkan pemerintah Diantan, Tengchong, mencatat kegiatan pada 二月初七至初八. Entri ini membatasi tanggal rujukan pada praktik Diantan; bentuk pertunjukan, jumlah bilah, dan tata upacara tetap bervariasi."
     },
     {
       "id": "FT-027",
@@ -2649,7 +2649,7 @@
         "kerja"
       ],
       "tingkat": "pemula",
-      "catatan": "Sumber National Ethnic Affairs Commission menyebut sebagian wilayah Gelao merayakan 牛王节 pada 十月初一. Praktik tidak boleh digeneralisasi untuk semua orang Gelao atau semua wilayah.",
+      "catatan": "Rujukan budaya dan etnografi mendokumentasikan 牛王节 pada 十月初一 di komunitas Gelao, termasuk wilayah Renhuai dan Zunyi, Guizhou. Praktik ini tidak boleh digeneralisasi untuk semua orang Gelao atau semua wilayah.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission of China, 仡佬族风俗习惯: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml; Beijing Municipal United Front Work Department, 仡佬族: https://www.bjtzb.gov.cn/wwwroot/sdtyzx/publish/article/7/7876.shtml",
@@ -2660,19 +2660,19 @@
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Membiarkan sapi tidak bekerja pada hari perayaan.",
-          "daerah": "sebagian komunitas Gelao"
+          "daerah": "komunitas Gelao di Renhuai dan Zunyi, Guizhou; cakupan lokal"
         },
         {
           "kegiatan": "Memberi sapi pakan terbaik dan menyiapkan persembahan berupa ayam serta arak.",
-          "daerah": "sebagian komunitas Gelao"
+          "daerah": "komunitas Gelao di Renhuai dan Zunyi, Guizhou; cakupan lokal"
         },
         {
           "kegiatan": "Menggantungkan dua kue ketan pada tanduk sapi, lalu membawa sapi ke dekat air agar melihat bayangannya.",
-          "daerah": "sebagian komunitas Gelao; tata cara lokal bervariasi"
+          "daerah": "komunitas Gelao di Renhuai dan Zunyi, Guizhou; tata cara lokal bervariasi"
         },
         {
           "kegiatan": "Menghias sapi dengan kain merah atau petasan di beberapa tempat.",
-          "daerah": "variasi lokal, tidak berlaku universal"
+          "daerah": "variasi lokal pada komunitas Gelao; tidak berlaku universal"
         }
       ],
       "makanan_khas": [
@@ -2696,7 +2696,7 @@
         }
       ],
       "makna_filosofis": "Ritual ini menonjolkan rasa terima kasih kepada hewan yang menopang pekerjaan pertanian serta gagasan timbal balik antara manusia, hewan, dan alam.",
-      "variasi_daerah": "Tanggal 十月初一 tercatat pada sejumlah komunitas Gelao. Cara memberi makan, menghias, dan mempersembahkan makanan kepada sapi tidak selalu sama."
+      "variasi_daerah": "Rincian praktik yang dicatat—mengistirahatkan sapi, memberi pakan terbaik, menggantung 糍粑 pada tanduk, dan membawa sapi melihat bayangannya—didokumentasikan pada komunitas Gelao di Renhuai dan Zunyi, Guizhou. Tanggal 十月初一 dan bentuk perayaan tidak diasumsikan seragam bagi seluruh kelompok Gelao."
     },
     {
       "id": "FT-029",
@@ -2845,7 +2845,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "卡雀哇 mengikuti tradisi kalender lokal Dulong yang dahulu tidak memiliki tanggal tetap. Pemerintah Gongshan menetapkan 10 Januari pada 1991 sebagai tanggal perayaan resmi. Sumber lain menyebut praktik desa tradisional pada rentang bulan lunar kedua belas hingga Januari; tanggal_lunar tetap null karena penetapan resminya memakai kalender Masehi.",
+      "catatan": "卡雀哇 mengikuti tradisi kalender lokal Dulong yang dahulu tidak memiliki tanggal tetap, umumnya pada bulan lunar terakhir hingga awal tahun berikutnya. ICH nasional mencatat durasi 3–9 hari dan penetapan 10 Januari sebagai tanggal resmi oleh pemerintah Gongshan pada 1991. Desa-desa merayakannya secara bergiliran; tanggal_lunar tetap null karena tanggal resmi memakai kalender Masehi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Ministry of Culture and Tourism of China, 独龙族“卡雀哇节”影像志制作工作圆满完成: https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/201507/t20150727_777530.html; National Ethnic Affairs Commission, 独龙族风俗习惯: https://www.neac.gov.cn/seac/ztzl/dlz/fsxg.shtml; Yunnan Provincial Ethnic and Religious Affairs Commission, 2025独龙族“卡雀哇节”系列活动开幕: https://mzzj.yn.gov.cn/html/2025/difangdongtai_1013/4060960.html",
@@ -2896,7 +2896,7 @@
         }
       ],
       "makna_filosofis": "Perayaan ini menguatkan hubungan antarkeluarga dan antardesa, penghormatan kepada alam, serta harapan akan keselamatan dan kecukupan pangan pada tahun mendatang.",
-      "variasi_daerah": "Tanggal tradisional dipilih oleh desa dan lamanya perayaan bergantung pada persediaan makanan; sumber etnografi menyebut sekitar dua hingga lima hari. Tanggal resmi 10 Januari ditetapkan untuk menyatukan perayaan, tetapi tidak menghapus seluruh variasi praktik lokal."
+      "variasi_daerah": "Festival berlangsung pada bulan lunar terakhir hingga awal tahun berikutnya, dengan durasi 3–9 hari menurut catatan ICH nasional. Perayaan antardesa di sepanjang Lembah Dulong berlangsung bergiliran dari hulu ke hilir sehingga rangkaian seluruh kawasan dapat berlanjut sekitar satu bulan. Tanggal resmi 10 Januari tidak menghapus variasi waktu pelaksanaan antardesa."
     },
     {
       "id": "FT-031",
