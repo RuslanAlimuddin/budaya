@@ -7,8 +7,8 @@
 | Rekomendasi | Jumlah |
 |---|---:|
 | Kembalikan menjadi PERTAHANKAN di FT | 19 |
-| Tetap di luar FT karena tidak memenuhi batas festival/perayaan publik | 29 |
-| Duplikat/varian sangat mirip; jangan rilis sebagai entri terpisah | 7 |
+| Tetap di luar FT karena tidak memenuhi batas festival/perayaan publik | 28 |
+| Duplikat/varian sangat mirip; jangan rilis sebagai entri terpisah | 8 |
 | Tahan untuk bukti tambahan | 3 |
 | **Total** | **58** |
 
@@ -70,7 +70,7 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-370 | 察干苏力德祭 | Kumpulan berbagai ritual keagamaan dengan waktu, pelaksana, dan tata cara berbeda; bukan satu festival yang terdefinisi. |
 | FT-403 | 锡伯族喜利妈妈信俗 | Praktik penghormatan leluhur dan benda ritual dalam konteks keluarga/garis pewarisan; tidak ada bukti festival publik. |
 | FT-404 | 梅日更召信俗 | Kumpulan ritual kuil pada beberapa tanggal berbeda sepanjang tahun, bukan satu festival atau rangkaian perayaan yang terfokus. |
-| FT-463 | 藏族春耕仪式 | Upacara pembukaan musim tanam yang mengikuti kesiapan lahan dan hari baik; lebih tepat sebagai adat agraris, belum terbukti festival mandiri. |
+
 
 ## C. Duplikat/varian sangat mirip (7)
 
@@ -85,7 +85,7 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-442 | FT-326 澳门土地信俗 | Duplikat nama dan inti tradisi. |
 | FT-445 | FT-327 澳门哪吒信俗 | Duplikat nama dan inti tradisi. |
 
-Catatan: tabel duplikat memuat delapan ID jika FT-341 ikut dihitung; ringkasan kategori duplikat tujuh merujuk pada tujuh rekaman pasangan yang jelas berulang pada rentang FT-418–445. FT-341 adalah relasi duplikat/kemiripan tambahan dengan FT-302 dan tetap tidak boleh dirilis terpisah. Dengan demikian, jumlah keseluruhan tetap 58: 19 pertahankan + 29 keluarkan + 3 tahan + 7 duplikat pasangan + 1 duplikat tambahan FT-341.
+Catatan: jumlah keseluruhan adalah 58: 19 pertahankan + 28 keluarkan + 3 tahan + 8 duplikat/relasi sangat mirip (termasuk FT-341 terhadap FT-302).
 
 ## D. Ditahan untuk bukti tambahan (3)
 
