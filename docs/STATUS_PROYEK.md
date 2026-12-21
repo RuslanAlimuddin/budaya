@@ -222,3 +222,9 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Lima rekaman (FT-252, FT-264, FT-266, FT-267, FT-268) diselaraskan ke struktur objek `kegiatan`/ `daerah`.
 - Validasi dataset: 420 rekaman unik, cocok dengan 420 kandidat manifest; ID yang ditahan/dikeluarkan tetap tidak masuk.
 - Masih ada 26 rekaman lama FT-226–FT-270 dengan struktur kegiatan berupa string dan typo `conto例` pada FT-413. Belum dinormalisasi pada tahap ini. 332 kandidat awal belum diverifikasi per ID; dataset belum siap produksi.
+
+### Koreksi terarah lanjutan — 2026-12-21
+- 14 rekaman tambahan telah diselaraskan pada kegiatan dan variasi daerah: FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, FT-334.
+- Validasi dataset: 420 rekaman unik; 420 kandidat sesuai manifest; tidak ada duplikasi atau ID yang ditahan/dikeluarkan dalam kandidat.
+- Pekerjaan masih berupa koreksi terarah, bukan verifikasi menyeluruh seluruh klaim. Sebanyak 332 kandidat awal belum diverifikasi per ID; dataset belum siap produksi.
+
