@@ -3367,24 +3367,24 @@
       "asal_usul_legenda": "Narasi penghormatan kepada 苏十万 merupakan tradisi sejarah lokal yang dicatat pemerintah dan media Sanming. Entri ini tidak menambahkan cerita heroik atau rincian biografi yang tidak ditopang sumber.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "赛猪会",
-          "daerah": "Desa Neiyang dan Meiyang, Kecamatan Pingshan, Datian — warga membawa babi yang telah dipelihara untuk kegiatan festival."
+          "kegiatan": "Warga membawa babi yang telah dipelihara untuk ditampilkan dalam赛猪会.",
+          "daerah": "Desa Neiyang, Kecamatan Pingshan, Datian — 正月十四"
         },
         {
-          "kegiatan": "祠堂前供猪",
-          "daerah": "Tempat pemujaan keluarga Su di kawasan Pingshan, Datian — babi yang telah disiapkan dipersembahkan di depan tempat pemujaan."
+          "kegiatan": "Warga membawa babi ke 祖祠 untuk persembahan dan penghormatan kepada leluhur.",
+          "daerah": "Desa Neiyang, Kecamatan Pingshan, Datian — 正月十四"
         },
         {
-          "kegiatan": "评选猪王",
-          "daerah": "Neiyang dan Meiyang, Pingshan — babi unggulan dipilih dan diberi sebutan 猪王."
+          "kegiatan": "Babi unggulan dinilai dan dipilih sebagai 猪王.",
+          "daerah": "Desa Neiyang dan Desa Meiyang, Kecamatan Pingshan, Datian; tanggal pelaksanaan mengikuti desa masing-masing"
         },
         {
-          "kegiatan": "祭念苏十万",
-          "daerah": "Komunitas Pingshan, Datian — kegiatan dilakukan sebagai penghormatan kepada tokoh lokal 苏十万 menurut narasi setempat."
+          "kegiatan": "Warga mengadakan penghormatan kepada tokoh lokal 苏十万 menurut narasi tradisi setempat.",
+          "daerah": "Komunitas penyelenggara di Kecamatan Pingshan, Datian"
         },
         {
-          "kegiatan": "共享全猪宴",
-          "daerah": "Desa-desa penyelenggara di Pingshan, Datian — keluarga dan warga mengadakan jamuan bersama setelah rangkaian penilaian."
+          "kegiatan": "Keluarga dan warga berbagi jamuan 全猪宴 setelah rangkaian kegiatan.",
+          "daerah": "Desa penyelenggara di Kecamatan Pingshan, Datian; tanggal mengikuti pelaksanaan lokal"
         }
       ],
       "makanan_khas": [
@@ -3414,7 +3414,7 @@
         }
       ],
       "makna_filosofis": "Festival ini menggabungkan penghormatan terhadap tokoh yang dikenang masyarakat, solidaritas keluarga, dan jamuan komunal. Pemilihan 猪王 memperlihatkan bagaimana pemeliharaan ternak dapat menjadi bagian dari identitas sosial dan perayaan desa.",
-      "variasi_daerah": "Tradisi ini berada di Kabupaten Datian, terutama desa-desa di Kecamatan Pingshan. Nama 大田赛猪节 mencakup praktik lokal yang dilaksanakan di lebih dari satu desa; bentuk jamuan dan tata pelaksanaan dapat berbeda menurut komunitas penyelenggara."
+      "variasi_daerah": "Tradisi ini memiliki pelaksanaan lokal yang berbeda di Kecamatan Pingshan, Kabupaten Datian, Sanming. Sumber mencatat Desa Neiyang pada 正月十四 dan Desa Meiyang pada 农历十月廿三. Jangan menyatukan keduanya sebagai satu tanggal atau menganggap seluruh Datian mengikuti satu jadwal."
     }
   ]
 }
