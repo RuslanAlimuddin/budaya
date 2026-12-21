@@ -3205,10 +3205,22 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "家中长者带领家人向神鹰和祖先敬香祈愿（anggota keluarga dipimpin tetua untuk memberi dupa dan menyampaikan harapan kepada elang keramat serta leluhur）",
-        "准备酒、肉、豆腐等祭品（menyiapkan arak, daging, tahu, dan persembahan lain）",
-        "把糍粑放在树枝或田边供鸟取食（meletakkan kue ci ba di ranting atau tepi ladang agar dimakan burung）",
-        "鸡年举行村寨或同姓家族的大祭（pada tahun Ayam mengadakan upacara besar tingkat desa atau kelompok marga）"
+        {
+          "kegiatan": "Tetua keluarga memimpin anggota rumah tangga memberi dupa dan menyampaikan harapan kepada elang keramat serta leluhur dalam ritual keluarga tahunan.",
+          "daerah": "Rumah tangga Gelao di Desa Yaoshang, Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Keluarga menyiapkan arak, daging, tahu, dan persembahan lain untuk ritual penghormatan kepada elang keramat serta leluhur.",
+          "daerah": "Rumah tangga Gelao di Desa Yaoshang, Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Keluarga meletakkan 糍粑 pada ranting atau tepi ladang sebagai makanan bagi burung, sesuai praktik setempat.",
+          "daerah": "Rumah tangga dan lahan pertanian di Desa Yaoshang, Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Pada tahun Ayam, desa atau kelompok marga menyelenggarakan 大祭 berskala lebih besar; bentuk ini berbeda dari ritual keluarga tahunan.",
+          "daerah": "Komunitas Gelao di Desa Yaoshang, Shiqian, Guizhou"
+        }
       ],
       "makanan_khas": [
         {
