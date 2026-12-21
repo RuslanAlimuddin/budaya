@@ -192,3 +192,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Tiga entri dari kelompok bersyarat tetap ditahan (FT-109, FT-115, FT-256); FT-254 juga tetap ditahan dari rekonsiliasi 58 entri, di luar cakupan 92. FT-232 tidak dirilis sebagai festival generik. FT-376, FT-382, FT-395 hanya dipertahankan sebagai unsur festival induk.
 - Proposal belum diterapkan. Batch historis tetap arsip, 29 entri tetap di luar FT, 8 relasi/duplikat tidak dirilis terpisah. Belum ada keluaran data kurasi final.
 - Tahap berikutnya menunggu persetujuan pengguna terhadap arah patch editorial; setelah itu baru disusun keluaran kurasi baru beserta diff dan validasi.
+
+
+### Baseline kandidat kurasi FT v1 — 2026-12-21
+- Keluaran kandidat baru berada di `FT/kurasi_v1/`: 8 JSON bagian (total 420 rekaman) dan `MANIFEST_KANDIDAT_FT_V1.csv` (635 ID).
+- 420 kandidat terdiri dari 332 entri status PERTAHANKAN awal yang belum ditinjau per ID, 27 hasil review bersyarat yang masih perlu patch editorial, 20 entri yang dikembalikan ke PERTAHANKAN, dan 41 entri yang dipertahankan dengan batasan.
+- 215 ID tidak masuk kandidat: 173 belum ditinjau per ID dan tetap dikecualikan sementara dari keluaran; 29 tetap di luar FT; 8 duplikat/relasi; 4 ditahan; 1 objek generik 立春 dikeluarkan dari FT.
+- Validasi ID: 420/420 cocok dengan manifest kandidat, tanpa duplikat atau selisih; manifest mencakup 635 ID.
+- Teks rekaman belum diedit. Status ini hanya baseline kandidat untuk pemeriksaan; jangan dipakai sebagai data produksi sebelum patch editorial diterapkan dan divalidasi.
+- Batch historis, prompt resmi, master registry, dan branch `main` tetap tidak disentuh.
