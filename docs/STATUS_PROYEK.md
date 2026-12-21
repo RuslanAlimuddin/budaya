@@ -216,3 +216,9 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-376, FT-382, FT-395 tetap secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
 - Belum dilakukan penyuntingan penuh field asal-usul, adat dan kegiatan, makanan khas, dan variasi daerah; 332 kandidat awal belum ditinjau satu per satu. Dataset tetap kandidat, bukan produksi.
 - Anomali `conto例` pada FT-413 belum dinormalisasi. Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
+
+### Koreksi kegiatan dan variasi lokal kandidat FT — 2026-12-21
+- Koreksi terarah pada 15 rekaman kandidat, terutama batas peserta ritual, perbedaan praktik rumah tangga/klan, dua periode festival lokal, dan status tradisi sebagai unsur festival.
+- Lima rekaman (FT-252, FT-264, FT-266, FT-267, FT-268) diselaraskan ke struktur objek `kegiatan`/ `daerah`.
+- Validasi dataset: 420 rekaman unik, cocok dengan 420 kandidat manifest; ID yang ditahan/dikeluarkan tetap tidak masuk.
+- Masih ada 26 rekaman lama FT-226–FT-270 dengan struktur kegiatan berupa string dan typo `conto例` pada FT-413. Belum dinormalisasi pada tahap ini. 332 kandidat awal belum diverifikasi per ID; dataset belum siap produksi.
