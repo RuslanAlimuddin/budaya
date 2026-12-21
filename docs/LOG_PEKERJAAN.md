@@ -1276,3 +1276,10 @@ Perubahan kandidat hanya pada FT-032, FT-033, FT-034; FT-031 dan FT-035 tidak me
 Pemeriksaan terarah terhadap batch asli `FT/batch_08_hasil.json`, kandidat, dan sumber ICH/pemerintah. FT-036 怒族仙女节: sumber nasional dan NEAC mengonfirmasi perayaan komunitas Nu di 丙中洛乡, dimulai lunar 三月十五 selama tiga hari; tidak perlu patch. FT-037 特懋克节: ICH nasional dan ICH Yunnan mengonfirmasi struktur festival Jino serta perbedaan waktu tradisional antardesa dan jadwal modern 6–8 Februari; tidak perlu patch. FT-038 仫佬族依饭节: sumber pemerintah Guangxi dan ICH nasional berbeda dalam menyebut siklus (umumnya tiga tahunan versus tiga kali dalam sepuluh tahun); kandidat diperjelas untuk mencatat perbedaan dan menghindari generalisasi. FT-039 瑶族祝著节: tanggal lunar 五月二十九 dan cakupan komunitas Yao di kawasan Hongshui dikonfirmasi; tidak perlu patch. FT-040 毛南族分龙节: kalender 下南 (辰日 pertama setelah 夏至) dan 上南/中南 (亥日 lima hari sebelumnya) dikonfirmasi; tidak perlu patch.
 
 Perubahan kandidat hanya pada FT-038. Lima ID ditandai selesai direview di manifest. Review terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber FT-041–FT-045
+
+Pemeriksaan terarah terhadap batch asli `FT/batch_09_hasil.json`, kandidat, dan sumber ICH/pemerintah/kelembagaan. FT-041 吃新节: tanggal Anshun/Pingba/Puding (hari 辰 atau 戌 bulan ketujuh) dibedakan dari Longlin (bulan kedelapan tanggal lima belas); kandidat diperjelas. FT-042 古伦木沓节: sumber ICH menyebut musim semi, sedangkan NEAC/pemerintah Heilongjiang menyebut awal Juni untuk perayaan kontemporer; kandidat diperjelas agar kedua konteks tidak disatukan. FT-043 颁金节: maklumat 1635 pada lunar 十月十三 dibedakan dari penetapan 3 Desember pada 1989; tidak perlu patch. FT-044 瑟宾节: ICH mendukung pemilihan hari pada pertengahan–akhir bulan lunar kelima dan kegiatan komunal di Nehe; tidak perlu patch. FT-045 乌日贡节: tanggal festival sekitar lunar 五月十五 dibedakan dari大会 modern empat tahunan sejak 1997; tidak perlu patch.
+
+Perubahan kandidat hanya pada FT-041 dan FT-042. Lima ID ditandai selesai direview di manifest. Review terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
