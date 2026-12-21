@@ -471,3 +471,10 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-164 dipertahankan dengan pola satu atau dua tahun sekali, tanpa tanggal lunar tetap.
 - FT-165 diperbaiki pada urutan lokasi utama: Qianjuntai tanggal 15, Zhuanghu tanggal 16 bulan pertama lunar.
 - Total kandidat aktif tetap 421; batch historis tidak diubah.
+
+
+### Review sumber FT-166–170 — 2026-12-21
+- Kelima entri diperiksa terhadap batch 34 dan sumber ICH/pemerintah; semuanya tetap dipertahankan sebagai kandidat FT.
+- Koreksi isi: rentang lunar FT-166 dibuat eksplisit; FT-168 diperluas ke rentang tradisional 3/26–28 dengan puncak prosesi dibedakan; kronologi FT-170 diperjelas.
+- FT-167 dan FT-169 tidak memerlukan koreksi substantif selain pencatatan hasil review.
+- Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
