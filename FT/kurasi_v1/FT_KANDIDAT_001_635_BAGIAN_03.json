@@ -1544,13 +1544,13 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival berlangsung pada musim semi, mengikuti masa mekarnya peony dan kalender penyelenggara; tidak memiliki satu tanggal-hari lunar tradisional yang tetap. Edisi modern menentukan rentang tanggal Gregorian masing-masing tahun. Contohnya, edisi 2025 berlangsung 1–15 April, sedangkan masa terbaik untuk melihat bunga dapat lebih panjang. Karena tanggal berubah dan ditetapkan menurut penyelenggaraan modern, tanggal_lunar diisi null.",
+      "catatan": "Festival berlangsung pada musim semi, mengikuti masa mekarnya peony dan kalender penyelenggara; tidak memiliki satu tanggal-hari lunar tradisional yang tetap. Edisi modern menentukan rentang tanggal Gregorian masing-masing tahun. Edisi 2025 berlangsung 1–15 April dengan masa赏花 hingga 30 April; Kementerian Kebudayaan dan Pariwisata menyetujui penyelenggaraan edisi ke-43 pada 1–30 April 2026. Rentang festival dan masa puncak bunga tidak selalu sama. Karena tanggal berubah dan ditetapkan menurut penyelenggaraan modern, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "洛阳市人民政府, 洛阳市牡丹产业发展规划（2017—2025年）: https://www.ly.gov.cn/2018/01-22/73881.html ; 中国文化和旅游部, 第42届中国洛阳牡丹文化节开幕: https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202504/t20250403_959195.html ; 中国文化和旅游部, 第三十届中国洛阳牡丹文化节: https://www.mct.gov.cn/preview/special/3578/",
+      "sumber_ref": "洛阳市人民政府, 洛阳市牡丹产业发展规划（2017—2025年）: https://www.ly.gov.cn/2018/01-22/73881.html ; 中国文化和旅游部, 第42届中国洛阳牡丹文化节开幕: https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202504/t20250403_959195.html ; 中国文化和旅游部, 第三十届中国洛阳牡丹文化节: https://www.mct.gov.cn/preview/special/3578/ ; 中国文化和旅游部, 同意备案河南省第43届中国洛阳牡丹文化节（2026年4月1日至30日）: https://www.mct.gov.cn/whzx/zxgz/jqhdgl/202512/t20251208_963606.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Umumnya musim semi, terutama sekitar April; tanggal resmi dan masa puncak bunga berubah menurut tahun dan kondisi mekarnya peony.",
+      "tanggal_masehi_kira_kira": "Umumnya musim semi, terutama April; misalnya edisi 2025 berlangsung 1–15 April dengan masa赏花 hingga 30 April, sedangkan edisi 2026 dijadwalkan 1–30 April. Tanggal dan puncak mekar berubah menurut tahun.",
       "asal_usul_legenda": "Peony memiliki banyak kisah dan simbolisme dalam sastra serta seni Tiongkok. Kisah-kisah populer tentang peony dicatat sebagai tradisi budaya, bukan sebagai penjelasan botani atau fakta sejarah yang pasti.",
       "adat_dan_kegiatan": [
         {
@@ -1895,7 +1895,7 @@
       "pinyin": "bái yún guàn miào huì",
       "arti_harfiah": "Pasar dan Perayaan Kuil Baiyun",
       "makna": "Perayaan Tahun Baru Imlek di Baiyun Temple, Beijing, yang memadukan ziarah Tao, doa, kegiatan pasar, makanan, mainan, dan pertunjukan kelompok seni rakyat. Tradisi terkenalnya meliputi会神仙, 顺星, 打金钱眼, dan摸石猴.",
-      "asal_usul": "Baiyun Temple memiliki sejarah panjang sebagai pusat Taoisme Quanzhen di Beijing. Kegiatan庙会 pada masa Ming dan Qing menjadi bagian dari kebiasaan Tahun Baru masyarakat kota. Perayaan lama sempat terhenti pada awal masa Republik Rakyat Tiongkok; kegiatan春节民俗庙会 kemudian dipulihkan pada 1987, termasuk tradisi menunggang keledai kecil.",
+      "asal_usul": "白云观长期是北京全真道的重要中心。明清时期，正月庙会逐渐形成，包含进香、会神仙、顺星、打金钱眼、摸石猴及民间花会表演。1949年后，传统庙会一度停止。1987年春节期间，白云观获准恢复春节民俗庙会；研究资料指出，恢复初期的庙会仅延续至正月初五、初六，而正月十八、十九的会神仙、燕九等活动由白云观另行举办，因此不能将1987年理解为旧日全部庙会形态一次性完整恢复。",
       "contoh": [
         {
           "hanzi": "白云观庙会在春节期间举行。",
@@ -1936,10 +1936,10 @@
         "waktu"
       ],
       "tingkat": "menengah",
-      "catatan": "Periode庙会 tradisional dibuka dari正月初一 hingga正月十九, yaitu tanggal 1 sampai 19 bulan pertama kalender lunar. Periode ini merupakan rentang kegiatan, bukan satu tanggal-hari tunggal; karena itu tanggal_lunar diisi null. Jadwal operasional kontemporer dapat berubah dan perlu dibedakan dari pola tradisional.",
+      "catatan": "传统庙会的记载范围为正月初一至正月十九，十九日为燕九节，十八日夜至十九日的会神仙活动尤为重要。此为传统节期范围，并非每年现代活动均完整照旧举行；现代开放和活动安排应以当年主办方公告为准。因此 tanggal_lunar 不填单一日期。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "北京文旅全球合作伙伴资源对接, 白云观庙会: https://productcatalogue.traveltrade.visitbeijing.com.cn/product/info/943ffbb ; 首都之窗／北京文旅, 白云观庙会: https://s.visitbeijing.com.cn/attraction/118087 ; 道教文化中心資料庫, 北京白云观: https://zh.daoinfo.org/index.php?title=%E5%8C%97%E4%BA%AC%E7%99%BD%E9%9B%B2%E8%A7%80&variant=zh-hans",
+      "sumber_ref": "北京文旅全球合作伙伴资源对接, 白云观庙会: https://productcatalogue.traveltrade.visitbeijing.com.cn/product/info/943ffbb ; 首都之窗／北京文旅, 白云观庙会: https://s.visitbeijing.com.cn/attraction/118087 ; 道教文化中心資料庫, 北京白云观: https://zh.daoinfo.org/index.php?title=%E5%8C%97%E4%BA%AC%E7%99%BD%E9%9B%B2%E8%A7%80&variant=zh-hans ; 中国人民大学清史研究所, 京都庙会风俗源流纵览（白云观庙会恢复情况）: https://iqh.ruc.edu.cn/old/qdhjylyjzx/xszl/lswh/8915d2d02a514215a82d1358be34b7b8.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Secara tradisional berlangsung dari hari pertama hingga hari kesembilan belas bulan pertama lunar; tanggal Gregorian berubah setiap tahun. Jadwal modern dapat berbeda.",
