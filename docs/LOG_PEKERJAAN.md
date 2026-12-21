@@ -1157,3 +1157,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Rekomendasi hasil review: 20 kembali menjadi kandidat PERTAHANKAN; 29 tetap di luar FT; 8 tidak dirilis terpisah karena duplikasi/relasi sangat mirip; FT-254 ditahan untuk bukti tambahan.
 - Manifest mempertahankan kolom keputusan awal register sebagai jejak audit dan mencatat hasil review pada proposed_action serta source_record_review; tidak mengganti klasifikasi historis register.
 - Tidak ada batch historis, prompt resmi, master registry, atau branch main yang diubah. Tidak ada keluaran data kurasi yang diterapkan.
+
+
+## 2026-12-21 — Penyusunan usulan patch kurasi 92 entri FT
+- Membuat `FT/USULAN_PATCH_KURASI_FT_92_ENTRI.md` sebagai dokumen usulan editorial untuk 31 entri PERTAHANKAN bersyarat, 20 entri yang dikembalikan ke PERTAHANKAN, dan 41 entri PERTAHANKAN sementara.
+- Dokumen memuat instruksi per ID, pembatasan wilayah/komunitas, konteks festival induk, tiga entri bersyarat yang tetap ditahan (FT-109, FT-115, FT-256), serta FT-232 yang tidak sesuai sebagai objek festival generik.
+- Addendum menjelaskan FT-254 tetap ditahan dari review 58 entri, di luar 92 entri utama; 29 entri tetap di luar FT dan 8 tidak dirilis terpisah karena duplikasi/relasi.
+- Proposal hanya untuk keluaran kurasi baru. Tidak ada batch historis, manifest, prompt resmi, master registry, repo aplikasi, atau branch `main` yang diubah. Belum ada data kurasi yang diterapkan.
+- Langkah berikutnya: minta persetujuan pengguna atas usulan editorial ini; setelah disetujui, siapkan keluaran kurasi terpisah dan diff untuk pemeriksaan, bukan menimpa batch historis.
