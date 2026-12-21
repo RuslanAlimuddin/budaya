@@ -400,3 +400,11 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - Hasil: FT-106, FT-107, FT-108, FT-110 dipertahankan; FT-109 tetap ditahan pending bukti tambahan.
 - Patch isi: FT-106 diperjelas pada tanggal kalender Tibet; FT-108 ditambah detail persembahan dan pertemuan burung; FT-110 membedakan masa retret biara dari festival rakyat. FT-107 tidak memerlukan patch isi.
 - Manifest mencatat empat review selesai; status tahan FT-109 tidak diubah. Jumlah kandidat aktif tetap 421.
+
+
+## Review FT-111–115 — 2026-12-21
+- FT-111 dan FT-114: hasil review bersyarat terdahulu telah direkonsiliasi dengan isi kandidat yang sudah diperbaiki.
+- FT-112: diperiksa dan dipertahankan; lokasi pertemuan, kalender, dan legenda asal-usul diperjelas.
+- FT-113: tetap di luar FT.
+- FT-115: tetap ditahan karena belum ada bukti struktur festival komunal.
+- Jumlah kandidat aktif tidak berubah: 421.
