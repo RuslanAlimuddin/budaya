@@ -368,3 +368,11 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-084: Tujia Nian sehari sebelum Tahun Baru Han; 腊月廿九/廿八 mengikuti panjang bulan, dan skala 摆手 berbeda antardesa; tidak perlu patch JSON.
 - FT-085: bukti Gelao dan Mulao sama-sama ditemukan; hubungan tradisi serta lokasi Gelao belum cukup jelas. Status diubah menjadi DITAHAN_BUKTI_TAMBAHAN dan tetap tidak masuk kandidat. Kesimpulan lama bahwa atribusi Gelao pasti salah ditarik kembali.
 - Tidak ada perubahan JSON kandidat; jumlah kandidat tetap 420. Pemeriksaan bersifat terarah.
+
+### Review sumber FT-086–FT-090 — 2026-12-21
+- FT-086: patch cakupan terdahulu direkonsiliasi; perayaan komunal dibedakan dari kerja pertanian rutin.
+- FT-087: rentang 六月十七至二十五 dikonfirmasi; batas peserta ritual inti (laki-laki dan perempuan muda belum menikah) ditambahkan.
+- FT-088: tanggal 十月十六 dikonfirmasi; 大歌堂 (3 hari, tiap 3/5 tahun) dibedakan dari 小歌堂 (1 hari, tiap 2/3 tahun).
+- FT-089: rangkaian 坡会 Rongshui 正月初三至十七 dikonfirmasi; tidak perlu patch.
+- FT-090: 三月初三 dikonfirmasi; pusat tradisi di Changjiang/Dongfang dibedakan dari lokasi proyek ICH Wuzhishan.
+- Perubahan JSON pada FT-087, FT-088, FT-090; dataset tetap 420 kandidat. Pemeriksaan terarah.
