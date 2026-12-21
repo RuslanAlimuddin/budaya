@@ -1,7 +1,7 @@
 # Kandidat data kurasi FT v1
 
 **Status: kandidat kerja, bukan rilis produksi.**  
-**Sumber:** batch FT historis 001–127 dan manifest kurasi yang dibekukan pada blob SHA `29b8e4cdc98af54e6e693a911a9bb061c0b562d9`.  
+**Sumber:** batch FT historis dan manifest kurasi untuk rentang FT-001–635 pada branch kerja ini.  
 **Branch kerja:** `audit-bagian3-v1.6-penanggalan-festival`.
 
 ## Isi
@@ -12,13 +12,15 @@
 ## Komposisi
 
 - 332 entri dari keputusan awal PERTAHANKAN; belum diverifikasi satu per satu.
-- 27 entri hasil review bersyarat yang dipertahankan setelah catatan editorial cakupan diterapkan.
+- 27 entri berstatus PERTAHANKAN bersyarat (26 memerlukan/pernah memerlukan pembatasan editorial; satu telah dipertahankan sesuai cakupan).
 - 20 entri yang dikembalikan ke PERTAHANKAN setelah review, dengan catatan editorial.
 - 41 entri hasil review yang dipertahankan dengan pembatasan cakupan.
+- 1 entri yang semula berkeputusan KELUARKAN dikembalikan ke FT setelah review sumber.
 - Total kandidat: **421 rekaman**.
 
 Tidak masuk kandidat:
-- 173 entri dengan keputusan register KELUARKAN yang belum ditinjau per ID.
+- 170 entri dengan keputusan register KELUARKAN yang belum ditinjau per ID.
+- 2 entri berkeputusan KELUARKAN tetap di luar keluaran FT setelah review.
 - 29 entri yang tetap di luar FT setelah review.
 - 8 entri duplikat/relasi yang tidak dirilis terpisah.
 - 4 entri ditahan: FT-109, FT-115, FT-256, FT-254.
