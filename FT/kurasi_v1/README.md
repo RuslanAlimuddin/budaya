@@ -282,3 +282,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/p
 - FT-160 白云观庙会: sumber pariwisata Beijing mendukung rentang tradisional正月初一至十九 dan kegiatan khas庙会. Kajian akademik memperjelas bahwa pemulihan 1987 pada awalnya hanya sampai正月初五/初六; kegiatan会神仙/燕九 diselenggarakan terpisah, sehingga narasi pemulihan penuh dikoreksi.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber pemerintah/akademis, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-161–165 — 2026-12-21
+- FT-161 蒲县朝山会: ICH nasional mengonfirmasi ziarah tahunan ke Dongshen Mountain pada lunar 3/28, prasasti 1504, empat kelompok祭醮, dan pembiayaan/organisasi warga. Kandidat sesuai.
+- FT-162 泰伯庙会: ICH nasional dan Arsip/Sejarah Wuxi mengonfirmasi perayaan lunar 1/9, pendirian kuil pada 154 M, serta perpaduan祭祀 dan pasar tradisional节场. Kandidat sesuai.
+- FT-163 宝顶架香庙会: ICH nasional mengonfirmasi tradisi sejak Song Selatan, masa tradisional 40–50 hari di sekitar lunar 2/19, dan kegiatan modern umumnya 3–7 hari. Hasil review bersyarat sebelumnya direkonsiliasi; entri dipertahankan sebagai pekan ziarah publik yang terorganisasi.
+- FT-164 丰都庙会: ICH nasional mengonfirmasi asal dari名山香会, pemulihan penyelenggaraan pada Maret 1988, serta pola satu atau dua tahun sekali sesudahnya. Kandidat tidak menetapkan tanggal lunar tetap.
+- FT-165 千军台庄户幡会: ICH nasional dan pemerintah Mentougou mengonfirmasi prosesi pada lunar 1/15–16. Sumber pemerintah daerah 2026 memperjelas bahwa kegiatan utama berlangsung di Qianjuntai pada tanggal 15 dan Zhuanghu pada tanggal 16; uraian kandidat diperbaiki untuk menegaskan pergiliran tuan rumah.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
