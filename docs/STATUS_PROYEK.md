@@ -290,7 +290,7 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 ### Review sumber FT-041–FT-045 — 2026-12-21
 - FT-041: variasi tanggal 吃新节 di Anshun/Pingba/Puding dan Longlin diperjelas.
 - FT-042: perbedaan sumber tentang musim semi dan awal Juni dibedakan sebagai konteks tradisional dan kontemporer.
-- FT-043: tanggal historis lunar 十月十三 dibedakan dari tanggal peringatan modern 3 Desember.
+- FT-043: maklumat 1635 pada lunar 十月十三 dibedakan dari penetapan 3 Desember sebagai peringatan modern pada 1989; asal-usul kandidat dikoreksi.
 - FT-044: tanggal pilihan pertengahan–akhir bulan lunar kelima dan cakupan Nehe dikonfirmasi.
 - FT-045: hari festival sekitar lunar 五月十五 dibedakan dari 乌日贡大会 modern yang berlangsung bergilir empat tahunan.
 - Hanya FT-041 dan FT-042 menerima koreksi editorial. Kelima ID selesai direview; dataset kandidat tetap 420 entri dan bukan rilis produksi.
