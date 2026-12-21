@@ -305,3 +305,13 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-050: pemulihan 2017 dan jadwal minggu kedua Juni di Minghua, Sunan dikonfirmasi.
 - Hanya FT-047 menerima koreksi editorial; seluruh lima ID selesai direview.
 - Pemeriksaan sumber terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber FT-051–FT-055 — 2026-12-21
+- FT-051: cakupan 侬峒节 berbasis 峒, musim semi/gugur, dan variasi jadwal dikonfirmasi.
+- FT-052: cakupan komunitas Miao Xiushan serta aturan 羊马节 pada hari 午/未 setelah 报菜节 dikonfirmasi.
+- FT-053: awal hari ketujuh setelah Qingming dan durasi tiga hari dikonfirmasi.
+- FT-054: perbedaan penjelasan asal-usul 撒班 pada sumber nasional dan dokumen perluasan Qitai dinyatakan secara eksplisit; kandidat dikoreksi.
+- FT-055: lokasi Gyantse dan periode 藏历四月十日至二十八日 dikonfirmasi.
+- Hanya FT-054 menerima koreksi editorial; seluruh lima ID selesai direview.
+- Pemeriksaan sumber terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
