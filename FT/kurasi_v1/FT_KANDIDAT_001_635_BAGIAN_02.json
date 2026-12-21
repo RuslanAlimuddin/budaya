@@ -2534,20 +2534,20 @@
       "asal_usul_legenda": "Pemerintah daerah mencatat kisah lokal yang mengaitkan ritual 拉则 dengan tradisi penghormatan kepada Gesar. Kisah tersebut disajikan sebagai penjelasan tradisi Ruoergai, bukan sejarah yang berlaku bagi semua komunitas Tibet.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga berkuda menuju tempat persembahan di puncak bukit dan menyiapkan panah berwarna.",
-          "daerah": "农区及牧区，若尔盖县，四川省"
+          "kegiatan": "Peserta laki-laki dari komunitas agraris atau pastoral berkuda menuju tempat persembahan di puncak bukit dan menyiapkan panah berwarna.",
+          "daerah": "Komunitas agraris dan pastoral di Ruoergai, Sichuan"
         },
         {
-          "kegiatan": "Ranting cemara dibakar sebagai 煨桑 untuk mempersembahkan asap kepada dewa gunung.",
-          "daerah": "各村寨，若尔盖县，四川省"
+          "kegiatan": "Peserta laki-laki membakar ranting cemara sebagai 煨桑 untuk mempersembahkan asap kepada dewa gunung.",
+          "daerah": "Desa-desa di Ruoergai, Sichuan"
         },
         {
-          "kegiatan": "Panah baru ditancapkan pada susunan 拉则 dan kertas 龙达 disebarkan.",
-          "daerah": "各村寨，若尔盖县，四川省"
+          "kegiatan": "Peserta laki-laki menancapkan panah baru pada susunan 拉则 dan menyebarkan kertas 龙达 sebagai bagian ritual.",
+          "daerah": "Komunitas Tibet di Ruoergai, Sichuan"
         },
         {
-          "kegiatan": "Sebagian komunitas melanjutkan kegiatan dengan pacuan kuda, menembak, dan gulat.",
-          "daerah": "若尔盖县，四川省"
+          "kegiatan": "Sebagian komunitas menyelenggarakan kegiatan komunal pendamping seperti pacuan kuda, menembak, dan gulat.",
+          "daerah": "Sebagian komunitas di Ruoergai; bentuk kegiatan bervariasi"
         }
       ],
       "makanan_khas": [
@@ -2571,7 +2571,7 @@
         }
       ],
       "makna_filosofis": "Ritual mencerminkan hubungan spiritual masyarakat dengan gunung dan harapan akan keselamatan komunitas. Penjelasan harus tetap deskriptif terhadap keyakinan lokal, bukan menyatakan klaim keagamaan sebagai fakta empiris.",
-      "variasi_daerah": "Di Ruoergai, komunitas agraris memilih tanggal 6 bulan keempat atau 4 bulan kelima kalender Tibet, sedangkan komunitas pastoral memilih tanggal 15 bulan keenam. Setiap desa dan kelompok kekerabatan dapat memiliki tempat ritual sendiri."
+      "variasi_daerah": "Di Ruoergai, komunitas agraris memilih tanggal 6 bulan keempat atau 4 bulan kelima kalender Tibet, sedangkan komunitas pastoral memilih tanggal 15 bulan keenam. Setiap desa dan kelompok kekerabatan dapat memiliki tempat ritual sendiri. Sumber menyebut ritual inti 桑祭 diikuti laki-laki; perempuan tidak mengikuti bagian ritual inti tersebut. Kegiatan komunal pendamping dapat berbeda menurut komunitas."
     },
     {
       "id": "FT-101",
@@ -3714,12 +3714,12 @@
           "daerah": "Komunitas Gelao di Liuzhi, Guizhou"
         },
         {
-          "kegiatan": "Warga mengadakan persembahan dan doa untuk keselamatan desa serta cuaca yang baik.",
-          "daerah": "Wilayah Gelao di Liuzhi dan kawasan Guizhou lainnya yang mempertahankan tradisi"
+          "kegiatan": "Peserta laki-laki mengadakan persembahan dan doa untuk keselamatan desa serta cuaca yang baik.",
+          "daerah": "Komunitas Gelao di Liuzhi yang mempertahankan tradisi"
         },
         {
-          "kegiatan": "Warga berkumpul sebagai satu komunitas desa; tata upacara berbeda menurut tempat.",
-          "daerah": "Desa-desa Gelao di Guizhou, dengan pengecualian lokal yang tercatat"
+          "kegiatan": "Warga desa berkumpul sebagai komunitas; peserta dan tata upacara mengikuti aturan lokal, dengan keterlibatan ritual inti yang umumnya terbatas pada laki-laki.",
+          "daerah": "Desa-desa Gelao yang terdokumentasi di Guizhou; terdapat pengecualian lokal"
         },
         {
           "kegiatan": "Di beberapa komunitas, tari 祭山神舞 menjadi bagian dari ekspresi budaya terkait penghormatan gunung.",
@@ -3747,7 +3747,7 @@
         }
       ],
       "makna_filosofis": "Ritual ini mencerminkan ketergantungan masyarakat pegunungan pada alam dan penghormatan terhadap ruang hidup bersama. Penghormatan kepada gunung juga dapat berfungsi sebagai pengingat untuk menjaga hutan, sumber air, dan keselamatan komunitas.",
-      "variasi_daerah": "Komisi Urusan Etnis Nasional menyebut bahwa sebagian besar komunitas Gelao menjalankan tradisi ini, tetapi Guanling dan Qinglong merupakan pengecualian. Tata cara, peserta, dan unsur tari berbeda menurut desa."
+      "variasi_daerah": "Komisi Urusan Etnis Nasional menyebut tradisi ini dijalankan oleh banyak komunitas Gelao, tetapi Guanling dan Qinglong merupakan pengecualian. Tata cara dan peserta berbeda menurut desa; sumber menyebut keterlibatan laki-laki dalam ritual inti. Jangan menggeneralisasi jadwal, peserta, atau unsur tari kepada seluruh masyarakat Gelao."
     },
     {
       "id": "FT-116",
@@ -4200,20 +4200,12 @@
       "asal_usul_legenda": "Kisah asal-usul lokal menceritakan leluhur Gelao yang bermigrasi dari Guizhou ke Longlin. Pemimpin rombongan membawa papan arwah leluhur dan kemudian menemukan pohon qinggang tua yang kokoh untuk menyimpannya. Sejak itu pohon tersebut dipandang sebagai pohon leluhur. Kisah ini dicatat sebagai tradisi asal-usul komunitas Longlin.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Keluarga membawa nasi ketan, arak beras, daging matang, kertas merah, dan petasan untuk menghormati pohon di sekitar rumah dan desa.",
-          "daerah": "Longlin, Guangxi, pada正月十四"
+          "kegiatan": "Perwakilan keluarga atau anggota kelompok klan berkumpul untuk menghormati 祖宗树, pohon leluhur yang dihormati bersama.",
+          "daerah": "Mojicun, Dashuijing, Longlin, Guangxi, pada 八月十五"
         },
         {
-          "kegiatan": "Warga memberi persembahan pada pohon buah dan pohon besar, lalu membersihkan rumput serta menambah tanah di sekitarnya.",
-          "daerah": "Rumah dan desa komunitas Gelao di Longlin"
-        },
-        {
-          "kegiatan": "Perwakilan keluarga berkumpul di pohon qinggang yang dihormati sebagai pohon leluhur.",
-          "daerah": "Mojicun, Dashuijing, Longlin, Guangxi, pada八月十五"
-        },
-        {
-          "kegiatan": "Tetua atau pemimpin ritual memimpin penghormatan leluhur dan mengingatkan warga menjaga hutan.",
-          "daerah": "Komunitas Gelao di Longlin, Guangxi"
+          "kegiatan": "Tetua atau pemimpin ritual memimpin penghormatan kepada pohon leluhur dan mengingatkan anggota komunitas menjaga pepohonan serta kawasan hutan.",
+          "daerah": "Komunitas Gelao di Longlin yang menjalankan penghormatan klan pada bulan kedelapan lunar"
         }
       ],
       "makanan_khas": [
@@ -4237,7 +4229,7 @@
         }
       ],
       "makna_filosofis": "Pohon leluhur menghubungkan penghormatan kepada orang terdahulu dengan perlindungan alam. Kegiatan membersihkan dan merawat pohon mengubah penghormatan simbolis menjadi tindakan nyata menjaga lingkungan dan ruang hidup bersama.",
-      "variasi_daerah": "Sumber utama membahas tradisi Gelao di Longlin, Guangxi. Tanggal dan tata cara berbeda dari praktik penghormatan pohon yang mungkin dijumpai pada komunitas lain; jangan menyamakan semua祭树 atau拜树 menjadi satu festival."
+      "variasi_daerah": "Entri ini hanya mempertahankan bentuk komunal/klan yang terdokumentasi di Mojicun, Dashuijing, Longlin, Guangxi, pada 八月十五. Praktik penghormatan pohon keluarga pada 正月十四 merupakan kegiatan rumah tangga yang berbeda dan tidak digabungkan sebagai objek festival dalam entri ini. Tradisi拜树 lain di komunitas berbeda tidak otomatis identik."
     },
     {
       "id": "FT-121",
@@ -5278,20 +5270,20 @@
       "asal_usul_legenda": "Cerita asal-usul berbeda menurut desa. Sebagian tradisi lisan mengisahkan roh atau pasangan yang meninggal di hutan dan kemudian dihormati sebagai pelindung. Entri ini tidak mengangkat satu cerita tersebut sebagai asal-usul universal.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pemuka ritual毕摩 memimpin doa dan persembahan kepada密枝神 di kawasan hutan suci.",
-          "daerah": "Desa-desa Yi Sani di Qiu bei, Wenshan, Yunnan"
+          "kegiatan": "Pada ritual inti, pemuka ritual 毕摩 memimpin doa dan persembahan kepada 密枝神 di kawasan hutan suci; akses ke ritual inti mengikuti aturan komunitas dan tidak terbuka bagi semua pengunjung.",
+          "daerah": "Komunitas Yi Sani yang mempertahankan 密枝林; aturan peserta berbeda menurut desa"
         },
         {
-          "kegiatan": "Dalam sejumlah komunitas, simbol pelindung desa yang disebut石娃娃 dikeluarkan dari tempat penyimpanan, dibersihkan, diberi persembahan, lalu dikembalikan.",
-          "daerah": "Sebagian desa Sani di Qiu bei dan Shilin"
+          "kegiatan": "Dalam sejumlah komunitas, simbol pelindung desa yang disebut 石娃娃 dikeluarkan dari tempat penyimpanan, dibersihkan, diberi persembahan, lalu dikembalikan.",
+          "daerah": "Sebagian desa Sani di Qiubei dan Shilin"
         },
         {
-          "kegiatan": "Warga menjaga密枝林 dan mematuhi larangan merusak pohon, tumbuhan, atau satwa di kawasan keramat.",
+          "kegiatan": "Warga menjaga 密枝林 dan mematuhi larangan merusak pohon, tumbuhan, atau satwa di kawasan keramat.",
           "daerah": "Desa Sani yang mempertahankan kawasan hutan Mizhi"
         },
         {
-          "kegiatan": "Di beberapa lokasi, perayaan masa kini dilengkapi arak-arakan, nyanyian, tarian, tarik tambang, gulat, dan lomba olahraga.",
-          "daerah": "Desa Xianrendong, Shuanglongying, Qiu bei"
+          "kegiatan": "Pada perayaan publik di Xianrendong, warga mengikuti arak-arakan, nyanyian, tarian, tarik tambang, gulat, dan kegiatan olahraga.",
+          "daerah": "Desa Xianrendong, Shuanglongying, Qiubei"
         }
       ],
       "makanan_khas": [
@@ -5315,7 +5307,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan leluhur, perlindungan komunitas, dan pemeliharaan lingkungan. Larangan merusak hutan suci berfungsi sebagai norma adat yang menjaga ruang alam bersama.",
-      "variasi_daerah": "Tanggal, susunan ritual, dan simbol pelindung berbeda antardesa. Bentuk di Qiu bei dan Shilin tidak boleh dianggap identik; beberapa rincian ritual bersifat sakral dan tidak selalu dibuka untuk publik."
+      "variasi_daerah": "Tanggal, susunan ritual, dan simbol pelindung berbeda antardesa. Bentuk di Qiubei dan Shilin tidak boleh dianggap identik. Festival publik desa Sani di Xianrendong perlu dibedakan dari ritual inti di 密枝林; sejumlah bagian ritual bersifat sakral dan memiliki pembatasan peserta."
     },
     {
       "id": "FT-133",
