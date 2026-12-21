@@ -2240,19 +2240,19 @@
       "asal_usul_legenda": "Penghormatan kepada Guanyin merupakan praktik keagamaan umat Buddha. Entri ini menjelaskan sejarah dan bentuk ziarah secara deskriptif tanpa menilai klaim spiritual sebagai fakta empiris.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Rombongan架香 berangkat dengan susunan pembawa panji, genderang, payung, lampion, dan perlengkapan persembahan.",
+          "kegiatan": "Rombongan 架香 berangkat menuju Baodingshan dengan panji, genderang, payung, lampion, dan perlengkapan persembahan.",
           "daerah": "Rute ziarah menuju Baodingshan, Dazu, Chongqing"
         },
         {
-          "kegiatan": "Peziarah mengunjungi kuil, aula, dan ceruk pahatan batu untuk memberi penghormatan.",
-          "daerah": "Dazu Rock Carvings, Baodingshan dan kawasan kuil sekitarnya"
+          "kegiatan": "Peziarah mengunjungi kuil, aula, dan situs pahatan batu untuk berdoa serta memberi penghormatan.",
+          "daerah": "Baodingshan dan kawasan kuil Dazu, Chongqing"
         },
         {
-          "kegiatan": "Kelompok ziarah dipimpin引香师 yang mengatur perjalanan dan tata urutan rombongan.",
+          "kegiatan": "引香师 memimpin rombongan dan mengatur urutan perjalanan ziarah.",
           "daerah": "Jalur ziarah dan kompleks Baodingshan"
         },
         {
-          "kegiatan": "Kegiatan keagamaan di kuil berjalan berdampingan dengan perdagangan, hiburan, dan pertemuan masyarakat.",
+          "kegiatan": "Kegiatan keagamaan berjalan berdampingan dengan pasar, hiburan, dan pertemuan masyarakat selama pekan kuil.",
           "daerah": "Kawasan Baodingshan, Dazu"
         }
       ],
@@ -2277,7 +2277,7 @@
         }
       ],
       "makna_filosofis": "Rombongan ziarah menonjolkan disiplin kolektif, solidaritas, dan pertukaran antardaerah. Tradisi ini juga memperlihatkan hubungan antara situs keagamaan, seni pahat, dan kehidupan sosial masyarakat.",
-      "variasi_daerah": "Khusus架香庙会 di Baodingshan, Dazu. Tidak sama dengan丰都庙会 di wilayah Chongqing yang memiliki sejarah dan pusat ritual berbeda."
+      "variasi_daerah": "Khusus 架香庙会 di Baodingshan, Dazu, Chongqing. Perayaan modern umumnya berlangsung sekitar tiga sampai tujuh hari, sedangkan catatan tradisional menyebut periode yang jauh lebih panjang di sekitar 二月十九. Jangan disamakan dengan 丰都庙会 atau pekan kuil lain di Chongqing."
     },
     {
       "id": "FT-164",
@@ -3117,19 +3117,19 @@
       "asal_usul_legenda": "Kegiatan ini berakar pada praktik Buddhis di Guiyuan Temple. Harapan memperoleh ketenteraman dan keberkahan pada awal tahun dijelaskan sebagai keyakinan pengunjung, bukan jaminan hasil tertentu.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Peziarah mengunjungi Guiyuan Temple untuk berdoa dan menyampaikan harapan pada awal tahun.",
+          "kegiatan": "Peziarah mengunjungi Guiyuan Temple untuk berdoa dan menyampaikan harapan selama musim Tahun Baru Imlek.",
+          "daerah": "Guiyuan Temple, Hanyang, Wuhan, Hubei"
+        },
+        {
+          "kegiatan": "Kunjungan mencapai puncak pada 正月初九; hari puncak ini tidak berarti seluruh periode kunjungan hanya berlangsung satu hari.",
           "daerah": "Guiyuan Temple, Hanyang, Wuhan"
         },
         {
-          "kegiatan": "Kunjungan mencapai puncak pada hari kesembilan bulan pertama lunar.",
-          "daerah": "Guiyuan Temple, Hanyang"
-        },
-        {
-          "kegiatan": "Kegiatan keagamaan dan adat Tahun Baru berlangsung berdampingan dengan kunjungan keluarga.",
+          "kegiatan": "Kunjungan ke kuil berlangsung berdampingan dengan kegiatan sosial dan kunjungan keluarga pada musim perayaan.",
           "daerah": "Hanyang, Wuhan"
         },
         {
-          "kegiatan": "Kawasan sekitar kuil menjadi ruang pertemuan warga dan pengunjung selama musim perayaan.",
+          "kegiatan": "Kawasan sekitar kuil menjadi ruang pertemuan warga dan pengunjung selama periode Tahun Baru.",
           "daerah": "Hanyang, Wuhan"
         }
       ],
@@ -3154,7 +3154,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini memperlihatkan hubungan antara penghormatan kepada tokoh atau figur keagamaan, organisasi komunitas, dan pelestarian seni rakyat. Kegiatan bersama memperkuat ingatan sejarah lokal serta identitas masyarakat tanpa harus menganggap semua praktiknya berlaku di wilayah lain.",
-      "variasi_daerah": "Praktik ini khusus terkait Hanyang, Wuhan, Hubei. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok; jangan menggeneralisasikannya."
+      "variasi_daerah": "Tradisi ini khusus terkait Guiyuan Temple di Hanyang, Wuhan. Periode kunjungan berlangsung sekitar Tahun Baru Imlek, sedangkan 正月初九 merupakan hari puncak. Jadwal, tokoh yang dihormati, dan bentuk prosesi berbeda dari pekan kuil lain di Tiongkok."
     },
     {
       "id": "FT-173",
@@ -3901,19 +3901,19 @@
       "asal_usul_legenda": "Sun Simiao dikenal dalam sejarah pengobatan Tiongkok dan kemudian dihormati masyarakat sebagai Yaowang. Kepercayaan bahwa penghormatan dapat membawa perlindungan atau kesehatan merupakan keyakinan populer, bukan pengganti perawatan medis.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Peziarah melakukan 朝山, perjalanan mendaki menuju tempat penghormatan Yaowang.",
+          "kegiatan": "Peziarah melakukan 朝山, perjalanan menuju tempat penghormatan Yaowang.",
           "daerah": "Yaowang Mountain, Yaozhou, Tongchuan, Shaanxi"
         },
         {
-          "kegiatan": "Warga memberikan penghormatan kepada Sun Simiao sebagai tokoh pengobatan.",
+          "kegiatan": "Warga dan peziarah memberikan penghormatan kepada Sun Simiao sebagai tokoh yang dihormati sebagai Yaowang.",
           "daerah": "Kuil dan situs peringatan Sun Simiao, Yaowang Mountain"
         },
         {
-          "kegiatan": "Kelompok seni rakyat menampilkan genderang, barongsai, dan tari naga.",
+          "kegiatan": "Kelompok seni rakyat menampilkan genderang, barongsai, dan tari naga selama pekan kuil.",
           "daerah": "Kawasan pekan kuil Yaowang Mountain, Tongchuan"
         },
         {
-          "kegiatan": "Pertunjukan rakyat dan kegiatan sosial berlangsung pada hari-hari utama pekan kuil.",
+          "kegiatan": "Warga dan pengunjung berkumpul untuk menyaksikan pertunjukan serta kegiatan sosial pada rangkaian sekitar sepuluh hari.",
           "daerah": "Yaozhou, Tongchuan, Shaanxi"
         }
       ],
@@ -3938,7 +3938,7 @@
         }
       ],
       "makna_filosofis": "Pekan kuil ini menghubungkan penghormatan terhadap tokoh pengobatan dengan identitas lokal dan tradisi ziarah. Narasi tentang Sun Simiao juga menjadi sarana masyarakat mengingat sejarah pengetahuan medis tradisional, tanpa menyamakan kepercayaan ritual dengan bukti efektivitas pengobatan.",
-      "variasi_daerah": "Tradisi ini berpusat di Yaowang Mountain, Yaozhou, Tongchuan, Shaanxi. Tanggal, bentuk ziarah, dan pertunjukan merupakan ciri setempat dan tidak mewakili seluruh perayaan untuk Sun Simiao."
+      "variasi_daerah": "Pekan kuil publik berpusat di Yaowang Mountain, Yaozhou, Tongchuan, dan secara tradisional dimulai pada 二月初二 selama sekitar sepuluh hari. Tanggal, bentuk ziarah, dan pertunjukan merupakan ciri lokal; jangan menggeneralisasikannya ke semua perayaan Sun Simiao."
     },
     {
       "id": "FT-181",
@@ -6469,19 +6469,19 @@
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Petugas ritual mengambil air mengalir dan memulai doa kepada langit sebelum upacara leluhur.",
-          "daerah": "Desa-desa pewaris 三门祭冬, Kabupaten Sanmen, Taizhou, Zhejiang"
+          "daerah": "Komunitas desa pewaris 三门祭冬, Kabupaten Sanmen, Taizhou, Zhejiang"
         },
         {
-          "kegiatan": "Keluarga besar menyelenggarakan upacara penghormatan leluhur dengan tata urutan dan peran yang diatur oleh aturan marga.",
+          "kegiatan": "Keluarga besar menyelenggarakan penghormatan leluhur dengan tata urutan dan peran yang ditentukan aturan marga.",
           "daerah": "Yangjia, Tingpang; Shang keng, Haiyou; Xiaopu, Jiantiao, Kabupaten Sanmen"
         },
         {
-          "kegiatan": "Setelah upacara, dipentaskan 戏曲祝寿 untuk menyampaikan doa panjang umur.",
-          "daerah": "Komunitas desa penyelenggara di Kabupaten Sanmen"
+          "kegiatan": "Setelah upacara, dipentaskan 祝寿戏 untuk menyampaikan doa panjang umur.",
+          "daerah": "Desa-desa penyelenggara 三门祭冬, Kabupaten Sanmen"
         },
         {
-          "kegiatan": "Warga mengadakan penghormatan kepada orang tua dan jamuan bagi para lansia.",
-          "daerah": "Desa-desa penyelenggara 三门祭冬, Kabupaten Sanmen"
+          "kegiatan": "Warga menghormati orang lanjut usia dan mengadakan jamuan bagi para tetua.",
+          "daerah": "Komunitas desa berbasis klan di Kabupaten Sanmen"
         }
       ],
       "makanan_khas": [
@@ -6505,7 +6505,7 @@
         }
       ],
       "makna_filosofis": "三门祭冬 menegaskan rasa syukur kepada alam dan leluhur, memperkuat hubungan keluarga besar, serta menempatkan penghormatan kepada orang tua sebagai tanggung jawab sosial. Jamuan bersama menjadi sarana menjaga solidaritas antargenerasi.",
-      "variasi_daerah": "Rangkaian ritual dan ukuran perayaan berbeda antardesa dan antarmarga di Sanmen. Yangjia, Shang keng, dan Xiaopu dikenal memiliki prosesi yang relatif lengkap; tradisi ini tidak mewakili seluruh kebiasaan 冬至 di Zhejiang."
+      "variasi_daerah": "Dilaksanakan pada 冬至 dalam komunitas desa dan klan tertentu di Sanmen, termasuk Yangjia, Shang keng, dan Xiaopu. Susunan ritual dan skala perayaan berbeda antardesa/marga. Ini bukan festival publik universal untuk seluruh Zhejiang atau seluruh Tiongkok."
     },
     {
       "id": "FT-207",
