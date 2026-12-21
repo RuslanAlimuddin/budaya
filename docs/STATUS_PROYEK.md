@@ -251,3 +251,9 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Field typo `conto例` yang kosong dihapus; field standar `contoh` tetap dipertahankan.
 - Pemeriksaan lanjutan FT-348–350 dan FT-371–412 tidak menghasilkan koreksi tambahan yang perlu diterapkan; data yang ada sudah memuat pembatasan cakupan yang diperlukan.
 - Perubahan terbatas pada satu field kosong; dataset tetap kandidat kerja, bukan rilis produksi.
+
+### Review sumber terarah FT-001–005 — 2026-12-21
+- Lima kandidat awal telah diperiksa terhadap rekaman batch dan sumber pemerintah/ICH/akademis yang relevan.
+- Hasil: kelimanya tetap dipertahankan tanpa patch editorial; batas penting tentang legenda, asal-usul multi-teori, kalender, dan variasi lokal sudah tercermin dalam data.
+- Manifest menandai lima ID sebagai `MASUK_KANDIDAT_SETELAH_REVIEW`.
+- Review ini terarah dan tidak sama dengan verifikasi menyeluruh seluruh klaim sejarah atau seluruh referensi.
