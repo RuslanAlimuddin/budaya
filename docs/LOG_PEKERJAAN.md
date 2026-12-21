@@ -1333,3 +1333,13 @@ FT-076 禾丰布依族六月六歌节: pemerintah Kaiyang mengonfirmasi tanggal 
 
 Perubahan kandidat diterapkan pada FT-076, FT-078, dan FT-080. FT-077 dan FT-079 tidak memerlukan patch baru. Kelima ID ditandai selesai direview pada manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
 
+## 2026-12-21 — Review sumber FT-081–FT-085
+
+### Review sumber FT-081–FT-085 — 2026-12-21
+
+FT-081 羌族瓦尔俄足节: ICH nasional dan pemerintah Maoxian mengonfirmasi tradisi Qiang di Xihu寨 dan Hexi村, Qugu, Maoxian, dengan tanggal inti lunar 五月初五. Perempuan menjadi tokoh utama; paman dari pihak ibu memimpin tahapan ritual dan laki-laki membantu jamuan. Kandidat telah mencakup batas ini dengan tepat. FT-082 壮族霜降节: ICH nasional mengonfirmasi pelaksanaan dalam sembilan hari setelah istilah matahari 霜降, terutama di Tiandeng, Daxin, Debao, Jingxi, dan Napo; isi panen padi, penghormatan Wa Shi, pasar dan pertunjukan didukung sumber. FT-083 仫佬族走坡节: pemerintah Guangxi mengonfirmasi penetapan tanggal lunar 八月十五 sejak 1983 di Luocheng; sebelumnya kegiatan berlangsung pada bulan pertama dan kedelapan. Pusat sumber bahasa mencatat variasi di Guizhou; batas kandidat sudah sesuai. FT-084 土家年: ICH nasional dan pemerintah Hunan mengonfirmasi perayaan sehari sebelum Tahun Baru Han, yaitu 腊月廿九 pada bulan besar atau 廿八 pada bulan kecil; kegiatan 摆手 berbeda antardesa. Legenda keberangkatan perang tidak diperlakukan sebagai fakta sejarah. Keempat kandidat ini tidak memerlukan perubahan JSON.
+
+FT-085 仡佬族吃虫节: pemeriksaan tambahan menemukan atribusi yang lebih kompleks daripada kesimpulan lama. 中国民族文化资源库 mengaitkan 吃虫节 dengan Gelao pada lunar 六月初二; Minzu University Language Resources Center mengaitkan 驱虫保苗节/吃虫节, juga pada 六月初二 dan dengan 甲娘/吃虫庙, dengan Mulao; Southwest University mencatat 捉虫节 dalam daftar Gelao tetapi tidak menjelaskan kesamaan identitas tradisi. Karena lokasi dan relasi kedua bentuk belum dibuktikan secara memadai, FT-085 tetap di luar kandidat dan statusnya diubah menjadi DITAHAN_BUKTI_TAMBAHAN untuk klarifikasi, bukan dikeluarkan final. Kesimpulan lama bahwa atribusi Gelao pasti salah ditarik kembali.
+
+FT-081–084 ditandai selesai direview dan dipertahankan tanpa patch JSON. FT-085 direview tetapi ditahan di luar kandidat. Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
