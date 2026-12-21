@@ -393,3 +393,10 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - Selesai: FT-101–FT-105 diperiksa terhadap rekaman batch dan rujukan ICH/pemerintah/akademis yang tersedia.
 - Hasil: kelima entri dipertahankan. FT-101 diperjelas berdasarkan sumber lokal Mojiang tentang pemulangan genderang, ritual dan durasi 3–5 hari; FT-105 diperjelas untuk membedakan kalender ICH dari variasi kalender Lahu setempat. FT-102–104 tidak memerlukan patch isi.
 - Kandidat JSON bagian 02 dan manifest diperbarui; README dan catatan proyek ikut diperbarui. Jumlah kandidat tidak berubah.
+
+
+## Review sumber FT-106–110 — 2026-12-21
+- Selesai: pemeriksaan sumber FT-106–110.
+- Hasil: FT-106, FT-107, FT-108, FT-110 dipertahankan; FT-109 tetap ditahan pending bukti tambahan.
+- Patch isi: FT-106 diperjelas pada tanggal kalender Tibet; FT-108 ditambah detail persembahan dan pertemuan burung; FT-110 membedakan masa retret biara dari festival rakyat. FT-107 tidak memerlukan patch isi.
+- Manifest mencatat empat review selesai; status tahan FT-109 tidak diubah. Jumlah kandidat aktif tetap 421.
