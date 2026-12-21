@@ -1150,3 +1150,10 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tidak ada batch historis, prompt resmi, register master, repo aplikasi, atau branch `main` yang diubah. Tidak ada usulan kurasi yang diterapkan.
 - Tahap berikutnya: konsolidasikan rekomendasi hasil review untuk ditinjau pengguna; jangan membuat keluaran kurasi final atau mengubah status data sebelum persetujuan eksplisit.
 
+
+
+## 2026-12-21 — Rekonsiliasi review 58 entri FT
+- Menyelaraskan laporan review 58 entri dan usulan kurasi. Koreksi inkonsistensi judul bagian duplikat: terdapat 8 ID, bukan 7.
+- Rekomendasi hasil review: 20 kembali menjadi kandidat PERTAHANKAN; 29 tetap di luar FT; 8 tidak dirilis terpisah karena duplikasi/relasi sangat mirip; FT-254 ditahan untuk bukti tambahan.
+- Manifest mempertahankan kolom keputusan awal register sebagai jejak audit dan mencatat hasil review pada proposed_action serta source_record_review; tidak mengganti klasifikasi historis register.
+- Tidak ada batch historis, prompt resmi, master registry, atau branch main yang diubah. Tidak ada keluaran data kurasi yang diterapkan.
