@@ -3898,7 +3898,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada tanggal seragam. Banyak komunitas merayakan saat padi matang, sekitar bulan lunar ketujuh atau kedelapan; Anshun, Pingba, dan Puding memiliki pilihan hari 辰 atau 戌, sedangkan Longlin, Guangxi mencatat praktik lokal pada bulan kedelapan. Tanggal_lunar null karena waktu mengikuti panen dan adat setempat.",
+      "catatan": "Tidak ada tanggal seragam karena perayaan mengikuti kematangan panen. Sumber untuk Anshun, Pingba, dan Puding mencatat pemilihan hari 辰 atau 戌 pada bulan lunar ketujuh; uraian Longlin, Guangxi, mencatat tanggal lunar delapan bulan lima belas. Perbedaan ini bersifat lokal dan tidak boleh digeneralisasi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "NEAC: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml ; Guizhou digital village encyclopedia: https://www.yuncunzhai.com/book/165813.jhtml ; People's Daily: https://travel.people.com.cn/n1/2019/0708/c422585-31220171.html",
@@ -3941,7 +3941,7 @@
         }
       ],
       "makna_filosofis": "Festival menegaskan rasa syukur atas hasil bumi, penghormatan kepada generasi terdahulu, dan kebiasaan berbagi hasil panen.",
-      "variasi_daerah": "Tanggal berbeda menurut daerah: sebagian komunitas Guizhou memilih hari 辰 atau 戌 pada bulan ketujuh; komunitas Longlin memiliki praktik bulan kedelapan. Tidak ada satu pola universal."
+      "variasi_daerah": "Di Anshun, Pingba, dan Puding, Guizhou, sejumlah komunitas memilih hari 辰 atau 戌 pada bulan ketujuh; di Longlin, Guangxi, tradisi yang didokumentasikan berlangsung pada bulan kedelapan tanggal lima belas. Praktik lain mengikuti saat padi matang dan keputusan komunitas."
     },
     {
       "id": "FT-042",
@@ -3992,13 +3992,13 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH nasional menyebut musim semi; NEAC menyebut awal Juni. Tidak ada tanggal lunar tetap yang konsisten di sumber, sehingga tanggal_lunar null. Tradisi didokumentasikan terutama di komunitas Oroqen Heilongjiang.",
+      "catatan": "Sumber ICH nasional menggambarkan penyelenggaraan tradisional pada musim semi. Sumber NEAC dan pemerintah Heilongjiang menyebut awal Juni untuk perayaan kontemporer. Kedua keterangan menunjukkan variasi konteks/waktu dan tidak mendukung satu tanggal lunar tetap; tanggal acara kini dapat ditetapkan komunitas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/art/detail/id/14953.html ; NEAC: https://www.neac.gov.cn/seac/ztzl/elcz/fsxg.shtml ; Heilongjiang Culture and Tourism: https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Biasanya musim semi; NEAC menyebut awal Juni. Waktu kontemporer dapat ditetapkan komunitas.",
+      "tanggal_masehi_kira_kira": "Penyelenggaraan tradisional dicatat pada musim semi; sumber pemerintah Heilongjiang dan NEAC menyebut awal Juni untuk perayaan kontemporer. Jadwal aktual mengikuti penetapan komunitas.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
@@ -4039,7 +4039,7 @@
         }
       ],
       "makna_filosofis": "Festival menghubungkan rasa hormat kepada api sebagai sumber kehidupan dengan kebersamaan, perlindungan keluarga, dan kesinambungan ingatan budaya.",
-      "variasi_daerah": "Sumber ICH menggambarkan musim semi, sedangkan NEAC menyebut awal Juni. Festival pernah terhenti dan kemudian dipulihkan; format berubah mengikuti upaya pelestarian."
+      "variasi_daerah": "Bentuk festival yang didaftarkan ICH nasional berakar di komunitas Oroqen Heilongjiang dan digambarkan berlangsung pada musim semi. Sumber pemerintah Heilongjiang dan NEAC menyebut perayaan awal Juni; format pemulihan modern dapat berbeda dari praktik lama."
     },
     {
       "id": "FT-043",
