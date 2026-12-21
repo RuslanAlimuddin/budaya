@@ -462,3 +462,12 @@ Review sumber terarah FT-151–155 selesai. Kelima entri dipertahankan sebagai k
 
 ## Pembaruan 2026-12-21 — Review kandidat FT-156–160
 Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembaruan penting: jadwal festival peony Luoyang dibedakan dari masa mekarnya bunga dan ditambahkan jadwal resmi edisi 2026; kronologi Weifang dan Harbin dikonfirmasi sumber pemerintah; jadwal edisi ke-43 festival begonia Mochou Lake dikonfirmasi; serta sejarah pemulihan Baiyun Temple Fair pada 1987 diperhalus agar tidak menyatakan seluruh bentuk lama pulih sekaligus. Manifest dan dokumentasi diperbarui; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
+
+
+### Review sumber FT-161–165 — 2026-12-21
+- Selesai: FT-161–165 diperiksa terhadap batch 33 dan sumber ICH/pemerintah.
+- FT-161–162 dipertahankan tanpa patch substantif; tanggal dan bentuk komunal didukung sumber.
+- FT-163 direkonsiliasi dengan review bersyarat sebelumnya; perbedaan durasi tradisional dan modern dipertahankan secara jelas.
+- FT-164 dipertahankan dengan pola satu atau dua tahun sekali, tanpa tanggal lunar tetap.
+- FT-165 diperbaiki pada urutan lokasi utama: Qianjuntai tanggal 15, Zhuanghu tanggal 16 bulan pertama lunar.
+- Total kandidat aktif tetap 421; batch historis tidak diubah.
