@@ -172,7 +172,7 @@
         "hewan"
       ],
       "tingkat": "menengah",
-      "catatan": "Di Xilingol, ritual umumnya dilaksanakan pada bulan kelima hingga ketujuh kalender lunar, tetapi tiap panji (旗) atau unit administratif lokal dapat memilih waktu sendiri. Karena bukan satu hari lunar yang berlaku seragam, tanggal_lunar diisi null.",
+      "catatan": "Di Xilingol, ritual umumnya dilaksanakan pada bulan kelima hingga ketujuh kalender lunar, tetapi tiap panji (旗) atau unit administratif lokal dapat memilih waktu sendiri. Karena bukan satu hari lunar yang berlaku seragam, tanggal_lunar diisi null. Batas cakupan kurasi: sajikan sebagai pertemuan/perayaan publik yang dapat diikuti kegiatan Naadam; jangan mereduksinya menjadi persembahan ovoo semata. Waktu bulan lunar 5–7 dan skala penyelenggaraan bervariasi menurut komunitas atau unit administratif.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 祭敖包: https://www.ihchina.cn/Article/Index/detail?id=14997; China ICH, 草原民风集缀: https://www.ihchina.cn/project_details/11505.html",
@@ -1446,7 +1446,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH menyebut waktu kedua perayaan sebagai hari pertama dimulainya penaburan musim semi, bukan tanggal lunar Tiongkok yang tetap. Karena tanggalnya mengikuti kondisi dan kalender kerja pertanian lokal di Taxkorgan, tanggal_lunar diisi null. Jangan menyamakan hari pelaksanaan di semua desa atau tahun.",
+      "catatan": "Sumber ICH menyebut waktu kedua perayaan sebagai hari pertama dimulainya penaburan musim semi, bukan tanggal lunar Tiongkok yang tetap. Karena tanggalnya mengikuti kondisi dan kalender kerja pertanian lokal di Taxkorgan, tanggal_lunar diisi null. Jangan menyamakan hari pelaksanaan di semua desa atau tahun. Batas cakupan kurasi: tonjolkan pertemuan seluruh desa, pengumpulan/pembagian benih, penaburan simbolis oleh tetua, dan gotong royong yang terdokumentasi. Bedakan unsur perayaan komunal dari pekerjaan pertanian rutin.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 塔吉克族引水节和播种节: https://www.ihchina.cn/project_details/14971.html; Shaanxi Normal University, 塔吉克族: https://www.xsc.snnu.edu.cn/info/1030/8275.htm",
@@ -2034,7 +2034,7 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber China ICH menyebut ritual berlangsung sebelum awal musim tanam, umumnya pada pertengahan bulan pertama menurut kalender setempat, tetapi waktu tiap desa berbeda. Pemerintah Kabupaten Yuanyang juga mencatat sebagian komunitas melaksanakannya pada bulan lunar kedua belas atau kedua. Karena tidak ada satu tanggal lunar yang berlaku bagi semua desa, tanggal_lunar diisi null. Di Habo, Yuanyang, satu praktik lokal dimulai pada hari 辰 pertama di bulan lunar kedua belas dan berlangsung tiga hari.",
+      "catatan": "Sumber China ICH menyebut ritual berlangsung sebelum awal musim tanam, umumnya pada pertengahan bulan pertama menurut kalender setempat, tetapi waktu tiap desa berbeda. Pemerintah Kabupaten Yuanyang juga mencatat sebagian komunitas melaksanakannya pada bulan lunar kedua belas atau kedua. Karena tidak ada satu tanggal lunar yang berlaku bagi semua desa, tanggal_lunar diisi null. Di Habo, Yuanyang, satu praktik lokal dimulai pada hari 辰 pertama di bulan lunar kedua belas dan berlangsung tiga hari. Batas cakupan kurasi: 祭寨神林 hanya ditampilkan sebagai bagian inti 昂玛突节 pada komunitas Hani yang terdokumentasi, bukan festival mandiri. Makan bersama dan pertemuan sosial merupakan unsur komunal perayaan induk.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 祭寨神林: https://www.ihchina.cn/project_details/15291/; Yuanyang County Government, 昂玛突节在即，元阳将扶持10个祭寨神林传承点开展民俗活动: https://www.hhyy.gov.cn/info/1151/198551.htm",
@@ -2524,7 +2524,7 @@
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang dicatat sumber adalah kalender Tibet, bukan kalender lunar Tiongkok. Oleh karena itu tanggal_lunar harus null. Pemerintah Ruoergai menyebut tanggal berbeda untuk komunitas agraris dan pastoral serta menegaskan bahwa desa/kelompok memiliki tempat ritual masing-masing.",
+      "catatan": "Tanggal yang dicatat sumber adalah kalender Tibet, bukan kalender lunar Tiongkok. Oleh karena itu tanggal_lunar harus null. Pemerintah Ruoergai menyebut tanggal berbeda untuk komunitas agraris dan pastoral serta menegaskan bahwa desa/kelompok memiliki tempat ritual masing-masing. Batas cakupan kurasi: batasi pada komunitas Ruoergai. Rangkaian komunal dapat mencakup jamuan, pacuan kuda, menembak, gulat atau seni setempat sesuai sumber lokal. Sumber menyebut peserta 桑祭 terutama laki-laki dan perempuan tidak mengikuti ritual inti; jangan menyiratkan partisipasi gender tanpa batas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Pemerintah Kabupaten Ruoergai, 节庆: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/30b076cbab974afeb7075bdfe3380dbc.shtml; Pemerintah Kabupaten Ruoergai, 藏族风俗习惯: https://www.ruoergai.gov.cn/regxrmzf/c100135/202105/891934a1108f41d8bdbebb46f5596ab6.shtml",
@@ -3504,7 +3504,7 @@
         "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Su Ningxi berarti perayaan hari Chou pada bulan keempat kalender Shui. Bulan keempat kalender Shui bertepatan kira-kira dengan bulan lunar kedua belas, tetapi tanggal-harinya ditentukan oleh siklus hari Chou. Karena tidak ada tanggal lunar Tiongkok tetap, tanggal_lunar diisi null. Perayaan terdokumentasi terutama di Ban Kong dan Jiyong, Desa Heyong, Sandu, serta Huozhai, Dushan.",
+      "catatan": "Su Ningxi berarti perayaan hari Chou pada bulan keempat kalender Shui. Bulan keempat kalender Shui bertepatan kira-kira dengan bulan lunar kedua belas, tetapi tanggal-harinya ditentukan oleh siklus hari Chou. Karena tidak ada tanggal lunar Tiongkok tetap, tanggal_lunar diisi null. Perayaan terdokumentasi terutama di Ban Kong dan Jiyong, Desa Heyong, Sandu, serta Huozhai, Dushan. Batas cakupan kurasi: batasi pada komunitas Ban Kong/Jiyong di Sandu dan Huozhai di Dushan yang terdokumentasi. Gambarkan kunjungan antarrumah dan kegiatan kelompok anak sebagai perayaan komunitas; jangan menyebutnya festival panggung publik.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml; UNESCO Memory of the World, 水书及水历对照资料: https://www.saac.gov.cn/mowcn/cn/c100513/202312/bd7f23c06c8040babd1f4e379613dd6e/files/d1a5077bb19743b8a4928dfcf0e5ea95.pdf",
@@ -3700,7 +3700,7 @@
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang umum dicatat adalah 农历三月初三. Sumber Komisi Urusan Etnis Nasional menyatakan ada pengecualian wilayah, termasuk Guanling dan Qinglong; bentuk dan tata upacara juga berbeda antarkomunitas. Tanggal ini tidak boleh dianggap berlaku mutlak bagi semua masyarakat Gelao.",
+      "catatan": "Tanggal yang umum dicatat adalah 农历三月初三. Sumber Komisi Urusan Etnis Nasional menyatakan ada pengecualian wilayah, termasuk Guanling dan Qinglong; bentuk dan tata upacara juga berbeda antarkomunitas. Tanggal ini tidak boleh dianggap berlaku mutlak bagi semua masyarakat Gelao. Batas cakupan kurasi: batasi pada komunitas Gelao yang terdokumentasi dan jelaskan variasi wilayah. Kegiatan desa pada 三月初三 umumnya melibatkan warga laki-laki; jangan menggeneralisasi kepada seluruh komunitas Gelao atau mengesankan partisipasi tanpa pembatasan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 仡佬族风俗习惯: https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml",
@@ -3798,7 +3798,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada tanggal tahunan tunggal. Sumber mencatat beberapa pola lokal: sebagian komunitas melaksanakan ritual setiap tiga sampai lima tahun, sedangkan waktu di desa tertentu ditentukan menurut hari baik. Karena variasi ini, tanggal_lunar diisi null.",
+      "catatan": "Tidak ada tanggal tahunan tunggal. Sumber mencatat beberapa pola lokal: sebagian komunitas melaksanakan ritual setiap tiga sampai lima tahun, sedangkan waktu di desa tertentu ditentukan menurut hari baik. Karena variasi ini, tanggal_lunar diisi null. Batas cakupan kurasi: batasi pada komunitas She di 凤凰山/粤东 yang terdokumentasi. Siklus sekitar 3–5 tahun dan rangkaian kegiatan tiga hari hanya berlaku dalam cakupan lokal tersebut.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China Civilization Network, 畲族招兵节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_sz/201108/t20110826_96139.html; Min Dong She Culture Research Institute, 畲族风采集锦——岁时节日民俗: https://szyjs.ndnu.edu.cn/info/1045/1156.htm",
@@ -4190,7 +4190,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Di Longlin, penghormatan pohon dilakukan pada tanggal lunar pertama bulan pertama dan tanggal lima belas bulan kedelapan. Kegiatan pertama umumnya dilakukan per keluarga untuk pohon alam dan pohon buah; kegiatan kedua dilakukan secara kolektif untuk pohon leluhur. Ini adalah tradisi lokal Gelao Longlin, bukan praktik universal semua komunitas Gelao.",
+      "catatan": "Di Longlin, penghormatan pohon dilakukan pada tanggal lunar pertama bulan pertama dan tanggal lima belas bulan kedelapan. Kegiatan pertama umumnya dilakukan per keluarga untuk pohon alam dan pohon buah; kegiatan kedua dilakukan secara kolektif untuk pohon leluhur. Ini adalah tradisi lokal Gelao Longlin, bukan praktik universal semua komunitas Gelao. Batas cakupan kurasi: pisahkan praktik penghormatan pohon keluarga pada bulan pertama dari penghormatan bersama kepada 祖宗树 oleh kelompok klan pada bulan kedelapan. Hanya bentuk komunal/klan yang dipertahankan sebagai observansi FT; jangan gabungkan keduanya sebagai satu festival seragam.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Guangxi Daily / Guangxi Cloud, 隆林仡佬族拜树节: https://sub.gxnews.com.cn/subject/2021/2021asfy/article.php?id=21822717; Guangxi Zhuang Autonomous Region Government, 民俗活动: https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw/ftrq/t1003600.shtml",
@@ -5268,7 +5268,7 @@
         "nasihat_hidup"
       ],
       "tingkat": "lanjutan",
-      "catatan": "Waktu perayaan berbeda menurut desa dan tradisi kalender setempat. Di sebagian desa Qiu bei, sumber lokal menyebut awal hari Tikus pada bulan kesebelas lunar; karena hari ditentukan melalui siklus hari dan tidak tetap, tanggal_lunar diisi null.",
+      "catatan": "Waktu perayaan berbeda menurut desa dan tradisi kalender setempat. Di sebagian desa Qiu bei, sumber lokal menyebut awal hari Tikus pada bulan kesebelas lunar; karena hari ditentukan melalui siklus hari dan tidak tetap, tanggal_lunar diisi null. Batas cakupan kurasi: bedakan festival publik desa Sani di Xianrendong, Qiubei—arak-arakan, pertunjukan dan kegiatan komunitas—dari ritual inti di 密枝林 yang memiliki aturan peserta terbatas. Jangan menyatakan semua orang dapat mengikuti ritual sakral.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Yunnan Provincial Ethnic and Religious Affairs Commission, 丘北：乡愁浓郁的“密枝节”: https://mzzj.yn.gov.cn/html/2023/mzwh_1225/51934.html; Qiu bei Puzhehei Tourism and Wetland Park, 彝族文化: https://www.qbpzh.net/management_detail/c-_detailId%3D1846819522279342080.html; Yunnan Intangible Cultural Heritage Protection Network, 杨明福（密枝节传承人）: https://www.ynich.cn/men/686.html",
@@ -5758,7 +5758,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi utama yang dimaksud adalah upacara di Qufu, Shandong. Tanggal tradisional yang dicatat untuk hari kelahiran Konfusius adalah tanggal 27 bulan kedelapan lunar (阴历八月二十七). Kegiatan publik modern dapat berlangsung lebih lama dan tidak selalu terbatas pada satu hari ritual.",
+      "catatan": "Tradisi utama yang dimaksud adalah upacara di Qufu, Shandong. Tanggal tradisional yang dicatat untuk hari kelahiran Konfusius adalah tanggal 27 bulan kedelapan lunar (阴历八月二十七). Kegiatan publik modern dapat berlangsung lebih lama dan tidak selalu terbatas pada satu hari ritual. Batas cakupan kurasi: fokus pada 公祭孔子大典 di Qufu sebagai kegiatan inti 中国国际孔子文化节. Bedakan dari 家祭 dan upacara 祭孔 di tempat lain; jangan menggeneralisasi upacara lokal ini sebagai bentuk nasional tunggal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 祭孔大典: https://www.ihchina.cn/project_details/14982.html ; 中国非物质文化遗产网, 中国非物质文化遗产的特性: https://www.ihchina.cn/luntan_details/8414.html",
@@ -5856,7 +5856,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Upacara utama di Kuil Leluhur Mazu, Meizhou, Putian, dilaksanakan pada hari kelahiran Mazu, tanggal 23 bulan ketiga lunar (农历三月二十三). Ritual ini merupakan tradisi kepercayaan; penjelasan ditulis secara deskriptif, bukan sebagai klaim bahwa keyakinan tersebut terbukti secara empiris.",
+      "catatan": "Upacara utama di Kuil Leluhur Mazu, Meizhou, Putian, dilaksanakan pada hari kelahiran Mazu, tanggal 23 bulan ketiga lunar (农历三月二十三). Ritual ini merupakan tradisi kepercayaan; penjelasan ditulis secara deskriptif, bukan sebagai klaim bahwa keyakinan tersebut terbukti secara empiris. Batas cakupan kurasi: tampilkan upacara publik tahunan di area Kuil Leluhur Mazu, Meizhou, beserta konteks peziarah/partisipasi publik. Jangan hanya merinci tata persembahan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 妈祖祭典: https://www.ihchina.cn/project_details/14984.html ; 湄洲妈祖祖庙, 了解国家级非遗文化——妈祖祭典: https://www.mazuorigin.com/zh-cn/origin/mazu-sacrificial-rite",
@@ -5954,7 +5954,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Entri ini secara khusus merujuk pada upacara di Kuil Fuxi, Tianshui, Gansu. Bentuk modern dilaksanakan pada tanggal 15–17 bulan pertama lunar (正月十五至正月十七) menurut catatan warisan budaya takbenda; jadwal kegiatan pendamping dapat berubah.",
+      "catatan": "Entri ini secara khusus merujuk pada upacara di Kuil Fuxi, Tianshui, Gansu. Bentuk modern dilaksanakan pada tanggal 15–17 bulan pertama lunar (正月十五至正月十七) menurut catatan warisan budaya takbenda; jadwal kegiatan pendamping dapat berubah. Batas cakupan kurasi: fokus pada 公祭 publik tahunan di Tianshui dan hubungannya dengan festival budaya/pariwisata Fuxi. Jangan menyajikannya hanya sebagai urutan ritual kuil atau menggeneralisasi semua penghormatan Fuxi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 太昊伏羲祭典: https://www.ihchina.cn/project_details/14992.html ; 国家级非遗项目资料, 太昊伏羲祭典: https://www.micselect.com/cn/heritages/taihaofuxijidian-gansushengtianshuishi",
