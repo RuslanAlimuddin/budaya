@@ -262,3 +262,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/p
 - FT-150 豫园灯会: Pemerintah Shanghai mengonfirmasi pola tradisional lunar 1/1–1/18, 上灯日 1/13 dan 落灯日 1/18; edisi 2026 berlangsung 36 hari dengan enam zona.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-151–155 — 2026-12-21
+- FT-151 青羊宫花会: Chengdu Museum dan dokumentasi Sichuan mendukung tanggal tradisional lunar 2/15, lokasi 青羊宫/二仙庵, serta perkembangan dari pasar bunga menjadi pameran perdagangan.
+- FT-152 泰山东岳庙会: ICH nasional mengonfirmasi hari tradisional lunar 3/28 sejak Song; jadwal 6–12 Mei merujuk edisi pemulihan 1986, bukan tanggal Gregorian tetap.
+- FT-153 金村庙会: ICH nasional mengonfirmasi awal浴佛, perkembangan penghormatan kepada Jin Qi pada lunar 4/8, perayaan tiga hari, dan organisasi komunitas desa.
+- FT-154 苏州轧神仙庙会: ICH nasional mengonfirmasi lunar 4/14, durasi tiga hari, dan asal tradisi pada masa Chunxi Song Selatan; kisah penyembuhan dipisahkan sebagai kepercayaan lokal.
+- FT-155 浚县正月古庙会: ICH nasional mengonfirmasi rentang lunar 1/1–2/2 dan puncak社火朝顶 terutama 1/9 serta 1/15–16.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah/museum, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
