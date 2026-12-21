@@ -172,7 +172,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Upacara ini tidak memiliki satu tanggal lunar tahunan yang konsisten untuk semua bentuk pelaksanaannya. Ritual resmi dan kegiatan masyarakat dapat dijadwalkan oleh penyelenggara; hari pelaksanaan dipilih secara lokal/kelembagaan, sehingga tanggal_lunar diisi null.",
+      "catatan": "Upacara ini tidak memiliki satu tanggal lunar tahunan yang konsisten untuk semua bentuk pelaksanaannya. Ritual resmi dan kegiatan masyarakat dapat dijadwalkan oleh penyelenggara; hari pelaksanaan dipilih secara lokal/kelembagaan, sehingga tanggal_lunar diisi null. Batas cakupan kurasi: penghormatan publik di Yanling. Bedakan 公祭/告祭 dari praktik 民祭; jangan mengklaim siklus upacara resmi selalu tahunan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 炎帝陵祭典: https://www.ihchina.cn/Article/Index/detail?id=14978 ; 湖南省文化和旅游厅, 关于祭祀炎帝陵典礼日期的答复: https://whhlyt.hunan.gov.cn/whhlyt/rdjy/202201/t20220105_21417729.html",
