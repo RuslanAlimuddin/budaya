@@ -2523,12 +2523,12 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal perayaan merupakan rentang tetap, bukan satu hari tunggal: 六月十九至六月二十五. Kegiatan utama melibatkan Zhou Tun di Changmu dan Liu Tun di Hexi, Kabupaten Guide. Karena merupakan rentang beberapa hari, tanggal_lunar dibiarkan null; jangan mereduksinya menjadi satu tanggal.",
+      "catatan": "Tanggal perayaan merupakan rentang tetap, bukan satu hari tunggal: 六月十九至六月二十五. Kegiatan utama melibatkan Zhou Tun di Changmu dan Liu Tun di Hexi, Kabupaten Guide. Pertahankan rentang ini sebagai tanggal lunar eksplisit; tanggal Gregorian berubah setiap tahun.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 庙会（贵德六月庙会）: https://www.ihchina.cn/project_details/23886.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
+      "tanggal_lunar": "六月十九至六月二十五",
       "tanggal_masehi_kira_kira": "Setiap tahun pada tanggal 19–25 bulan keenam kalender lunar Tiongkok.",
       "asal_usul_legenda": "Kepercayaan lokal mengaitkan perayaan dengan perlindungan Erlang Shen dan Wenchang Shen. Penjelasan ini menggambarkan keyakinan komunitas, bukan pernyataan tentang keberadaan supranatural.",
       "adat_dan_kegiatan": [
@@ -2717,13 +2717,13 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Catatan sumber menyebut kegiatan dimulai pada sore hari 三月二十七 dan berlanjut hingga pagi 三月二十八; keseluruhan pekan kuil berlangsung sekitar tiga hari. Tanggal lunar menunjukkan rentang kegiatan yang terdokumentasi, bukan klaim bahwa semua aktivitas hanya berlangsung dua hari.",
+      "catatan": "Catatan ICH nasional menyebut kegiatan berlangsung selama tiga hari, sedangkan sumber ICH Suzhou merinci rangkaian tradisional 三月二十六至二十八 dan puncak prosesi sejak sore tanggal 27 hingga pagi tanggal 28. Jangan menyamakan rentang keseluruhan pekan kuil dengan waktu puncak prosesi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 庙会（圣堂庙会）: https://www.ihchina.cn/project_details/23881.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "三月二十七至三月二十八",
-      "tanggal_masehi_kira_kira": "Puncak kegiatan berlangsung pada malam tanggal 27 hingga pagi tanggal 28 bulan ketiga lunar; rentang Gregorian berubah setiap tahun.",
+      "tanggal_lunar": "三月二十六至三月二十八",
+      "tanggal_masehi_kira_kira": "Rangkaian tradisional berlangsung pada tanggal 26–28 bulan ketiga kalender lunar; puncak prosesi dimulai sore tanggal 27 hingga pagi tanggal 28. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Penghormatan kepada Dongyue Dadi merupakan inti kepercayaan komunitas. Cerita religius terkait figur tersebut disajikan sebagai tradisi lokal, bukan sebagai fakta empiris.",
       "adat_dan_kegiatan": [
         {
@@ -2871,7 +2871,7 @@
       "pinyin": "chǎng diàn miào huì",
       "arti_harfiah": "Pekan Kuil Changdian",
       "makna": "Pekan rakyat Tahun Baru Imlek di kawasan Liulichang, Beijing, yang berkembang dari kegiatan pemujaan dan pasar kuil menjadi pertemuan budaya dan perdagangan. Ciri khasnya adalah 文市, yakni pasar budaya yang menampilkan buku, kaligrafi, lukisan, alat tulis, kerajinan, serta kegiatan rakyat bernuansa Beijing.",
-      "asal_usul": "Tradisi ini bermula pada masa Jiajing Dinasti Ming, berkembang pesat pada masa Kangxi dan Qianlong Dinasti Qing. Pada 1918, jadwalnya ditetapkan pada tanggal 1–15 bulan pertama lunar. Perayaan sempat beberapa kali terhenti dan dipulihkan kembali pada 2001 setelah jeda panjang.",
+      "asal_usul": "Tradisi ini bermula pada masa Jiajing Dinasti Ming, berkembang pesat pada masa Kangxi dan Qianlong Dinasti Qing. Pada 1918, jadwal pasar kuil ditetapkan pada tanggal 1–15 bulan pertama lunar. Kegiatan sempat terhenti pada 1960, dibuka kembali pada 1963, lalu kembali berhenti akibat pembangunan jalan dan gejolak politik pada masa berikutnya. Pada 2001, setelah jeda sekitar 37 tahun, pekan kuil kembali diselenggarakan dengan bentuk yang diperbarui.",
       "contoh": [
         {
           "hanzi": "厂甸庙会是当地重要的民俗活动。",
