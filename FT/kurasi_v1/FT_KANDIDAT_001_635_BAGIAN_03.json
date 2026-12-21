@@ -74,7 +74,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Upacara resmi tahunan di Huangling dilaksanakan sekitar Qingming, yaitu istilah matahari (节气), bukan tanggal tetap kalender lunar. Karena itu tanggal_lunar wajib null. 民祭 juga dapat berlangsung sekitar Qingming atau Chongyang, sesuai kebiasaan kelompok pelaksana.",
+      "catatan": "Upacara resmi tahunan di Huangling dilaksanakan sekitar Qingming, yaitu istilah matahari (节气), bukan tanggal tetap kalender lunar. Karena itu tanggal_lunar wajib null. 民祭 juga dapat berlangsung sekitar Qingming atau Chongyang, sesuai kebiasaan kelompok pelaksana. Batas cakupan kurasi: khusus situs Huangling, Shaanxi. Bedakan 公祭 resmi dari 民祭 yang bentuk dan waktunya bervariasi; jangan mencampur dengan upacara Huangdi di Henan atau Zhejiang.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 黄帝陵祭典: https://www.ihchina.cn/project_details/14975.html ; 陕西省人民政府, 黄帝陵保护条例: https://www.shaanxi.gov.cn/zfxxgk/zcwjk/dfxfg/202507/W020250724597985609207.pdf",
@@ -2230,7 +2230,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Masa tradisional perayaan berkaitan dengan hari kelahiran Guanyin pada tanggal 19 bulan kedua lunar (二月十九). Catatan warisan budaya menyebut masa kegiatan dahulu dapat berlangsung sekitar 40–50 hari di sekitar tanggal tersebut, sedangkan penyelenggaraan sekarang umumnya 3–7 hari. Tanggal Gregorian berubah setiap tahun dan durasi modern dapat berbeda.",
+      "catatan": "Masa tradisional perayaan berkaitan dengan hari kelahiran Guanyin pada tanggal 19 bulan kedua lunar (二月十九). Catatan warisan budaya menyebut masa kegiatan dahulu dapat berlangsung sekitar 40–50 hari di sekitar tanggal tersebut, sedangkan penyelenggaraan sekarang umumnya 3–7 hari. Tanggal Gregorian berubah setiap tahun dan durasi modern dapat berbeda. Batas cakupan kurasi: pertahankan sebagai pekan ziarah/庙会 publik yang terorganisasi, dengan rentang sekitar 3–7 hari pada penyelenggaraan kini dan variasi lokal. Jangan mereduksinya menjadi deskripsi persembahan saja.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 庙会（宝顶架香庙会）: https://www.ihchina.cn/project_details/15141 ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662.html",
@@ -3107,7 +3107,7 @@
         "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber menyebut kunjungan peziarah berlangsung sekitar Tahun Baru Imlek dan mencapai puncak pada 正月初九. Tanggal ini adalah hari puncak, bukan berarti seluruh kegiatan hanya berlangsung sehari.",
+      "catatan": "Sumber menyebut kunjungan peziarah berlangsung sekitar Tahun Baru Imlek dan mencapai puncak pada 正月初九. Tanggal ini adalah hari puncak, bukan berarti seluruh kegiatan hanya berlangsung sehari. Batas cakupan kurasi: jelaskan rentang kunjungan/perayaan sekitar Tahun Baru Imlek dan hari puncak 正月初九 secara terpisah; jangan menggambarkan seluruh kegiatan seolah hanya berlangsung sehari.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 汉阳归元庙会: https://www.ihchina.cn/project_details/15134.html",
@@ -3891,7 +3891,7 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Pekan kuil tradisional dimulai pada 二月初二. Tanggal ini merupakan tanggal lunar; tanggal Gregorian berubah setiap tahun. Kegiatan dan jadwal aktual dapat menyesuaikan pengelolaan lokal.",
+      "catatan": "Pekan kuil tradisional dimulai pada 二月初二. Tanggal ini merupakan tanggal lunar; tanggal Gregorian berubah setiap tahun. Kegiatan dan jadwal aktual dapat menyesuaikan pengelolaan lokal. Batas cakupan kurasi: tonjolkan struktur 庙会 publik sekitar sepuluh hari mulai 二月初二, termasuk pertemuan rakyat dan pertunjukan. Jangan hanya menyebut penghormatan kepada Sun Simiao.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "非遗网, 药王山庙会（铜川市）: https://www.feiyiw.cn/index.php?act=view&app=article&article_id=19440 ; 国家级非遗项目资料, 药王山庙会",
@@ -3989,7 +3989,7 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "春社固定于正月十五。秋社也在农历十月举行，但来源对具体日期存在差异：中国非遗网记载十月十五，部分地方资料记载十月十六。保留这一差异，不将其强行统一。",
+      "catatan": "春社固定于正月十五。秋社也在农历十月举行，但来源对具体日期存在差异：中国非遗网记载十月十五，部分地方资料记载十月十六。保留这一差异，不将其强行统一。 Batas cakupan kurasi: jelaskan dua pertemuan komunal di Yushan, Pan'an: 春社 sekitar 正月十五 dengan drama/lampion/naga lampion dan 秋社 sekitar 十月十五 dengan pasar/perdagangan serta pertunjukan rakyat. Pertahankan perbedaan sumber bila tanggal 秋社 bervariasi; jangan satukan sebagai satu tanggal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "https://www.ihchina.cn/project_details/15123/ ; https://www.ihchina.cn/art/detail/id/26231.html",
@@ -5964,7 +5964,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Pertunjukan berlangsung pada malam Tahun Baru Imlek, dengan puncak sekitar 正月十五. Warga mulai menyiapkan bahan sejak 腊月. Karena berupa periode pertunjukan, tanggal_lunar diisi null.",
+      "catatan": "Pertunjukan berlangsung pada malam Tahun Baru Imlek, dengan puncak sekitar 正月十五. Warga mulai menyiapkan bahan sejak 腊月. Karena berupa periode pertunjukan, tanggal_lunar diisi null. Batas cakupan kurasi: klasifikasikan 苇子灯阵 hanya sebagai tradisi pertunjukan penyerta dalam rangkaian 春节/灯会 yang mencapai puncak sekitar 元宵节. Jangan merilisnya sebagai festival mandiri.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 灯会（苇子灯阵）: https://www.ihchina.cn/project_details/15104.html ; 河北省文化和旅游厅: https://whly.hebei.gov.cn/c/2012-12-21/558047.html",
@@ -6462,7 +6462,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal ditentukan oleh 节气 冬至, bukan tanggal lunar tetap. Karena itu tanggal_lunar wajib null. 冬至 jatuh sekitar 21–23 Desember kalender Gregorian; tanggal pastinya bergeser menurut perhitungan astronomis setiap tahun. Upacara desa umumnya berlangsung pada hari 冬至.",
+      "catatan": "Tanggal ditentukan oleh 节气 冬至, bukan tanggal lunar tetap. Karena itu tanggal_lunar wajib null. 冬至 jatuh sekitar 21–23 Desember kalender Gregorian; tanggal pastinya bergeser menurut perhitungan astronomis setiap tahun. Upacara desa umumnya berlangsung pada hari 冬至. Batas cakupan kurasi: pertahankan sebagai observansi/perayaan komunal berbasis desa dan klan pada 冬至, dengan doa, penghormatan leluhur, 祝寿戏, penghormatan lansia dan jamuan. Batasi pada desa/komunitas berbasis klan yang terdokumentasi, bukan festival publik universal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 三门祭冬: https://www.ihchina.cn/project_details/15063.html ; 中国非物质文化遗产网, 冬至与三门祭冬: https://www.ihchina.cn/Article/Index/detail?id=9743 ; 台州文旅, 三门饮食文化: https://tz.zjol.com.cn/tzxw/202310/t20231029_26402948.shtml",
