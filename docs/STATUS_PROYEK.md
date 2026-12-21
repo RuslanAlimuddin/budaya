@@ -11,6 +11,13 @@ Terakhir diperbarui: 2026-12-19
 - Prompt resmi tidak diubah tanpa persetujuan. Batch historis dipertahankan. Tidak ada merge ke `main` tanpa instruksi eksplisit.
 - Prinsip efisiensi: tidak mengulang audit/batch yang sudah selesai kecuali ada temuan baru yang relevan.
 
+### Review 41 entri PERTAHANKAN sementara — selesai 2026-12-21
+- Laporan: `FT/REVIEW_REKAMAN_PERTAHANKAN_SEMENTARA_FT_266_413.md`.
+- Seluruh 41 rekaman batch telah diperiksa dan sumber terarah dicatat. Hasil: 38 dipertahankan sebagai perayaan/pertemuan/pekan kuil komunal; 3 dipertahankan sebagai unsur penyerta festival induk (FT-376, FT-382, FT-395).
+- Tidak ada rekomendasi pengeluaran dari 41 entri ini. Batas lokasi, kalender, siklus, dan peserta tercantum di laporan.
+- Manifest kini mencatat 72/635 rekaman telah ditinjau sumbernya (31 bersyarat + 41 sementara dipertahankan). Ini belum berarti seluruh 635 entri diverifikasi penuh secara historis.
+- Tahap berikutnya: tinjau 58 entri `KELUARKAN sementara` untuk menguji risiko salah keluarkan.
+
 ### Audit cakupan kategori FT — selesai 2026-12-19
 - Register pusat: `FT/REGISTER_AUDIT_CAKUPAN_FT_001_635.md`, versi **v1.7 — BELUM FINAL**.
 - Seluruh FT-001–635 kini memiliki keputusan cakupan: FT-001–213 dicatat individual; FT-214–635 dicatat melalui baris rentang/kelompok, dengan keputusan individual tambahan FT-249 dan FT-251–260.
