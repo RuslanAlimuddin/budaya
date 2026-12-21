@@ -235,3 +235,15 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-301: kegiatan dan variasi daerah diperjelas untuk memisahkan 拈达则三日节祭 pada bulan ketiga lunar dari periode 封山 yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar; larangan yang disebut dibatasi pada penebangan pohon besar dan perburuan sesuai catatan rekaman.
 - Koreksi hanya menyelaraskan kegiatan/variasi dengan hasil review rekaman dan batas yang sudah tercantum; bukan verifikasi menyeluruh semua klaim sejarah atau etnografi.
 
+
+
+### Koreksi terarah — 2026-12-21 (FT-337–344)
+- FT-337: kegiatan dibedakan antara festival utama yang hanya berlangsung pada tahun 甲子 dan祭祀 biasa pada tahun-tahun lain; legenda Xu Fu tetap dipisahkan dari fakta sejarah.
+- FT-338: ditegaskan sebagai tradisi hubungan ritual lintas komunitas Shipu–Fugang yang terkait dengan sebagian kegiatan 中国开渔节, bukan festival mandiri; kegiatan dan variasi dibatasi pada hubungan 省亲/迎亲 lintas selat.
+- FT-339: kegiatan diselaraskan ke urutan 诞辰祭典 di 白礁慈济宫 pada 三月十五; praktik Qingjiao dan komunitas lain tidak dicampur sebagai satu rangkaian yang sama.
+- FT-340: kegiatan difokuskan pada perayaan 三月二十 di 回山王母宫, Jingchuan, termasuk kehadiran peziarah lintas provinsi; doa/permohonan dijelaskan sebagai keyakinan peserta.
+- FT-343: status kurasi diperjelas sebagai unsur pertunjukan/ritual penyerta perayaan lokal sekitar 重阳节 atau hari kelahiran Hu Gong, bukan festival mandiri.
+- FT-344: cakupan FT dibatasi pada penggunaan 会鼓 sebagai unsur 春节; penggunaan pada pernikahan, kelahiran, panen dan pindah rumah dicatat sebagai konteks lebih luas, bukan festival yang dikurasi.
+- FT-335 ditinjau ulang dan tidak diubah karena makna, kegiatan, lokasi, dan pengelolaan bergilir desa sudah selaras dengan uraian resmi ICH.
+- Perubahan merupakan penyelarasan editorial berdasarkan rekaman dan sumber resmi yang ditinjau; bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
