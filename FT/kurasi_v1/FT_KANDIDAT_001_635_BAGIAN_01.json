@@ -5990,19 +5990,19 @@
       "asal_usul_legenda": "Versi populer mengenai杨金花 muncul dalam lagu dan cerita yang dinyanyikan selama festival. Cerita ini merupakan bagian dari tradisi lisan setempat; detailnya dapat berbeda menurut penutur dan tidak diperlakukan sebagai fakta sejarah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Menyambut anak perempuan yang telah menikah untuk pulang ke rumah keluarga asal dan berkumpul.",
+          "kegiatan": "Menyambut anak perempuan yang telah menikah untuk pulang ke rumah keluarga asal; dalam beberapa rangkaian, saudara laki-laki menggendong saudara perempuan masuk ke ruang utama.",
           "daerah": "Komunitas Miao di Suining, Hunan"
         },
         {
-          "kegiatan": "Melaksanakan penghormatan kepada leluhur dan roh pelindung keluarga.",
-          "daerah": "Desa-desa Miao di Suining dan sekitarnya"
-        },
-        {
-          "kegiatan": "Membuat serta menyantap 黑饭 dan menumbuk 糍粑.",
+          "kegiatan": "Melaksanakan祭女祖 dan penghormatan kepada leluhur serta rangkaian penghormatan tradisional kepada anjing dan sapi.",
           "daerah": "Komunitas Miao di Suining, Hunan"
         },
         {
-          "kegiatan": "Menyanyikan山歌, meniup木叶, menari, dan menampilkan kegiatan rakyat setempat.",
+          "kegiatan": "Membuat serta menyantap 黑饭, mengolah sayuran perayaan, dan menumbuk 糍粑.",
+          "daerah": "Komunitas Miao di Suining, Hunan"
+        },
+        {
+          "kegiatan": "Menyanyikan山歌, meniup木叶, menari 跳花跳月, serta mengadakan pertunjukan rakyat seperti barongsai dan tari topeng Nuo.",
           "daerah": "Wilayah penyelenggara 四月八姑娘节 di Suining"
         }
       ],
@@ -6037,7 +6037,7 @@
       "pinyin": "miáo zú dú mù lóng zhōu jié",
       "arti_harfiah": "Festival perahu naga satu batang kayu masyarakat Miao.",
       "makna": "Festival masyarakat Miao di Taijiang yang berpusat pada perlombaan perahu naga tradisional di Sungai Qingshui. Pembuatan perahu, ritual pemilihan dan penebangan pohon, penghormatan kepada alam, serta tata lomba menjadi bagian penting perayaan.",
-      "asal_usul": "Tradisi ini berkembang pada masyarakat Miao di sepanjang Sungai Qingshui dan kawasan hilir Sungai Bala, Guizhou. Pembuatan perahu melibatkan pemilihan pohon dan hari baik serta ritual penghormatan kepada dewa langit, gunung, air, dan alam. Perahu utama dibuat dari tiga batang kayu besar yang disatukan atau dibentuk menjadi satu perahu panjang.",
+      "asal_usul": "Tradisi ini berkembang pada masyarakat Miao di sepanjang Sungai Qingshui dan kawasan hilir Sungai Bala, Guizhou. Pembuatan龙舟 melibatkan pemilihan pohon dan hari baik serta ritual penghormatan kepada dewa langit, gunung, air, dan alam. Walaupun disebut 独木龙舟, sumber ICH menjelaskan bahwa badan perahu dibentuk dari tiga batang pohon besar yang dikikis dan disatukan menjadi satu perahu panjang.",
       "contoh": [
         {
           "hanzi": "独木龙舟节是台江苗族的传统节日。",
@@ -6186,19 +6186,19 @@
       "asal_usul_legenda": "Versi populer mengaitkan 花山节 dengan penghormatan kepada leluhur dan usaha mengumpulkan kembali anggota kelompok yang terpisah karena perang atau migrasi. Kisah ini mencerminkan ingatan kolektif dan tidak diperlakukan sebagai satu-satunya penjelasan historis.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Memilih lokasi dan menegakkan花杆 sebelum festival; arah dan tata pemasangan mengikuti aturan adat.",
+          "kegiatan": "Menentukan lokasi dan memilih pohon杉木; tiang bunga didirikan sebelum festival, umumnya pada rentang lunar 腊月十六至二十八, dengan pucuk menghadap ke timur menurut simbolisme adat setempat.",
           "daerah": "Pingbian Miao Autonomous County, Yunnan"
         },
         {
-          "kegiatan": "Mengadakan祭杆 pada hari pertama dengan nyanyian penghormatan dan persembahan di depan tiang bunga.",
+          "kegiatan": "Mengadakan祭杆 pada hari pertama festival; pemimpin ritual bersama sembilan laki-laki dan delapan perempuan menghadap ke timur, melakukan persembahan, dan menyanyikan 花山起源之歌.",
           "daerah": "Komunitas Miao di Pingbian, Yunnan"
         },
         {
-          "kegiatan": "Menyelenggarakan对歌, tarian芦笙, panjat tiang, dan pertemuan sosial kaum muda.",
+          "kegiatan": "Menyelenggarakan对歌, tarian芦笙, panjat tiang, serta pertemuan sosial kaum muda dalam tahap 闹杆.",
           "daerah": "Lapangan 花山 di Pingbian"
         },
         {
-          "kegiatan": "Menutup festival melalui收杆, disertai nyanyian dan pemindahan tiang sesuai tata adat.",
+          "kegiatan": "Menutup festival melalui收杆; tiang dicabut dan dibawa menuju rumah pemimpin ritual menurut tata adat.",
           "daerah": "Desa-desa Miao di Pingbian, Yunnan"
         }
       ],
@@ -6274,7 +6274,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH menyoroti kegiatan di Wayaocun, Anshun, yang berlangsung 农历正月初七至初九; persiapan花树 dimulai sejak hari keenam. Tanggal ini adalah jadwal lokasi utama yang dicatat, bukan tanggal universal bagi semua kelompok Miao yang memiliki kegiatan bernama 跳花.",
+      "catatan": "Sumber ICH menyoroti kegiatan di Wayaocun, Anshun, yang berlangsung 农历正月初七至初九; persiapan花树 dimulai sejak hari keenam. Pada penutupan sore hari kesembilan, pasangan yang telah lama menikah tetapi belum memiliki anak membawa花树 ke rumah untuk dipuja. Tanggal ini adalah jadwal lokasi utama yang dicatat, bukan tanggal universal bagi semua kelompok Miao yang memiliki kegiatan bernama 跳花.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/15097.html",
@@ -6284,19 +6284,19 @@
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Menyusun花树 dari berbagai cabang tanaman hijau dengan dipimpin寨老.",
+          "kegiatan": "Menyusun花树 dari berbagai cabang tanaman hijau di bawah pimpinan寨老, lalu menyerahkannya kepada rumah tangga yang pada tahun sebelumnya menerima花树 dan memperoleh kelahiran anak.",
           "daerah": "Wayaocun, Anshun, Guizhou"
         },
         {
-          "kegiatan": "Mengarak花树 dari rumah keluarga yang mendapat giliran menuju lokasi di lereng.",
+          "kegiatan": "Mengarak花树 dari rumah keluarga menuju lereng/lokasi跳花坡 dengan iringan唢呐.",
           "daerah": "Wayaocun dan kawasan跳花坡, Anshun"
         },
         {
-          "kegiatan": "Berkumpul untuk meniup芦笙, bernyanyi, menari, dan melakukan kegiatan pergaulan kaum muda.",
+          "kegiatan": "Berkumpul untuk meniup芦笙, bernyanyi, menari, dan melakukan kegiatan pergaulan kaum muda; sebagian pemuda menggunakan busana dan perlengkapan adat khusus.",
           "daerah": "跳花坡 di Anshun, Guizhou"
         },
         {
-          "kegiatan": "Menutup rangkaian dengan menyerahkan atau membawa花树 ke rumah keluarga yang memperoleh giliran menurut adat.",
+          "kegiatan": "Pada penutupan tanggal lunar 正月初九 sore, pasangan yang telah lama menikah tetapi belum memiliki anak membawa花树 pulang untuk dipuja menurut adat setempat; perjumpaan pasangan muda juga dapat menjadi awal proses lamaran.",
           "daerah": "Komunitas Miao di Wayaocun, Anshun"
         }
       ],
