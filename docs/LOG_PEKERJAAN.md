@@ -1228,3 +1228,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Dihapus field typo `conto例` yang kosong dari rekaman FT-413; field baku `contoh` tetap utuh.
 - Pemeriksaan kelompok FT-348–350 dan FT-371–412: tidak dilakukan perubahan karena batas cakupan, kegiatan, dan variasi lokal yang relevan sudah tercermin dalam rekaman kandidat; menghindari perubahan kosmetik tanpa dasar.
 - Perubahan hanya pada satu field kosong yang salah nama. Tidak mengubah batch historis, manifest, prompt resmi, master registry, atau branch `main`.
+
+## 2026-12-21 — Review sumber terarah FT-001–005
+- FT-001: dipertahankan; klaim 年兽 tidak diperlakukan sebagai asal-usul historis yang terbukti, dan variasi makanan regional sudah dibatasi.
+- FT-002: dipertahankan; dibedakan status 清明 sebagai 节气 dan festival, serta legenda Jie Zitui terutama dalam hubungan dengan 寒食.
+- FT-003: dipertahankan; sumber ICH mengonfirmasi tanggal lunar dan banyak lapisan/teori asal-usul, sehingga Qu Yuan tidak dijadikan satu-satunya asal.
+- FT-004: dipertahankan; asal-usul bertahap dan contoh makanan regional tidak digeneralisasi.
+- FT-005: dipertahankan; tradisi 乞巧/pemujaan bintang dipisahkan dari citra romantis modern.
+- Manifest diperbarui untuk lima ID menjadi `MASUK_KANDIDAT_SETELAH_REVIEW`; tidak ada perubahan isi rekaman JSON karena tidak ditemukan kebutuhan koreksi yang cukup kuat.
+- Batas: pemeriksaan terarah terhadap klaim utama, bukan verifikasi menyeluruh seluruh detail sejarah atau seluruh referensi.
