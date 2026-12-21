@@ -1494,3 +1494,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-165 千军台庄户幡会: diperbaiki urutan lokasi utama prosesi; sumber pemerintah daerah 2026 menyebut Qianjuntai pada lunar 1/15 dan Zhuanghu pada lunar 1/16.
 - Manifest, kandidat bagian 03, README, dan catatan proyek diperbarui; batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-166–170
+- FT-166 贵德六月庙会: tanggal lunar 19–25 bulan keenam dikonfirmasi dan dicatat eksplisit sebagai rentang.
+- FT-167 茶园游会: tanggal lunar 25–28 bulan ketiga dan struktur prosesi komunal dikonfirmasi.
+- FT-168 圣堂庙会: rentang keseluruhan tradisional dikoreksi menjadi lunar 3/26–28; puncak prosesi 3/27–28 dibedakan.
+- FT-169 天成观庙会: asal penghormatan kepada孙思邈 dan perubahan jadwal historis ke lunar 1/15 dikonfirmasi.
+- FT-170 厂甸庙会: kronologi penghentian, pembukaan kembali 1963, dan pemulihan 2001 diperjelas.
+- Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
