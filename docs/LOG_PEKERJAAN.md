@@ -1240,3 +1240,5 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 
 
 - Review terarah FT-006–FT-010 pada kandidat FT: FT-006 元宵节, FT-007 重阳节, FT-009 冬至, dan FT-010 中元节 dipertahankan tanpa patch substantif. FT-008 腊八节 diperbaiki pada ketepatan wilayah: 腊八豆腐 dibatasi ke 黟县, Anhui, dan 腊八面 dicatat untuk 澄城, Shaanxi. Manifest diperbarui. Review ini tidak berarti seluruh klaim sejarah dan variasi sudah diverifikasi menyeluruh.
+
+- Review terarah FT-011–FT-015 pada kandidat FT selesai. FT-011 泼水节, FT-013 那达慕, dan FT-014 三月三 dipertahankan tanpa patch substansi. FT-012 火把节 diperjelas: tanggal 24–26 bulan keenam lunar merujuk pada praktik Chuxiong, Yunnan, dan tidak digeneralisasi ke semua komunitas Yi. FT-015 雪顿节 diperjelas: kalender Tibet 七月初一 dikonversi secara berbeda setiap tahun dan rentang Masehi ditulis sekitar Juli–Agustus. Manifest diperbarui. Review ini bersifat terarah, bukan verifikasi menyeluruh seluruh klaim.
