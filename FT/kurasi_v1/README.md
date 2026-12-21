@@ -252,3 +252,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/p
 - FT-145 丫髻山庙会: catatan Ming/Qing dibedakan dari jadwal kontemporer; pelaksanaan 2026 tercatat lunar 4/1–18.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-146–150 — 2026-12-21
+- FT-146 晋祠庙会: ICH nasional mengonfirmasi赛神会 mulai lunar 7/1, hari utama penghormatan 7/2, dan pertunjukan opera berlangsung lima hari sejak hari utama.
+- FT-147 上海龙华庙会: ICH nasional mencatat sejarah pergeseran hari utama dari lunar 3/3 ke 3/15 pada masa Qing; penyelenggaraan umumnya sekitar Qingming.
+- FT-148 武当山庙会: dua rentang lunar dikonfirmasi, tetapi frekuensi berbeda redaksi antara laman ICH nasional (dua periode per tahun) dan ICH Provinsi Hubei 2017 (dua periode setiap dua tahun). Frekuensi ditandai belum terselesaikan.
+- FT-149 秦淮灯会: ICH nasional mendukung tradisi春节至元宵节; edisi 2026 menurut Pemerintah Nanjing berlangsung lunar 1/1–1/18 dan diperpanjang hingga 31 Maret.
+- FT-150 豫园灯会: Pemerintah Shanghai mengonfirmasi pola tradisional lunar 1/1–1/18, 上灯日 1/13 dan 落灯日 1/18; edisi 2026 berlangsung 36 hari dengan enam zona.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
