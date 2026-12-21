@@ -183,3 +183,10 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-107 dipertahankan tanpa patch isi setelah pemeriksaan pemerintah Xinhuang.
 - FT-109 tetap ditahan dan tidak masuk kandidat aktif sampai bukti struktur festival komunal mencukupi.
 - Total kandidat aktif tetap 421.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-111–115)
+- FT-111 dan FT-114: hasil review terdahulu direkonsiliasi dan status editorial diperbarui.
+- FT-112: dipertahankan setelah pemeriksaan sumber; diperjelas sebagai pertemuan komunal Shui di Chenmengpo pada hari Mao pertama setelah Qingming.
+- FT-113 tetap di luar FT; FT-115 tetap ditahan pending bukti struktur festival komunal.
+- Total kandidat aktif tetap 421.
