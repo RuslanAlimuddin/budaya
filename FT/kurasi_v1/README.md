@@ -66,3 +66,6 @@ Validasi tahap ini tetap mengacu pada dataset 420 rekaman; koreksi terarah tamba
 - Perubahan merupakan penyelarasan editorial berdasarkan rekaman dan sumber resmi yang ditinjau; bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
 
 Dataset kandidat tetap 420 rekaman; perubahan pada tahap ini menyentuh enam rekaman, sedangkan FT-335 diperiksa dan dipertahankan tanpa perubahan.
+
+### Normalisasi anomali skema FT-413 — 2026-12-21
+Field typo `conto例` yang kosong dihapus dari FT-413; field baku `contoh` beserta seluruh isinya dipertahankan. Tidak ada isi contoh, identitas rekaman, atau struktur rekaman lain yang diubah. Pemeriksaan kelompok FT-348–350 dan FT-371–412 tidak memunculkan kebutuhan koreksi tambahan yang dapat dibenarkan tanpa mengulang sumber atau mengubah isi yang sudah selaras.
