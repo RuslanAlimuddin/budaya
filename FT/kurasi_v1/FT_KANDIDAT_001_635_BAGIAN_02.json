@@ -3662,8 +3662,8 @@
       "hanzi_tradisional": null,
       "pinyin": "shuǐ zú tóng gǔ jié",
       "arti_harfiah": "Festival Genderang Perunggu masyarakat Shui.",
-      "makna": "Perayaan komunitas Shui di kawasan Jichang dan Yanghe, Duyun, yang berpusat pada pertemuan warga dan permainan musik genderang perunggu. Tradisi ini memperingati keberhasilan leluhur mengatasi ancaman dan kesulitan setelah menetap di wilayah tersebut.",
-      "asal_usul": "Menurut Komisi Urusan Etnis Nasional Tiongkok, legenda lokal menceritakan bahwa leluhur yang bermigrasi menghadapi konflik antarkelompok serta ancaman harimau dan macan tutul. Setelah keadaan membaik, desa-desa sepakat berkumpul di Chenmengpo untuk merayakan keberhasilan itu pada hari Mao pertama setelah Qingming.",
+      "makna": "Perayaan tahunan masyarakat Shui di kawasan Jichang dan Yanghe, Duyun, Guizhou, yang berpusat pada pertemuan antardesa di Chenmengpo Yakouzhai dan penggunaan genderang perunggu. Warga berkumpul untuk memperingati keselamatan leluhur menurut tradisi setempat. Kisah asal-usulnya merupakan legenda komunitas, bukan fakta sejarah yang telah dibuktikan.",
+      "asal_usul": "Menurut catatan Komisi Urusan Etnis Nasional dan sumber pendidikan Universitas Normal Shaanxi, perayaan berlangsung pada hari Mao pertama setelah Qingming. Legenda setempat menceritakan leluhur Shui yang bermigrasi menghadapi konflik dan ancaman binatang buas; setelah keadaan membaik, desa-desa menetapkan pertemuan di Chenmengpo untuk memperingati keselamatan. Kisah ini dicatat sebagai legenda asal-usul, bukan sejarah terverifikasi.",
       "contoh": [
         {
           "hanzi": "铜鼓节是水族的民间节日。",
@@ -3704,30 +3704,30 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival berlangsung pada hari Mao pertama setelah Qingming, bukan pada tanggal tetap kalender lunar. Karena tanggal bergantung pada urutan hari cabang bumi setelah istilah matahari Qingming, tanggal_lunar diisi null. Lokasi yang disebut sumber adalah Chenmengpo Yakouzhai, dengan peserta dari kawasan Jichang dan Yanghe, Duyun, Guizhou.",
+      "catatan": "Festival berlangsung pada hari Mao pertama setelah Qingming, bukan pada tanggal tetap kalender lunar. Karena tanggal bergantung pada urutan hari cabang bumi setelah istilah matahari Qingming, tanggal_lunar diisi null. Sumber menyebut warga Shui dari Jichang dan Yanghe, Duyun, berkumpul di Chenmengpo Yakouzhai. Jangan menggeneralisasi festival ini ke semua komunitas Shui atau kelompok etnis lain.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml",
+      "sumber_ref": "Komisi Urusan Etnis Nasional Tiongkok, 水族风俗习惯: https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml; Universitas Normal Shaanxi, 水族: https://www.xsc.snnu.edu.cn/info/1030/8273.htm; 民族网, 水族节日之铜鼓节: https://www.minzu56.net/szu/jr/14443.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Hari Mao pertama setelah Qingming; biasanya pada musim semi, tetapi tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Legenda setempat menyatakan leluhur Shui yang baru bermigrasi menghadapi konflik dan ancaman binatang buas. Setelah masyarakat berhasil mengatasi bahaya, mereka menetapkan pertemuan tahunan untuk memperingati keselamatan tersebut. Kisah ini merupakan legenda asal-usul komunitas.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga dari desa-desa berkumpul di kawasan Chenmengpo Yakouzhai.",
+          "kegiatan": "Warga dari komunitas Shui di Jichang dan Yanghe berkumpul di Chenmengpo Yakouzhai untuk perayaan tahunan.",
           "daerah": "Jichang dan Yanghe, Duyun, Guizhou"
         },
         {
-          "kegiatan": "Genderang perunggu dan genderang kulit dipukul untuk mengiringi pertemuan dan pertunjukan.",
-          "daerah": "Chenmengpo, Duyun, Guizhou"
+          "kegiatan": "Genderang perunggu menjadi pusat perayaan dan dimainkan dalam pertemuan komunitas.",
+          "daerah": "Chenmengpo Yakouzhai, Duyun, Guizhou"
         },
         {
-          "kegiatan": "Warga meniup alat musik tiup tradisional dan menyanyikan lagu rakyat.",
-          "daerah": "Komunitas Shui di Jichang dan Yanghe"
+          "kegiatan": "Legenda lokal tentang keselamatan leluhur dikenang melalui pertemuan dan perayaan bersama.",
+          "daerah": "Komunitas Shui di Jichang dan Yanghe, Duyun"
         },
         {
-          "kegiatan": "Keluarga dan kerabat saling mengunjungi serta menikmati suasana perayaan.",
-          "daerah": "Desa-desa Shui sekitar Chenmengpo, Duyun"
+          "kegiatan": "Musik dan kegiatan sosial dapat menyertai pertemuan; bentuk pertunjukan rinci dapat berubah menurut penyelenggaraan lokal.",
+          "daerah": "Chenmengpo dan desa-desa Shui yang berpartisipasi"
         }
       ],
       "makanan_khas": [
@@ -3751,7 +3751,7 @@
         }
       ],
       "makna_filosofis": "Genderang menjadi lambang ingatan kolektif dan kemampuan komunitas menghadapi kesulitan. Pertemuan tahunan memperbarui solidaritas antardesa serta rasa syukur atas keselamatan bersama.",
-      "variasi_daerah": "Sumber merujuk khusus pada komunitas Shui di Jichang dan Yanghe, Duyun, yang berkumpul di Chenmengpo. Jangan menyamakan festival lokal ini dengan seluruh tradisi genderang perunggu di kelompok etnis lain."
+      "variasi_daerah": "Entri ini merujuk pada perayaan komunitas Shui di Jichang dan Yanghe, Duyun, dengan lokasi pertemuan Chenmengpo Yakouzhai. Hari pelaksanaan mengikuti hari Mao pertama setelah Qingming. Jangan mencampurkan perayaan ini dengan festival genderang perunggu kelompok etnis lain atau tradisi genderang Shui di daerah lain."
     },
     {
       "id": "FT-114",
