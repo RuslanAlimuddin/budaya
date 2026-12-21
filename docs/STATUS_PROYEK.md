@@ -324,3 +324,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-059: tanggal 23–25 bulan lunar keempat dan rute utama di Dali diperjelas.
 - FT-060: urutan kegiatan tradisional dan rentang tanggal tradisional dibedakan dari festival publik Nujiang 20–22 Desember.
 - Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber FT-061–FT-065 — 2026-12-21
+- FT-061: perpindahan Xibe tahun 1764, tanggal lunar 四月十八, dan kegiatan peringatan dikonfirmasi.
+- FT-062: cakupan Suining, kepulangan perempuan menikah, 祭女祖, 祭狗祭牛, 黑饭 dan 糍粑 dikonfirmasi; rincian kegiatan diselaraskan.
+- FT-063: jadwal lunar, lomba tiga hari, dan konstruksi perahu dari tiga batang pohon besar dikonfirmasi.
+- FT-064: jadwal Pingbian, persiapan tiang, orientasi timur, dan empat tahap ritual diperjelas.
+- FT-065: jadwal Wayaocun dan praktik penutupan khusus pasangan lama menikah yang belum memiliki anak diperjelas.
+- Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
