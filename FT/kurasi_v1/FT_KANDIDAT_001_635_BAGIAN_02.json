@@ -4537,7 +4537,7 @@
       "pinyin": "nà xī zú bàng bàng huì",
       "arti_harfiah": "Pertemuan Pasar Alat Bertangkai masyarakat Naxi.",
       "makna": "Pasar tradisional masyarakat Naxi di Lijiang yang berlangsung pada hari kelima belas bulan pertama kalender lunar. Pasar ini mempertemukan petani dan pedagang untuk bertukar alat pertanian, bibit pohon buah, bunga, serta barang rumah tangga, sekaligus menandai berakhirnya rangkaian Tahun Baru dan dimulainya persiapan musim tanam.",
-      "asal_usul": "National Ethnic Affairs Commission mencatat棒棒会 berlangsung pada正月十五 di Lijiang. Awalnya pasar ini dikenal sebagai pertemuan untuk memperdagangkan alat pertanian dari bambu, kayu, dan besi serta bibit pohon buah. Kegiatan tersebut menjadi penanda peralihan dari perayaan Tahun Baru menuju persiapan pertanian.",
+      "asal_usul": "National Ethnic Affairs Commission mencatat棒棒会 berlangsung pada农历正月十五 di Lijiang dan menggambarkannya sebagai pasar tradisional dengan alat pertanian, bibit pohon buah, serta bunga. Sumber lokal menyampaikan beberapa versi tentang awal kemunculannya, termasuk pasar alat pertanian di kawasan Baisha dan tradisi yang berkaitan dengan pertemuan di sekitar kuil. Tidak ada satu versi asal-usul yang dipastikan sebagai fakta tunggal.",
       "contoh": [
         {
           "hanzi": "棒棒会在农历正月十五举行。",
@@ -4581,11 +4581,11 @@
       "catatan": "Tanggal utama adalah农历正月十五. Lokasi pasar telah bergeser dari kawasan kota lama ke lokasi sekitar kota Lijiang; deskripsi tidak menyiratkan bahwa semua kegiatan berlangsung di tempat historis yang sama.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "National Ethnic Affairs Commission, 纳西族风俗习惯: https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml; Yunnan Airport Group, 棒棒会: https://km.ynairport.com/ssmzjr.jhtml; China.com, 纳西族春节的那些事儿: https://caifang.china.com.cn/2017-02/06/content_9319135.htm",
+      "sumber_ref": "National Ethnic Affairs Commission, 纳西族风俗习惯: https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml; Yunnan Provincial Department of Culture and Tourism, 元宵多欢乐！云南一大波民俗活动邀您乐“宵”遥: https://www.ynxc.gov.cn/html/2025/dianyoumudedi_0212/3019903.html; Lijiang Radio, 纳西民俗里的正月十五: https://www.lijiang.cn/article/145712.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
       "tanggal_masehi_kira_kira": "Hari kelima belas bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
-      "asal_usul_legenda": "Sumber lokal menyebut pasar ini berkembang dari pertemuan kuil dan kemudian menjadi pasar alat pertanian, bukan dari legenda mitologis. Perubahan fungsi pasar merupakan bagian dari sejarah sosial Lijiang.",
+      "asal_usul_legenda": "Asal-usul棒棒会 memiliki beberapa penjelasan lokal. Karena sumber-sumber menyajikan versi yang berbeda, kisah-kisah tersebut diperlakukan sebagai penjelasan tradisional atau sejarah lokal yang belum dapat dipastikan sebagai satu kronologi tunggal.",
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Petani dari daerah sekitar datang ke Lijiang untuk membeli dan menukar alat pertanian.",
@@ -4634,8 +4634,8 @@
       "hanzi_tradisional": null,
       "pinyin": "yí zú chā huā jié",
       "arti_harfiah": "Festival Menyematkan Bunga masyarakat Yi.",
-      "makna": "Perayaan masyarakat Yi di Chuxiong, Yunnan, yang berkaitan dengan bunga azalea merah (马缨花), penghormatan leluhur, doa bagi panen, ternak, kesehatan, dan kebahagiaan. Warga menghias rumah, ladang, hewan, dan pakaian dengan bunga serta mengadakan nyanyian dan tarian.",
-      "asal_usul": "Sumber pemerintah daerah Chuxiong dan China Civilization Network mencatat festival pada hari kedelapan bulan kedua kalender lunar. Tradisi setempat menghubungkan perayaan dengan kisah Miyi Luo, seorang perempuan Yi yang menurut legenda mengorbankan diri untuk melawan kepala wilayah yang kejam. Bunga azalea merah kemudian menjadi simbol keberanian dan keberuntungan dalam cerita lokal.",
+      "makna": "Perayaan tradisional masyarakat Yi di kawasan Tanhua, Kabupaten Dayao, Yunnan, yang berpusat pada penghormatan kepada dewa bunga 马缨花 serta pertemuan komunal, nyanyian, tarian, dan saling menyematkan bunga. Tradisi ini menggabungkan unsur ritual, adat pergaulan, busana, dan seni pertunjukan.",
+      "asal_usul": "Pusat Perlindungan Warisan Budaya Takbenda Yunnan mencatat 插花节 sebagai perayaan masyarakat Yi di Tanhua, Dayao, yang berlangsung setiap农历二月初八 di kawasan hutan Qianbailin, Tanhua Mountain. Upacara penghormatan kepada dewa bunga 马缨花 dipimpin oleh Bimo dan diikuti masyarakat yang berkumpul. Kisah Miyi Luo merupakan legenda setempat yang menjelaskan makna bunga, bukan fakta sejarah yang telah dibuktikan secara independen.",
       "contoh": [
         {
           "hanzi": "插花节是彝族的传统节日。",
@@ -4676,30 +4676,30 @@
         "cerita_rakyat"
       ],
       "tingkat": "dasar",
-      "catatan": "Tanggal utama di Chuxiong adalah农历二月初八. Nama 马缨花节 juga digunakan untuk festival yang sama atau varian lokalnya. Entri ini tidak menganggap semua komunitas Yi merayakannya dengan cara yang identik.",
+      "catatan": "Cakupan utama entri ini dibatasi pada tradisi 插花节 masyarakat Yi di Tanhua, Dayao, pada农历二月初八. Festival 马缨花节 di lokasi lain seperti Bendantshan, Chuxiong, memiliki penyelenggaraan dan konteks lokal yang perlu dibedakan, bukan otomatis dianggap satu praktik identik.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Chuxiong City Government, 彝族马缨花节: https://www.cxs.gov.cn/info/20855/512338.htm; China Civilization Network, 插花节: https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_yiz/201108/t20110829_96916.html; China Nationalities Culture Resource Library, 插花节的传说: https://m.k3sys.com/mzwhzyk/674771/689918/689921/752636/index.html",
+      "sumber_ref": "Yunnan Intangible Cultural Heritage Protection Center, 插花节: https://www.ynich.cn/rule/gala/1877.html; Chuxiong City Government, 楚雄•紫溪板凳山2023“彝族马缨花节”开幕: https://www.cxs.gov.cn/info/20855/512338.htm; Yunnan Airport Group, 插花节: https://km.ynairport.com/ssmzjr.jhtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "二月初八",
       "tanggal_masehi_kira_kira": "Hari kedelapan bulan kedua kalender lunar; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Legenda Miyi Luo menceritakan seorang perempuan Yi yang menghadapi kepala wilayah yang menindas masyarakat dan mengorbankan dirinya untuk menghentikan kejahatan tersebut. Kisah ini merupakan legenda lokal, bukan peristiwa sejarah yang telah dibuktikan secara independen.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga mengenakan pakaian terbaik, menyematkan bunga azalea pada rambut, dan saling memberi bunga.",
-          "daerah": "Dayaо dan komunitas Yi di Chuxiong, Yunnan"
+          "kegiatan": "Masyarakat Yi dari kawasan sekitar berkumpul di hutan Qianbailin, Tanhua Mountain, membawa makanan dan mengenakan pakaian perayaan.",
+          "daerah": "Tanhua Mountain, Kabupaten Dayao, Yunnan"
         },
         {
-          "kegiatan": "Bunga dipasang pada pintu rumah sebagai doa bagi keselamatan keluarga dan kelangsungan keturunan.",
-          "daerah": "Desa-desa Yi di Chuxiong"
+          "kegiatan": "Bimo memimpin upacara penghormatan kepada dewa bunga 马缨花 bersama gadis-gadis terpilih dan warga yang hadir.",
+          "daerah": "Tanhua Mountain, Kabupaten Dayao, Yunnan"
         },
         {
-          "kegiatan": "Bunga dipasang di tepi ladang dan kandang ternak sebagai doa untuk panen dan kesehatan hewan.",
-          "daerah": "Wilayah pertanian Yi di Dayaо, Chuxiong"
+          "kegiatan": "Warga menari bersama, memainkan alat musik, menyanyikan lagu arak dan lagu Meige setelah upacara.",
+          "daerah": "Tanhua Mountain, Kabupaten Dayao, Yunnan"
         },
         {
-          "kegiatan": "Warga mengadakan pertunjukan seni, bernyanyi, menari, dan berkumpul di kawasan bunga yang bermekaran.",
-          "daerah": "Zixi Mountain dan komunitas Yi di Chuxiong"
+          "kegiatan": "Kaum muda saling berbalas lagu di bawah pepohonan dan dapat bertukar bunga 马缨花 sebagai tanda harapan baik.",
+          "daerah": "Tanhua Mountain, Kabupaten Dayao, Yunnan"
         }
       ],
       "makanan_khas": [
@@ -4723,7 +4723,7 @@
         }
       ],
       "makna_filosofis": "Bunga menjadi lambang kehidupan, keberanian, cinta, dan harapan. Tindakan menyematkan bunga pada orang, rumah, ladang, dan hewan menghubungkan kebahagiaan pribadi dengan kesejahteraan keluarga serta keberhasilan pertanian.",
-      "variasi_daerah": "Festival terutama terdokumentasi di Dayaо dan kawasan Chuxiong. Legenda, kegiatan pasar, dan bentuk hiburan dapat berbeda antardesa; istilah插花节 dan马缨花节 dipakai untuk tradisi yang berhubungan erat."
+      "variasi_daerah": "Sumber utama yang dirujuk mendokumentasikan 插花节 di Tanhua, Dayao. Festival 马缨花节 di Bendantshan, Chuxiong, juga berlangsung pada sekitar tanggal lunar yang sama, tetapi merupakan penyelenggaraan lokal di tempat berbeda; rincian dan riwayatnya tidak digabungkan tanpa bukti bahwa seluruh praktiknya identik."
     },
     {
       "id": "FT-126",
