@@ -3632,11 +3632,26 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "准备鱼类供品祭扫祖先（menyiapkan persembahan ikan untuk menghormati leluhur dan makam）",
-        "组织捕鱼和鱼宴（mengadakan kegiatan menangkap ikan dan jamuan ikan）",
-        "举行赛马、射箭和摔跤等竞技（mengadakan pacuan kuda, panahan, gulat, dan kompetisi lain）",
-        "开展音乐、歌舞和抓嘎拉哈等活动（mengadakan musik, nyanyian, tarian, dan permainan tulang tradisional）",
-        "召开哈拉会议，维系氏族联系（mengadakan pertemuan hala untuk menjaga hubungan kelompok marga）"
+        {
+          "kegiatan": "Menyiapkan persembahan ikan untuk menghormati leluhur dan makam.",
+          "daerah": "Komunitas Xibe di Lanxi, Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan kegiatan menangkap ikan dan jamuan ikan.",
+          "daerah": "Komunitas Xibe di Lanxi, Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan pacuan kuda, panahan, gulat, dan kompetisi tradisional lain.",
+          "daerah": "Komunitas Xibe di Lanxi, Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan musik, nyanyian, tarian, dan permainan tulang tradisional.",
+          "daerah": "Komunitas Xibe di Lanxi, Heilongjiang"
+        },
+        {
+          "kegiatan": "Mengadakan pertemuan hala untuk menjaga hubungan kelompok marga.",
+          "daerah": "Komunitas Xibe di Lanxi, Heilongjiang"
+        }
       ],
       "makanan_khas": [
         {
@@ -3716,10 +3731,22 @@
       "tanggal_masehi_kira_kira": "15–17 Juni (tanggal penyelenggaraan modern yang ditetapkan pemerintah daerah)",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行以贸易和商品交换为核心的集市（mengadakan pasar yang berpusat pada perdagangan dan pertukaran barang）",
-        "展示陶器、手工艺品和地方产品（memamerkan tembikar, kerajinan, dan produk lokal）",
-        "举办民族歌舞和非遗文化展示（menyelenggarakan pertunjukan seni etnis dan pameran warisan budaya takbenda）",
-        "开展地方农牧产品展销活动（mengadakan pameran dan penjualan produk pertanian serta peternakan）"
+        {
+          "kegiatan": "Mengadakan pasar yang berpusat pada perdagangan dan pertukaran barang.",
+          "daerah": "Aba, Prefektur Otonom Tibet dan Qiang, Sichuan"
+        },
+        {
+          "kegiatan": "Memamerkan tembikar, kerajinan, dan produk lokal.",
+          "daerah": "Aba, Sichuan"
+        },
+        {
+          "kegiatan": "Menyelenggarakan pertunjukan seni etnis dan pameran warisan budaya takbenda.",
+          "daerah": "Aba, Sichuan; program mengikuti penyelenggaraan setempat"
+        },
+        {
+          "kegiatan": "Mengadakan pameran dan penjualan produk pertanian serta peternakan.",
+          "daerah": "Aba, Sichuan"
+        }
       ],
       "makanan_khas": [
         {
@@ -3799,11 +3826,26 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "举行煨桑仪式，敬奉山神（mengadakan ritual membakar persembahan untuk menghormati dewa gunung）",
-        "在草坝或神山附近搭帐篷聚会（mendirikan tenda dan berkumpul di padang rumput atau sekitar gunung suci）",
-        "举行赛马、射箭等传统竞技（mengadakan pacuan kuda, panahan, dan kompetisi tradisional）",
-        "跳锅庄、唱民歌并举行篝火活动（menari Guozhuang, menyanyikan lagu rakyat, dan mengadakan api unggun）",
-        "分享食物和饮品，庆祝丰收（berbagi makanan dan minuman untuk merayakan panen）"
+        {
+          "kegiatan": "Mengadakan 煨桑 untuk menghormati dewa gunung.",
+          "daerah": "Komunitas Jiarong sekitar Miyaluo, Kabupaten Li, Aba"
+        },
+        {
+          "kegiatan": "Mendirikan tenda dan berkumpul di padang rumput atau sekitar gunung suci.",
+          "daerah": "Komunitas Jiarong sekitar Miyaluo, Kabupaten Li, Aba"
+        },
+        {
+          "kegiatan": "Mengadakan pacuan kuda, panahan, dan kompetisi tradisional.",
+          "daerah": "Komunitas Jiarong yang menyelenggarakan 若木纽"
+        },
+        {
+          "kegiatan": "Menari Guozhuang, menyanyikan lagu rakyat, dan mengadakan api unggun.",
+          "daerah": "Komunitas Jiarong yang menyelenggarakan 若木纽"
+        },
+        {
+          "kegiatan": "Berbagi makanan dan minuman dalam pertemuan komunal.",
+          "daerah": "Komunitas Jiarong yang menyelenggarakan 若木纽"
+        }
       ],
       "makanan_khas": [
         {
@@ -3883,10 +3925,22 @@
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "青年男女跳锅庄舞（pemuda dan pemudi menari Guozhuang）",
-        "吹奏葫芦笙并举行山歌对唱（memainkan hulusheng dan bernyanyi berbalasan）",
-        "围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun）",
-        "举行祈福仪式，为长辈和族人祝愿（mengadakan doa bagi para tetua dan anggota komunitas）"
+        {
+          "kegiatan": "Pemuda dan pemudi menari Guozhuang.",
+          "daerah": "Komunitas Lisu Desa Xinshan, Kabupaten Miyi, Panzhihua, Sichuan"
+        },
+        {
+          "kegiatan": "Memainkan hulusheng dan bernyanyi berbalasan.",
+          "daerah": "Komunitas Lisu Desa Xinshan, Kabupaten Miyi, Panzhihua, Sichuan"
+        },
+        {
+          "kegiatan": "Bernyanyi dan menari mengelilingi api unggun.",
+          "daerah": "Komunitas Lisu Desa Xinshan, Kabupaten Miyi, Panzhihua, Sichuan"
+        },
+        {
+          "kegiatan": "Mengadakan doa bagi para tetua dan anggota komunitas.",
+          "daerah": "Komunitas Lisu Desa Xinshan, Kabupaten Miyi, Panzhihua, Sichuan"
+        }
       ],
       "makanan_khas": [
         {
