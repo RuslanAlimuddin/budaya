@@ -5490,7 +5490,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH menyebut upacara besar masyarakat Miao Dongliujiang berlangsung setiap tiga belas tahun dan sedikitnya tujuh hari. Ini bukan jadwal seragam seluruh kelompok Miao; waktu pelaksanaan ditentukan oleh siklus komunitas dan persiapan ritual, bukan tanggal lunar tahunan. Karena itu tanggal_lunar diisi null. Entri ini dibatasi pada tradisi Miao di sekitar Rongjiang, Guizhou. Batas cakupan kurasi: khusus komunitas Miao Duliujiang di sekitar Rongjiang, Guizhou. Siklus sekitar 13 tahun dan rincian 鼓藏头/ritual leluhur tidak boleh digeneralisasi kepada seluruh kelompok Miao.",
+      "catatan": "Sumber ICH menyebut upacara besar masyarakat Miao Dongliujiang berlangsung setiap tiga belas tahun dan sedikitnya tujuh hari. Ini bukan jadwal seragam seluruh kelompok Miao; waktu pelaksanaan ditentukan oleh siklus komunitas dan persiapan ritual, bukan tanggal lunar tahunan. Karena itu tanggal_lunar diisi null. Entri ini dibatasi pada tradisi Miao di sekitar Rongjiang, Guizhou.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14961.html",
@@ -5607,7 +5607,7 @@
         },
         {
           "kegiatan": "Mengadakan nyanyian berbalasan dan pertunjukan lagu She.",
-          "daerah": "Komunitas She di Zhejiang dan Fujian timur"
+          "daerah": "Komunitas She di Jingning, Zhejiang"
         },
         {
           "kegiatan": "Menyelenggarakan api unggun, tarian, serta permainan dan olahraga tradisional.",
@@ -5635,7 +5635,7 @@
         }
       ],
       "makna_filosofis": "Perayaan ini memelihara ingatan leluhur dan identitas masyarakat She melalui makanan, bahasa, pakaian, serta seni pertunjukan. Nyanyian bersama juga menjadi ruang pewarisan bahasa dan hubungan antargenerasi.",
-      "variasi_daerah": "Jingning di Zhejiang merupakan pusat penting tradisi yang tercatat dalam daftar ICH nasional. Komunitas She di Fujian juga merayakan 三月三, tetapi bentuk pertunjukan, makanan, dan kegiatan dapat berbeda."
+      "variasi_daerah": "Entri ini mengikuti proyek ICH nasional yang didaftarkan oleh Jingning She Autonomous County, Zhejiang. Cakupan kegiatan yang dirinci di sini dibatasi pada komunitas She Jingning; bentuk perayaan She pada tanggal yang sama di wilayah lain tidak otomatis dianggap identik."
     },
     {
       "id": "FT-059",
@@ -5696,8 +5696,8 @@
       "asal_usul_legenda": "Versi populer: tradisi ini kadang dikaitkan dengan sejarah kerajaan Nanzhao dan perjalanan mengunjungi tiga kuil. Sumber-sumber ICH juga mencatat beberapa penjelasan tentang asal-usulnya; hubungan dengan satu peristiwa pendirian tertentu tidak dapat dipastikan sebagai satu-satunya asal.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Berkumpul dalam kelompok desa dan melakukan perjalanan bersama di kawasan Dali.",
-          "daerah": "Dali, Eryuan, Binchuan, dan Weishan, Yunnan"
+          "kegiatan": "Berkumpul dalam rombongan berbasis desa dan memulai perjalanan ritual dari Kuil Chenghuang di Kota Tua Dali, lalu menuju 崇圣寺, 朝阳村本主庙, 庆洞村本主庙, dan berakhir di 马久邑村 pada hari ketiga.",
+          "daerah": "Rute tradisional 绕三灵 di sekitar Dali, Yunnan; urutan dan titik ritual didokumentasikan oleh ICH nasional."
         },
         {
           "kegiatan": "Mengunjungi tempat suci dan melakukan penghormatan serta doa untuk keselamatan keluarga dan hasil panen.",
@@ -5733,7 +5733,7 @@
         }
       ],
       "makna_filosofis": "Perjalanan bersama dan ritual di ruang desa menghubungkan manusia, tempat suci, alam, serta siklus pertanian. Nyanyian dan tarian memperkuat identitas serta solidaritas masyarakat Bai.",
-      "variasi_daerah": "Perayaan terutama berlangsung di desa-desa Bai sekitar Dali dan Danau Erhai. Jalur perjalanan, kuil yang dikunjungi, susunan rombongan, dan durasi dapat berbeda antardesa."
+      "variasi_daerah": "Proyek ICH nasional mendokumentasikan rute utama di sekitar Dali dan Danau Erhai: hari pertama menuju 佛都崇圣寺 dan 神都庆洞本主庙, hari kedua menghormati 段赤诚本主, dan hari ketiga menuju 马久邑村. Entri ini tidak memperluas rute inti ke Eryuan, Binchuan, atau Weishan tanpa bukti khusus; variasi antardesa tetap mungkin."
     },
     {
       "id": "FT-060",
@@ -5784,7 +5784,7 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Waktu tradisional tidak seragam di semua daerah. Sumber ICH menyebut rentang sekitar 农历十二月初五 hingga 次年正月初十, dengan hari 属龙 dipilih sebagai awal di banyak tempat; beberapa komunitas menggunakan mekarnya bunga pohon ceri sebagai penanda. Pemerintah Nujiang kemudian menetapkan 20–22 Desember sebagai tanggal festival publik daerah, tetapi tanggal sipil modern ini harus dibedakan dari rentang tradisional. Karena hari tradisional dipilih secara lokal, tanggal_lunar diisi null.",
+      "catatan": "Waktu tradisional tidak seragam di semua daerah. Sumber ICH nasional mencatat rentang 农历十二月初五 hingga 次年正月初十; banyak komunitas memilih hari 属龙 sebagai awal, sedangkan sebagian menggunakan mekarnya bunga sakura sebagai penanda. Di Nujiang, festival publik daerah ditetapkan pada 20–22 Desember, berbeda dari jadwal tradisional keluarga/komunitas. Karena awal tradisional dipilih secara lokal dalam rentang tersebut, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/art/detail/id/23616.html; China ICH: https://www.ihchina.cn/project_details/18325",
@@ -5794,20 +5794,20 @@
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Menumbuk ketan atau millet untuk membuat 仙米粑粑 sebagai makanan dan persembahan.",
-          "daerah": "Komunitas Lisu di Nujiang, Yunnan"
+          "kegiatan": "Menumbuk ketan atau millet untuk membuat 仙米粑粑 sebagai makanan dan persembahan; kue pertama umumnya diberikan kepada anjing menurut tradisi setempat.",
+          "daerah": "Komunitas Lisu di Nujiang dan wilayah lain yang mewariskan 阔时节"
         },
         {
-          "kegiatan": "Menyelenggarakan doa dan penghormatan leluhur yang dipimpin anggota keluarga yang lebih tua.",
-          "daerah": "Desa-desa Lisu di Nujiang"
+          "kegiatan": "Pada hari kedua, keluarga menyiapkan babi tahun baru; menjelang matahari terbenam, anggota keluarga membersihkan diri dan tetua memimpin doa serta ritual menyambut tahun baru.",
+          "daerah": "Keluarga Lisu di komunitas penyelenggara 阔时节"
         },
         {
-          "kegiatan": "Melakukan penghormatan kepada leluhur dan 三角架 sesuai kepercayaan keluarga setempat.",
-          "daerah": "Komunitas Lisu di Nujiang, terutama pada hari ketiga rangkaian tradisional"
+          "kegiatan": "Pada hari ketiga, keluarga melakukan penghormatan kepada leluhur dan 三角架 menurut kepercayaan setempat.",
+          "daerah": "Komunitas Lisu di Nujiang; rincian ritual dapat berbeda menurut daerah"
         },
         {
-          "kegiatan": "Berkunjung ke kerabat, bernyanyi, menari, bermain ayunan, dan mengikuti射弩 setelah hari-hari ritual.",
-          "daerah": "Lushui, Fugong, Gongshan, dan Lanping, Yunnan"
+          "kegiatan": "Mulai hari keempat, keluarga saling berkunjung dan masyarakat berkumpul untuk bernyanyi, menari, bermain ayunan, serta mengikuti射弩.",
+          "daerah": "Komunitas Lisu di Nujiang dan lokasi perayaan setempat"
         }
       ],
       "makanan_khas": [
@@ -5831,7 +5831,7 @@
         }
       ],
       "makna_filosofis": "阔时节 menandai pembaruan tahun sekaligus menguatkan ikatan keluarga, penghormatan leluhur, dan saling membantu antartetangga. Kegiatan bersama menjadi sarana mempertahankan bahasa, seni, dan identitas masyarakat Lisu.",
-      "variasi_daerah": "Perayaan tersebar di berbagai kabupaten dan kota di Nujiang serta komunitas Lisu di wilayah lain Yunnan. Penanda hari awal dan lama perayaan berbeda menurut kebiasaan setempat; tanggal publik modern 20–22 Desember tidak menghapus variasi tradisional."
+      "variasi_daerah": "Tradisi tersebar di empat kabupaten/kota Nujiang—泸水、福贡、贡山、兰坪—serta sebagian komunitas Lisu di Baoshan, Lijiang, Diqing, dan Dehong. Rentang dan penanda awal berbeda menurut kebiasaan lokal; 20–22 Desember merupakan tanggal festival publik Nujiang, bukan tanggal tunggal universal seluruh komunitas Lisu."
     },
     {
       "id": "FT-061",
