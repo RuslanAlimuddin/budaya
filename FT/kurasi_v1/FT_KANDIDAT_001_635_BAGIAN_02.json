@@ -956,7 +956,7 @@
         "hewan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 开洋、谢洋. Di Xiangshan dan Daishan, ritual mengikuti awal dan akhir musim penangkapan ikan serta jadwal komunitas pelabuhan; di sejumlah lokasi Shandong,祭海 terkait dengan 谷雨 atau tanggal lokal lain. Karena itu tanggal_lunar diisi null dan tanggal aktual harus dibedakan menurut daerah.",
+      "catatan": "Tidak ada satu tanggal lunar yang berlaku untuk seluruh tradisi 开洋、谢洋. Di Xiangshan dan Daishan, ritual mengikuti awal dan akhir musim penangkapan ikan serta jadwal komunitas pelabuhan; di sejumlah lokasi Shandong,祭海 terkait dengan 谷雨 atau tanggal lokal lain. Karena itu tanggal_lunar diisi null dan tanggal aktual harus dibedakan menurut daerah. Batas cakupan kurasi: pertahankan sebagai perayaan komunal nelayan dengan bagian 开洋 dan 谢洋. Bentuk dan tanggal dibatasi per pelabuhan; jangan membuat satu jadwal seragam. Prosesi, pertunjukan rakyat/opera, dan kegiatan pelabuhan hanya dicantumkan sesuai sumber lokal.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 渔民开洋、谢洋节: https://www.ihchina.cn/ccr_detail/15089/; Ningbo Intangible Cultural Heritage Network, 渔民开洋节、谢洋节: https://www.ihningbo.cn/directory/show/24; Ministry of Culture and Tourism, 第一批国家级非物质文化遗产名录: https://www.mct.gov.cn/whzx/ggtz/200606/t20060609_694679.htm",
