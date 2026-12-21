@@ -5852,17 +5852,17 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi utama yang dimaksud adalah upacara di Qufu, Shandong. Tanggal tradisional yang dicatat untuk hari kelahiran Konfusius adalah tanggal 27 bulan kedelapan lunar (阴历八月二十七). Kegiatan publik modern dapat berlangsung lebih lama dan tidak selalu terbatas pada satu hari ritual. Batas cakupan kurasi: fokus pada 公祭孔子大典 di Qufu sebagai kegiatan inti 中国国际孔子文化节. Bedakan dari 家祭 dan upacara 祭孔 di tempat lain; jangan menggeneralisasi upacara lokal ini sebagai bentuk nasional tunggal.",
+      "catatan": "Tradisi utama yang dimaksud adalah upacara di Qufu, Shandong. Tanggal tradisional yang dicatat untuk hari kelahiran Konfusius adalah tanggal 27 bulan kedelapan lunar (阴历八月二十七). Sumber ICH nasional menyebut penyelenggaraan modern berlangsung dalam rentang 26 September–10 Oktober; tanggal dan susunan acara tahunan mengikuti penyelenggara. Batas kurasi: fokus pada 公祭孔子大典 di Qufu sebagai kegiatan inti 中国国际孔子文化节, bukan 家祭 atau semua upacara 祭孔 di tempat lain.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 祭孔大典: https://www.ihchina.cn/project_details/14982.html ; 中国非物质文化遗产网, 中国非物质文化遗产的特性: https://www.ihchina.cn/luntan_details/8414.html",
+      "sumber_ref": "中国非物质文化遗产网, 祭孔大典: https://www.ihchina.cn/project_details/14982.html ; 山东宣传网, 丙午年公祭孔子大典在曲阜孔庙举行: https://www.sdxc.gov.cn/whql/whqlsy/202609/t20260929_18165522.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月二十七",
-      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun karena mengikuti tanggal 27 bulan kedelapan kalender lunar.",
+      "tanggal_masehi_kira_kira": "Rentang penyelenggaraan modern yang dicatat ICH: 26 September–10 Oktober; hari kelahiran tradisional tercatat pada tanggal 27 bulan kedelapan lunar.",
       "asal_usul_legenda": "Upacara ini berakar pada penghormatan historis terhadap Kongzi sebagai guru dan pemikir. Kisah dan penilaian tentang pengaruhnya dalam sejarah pendidikan merupakan tradisi intelektual yang berkembang lintas zaman, bukan satu legenda pendirian festival.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Dalam 公祭孔子大典, pejabat, perwakilan masyarakat, dan peserta mengikuti tata penghormatan resmi kepada Kongzi.",
+          "kegiatan": "Dalam 公祭孔子大典, pejabat, keturunan Kongzi, perwakilan lembaga dan masyarakat mengikuti tata penghormatan resmi kepada Kongzi.",
           "daerah": "Kuil Konfusius, Qufu, Shandong; kegiatan inti 中国国际孔子文化节"
         },
         {
@@ -5874,7 +5874,7 @@
           "daerah": "Kompleks Kuil Konfusius, Qufu"
         },
         {
-          "kegiatan": "Program budaya dan pendidikan dapat menyertai festival untuk memperkenalkan warisan pemikiran Konfusius.",
+          "kegiatan": "Program budaya dan pendidikan menjadi kegiatan pendamping 中国国际孔子文化节; jenis dan jadwalnya berubah menurut tahun.",
           "daerah": "Qufu, Shandong; program pendamping berbeda menurut tahun"
         }
       ],
@@ -6006,7 +6006,7 @@
       "hanzi_tradisional": null,
       "pinyin": "tài hào fú xī jì diǎn",
       "arti_harfiah": "Upacara Penghormatan kepada Taihao Fuxi.",
-      "makna": "Ritual tahunan di Kuil Fuxi, Tianshui, Gansu, untuk mengenang Fuxi, tokoh leluhur dalam tradisi mitologi dan sejarah budaya Tiongkok. Upacara menggabungkan tata persembahan, penghormatan kepada leluhur budaya, dan kegiatan budaya yang berkaitan dengan tradisi lokal. Cakupan kurasi: fokus pada 公祭 publik tahunan di Tianshui dan hubungannya dengan festival budaya/pariwisata Fuxi. Jangan menyajikannya hanya sebagai urutan ritual kuil atau menggeneralisasi semua penghormatan Fuxi.",
+      "makna": "Tradisi penghormatan kepada Fuxi di Kuil Fuxi, Tianshui, Gansu, mencakup祭典 publik resmi dan祭祀民间/庙会 musim semi. Keduanya berkaitan dengan penghormatan kepada Fuxi, tetapi tanggal, penyelenggara, dan bentuk acaranya tidak boleh disatukan. Entri ini memusatkan pembahasan pada 公祭 resmi tahunan yang diselenggarakan pemerintah, sambil menjelaskan secara terpisah rangkaian 民祭 dan庙会.",
       "asal_usul": "Catatan warisan budaya takbenda menyebut bahwa upacara di Kuil Fuxi, Tianshui, telah berlangsung sejak masa Ming, dengan dokumentasi awal pada 1483. Tata dan skala ritual berubah pada masa Ming, Qing, Republik, dan periode modern; bentuk modern tidak boleh dianggap identik dengan praktik pada setiap zaman.",
       "contoh": [
         {
@@ -6048,30 +6048,30 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Entri ini secara khusus merujuk pada upacara di Kuil Fuxi, Tianshui, Gansu. Bentuk modern dilaksanakan pada tanggal 15–17 bulan pertama lunar (正月十五至正月十七) menurut catatan warisan budaya takbenda; jadwal kegiatan pendamping dapat berubah. Batas cakupan kurasi: fokus pada 公祭 publik tahunan di Tianshui dan hubungannya dengan festival budaya/pariwisata Fuxi. Jangan menyajikannya hanya sebagai urutan ritual kuil atau menggeneralisasi semua penghormatan Fuxi.",
+      "catatan": "Cakupan entri adalah 公祭 resmi tahunan di Kuil Fuxi, Tianshui. Sumber sejarah lokal menyebut tanggal 公祭 pernah berubah; sejak 2007 tanggal resminya ditetapkan pada 22 Juni (kalender Gregorian). Ini berbeda dari 民祭 musim semi dan 伏羲庙春节文化庙会 yang berlangsung pada bulan pertama kalender lunar, dengan rangkaian sekitar 正月十三至十七 dan ritual utama pada 正月十五. Sumber ICH nasional juga mencatat perubahan historis tanggal ritual pasca-1949 ke 正月十五至十七; jangan mencampur jadwal 民祭/庙会 dengan 公祭 resmi modern.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 太昊伏羲祭典: https://www.ihchina.cn/project_details/14992.html ; 国家级非遗项目资料, 太昊伏羲祭典: https://www.micselect.com/cn/heritages/taihaofuxijidian-gansushengtianshuishi",
+      "sumber_ref": "中国非物质文化遗产网, 太昊伏羲祭典: https://www.ihchina.cn/project_details/14992.html ; 中国甘肃网, 天水伏羲祭典溯源: https://story.gscn.com.cn/system/2023/06/21/012978072.shtml ; 甘肃文旅, 赓续文脉向新行: https://www.gswbj.gov.cn/a/2025/03/04/24225.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "正月十五至正月十七",
-      "tanggal_masehi_kira_kira": "Tiga hari pada tanggal 15–17 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "公祭 resmi tahunan: 22 Juni sejak penetapan 2007; 民祭/庙会 musim semi merupakan rangkaian terpisah pada bulan pertama kalender lunar.",
       "asal_usul_legenda": "Fuxi merupakan tokoh leluhur dalam mitologi dan narasi asal-usul peradaban Tiongkok. Kisah tentang penemuan bagua, perikanan, dan aturan perkawinan adalah tradisi mitologis; jangan menyajikannya sebagai fakta arkeologis yang telah dibuktikan.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pemerintah dan perwakilan masyarakat menyelenggarakan 公祭 publik untuk menghormati Fuxi.",
+          "kegiatan": "Pemerintah provinsi dan pemerintah daerah menyelenggarakan 公祭 resmi tahunan di Kuil Fuxi; tanggal modern yang ditetapkan adalah 22 Juni.",
           "daerah": "Kuil Fuxi, Tianshui, Gansu"
         },
         {
-          "kegiatan": "Upacara publik memadukan penghormatan, persembahan, dan pembacaan teks ritual sesuai susunan resmi setempat.",
+          "kegiatan": "Upacara 公祭 mencakup pembacaan teks penghormatan, persembahan bunga, tabuhan genderang dan lonceng, serta tata penghormatan resmi.",
           "daerah": "Kompleks Kuil Fuxi, Tianshui"
         },
         {
-          "kegiatan": "Festival budaya/pariwisata Fuxi menyertakan kegiatan publik yang memperkenalkan kisah, simbol, dan warisan budaya terkait Fuxi.",
-          "daerah": "Kota Tianshui, Gansu"
+          "kegiatan": "Secara terpisah, 民祭 musim semi dan 伏羲庙春节文化庙会 berlangsung pada bulan pertama lunar, dengan rangkaian sekitar 正月十三至十七; ritual utama biasanya menjadi bagian puncak kegiatan.",
+          "daerah": "Kuil Fuxi, Tianshui"
         },
         {
-          "kegiatan": "Kegiatan ritual dan program budaya berlangsung dalam rangkaian peringatan beberapa hari.",
-          "daerah": "Tianshui; jadwal program pendamping dapat berubah"
+          "kegiatan": "Kegiatan庙会 pendamping dapat mencakup pertunjukan warisan budaya, opera Qin, permainan teka-teki lampion, dan kunjungan masyarakat; program dapat berubah menurut tahun.",
+          "daerah": "Kawasan Kuil Fuxi, Tianshui"
         }
       ],
       "makanan_khas": [
@@ -6095,7 +6095,7 @@
         }
       ],
       "makna_filosofis": "Upacara ini memperlihatkan cara masyarakat merawat ingatan kolektif tentang tokoh leluhur budaya dan menghubungkan identitas daerah dengan narasi besar peradaban Tiongkok.",
-      "variasi_daerah": "Entri ini dibatasi pada 公祭 publik tahunan di Tianshui, Gansu, yang terintegrasi dengan festival budaya/pariwisata Fuxi. Tradisi penghormatan Fuxi di Huaiyang, Henan, dan tempat lain memiliki kalender serta susunan berbeda dan tidak digabungkan."
+      "variasi_daerah": "Entri ini dibatasi pada tradisi Tianshui, Gansu. 公祭 resmi modern pada 22 Juni harus dibedakan dari 民祭/庙会 musim semi pada bulan pertama lunar. Tradisi penghormatan Fuxi di Huaiyang, Henan, dan tempat lain memiliki kalender serta susunan berbeda dan tidak digabungkan."
     },
     {
       "id": "FT-140",
@@ -6149,7 +6149,7 @@
       "catatan": "Tradisi di Wahuanggong, Shexian, berlangsung dalam periode tanggal 1–18 bulan ketiga lunar. Dalam kepercayaan setempat, tanggal 18 dipandang sebagai hari kelahiran Nüwa. Karena festival dan kunjungan berlangsung selama satu rentang, tanggal_lunar diisi null; rentang lunar dan keyakinan tanggal puncaknya dijelaskan di sini.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 女娲祭典: https://www.ihchina.cn/art/detail/id/14994.html ; 河北省涉县女娲祭典资料: https://micselect.com/cn/heritages/nvwajidian-hebeishengshexian",
+      "sumber_ref": "中国非物质文化遗产网, 女娲祭典（涉县）: https://www.ihchina.cn/project_details/14994 ; 娲皇宫, 民俗信仰: https://www.shexianwahuanggong.com/minsuxinyang/",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Berlangsung pada tanggal 1–18 bulan ketiga kalender lunar; tanggal Gregorian berubah setiap tahun.",
