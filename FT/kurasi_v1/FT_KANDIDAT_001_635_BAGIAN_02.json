@@ -2084,6 +2084,108 @@
       "variasi_daerah": "祭寨神林 dipertahankan sebagai bagian inti 昂玛突节 pada komunitas Hani yang terdokumentasi, bukan festival mandiri. Rincian tiga hari, pembagian daging, dan jamuan panjang secara khusus merujuk pada praktik Habo di Yuanyang; desa lain memiliki tanggal dan susunan kegiatan berbeda."
     },
     {
+      "id": "FT-093",
+      "kategori": "FT",
+      "hanzi": "仡佬毛龙节",
+      "hanzi_tradisional": null,
+      "pinyin": "gē lǎo máo lóng jié",
+      "arti_harfiah": "Festival Naga Berbulu masyarakat Gelao.",
+      "makna": "Festival dan tradisi pertunjukan naga masyarakat Gelao di Shiqian, Guizhou. 毛龙 dibuat dari rangka bambu dan kertas berwarna, lalu dibawa dalam rangkaian ritual dan pertunjukan komunitas pada musim Tahun Baru Imlek hingga Festival Lentera. Kegiatan berpusat pada desa-desa Gelao di Longjing dan Tangshan serta dapat melibatkan kelompok etnis lain di Shiqian. Cakupan kurasi: pertahankan sebagai festival lokal Shiqian karena sumber pemerintah mendokumentasikan perayaan komunal tahunan yang disebut 仡佬毛龙节, bukan hanya teknik tari naga yang dipertunjukkan pada festival lain.",
+      "asal_usul": "Warisan budaya takbenda nasional mencatat dugaan bahwa tradisi 毛龙 mungkin berhubungan dengan penghormatan kuno masyarakat Gelao terhadap 竹王 dan simbol kesuburan. Hubungan tersebut merupakan hipotesis asal-usul, bukan kesimpulan sejarah yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "仡佬毛龙节主要在元宵节期间举行。",
+          "pinyin": "gē lǎo máo lóng jié zhǔ yào zài yuán xiāo jié qī jiān jǔ xíng",
+          "id": "Festival Naga Berbulu Gelao terutama berlangsung pada masa Festival Lentera."
+        },
+        {
+          "hanzi": "人们用竹篾和彩纸制作毛龙。",
+          "pinyin": "rén men yòng zhú miè hé cǎi zhǐ zhì zuò máo lóng",
+          "id": "Orang-orang membuat naga berbulu menggunakan bilah bambu dan kertas warna."
+        },
+        {
+          "hanzi": "舞龙队表演各种传统技法。",
+          "pinyin": "wǔ lóng duì biǎo yǎn gè zhǒng chuán tǒng jì fǎ",
+          "id": "Kelompok penari naga menampilkan berbagai teknik tradisional."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "毛龙",
+          "pinyin": "máo lóng",
+          "id": "naga rakyat yang menjadi pusat pertunjukan"
+        },
+        {
+          "hanzi": "竹篾",
+          "pinyin": "zhú miè",
+          "id": "bilah tipis bambu untuk membuat rangka"
+        },
+        {
+          "hanzi": "请水",
+          "pinyin": "qǐng shuǐ",
+          "id": "ritual meminta atau mengambil air dalam rangkaian upacara naga"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "musik_lagu",
+        "cerita_rakyat"
+      ],
+      "tingkat": "menengah",
+      "catatan": "China ICH menyebut 毛龙 terutama aktif selama 元宵节, tanpa menetapkan satu tanggal-hari yang seragam untuk seluruh desa. Sumber pemerintah Tongren juga mendokumentasikan perayaan tahunan kabupaten pada 正月十一, saat tim 毛龙 dari berbagai desa berkumpul untuk parade dan pertunjukan. Dua konteks ini harus dibedakan: praktik desa selama musim Tahun Baru/元宵 dan acara publik kabupaten modern. Tanggal_lunar tetap null agar tanggal kabupaten 正月十一 tidak digeneralisasi ke seluruh praktik desa.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "China ICH, 仡佬毛龙节: https://www.ihchina.cn/project_details/14969.html; Tongren Government, 2026 Shiqian 毛龙贺新春: https://www.tongren.gov.cn/2026/0228/345246.shtml; Tongren Government, 仡佬毛龙节 and 正月十一 county parade: https://www.tongren.gov.cn/2025/0914/339106.shtml; Ministry of Culture and Tourism, 毛龙节 project review: https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/202404/t20240426_952522.html",
+      "keyakinan": "yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Musim Tahun Baru Imlek hingga 元宵节; acara publik kabupaten Shiqian yang terdokumentasi berlangsung pada 正月十一. Tanggal dan rangkaian desa dapat berbeda.",
+      "asal_usul_legenda": "Sumber ICH menyebut kemungkinan hubungan dengan penghormatan 竹王 dan simbol kesuburan. Karena sumber menyatakannya sebagai dugaan akademis, penjelasan ini tidak ditulis sebagai legenda atau fakta asal-usul yang pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "Komunitas membuat 毛龙 dari bilah bambu dan kertas warna, lalu menyiapkan rangkaian ritual serta pertunjukan.",
+          "daerah": "Desa-desa Gelao di Longjing dan Tangshan, Kabupaten Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Pelaku menjalankan ritual seperti 开光, 请水, dan 烧龙 sesuai tata cara setempat.",
+          "daerah": "Komunitas penyelenggara 毛龙 di Shiqian, Guizhou"
+        },
+        {
+          "kegiatan": "Kelompok penari menampilkan teknik seperti 二龙抢宝, 单龙戏珠, dan 懒龙翻身 dalam rangkaian perayaan.",
+          "daerah": "Longjing, Tangshan, serta desa-desa sekitar Shiqian"
+        },
+        {
+          "kegiatan": "Pada acara publik kabupaten yang didokumentasikan pemerintah, puluhan kelompok 毛龙 dari berbagai township berkumpul untuk parade dan pertunjukan pada 正月十一.",
+          "daerah": "Kabupaten Shiqian, Guizhou; bentuk acara publik kontemporer"
+        },
+        {
+          "kegiatan": "Warga Gelao dan kelompok etnis lain di Shiqian ikut menyaksikan atau berpartisipasi dalam perayaan regional.",
+          "daerah": "Kabupaten Shiqian, Guizhou"
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "米豆腐",
+          "pinyin": "mǐ dòu fu",
+          "id": "penganan lokal berbahan beras yang diolah menjadi tekstur lembut",
+          "daerah": "Kuliner kawasan Shiqian, Guizhou; bukan sajian ritual wajib 毛龙"
+        },
+        {
+          "hanzi": "社饭",
+          "pinyin": "shè fàn",
+          "id": "nasi tradisional yang dicampur bahan sayuran liar dan bahan lokal",
+          "daerah": "Kuliner tradisional Shiqian dan kawasan sekitarnya; dikaitkan dengan musim perayaan awal tahun"
+        },
+        {
+          "hanzi": "糍粑",
+          "pinyin": "cí bā",
+          "id": "kue ketan yang ditumbuk hingga lengket",
+          "daerah": "Makanan perayaan dan jamuan keluarga di Guizhou timur"
+        }
+      ],
+      "makna_filosofis": "Naga menjadi lambang kekuatan, perlindungan, dan harapan baik dalam tradisi setempat. Pembuatan bersama dan pertunjukan lintas komunitas memperlihatkan kerja kolektif serta kesinambungan seni rakyat.",
+      "variasi_daerah": "Tradisi ini berpusat pada Shiqian, terutama komunitas Gelao Longjing dan Tangshan. China ICH mencatat aktivitas terutama pada 元宵节, sedangkan pemerintah Tongren mendokumentasikan acara publik kabupaten pada 正月十一. Kedua jadwal tidak boleh dipaksakan menjadi satu tanggal universal. Teknik, bentuk naga, dan urutan ritual dapat berbeda antardesa."
+    },
+    {
       "id": "FT-094",
       "kategori": "FT",
       "hanzi": "侗族月也",
