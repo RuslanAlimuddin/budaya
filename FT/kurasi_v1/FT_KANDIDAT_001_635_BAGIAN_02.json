@@ -74,13 +74,13 @@
         "cinta"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tradisional berkaitan dengan perayaan pertengahan bulan ketujuh lunar di kawasan Enshi; sumber penelitian menyebut kegiatan berlangsung sekitar 七月十二. Karena tanggal yang tercatat adalah praktik lokal sekitar pertengahan bulan dan penyelenggaraan modern dapat memiliki jadwal acara sendiri, entri ini tidak menggeneralisasikan satu tanggal lunar tetap untuk semua komunitas.",
+      "catatan": "Tanggal tradisional yang terdokumentasi adalah 农历七月十二. Perayaan modern dapat diselenggarakan di beberapa lokasi dan jadwal acara tambahannya dapat diatur penyelenggara; tanggal inti tradisi tidak digeneralisasi ke seluruh kegiatan modern.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 恩施土家女儿会研究: https://www.ihchina.cn/project_details/22900/; China ICH, 女儿会活动与演变: https://www.ihchina.cn/luntan_details/22900.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Sekitar bulan ketujuh lunar; kegiatan modern biasanya diumumkan oleh penyelenggara Enshi.",
+      "tanggal_lunar": "七月十二",
+      "tanggal_masehi_kira_kira": "Berubah setiap tahun mengikuti kalender lunar; perayaan tradisional tercatat pada hari kedua belas bulan ketujuh.",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
@@ -466,7 +466,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian utama berlangsung pada 农历六月初一 hingga 初六 dan melibatkan beberapa lokasi; karena berupa rentang beberapa hari, bukan satu tanggal tunggal, tanggal_lunar diisi null. Waktu serta urutan kegiatan dapat berubah menurut penyelenggaraan lokal.",
+      "catatan": "Rangkaian utama tercatat pada 农历六月初一 hingga 初六. Sumber pemerintah Linxia menyebut empat hari empat malam untuk rangkaian inti, sedangkan sumber ICH menyebut enam hari; sumber pemerintah Kangle juga mencatat sejumlah titik kegiatan lokal dapat berlangsung lebih panjang. Perbedaan ini berkaitan dengan cara menghitung tahap dan lokasi acara, bukan satu durasi yang seragam. Karena berupa rentang beberapa hari, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Lin Xia Prefecture Government, 莲花山花儿会: https://www.linxia.gov.cn/lxz/lxly/lxwh/gjfwzwhyc/art/2022/art_a0ee5111af814789b966df3b1d48d4a8.html; China Ethnic Folk Literature and Arts Development Center, 莲花山花儿会: https://www.cefla.org.cn/detail/special?id=130; China ICH, 莲花山花儿会: https://www.ihchina.cn/project_details/12436/",
