@@ -209,3 +209,10 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Ini belum merupakan penulisan ulang penuh semua field isi; 332 kandidat awal belum ditinjau per ID. Dataset tetap kandidat kerja, bukan data produksi.
 - Anomali field `conto例` pada FT-413 terdeteksi dan sengaja belum dinormalisasi.
 - Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
+
+### Penyelarasan deskripsi utama 88 kandidat FT — 2026-12-21
+- Ringkasan batas editorial dari field `catatan` diselaraskan ke field `makna` pada 88 rekaman (27 + 20 + 41), tanpa menambah klaim baru.
+- Validasi: total 420, ID unik, sesuai manifest; 88/88 memiliki ringkasan batas; FT-109, FT-115, FT-256, FT-254, FT-232 tetap di luar kandidat.
+- FT-376, FT-382, FT-395 tetap secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
+- Belum dilakukan penyuntingan penuh field asal-usul, adat dan kegiatan, makanan khas, dan variasi daerah; 332 kandidat awal belum ditinjau satu per satu. Dataset tetap kandidat, bukan produksi.
+- Anomali `conto例` pada FT-413 belum dinormalisasi. Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
