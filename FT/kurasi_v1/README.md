@@ -302,3 +302,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/p
 - FT-170 厂甸庙会: ICH nasional mengonfirmasi sejarah sejak masa Jiajing, penetapan jadwal 1918, jeda dan pembukaan kembali 1963, serta pemulihan 2001; urutan kronologi diperjelas.
 
 Review terarah terhadap rekaman batch 34 dan sumber ICH/pemerintah; kelima entri tetap berada dalam cakupan FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-171–175 — 2026-12-21
+- FT-171 当阳关陵庙会: ICH nasional mengonfirmasi penyelenggaraan setiap musim semi atau gugur, penghormatan Guan Yu, drama 当阳杀故事, hiburan rakyat, nazar, dan pasar kuil; tidak ada tanggal lunar tunggal.
+- FT-172 汉阳归元庙会: rekonsiliasi review bersyarat sebelumnya. ICH nasional menyebut Guiyuan Temple didirikan pada 1685 (bukan 1658); kunjungan berlangsung sekitar Tahun Baru Imlek dan puncak pada 正月初九. Tahun pendirian kandidat dikoreksi.
+- FT-173 西山万寿宫庙会: ICH nasional mengonfirmasi 香期 dari lunar 7/20 hingga 9/1, pembukaan utama pagi 8/1, prosesi peziarah, persembahan, dan opera malam.
+- FT-174 张山寨七七会: ICH nasional mengonfirmasi pertemuan di招序村, Jinyun pada Qixi/lunar 7/7, rangkaian ritual, prosesi, pertunjukan, dan pengelolaan giliran antardesa.
+- FT-175 方岩庙会: ICH nasional mengonfirmasi rentang awal lunar bulan 8 hingga Chongyang, lebih dari 50 hari, dengan dua puncak kegiatan.
+
+Review terarah terhadap batch 35 dan sumber ICH nasional; kelima entri tetap dipertahankan sebagai kandidat FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
