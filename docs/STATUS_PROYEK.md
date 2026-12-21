@@ -333,3 +333,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-064: jadwal Pingbian, persiapan tiang, orientasi timur, dan empat tahap ritual diperjelas.
 - FT-065: jadwal Wayaocun dan praktik penutupan khusus pasangan lama menikah yang belum memiliki anak diperjelas.
 - Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber FT-066–FT-070 — 2026-12-21
+- FT-066: 库史 sebagai perayaan leluhur masyarakat Yi dan pemilihan hari baik sekitar November dikonfirmasi.
+- FT-067: perbedaan kalender Yuanyang dan Yuanjiang serta variasi durasi 十月年 diperjelas.
+- FT-068: cakupan Fulu, Sanjiang, 三月初三 dan struktur pertandingan抢花炮 diperinci.
+- FT-069: 米阔勒 di Morgele pada Mei serta rangkaian kerja peternakan dikonfirmasi.
+- FT-070: 卯节 sebagai perayaan empat giliran menurut kalender Shui dan hari 卯 diperjelas.
+- Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
