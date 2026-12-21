@@ -1544,7 +1544,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH menetapkan rentang tradisional setiap tahun pada 农历六月十七日至六月二十五日. Tanggal_lunar diisi null karena rentang ini adalah periode sembilan hari, bukan satu hari tertentu; tanggal periode ditulis secara eksplisit di sini. Kegiatan berlangsung di puluhan desa dan durasi acara tiap desa dapat berbeda.",
+      "catatan": "Sumber ICH menetapkan rentang tradisional setiap tahun pada 农历六月十七日至六月二十五日. Tanggal_lunar diisi null karena rentang ini adalah periode sembilan hari, bukan satu hari tertentu; tanggal periode ditulis secara eksplisit di sini. Kegiatan berlangsung di puluhan desa dan durasi acara tiap desa dapat berbeda. Batas partisipasi ritual inti perlu dibedakan dari penonton: menurut deskripsi ICH nasional, peserta resmi ritual adalah laki-laki dan perempuan muda yang belum menikah; warga lain hadir sebagai penonton. Ketentuan ini merujuk pada deskripsi ritual tradisional yang dicatat sumber, bukan aturan seragam untuk semua acara panggung atau kegiatan kontemporer.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 热贡六月会: https://www.ihchina.cn/project_details/15001.html; Qinghai Normal University, 热贡六月会: https://dmqh.qhnu.edu.cn/html/travel/treasureHuangnanzhou/ExhibitionHall/zt1.html; China ICH, 六月会――热贡的“巫风舞祭”: https://www.ihchina.cn/project_details/11054.html",
@@ -1591,7 +1591,7 @@
         }
       ],
       "makna_filosofis": "Festival ini memperlihatkan hubungan komunitas dengan lanskap gunung dan sungai, serta cara desa menjaga identitas melalui ritual dan seni pertunjukan. Penafsiran tentang dewa pelindung merupakan bagian dari sistem kepercayaan masyarakat setempat dan disampaikan secara deskriptif.",
-      "variasi_daerah": "Festival tercatat di lebih dari lima puluh desa di Tongren. Desa-desa berbeda dalam lama perayaan, urutan ritual, dan bentuk tarian; uraian dari satu desa tidak otomatis berlaku bagi seluruh kawasan Regong."
+      "variasi_daerah": "Festival tercatat di lebih dari lima puluh desa di Tongren. Desa-desa berbeda dalam lama perayaan, urutan ritual, dan bentuk tarian; uraian dari satu desa tidak otomatis berlaku bagi seluruh kawasan Regong. Sumber ICH juga mencatat pembagian peserta ritual inti tersebut; jangan menggeneralisasi partisipasi semua penduduk ke setiap tahapan."
     },
     {
       "id": "FT-088",
@@ -1625,7 +1625,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Dokumentasi China ICH menyebut tanggal perayaan pada 农历十月十六, hari ulang tahun 盘古王婆 menurut kepercayaan setempat. Bentuk besar dan kecil berbeda dalam durasi serta frekuensi penyelenggaraan, tetapi tanggal acuan tradisional yang dicatat sumber ICH tetap 十月十六. Jadwal kegiatan publik kontemporer dapat disesuaikan oleh penyelenggara.",
+      "catatan": "Dokumentasi China ICH menyebut tanggal acuan pada 农历十月十六, hari ulang tahun 盘古王婆 menurut kepercayaan setempat. Bentuk besar (大歌堂) berlangsung tiga hari dan diselenggarakan setiap tiga atau lima tahun; bentuk kecil (小歌堂) berlangsung satu hari dan diselenggarakan setiap dua atau tiga tahun. Keduanya berpatokan pada tanggal ritual yang sama, tetapi frekuensi dan durasi tidak boleh disamakan. Jadwal acara publik kontemporer dapat disesuaikan penyelenggara.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 瑶族耍歌堂: https://www.ihchina.cn/project_details/15003.html; China ICH, 走进广东非物质文化遗产：瑶族耍歌堂: https://www.ihchina.cn/project_details/11152; Pemerintah Kabupaten Liannan, 瑶族文化（连南）生态保护实验区: https://www.liannan.gov.cn/attachment/0/153/153916/1327363.pdf",
@@ -1672,7 +1672,7 @@
         }
       ],
       "makna_filosofis": "耍歌堂 menyatukan ingatan leluhur, sejarah kelompok, rasa syukur atas panen, pewarisan lagu, dan hubungan sosial. Pertemuan pemuda melalui nyanyian merupakan fungsi sosial yang tercatat, bukan satu-satunya tujuan perayaan.",
-      "variasi_daerah": "Tradisi yang dimaksud adalah Pai Yao di Liannan, Qingyuan, Guangdong, terutama enam wilayah Sanpai, Woshui, Daping, Xiangping, Sanjiang, dan kawasan Nangang. Bentuk besar dan kecil berbeda durasi serta frekuensi; jadwal desa dapat berbeda.",
+      "variasi_daerah": "Tradisi yang dimaksud adalah Pai Yao di Liannan, Qingyuan, Guangdong, terutama enam wilayah Sanpai, Woshui, Daping, Xiangping, Sanjiang, dan kawasan Nangang. Bentuk besar dan kecil berbeda durasi serta frekuensi; jadwal desa dapat berbeda. Perbedaan bentuk besar dan kecil bukan sekadar perbedaan skala: sumber ICH mencatat siklus tiga/lima tahunan untuk 大歌堂 dan dua/tiga tahunan untuk 小歌堂.",
       "contoh": [
         {
           "hanzi": "瑶族耍歌堂是连南排瑶的重要传统活动。",
@@ -1838,7 +1838,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tetap festival ini adalah 农历三月初三, sehingga tanggal_lunar diisi persis dengan 三月初三. Jangan mencampurkannya dengan tanggal acara panggung modern yang diumumkan pemerintah daerah, karena kegiatan publik kontemporer dapat berlangsung beberapa hari dan memiliki jadwal sipil tersendiri.",
+      "catatan": "Tanggal tradisional festival adalah 农历三月初三. Jangan mencampurkannya dengan tanggal acara panggung modern yang diumumkan pemerintah daerah, karena kegiatan publik kontemporer dapat berlangsung beberapa hari dan memiliki jadwal sipil tersendiri. Dalam dokumentasi ICH, lokasi pengajuan/proteksi proyek tercatat di Wuzhishan, sedangkan sumber ICH yang menguraikan persebaran dan praktik menyebut 昌江黎族自治县 dan 东方市 sebagai wilayah dengan tradisi yang paling menonjol. Karena itu Wuzhishan sebagai lokasi proyek/panggung modern tidak boleh dipakai untuk menghapus pusat tradisi yang terdokumentasi di Changjiang dan Dongfang.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH, 黎族三月三节: https://www.ihchina.cn/project_details/14950.html; China ICH, 多民族传统节日“三月三”: https://www.ihchina.cn/project_details/10045; Hainan Tropical Rainforest National Park, 黎族三月三节: https://www.hntrnp.com/news/list-306.html",
@@ -1857,7 +1857,7 @@
         },
         {
           "kegiatan": "Masyarakat menampilkan tari tradisional seperti 打柴舞, memainkan alat musik bambu, dan mengadakan pertunjukan nyanyian rakyat.",
-          "daerah": "Wilayah Li di Wuzhishan, Baoting, Qiongzhong, Baisha, dan daerah Li lain di Hainan; bentuk pertunjukan berbeda menurut lokasi"
+          "daerah": "Komunitas Li di berbagai wilayah Hainan; dokumentasi ICH menguraikan praktik yang paling menonjol di Changjiang dan Dongfang, sedangkan Wuzhishan menjadi lokasi proyek/pelaksanaan publik modern."
         },
         {
           "kegiatan": "Di sebagian komunitas, perayaan disertai persembahan leluhur dan kegiatan adat keluarga; bentuk ritual berbeda menurut kelompok dan daerah.",
@@ -1885,7 +1885,7 @@
         }
       ],
       "makna_filosofis": "Perayaan ini menghubungkan penghormatan leluhur dengan harapan akan kebahagiaan, cinta, dan keberlanjutan komunitas. Nyanyian berbalas memberi ruang bagi kaum muda untuk berinteraksi, sementara pakaian, musik, dan makanan menjaga ingatan budaya Li.",
-      "variasi_daerah": "Tradisi 三月三 dirayakan oleh komunitas Li di berbagai wilayah Hainan. Sumber ICH mencatat praktik dan cerita dari beberapa tempat, sedangkan Wuzhishan menjadi lokasi penyelenggaraan publik modern. Ritual leluhur, alat musik, makanan, dan pertunjukan dapat berbeda antara komunitas di Changjiang, Wuzhishan, Sanya, Baoting, Qiongzhong, dan Baisha."
+      "variasi_daerah": "Tradisi 三月三 dirayakan oleh komunitas Li di berbagai wilayah Hainan. Dokumentasi ICH menyebut 昌江黎族自治县 dan 东方市 sebagai wilayah yang paling menonjol, sementara proyek ICH nasional tercatat diajukan/dilindungi melalui Wuzhishan. Keduanya adalah konteks berbeda: persebaran praktik tradisional dan lokasi proyek/pelaksanaan publik modern. Ritual leluhur, alat musik, makanan, dan pertunjukan dapat berbeda antarkomunitas."
     },
     {
       "id": "FT-091",
