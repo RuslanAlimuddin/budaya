@@ -1343,3 +1343,11 @@ FT-085 仡佬族吃虫节: pemeriksaan tambahan menemukan atribusi yang lebih ko
 
 FT-081–084 ditandai selesai direview dan dipertahankan tanpa patch JSON. FT-085 direview tetapi ditahan di luar kandidat. Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
 
+## 2026-12-21 — Review sumber FT-086–FT-090
+
+### Review sumber FT-086–FT-090 — 2026-12-21
+
+FT-086 塔吉克族引水节和播种节: review sebelumnya atas ICH nasional mengonfirmasi pertemuan seluruh desa untuk membuka air, pengumpulan benih, penaburan simbolis oleh tetua, dan gotong royong. Patch editorial sebelumnya sudah memisahkan unsur perayaan komunal dari pekerjaan pertanian rutin; tidak ada patch JSON tambahan. FT-087 热贡六月会: ICH nasional mengonfirmasi periode lunar 六月十七至二十五 dan penyelenggaraan di lebih dari 50 desa Tongren. Sumber juga menyebut peserta resmi ritual adalah laki-laki dan perempuan muda yang belum menikah, sedangkan warga lain menjadi penonton; batas ini ditambahkan ke catatan dan variasi. FT-088 瑶族耍歌堂: ICH nasional mengonfirmasi tanggal 十月十六 serta dua bentuk yang berbeda: 大歌堂 tiga hari setiap tiga atau lima tahun, 小歌堂 satu hari setiap dua atau tiga tahun; perbedaan ini ditambahkan ke catatan dan variasi. FT-089 苗族系列坡会群: ICH nasional mengonfirmasi rangkaian pertemuan desa Rongshui dari 正月初三至十七, dengan坡会 bergiliran; kandidat sudah akurat dan tidak diubah. FT-090 黎族三月三节: ICH nasional mengonfirmasi tanggal 三月初三 dan kegiatan penghormatan leluhur, nyanyian, tarian serta pertemuan. Sumber yang menguraikan persebaran menyebut 昌江黎族自治县 dan 东方市 sebagai wilayah paling menonjol, sementara proyek ICH tercatat diajukan/dilindungi melalui Wuzhishan. Kandidat diperjelas untuk membedakan pusat tradisi terdokumentasi dari lokasi proyek/panggung modern.
+
+Perubahan JSON kandidat diterapkan pada FT-087, FT-088, dan FT-090. FT-086 hanya direkonsiliasi dengan patch sebelumnya; FT-089 tidak memerlukan perubahan. Kelima ID ditandai selesai direview. Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
