@@ -338,24 +338,20 @@
       "asal_usul_legenda": "Kisah lokal menyebut 木邓 sebagai tokoh yang menemukan api dengan menggesekkan kayu dan kemudian dihormati sebagai dewa api. Kisah ini ditandai sebagai legenda asal-usul.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行祭火仪式，表达对火的敬意（mengadakan ritual penghormatan kepada api）",
-          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+          "kegiatan": "Warga komunitas Axi berkumpul untuk upacara penghormatan kepada api dan memohon keselamatan.",
+          "daerah": "Hongwan, Maitreya, Honghe, Yunnan"
         },
         {
-          "kegiatan": "举行钻木取火展示，重现传统取火方式（memperagakan cara tradisional menghasilkan api dengan gesekan kayu）",
-          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+          "kegiatan": "Pelaku ritual menyalakan api dan menjalankan rangkaian penghormatan yang menjadi inti 祭火.",
+          "daerah": "Komunitas Axi di Hongwan"
         },
         {
-          "kegiatan": "举行迎宾、敬献神树和地方祈愿仪式（mengadakan penyambutan tamu, penghormatan pohon keramat, dan doa lokal）",
-          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+          "kegiatan": "Warga memperagakan cara tradisional membuat api sebagai bagian dari perayaan.",
+          "daerah": "Hongwan, Maitreya"
         },
         {
-          "kegiatan": "祭火后围绕篝火唱歌跳舞（bernyanyi dan menari mengelilingi api unggun setelah ritual）",
-          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
-        },
-        {
-          "kegiatan": "在部分活动中举行松毛宴（mengadakan jamuan Songmaoyan dalam sebagian rangkaian acara）",
-          "daerah": "弥勒市红万村，红河哈尼族彝族自治州，云南省"
+          "kegiatan": "Komunitas mengikuti nyanyian, tarian, dan kegiatan bersama dalam perayaan tahunan.",
+          "daerah": "Hongwan, Maitreya, pada 二月初三"
         }
       ],
       "makanan_khas": [
@@ -367,7 +363,7 @@
         }
       ],
       "makna_filosofis": "Penghormatan kepada api mencerminkan kesadaran akan peran api sebagai sumber kehangatan, cahaya, dan perlindungan. Pertunjukan取火 menghubungkan ingatan kolektif dengan pengetahuan tradisional.",
-      "variasi_daerah": "Berpusat pada masyarakat Yi Axi di Kota Maitreya, khususnya Desa Hongwan di Xiyi. Tata ritual dan jadwal kegiatan tidak otomatis berlaku bagi seluruh kelompok Yi atau semua komunitas Axi."
+      "variasi_daerah": "Batas entri adalah komunitas Axi di Hongwan, Maitreya, pada perayaan tahunan 二月初三. Tradisi terkait di desa Axi lain dapat memiliki tanggal dan kegiatan berbeda; jangan menggabungkan rincian desa lain sebagai satu bentuk seragam."
     },
     {
       "id": "FT-285",
@@ -2264,33 +2260,25 @@
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "农历四月十三日选定水窖并封口",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+          "kegiatan": "Warga dan peziarah berkumpul untuk mengikuti rangkaian ziarah serta kegiatan ritual selama tiga hari.",
+          "daerah": "Kawasan Gunung Lianhua, Tongxin, Ningxia"
         },
         {
-          "kegiatan": "四月十四日开封取水头",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+          "kegiatan": "Rombongan menjalankan penghormatan dan prosesi di tempat-tempat ritual setempat.",
+          "daerah": "Komunitas dan lokasi ritual sekitar Gunung Lianhua, Tongxin"
         },
         {
-          "kegiatan": "四月十五日仪仗队伍取水、过关",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+          "kegiatan": "Pedagang membuka lapak dan menjual barang kebutuhan serta produk lokal selama pertemuan.",
+          "daerah": "Area pertemuan/庙会 Gunung Lianhua, Tongxin"
         },
         {
-          "kegiatan": "在雷祖殿前举行献水仪式",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
-        },
-        {
-          "kegiatan": "向各神殿和佛堂依次献水",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
-        },
-        {
-          "kegiatan": "四月十六日继续取水、献水并举行诵经活动",
-          "daerah": "Komunitas sekitar Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia."
+          "kegiatan": "Pengunjung dari wilayah sekitar turut hadir sehingga pertemuan menjadi ruang interaksi sosial dan perdagangan.",
+          "daerah": "Tongxin dan komunitas sekitar Ningxia"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Pusat perhatian pada air menggambarkan harapan masyarakat kawasan kering terhadap hujan dan keberlanjutan hidup. Ziarah bersama juga memperkuat ikatan sosial dan berbagi harapan akan keselamatan.",
-      "variasi_daerah": "Berpusat di Gunung Lianhua, Desa Zheyaogou, Kecamatan Zhangjiayuan, Kabupaten Tongxin, Ningxia. Peserta datang dari Ningxia, Gansu, dan Mongolia Dalam; tata ritual utamanya terkait komunitas setempat."
+      "variasi_daerah": "同心莲花山青苗水会 merupakan pertemuan ziarah/庙会 lokal tahunan selama tiga hari di Gunung Lianhua, Tongxin, Ningxia. Kegiatan ritual dan perdagangan menarik peserta lintas wilayah; jangan digeneralisasi sebagai festival umum di seluruh Ningxia."
     },
     {
       "id": "FT-309",
@@ -2351,33 +2339,25 @@
       "asal_usul_legenda": "Legenda menyebut dua perempuan yang kemudian dihormati sebagai 九天圣母京华娘娘 dan 九天圣母京皇娘娘. Kisah kelahiran pada masa Ming dan penampakan mereka merupakan cerita tradisional setempat, bukan biografi sejarah yang dapat diverifikasi seluruhnya.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "在锁龙五大会所属村社选定祭祀服务人员",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+          "kegiatan": "Warga dari sepuluh desa dalam 锁龙五大会 menyelenggarakan rangkaian 青苗会 sebagai pertemuan komunal.",
+          "daerah": "Sepuluh desa dalam 锁龙五大会, Kabupaten Minxian, Gansu"
         },
         {
-          "kegiatan": "农历六月初六至十二日举行坐床仪式",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+          "kegiatan": "Komunitas mengadakan prosesi dan kegiatan penghormatan sesuai susunan tradisi setempat.",
+          "daerah": "Desa-desa penyelenggara 青苗会 di Minxian"
         },
         {
-          "kegiatan": "被选人员在家中设置神位并举行宴请",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+          "kegiatan": "Warga dan pengunjung mengikuti pertunjukan serta kegiatan hiburan rakyat selama pertemuan.",
+          "daerah": "Sepuluh desa penyelenggara di Minxian"
         },
         {
-          "kegiatan": "村民抬着神像沿固定路线巡行并取水",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
-        },
-        {
-          "kegiatan": "在月楼滩庙搭设新床并坐庙三天",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
-        },
-        {
-          "kegiatan": "在庙中安排戏曲和娱乐活动",
-          "daerah": "Sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu, dalam komunitas 五大会."
+          "kegiatan": "Pertemuan menarik partisipasi masyarakat luas dan menjadi ruang perjumpaan antardesa.",
+          "daerah": "Kabupaten Minxian, Gansu"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Tradisi memperlihatkan harapan masyarakat agraris terhadap air, keselamatan, dan kehidupan yang tenteram. Pemilihan petugas dan keterlibatan seluruh desa menciptakan kerja bersama serta memperkuat hubungan sosial.",
-      "variasi_daerah": "Terdokumentasi pada sebagian desa di Kecamatan Suolong, Kabupaten Min, Gansu. Struktur ritual terkait lima komunitas pertemuan (五大会) dan tidak boleh digeneralisasi sebagai adat seluruh penduduk Gansu."
+      "variasi_daerah": "岷县青苗会 dalam entri ini dibatasi pada pertemuan yang diselenggarakan di sepuluh desa dalam 锁龙五大会. Bentuk prosesi, kegiatan hiburan, dan keterlibatan antardesa mengikuti dokumentasi lokal; jangan digeneralisasi sebagai satu festival untuk seluruh Minxian atau Gansu."
     },
     {
       "id": "FT-310",
@@ -3863,29 +3843,21 @@
       "asal_usul_legenda": "Versi populer: Kisah Jixin menyamar sebagai Liu Bang untuk menyelamatkan pemimpin tersebut dan kemudian dihormati sebagai dewa pelindung merupakan narasi sejarah dan kepercayaan yang berkembang dalam tradisi lokal. Status Jixin sebagai 城隍神 adalah keyakinan keagamaan, bukan fakta sejarah tentang deifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "举行祭祀和迎送城隍神仪式",
-          "daerah": "西安市及周边村镇"
+          "kegiatan": "Warga mengikuti prosesi dan penghormatan kepada 城隍 sesuai kalender serta aturan komunitas setempat.",
+          "daerah": "Komunitas 王曲, Xi'an, Shaanxi"
         },
         {
-          "kegiatan": "在庙会期间举行酬神赛戏",
-          "daerah": "西安都城隍庙及相关庙会场所"
+          "kegiatan": "Kuil 都城隍庙 menyelenggarakan kegiatan penghormatan dan perayaan lokal dengan tata yang berbeda dari Wangqu.",
+          "daerah": "都城隍庙, Xi'an, Shaanxi"
         },
         {
-          "kegiatan": "演奏道乐并吟诵经文",
-          "daerah": "西安城隍信俗活动场所"
-        },
-        {
-          "kegiatan": "举行锣鼓、社火和高跷表演",
-          "daerah": "王曲城隍庙会及户县相关村社"
-        },
-        {
-          "kegiatan": "举行新春祈福、送春联等民俗活动",
-          "daerah": "西安都城隍庙会"
+          "kegiatan": "Warga dan pengunjung mengikuti kegiatan publik/arak-arakan apabila menjadi bagian dari perayaan lokal.",
+          "daerah": "Lokasi penyelenggaraan di Xi'an; bentuk dan jadwal berbeda menurut komunitas"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Tradisi ini mencerminkan harapan masyarakat atas keamanan kota, ketertiban, dan kesejahteraan bersama; kegiatan bersama juga memperkuat ikatan antardesa dan komunitas.",
-      "variasi_daerah": "Tradisi nasional 城隍 memiliki variasi luas. Di Xi'an, proyek warisan budaya menggabungkan tradisi di Xi'an City God Temple, Wangqu City God Temple, dan praktik penyambutan di wilayah Huyi; dewa dan jadwal ritual lokal tidak selalu identik."
+      "variasi_daerah": "迎城隍 bukan satu festival dengan tanggal dan prosesi seragam di seluruh Xi'an. Entri ini merujuk pada tradisi lokal yang terdokumentasi, termasuk 王曲 dan 都城隍庙; tanggal, bentuk prosesi, dan kegiatan publik harus disebut menurut komunitas masing-masing, bukan digabung menjadi satu jadwal universal."
     },
     {
       "id": "FT-335",
