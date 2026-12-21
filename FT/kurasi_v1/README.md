@@ -272,3 +272,13 @@ Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/p
 - FT-155 浚县正月古庙会: ICH nasional mengonfirmasi rentang lunar 1/1–2/2 dan puncak社火朝顶 terutama 1/9 serta 1/15–16.
 
 Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah/museum, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-156–160 — 2026-12-21
+- FT-156 洛阳牡丹文化节: sumber Kementerian Kebudayaan dan Pariwisata membedakan jadwal festival edisi 2025 (1–15 April) dari masa赏花 hingga 30 April; edisi ke-43 disetujui berlangsung 1–30 April 2026. Tidak ada tanggal lunar tetap.
+- FT-157 潍坊国际风筝会: Kementerian Kebudayaan dan Pariwisata mengonfirmasi edisi pertama pada 1984 dan pendirian International Kite Federation di Weifang pada 1989. Tradisi lokal yang lebih tua dibedakan dari festival internasional modern.
+- FT-158 哈尔滨冰雪节: Pemerintah Heilongjiang mengonfirmasi urutan sejarah 1963首届冰灯游园会, 1985首届冰雪节, dan 1999冰雪大世界.
+- FT-159 莫愁湖海棠花会: Pemerintah Distrik Jianye mengonfirmasi edisi ke-43 dibuka 20 Maret 2026; waktu penyelenggaraan mengikuti musim mekar begonia.
+- FT-160 白云观庙会: sumber pariwisata Beijing mendukung rentang tradisional正月初一至十九 dan kegiatan khas庙会. Kajian akademik memperjelas bahwa pemulihan 1987 pada awalnya hanya sampai正月初五/初六; kegiatan会神仙/燕九 diselenggarakan terpisah, sehingga narasi pemulihan penuh dikoreksi.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber pemerintah/akademis, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
