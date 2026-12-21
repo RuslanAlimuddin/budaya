@@ -342,3 +342,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-069: 米阔勒 di Morgele pada Mei serta rangkaian kerja peternakan dikonfirmasi.
 - FT-070: 卯节 sebagai perayaan empat giliran menurut kalender Shui dan hari 卯 diperjelas.
 - Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+### Review sumber FT-071–FT-075 — 2026-12-21
+- FT-071: tanggal tradisional 女儿会 diperjelas menjadi lunar 七月十二; praktik perjodohan lokal dibedakan dari acara modern.
+- FT-072: review terdahulu direkonsiliasi; tidak ada patch baru.
+- FT-073: konflik sumber antara lunar 六月初八 dan 8 Juni Masehi dicatat; tanggal tidak diseragamkan.
+- FT-074: lunar 六月初六 dan pertemuan nyanyian lintas etnis dikonfirmasi; tidak perlu patch.
+- FT-075: rentang 六月初一至初六 dikonfirmasi; perbedaan cara menghitung durasi rangkaian dijelaskan.
+- Perubahan JSON kandidat hanya pada FT-071 dan FT-075. Kelima ID selesai direview; dataset kandidat tetap 420 entri.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
