@@ -1224,3 +1224,7 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-335 ditinjau ulang dan tidak diubah karena makna, kegiatan, lokasi, dan pengelolaan bergilir desa sudah selaras dengan uraian resmi ICH.
 - Perubahan merupakan penyelarasan editorial berdasarkan rekaman dan sumber resmi yang ditinjau; bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
 
+## 2026-12-21 — Normalisasi anomali skema FT-413
+- Dihapus field typo `conto例` yang kosong dari rekaman FT-413; field baku `contoh` tetap utuh.
+- Pemeriksaan kelompok FT-348–350 dan FT-371–412: tidak dilakukan perubahan karena batas cakupan, kegiatan, dan variasi lokal yang relevan sudah tercermin dalam rekaman kandidat; menghindari perubahan kosmetik tanpa dasar.
+- Perubahan hanya pada satu field kosong yang salah nama. Tidak mengubah batch historis, manifest, prompt resmi, master registry, atau branch `main`.
