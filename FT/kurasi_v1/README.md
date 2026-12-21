@@ -210,3 +210,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-125 彝族插花节: dipertahankan dengan cakupan dipersempit ke masyarakat Yi Tanhua, Dayao, pada农历二月初八. Sumber Pusat Perlindungan Warisan Budaya Takbenda Yunnan mendukung upacara dewa bunga, Bimo, pertemuan, musik dan tarian. Festival 马缨花节 di Bendantshan, Chuxiong, dibedakan sebagai penyelenggaraan lokal di lokasi lain.
 - JSON kandidat diperbarui pada FT-124 dan FT-125. Manifest, README, LOG, dan STATUS diperbarui. FT-121 dan FT-122 tidak memerlukan patch isi; FT-123 tetap di luar kandidat. Total kandidat aktif tetap 421.
 - Pemeriksaan bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-126–130)
+- FT-126 傣族关门节: dipertahankan. Sumber mendukung tanggal傣历九月十五日 dan dimulainya masa雨安居 sekitar tiga bulan. Hari pembuka dan keseluruhan masa observansi dibedakan; praktik sosial tidak digeneralisasi ke semua Dai.
+- FT-127 傣族开门节: dipertahankan. Sumber China Civilization Network mendukung傣历十二月十五日 sebagai akhir masa雨安居. Sumber NEAC untuk komunitas Deang mencatat bentuk lokal出洼 dan durasi tiga hari; rincian kelompok tersebut tidak digeneralisasi ke Dai.
+- FT-128 蒙古族珠拉格乃日（马奶节）: dipertahankan. Nama diperjelas sesuai nama ICH. Kalender dan kegiatan dibatasi pada dokumentasi Hanggin Banner, Ordos; klaim sejarah lebih dari 400 tahun diatribusikan kepada pewaris tradisi.
+- FT-129 藏族甘丹安曲节: dipertahankan. China Tibetology Research Center mendukung藏历十月二十五日, penghormatan kepada Tsongkhapa, serta lampu mentega di rumah dan biara dalam tradisi Gelug.
+- FT-130 藏族萨嘎达瓦节: dipertahankan. Pemerintah Kebudayaan dan Pariwisata Changdu mendokumentasikan kegiatan tanggal 1–15 bulan keempat kalender Tibet, dengan ziarah, doa, persembahan, dana, dan kegiatan sosial; hari ke-15 menjadi puncak di banyak komunitas.
+- JSON kandidat diperbarui pada FT-128 untuk memakai nama proyek ICH yang lebih tepat dan membatasi klaim kronologi. Manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
+- Pemeriksaan bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
