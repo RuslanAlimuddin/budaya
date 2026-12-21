@@ -446,3 +446,7 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 
 ## Pembaruan 2026-12-21 — Review kandidat FT-136–140
 Review sumber terarah FT-136–140 selesai. FT-136, FT-138, dan FT-140 dipertahankan dengan batas kalender/lokasi yang dijelaskan. FT-137 diperjelas pada perbedaan tanggal tradisional dan rentang penyelenggaraan modern. FT-139 menerima koreksi kalender penting: 公祭 resmi Tianshui pada 22 Juni dipisahkan dari 民祭/庙会 musim semi pada bulan pertama lunar. Manifest dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
+
+
+## Pembaruan 2026-12-21 — Review kandidat FT-141–145
+Review sumber terarah FT-141–145 selesai. FT-141–145 dipertahankan sebagai kandidat; koreksi utama adalah frekuensi公祭炎帝陵 yang tidak boleh diasumsikan tahunan dan pemisahan jadwal historis/kontemporer pada丫髻山庙会. Periode春香/秋香妙峰山 dan perbedaan公祭/民祭黄帝陵 juga diperjelas. Manifest, README, dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
