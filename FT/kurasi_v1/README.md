@@ -69,3 +69,6 @@ Dataset kandidat tetap 420 rekaman; perubahan pada tahap ini menyentuh enam reka
 
 ### Normalisasi anomali skema FT-413 — 2026-12-21
 Field typo `conto例` yang kosong dihapus dari FT-413; field baku `contoh` beserta seluruh isinya dipertahankan. Tidak ada isi contoh, identitas rekaman, atau struktur rekaman lain yang diubah. Pemeriksaan kelompok FT-348–350 dan FT-371–412 tidak memunculkan kebutuhan koreksi tambahan yang dapat dibenarkan tanpa mengulang sumber atau mengubah isi yang sudah selaras.
+
+### Review sumber terarah kandidat awal — FT-001–005 — 2026-12-21
+Lima entri awal diperiksa terhadap rekaman batch dan rujukan pemerintah/ICH/akademis yang tercantum atau relevan. FT-001: pembedaan legenda 年兽 dari asal-usul historis serta variasi 饺子/年糕 tetap dipertahankan. FT-002: Qingming dibedakan sebagai 节气 sekaligus festival; kisah Jie Zitui dibatasi sebagai legenda yang terutama terkait 寒食. FT-003: asal-usul 端午 tetap dinyatakan multi-teori, bukan semata-mata peringatan Qu Yuan. FT-004: asal-usul 中秋 diperlakukan sebagai perkembangan bertahap dan makanan lokal tidak digeneralisasi. FT-005: tradisi 乞巧 dan pemujaan bintang dibedakan dari romantisasi modern 牛郎织女. Tidak diperlukan patch editorial pada lima entri ini. Review bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah atau semua referensi.
