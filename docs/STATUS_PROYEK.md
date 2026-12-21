@@ -485,3 +485,12 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-171, FT-173, FT-174, dan FT-175 dipertahankan; jadwal musiman/rentang panjang dibedakan dari tanggal puncak.
 - FT-172 direkonsiliasi dengan review bersyarat sebelumnya dan dikoreksi: tahun pendirian Guiyuan Temple 1685, bukan 1658.
 - Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
+
+
+### Review sumber FT-176–180 — 2026-12-21
+- Kelima entri diperiksa terhadap batch 36 dan sumber ICH/pemerintah; semuanya tetap dipertahankan sebagai kandidat FT.
+- FT-176: rentang perayaan dikoreksi menjadi lunar 9/24–28 (hari Shun 9/27).
+- FT-177 dan FT-178: beberapa tanggal/rangkaian tahunan diverifikasi dan dipertahankan terpisah.
+- FT-179: puncak 北帝诞 lunar 3/3 diverifikasi; rujukan ICH nasional langsung ditambahkan.
+- FT-180: durasi tradisional sepuluh hari lunar 2/2–2/11 dicatat, dibedakan dari jadwal edisi kontemporer.
+- Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
