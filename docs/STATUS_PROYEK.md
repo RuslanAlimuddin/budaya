@@ -315,3 +315,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-055: lokasi Gyantse dan periode 藏历四月十日至二十八日 dikonfirmasi.
 - Hanya FT-054 menerima koreksi editorial; seluruh lima ID selesai direview.
 - Pemeriksaan sumber terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber FT-056–FT-060 — 2026-12-21
+- FT-056: variasi jadwal, skala desa, dan partisipasi 萨玛节 dikonfirmasi.
+- FT-057: patch sebelumnya diperiksa; duplikasi catatan batas cakupan dibersihkan.
+- FT-058: cakupan proyek ICH dibatasi pada Jingning, Zhejiang; klaim rincian Fujian yang belum didukung sumber proyek dihapus.
+- FT-059: tanggal 23–25 bulan lunar keempat dan rute utama di Dali diperjelas.
+- FT-060: urutan kegiatan tradisional dan rentang tanggal tradisional dibedakan dari festival publik Nujiang 20–22 Desember.
+- Kelima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
