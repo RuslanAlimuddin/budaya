@@ -2044,19 +2044,19 @@
       "asal_usul_legenda": "Sumber resmi menjelaskan ritual sebagai bagian dari sistem kepercayaan, pengetahuan musim, dan pertanian masyarakat Hani. Tidak ditemukan satu legenda tokoh tertentu yang perlu diperlakukan sebagai asal-usul historis.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga membersihkan desa dan menyiapkan persembahan menjelang ritual utama.",
-          "daerah": "Desa-desa Hani di Kabupaten Yuanyang, Honghe, Yunnan"
+          "kegiatan": "Warga membersihkan lingkungan desa dan menyiapkan persembahan sebelum ritual hutan keramat.",
+          "daerah": "Komunitas Hani di Kabupaten Yuanyang, Honghe, Yunnan"
         },
         {
-          "kegiatan": "Tetua desa dan pemimpin ritual memimpin persembahan kepada hutan keramat serta roh pelindung desa.",
-          "daerah": "Hutan keramat desa Hani di Yuanyang"
+          "kegiatan": "Tetua desa dan pemimpin ritual memimpin penghormatan kepada hutan keramat serta roh pelindung desa.",
+          "daerah": "Hutan keramat desa-desa Hani di Yuanyang"
         },
         {
-          "kegiatan": "Dalam praktik Habo, daging hasil persembahan dibagi secara merata kepada keluarga desa dan sebagian dicampurkan dengan benih.",
-          "daerah": "Desa Habo, Yuanyang, Yunnan; praktik lokal yang terdokumentasi"
+          "kegiatan": "Dalam praktik lokal Habo, daging persembahan dibagikan kepada keluarga desa; sebagian dicampurkan dengan benih menurut adat setempat.",
+          "daerah": "Desa Habo, Yuanyang; praktik lokal yang terdokumentasi"
         },
         {
-          "kegiatan": "Pada hari berikutnya, warga mengadakan jamuan jalan panjang, menyanyikan lagu kuno, menari, dan para tetua menyampaikan sejarah serta pengetahuan pertanian.",
+          "kegiatan": "Warga mengadakan jamuan bersama, menyanyikan lagu tradisional, menari, dan mendengarkan penuturan sejarah serta pengetahuan pertanian dari tetua.",
           "daerah": "Desa Habo dan komunitas Hani di Yuanyang"
         }
       ],
@@ -2081,7 +2081,7 @@
         }
       ],
       "makna_filosofis": "Ritual ini mencerminkan pandangan bahwa hutan, air, lahan, manusia, dan ternak saling bergantung. Jamuan, pembagian hasil persembahan, serta pengajaran tetua juga memperkuat solidaritas dan pewarisan pengetahuan pertanian.",
-      "variasi_daerah": "Ritual tersebar di desa-desa Hani dan tanggalnya berbeda. Rincian tiga hari, pembagian daging, dan jamuan panjang di atas secara khusus merujuk pada praktik Habo di Yuanyang; tidak boleh dianggap seragam untuk seluruh masyarakat Hani."
+      "variasi_daerah": "祭寨神林 dipertahankan sebagai bagian inti 昂玛突节 pada komunitas Hani yang terdokumentasi, bukan festival mandiri. Rincian tiga hari, pembagian daging, dan jamuan panjang secara khusus merujuk pada praktik Habo di Yuanyang; desa lain memiliki tanggal dan susunan kegiatan berbeda."
     },
     {
       "id": "FT-094",
@@ -3808,20 +3808,20 @@
       "asal_usul_legenda": "Legenda yang dicatat mengisahkan Panhu melakukan perjalanan berbahaya untuk mengambil kepala raja musuh. Dalam perjalanan pulang ia dikejar pasukan lawan dan ditolong oleh pasukan gaib. Upacara招兵 kemudian dipahami sebagai penghormatan dan ungkapan terima kasih kepada leluhur serta pasukan pelindung; kisah ini merupakan legenda tradisional.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Tetua dan warga bermusyawarah menentukan waktu penyelenggaraan serta menyiapkan upacara.",
+          "kegiatan": "Tetua dan warga bermusyawarah menentukan waktu penyelenggaraan serta menyiapkan rangkaian ritual.",
           "daerah": "Komunitas She di Fengping, Fengshun, Guangdong"
         },
         {
-          "kegiatan": "Seorang ahli ritual atau pemimpin upacara memimpin persembahan dan doa.",
-          "daerah": "Wilayah She di Fenghuangshan, Chaozhou, Guangdong"
+          "kegiatan": "Pemimpin upacara memimpin persembahan dan doa untuk mengenang leluhur Panhu serta memohon perlindungan.",
+          "daerah": "Komunitas She di Fenghuangshan, Chaozhou, Guangdong"
         },
         {
-          "kegiatan": "Warga berkumpul di balai leluhur untuk menjalankan rangkaian ritual yang dapat berlangsung beberapa hari.",
-          "daerah": "Desa-desa She di Guangdong timur"
+          "kegiatan": "Warga berkumpul di balai leluhur untuk menjalankan rangkaian 招兵 dan kegiatan ritual yang dapat berlangsung tiga hari.",
+          "daerah": "Komunitas She di Guangdong timur yang terdokumentasi"
         },
         {
           "kegiatan": "Komunitas memohon keselamatan, ketenteraman, dan hasil pertanian yang baik.",
-          "daerah": "Komunitas She di Jiulianshan, Guangdong timur laut"
+          "daerah": "Komunitas She di Guangdong timur"
         }
       ],
       "makanan_khas": [
@@ -3845,7 +3845,7 @@
         }
       ],
       "makna_filosofis": "招兵节 menegaskan ingatan kolektif terhadap leluhur dan rasa terima kasih atas perlindungan yang diyakini menjaga komunitas. Musyawarah dan pelaksanaan bersama juga memperkuat solidaritas antarkeluarga.",
-      "variasi_daerah": "Sumber membedakan praktik Fengping di Fengshun, Shiguping di Chaozhou, dan komunitas Jiulianshan. Frekuensi, hari pelaksanaan, serta pembagian ritual请兵 dan送兵 tidak seragam."
+      "variasi_daerah": "Siklus sekitar tiga sampai lima tahun dan rangkaian tiga hari hanya berlaku pada komunitas She di 凤凰山/粤东 yang didokumentasikan. Sumber membedakan Fengping di Fengshun, Shiguping di Chaozhou, dan komunitas Jiulianshan; frekuensi, tanggal, serta pembagian 请兵 dan 送兵 tidak seragam."
     },
     {
       "id": "FT-117",
@@ -5760,19 +5760,19 @@
       "asal_usul_legenda": "Upacara ini berakar pada penghormatan historis terhadap Kongzi sebagai guru dan pemikir. Kisah dan penilaian tentang pengaruhnya dalam sejarah pendidikan merupakan tradisi intelektual yang berkembang lintas zaman, bukan satu legenda pendirian festival.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pemimpin upacara dan peserta mengikuti tata persembahan serta pembacaan teks penghormatan.",
-          "daerah": "Kuil Konfusius, Qufu, Shandong"
+          "kegiatan": "Dalam 公祭孔子大典, pejabat, perwakilan masyarakat, dan peserta mengikuti tata penghormatan resmi kepada Kongzi.",
+          "daerah": "Kuil Konfusius, Qufu, Shandong; kegiatan inti 中国国际孔子文化节"
         },
         {
-          "kegiatan": "Musik ritual dimainkan sebagai bagian dari tata upacara.",
+          "kegiatan": "Musik ritual dan pembacaan teks penghormatan menjadi bagian susunan upacara publik.",
           "daerah": "Kompleks Kuil Konfusius, Qufu"
         },
         {
-          "kegiatan": "Tarian ritual dipentaskan oleh kelompok penari yang mengikuti susunan upacara.",
+          "kegiatan": "Kelompok penari menampilkan tarian ritual sesuai tata upacara.",
           "daerah": "Kompleks Kuil Konfusius, Qufu"
         },
         {
-          "kegiatan": "Kegiatan pendidikan dan budaya dapat menyertai peringatan untuk memperkenalkan pemikiran Konfusius.",
+          "kegiatan": "Program budaya dan pendidikan dapat menyertai festival untuk memperkenalkan warisan pemikiran Konfusius.",
           "daerah": "Qufu, Shandong; program pendamping berbeda menurut tahun"
         }
       ],
@@ -5797,7 +5797,7 @@
         }
       ],
       "makna_filosofis": "Upacara ini menampilkan penghormatan terhadap pendidikan, guru, pembelajaran, dan warisan pemikiran klasik. Penafsiran atas ajaran Konfusius berbeda antarzaman dan aliran, sehingga ritual tidak boleh dianggap mewakili satu tafsir tunggal.",
-      "variasi_daerah": "Entri ini merujuk pada upacara di Qufu, tempat asal dan pusat penghormatan Konfusius. Upacara释奠 di kuil-kuil Konfusius lain, termasuk tradisi di Quzhou, memiliki sejarah dan susunan lokal tersendiri."
+      "variasi_daerah": "Entri ini hanya mencakup 公祭孔子大典 di Qufu sebagai bagian inti 中国国际孔子文化节. 家祭 keluarga dan upacara 祭孔 di kuil-kuil lain—termasuk Quzhou—memiliki sejarah, tujuan, dan tata lokal tersendiri; jangan dianggap satu bentuk nasional yang seragam."
     },
     {
       "id": "FT-138",
@@ -5858,20 +5858,20 @@
       "asal_usul_legenda": "Menurut tradisi kepercayaan Mazu, Lin Mo dikenang karena menolong pelaut dan orang yang menghadapi bahaya di laut. Rincian kisah hidupnya berasal dari tradisi hagiografi dan kepercayaan setempat; tidak seluruh unsur naratif dapat diverifikasi sebagai catatan sejarah.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Genderang dan bunyi penghormatan membuka rangkaian upacara.",
-          "daerah": "Kuil Leluhur Mazu, Pulau Meizhou, Putian, Fujian"
+          "kegiatan": "Upacara publik tahunan memperingati hari kelahiran Mazu diselenggarakan di area Kuil Leluhur Mazu.",
+          "daerah": "Pulau Meizhou, Putian, Fujian"
         },
         {
-          "kegiatan": "Petugas ritual dan peserta menempati posisi sesuai urutan tata upacara.",
-          "daerah": "Lapangan kuil leluhur di Meizhou"
+          "kegiatan": "Genderang dan bunyi penghormatan membuka rangkaian upacara, kemudian peserta mengikuti tata posisi dan prosesi yang ditentukan.",
+          "daerah": "Lapangan Kuil Leluhur Mazu, Meizhou"
         },
         {
-          "kegiatan": "Persembahan, pembacaan doa, dan tiga tahap penghormatan dilakukan menurut tata ritual.",
+          "kegiatan": "Petugas ritual dan peserta melakukan persembahan, pembacaan doa, serta tahapan penghormatan menurut tata upacara setempat.",
           "daerah": "Kuil Leluhur Mazu, Meizhou"
         },
         {
-          "kegiatan": "Peziarah dari berbagai wilayah datang berkunjung; kegiatan rombongan dan prosesi dapat berbeda menurut komunitas.",
-          "daerah": "Meizhou dan jaringan kuil Mazu di Putian, Fujian"
+          "kegiatan": "Peziarah dari berbagai wilayah datang mengikuti perayaan; rombongan dan kegiatan pendamping dapat berbeda menurut komunitas.",
+          "daerah": "Meizhou dan jaringan komunitas peziarah Mazu"
         }
       ],
       "makanan_khas": [
@@ -5895,7 +5895,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini mencerminkan hubungan komunitas pesisir dengan laut, rasa syukur, solidaritas pelaut, dan harapan akan keselamatan perjalanan. Makna religiusnya harus dipahami sebagai bagian dari kepercayaan penganut Mazu.",
-      "variasi_daerah": "Entri ini berfokus pada upacara utama di Meizhou. Kuil-kuil Mazu di daerah lain dapat memiliki tanggal peringatan, prosesi, dan susunan persembahan yang berbeda."
+      "variasi_daerah": "Fokus entri adalah upacara publik tahunan di Kuil Leluhur Mazu, Pulau Meizhou, pada 农历三月二十三. Kuil Mazu di daerah lain dapat memiliki tanggal, prosesi, dan tata persembahan berbeda; kegiatan lokal tersebut tidak digabungkan ke dalam uraian Meizhou."
     },
     {
       "id": "FT-139",
@@ -5956,20 +5956,20 @@
       "asal_usul_legenda": "Fuxi merupakan tokoh leluhur dalam mitologi dan narasi asal-usul peradaban Tiongkok. Kisah tentang penemuan bagua, perikanan, dan aturan perkawinan adalah tradisi mitologis; jangan menyajikannya sebagai fakta arkeologis yang telah dibuktikan.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Upacara penghormatan diselenggarakan di kompleks Kuil Fuxi.",
+          "kegiatan": "Pemerintah dan perwakilan masyarakat menyelenggarakan 公祭 publik untuk menghormati Fuxi.",
           "daerah": "Kuil Fuxi, Tianshui, Gansu"
         },
         {
-          "kegiatan": "Persembahan dan pembacaan teks ritual mengikuti susunan upacara setempat.",
-          "daerah": "Kuil Fuxi, Tianshui"
+          "kegiatan": "Upacara publik memadukan penghormatan, persembahan, dan pembacaan teks ritual sesuai susunan resmi setempat.",
+          "daerah": "Kompleks Kuil Fuxi, Tianshui"
         },
         {
-          "kegiatan": "Kegiatan budaya pendamping dapat memperkenalkan kisah dan simbol Fuxi kepada pengunjung.",
-          "daerah": "Tianshui, Gansu"
+          "kegiatan": "Festival budaya/pariwisata Fuxi menyertakan kegiatan publik yang memperkenalkan kisah, simbol, dan warisan budaya terkait Fuxi.",
+          "daerah": "Kota Tianshui, Gansu"
         },
         {
-          "kegiatan": "Peringatan modern berlangsung beberapa hari dan menggabungkan kegiatan ritual serta kegiatan publik.",
-          "daerah": "Kawasan Kuil Fuxi, Tianshui"
+          "kegiatan": "Kegiatan ritual dan program budaya berlangsung dalam rangkaian peringatan beberapa hari.",
+          "daerah": "Tianshui; jadwal program pendamping dapat berubah"
         }
       ],
       "makanan_khas": [
@@ -5993,7 +5993,7 @@
         }
       ],
       "makna_filosofis": "Upacara ini memperlihatkan cara masyarakat merawat ingatan kolektif tentang tokoh leluhur budaya dan menghubungkan identitas daerah dengan narasi besar peradaban Tiongkok.",
-      "variasi_daerah": "Tianshui di Gansu dan Huaiyang di Henan sama-sama memiliki tradisi penghormatan Fuxi, tetapi lokasi, sejarah, kalender, dan tata perayaannya tidak identik. Tanggal di entri ini hanya untuk upacara Tianshui."
+      "variasi_daerah": "Entri ini dibatasi pada 公祭 publik tahunan di Tianshui, Gansu, yang terintegrasi dengan festival budaya/pariwisata Fuxi. Tradisi penghormatan Fuxi di Huaiyang, Henan, dan tempat lain memiliki kalender serta susunan berbeda dan tidak digabungkan."
     },
     {
       "id": "FT-140",
