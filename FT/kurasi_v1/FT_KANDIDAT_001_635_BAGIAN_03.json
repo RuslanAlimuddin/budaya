@@ -564,17 +564,17 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Hari utama ritual adalah tanggal 2 bulan ketujuh lunar (七月初二). Kegiatan dimulai tanggal 1; pertunjukan di水镜台 berlangsung beberapa hari. Tanggal Gregorian berubah tiap tahun.",
+      "catatan": "赛神会 dimulai pada tanggal 1 bulan ketujuh lunar (七月初一), dengan pertunjukan opera di 水镜台. Tanggal 2 (七月初二) merupakan hari utama penghormatan kepada邑姜/圣母诞辰. Sumber ICH mencatat pertunjukan opera berlangsung lima hari sejak hari utama; tanggal Gregorian berubah tiap tahun.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 晋祠庙会: https://www.ihchina.cn/project_details/15120.html",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（晋祠庙会）: https://www.ihchina.cn/project_details/15120/ ; 中国非物质文化遗产网, art detail: https://www.ihchina.cn/art/detail/id/15120.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "七月初二",
       "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah setiap tahun; hari utama tanggal 2 bulan ketujuh lunar.",
       "asal_usul_legenda": "Tradisi setempat menghormati Yijiang sebagai tokoh yang dipuja di Balairung Bunda Suci. Kisah genealogisnya berasal dari tradisi sejarah-keagamaan.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pertunjukan opera tradisional digelar sebagai pembukaan perayaan.",
+          "kegiatan": "Pertunjukan opera tradisional digelar di 水镜台 mulai tanggal 1 bulan ketujuh lunar sebagai bagian pembukaan赛神会.",
           "daerah": "水镜台, Kuil Jin, Distrik Jinyuan, Taiyuan"
         },
         {
@@ -582,7 +582,7 @@
           "daerah": "圣母殿 dan 献殿, Kuil Jin, Taiyuan"
         },
         {
-          "kegiatan": "Pertunjukan panggung berlangsung beberapa hari sejak hari utama.",
+          "kegiatan": "Pertunjukan opera di 水镜台 berlangsung lima hari sejak hari utama perayaan menurut dokumentasi ICH.",
           "daerah": "水镜台, Kuil Jin, Taiyuan"
         },
         {
@@ -662,13 +662,13 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Hari utama historis bergeser dari tanggal 3 ke tanggal 15 bulan ketiga lunar (三月十五), berkaitan dengan musim bunga persik. Acara modern dapat berlangsung pada tanggal sipil yang ditentukan panitia; tanggal lunar di sini merujuk pola historis, bukan jadwal acara kontemporer.",
+      "catatan": "Secara historis, kegiatan礼佛 berkaitan dengan tanggal lunar 3/3; pada masa Qing, karena bertepatan dengan musim bunga persik, hari utama bergeser ke lunar 3/15. Sumber ICH menyebut penyelenggaraan umumnya sekitar Qingming. Jadwal kegiatan kontemporer dapat ditetapkan panitia dan tidak harus persis mengikuti tanggal historis.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 上海龙华庙会: https://www.ihchina.cn/project_details/15122/ ; 徐汇区政府: https://www.xuhui.gov.cn/xwzx_bmlf/20240423/535876.html ; 中国非遗网研究文章: https://www.ihchina.cn/Article/Index/detail?id=7756",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（上海龙华庙会）: https://www.ihchina.cn/project_details/15122.html ; 中国非物质文化遗产网, 当代语境下庙会文化空间整体保护及重构: https://www.ihchina.cn/Article/Index/detail?id=7756 ; 上海市徐汇区人民政府, 龙华庙会（2024）: https://www.xuhui.gov.cn/xwzx_bmlf/20240423/535876.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "三月十五",
-      "tanggal_masehi_kira_kira": "Umumnya sekitar Qingming hingga pertengahan musim semi; tanggal acara modern diumumkan penyelenggara.",
+      "tanggal_masehi_kira_kira": "Umumnya sekitar Qingming; tanggal lunar historis utama bergeser dari 3/3 menjadi 3/15 pada masa Qing. Jadwal kontemporer diumumkan penyelenggara.",
       "asal_usul_legenda": "Menurut tradisi setempat, Kuil Longhua dikaitkan dengan pemujaan Maitreya dalam wujud Budai. Kisah ini bagian dari keyakinan Buddhis, bukan fakta empiris yang dinyatakan di sini.",
       "adat_dan_kegiatan": [
         {
@@ -760,13 +760,13 @@
         "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Dokumentasi Hubei menyebut dua periode dalam siklus dua tahunan: 腊月二十三至次年三月十六 dan 九月初一至九月初十. Karena periode melintasi tahun lunar dan tidak berlangsung setiap tahun, tanggal_lunar diisi null.",
+      "catatan": "Dua periode lunar yang dicatat adalah 腊月二十三至次年三月十六 dan 九月初一至九月初十, dengan 三月三 dan 九月九 sebagai puncak. Terdapat perbedaan redaksi frekuensi antar sumber resmi: laman ICH nasional menyebut dua periode setiap tahun lunar, sedangkan laman ICH Provinsi Hubei (2017) menulis 每两年（以农历计算）两期. Karena perbedaan ini belum terselesaikan, jangan menyatakan frekuensi tahunan atau dua tahunan sebagai kepastian; tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "湖北省非物质文化遗产网, 武当山庙会: https://wlt.hubei.gov.cn/hbsfwzwhycw/wszt/ms/202005/t20200519_2278227.shtml",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（武当山庙会）: https://www.ihchina.cn/project_details/15125 ; 湖北省非物质文化遗产网, 庙会（武当山庙会）: https://wlt.hubei.gov.cn/hbsfwzwhycw/wszt/ms/202005/t20200519_2278227.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Siklus dua tahunan: tanggal 23 bulan kedua belas lunar hingga tanggal 16 bulan ketiga tahun berikutnya, serta tanggal 1–10 bulan kesembilan lunar.",
+      "tanggal_masehi_kira_kira": "Dua rentang yang dicatat: lunar 12/23 hingga lunar 3/16 tahun berikutnya, serta lunar 9/1–9/10. Frekuensi pengulangan belum dipastikan karena sumber ICH nasional dan Provinsi Hubei berbeda redaksi.",
       "asal_usul_legenda": "Tradisi Wudang mengaitkan gunung dan kuilnya dengan pemujaan Zhenwu. Kisah Zhenwu merupakan narasi keagamaan Tao, bukan klaim supernatural yang dinyatakan sebagai fakta.",
       "adat_dan_kegiatan": [
         {
@@ -858,13 +858,13 @@
         "waktu"
       ],
       "tingkat": "menengah",
-      "catatan": "Perayaan umumnya berlangsung dari Tahun Baru Imlek hingga Festival Lentera, sekitar正月初一 sampai正月十五, tetapi tanggal pembukaan, penutupan, dan lokasi pameran modern dapat diperluas atau berubah. Karena durasi tradisi dan jadwal kontemporer tidak selalu identik, tanggal_lunar diisi null.",
+      "catatan": "Tradisi灯会集中 pada periode春节至元宵节. Sumber sejarah mencatat rentang lama berbeda menurut zaman; penyelenggaraan kontemporer 2026 berlangsung lunar 正月初一至十八 dan diperpanjang hingga 31 Maret Gregorian. Tanggal serta area pameran modern ditentukan panitia tiap edisi, sehingga tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 秦淮灯会: https://www.ihchina.cn/ccr_detail/15014/ ; 江苏非物质文化遗产网: https://www.jsstb.gov.cn/whyc/201301/t20130122_3570042.htm ; 南京市政府: https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/index.html",
+      "sumber_ref": "中国非物质文化遗产网, 秦淮灯会: https://www.ihchina.cn/ccr_detail/15014/ ; 南京市人民政府, 第40届秦淮灯会（2026）: https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhtbd40jqhdhxgqk/index.html ; 江苏非物质文化遗产网, 秦淮灯会: https://www.jsstb.gov.cn/whyc/201301/t20130122_3570042.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Umumnya pada periode Tahun Baru Imlek hingga Festival Lentera; jadwal Gregorian diumumkan panitia tiap tahun.",
+      "tanggal_masehi_kira_kira": "Umumnya春节至元宵节; contoh edisi 2026 berlangsung 17 Februari–6 Maret (lunar 正月初一至十八), dengan perluasan hingga 31 Maret. Jadwal tiap edisi dapat berubah.",
       "asal_usul_legenda": "Tradisi ini berkembang sebagai kegiatan masyarakat menyambut tahun baru dan Festival Lentera, bukan berasal dari satu legenda tunggal.",
       "adat_dan_kegiatan": [
         {
@@ -956,13 +956,13 @@
         "waktu"
       ],
       "tingkat": "menengah",
-      "catatan": "Pemerintah daerah mencatat penyelenggaraan tahunan tanggal 1–18 bulan pertama lunar (正月初一至正月十八), dengan tanggal 13 sebagai上灯日 (hari menyalakan lampion). Jadwal aktual dapat berubah menurut edisi; tanggal ini merupakan pola tradisi yang didokumentasikan.",
+      "catatan": "Pola tradisional yang dicatat Pemerintah Shanghai adalah lunar 正月初一至十八, dengan tanggal 13 sebagai上灯日 dan tanggal 18 sebagai落灯日; rangkaian mencakup出灯、聚灯、行街、迎灯、赛灯 dan谢灯. Jadwal edisi modern dapat diperluas atau diubah, seperti edisi 2026 yang berlangsung 36 hari dan meluas ke enam zona kawasan 大豫园.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "上海市政府, 黄浦非遗—豫园灯会: https://www.shanghai.gov.cn/hpfy/index.html ; 上海市政府新闻办公室, sejarah豫园灯会: https://www.shio.gov.cn/TrueCMS/shxwbgs/wxdtt/content/579e7495-4ee9-4191-8be6-a5e4551b3ccd.htm ; 中国非遗数字博物馆: https://www.ihchina.cn/project.html?tid=10",
+      "sumber_ref": "上海市人民政府, 黄浦非遗—豫园灯会: https://www.shanghai.gov.cn/hpfy/index.html ; 中国非物质文化遗产网, 元宵节（豫园灯会）: https://www.ihchina.cn/project_details/15081 ; 上海市人民政府, 2026上海豫园灯会: https://www.shanghai.gov.cn/nw17239/20260206/c98e844d02e64a4aa41c1f8bc68deea8.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初一至正月十八",
-      "tanggal_masehi_kira_kira": "Tanggal Gregorian berubah tiap tahun mengikuti kalender lunar; perayaan berlangsung pada awal bulan pertama lunar.",
+      "tanggal_masehi_kira_kira": "Pola tradisional mengikuti lunar 正月初一至十八; tanggal Gregorian berubah tiap tahun. Edisi 2026 berlangsung 26 Januari–3 Maret di kawasan 大豫园.",
       "asal_usul_legenda": "Tema lampion modern mengambil inspirasi dari zodiak, mitologi, dan cerita klasik. Tema tersebut merupakan pilihan kuratorial setiap edisi, bukan satu legenda asal-usul tunggal.",
       "adat_dan_kegiatan": [
         {
