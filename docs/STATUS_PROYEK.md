@@ -424,3 +424,11 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-124 diperjelas mengenai beberapa versi asal-usul dan perkembangan lokasi pasar.
 - FT-125 dipersempit ke komunitas Tanhua, Dayao; festival lokal di Bendantshan tidak disamakan tanpa bukti.
 - Total kandidat aktif tetap 421.
+
+
+### Review sumber FT-126–130 — 2026-12-21
+- Selesai: pemeriksaan sumber FT-126–130.
+- FT-126–127: tanggal serta masa雨安居 dibedakan; rincian Deang tidak digeneralisasi ke Dai.
+- FT-128: nama diselaraskan menjadi珠拉格乃日（马奶节） dan ruang lingkup kalender dibatasi ke Hanggin Banner.
+- FT-129–130: tanggal kalender Tibet dan praktik komunal didukung sumber budaya/pemerintah.
+- Total kandidat aktif tetap 421.
