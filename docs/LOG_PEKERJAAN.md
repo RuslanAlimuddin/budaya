@@ -1433,3 +1433,14 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-135 彝族花脸节: dipertahankan; sumber lokal mendukung tradisi Yi Qiu bei pada hari pertama bershio Ular atau Babi dalam bulan keenam kalender lunar, dengan jelaga wajah, jamuan, gulat, nyanyian, dan弦子舞.
 - Dataset kandidat, manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
 - Pemeriksaan ini bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-136–140
+- FT-136–140 diperiksa terhadap rekaman batch 28 dan sumber ICH nasional/pemerintah.
+- FT-136 dipertahankan tanpa patch substantif; 清明 dijelaskan sebagai istilah matahari dan jadwal bukan tanggal lunar tetap.
+- FT-137 diperjelas untuk membedakan tanggal kelahiran tradisional lunar 8/27 dari rentang acara modern 26 September–10 Oktober; fokus hanya 公祭孔子大典 di Qufu.
+- FT-138 dipertahankan dengan fokus upacara publik di Meizhou pada lunar 3/23; praktik kuil Mazu daerah lain tidak digeneralisasi.
+- FT-139 dikoreksi secara substantif: 公祭 resmi tahunan Tianshui (22 Juni sejak 2007) dipisahkan dari 民祭/庙会 musim semi pada bulan pertama lunar. Tanggal sebelumnya 正月十五至十七 tidak lagi dipakai untuk 公祭 resmi.
+- FT-140 sumber ICH diperbarui ke entri resmi Shexian;庙会 berlangsung lunar 3/1–18 dan 3/18 sebagai hari lahir Nüwa dinyatakan sebagai kepercayaan lokal.
+- Manifest mencatat status review FT-136–140 tanpa mengubah register_decision. Dataset historis batch tidak diubah.
+- Pemeriksaan ini terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
