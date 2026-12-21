@@ -74,7 +74,7 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-404 | 梅日更召信俗 | Kumpulan ritual kuil pada beberapa tanggal berbeda sepanjang tahun, bukan satu festival atau rangkaian perayaan yang terfokus. |
 
 
-## C. Duplikat/varian sangat mirip (7)
+## C. Duplikat/varian sangat mirip (8)
 
 | ID yang tidak dirilis terpisah | Rekaman pembanding | Perlakuan |
 |---|---|---|
@@ -100,3 +100,7 @@ Catatan: jumlah keseluruhan adalah 58: 20 pertahankan + 29 keluarkan + 1 tahan +
 - Entri yang duplikat tidak boleh dihapus dari sejarah; cukup jangan dirilis sebagai entri terpisah sebelum keputusan kanonik dibuat.
 - Keputusan ini hanya rekomendasi untuk keluaran kurasi. Tidak ada penghapusan, pemindahan kategori, atau perubahan batch historis.
 - Semua klaim di atas harus dibaca sesuai cakupan lokal dan sumber yang ditautkan pada rekaman asli; pengakuan ICH bukan pengganti pemeriksaan setiap klaim sejarah.
+
+
+## Catatan konsistensi
+Jumlah pada bagian C adalah **8**, bukan 7: FT-341, FT-418, FT-419, FT-439, FT-440, FT-441, FT-442, dan FT-445. Total klasifikasi tetap 58 (20 + 29 + 8 + 1).
