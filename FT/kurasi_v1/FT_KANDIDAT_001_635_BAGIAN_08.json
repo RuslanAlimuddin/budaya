@@ -1,0 +1,682 @@
+{
+  "metadata": {
+    "title": "Kandidat data kurasi FT — bagian 8/9",
+    "status": "KANDIDAT_BELUM_FINAL",
+    "branch": "audit-bagian3-v1.6-penanggalan-festival",
+    "source_batches": [
+      "batch_99_hasil.json",
+      "batch_100_hasil.json",
+      "batch_101_hasil.json",
+      "batch_102_hasil.json",
+      "batch_103_hasil.json",
+      "batch_104_hasil.json",
+      "batch_105_hasil.json",
+      "batch_106_hasil.json",
+      "batch_107_hasil.json",
+      "batch_108_hasil.json",
+      "batch_109_hasil.json",
+      "batch_110_hasil.json",
+      "batch_111_hasil.json",
+      "batch_112_hasil.json"
+    ],
+    "records_in_part": 7,
+    "total_candidate_records": 420,
+    "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
+    "editorial_text_changes": "BELUM_DITERAPKAN"
+  },
+  "entri": [
+    {
+      "id": "FT-495",
+      "kategori": "FT",
+      "hanzi": "沙县七夕蒙学式",
+      "hanzi_tradisional": "沙縣七夕蒙學式",
+      "pinyin": "shā xiàn qī xī méng xué shì",
+      "arti_harfiah": "Upacara pengenalan belajar bagi anak pada Qixi di Shaxian.",
+      "makna": "沙县七夕蒙学式 adalah tradisi lokal di Shaxian, Sanming, yang menandai awal pendidikan anak atau masuknya anak ke tahap belajar. Pada perayaan Qixi, keluarga dapat menyiapkan buah, dupa, lilin, perlengkapan belajar, serta sajian simbolis seperti 糖塔 (menara gula) dan 旗杆斗 (hiasan berbentuk tiang dan wadah bendera). Kakek-nenek dari pihak ibu dalam dokumentasi kontemporer membawa hadiah tersebut kepada cucu sebagai harapan agar anak cerdas dan tekun belajar.",
+      "asal_usul": "Catatan 《沙县志》 edisi 1928, sebagaimana dikutip dalam laporan Fujian Daily, mencatat bahwa pada Qixi anak yang baru masuk sekolah menata buah, dupa, dan lilin di halaman lalu membaca sebagai bagian dari praktik yang disebut 乞巧. Laporan kontemporer juga memuat penjelasan rakyat mengenai hubungan penghormatan kepada 魁星 (figur kepercayaan yang diasosiasikan dengan keberhasilan sastra dan ujian) dengan doa kecerdasan anak. Hubungan antara pemberian 糖塔 dan 旗杆斗 dengan tradisi daftar nama lulusan ujian kekaisaran merupakan penjelasan yang disampaikan dalam reportase, bukan kesimpulan yang telah dibuktikan melalui kajian arsip independen.",
+      "contoh": [
+        {
+          "hanzi": "沙县七夕有蒙学式。",
+          "pinyin": "shā xiàn qī xī yǒu méng xué shì",
+          "arti": "Di Shaxian terdapat upacara pengenalan belajar pada Qixi."
+        },
+        {
+          "hanzi": "外公外婆给孩子送糖塔。",
+          "pinyin": "wài gōng wài pó gěi hái zi sòng táng tǎ",
+          "arti": "Kakek dan nenek dari pihak ibu memberikan menara gula kepada anak."
+        },
+        {
+          "hanzi": "家人希望孩子勤奋读书。",
+          "pinyin": "jiā rén xī wàng hái zi qín fèn dú shū",
+          "arti": "Keluarga berharap anak rajin belajar."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "蒙学",
+          "pinyin": "méng xué",
+          "arti": "pendidikan dasar atau pengenalan belajar bagi anak"
+        },
+        {
+          "hanzi": "糖塔",
+          "pinyin": "táng tǎ",
+          "arti": "hiasan berbentuk menara yang dibuat dari gula"
+        },
+        {
+          "hanzi": "旗杆斗",
+          "pinyin": "qí gān dǒu",
+          "arti": "hiasan tradisional berupa tiang dan wadah kecil, bermakna harapan keberhasilan belajar"
+        }
+      ],
+      "tema": [
+        "anak",
+        "belajar",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "沙县七夕蒙学式 tercantum dalam daftar resmi provinsi Fujian gelombang kedelapan untuk Distrik Shaxian, Sanming. Hari utamanya mengikuti Qixi, 七月初七 dalam kalender lunar. Laporan mengenai tradisi lokal menyebut kegiatan keluarga dapat berlangsung dalam rentang awal hingga hari ketujuh bulan lunar ketujuh; karena itu tanggal festival ditulis 七月初七, sementara kegiatan persiapan atau praktik keluarga yang berlangsung pada 七月初一至初七 tidak diperlakukan sebagai tanggal festival yang berbeda. Rujukan 1928 berasal dari kutipan 《沙县志》 dalam laporan pers; kisah asal-usul simbolik hadiah harus dibaca sebagai penjelasan tradisi lokal.",
+      "catatan_bunyi": "七夕 dibaca qī xī, nama festival yang juga dikenal sebagai Qixi. 蒙学 (méng xué) merujuk pada pendidikan awal anak, bukan nama sekolah modern tertentu.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://fjrb.fjdaily.com/pc/con/202608/30/content_560603.html",
+        "https://www.mnw.cn/news/sm/3119743.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian, daftar resmi proyek warisan budaya takbenda provinsi gelombang kedelapan; mencantumkan 沙县七夕蒙学式 dari Distrik Shaxian, Sanming.",
+        "Fujian Daily, reportase tentang tradisi pembukaan belajar di Shaxian; mengutip catatan 《沙县志》 edisi 1928 dan menjelaskan praktik keluarga, 糖塔, 旗杆斗, serta kegiatan kontemporer.",
+        "Minnan Net, laporan yang bersumber dari Fujian Daily; mendokumentasikan bentuk upacara dan penjelasan simbolik yang beredar di masyarakat."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "七月初七",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Penjelasan yang mengaitkan upacara dengan 魁星 dan harapan memperoleh kecerdasan termasuk kepercayaan dan penuturan tradisi lokal. Penjelasan tentang hubungan 糖塔 serta 旗杆斗 dengan sistem ujian kekaisaran dicatat sebagai interpretasi yang dikutip reportase, bukan fakta asal-usul yang dipastikan.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "摆设瓜果香烛",
+          "daerah": "家庭庭院, 沙县区, 三明市 — keluarga menata buah, dupa, dan lilin dalam praktik yang dikutip dari catatan lokal 1928."
+        },
+        {
+          "kegiatan": "拜魁星祈慧",
+          "daerah": "家庭仪式及社区活动, 沙县区, 三明市 — sebagian praktik tradisional memuat penghormatan kepada 魁星 sebagai simbol harapan kecerdasan."
+        },
+        {
+          "kegiatan": "外祖父母送糖塔",
+          "daerah": "沙县城区及周边乡村, 沙县区, 三明市 — kakek-nenek dari pihak ibu membawa 糖塔 kepada cucu yang akan mulai sekolah."
+        },
+        {
+          "kegiatan": "制作旗杆斗",
+          "daerah": "东门古街及本地手工制作点, 沙县区, 三明市 — perajin membuat hiasan kertas 旗杆斗 untuk perlengkapan upacara dan kegiatan pewarisan."
+        },
+        {
+          "kegiatan": "七夕蒙学亲子活动",
+          "daerah": "东门历史文化街区及沙县各乡村, 沙县区, 三明市 — kegiatan kontemporer memperkenalkan tradisi melalui upacara simbolis dan pengalaman belajar anak."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糖塔",
+          "pinyin": "táng tǎ",
+          "id": "menara gula yang dibawa sebagai hadiah simbolis pada tradisi Qixi Shaxian",
+          "daerah": "Shaxian, Sanming, Fujian"
+        }
+      ],
+      "makna_filosofis": "Upacara ini menempatkan pendidikan anak sebagai harapan bersama keluarga dan komunitas. 糖塔 dan 旗杆斗 berfungsi sebagai simbol doa agar anak tumbuh cerdas, tekun, dan berhasil dalam pendidikan; makna tersebut dijelaskan sebagai simbolisme tradisi setempat, bukan ramalan atau jaminan hasil belajar.",
+      "variasi_daerah": "Entri ini terbatas pada praktik Qixi di Shaxian, Sanming. Bentuk hadiah, susunan ritual, dan tingkat pelaksanaan dapat berbeda antara keluarga, desa, dan acara revitalisasi kontemporer; praktik ini tidak digeneralisasi untuk seluruh perayaan 七夕 di Tiongkok."
+    },
+    {
+      "id": "FT-501",
+      "kategori": "FT",
+      "hanzi": "璧洲“二月二”游灯笼",
+      "hanzi_tradisional": "璧洲「二月二」遊燈籠",
+      "pinyin": "bì zhōu èr yuè èr yóu dēng lóng",
+      "arti_harfiah": "Arak-arakan lampion pada perayaan tanggal dua bulan kedua di Bizhou.",
+      "makna": "璧洲“二月二”游灯笼 adalah tradisi masyarakat Hakka di Desa Bizhou, Kota Liancheng, Longyan, yang mengarak rangkaian lampion besar pada musim perayaan Tahun Baru Imlek hingga tanggal dua bulan kedua lunar. Lampion disusun pada papan bertingkat, dihias pola dan gambar, lalu dibawa bersama barisan pembuka, kepala naga, badan naga, dan ekor naga. Tradisi ini sekaligus mempertahankan keterampilan pembuatan lampion khas Bizhou.",
+      "asal_usul": "Sumber daerah menyebut tradisi ini telah diwariskan lebih dari 800 tahun dan mengaitkannya dengan komunitas yang berkembang sejak masa Song Selatan. Cerita tentang 吴十六郎公 sebagai leluhur pembuka permukiman merupakan penjelasan sejarah lokal yang dikutip media, bukan bukti dokumenter yang cukup untuk menetapkan satu titik awal pasti. Bentuk lampion dan tata arak-arakan menjadi bagian utama identitas tradisi.",
+      "contoh": [
+        {
+          "hanzi": "璧洲村每年举行游灯笼活动。",
+          "pinyin": "bì zhōu cūn měi nián jǔ xíng yóu dēng lóng huó dòng",
+          "arti": "Desa Bizhou setiap tahun mengadakan arak-arakan lampion."
+        },
+        {
+          "hanzi": "村民一起抬着花灯巡游。",
+          "pinyin": "cūn mín yì qǐ tái zhe huā dēng xún yóu",
+          "arti": "Warga bersama-sama mengangkat lampion hias dalam arak-arakan."
+        },
+        {
+          "hanzi": "灯笼上画着花鸟图案。",
+          "pinyin": "dēng lóng shàng huà zhe huā niǎo tú àn",
+          "arti": "Pada lampion tergambar motif bunga dan burung."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "花板灯",
+          "pinyin": "huā bǎn dēng",
+          "arti": "lampion hias yang dipasang pada papan"
+        },
+        {
+          "hanzi": "万字眉",
+          "pinyin": "wàn zì méi",
+          "arti": "pola dekoratif berbentuk motif 万 pada bagian lampion"
+        },
+        {
+          "hanzi": "游灯笼",
+          "pinyin": "yóu dēng lóng",
+          "arti": "tradisi membawa lampion berkeliling"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek ini tercantum dalam daftar resmi warisan budaya takbenda provinsi Fujian gelombang kedelapan untuk Liancheng. Tanggal tradisi tidak dibatasi hanya pada 二月初二: laporan lokal mendokumentasikan penyalaan atau arak-arakan sejak 正月初一/初二, kegiatan sekitar 正月十四、十五, dan puncak pada 二月初一、初二. Karena rangkaian berlangsung pada beberapa tanggal dan dapat diselenggarakan dalam agenda lokal, tanggal_lunar dibiarkan null. Makna doa panen, kedamaian, dan harapan keturunan merupakan makna tradisi masyarakat setempat.",
+      "catatan_bunyi": "璧洲 dibaca bì zhōu, nama desa di Liancheng. 游灯笼 dibaca yóu dēng lóng, secara harfiah membawa atau mengarak lampion.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.lcxgzs.cn/news/detail/id/6314",
+        "https://www.fjdaily.com/app/content/2024-02/19/content_2361839.html",
+        "https://www.fjdaily.com/app/content/2025-01/25/content_3069057.html",
+        "https://www.fjdaily.com/app/content/2026-02/02/content_32126630.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi provinsi gelombang kedelapan, nomor 72.",
+        "Situs Kawasan Wisata Guanzhaishan/Liancheng: bentuk lampion, pewaris, struktur papan lampion dan sejarah lokal.",
+        "Fujian Daily: susunan barisan, rute arak-arakan, dan keterkaitan dengan desa Bizhou.",
+        "Fujian Daily: sejarah tradisi dan makna doa masyarakat.",
+        "Liancheng News: rentang pelaksanaan pada bulan pertama hingga awal bulan kedua lunar."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Kisah tentang leluhur 吴十六郎公 yang membawa tradisi dari masa Song Selatan adalah narasi sejarah lokal yang dikutip media. Usia tradisi lebih dari 800 tahun juga merupakan keterangan sumber lokal; tidak diperlakukan sebagai penanggalan yang telah diverifikasi melalui catatan sezaman.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作万字眉花板灯",
+          "daerah": "福建省龙岩市连城县莒溪镇璧洲村 — membuat papan lampion dengan pola dekoratif khas."
+        },
+        {
+          "kegiatan": "连接各家花板灯",
+          "daerah": "福建省龙岩市连城县莒溪镇璧洲村 — menghubungkan papan lampion dari keluarga-keluarga menjadi rangkaian."
+        },
+        {
+          "kegiatan": "锣鼓开道",
+          "daerah": "福建省龙岩市连城县莒溪镇璧洲村 — barisan gong dan genderang membuka prosesi."
+        },
+        {
+          "kegiatan": "抬灯笼和龙灯巡游",
+          "daerah": "福建省龙岩市连城县莒溪镇璧洲村街巷及田间 — warga mengangkat lampion dan bentuk naga melewati jalan desa serta ladang."
+        },
+        {
+          "kegiatan": "二月初二举行灯笼文化活动",
+          "daerah": "福建省龙岩市连城县莒溪镇璧洲村 — warga menyelenggarakan acara puncak budaya lampion sekitar tanggal dua bulan kedua lunar."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Warga mengaitkan arak-arakan dengan harapan akan cuaca baik, panen melimpah, kedamaian, dan kesejahteraan keluarga. Dalam dialek Hakka setempat, hubungan bunyi 灯 dan 丁 juga dijelaskan sebagai permainan bunyi yang memberi makna harapan bertambahnya keturunan; ini adalah tafsir budaya lokal, bukan makna universal kata 灯.",
+      "variasi_daerah": "Entri ini khusus untuk Desa Bizhou di Liancheng, Longyan. Bentuk papan lampion bertingkat, pola 万字眉, susunan naga, dan jadwal arak-arakan merupakan ciri yang didokumentasikan di Bizhou; tidak digeneralisasi ke seluruh tradisi lampion Hakka."
+    },
+    {
+      "id": "FT-502",
+      "kategori": "FT",
+      "hanzi": "南阳元宵福",
+      "hanzi_tradisional": "南陽元宵福",
+      "pinyin": "nán yáng yuán xiāo fú",
+      "arti_harfiah": "Perayaan berkah Festival Lentera di Nanyang.",
+      "makna": "南阳元宵福 adalah tradisi perayaan Festival Lentera di Nanyang, Kabupaten Shouning, Ningde. Kegiatan ini menggabungkan doa dan permohonan berkah, kegiatan komunitas, serta sajian atau persembahan khas yang dikenal sebagai 福馒头. Tradisi ini tercatat sebagai proyek warisan budaya takbenda provinsi Fujian, dengan identitas lokal yang terkait pada komunitas Nanyang.",
+      "asal_usul": "Sumber resmi daftar warisan budaya takbenda menetapkan nama dan lokasi proyek di Nanyang, Shouning. Bahan publik yang tersedia menjelaskan tradisi sebagai kegiatan perayaan dan doa berkah pada masa Festival Lentera, tetapi belum cukup untuk memastikan tahun pendirian, pencipta, atau satu kisah asal-usul tunggal. Karena itu, asal-usul historis tidak ditetapkan lebih jauh.",
+      "contoh": [
+        {
+          "hanzi": "南阳元宵福在正月举行。",
+          "pinyin": "nán yáng yuán xiāo fú zài zhēng yuè jǔ xíng",
+          "arti": "Perayaan Nanyang Yuanxiao Fu diadakan pada bulan pertama lunar."
+        },
+        {
+          "hanzi": "村民准备福馒头。",
+          "pinyin": "cūn mín zhǔn bèi fú mán tou",
+          "arti": "Warga menyiapkan mantou berkah."
+        },
+        {
+          "hanzi": "大家一起参加祈福活动。",
+          "pinyin": "dà jiā yì qǐ cān jiā qí fú huó dòng",
+          "arti": "Semua orang bersama-sama mengikuti kegiatan doa berkah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "元宵福",
+          "pinyin": "yuán xiāo fú",
+          "arti": "perayaan berkah pada Festival Lentera"
+        },
+        {
+          "hanzi": "福馒头",
+          "pinyin": "fú mán tou",
+          "arti": "mantou yang diberi makna simbolis berkah"
+        },
+        {
+          "hanzi": "祈福",
+          "pinyin": "qí fú",
+          "arti": "memanjatkan doa atau harapan akan berkah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "makanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek 南阳元宵福 tercantum dalam daftar resmi warisan budaya takbenda provinsi Fujian gelombang kedelapan untuk Shouning, Ningde. Festival Lentera ditetapkan pada 正月十五, sehingga tanggal_lunar diisi 正月十五. Rincian kegiatan dan sajian 福馒头 didasarkan pada uraian tradisi lokal; tidak semua rincian ritual dapat dipastikan berlaku seragam pada setiap penyelenggaraan.",
+      "catatan_bunyi": "元宵 dibaca yuán xiāo dan merujuk pada Festival Lentera pada hari kelima belas bulan pertama lunar. 馒头 dibaca mán tou, roti kukus tanpa isian atau dengan variasi lokal.",
+      "sumber": [
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm",
+        "https://www.fujian.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202604/t20260401_7118258.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek warisan budaya takbenda provinsi, nomor 73, Nanyang, Shouning.",
+        "Pemerintah Provinsi Fujian: salinan resmi daftar proyek provinsi yang mencantumkan 南阳元宵福."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda asal-usul yang dapat diverifikasi. Penamaan 福 dan sajian 福馒头 diperlakukan sebagai simbol berkah dalam tradisi, bukan sebagai bukti cerita pendirian tertentu.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "准备元宵节祈福活动",
+          "daerah": "福建省宁德市寿宁县南阳镇 — warga menyiapkan kegiatan doa pada Festival Lentera."
+        },
+        {
+          "kegiatan": "制作福馒头",
+          "daerah": "福建省宁德市寿宁县南阳镇 — menyiapkan mantou yang diasosiasikan dengan harapan berkah."
+        },
+        {
+          "kegiatan": "举行地方祈福仪式",
+          "daerah": "福建省宁德市寿宁县南阳镇 — komunitas melaksanakan rangkaian doa sesuai kebiasaan setempat."
+        },
+        {
+          "kegiatan": "亲友和村民共同参与节庆",
+          "daerah": "福建省宁德市寿宁县南阳镇 — warga dan kerabat berkumpul dalam perayaan."
+        },
+        {
+          "kegiatan": "分享节庆食品",
+          "daerah": "福建省宁德市寿宁县南阳镇 — sajian perayaan dibagikan dalam lingkungan komunitas."
+        }
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "福馒头",
+          "pinyin": "fú mán tou",
+          "id": "mantou yang digunakan dalam tradisi Nanyang Yuanxiao Fu sebagai sajian atau persembahan simbolis berkah",
+          "daerah": "Nanyang, Shouning, Ningde, Fujian"
+        }
+      ],
+      "makna_filosofis": "Kata 福 menekankan harapan akan keselamatan, kesejahteraan, dan keberuntungan pada awal tahun. Berkumpulnya warga dan kerabat juga memperkuat rasa kebersamaan. Makna tersebut dijelaskan sebagai simbol budaya dan kepercayaan masyarakat, bukan jaminan hasil supranatural.",
+      "variasi_daerah": "Entri ini merujuk khusus pada tradisi Nanyang di Shouning, Ningde. Tidak disamakan dengan perayaan Festival Lentera di daerah lain atau tradisi pembagian mantou berkah yang mungkin memiliki bentuk berbeda."
+    },
+    {
+      "id": "FT-504",
+      "kategori": "FT",
+      "hanzi": "元宵节（厦门海沧油炬走境习俗）",
+      "hanzi_tradisional": "元宵節（廈門海滄油炬走境習俗）",
+      "pinyin": "yuán xiāo jié xià mén hǎi cāng yóu jù zǒu jìng xí sú",
+      "arti_harfiah": "Festival Lentera dengan tradisi berjalan mengelilingi wilayah membawa obor minyak di Haicang, Xiamen.",
+      "makna": "元宵节（厦门海沧油炬走境习俗） adalah tradisi malam Festival Lentera di Distrik Haicang, Xiamen. Warga membawa obor minyak yang dipasang pada tongkat bambu, kemudian berjalan berbaris mengelilingi jalan desa dan lahan pertanian. Barisan dapat disertai kelompok genderang pinggang, tari rakyat, barongsai, dan tarian naga. Tradisi ini menjadi bentuk perayaan komunitas sekaligus doa simbolis untuk mengusir hama dan gangguan serta memohon cuaca baik dan panen melimpah.",
+      "asal_usul": "Sumber budaya dan pariwisata Fujian serta media lokal menyebut tradisi ini telah berlangsung sejak masa Tang-Song. Penjelasan tersebut merupakan keterangan sejarah tradisi yang dipublikasikan, bukan bukti yang cukup untuk menentukan tahun pendirian persis. Praktik yang terdokumentasi tersebar di sejumlah desa dan komunitas Haicang, termasuk Qunyao, Qingjiao, Gulu, Wencuo, dan Haicang.",
+      "contoh": [
+        {
+          "hanzi": "海沧元宵夜举行油炬走境。",
+          "pinyin": "hǎi cāng yuán xiāo yè jǔ xíng yóu jù zǒu jìng",
+          "arti": "Pada malam Festival Lentera, Haicang mengadakan prosesi obor minyak mengelilingi wilayah."
+        },
+        {
+          "hanzi": "村民手持油炬沿路前行。",
+          "pinyin": "cūn mín shǒu chí yóu jù yán lù qián xíng",
+          "arti": "Warga membawa obor minyak dan berjalan menyusuri jalan."
+        },
+        {
+          "hanzi": "锣鼓队跟着巡游队伍。",
+          "pinyin": "luó gǔ duì gēn zhe xún yóu duì wǔ",
+          "arti": "Kelompok gong dan genderang mengikuti barisan arak-arakan."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "油炬",
+          "pinyin": "yóu jù",
+          "arti": "obor minyak yang digunakan dalam prosesi"
+        },
+        {
+          "hanzi": "走境",
+          "pinyin": "zǒu jìng",
+          "arti": "berjalan mengelilingi wilayah komunitas dalam suatu prosesi"
+        },
+        {
+          "hanzi": "风调雨顺",
+          "pinyin": "fēng tiáo yǔ shùn",
+          "arti": "harapan agar cuaca dan hujan berlangsung sesuai kebutuhan"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "kerja"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Proyek 元宵节（厦门海沧油炬走境习俗） tercantum dalam daftar resmi proyek perluasan warisan budaya takbenda provinsi Fujian gelombang kedelapan untuk Haicang, Xiamen. Festival Lentera ditetapkan pada 正月十五, sehingga tanggal_lunar diisi 正月十五. Sumber lokal menyebut prosesi berlangsung pada malam festival; rute dan kelompok pertunjukan dapat berbeda antar desa. Makna mengusir hama dan memohon panen adalah tujuan simbolis yang dijelaskan sumber, bukan klaim efektivitas faktual.",
+      "catatan_bunyi": "油炬 dibaca yóu jù, obor dengan bahan bakar minyak. 走境 dibaca zǒu jìng dan berarti berjalan atau berkeliling dalam wilayah komunitas.",
+      "sumber": [
+        "https://www.fujian.gov.cn/zwgk/zfxxgk/szfwj/fzsj/202604/t20260401_7118258.htm",
+        "https://minnan.wenlvti.net/details/intangible?id=6063",
+        "https://nynct.fujian.gov.cn/ztzl/xxny/202203/t20220328_5868055.htm",
+        "https://fj.people.com.cn/n2/2024/0225/c181466-40755703.html",
+        "https://news.xmnn.cn/xmxw/202604/t20260403_418924.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: daftar resmi proyek perluasan provinsi gelombang kedelapan, nomor 6 pada daftar perluasan.",
+        "Platform Warisan Budaya Minnan: sebaran desa, bentuk obor, rute dan makna prosesi.",
+        "Departemen Pertanian dan Urusan Pedesaan Fujian: uraian oil-torch procession sebagai perayaan khas Haicang.",
+        "People's Daily Online/Fujian: prosesi, desa yang melaksanakan, kelompok pertunjukan dan tujuan tradisi.",
+        "Xiamen News: uraian proyek setelah penetapan dalam daftar provinsi."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": "正月十五",
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Tidak ditemukan legenda pendirian khusus yang dapat diverifikasi. Keterangan bahwa tradisi bermula pada masa Tang-Song berasal dari uraian media dan platform budaya daerah; tidak ditambahkan cerita tokoh atau peristiwa yang tidak didukung sumber.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作并点燃油炬",
+          "daerah": "福建省厦门市海沧区各相关村落 — menyiapkan obor minyak yang dipasang pada tongkat bambu."
+        },
+        {
+          "kegiatan": "手持油炬沿村道巡行",
+          "daerah": "福建省厦门市海沧区囷瑶、青礁、古楼、海沧等村居 — warga berjalan berbaris melewati jalan desa."
+        },
+        {
+          "kegiatan": "绕行田野和农地",
+          "daerah": "福建省厦门市海沧区相关村庄周边田间 — prosesi melewati lahan pertanian."
+        },
+        {
+          "kegiatan": "腰鼓队和秧歌队随行表演",
+          "daerah": "福建省厦门市海沧区相关社区 — kelompok genderang pinggang dan tari rakyat mengikuti prosesi."
+        },
+        {
+          "kegiatan": "舞龙舞狮助兴",
+          "daerah": "福建省厦门市海沧区元宵活动现场 — kelompok naga dan barongsai memeriahkan perayaan."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Obor yang bergerak mengelilingi desa menjadi lambang pembersihan dan perlindungan wilayah. Dalam kepercayaan populer setempat, prosesi dihubungkan dengan harapan mengusir hama, menjauhkan gangguan, memperoleh cuaca baik, panen melimpah, dan ternak berkembang.",
+      "variasi_daerah": "Tradisi ini khusus merujuk pada desa dan komunitas di Haicang, Xiamen. Sumber menyebut Qunyao, Qingjiao, Gulu, Haicang, dan Wencuo; rute, jumlah peserta, serta kelompok pertunjukan tidak harus sama pada setiap desa atau tahun."
+    },
+    {
+      "id": "FT-505",
+      "kategori": "FT",
+      "hanzi": "闽东林公祈福习俗（周宁）",
+      "hanzi_tradisional": "閩東林公祈福習俗（周寧）",
+      "pinyin": "mǐn dōng lín gōng qí fú xí sú zhōu níng",
+      "arti_harfiah": "Tradisi doa memohon berkah kepada Lin Gong di kawasan Mindong, Zhou Ning.",
+      "makna": "闽东林公祈福习俗（周宁） adalah tradisi penghormatan dan doa kepada Lin Gong yang berpusat antara lain di Desa Shanyang, Kecamatan Makeng, Kabupaten Zhou Ning, Ningde. Lin Gong dikenal dengan nama Lin Zugen dan dihormati sebagai 林公忠平王. Kegiatan kontemporer yang terdokumentasi mencakup penghormatan di kuil leluhur, penyampaian doa atau berkah, prosesi, pertunjukan boneka tongkat, tarian naga kain, serta pertemuan budaya masyarakat lintas wilayah.",
+      "asal_usul": "Menurut catatan pemerintah Fujian, Lin Gong bernama Lin Zugen dan setelah wafat dihormati oleh masyarakat setempat. Kaisar Chenghua pada tahun kedelapan (1472) menganugerahkan gelar 林公忠平王, sedangkan penduduk Shanyang membangun kuil leluhur pada tahun Zhengde kedelapan (1513). Tradisi penghormatan kemudian menyebar ke wilayah Mindong dan daerah lain. Kisah tentang kemampuan Lin Zugen menyembuhkan penyakit dan melindungi masyarakat merupakan bagian dari ingatan serta kepercayaan rakyat; klaim tersebut tidak dinyatakan sebagai fakta medis.",
+      "contoh": [
+        {
+          "hanzi": "周宁群众参加林公祈福活动。",
+          "pinyin": "zhōu níng qún zhòng cān jiā lín gōng qí fú huó dòng",
+          "arti": "Masyarakat Zhou Ning mengikuti kegiatan doa berkah Lin Gong."
+        },
+        {
+          "hanzi": "村民到祖殿敬拜林公。",
+          "pinyin": "cūn mín dào zǔ diàn jìng bài lín gōng",
+          "arti": "Warga pergi ke kuil leluhur untuk menghormati Lin Gong."
+        },
+        {
+          "hanzi": "巡游活动连接各地乡亲。",
+          "pinyin": "xún yóu huó dòng lián jiē gè dì xiāng qīn",
+          "arti": "Kegiatan arak-arakan menghubungkan warga dari berbagai daerah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "林公忠平王",
+          "pinyin": "lín gōng zhōng píng wáng",
+          "arti": "gelar kehormatan yang diberikan kepada Lin Zugen"
+        },
+        {
+          "hanzi": "祖殿",
+          "pinyin": "zǔ diàn",
+          "arti": "kuil leluhur atau bangunan pemujaan utama"
+        },
+        {
+          "hanzi": "祈福",
+          "pinyin": "qí fú",
+          "arti": "memanjatkan doa untuk memohon berkah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "keluarga",
+        "moral"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Tradisi 闽东林公祈福习俗（周宁） tercatat sebagai proyek warisan budaya takbenda provinsi Fujian gelombang keenam pada 2019. Pemerintah Fujian mendokumentasikan kegiatan 2024 di Desa Shanyang, Kecamatan Makeng, Zhou Ning, termasuk penghormatan bersama dan kegiatan budaya. Acara besar dapat dijadwalkan menurut agenda penyelenggara dan tidak terbukti memiliki satu tanggal lunar tahunan yang tetap; karena itu tanggal_lunar null. Tanggal 1472 dan 1513 adalah tahun sejarah yang disebut sumber untuk penganugerahan gelar dan pembangunan kuil, bukan tanggal festival.",
+      "catatan_bunyi": "闽东 dibaca mǐn dōng, sebutan untuk kawasan timur Fujian. 林公 dibaca lín gōng, gelar penghormatan untuk Lin Zugen. 祈福 dibaca qí fú, berdoa memohon berkah.",
+      "sumber": [
+        "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/wvjj/202403/t20240325_6418775.htm",
+        "https://www.fj.gov.cn/zwgk/zxwj/szfwj/202604/t20260401_7118258.htm"
+      ],
+      "sumber_ref": [
+        "Pemerintah Provinsi Fujian: laporan kegiatan doa Lin Gong 2024, riwayat Lin Zugen, gelar tahun 1472, pembangunan kuil tahun 1513, sebaran tradisi, dan kegiatan budaya di Shanyang.",
+        "Pemerintah Provinsi Fujian: daftar proyek warisan budaya takbenda gelombang kedelapan; dipakai untuk verifikasi silang daftar resmi, bukan sebagai bukti tanggal pelaksanaan."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Masyarakat mengenang Lin Zugen sebagai tokoh yang membantu orang sakit dan melindungi wilayah dari gangguan. Kisah tersebut merupakan ingatan dan kepercayaan rakyat tentang Lin Gong. Fakta administratif yang terpisah adalah gelar kehormatan pada 1472 dan pembangunan kuil leluhur pada 1513 sebagaimana dicatat sumber pemerintah.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "到林公忠平王祖殿敬拜",
+          "daerah": "福建省宁德市周宁县玛坑乡杉洋村 — warga datang ke kuil leluhur untuk memberi penghormatan."
+        },
+        {
+          "kegiatan": "举行林公祈福仪式",
+          "daerah": "福建省宁德市周宁县杉洋村及闽东相关社区 — komunitas mengadakan kegiatan doa dan permohonan berkah."
+        },
+        {
+          "kegiatan": "开展林公送福活动",
+          "daerah": "福建省宁德市周宁县玛坑乡杉洋村 — kegiatan simbolis penyampaian berkah kepada warga."
+        },
+        {
+          "kegiatan": "杖头木偶戏和布龙巡游",
+          "daerah": "福建省宁德市周宁县玛坑乡杉洋村活动现场 — pertunjukan boneka tongkat dan arak-arakan naga kain menjadi bagian dari acara budaya."
+        },
+        {
+          "kegiatan": "举办林公文化交流活动",
+          "daerah": "福建省宁德市周宁县杉洋村及两岸交流活动场所 — warga dan tamu dari berbagai wilayah berdiskusi tentang pelestarian tradisi."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Penghormatan kepada Lin Gong mengungkap rasa terima kasih masyarakat kepada sosok yang dipercaya melindungi dan membantu warga. Dalam konteks kontemporer, pertemuan ritual dan budaya juga dipakai untuk memperkuat ikatan antarkomunitas dan hubungan lintas wilayah.",
+      "variasi_daerah": "Tradisi Lin Gong tersebar di kawasan Mindong dan meluas ke Nanping, Wenzhou, Fuzhou, Taiwan, serta komunitas lain menurut laporan pemerintah. Entri ini membatasi uraian pada tradisi yang berpusat di Shanyang, Zhou Ning; bentuk acara di daerah lain tidak diasumsikan identik."
+    },
+    {
+      "id": "FT-512",
+      "kategori": "FT",
+      "hanzi": "九十九节长龙",
+      "hanzi_tradisional": "九十九節長龍",
+      "pinyin": "jiǔ shí jiǔ jié cháng lóng",
+      "arti_harfiah": "Naga panjang dengan 99 bagian.",
+      "makna": "Tradisi arak-arakan naga raksasa dari Desa Souliyuan, Kota Zhuji, Nanxiong, Guangdong. Naga yang didokumentasikan terdiri atas 99 bagian dan panjang sekitar 399 meter. Warga menggerakkannya bersama dalam perayaan; pertunjukan dapat membentuk susunan simbolis seperti 天下太平. Tradisi menyampaikan harapan akan cuaca baik, panen, kedamaian, dan kebersamaan.",
+      "asal_usul": "Tradisi lisan warga menyebut leluhur desa membuat naga sejak masa Zhou. Namun, sumber media membedakan kisah turun-temurun itu dari bukti tertulis: catatan tertulis mengenai naga disebut muncul lebih dari 700 tahun lalu; prasasti dari masa Qing akhir juga masih disimpan. Tahun pendirian persis belum dapat dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "九十九节长龙长约三百九十九米。",
+          "pinyin": "jiǔ shí jiǔ jié cháng lóng cháng yuē sān bǎi jiǔ shí jiǔ mǐ",
+          "arti": "Naga 99 bagian itu panjangnya sekitar 399 meter."
+        },
+        {
+          "hanzi": "村民一起舞动长龙。",
+          "pinyin": "cūn mín yì qǐ wǔ dòng cháng lóng",
+          "arti": "Warga bersama-sama menggerakkan naga panjang."
+        },
+        {
+          "hanzi": "舞龙寄托丰收的愿望。",
+          "pinyin": "wǔ lóng jì tuō fēng shōu de yuàn wàng",
+          "arti": "Tarian naga menyampaikan harapan panen melimpah."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "叟里元村",
+          "pinyin": "sǒu lǐ yuán cūn",
+          "arti": "Desa Souliyuan, tempat asal tradisi"
+        },
+        {
+          "hanzi": "龙身",
+          "pinyin": "lóng shēn",
+          "arti": "bagian badan naga"
+        },
+        {
+          "hanzi": "风调雨顺",
+          "pinyin": "fēng tiáo yǔ shùn",
+          "arti": "cuaca dan hujan yang mendukung pertanian"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "persahabatan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Pemerintah Shaoguan mencantumkan proyek ini untuk Nanxiong. China News Service pada 2025 menyebut 99 bagian, panjang sekitar 399 meter, dan harapan cuaca baik serta panen. Sumber lokal menyebut penampilan pada 春节 dan 七夕; karena jadwal tidak menetapkan satu tanggal lunar tetap bagi keseluruhan praktik, tanggal_lunar null. Asal-usul sejak Zhou adalah tradisi lisan, bukan tanggal sejarah terverifikasi.",
+      "catatan_bunyi": "九十九 jiǔ shí jiǔ; 节 jié. 风调雨顺 fēng tiáo yǔ shùn adalah ungkapan harapan cuaca dan hujan yang sesuai.",
+      "sumber": [
+        "https://www.sg.gov.cn/zw/sgszfgb/202512/content/post_2809946.html",
+        "https://www.chinanews.com/tp/2025/01-29/10361400.shtml",
+        "https://news.dayoo.com/guangdong/202402/12/139996_54629888.htm",
+        "https://epaper.nfnews.com/nfdaily/html/202512/03/content_10155246.html"
+      ],
+      "sumber_ref": [
+        "Pemerintah Shaoguan: daftar proyek kota gelombang ke-10, Nanxiong.",
+        "China News Service: dokumentasi arak-arakan, 99 bagian, panjang 399 meter.",
+        "Guangzhou Daily: asal desa dan makna doa.",
+        "Nanfang Daily: penampilan saat 春节 dan 七夕."
+      ],
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer mengaitkan pembuatan naga dengan masa Zhou dan kisah 康王神 serta 龙神 yang menolong warga menghadapi bencana pertanian. Ini legenda setempat. Catatan tertulis lebih dari 700 tahun tidak membuktikan bentuk 99 bagian saat ini sudah ada sejak masa Zhou.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "制作和维护龙身",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — merawat rangkaian badan naga."
+        },
+        {
+          "kegiatan": "村民合力抬舞长龙",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — warga mengangkat dan menggerakkan naga."
+        },
+        {
+          "kegiatan": "春节期间巡游",
+          "daerah": "广东省韶关市南雄市珠玑镇及珠玑古巷 — arak-arakan saat Tahun Baru Imlek."
+        },
+        {
+          "kegiatan": "七夕期间舞龙祈愿",
+          "daerah": "广东省韶关市南雄市珠玑镇叟里元村 — pertunjukan yang dikaitkan sumber lokal dengan Qixi."
+        },
+        {
+          "kegiatan": "摆出天下太平造型",
+          "daerah": "广东省韶关市南雄市 — membentuk susunan naga sebagai harapan kedamaian."
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Gerak naga yang sangat panjang membutuhkan koordinasi banyak warga; komunitas memaknainya sebagai persatuan, saling membantu, rasa syukur, dan harapan panen baik.",
+      "variasi_daerah": "Khusus Desa Souliyuan, Zhuji, Nanxiong. Naga 99 bagian dan sekitar 399 meter adalah ciri proyek lokal, bukan bentuk umum semua tarian naga Guangdong."
+    },
+    {
+      "id": "FT-548",
+      "kategori": "FT",
+      "hanzi": "送王船",
+      "hanzi_tradisional": "送王船",
+      "pinyin": "sòng wáng chuán",
+      "arti_harfiah": "upacara mengantar kapal Wangchuan",
+      "makna": "Ritual komunitas pesisir untuk mengantar kapal ritual yang berkaitan dengan kepercayaan kepada 王爷 (Wángyé). Prosesi dapat mencakup penyambutan, arak-arakan, pertunjukan, doa, dan pelayaran atau pembakaran replika kapal sesuai tradisi setempat. UNESCO mengakui praktik lintas komunitas Tiongkok–Malaysia pada 2020.",
+      "asal_usul": "Tradisi ini berakar pada komunitas Minnan di pesisir Fujian dan menyebar melalui migrasi serta hubungan maritim ke Malaysia. Praktik dan penjadwalan ditentukan komunitas lokal; UNESCO menekankan dimensi ritual, sosial, dan keterhubungan manusia dengan samudra.",
+      "contoh": [
+        {
+          "hanzi": "送王船是沿海社区的重要传统仪式。",
+          "pinyin": "sòng wáng chuán shì yán hǎi shè qū de zhòng yào chuán tǒng yí shì",
+          "arti": "Mengantar kapal Wangchuan merupakan ritual tradisional penting bagi komunitas pesisir."
+        },
+        {
+          "hanzi": "仪式中常有巡游和民间表演。",
+          "pinyin": "yí shì zhōng cháng yǒu xún yóu hé mín jiān biǎo yǎn",
+          "arti": "Dalam ritual sering terdapat arak-arakan dan pertunjukan rakyat."
+        },
+        {
+          "hanzi": "各地举行仪式的时间由当地社区安排。",
+          "pinyin": "gè dì jǔ xíng yí shì de shí jiān yóu dāng dì shè qū ān pái",
+          "arti": "Waktu pelaksanaan ritual di setiap tempat diatur komunitas setempat。"
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "王船",
+          "pinyin": "wáng chuán",
+          "id": "kapal Wangchuan"
+        },
+        {
+          "hanzi": "王爷",
+          "pinyin": "wáng yé",
+          "id": "figur dewa dalam kepercayaan rakyat"
+        },
+        {
+          "hanzi": "巡境",
+          "pinyin": "xún jìng",
+          "id": "prosesi mengelilingi wilayah"
+        }
+      ],
+      "tema": [
+        "budaya_tradisi",
+        "alam",
+        "perjalanan"
+      ],
+      "tingkat": "menengah",
+      "catatan": "送王船 tercatat UNESCO pada 2020 sebagai warisan bersama Tiongkok dan Malaysia. Waktu upacara dipilih menurut kalender dan keputusan komunitas; tidak ada satu hari lunar universal. Tradisi ini berkaitan dengan kepercayaan 王爷 dan berbeda dari penghormatan kepada Mazu pada FT-138.",
+      "catatan_bunyi": "Perhatikan pelafalan setiap suku kata dan tanda nada pinyin; latihan lisan perlu memperhatikan ujaran bersambung.",
+      "sumber": [
+        "https://ich.unesco.org/en/RL/ong-chun-wangchuan-wangkang-ceremony-rituals-and-related-practices-for-maintaining-the-sustainable-connection-between-man-and-the-ocean-01608"
+      ],
+      "sumber_ref": [
+        "UNESCO — Ong Chun/Wangchuan/Wangkang ceremony"
+      ],
+      "keyakinan": "tinggi",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": "Versi populer di sejumlah komunitas mengaitkan kapal ritual dengan pengantaran roh atau wabah menjauh dari permukiman; rincian narasi berbeda menurut tempat dan bukan satu catatan sejarah pasti.",
+      "adat_dan_kegiatan": [
+        {
+          "kegiatan": "迎王仪式",
+          "daerah": "komunitas Minnan di pesisir Fujian"
+        },
+        {
+          "kegiatan": "王船巡游",
+          "daerah": "Xiamen dan Quanzhou, Fujian"
+        },
+        {
+          "kegiatan": "王船制作",
+          "daerah": "komunitas pembuat kapal ritual di Fujian dan Malaysia"
+        },
+        {
+          "kegiatan": "民俗表演",
+          "daerah": "komunitas penyelenggara di Fujian dan Malaysia"
+        },
+        {
+          "kegiatan": "送王船仪式",
+          "daerah": "komunitas pesisir Fujian serta komunitas terkait di Malaysia"
+        }
+      ],
+      "makanan_khas": [],
+      "makna_filosofis": "Ritual ini mengungkapkan rasa hormat terhadap laut, ingatan kolektif, solidaritas komunitas, dan harapan keselamatan dalam kehidupan maritim.",
+      "variasi_daerah": "Tradisi berasal dari lingkungan Minnan tetapi berkembang dalam komunitas pesisir Tiongkok dan Malaysia. Bentuk kapal, prosesi, figur yang dihormati, dan jadwal berbeda menurut komunitas."
+    }
+  ]
+}
