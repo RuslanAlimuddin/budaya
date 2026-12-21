@@ -2014,7 +2014,7 @@
       "hanzi_tradisional": null,
       "pinyin": "shuǐ zú duān jié",
       "arti_harfiah": "Festival Duan masyarakat Shui",
-      "makna": "Perayaan tahun baru dan panen terbesar masyarakat Shui di Guizhou. Isinya penghormatan leluhur, jamuan keluarga, kunjungan kerabat, musik, serta pacuan kuda. Waktunya bergiliran antarkomunitas sehingga rangkaian dapat berlangsung berminggu-minggu.",
+      "makna": "Perayaan tahun baru dan panen terbesar masyarakat Shui di Guizhou. Isinya penghormatan leluhur, jamuan keluarga, kunjungan kerabat, musik, serta pacuan kuda. Desa-desa menyelenggarakannya secara bergiliran menurut kalender Shui; keseluruhan giliran tradisional dapat membentang sekitar lima puluh hari.",
       "asal_usul": "端节 berakar pada kalender dan tradisi agraris Shui. Dalam bahasa Shui disebut 借端, berkaitan dengan awal tahun dan jamuan perayaan. Festival menandai pergantian tahun, syukur panen, dan penghormatan leluhur.",
       "contoh": [
         {
@@ -2056,7 +2056,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "端节 mengikuti kalender Shui, bukan tanggal tetap kalender lunar Tiongkok. Hari ditentukan melalui kalender tradisional dan perhitungan setempat, bergiliran antarkampung; umumnya bertepatan dengan bulan lunar kedelapan hingga kesepuluh. Karena dasar kalender berbeda, tanggal_lunar null.",
+      "catatan": "端节 mengikuti 水历 dan 水书, bukan tanggal tetap kalender lunar Tiongkok. Perayaan berlangsung pada musim padi matang di akhir tahun/awal tahun kalender Shui, bertepatan dengan bulan lunar kedelapan hingga kesepuluh. Hari ditentukan terutama menurut 亥日; penyelenggaraan kini dibagi dalam tujuh giliran, dengan jarak sekitar lima puluh hari dari giliran awal hingga akhir. Karena itu tanggal_lunar diisi null dan kegiatan tidak berlangsung serentak di semua desa.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "National Ethnic Affairs Commission, 水族风俗习惯 (kalender Shui, tanggal bergilir, ritual dan pacuan kuda): https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml; Yuping County Government, 贵州人已经开始过年了 (periode festival Shui menurut kalender Shui): https://www.yp.gov.cn/contents/2025/12/26/receive-f9042371-bfed-4cb1-ac7f-deced2f1345a.html",
@@ -2154,7 +2154,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal bersama yang disepakati pada 1984 adalah 农历十一月初一. Sebagian komunitas merayakan 过冬 pada rentang berbeda menurut marga dan desa, misalnya akhir bulan lunar kesepuluh hingga awal bulan kesebelas.",
+      "catatan": "Tanggal bersama 侗年 yang disepakati pada pertemuan sejarah Dong di Guiyang pada November 1984 adalah 农历十一月初一. Namun, tradisi 过冬 tetap dapat berlangsung bergiliran menurut marga dan desa; sumber pemerintah Huaihua mencatat rentang sekitar 农历十月二十六 hingga 十一月初八. Tanggal bersama bukan berarti semua desa menjalankan seluruh adat pada hari yang sama.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "Huaihua Municipal Government, 侗族节庆习俗 (jadwal 过冬 dan kesepakatan tanggal): https://www.huaihua.gov.cn/huaihua/c100196/202307/c6267cb2f8904fde934b45472883b0e7.shtml; Yuping County Government, 贵州人已经开始过年了 (periode侗年 dan variasi): https://www.yp.gov.cn/contents/2025/12/26/receive-f9042371-bfed-4cb1-ac7f-deced2f1345a.html",
@@ -2210,8 +2210,8 @@
       "hanzi_tradisional": null,
       "pinyin": "qiāng nián",
       "arti_harfiah": "Tahun Baru masyarakat Qiang",
-      "makna": "Tahun baru tradisional Qiang di Sichuan, juga disebut 日麦节 atau 日美吉. Perayaan berpusat pada syukur panen, penghormatan kepada dewa alam dan leluhur, doa keselamatan, jamuan kampung, nyanyian, dan tarian.",
-      "asal_usul": "羌年 berkaitan dengan kalender tradisional dan siklus agraris Qiang. Di Maoxian, Wenchuan, Lixian, Songpan, dan Beichuan, tradisi berkembang sebagai perayaan setelah panen. Tanggal lunar bulan kesepuluh hari pertama menjadi acuan bersama di sejumlah wilayah, tetapi rincian ritual berbeda antardesa.",
+      "makna": "Tahun baru tradisional Qiang di Sichuan, juga disebut 日麦节 atau 日美吉. Perayaan umumnya berlangsung pada musim panen sekitar 农历十月初一 selama tiga hingga lima hari, berpusat pada syukur panen, penghormatan kepada dewa langit, dewa gunung, dewa desa, dan leluhur, serta jamuan kampung, nyanyian, dan tarian.",
+      "asal_usul": "羌年 berkaitan dengan kalender tradisional Qiang dan siklus agraris setelah panen. Sumber ICH menyebut asal-usul awalnya tidak dapat dipastikan; karena itu cerita tentang kemunculannya pada masa pra-Qin tidak diperlakukan sebagai fakta sejarah. Di Maoxian, Wenchuan, Lixian, Songpan, dan Beichuan, tradisi memiliki bentuk ritual yang berbeda antardesa.",
       "contoh": [
         {
           "hanzi": "羌年是羌族一年中最隆重的节日。",
@@ -2312,10 +2312,10 @@
       "kategori": "FT",
       "hanzi": "查白歌节",
       "hanzi_tradisional": null,
-      "pinyin": "chá bái gē jié",
+      "pinyin": "zhā bái gē jié",
       "arti_harfiah": "Festival Nyanyian Chabai",
       "makna": "Festival Buyi di Desa Chabai, Xingyi, Guizhou. Perayaan mengenang kisah Chalang dan Baiméi melalui ritual, nyanyian rakyat, pertemuan muda-mudi, jamuan, dan pertukaran tanda kasih.",
-      "asal_usul": "查白歌节 berpusat pada legenda rakyat tentang 查郎 dan 白妹. Menurut cerita, keduanya saling mencintai tetapi mengalami nasib tragis akibat kekerasan seorang kepala desa. Masyarakat mengenang mereka melalui perayaan dan nyanyian; kisah ini legenda lokal, bukan sejarah terverifikasi.",
+      "asal_usul": "查白歌节 berpusat pada legenda lisan lokal tentang 查郎 (Zhā Láng) dan 白妹. Menurut cerita, keduanya saling mencintai tetapi mengalami nasib tragis akibat kekerasan seorang kepala desa. Masyarakat mengenang mereka melalui perayaan dan nyanyian; kisah ini legenda lokal, bukan sejarah terverifikasi.",
       "contoh": [
         {
           "hanzi": "查白歌节是布依族的传统节日。",
@@ -2336,7 +2336,7 @@
       "kata_kunci": [
         {
           "hanzi": "查郎",
-          "pinyin": "chá láng",
+          "pinyin": "zhā láng",
           "id": "tokoh laki-laki dalam legenda festival"
         },
         {
@@ -2356,7 +2356,7 @@
         "cinta"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival berlangsung setiap 农历六月二十一 di Desa Chabai, Xingyi, Guizhou. Tanggal ini memakai kalender lunar Tiongkok; kegiatan dapat berlanjut hingga hari berikutnya. Kisah 查郎 dan 白妹 adalah legenda lokal.",
+      "catatan": "Hari utama festival adalah 农历六月二十一 di 查白村, Xingyi, Guizhou. Sumber ICH nasional mencatat ritual dan pertemuan berlangsung pada hari utama serta kegiatan sosial berlanjut sesudahnya; sumber budaya lain mendeskripsikan rangkaian hingga 农历六月二十三. Karena itu tanggal utama tetap dicatat sebagai 六月二十一, sementara durasi rangkaian dapat berbeda menurut penyelenggaraan dan sumber. 查白歌节 merupakan tradisi lokal desa ini, bukan festival seluruh masyarakat Buyi. Kisah 查郎 dan 白妹 adalah legenda setempat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China Intangible Cultural Heritage Digital Museum, 布依族查白歌节 (tanggal, lokasi, legenda, ritual, makanan dan kegiatan): https://www.ihchina.cn/project_details/14963/; National Ethnic Affairs Commission, 布依族风俗习惯 (konteks budaya Buyi): https://www.neac.gov.cn/seac/ztzl/buyiz/fsxg.shtml",
