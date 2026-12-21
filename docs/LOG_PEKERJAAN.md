@@ -1127,3 +1127,15 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Hasil akhir pemeriksaan bersyarat: 31/31 rekaman batch diperiksa; 31/31 mendapat pemeriksaan sumber terarah. Triase: 13 koreksi wajib, 14 penajaman terbatas, 3 ditahan (FT-109, FT-115, FT-256), 1 identitas dikeluarkan dari FT (FT-232).
 - Dokumen review dan manifest diperbarui. Tidak ada batch historis yang diubah.
 - Commit review: `7b38f55938318faebfc9b5f6e008d06f0a4e0d5d`; commit manifest: `70c98d58d25b7689360aff02fbabbdeb74fd325c`.
+
+## 2026-12-21 — Review 41 entri FT “PERTAHANKAN sementara”
+- Mengambil seluruh 41 ID dan nama file batch sumber langsung dari manifest, lalu memeriksa rekaman aktual pada 12 batch terkait. Tidak mengulang audit cakupan FT-001–635.
+- Menyelesaikan review cakupan 41 entri: 38 dipertahankan sebagai festival/pertemuan/pekan kuil/perayaan komunitas; 3 dipertahankan sebagai tradisi atau pertunjukan penyerta festival induk (FT-376 春官送福, FT-382 抡花, FT-395 南庄无根架火).
+- Sumber pemerintah/warisan budaya yang relevan mendukung keberadaan bentuk komunal untuk entri-entri tersebut. Cakupan lokal, variasi kalender, siklus penyelenggaraan, dan batas peserta dicatat pada laporan review.
+- FT-267 dibatasi pada pertemuan komunitas Jiarong; FT-268 dibatasi pada masyarakat Lisu Xinshan. FT-376, FT-382, dan FT-395 tidak boleh ditampilkan sebagai festival mandiri.
+- Rekomendasi cakupan: tidak ada dari 41 entri yang perlu dikeluarkan dari FT. Rekomendasi ini tidak mengesahkan otomatis semua detail historis/etnografis pada setiap kolom.
+- Laporan: `FT/REVIEW_REKAMAN_PERTAHANKAN_SEMENTARA_FT_266_413.md`.
+- Manifest diperbarui pada 41 baris yang benar-benar direview; total 72 dari 635 baris kini memiliki status pemeriksaan sumber (31 entri bersyarat sebelumnya + 41 entri tahap ini).
+- Tidak ada batch historis, prompt resmi, register master, repo aplikasi, atau branch `main` yang diubah. Pekerjaan tetap pada `audit-bagian3-v1.6-penanggalan-festival`.
+- Tahap berikutnya: review 58 entri `KELUARKAN sementara` terhadap rekaman aktual dan sumber terarah, untuk memastikan tidak ada festival komunal yang keliru dikeluarkan.
+
