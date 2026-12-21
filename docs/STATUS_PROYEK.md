@@ -201,3 +201,11 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Validasi ID: 420/420 cocok dengan manifest kandidat, tanpa duplikat atau selisih; manifest mencakup 635 ID.
 - Teks rekaman belum diedit. Status ini hanya baseline kandidat untuk pemeriksaan; jangan dipakai sebagai data produksi sebelum patch editorial diterapkan dan divalidasi.
 - Batch historis, prompt resmi, master registry, dan branch `main` tetap tidak disentuh.
+
+### Penerapan catatan editorial kandidat FT — 2026-12-21
+- Catatan pembatasan editorial diterapkan pada 88 rekaman di `FT/kurasi_v1/`: 27 bersyarat, 20 dikembalikan, dan 41 dengan batas cakupan.
+- Validasi: 420 rekaman, 420 ID unik, cocok persis dengan manifest kandidat; 88/88 ID sasaran memiliki catatan; empat ID ditahan dan FT-232 tetap di luar dataset.
+- FT-376, FT-382, FT-395 diberi penanda unsur festival, bukan festival mandiri.
+- Ini belum merupakan penulisan ulang penuh semua field isi; 332 kandidat awal belum ditinjau per ID. Dataset tetap kandidat kerja, bukan data produksi.
+- Anomali field `conto例` pada FT-413 terdeteksi dan sengaja belum dinormalisasi.
+- Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
