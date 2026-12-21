@@ -176,3 +176,10 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-101 dan FT-105 memperoleh klarifikasi editorial berdasarkan sumber lokal/akademis tentang variasi kalender dan praktik.
 - FT-102–104 dipertahankan tanpa patch isi setelah pemeriksaan terarah.
 - Kelima ID tetap menjadi kandidat FT; jumlah kandidat tidak berubah dari 421.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-106–110)
+- FT-106, FT-108, FT-110 memperoleh klarifikasi isi berdasarkan sumber ICH/pemerintah.
+- FT-107 dipertahankan tanpa patch isi setelah pemeriksaan pemerintah Xinhuang.
+- FT-109 tetap ditahan dan tidak masuk kandidat aktif sampai bukti struktur festival komunal mencukupi.
+- Total kandidat aktif tetap 421.
