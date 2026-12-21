@@ -14,7 +14,7 @@
 
 Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomatis menjadikan setiap praktik sebagai festival. Sebaliknya, nama kategori “信俗/祭祀” juga tidak otomatis membuatnya tidak layak: bila sumber membuktikan perayaan komunal berulang, prosesi, pekan kuil, atau kegiatan publik yang jelas, entri dapat memenuhi FT.
 
-## A. Rekomendasi dikembalikan ke PERTAHANKAN (19)
+## A. Rekomendasi dikembalikan ke PERTAHANKAN (20)
 
 | ID | Nama | Alasan keputusan |
 |---|---|---|
