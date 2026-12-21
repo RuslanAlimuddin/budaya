@@ -1504,3 +1504,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-170 厂甸庙会: kronologi penghentian, pembukaan kembali 1963, dan pemulihan 2001 diperjelas.
 - Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-171–175
+- FT-171 当阳关陵庙会: sumber ICH nasional mengonfirmasi kegiatan pada musim semi atau gugur dan rangkaian祭祀、关戏、hiburan, nazar, serta庙市.
+- FT-172 汉阳归元庙会: review bersyarat terdahulu direkonsiliasi; tahun pendirian Guiyuan Temple dikoreksi dari 1658 menjadi 1685 sesuai ICH nasional. Puncak kunjungan 正月初九 dibedakan dari rentang kunjungan Tahun Baru.
+- FT-173 西山万寿宫庙会: rentang 香期 lunar 7/20 hingga 9/1 dan pembukaan utama 8/1 dikonfirmasi.
+- FT-174 张山寨七七会: tanggal Qixi/lunar 7/7, prosesi dan tata kelola antardesa dikonfirmasi.
+- FT-175 方岩庙会: masa lebih dari 50 hari dari awal bulan kedelapan hingga Chongyang dan dua puncak dikonfirmasi.
+- Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
