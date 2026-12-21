@@ -6,10 +6,10 @@
 
 | Rekomendasi | Jumlah |
 |---|---:|
-| Kembalikan menjadi PERTAHANKAN di FT | 19 |
-| Tetap di luar FT karena tidak memenuhi batas festival/perayaan publik | 28 |
+| Kembalikan menjadi PERTAHANKAN di FT | 20 |
+| Tetap di luar FT karena tidak memenuhi batas festival/perayaan publik | 29 |
 | Duplikat/varian sangat mirip; jangan rilis sebagai entri terpisah | 8 |
-| Tahan untuk bukti tambahan | 3 |
+| Tahan untuk bukti tambahan | 1 |
 | **Total** | **58** |
 
 Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomatis menjadikan setiap praktik sebagai festival. Sebaliknya, nama kategori “信俗/祭祀” juga tidak otomatis membuatnya tidak layak: bila sumber membuktikan perayaan komunal berulang, prosesi, pekan kuil, atau kegiatan publik yang jelas, entri dapat memenuhi FT.
@@ -31,6 +31,7 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-323 | 清水祖师信俗 | Sumber ICH menyebut迎春绕境 tiga hari setiap Festival Musim Semi. Ini merupakan prosesi komunal yang terdefinisi, meskipun tanggal pastinya diputuskan lokal. |
 | FT-326 | 澳门土地信俗 | Perayaan土地诞 pada 二月初二 di Makau memiliki賀誕 publik, barongsai, opera 神功戏, jamuan, dan kegiatan komunitas. Batasi entri pada perayaan土地诞, bukan seluruh persembahan harian. |
 | FT-327 | 澳门哪吒信俗 | Hari kelahiran Nezha disertai ritual beberapa hari, pertunjukan opera,飘色巡游, dan prosesi publik di pusat kota Makau. |
+| FT-338 | 石浦-富岗如意信俗 | Pertahankan sebagai tradisi pertemuan lintas komunitas yang terikat pada China Fishing Festival: sumber mencatat ritual省亲迎亲 tahunan antara Shipu dan Fugang, upacara publik, rombongan lintas selat, serta kelompok pertunjukan rakyat. Jangan menyajikannya sebagai festival mandiri atau menyamakan semua tanggal ritual menjadi satu tanggal. |
 | FT-331 | 小白龙信俗 | Perayaan tahunan 三月初三 di Lüxiang mencakup penyambutan, upacara kuil, arak-arakan, tari naga, kunjungan ke lahan pertanian, dan partisipasi warga. |
 | FT-339 | 保生大帝信俗 | Upacara ulang tahun 吴真人 pada 三月十五 melibatkan peserta lintas komunitas, prosesi keliling, musik, dan pertunjukan rakyat. Pertahankan dengan fokus pada祭典 白礁慈济宫, bukan semua praktik pemujaan di berbagai wilayah. |
 | FT-340 | 西王母信俗 | Sumber ICH menggambarkan perayaan tahunan 三月二十 di Jingchuan yang dihadiri masyarakat setempat dan peziarah dari berbagai provinsi. Bentuk komunalnya cukup jelas. |
@@ -67,6 +68,7 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-333 | 女子太阳山祭祀 | Ritual matahari dengan peserta perempuan yang memenuhi syarat usia; bukan perayaan publik terbuka yang teridentifikasi. |
 | FT-336 | 陈靖姑信俗 | Praktik penghormatan sepanjang tahun dan beragam antarkuil; belum ada satu festival publik lokal yang menjadi fokus entri. |
 | FT-345 | 大安校水柜习俗 | Kegiatan pemeriksaan perangkat pemadam dan latihan keselamatan komunitas; lebih tepat sebagai adat/pendidikan keselamatan dan keterampilan teknis, bukan festival. |
+| FT-463 | 藏族春耕仪式 | Sumber pemerintah daerah menjelaskan bahwa upacara ini mengikuti kerja pertanian alami satu desa, dengan empat pelaku utama, ritual sebelum dan sesudah penaburan, dan tata kerja bersama. Ini adalah adat/ritual agraris yang melekat pada proses produksi, bukan festival publik atau perayaan mandiri. |
 | FT-370 | 察干苏力德祭 | Kumpulan berbagai ritual keagamaan dengan waktu, pelaksana, dan tata cara berbeda; bukan satu festival yang terdefinisi. |
 | FT-403 | 锡伯族喜利妈妈信俗 | Praktik penghormatan leluhur dan benda ritual dalam konteks keluarga/garis pewarisan; tidak ada bukti festival publik. |
 | FT-404 | 梅日更召信俗 | Kumpulan ritual kuil pada beberapa tanggal berbeda sepanjang tahun, bukan satu festival atau rangkaian perayaan yang terfokus. |
@@ -85,13 +87,11 @@ Pembedaan penting: pengakuan sebagai warisan budaya takbenda (ICH) tidak otomati
 | FT-442 | FT-326 澳门土地信俗 | Duplikat nama dan inti tradisi. |
 | FT-445 | FT-327 澳门哪吒信俗 | Duplikat nama dan inti tradisi. |
 
-Catatan: jumlah keseluruhan adalah 58: 19 pertahankan + 28 keluarkan + 3 tahan + 8 duplikat/relasi sangat mirip (termasuk FT-341 terhadap FT-302).
+Catatan: jumlah keseluruhan adalah 58: 20 pertahankan + 29 keluarkan + 1 tahan + 8 duplikat/relasi sangat mirip (termasuk FT-341 terhadap FT-302).
 
-## D. Ditahan untuk bukti tambahan (3)
+## D. Ditahan untuk bukti tambahan (1)
 
-- **FT-254 仡佬族祭婆王节:** sumber utama terlalu ringkas untuk memastikan cakupan komunitas Gelao dan struktur perayaannya; jangan mencampur dengan tradisi Mulao.
-- **FT-338 石浦-富岗如意信俗:** sumber mencatat beberapa tanggal ritual dan kunjungan lintas komunitas, tetapi bentuk perayaan publik dan cakupan tiap peristiwa perlu diperjelas.
-- **FT-463 藏族春耕仪式:** sumber menunjukkan upacara komunal pembukaan musim tanam; perlu bukti tambahan apakah kegiatan ini memiliki struktur festival berulang, bukan hanya ritual agraris.
+- **FT-254 仡佬族祭婆王节:** sumber utama terlalu ringkas untuk memastikan cakupan komunitas Gelao dan struktur perayaannya; jangan mencampur dengan tradisi Mulao. Sumber etnografi umum memang menyebut ritual 3 Maret di sejumlah komunitas Gelao, tetapi belum mengidentifikasi secara independen entri spesifik FT-254.
 
 ## Kesimpulan
 
