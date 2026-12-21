@@ -408,3 +408,10 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-113: tetap di luar FT.
 - FT-115: tetap ditahan karena belum ada bukti struktur festival komunal.
 - Jumlah kandidat aktif tidak berubah: 421.
+
+
+### Review sumber FT-116–120 — 2026-12-21
+- Selesai: FT-116–FT-120 diperiksa atau direkonsiliasi terhadap review terdahulu.
+- FT-116 dan FT-120: hasil review bersyarat sebelumnya telah diterapkan pada isi kandidat.
+- FT-117–119: dipertahankan setelah pemeriksaan kalender ICH, sumber NEAC, dan sumber budaya; tidak diperlukan patch isi.
+- Manifest dan catatan kerja diperbarui; total kandidat aktif tetap 421.
