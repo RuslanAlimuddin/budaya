@@ -55,7 +55,7 @@ Angka ini merupakan triase editorial atas isi batch dan register, bukan penilaia
 ## Prioritas perbaikan
 
 ### A. Koreksi cakupan sebelum rilis
-FT-086, FT-092, FT-099, FT-114, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
+FT-092, FT-099, FT-114, FT-116, FT-120, FT-137, FT-138, FT-139, FT-181, FT-201, FT-252, FT-309, FT-490.
 
 ### B. Perlu bukti tambahan sebelum keputusan final
 FT-109, FT-115, FT-256.
@@ -64,7 +64,7 @@ FT-109, FT-115, FT-256.
 FT-232. Jangan mengganti objek tanpa keputusan tersendiri dan pemeriksaan duplikasi.
 
 ### D. Penajaman terbatas
-FT-057, FT-072, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-334.
+FT-057, FT-072, FT-086, FT-111, FT-132, FT-141, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-334.
 
 ## Batas dan langkah berikutnya
 
@@ -119,3 +119,48 @@ Pemeriksaan ini mendukung beberapa syarat bersyarat yang sebelumnya hanya tercat
 - **FT-490 大田赛猪节:** laporan 三明日报 yang dimuat 三明文明网 (2026) mengonfirmasi dua penyelenggaraan tahunan yang berbeda: 内洋村 pada 正月十四 dan 美阳村 pada 农历十月廿三; warga membawa babi ke 祖祠, memilih 猪王, dan kegiatan menarik pengunjung serta berlanjut ke 全猪宴. Sumber: https://fjsm.wenming.cn/wmsm/202605/t20260515_9244255.shtml. Pemerintah Kota Sanming juga mendeskripsikan upacara, pemilihan 猪王, dan jamuan. Sumber: https://www.sm.gov.cn/zw/ztzl/xxwltjg/zs_38163/202402/t20240229_2004809.htm
 
 Pemeriksaan ini menguatkan dasar untuk mempertahankan FT-120 secara terbatas, FT-138/163 sebagai kegiatan ziarah publik, FT-334 sebagai tradisi lokal dengan variasi, dan FT-490 sebagai dua perayaan desa dengan tanggal berbeda. Uraian batch tetap memerlukan koreksi sesuai batasan di atas.
+
+
+## Pemeriksaan sumber tahap akhir — 12 entri tersisa
+
+Seluruh 12 ID yang belum mendapat pemeriksaan sumber terarah kini diperiksa terhadap sumber pemerintah, sumber ICH, atau sumber kelembagaan yang relevan. Hasilnya:
+
+| ID | Hasil pemeriksaan sumber | Keputusan editorial |
+|---|---|---|
+| FT-057 苗族鼓藏节 | ICH nasional mengonfirmasi siklus 13 tahun untuk komunitas Miao Duliujiang, peran 鼓藏头, rangkaian ritual genderang, persembahan leluhur, pembagian daging, dan durasi minimal tujuh hari. | Pertahankan; penajaman ringan untuk menegaskan bahwa siklus dan detail ini khusus komunitas Duliujiang/Rongjiang, bukan semua Miao. |
+| FT-072 蒙古族祭敖包 | ICH nasional mengonfirmasi ritual antarkomunitas atau gabungan beberapa unit administratif pada bulan lunar 5–7, diikuti kegiatan Naadam seperti gulat, pacuan kuda, panahan, nyanyian dan tari. | Pertahankan; penajaman ringan untuk mempertahankan variasi lokal tanggal dan skala pelaksanaan. |
+| FT-086 塔吉克族引水节和播种节 | ICH nasional menyebut seluruh warga desa berkumpul di ladang; benih dikumpulkan, tetua dipilih untuk menabur, sapi membajak secara simbolis, dan kegiatan mengorganisasi gotong royong seluruh desa. | Pertahankan; unsur komunalnya terbukti. Perbaiki penekanan makna agar bukan sekadar kerja pertanian rutin. |
+| FT-111 水族苏宁喜节 | Sumber lembaga kebahasaan/etnis universitas mengonfirmasi nama dan makna kalender Shui, lokasi Ban Kong dan Jiyong di Sandu serta Huozhai di Dushan, kunjungan antarrumah, dan anak-anak berkelompok menerima jamuan. | Pertahankan; batasi pada komunitas yang terdokumentasi dan jelaskan bahwa bentuknya perayaan kunjungan rumah tangga/komunitas, bukan festival panggung publik. |
+| FT-132 彝族密枝节 | Pemerintah Provinsi Yunnan menyebut 密枝节 sebagai perayaan penting tahunan komunitas Sani di Xianrendong, Qiu bei, dengan arak-arakan desa, pertunjukan, tarik tambang, panahan, gulat, dan kegiatan komunitas. Sumber etnografis menjelaskan ritual inti di hutan keramat memiliki aturan peserta yang terbatas, termasuk pembatasan laki-laki. | Pertahankan dengan batasan. Bedakan kegiatan festival publik desa dari ritual sakral di 密枝林; jangan menyatakan semua warga bebas mengikuti inti ritual. |
+| FT-141 黄帝陵祭典 | ICH nasional membedakan 公祭 dan 民祭; 公祭 memiliki tata upacara resmi, sedangkan 民祭 berlangsung sekitar Qingming atau Chongyang dengan bentuk lebih bervariasi. | Pertahankan; batasi pada situs Huangling, Shaanxi, dan jangan mencampur upacara Huangdi di Henan atau Zhejiang. |
+| FT-172 汉阳归元庙会 | ICH nasional mengonfirmasi kegiatan tradisional berkala di Guiyuan Temple, kunjungan peziarah sekitar Tahun Baru Imlek, dan puncak pada 正月初九. | Pertahankan; penajaman ringan untuk membedakan rentang kegiatan perayaan dan hari puncak. |
+| FT-180 药王山庙会 | Sumber Shaanxi Cultural Center menjelaskan asal dari penghormatan kepada Sun Simiao, masa pekan kuil sekitar sepuluh hari yang dimulai 二月初二, keramaian lintas daerah, pertunjukan, dan puluhan ribu peserta. | Pertahankan; penajaman ringan. Rekaman harus menunjukkan struktur 庙会 publik, bukan hanya ziarah atau penghormatan kepada tokoh medis. |
+| FT-211 下元节 | ICH nasional mengonfirmasi tanggal 农历十月十五, kedudukannya sebagai hari tradisional, praktik kuil Taois, penghormatan leluhur, dan variasi ritual pertanian antardaerah. Sumber juga menyatakan tradisi ini telah memudar di banyak tempat. | Pertahankan sebagai festival tradisional; jelaskan variasi regional dan bahwa praktiknya tidak lagi merata. |
+| FT-232 立春 | ICH menjelaskan 立春 sebagai salah satu dari 24 节气, bukan satu festival tunggal. 九华立春祭 dan 班春劝农 tercatat sebagai tradisi spesifik yang berbeda dan masing-masing memiliki lokasi serta praktik sendiri. | Jangan pertahankan sebagai entri generik FT. Usulkan keluarkan FT-232 dari dataset festival; calon pengganti 九华立春祭 hanya boleh dibuat sebagai entri baru setelah pemeriksaan duplikasi dan persetujuan terpisah. |
+| FT-252 仡佬族敬雀节 | Pemerintah Tongren mengonfirmasi tradisi Gelao di 尧上村, ritual tahunan pada 农历二月初一, penghormatan kepada elang dan leluhur, serta kegiatan perayaan/pertunjukan publik. Rekaman menyebut ritual keluarga tahunan dan 大祭 pada siklus tahun Ayam. | Pertahankan bersyarat; koreksi wajib untuk membedakan praktik keluarga tahunan, upacara besar berkala, dan kegiatan publik kontemporer. |
+| FT-284 彝族阿细祭火 | Pemerintah Prefektur Honghe dan Kota Maitreya mengonfirmasi upacara besar tahunan di Hongwan pada 农历二月初三, ritual api, demonstrasi钻木取火, dan pertemuan warga dengan nyanyian/tarian. | Pertahankan; penajaman ringan, batasi pada komunitas Axi di Hongwan dan jangan digeneralisasi ke semua kelompok Yi. |
+
+### Sumber yang diperiksa
+
+- FT-057: https://www.ihchina.cn/project_details/14961.html
+- FT-072: https://www.ihchina.cn/Article/Index/detail?id=14997
+- FT-086: https://www.ihchina.cn/project_details/14971/
+- FT-111: https://nmlr.muc.edu.cn/info/1120/1347.htm dan https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml
+- FT-132: https://mzzj.yn.gov.cn/html/2023/mzwh_1225/51934.html dan https://www.qbpzh.net/management_detail/c-_detailId%3D1846819522279342080.html
+- FT-141: https://www.ihchina.cn/project_details/14975/
+- FT-172: https://www.ihchina.cn/project_details/15134.html
+- FT-180: https://www.sxfycc.com/index.php/home/Index/library_detail.html?id=180
+- FT-211: https://www.ihchina.cn/project_details/9756/
+- FT-232: https://www.ihchina.cn/art/detail/id/10142.html, https://www.ihchina.cn/project_details/15060.html, dan https://www.ihchina.cn/project_details/15061.html
+- FT-252: https://www.tongren.gov.cn/2024/0308/314703.shtml dan https://www.neac.gov.cn/seac/ztzl/glz/fsxg.shtml
+- FT-284: https://www.hh.gov.cn/info/11931/737572.htm dan https://www.hh.gov.cn/info/9021/1250932.htm
+
+### Penyesuaian triase
+
+Dengan FT-086 berpindah dari koreksi wajib ke penajaman terbatas, triase akhir 31 entri bersyarat menjadi:
+- 13 koreksi uraian/cakupan wajib;
+- 14 penajaman terbatas;
+- 3 ditahan: FT-109, FT-115, FT-256;
+- 1 identitas objek perlu dikeluarkan dari FT: FT-232.
+
+Semua 31 rekaman batch telah diperiksa dan semua 31 memperoleh pemeriksaan sumber terarah. Ini bukan berarti setiap detail sejarah telah diverifikasi secara menyeluruh atau semua koreksi sudah diterapkan. Tidak ada batch historis yang diubah.
