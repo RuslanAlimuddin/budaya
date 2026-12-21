@@ -5480,7 +5480,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber ICH menyebut upacara besar masyarakat Miao Dongliujiang berlangsung setiap tiga belas tahun dan sedikitnya tujuh hari. Ini bukan jadwal seragam seluruh kelompok Miao; waktu pelaksanaan ditentukan oleh siklus komunitas dan persiapan ritual, bukan tanggal lunar tahunan. Karena itu tanggal_lunar diisi null. Entri ini dibatasi pada tradisi Miao di sekitar Rongjiang, Guizhou.",
+      "catatan": "Sumber ICH menyebut upacara besar masyarakat Miao Dongliujiang berlangsung setiap tiga belas tahun dan sedikitnya tujuh hari. Ini bukan jadwal seragam seluruh kelompok Miao; waktu pelaksanaan ditentukan oleh siklus komunitas dan persiapan ritual, bukan tanggal lunar tahunan. Karena itu tanggal_lunar diisi null. Entri ini dibatasi pada tradisi Miao di sekitar Rongjiang, Guizhou. Batas cakupan kurasi: khusus komunitas Miao Duliujiang di sekitar Rongjiang, Guizhou. Siklus sekitar 13 tahun dan rincian 鼓藏头/ritual leluhur tidak boleh digeneralisasi kepada seluruh kelompok Miao.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "China ICH: https://www.ihchina.cn/project_details/14961.html",
