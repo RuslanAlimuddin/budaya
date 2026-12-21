@@ -275,3 +275,13 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-034: 葫芦节 diperjelas sebagai festival resmi Lancang yang ditetapkan 1992 dan dijadwalkan 8–10 April sejak 2006.
 - FT-035: praktik 大十五节 khusus Pumi Ninglang dan urutan tanggal lunar dikonfirmasi.
 - Kelima ID telah ditandai selesai direview di manifest. Dataset kandidat tetap 420 entri dan bukan rilis produksi.
+
+
+### Review sumber FT-036–FT-040 — 2026-12-21
+- FT-036: tanggal, durasi, kegiatan komunal, dan cakupan komunitas Nu 丙中洛乡 dikonfirmasi.
+- FT-037: struktur festival Jino dan perbedaan jadwal tradisional antardesa dengan jadwal modern 6–8 Februari dikonfirmasi.
+- FT-038: perbedaan sumber tentang frekuensi pelaksanaan (umumnya tiga tahunan vs tiga kali dalam sepuluh tahun) dicatat di kandidat; tidak diseragamkan.
+- FT-039: tanggal lunar 五月二十九 dan wilayah inti komunitas Yao kawasan Hongshui dikonfirmasi.
+- FT-040: perbedaan kalender lokal 下南 (辰日) dan 上南/中南 (亥日) dikonfirmasi.
+- Hanya FT-038 menerima koreksi editorial. Kelima ID selesai direview; dataset kandidat tetap 420 entri dan bukan rilis produksi.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
