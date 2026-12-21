@@ -454,3 +454,7 @@ Review sumber terarah FT-141–145 selesai. FT-141–145 dipertahankan sebagai k
 
 ## Pembaruan 2026-12-21 — Review kandidat FT-146–150
 Review sumber terarah FT-146–150 selesai. Kelima entri dipertahankan sebagai kandidat. Koreksi penting: frekuensi武当山庙会 masih memiliki perbedaan redaksi antara sumber ICH nasional dan Provinsi Hubei, sehingga belum dipastikan; jadwal historis龙华庙会 dan秦淮灯会 dibedakan dari penyelenggaraan modern; jadwal tradisional豫园灯会 dibedakan dari perluasan edisi 2026. Manifest, README, dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
+
+
+## Pembaruan 2026-12-21 — Review kandidat FT-151–155
+Review sumber terarah FT-151–155 selesai. Kelima entri dipertahankan sebagai kandidat. Perbaikan utama: sejarah dan tanggal tradisional青羊宫花会; pembedaan tanggal lunar泰山东岳庙会 dari jadwal pemulihan 1986; urutan asal浴佛 dan penghormatan Jin Qi pada金村庙会; atribusi cerita kepercayaan lokal pada苏州轧神仙庙会; serta rentang dan puncak社火浚县正月古庙会. Manifest, README, dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
