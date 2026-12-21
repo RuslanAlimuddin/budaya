@@ -1139,3 +1139,14 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Tidak ada batch historis, prompt resmi, register master, repo aplikasi, atau branch `main` yang diubah. Pekerjaan tetap pada `audit-bagian3-v1.6-penanggalan-festival`.
 - Tahap berikutnya: review 58 entri `KELUARKAN sementara` terhadap rekaman aktual dan sumber terarah, untuk memastikan tidak ada festival komunal yang keliru dikeluarkan.
 
+## 2026-12-21 — Review 58 entri FT “KELUARKAN sementara”
+- Mengambil 58 ID dan nama batch sumber dari manifest, lalu membaca rekaman aktual pada batch terkait. Tidak mengulang audit cakupan FT-001–635.
+- Review menghasilkan: 20 direkomendasikan kembali menjadi PERTAHANKAN (termasuk FT-338 sebagai tradisi penyerta China Fishing Festival); 29 tetap di luar FT; 8 rekaman merupakan duplikat/relasi sangat mirip yang tidak boleh dirilis terpisah; 1 ditahan untuk bukti tambahan (FT-254).
+- Kasus penting yang terbukti memenuhi bentuk perayaan komunal antara lain FT-080 渔民开洋谢洋节, FT-142 炎帝陵祭典, FT-264 锡伯族鱼清明, FT-301 普米族拈达则封山仪式, FT-317 长洲太平清醮, FT-319 鱼行醉龙节, FT-320 孝子祭, FT-326 澳门土地信俗, FT-327 澳门哪吒信俗, FT-338 石浦-富岗如意信俗, FT-340 西王母信俗, FT-405 汤和信俗.
+- FT-343 dan FT-344 dipertahankan dengan batas sebagai tradisi/pertunjukan penyerta observansi atau festival induk, bukan festival mandiri.
+- FT-463 tetap di luar FT karena sumber pemerintah menggambarkannya sebagai tata ritual produksi pertanian per desa; FT-254 ditahan karena sumber etnografi yang tersedia belum cukup mengunci identitas dan cakupan entri spesifik.
+- Laporan: `FT/REVIEW_REKAMAN_KELUARKAN_SEMENTARA_FT_080_463.md`.
+- Manifest mencatat 58 entri ini telah ditinjau; bersama 31 entri bersyarat dan 41 entri pertahankan sementara, total 130/635 rekaman kini memiliki catatan pemeriksaan sumber/rekaman.
+- Tidak ada batch historis, prompt resmi, register master, repo aplikasi, atau branch `main` yang diubah. Tidak ada usulan kurasi yang diterapkan.
+- Tahap berikutnya: konsolidasikan rekomendasi hasil review untuk ditinjau pengguna; jangan membuat keluaran kurasi final atau mengubah status data sebelum persetujuan eksplisit.
+
