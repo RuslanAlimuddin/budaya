@@ -1237,3 +1237,6 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - FT-005: dipertahankan; tradisi 乞巧/pemujaan bintang dipisahkan dari citra romantis modern.
 - Manifest diperbarui untuk lima ID menjadi `MASUK_KANDIDAT_SETELAH_REVIEW`; tidak ada perubahan isi rekaman JSON karena tidak ditemukan kebutuhan koreksi yang cukup kuat.
 - Batas: pemeriksaan terarah terhadap klaim utama, bukan verifikasi menyeluruh seluruh detail sejarah atau seluruh referensi.
+
+
+- Review terarah FT-006–FT-010 pada kandidat FT: FT-006 元宵节, FT-007 重阳节, FT-009 冬至, dan FT-010 中元节 dipertahankan tanpa patch substantif. FT-008 腊八节 diperbaiki pada ketepatan wilayah: 腊八豆腐 dibatasi ke 黟县, Anhui, dan 腊八面 dicatat untuk 澄城, Shaanxi. Manifest diperbarui. Review ini tidak berarti seluruh klaim sejarah dan variasi sudah diverifikasi menyeluruh.
