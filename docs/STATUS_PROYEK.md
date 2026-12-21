@@ -360,3 +360,11 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-080: tanggal Xiangshan diperinci per bagian 开洋/谢洋, variasi lokasi dibedakan, nama 院夼村 diperbaiki, dan duplikasi catatan dihapus.
 - Perubahan JSON kandidat hanya pada FT-076, FT-078, dan FT-080. Kelima ID selesai direview; dataset kandidat tetap 420 entri.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+### Review sumber FT-081–FT-085 — 2026-12-21
+- FT-081: tradisi Qiang di Xihu/Hexi, tanggal inti 五月初五, peran perempuan dan paman ibu dikonfirmasi; tidak perlu patch JSON.
+- FT-082: rentang sembilan hari setelah 霜降 dan cakupan lima kabupaten Guangxi dikonfirmasi; tidak perlu patch JSON.
+- FT-083: tanggal standar Luocheng 八月十五 sejak 1983 dan variasi historis/regional dikonfirmasi; tidak perlu patch JSON.
+- FT-084: Tujia Nian sehari sebelum Tahun Baru Han; 腊月廿九/廿八 mengikuti panjang bulan, dan skala 摆手 berbeda antardesa; tidak perlu patch JSON.
+- FT-085: bukti Gelao dan Mulao sama-sama ditemukan; hubungan tradisi serta lokasi Gelao belum cukup jelas. Status diubah menjadi DITAHAN_BUKTI_TAMBAHAN dan tetap tidak masuk kandidat. Kesimpulan lama bahwa atribusi Gelao pasti salah ditarik kembali.
+- Tidak ada perubahan JSON kandidat; jumlah kandidat tetap 420. Pemeriksaan bersifat terarah.
