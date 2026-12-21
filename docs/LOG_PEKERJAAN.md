@@ -1374,3 +1374,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-104 阿昌族会街节: dipertahankan. Kalender ICH mencatat perayaan pasar Dehong selama lima hari mulai tanggal 10 bulan kesembilan lunar, termasuk pertukaran barang, interaksi sosial, serta hiburan 青龙 dan 白象.
 - FT-105 拉祜族扩塔节: dipertahankan dan diberi klarifikasi. Kalender ICH mencatat 大年 pada 正月初一 dan 小年 pada 正月十五; sumber Southwest University mencatat jadwal lokal berbeda menurut kalender Lahu. Uraian kini menegaskan variasi dan tidak menyatakan satu jadwal universal.
 - Kandidat JSON bagian 02 diperbarui pada FT-101 dan FT-105; manifest review FT-101–105 dicatat. Pemeriksaan ini terarah dan tidak mengklaim verifikasi menyeluruh semua klaim sejarah.
+
+
+## 2026-12-21 — Review sumber FT-106–110
+- FT-106 藏族沐浴节: dipertahankan dan diperjelas. ICH nasional mencatat 藏历七月初六至十二, sementara Pemerintah Zogong mengaitkan masa mandi sekitar satu minggu dengan kemunculan启明星 pada awal bulan ketujuh kalender Tibet. Kedua keterangan dicatat tanpa mengubahnya menjadi tanggal lunar Tiongkok.
+- FT-107 侗族扶罗尝新节: dipertahankan. Pemerintah Xinhuang mengonfirmasi tradisi Fuluo pada hari Mao pertama bulan keenam lunar, dengan祭神农, hasil panen baru, pertemuan antardesa, perlombaan dan jamuan. Cakupan lokal telah dinyatakan jelas.
+- FT-108 瑶族敬鸟节: dipertahankan dan diperjelas berdasarkan sumber Pemerintah Yongzhou: persembahan makanan kepada burung/dewa burung, pantangan tidak menyakiti burung, serta喂鸟、比鸟、歌鸟. Sumber lokal mencatat variasi赶鸟会; uraian dibatasi pada komunitas yang terdokumentasi.
+- FT-109 瑶乡老鼠年: tetap ditahan. Review terdahulu belum menemukan bukti struktur perayaan komunal yang memadai; praktik keluarga dan penghormatan leluhur saja belum cukup untuk melepas status tahan.
+- FT-110 藏族央勒节: dipertahankan dan diperjelas. Pemerintah Zogong membedakan masa pembacaan kitab biara (pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet) dari kegiatan setelah para biksu turun ke desa pada tanggal satu bulan ketujuh, yang berkembang menjadi perayaan rakyat dengan pertunjukan, pertemuan dan pasar.
+- Kandidat JSON bagian 02 dan manifest diperbarui untuk FT-106, FT-107, FT-108, FT-110. FT-109 tetap ditahan. Pemeriksaan ini terarah, bukan verifikasi menyeluruh seluruh klaim historis.
