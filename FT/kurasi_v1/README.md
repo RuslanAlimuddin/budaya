@@ -220,3 +220,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-130 藏族萨嘎达瓦节: dipertahankan. Pemerintah Kebudayaan dan Pariwisata Changdu mendokumentasikan kegiatan tanggal 1–15 bulan keempat kalender Tibet, dengan ziarah, doa, persembahan, dana, dan kegiatan sosial; hari ke-15 menjadi puncak di banyak komunitas.
 - JSON kandidat diperbarui pada FT-128 untuk memakai nama proyek ICH yang lebih tepat dan membatasi klaim kronologi. Manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
 - Pemeriksaan bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-131–135)
+- FT-131 彝族赛装节: dipertahankan; ICH Yunnan dan pemerintah Yongren mendukung tradisi komunal di直苴村 pada正月十五 dengan peragaan busana, sulaman, nyanyian, tarian, olahraga, dan pertemuan antardesa. Kisah asal-usul dibatasi sebagai tradisi lokal.
+- FT-132 彝族密枝节: status review lama direkonsiliasi. Festival publik desa Sani di Xianrendong dibedakan dari ritual inti di密枝林 yang memiliki pembatasan peserta. Tidak ada pengulangan audit isi; koreksi lama tetap berlaku.
+- FT-133 朝鲜族百种节: dipertahankan; ICH nasional secara eksplisit menyebut 百种节 juga dikenal sebagai农夫节, tanggal农历七月十五, dengan Yanbian sebagai kawasan utama. Kedua nama tidak dianggap dua festival berbeda.
+- FT-134 布朗族桑衎新年（桑衎比迈）: nama kandidat dikoreksi dari 桑康节 mengikuti sumber kebudayaan nasional/Yunnan. Waktu umumnya pertengahan bulan keenam kalender Dai (sekitar pertengahan April); Xishuangbanna dan Lincang memiliki bentuk perayaan berbeda.
+- FT-135 彝族花脸节: dipertahankan; sumber lokal mendukung tradisi Yi Qiu bei pada hari pertama bershio Ular atau Babi dalam bulan keenam kalender lunar, dengan jelaga wajah, jamuan, gulat, nyanyian, dan弦子舞.
+- Dataset kandidat, manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
+- Pemeriksaan ini bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
