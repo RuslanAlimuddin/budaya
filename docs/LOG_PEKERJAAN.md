@@ -1514,3 +1514,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-175 方岩庙会: masa lebih dari 50 hari dari awal bulan kedelapan hingga Chongyang dan dua puncak dikonfirmasi.
 - Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-176–180
+- FT-176 绍兴舜王庙会: tanggal keseluruhan dikoreksi menjadi lunar 9/24–28; tanggal 9/27 adalah hari kelahiran Shun.
+- FT-177 商丘火神台庙会: tiga pertemuan tahunan lunar 1/7, 4/4, dan 6/23 dikonfirmasi; 1/7 merupakan pertemuan terbesar.
+- FT-178 南岳庙会: tiga rangkaian dan kalender masing-masing dikonfirmasi; tanggal tidak diringkas menjadi satu hari.
+- FT-179 佛山祖庙庙会: puncak 北帝诞 pada lunar 3/3 dan rangkaian terkait dikonfirmasi; referensi ICH nasional langsung ditambahkan.
+- FT-180 药王山庙会: durasi tradisional diperjelas menjadi sepuluh hari lunar 2/2–2/11, dengan pertunjukan opera mulai 2/6; jadwal kontemporer dibedakan.
+- Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
