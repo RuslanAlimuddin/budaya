@@ -133,3 +133,10 @@ Review sumber FT-061–FT-065 (2026-12-21): FT-061 锡伯族西迁节 dikonfirma
 
 
 Review sumber FT-066–FT-070 (2026-12-21): FT-066 彝族年 dikonfirmasi ICH sebagai 库史, festival leluhur dan perayaan Liangshan sekitar 20 November dengan hari baik; FT-067 哈尼族十月年 diperjelas berdasarkan perbedaan kalender Yuanyang (辰至午) dan Yuanjiang (辰至申, tradisional 5–6 hari; sejumlah pelaksanaan kini 3 hari); FT-068 侗族花炮节 dipertegas pada Fulu, Sanjiang, 三月初三 dengan pertandingan抢花炮 dan rangkaian budaya; FT-069 米阔勒 dikonfirmasi sebagai perayaan peternakan Ewenki di Morgele pada Mei; FT-070 卯节 diperjelas sebagai perayaan empat giliran berdasarkan kalender Shui dan hari 卯, termasuk lokasi giliran terbesar. Lima ID selesai direview. Pemeriksaan terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+### Review sumber FT-071–FT-075 — 2026-12-21
+
+FT-071 恩施土家女儿会: sumber ICH nasional dan penelitian menjelaskan akar tradisi赶场、相亲 dan对歌 serta tanggal tradisional lunar 七月十二; kandidat diperjelas pada tanggal dan membedakan tradisi lokal dari festival modern yang meluas ke kota/lokasi wisata. FT-072 蒙古族祭敖包: status review terdahulu direkonsiliasi; cakupan Xilingol, rentang lunar bulan 5–7, dan variasi skala komunal tetap dipertahankan tanpa perubahan baru. FT-073 达斡尔族沃其贝节: ICH nasional menyebut lunar 六月初八 sebagai waktu yang kini umum, sedangkan laman pemerintah Tacheng yang lebih lama menyebut 8 Juni Masehi; konflik dicatat dan tanggal tidak diseragamkan. FT-074 老爷山花儿会: ICH nasional mengonfirmasi lunar 六月初六, pertemuan nyanyian besar, akar朝山会, serta partisipasi penyanyi Han, Hui, Tu, dan Tibet; tidak perlu patch. FT-075 莲花山花儿会: pemerintah Linxia/Kangle dan ICH mendukung rentang utama lunar 六月初一至初六; perbedaan hitungan empat hari empat malam, enam hari, dan rentang beberapa lokasi dijelaskan dalam catatan kandidat.
+
+Perubahan kandidat hanya pada FT-071 (tanggal tradisional) dan FT-075 (penjelasan perbedaan durasi). FT-072, FT-073, dan FT-074 tidak memerlukan perubahan JSON baru. Kelima ID ditandai selesai direview pada manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
