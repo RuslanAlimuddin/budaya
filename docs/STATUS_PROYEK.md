@@ -295,3 +295,13 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-045: hari festival sekitar lunar 五月十五 dibedakan dari 乌日贡大会 modern yang berlangsung bergilir empat tahunan.
 - Hanya FT-041 dan FT-042 menerima koreksi editorial. Kelima ID selesai direview; dataset kandidat tetap 420 entri dan bukan rilis produksi.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber FT-046–FT-050 — 2026-12-21
+- FT-046: tanggal 哈节 berbeda menurut desa; tidak diseragamkan.
+- FT-047: kalender Paskah Ortodoks dan durasi sekitar satu minggu diperjelas.
+- FT-048: rangkaian 纳顿节 63 hari dan pergiliran lebih dari 70 desa dikonfirmasi.
+- FT-049: identitas 柳蒿芽 dan jadwal satu hari Minggu akhir Mei/awal Juni dikonfirmasi.
+- FT-050: pemulihan 2017 dan jadwal minggu kedua Juni di Minghua, Sunan dikonfirmasi.
+- Hanya FT-047 menerima koreksi editorial; seluruh lima ID selesai direview.
+- Pemeriksaan sumber terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
