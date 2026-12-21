@@ -351,3 +351,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-075: rentang 六月初一至初六 dikonfirmasi; perbedaan cara menghitung durasi rangkaian dijelaskan.
 - Perubahan JSON kandidat hanya pada FT-071 dan FT-075. Kelima ID selesai direview; dataset kandidat tetap 420 entri.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+### Review sumber FT-076–FT-080 — 2026-12-21
+- FT-076: contoh 'merayakan panen' diperbaiki menjadi doa agar panen melimpah; tanggal dan kegiatan lokal Hefeng dikonfirmasi.
+- FT-077: 立秋 sebagai penanda waktu dan kegiatan komunal Miao Xiangxi dikonfirmasi; tidak perlu patch.
+- FT-078: pinyin nama 蚂虫另 dikoreksi menjadi mǎ guǎi; sumber ICH menjelaskan karakter khusus 虫另 dibaca guǎi.
+- FT-079: hari utama 正月十一 dan tiga kelompok kegiatan festival dikonfirmasi; kisah asal-usul tetap diperlakukan sebagai legenda.
+- FT-080: tanggal Xiangshan diperinci per bagian 开洋/谢洋, variasi lokasi dibedakan, nama 院夼村 diperbaiki, dan duplikasi catatan dihapus.
+- Perubahan JSON kandidat hanya pada FT-076, FT-078, dan FT-080. Kelima ID selesai direview; dataset kandidat tetap 420 entri.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
