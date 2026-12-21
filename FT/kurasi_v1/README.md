@@ -190,3 +190,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-112: dipertahankan setelah pemeriksaan sumber; diperjelas sebagai pertemuan komunal Shui di Chenmengpo pada hari Mao pertama setelah Qingming.
 - FT-113 tetap di luar FT; FT-115 tetap ditahan pending bukti struktur festival komunal.
 - Total kandidat aktif tetap 421.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-116–120)
+- FT-116 畲族招兵节: hasil review bersyarat terdahulu direkonsiliasi. Siklus sekitar tiga sampai lima tahun dan rangkaian tiga hari dibatasi pada komunitas She 凤凰山/粤东 yang terdokumentasi; kandidat telah memuat pembatasan ini.
+- FT-117 仡佬族灯杆节: kalender ICH nasional mendukung dua tanggal, 正月初一 dan 正月十五, serta kegiatan memasang lentera pada tiang, berkumpul, dan permainan tradisional. Dipertahankan tanpa patch isi.
+- FT-118 门巴族十二月新年: NEAC mendukung perayaan Mêdog mulai bulan kedua belas kalender Tibet selama sekitar 10–15 hari; kalender ICH membedakannya dari tahun baru Monpa Menyu. Kandidat sudah membedakan lokasi dan kalender; tidak perlu patch.
+- FT-119 侗族斗牛节: sumber budaya mendukung tradisi pertandingan antardesa pada hari 亥 bulan kedua dan kedelapan di sejumlah wilayah Dong Guizhou. Dipertahankan sebagai dokumentasi tradisi, dengan catatan netral kesejahteraan hewan.
+- FT-120 仡佬族拜树节: hasil review bersyarat terdahulu direkonsiliasi. 正月十四 merupakan penghormatan tingkat rumah tangga; 八月十五 merupakan pertemuan klan di 祖宗树. Kandidat membatasi cakupan FT pada bentuk komunal/klan dan tidak menggabungkan keduanya sebagai satu ritual seragam.
+- Tidak ada perubahan pada JSON kandidat dalam tahap ini karena koreksi FT-116 dan FT-120 sudah tercermin dan FT-117–119 tidak memerlukan patch editorial. Manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
+- Pemeriksaan sumber bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
