@@ -1383,3 +1383,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-109 瑶乡老鼠年: tetap ditahan. Review terdahulu belum menemukan bukti struktur perayaan komunal yang memadai; praktik keluarga dan penghormatan leluhur saja belum cukup untuk melepas status tahan.
 - FT-110 藏族央勒节: dipertahankan dan diperjelas. Pemerintah Zogong membedakan masa pembacaan kitab biara (pertengahan bulan kelima hingga akhir bulan keenam kalender Tibet) dari kegiatan setelah para biksu turun ke desa pada tanggal satu bulan ketujuh, yang berkembang menjadi perayaan rakyat dengan pertunjukan, pertemuan dan pasar.
 - Kandidat JSON bagian 02 dan manifest diperbarui untuk FT-106, FT-107, FT-108, FT-110. FT-109 tetap ditahan. Pemeriksaan ini terarah, bukan verifikasi menyeluruh seluruh klaim historis.
+
+
+## 2026-12-21 — Review FT-111–115
+- FT-111 水族苏宁喜节: hasil review terdahulu direkonsiliasi; pembatasan pada komunitas Ban Kong/Jiyong di Sandu dan Huozhai di Dushan serta bentuk kunjungan antarrumah/kunjungan kelompok anak telah diterapkan dalam kandidat.
+- FT-112 水族铜鼓节: ditinjau berdasarkan sumber pendidikan Universitas Normal Shaanxi dan sumber etnis. Dikonfirmasi sebagai pertemuan festival tahunan komunitas Shui Jichang dan Yanghe di Chenmengpo Yakouzhai pada hari Mao pertama setelah Qingming. Kandidat diperjelas; legenda asal-usul ditandai sebagai legenda.
+- FT-113 水族洗澡节: tetap di luar FT sesuai review terdahulu; kegiatan mandi di sumber air panas belum menunjukkan struktur festival komunal yang cukup.
+- FT-114 仡佬族祭山节: hasil review terdahulu direkonsiliasi; batas peserta ritual inti laki-laki serta pengecualian dan variasi wilayah tetap dinyatakan.
+- FT-115 鄂温克族火神节: tetap ditahan. Review terdahulu hanya menemukan praktik persembahan api pada tingkat rumah tangga; bukti struktur festival komunal belum memadai. Tidak dilakukan pengulangan pencarian untuk menghindari audit berulang.
+- Kandidat JSON bagian 02 dan manifest diperbarui untuk FT-112 serta rekonsiliasi status FT-111 dan FT-114. FT-113 dan FT-115 tidak berubah.
+- Pemeriksaan ini merupakan pemeriksaan sumber terarah, bukan verifikasi menyeluruh semua klaim historis.
