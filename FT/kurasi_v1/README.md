@@ -26,16 +26,16 @@ Tidak masuk kandidat:
 
 ## Status penerapan editorial
 
-Catatan batas editorial dari usulan patch telah diterapkan ke field `catatan` pada seluruh **88 rekaman** yang termasuk kelompok 27 + 20 + 41. Catatan tersebut menjaga batas lokasi/komunitas, struktur kegiatan, variasi tanggal, dan hubungan dengan festival induk. FT-376, FT-382, dan FT-395 secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
+Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kembali pada field `makna` untuk seluruh **88 rekaman** kelompok 27 + 20 + 41. Dengan demikian, batas lokasi/komunitas, bentuk kegiatan, variasi kalender, dan hubungan dengan festival induk terlihat pada deskripsi utama. FT-376, FT-382, dan FT-395 secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
 
-**Penting:** tahap ini menerapkan catatan pembatasan/editorial, bukan penulisan ulang menyeluruh semua field `makna`, `asal_usul`, `adat_dan_kegiatan`, dan `variasi_daerah`. Karena itu, 88 rekaman masih memerlukan penyuntingan isi utama dan pemeriksaan konsistensi sebelum produksi. Sebanyak 332 rekaman awal PERTAHANKAN juga belum diverifikasi satu per satu.
+**Penting:** ini merupakan penyelarasan deskripsi utama dengan catatan editorial yang disetujui, bukan penulisan ulang menyeluruh semua field `asal_usul`, `adat_dan_kegiatan`, `makanan_khas`, dan `variasi_daerah`. Field-field tersebut tetap memerlukan penyuntingan terarah dan pemeriksaan konsistensi sebelum produksi. Sebanyak 332 rekaman awal PERTAHANKAN juga belum diverifikasi satu per satu.
 
 ## Validasi terakhir
 
 - 8 JSON berisi 420 rekaman.
 - 420 ID unik; tidak ada ID ganda.
 - Set ID JSON sama persis dengan 420 baris kandidat pada manifest.
-- Seluruh 88 ID sasaran memiliki catatan editorial.
+- Seluruh 88 ID sasaran memiliki catatan editorial di `catatan` dan ringkasan batas pada `makna`.
 - FT-109, FT-115, FT-256, FT-254, dan FT-232 tidak muncul dalam dataset kandidat.
 - FT-376, FT-382, dan FT-395 memiliki penanda unsur festival.
 - Ada anomali lama pada rekaman FT-413: field `conto例` hadir berdampingan dengan `contoh`. Belum dinormalisasi agar tidak mengubah skema tanpa pemeriksaan terpisah.
