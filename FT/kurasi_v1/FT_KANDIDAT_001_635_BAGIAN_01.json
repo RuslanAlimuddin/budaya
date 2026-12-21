@@ -739,12 +739,16 @@
           "daerah": "Tiongkok utara, termasuk Beijing"
         },
         {
-          "kegiatan": "Membuat tahu Laba dengan mengeringkan tahu di bawah sinar matahari.",
-          "daerah": "Anhui"
-        },
-        {
           "kegiatan": "Melakukan persembahan kepada leluhur atau berdoa untuk panen dan tahun mendatang.",
           "daerah": "berbagai wilayah"
+        },
+        {
+          "kegiatan": "Membuat 腊八豆腐 sebagai kudapan tradisional.",
+          "daerah": "黟县, Anhui"
+        },
+        {
+          "kegiatan": "Menyajikan 腊八面 sebagai hidangan khas Laba.",
+          "daerah": "澄城, Shaanxi"
         }
       ],
       "makanan_khas": [
@@ -764,11 +768,17 @@
           "hanzi": "腊八豆腐",
           "pinyin": "là bā dòu fu",
           "id": "tahu yang diasinkan atau dikeringkan sebagai kudapan tradisional",
-          "daerah": "Anhui"
+          "daerah": "黟县, Anhui"
+        },
+        {
+          "hanzi": "腊八面",
+          "pinyin": "là bā miàn",
+          "id": "mi khas Laba yang disajikan sebagai hidangan musiman",
+          "daerah": "澄城, Shaanxi"
         }
       ],
       "makna_filosofis": "Festival ini menandai persiapan menuju tahun baru, rasa syukur atas hasil bumi, dan harapan akan kelimpahan. Praktik berbagi bubur juga memperlihatkan nilai kebersamaan.",
-      "variasi_daerah": "Bubur Laba tidak memiliki resep tunggal. Di Shanghai terdapat gaya manis maupun gurih; di sebagian Shaanxi dapat ditambah tahu dan daging, sedangkan di Sichuan terdapat variasi pedas. 腊八蒜 populer di utara dan 腊八豆腐 dikenal di Anhui."
+      "variasi_daerah": "Bubur Laba tidak memiliki resep tunggal. Di Shanghai terdapat gaya manis maupun gurih; di 澄城, Shaanxi dikenal 腊八面. 腊八蒜 populer di Tiongkok utara, sedangkan 腊八豆腐 secara khusus dikenal di 黟县, Anhui."
     },
     {
       "id": "FT-009",
