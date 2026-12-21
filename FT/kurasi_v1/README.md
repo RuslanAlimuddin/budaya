@@ -12,8 +12,8 @@
 ## Komposisi
 
 - 332 entri dari keputusan awal PERTAHANKAN; belum diverifikasi satu per satu.
-- 27 entri hasil review bersyarat yang boleh masuk kandidat setelah koreksi editorial.
-- 20 entri yang dikembalikan ke PERTAHANKAN.
+- 27 entri hasil review bersyarat yang dipertahankan setelah catatan editorial cakupan diterapkan.
+- 20 entri yang dikembalikan ke PERTAHANKAN setelah review, dengan catatan editorial.
 - 41 entri hasil review yang dipertahankan dengan pembatasan cakupan.
 - Total kandidat: **420 rekaman**.
 
@@ -24,8 +24,20 @@ Tidak masuk kandidat:
 - 4 entri ditahan: FT-109, FT-115, FT-256, FT-254.
 - FT-232 dikeluarkan karena objek generiknya adalah 节气, bukan festival.
 
-## Batas penting
+## Status penerapan editorial
 
-Rekaman dalam file JSON mempertahankan teks asli dari batch sumber. **Patch editorial untuk 27 entri bersyarat dan batasan uraian 41/20 entri belum ditulis ke field rekaman**; instruksi per ID tersedia di `../USULAN_PATCH_KURASI_FT_92_ENTRI.md`. Karena itu dataset ini belum boleh dipakai sebagai rilis aplikasi atau dianggap sudah memenuhi seluruh koreksi konten.
+Catatan batas editorial dari usulan patch telah diterapkan ke field `catatan` pada seluruh **88 rekaman** yang termasuk kelompok 27 + 20 + 41. Catatan tersebut menjaga batas lokasi/komunitas, struktur kegiatan, variasi tanggal, dan hubungan dengan festival induk. FT-376, FT-382, dan FT-395 secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
 
-Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah. Tujuan tahap ini adalah membentuk baseline kandidat yang dapat dibandingkan dan diaudit sebelum perubahan teks editorial diterapkan.
+**Penting:** tahap ini menerapkan catatan pembatasan/editorial, bukan penulisan ulang menyeluruh semua field `makna`, `asal_usul`, `adat_dan_kegiatan`, dan `variasi_daerah`. Karena itu, 88 rekaman masih memerlukan penyuntingan isi utama dan pemeriksaan konsistensi sebelum produksi. Sebanyak 332 rekaman awal PERTAHANKAN juga belum diverifikasi satu per satu.
+
+## Validasi terakhir
+
+- 8 JSON berisi 420 rekaman.
+- 420 ID unik; tidak ada ID ganda.
+- Set ID JSON sama persis dengan 420 baris kandidat pada manifest.
+- Seluruh 88 ID sasaran memiliki catatan editorial.
+- FT-109, FT-115, FT-256, FT-254, dan FT-232 tidak muncul dalam dataset kandidat.
+- FT-376, FT-382, dan FT-395 memiliki penanda unsur festival.
+- Ada anomali lama pada rekaman FT-413: field `conto例` hadir berdampingan dengan `contoh`. Belum dinormalisasi agar tidak mengubah skema tanpa pemeriksaan terpisah.
+
+Batch historis, prompt resmi, master registry, manifest audit awal, dan branch `main` tidak diubah. Dataset ini belum boleh dipakai sebagai rilis aplikasi.
