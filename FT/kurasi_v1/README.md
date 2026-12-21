@@ -42,3 +42,6 @@ Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kemb
 - Ada anomali lama pada FT-413: field `conto例` hadir berdampingan dengan `contoh`. Selain itu, 26 rekaman kandidat lain dari kelompok lama FT-226–FT-270 masih memakai daftar string pada `adat_dan_kegiatan`, bukan objek `kegiatan`/`daerah`. Ini adalah variasi skema lama yang belum dinormalisasi karena berada di luar patch 88 rekaman.
 
 Batch historis, prompt resmi, master registry, manifest audit awal, dan branch `main` tidak diubah. Dataset ini belum boleh dipakai sebagai rilis aplikasi.
+
+### Tahap koreksi terarah berikutnya — 2026-12-21
+Sebanyak 14 rekaman tambahan diselaraskan pada `adat_dan_kegiatan` dan `variasi_daerah`: FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, dan FT-334. Fokusnya adalah membatasi objek festival induk, membedakan ritual publik dari praktik lokal, memperjelas rentang dan hari puncak, serta menyebut komunitas/lokasi yang benar-benar tercakup. Validasi tetap menunjukkan 420 rekaman unik dan cocok dengan 420 kandidat manifest. Koreksi ini bukan verifikasi seluruh klaim sejarah dan bukan penyuntingan penuh semua field.
