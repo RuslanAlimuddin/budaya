@@ -28,7 +28,7 @@ Tidak masuk kandidat:
 
 Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kembali pada field `makna` untuk seluruh **88 rekaman** kelompok 27 + 20 + 41. Dengan demikian, batas lokasi/komunitas, bentuk kegiatan, variasi kalender, dan hubungan dengan festival induk terlihat pada deskripsi utama. FT-376, FT-382, dan FT-395 secara eksplisit ditandai sebagai unsur festival, bukan festival mandiri.
 
-**Penting:** ini merupakan penyelarasan deskripsi utama dengan catatan editorial yang disetujui, bukan penulisan ulang menyeluruh semua field `asal_usul`, `adat_dan_kegiatan`, `makanan_khas`, dan `variasi_daerah`. Field-field tersebut tetap memerlukan penyuntingan terarah dan pemeriksaan konsistensi sebelum produksi. Sebanyak 332 rekaman awal PERTAHANKAN juga belum diverifikasi satu per satu.
+**Penting:** setelah penyelarasan `makna`, dilakukan koreksi terarah pada field `adat_dan_kegiatan` dan `variasi_daerah` untuk 15 rekaman yang memiliki risiko penggabungan praktik lokal, generalisasi peserta, atau uraian teknis yang tidak sesuai status unsur festival: FT-099, FT-114, FT-120, FT-132, FT-181, FT-201, FT-252, FT-264, FT-266, FT-267, FT-268, FT-376, FT-382, FT-395, dan FT-490. Ini bukan berarti seluruh 88 rekaman telah disunting penuh. Field `asal_usul` dan `makanan_khas` belum diaudit ulang pada tahap ini. Sebanyak 332 rekaman awal PERTAHANKAN juga belum diverifikasi satu per satu.
 
 ## Validasi terakhir
 
@@ -38,6 +38,7 @@ Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kemb
 - Seluruh 88 ID sasaran memiliki catatan editorial di `catatan` dan ringkasan batas pada `makna`.
 - FT-109, FT-115, FT-256, FT-254, dan FT-232 tidak muncul dalam dataset kandidat.
 - FT-376, FT-382, dan FT-395 memiliki penanda unsur festival.
-- Ada anomali lama pada rekaman FT-413: field `conto例` hadir berdampingan dengan `contoh`. Belum dinormalisasi agar tidak mengubah skema tanpa pemeriksaan terpisah.
+- Struktur `adat_dan_kegiatan` untuk 15 rekaman yang ditangani pada tahap ini diperiksa; empat rekaman FT-252, FT-264, FT-266, FT-267, dan FT-268 yang memakai daftar string lama dikonversi ke bentuk objek `kegiatan`/`daerah` sesuai skema kandidat.
+- Ada anomali lama pada FT-413: field `conto例` hadir berdampingan dengan `contoh`. Selain itu, 26 rekaman kandidat lain dari kelompok lama FT-226–FT-270 masih memakai daftar string pada `adat_dan_kegiatan`, bukan objek `kegiatan`/`daerah`. Ini adalah variasi skema lama yang belum dinormalisasi karena berada di luar patch 88 rekaman.
 
 Batch historis, prompt resmi, master registry, manifest audit awal, dan branch `main` tidak diubah. Dataset ini belum boleh dipakai sebagai rilis aplikasi.
