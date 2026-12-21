@@ -1444,3 +1444,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-140 sumber ICH diperbarui ke entri resmi Shexian;庙会 berlangsung lunar 3/1–18 dan 3/18 sebagai hari lahir Nüwa dinyatakan sebagai kepercayaan lokal.
 - Manifest mencatat status review FT-136–140 tanpa mengubah register_decision. Dataset historis batch tidak diubah.
 - Pemeriksaan ini terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-141–145
+- FT-141 黄帝陵祭典: peraturan Provinsi Shaanxi 2025 Pasal 20 menetapkan 公祭 resmi tahunan pada Qingming; 民祭 dibedakan dan waktunya bervariasi menurut komunitas. Tanggal Gregorian mengikuti istilah matahari, bukan kalender lunar.
+- FT-142 炎帝陵祭典: koreksi frekuensi berdasarkan jawaban resmi Hunan 2023. Sejak 1993 公祭 diselenggarakan 11 kali; penyelenggaraan tahunan memerlukan persetujuan tersendiri. Kandidat membedakan 公祭/告祭 dari 民祭.
+- FT-143 东岳庙庙会: ICH nasional mencatat periode historis 春节 dan lunar 3/15–28; praktik modern terutama saat Tahun Baru Imlek.
+- FT-144 妙峰山庙会: dua periode 春香 (lunar 4/1–15) dan 秋香 (lunar 7/25–8/1) dikonfirmasi sumber ICH dan pemerintah Beijing.
+- FT-145 丫髻山庙会: catatan historis Ming/Qing dipisahkan dari jadwal kontemporer. Sumber pemerintah 2026 mencatat pelaksanaan lunar 4/1–18.
+- Kandidat part03 dan manifest diperbarui; status FT-141–145 dicatat setelah review. Register_decision serta batch historis tidak diubah.
+- Pemeriksaan ini terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
