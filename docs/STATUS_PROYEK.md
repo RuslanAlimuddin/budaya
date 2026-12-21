@@ -442,3 +442,7 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-134: nama dikoreksi menjadi桑衎新年（桑衎比迈） dan variasi regional/tanggal diperjelas.
 - FT-135: tanggal dan praktik dibatasi pada komunitas Yi Qiu bei.
 - Total kandidat aktif tetap 421.
+
+
+## Pembaruan 2026-12-21 — Review kandidat FT-136–140
+Review sumber terarah FT-136–140 selesai. FT-136, FT-138, dan FT-140 dipertahankan dengan batas kalender/lokasi yang dijelaskan. FT-137 diperjelas pada perbedaan tanggal tradisional dan rentang penyelenggaraan modern. FT-139 menerima koreksi kalender penting: 公祭 resmi Tianshui pada 22 Juni dipisahkan dari 民祭/庙会 musim semi pada bulan pertama lunar. Manifest dan log diperbarui; batch historis tetap tidak diubah. Dataset masih kandidat kerja, bukan rilis produksi.
