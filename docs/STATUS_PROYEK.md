@@ -266,3 +266,12 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - FT-029: diverifikasi; kalender Hijriah 1 Syawal dibedakan dari kalender lunar Tiongkok.
 - FT-030: durasi dikoreksi menjadi 3–9 hari dan urutan perayaan antardesa dicatat sesuai ICH nasional.
 - Lima ID telah ditandai selesai direview di manifest. Dataset kandidat tetap 420 entri dan bukan rilis produksi.
+
+
+### Review sumber FT-031–FT-035 — 2026-12-21
+- FT-031: 三朵节 pada lunar 二月初八 dikonfirmasi; praktik penghormatan Sanduo pada waktu lain dibedakan.
+- FT-032: cakupan waktu dan durasi 矻扎扎节 diperjelas menurut Yuanyang dan kelompok Nuobi Yuanjiang.
+- FT-033: jadwal Pu'er, tanggal Cangyuan, dan tradisi desa yang mengikuti panen dibedakan.
+- FT-034: 葫芦节 diperjelas sebagai festival resmi Lancang yang ditetapkan 1992 dan dijadwalkan 8–10 April sejak 2006.
+- FT-035: praktik 大十五节 khusus Pumi Ninglang dan urutan tanggal lunar dikonfirmasi.
+- Kelima ID telah ditandai selesai direview di manifest. Dataset kandidat tetap 420 entri dan bukan rilis produksi.
