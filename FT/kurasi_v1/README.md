@@ -72,3 +72,10 @@ Field typo `conto例` yang kosong dihapus dari FT-413; field baku `contoh` beser
 
 ### Review sumber terarah kandidat awal — FT-001–005 — 2026-12-21
 Lima entri awal diperiksa terhadap rekaman batch dan rujukan pemerintah/ICH/akademis yang tercantum atau relevan. FT-001: pembedaan legenda 年兽 dari asal-usul historis serta variasi 饺子/年糕 tetap dipertahankan. FT-002: Qingming dibedakan sebagai 节气 sekaligus festival; kisah Jie Zitui dibatasi sebagai legenda yang terutama terkait 寒食. FT-003: asal-usul 端午 tetap dinyatakan multi-teori, bukan semata-mata peringatan Qu Yuan. FT-004: asal-usul 中秋 diperlakukan sebagai perkembangan bertahap dan makanan lokal tidak digeneralisasi. FT-005: tradisi 乞巧 dan pemujaan bintang dibedakan dari romantisasi modern 牛郎织女. Tidak diperlukan patch editorial pada lima entri ini. Review bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah atau semua referensi.
+
+
+### Review sumber FT-006–FT-010
+
+Review terarah terhadap lima rekaman awal batch 02 selesai. FT-006 元宵节, FT-007 重阳节, FT-009 冬至, dan FT-010 中元节 dipertahankan tanpa perubahan substansi karena cakupan, tanggal, serta batas legenda/variasi dinilai memadai berdasarkan pemeriksaan sumber ICH dan pemerintah. FT-008 腊八节 diperjelas: 腊八豆腐 dibatasi ke 黟县, Anhui, dan 腊八面 ditambahkan untuk 澄城, Shaanxi. Ini merupakan review terarah, bukan verifikasi menyeluruh seluruh klaim atau seluruh referensi.
+
+Status review per ID dicatat di MANIFEST_KANDIDAT_FT_V1.csv. Jumlah kandidat tetap 420; lima ID pertama dari batch 02 kini berstatus telah direview.
