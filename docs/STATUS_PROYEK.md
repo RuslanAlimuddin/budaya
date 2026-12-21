@@ -228,3 +228,10 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Validasi dataset: 420 rekaman unik; 420 kandidat sesuai manifest; tidak ada duplikasi atau ID yang ditahan/dikeluarkan dalam kandidat.
 - Pekerjaan masih berupa koreksi terarah, bukan verifikasi menyeluruh seluruh klaim. Sebanyak 332 kandidat awal belum diverifikasi per ID; dataset belum siap produksi.
 
+
+
+### Koreksi terarah — 2026-12-21
+- FT-142: kegiatan dan variasi daerah diperjelas untuk membedakan 公祭/告祭 sebagai penghormatan publik resmi yang jadwalnya mengikuti penyelenggara, dari 民祭 sebagai praktik masyarakat. Tidak lagi memberi kesan siklus resmi selalu tahunan.
+- FT-301: kegiatan dan variasi daerah diperjelas untuk memisahkan 拈达则三日节祭 pada bulan ketiga lunar dari periode 封山 yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar; larangan yang disebut dibatasi pada penebangan pohon besar dan perburuan sesuai catatan rekaman.
+- Koreksi hanya menyelaraskan kegiatan/variasi dengan hasil review rekaman dan batas yang sudah tercantum; bukan verifikasi menyeluruh semua klaim sejarah atau etnografi.
+
