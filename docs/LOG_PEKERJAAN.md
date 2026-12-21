@@ -1165,3 +1165,12 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Addendum menjelaskan FT-254 tetap ditahan dari review 58 entri, di luar 92 entri utama; 29 entri tetap di luar FT dan 8 tidak dirilis terpisah karena duplikasi/relasi.
 - Proposal hanya untuk keluaran kurasi baru. Tidak ada batch historis, manifest, prompt resmi, master registry, repo aplikasi, atau branch `main` yang diubah. Belum ada data kurasi yang diterapkan.
 - Langkah berikutnya: minta persetujuan pengguna atas usulan editorial ini; setelah disetujui, siapkan keluaran kurasi terpisah dan diff untuk pemeriksaan, bukan menimpa batch historis.
+
+
+## 2026-12-21 — Baseline kandidat data kurasi FT v1
+- Setelah persetujuan pengguna atas usulan patch 92 entri, dibuat direktori `FT/kurasi_v1/` sebagai keluaran kandidat terpisah; delapan file JSON memuat 420 rekaman kandidat, dan manifest memetakan seluruh 635 ID.
+- Seleksi kandidat: 332 entri dari keputusan register awal PERTAHANKAN (belum ditinjau per ID), 27 entri bersyarat yang dapat dipertahankan setelah koreksi editorial, 20 entri hasil review yang dikembalikan ke PERTAHANKAN, dan 41 entri hasil review yang dipertahankan dengan batasan cakupan.
+- Tidak masuk kandidat: 173 entri yang keputusan cakupannya belum diverifikasi satu per satu, 29 entri tetap di luar FT, 8 duplikat/relasi tidak dirilis terpisah, 4 entri ditahan (FT-109, FT-115, FT-256, FT-254), serta FT-232 yang bukan festival generik.
+- Validasi: 635 baris manifest; 420 rekaman kandidat; 420 ID unik; tidak ada ID kandidat yang hilang/berlebih dibanding manifest; seluruh rekaman memiliki field hanzi. Delapan bagian berisi 70, 62, 70, 55, 56, 62, 38, dan 7 rekaman.
+- Batas: teks asli dari batch sumber belum diedit di JSON kandidat. Patch editorial per ID tetap menjadi instruksi terpisah pada `FT/USULAN_PATCH_KURASI_FT_92_ENTRI.md`; dataset belum siap produksi dan bukan rilis aplikasi.
+- Batch historis, manifest awal, prompt resmi, master registry, repo aplikasi, dan branch `main` tidak diubah.
