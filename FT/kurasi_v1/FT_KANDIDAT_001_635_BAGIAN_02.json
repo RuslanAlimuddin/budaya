@@ -4924,12 +4924,12 @@
     {
       "id": "FT-128",
       "kategori": "FT",
-      "hanzi": "蒙古族珠拉格节",
+      "hanzi": "蒙古族珠拉格乃日（马奶节）",
       "hanzi_tradisional": null,
-      "pinyin": "měng gǔ zú zhū lā gé jié",
-      "arti_harfiah": "Festival Jūlagé masyarakat Mongol; dikenal pula sebagai Festival Susu Kuda.",
+      "pinyin": "měng gǔ zú zhū lā gé nǎi rì",
+      "arti_harfiah": "Perayaan Jūlagé Nairi (Festival Susu Kuda) masyarakat Mongol.",
       "makna": "Perayaan pastoral masyarakat Mongol yang berpusat pada susu kuda dan hasil peternakan. Dalam tradisi lokal di Hanggin Banner, Ordos, keluarga peternak berkumpul, menyajikan susu kuda, memberi penghormatan kepada langit dan alam, serta mengadakan perlombaan berkuda dan kegiatan sosial.",
-      "asal_usul": "珠拉格 atau珠拉格乃日 dikenal sebagai perayaan tradisional Mongol yang terdokumentasi di wilayah Hanggin Banner, Ordos. Tradisi ini berkaitan dengan siklus peternakan kuda, pengolahan susu, dan rasa syukur atas hasil ternak. Sumber warisan budaya setempat menyebut sejarah tradisi yang panjang, tetapi rincian asal-usulnya tidak seragam.",
+      "asal_usul": "珠拉格乃日（马奶节）是蒙古族传统节日。Sumber ICH nasional menyampaikan keterangan pewaris tradisi bahwa sejarahnya ditelusuri lebih dari 400 tahun; klaim kronologi tersebut dicatat sebagai keterangan tradisi, bukan penanggalan yang telah dibuktikan secara independen. Dalam praktik yang terdokumentasi di Hanggin Banner, perayaan berkaitan dengan susu kuda, penghormatan kepada langit dan敖包, serta harapan atas padang rumput dan hasil ternak yang baik.",
       "contoh": [
         {
           "hanzi": "珠拉格节是蒙古族的传统节日。",
@@ -4949,9 +4949,9 @@
       ],
       "kata_kunci": [
         {
-          "hanzi": "珠拉格",
-          "pinyin": "zhū lā gé",
-          "id": "nama tradisi/festival susu kuda"
+          "hanzi": "珠拉格乃日",
+          "pinyin": "zhū lā gé nǎi rì",
+          "id": "nama festival susu kuda"
         },
         {
           "hanzi": "马奶酒",
@@ -4973,7 +4973,7 @@
       "catatan": "Tanggal di Hanggin Banner dicatat menurut kalender Ordos sebagai tanggal 15 bulan kedelapan, dipilih pada hari Macan; sumber menyebut padanan kira-kira tanggal 15 bulan kelima kalender lunar Tiongkok. Karena kalender lokal dan pemilihan hari menjadi dasar, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "Ordos Cultural Resources Database, 珠拉格（马奶节）: https://ordoswh.cn/project/Info/index/id-22; China Intangible Cultural Heritage Network, 珠拉格乃日（马奶节）: https://www.ihchina.cn/news_1_details/18956.html; Lanzhou University Center for Northwest Ethnic Studies, 蒙古族: https://rcenw.lzu.edu.cn/c/201807/124.html",
+      "sumber_ref": "Ordos Cultural Resources Database, 珠拉格（马奶节）: https://ordoswh.cn/project/Info/index/id-22; China Intangible Cultural Heritage Network, 薪火相传 内蒙非遗文化绽放古老苍韵 (bagian 珠拉格乃日): https://www.ihchina.cn/project_details/18956.html; Ordos Municipal Government, 市级非遗名录扩展项目: https://www.ordos.gov.cn/ordosml/ordoszf/202304/t20230406_3372335.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Di Hanggin Banner, Ordos: sekitar tanggal 15 bulan kedelapan kalender Ordos, bertepatan kira-kira dengan tanggal 15 bulan kelima kalender lunar Tiongkok; tanggal aktual dipilih pada hari Macan dan dapat berubah.",
@@ -5017,7 +5017,7 @@
         }
       ],
       "makna_filosofis": "Perayaan mengungkapkan rasa syukur atas susu, ternak, dan kelangsungan hidup di padang rumput. Berbagi minuman susu dan menyelenggarakan perlombaan memperkuat hubungan sosial antarkeluarga peternak.",
-      "variasi_daerah": "Bentuk yang terdokumentasi paling rinci berasal dari Hanggin Banner, Ordos. Sumber lain menyebut perayaan susu kuda di sebagian wilayah Xilingol dan Ordos pada waktu yang tidak tetap; tanggal dan rangkaian acaranya tidak boleh digeneralisasi ke semua masyarakat Mongol."
+      "variasi_daerah": "Rincian kalender yang paling spesifik dalam sumber lokal berasal dari Hanggin Banner, Ordos: sekitar tanggal 15 bulan kedelapan kalender Ordos, dipilih pada hari Macan, yang dipadankan sumber dengan sekitar tanggal 15 bulan kelima kalender lunar Tiongkok. Jangan menggeneralisasi tanggal ini ke semua komunitas Mongol atau semua penyelenggaraan 马奶节."
     },
     {
       "id": "FT-129",
