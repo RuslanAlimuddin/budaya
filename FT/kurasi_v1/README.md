@@ -32,9 +32,9 @@ Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kemb
 
 ## Validasi terakhir
 
-- 8 JSON berisi 420 rekaman.
-- 420 ID unik; tidak ada ID ganda.
-- Set ID JSON sama persis dengan 420 baris kandidat pada manifest.
+- 8 JSON berisi 421 rekaman.
+- 421 ID unik; tidak ada ID ganda.
+- Set ID JSON sama persis dengan 421 baris kandidat pada manifest.
 - Seluruh 88 ID sasaran memiliki catatan editorial di `catatan` dan ringkasan batas pada `makna`.
 - FT-109, FT-115, FT-256, FT-254, dan FT-232 tidak muncul dalam dataset kandidat.
 - FT-376, FT-382, dan FT-395 memiliki penanda unsur festival.
@@ -44,7 +44,7 @@ Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kemb
 Batch historis, prompt resmi, master registry, manifest audit awal, dan branch `main` tidak diubah. Dataset ini belum boleh dipakai sebagai rilis aplikasi.
 
 ### Tahap koreksi terarah berikutnya — 2026-12-21
-Sebanyak 14 rekaman tambahan diselaraskan pada `adat_dan_kegiatan` dan `variasi_daerah`: FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, dan FT-334. Fokusnya adalah membatasi objek festival induk, membedakan ritual publik dari praktik lokal, memperjelas rentang dan hari puncak, serta menyebut komunitas/lokasi yang benar-benar tercakup. Validasi tetap menunjukkan 420 rekaman unik dan cocok dengan 420 kandidat manifest. Koreksi ini bukan verifikasi seluruh klaim sejarah dan bukan penyuntingan penuh semua field.
+Sebanyak 14 rekaman tambahan diselaraskan pada `adat_dan_kegiatan` dan `variasi_daerah`: FT-092, FT-116, FT-137, FT-138, FT-139, FT-163, FT-172, FT-180, FT-206, FT-211, FT-284, FT-307, FT-309, dan FT-334. Fokusnya adalah membatasi objek festival induk, membedakan ritual publik dari praktik lokal, memperjelas rentang dan hari puncak, serta menyebut komunitas/lokasi yang benar-benar tercakup. Validasi tetap menunjukkan 421 rekaman unik dan cocok dengan 421 kandidat manifest. Koreksi ini bukan verifikasi seluruh klaim sejarah dan bukan penyuntingan penuh semua field.
 
 
 ### Koreksi terarah — 2026-12-21
@@ -52,7 +52,7 @@ Sebanyak 14 rekaman tambahan diselaraskan pada `adat_dan_kegiatan` dan `variasi_
 - FT-301: kegiatan dan variasi daerah diperjelas untuk memisahkan 拈达则三日节祭 pada bulan ketiga lunar dari periode 封山 yang lebih panjang hingga sekitar tanggal 15 bulan kedelapan lunar; larangan yang disebut dibatasi pada penebangan pohon besar dan perburuan sesuai catatan rekaman.
 - Koreksi hanya menyelaraskan kegiatan/variasi dengan hasil review rekaman dan batas yang sudah tercantum; bukan verifikasi menyeluruh semua klaim sejarah atau etnografi.
 
-Validasi tahap ini tetap mengacu pada dataset 420 rekaman; koreksi terarah tambahan pada FT-142 dan FT-301. Dataset masih kandidat kerja, bukan rilis produksi.
+Validasi tahap ini tetap mengacu pada dataset 421 rekaman; koreksi terarah tambahan pada FT-142 dan FT-301. Dataset masih kandidat kerja, bukan rilis produksi.
 
 
 ### Koreksi terarah — 2026-12-21 (FT-337–344)
@@ -65,7 +65,7 @@ Validasi tahap ini tetap mengacu pada dataset 420 rekaman; koreksi terarah tamba
 - FT-335 ditinjau ulang dan tidak diubah karena makna, kegiatan, lokasi, dan pengelolaan bergilir desa sudah selaras dengan uraian resmi ICH.
 - Perubahan merupakan penyelarasan editorial berdasarkan rekaman dan sumber resmi yang ditinjau; bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
 
-Dataset kandidat tetap 420 rekaman; perubahan pada tahap ini menyentuh enam rekaman, sedangkan FT-335 diperiksa dan dipertahankan tanpa perubahan.
+Dataset kandidat tetap 421 rekaman; perubahan pada tahap ini menyentuh enam rekaman, sedangkan FT-335 diperiksa dan dipertahankan tanpa perubahan.
 
 ### Normalisasi anomali skema FT-413 — 2026-12-21
 Field typo `conto例` yang kosong dihapus dari FT-413; field baku `contoh` beserta seluruh isinya dipertahankan. Tidak ada isi contoh, identitas rekaman, atau struktur rekaman lain yang diubah. Pemeriksaan kelompok FT-348–350 dan FT-371–412 tidak memunculkan kebutuhan koreksi tambahan yang dapat dibenarkan tanpa mengulang sumber atau mengubah isi yang sudah selaras.
@@ -78,7 +78,7 @@ Lima entri awal diperiksa terhadap rekaman batch dan rujukan pemerintah/ICH/akad
 
 Review terarah terhadap lima rekaman awal batch 02 selesai. FT-006 元宵节, FT-007 重阳节, FT-009 冬至, dan FT-010 中元节 dipertahankan tanpa perubahan substansi karena cakupan, tanggal, serta batas legenda/variasi dinilai memadai berdasarkan pemeriksaan sumber ICH dan pemerintah. FT-008 腊八节 diperjelas: 腊八豆腐 dibatasi ke 黟县, Anhui, dan 腊八面 ditambahkan untuk 澄城, Shaanxi. Ini merupakan review terarah, bukan verifikasi menyeluruh seluruh klaim atau seluruh referensi.
 
-Status review per ID dicatat di MANIFEST_KANDIDAT_FT_V1.csv. Jumlah kandidat tetap 420; lima ID pertama dari batch 02 kini berstatus telah direview.
+Status review per ID dicatat di MANIFEST_KANDIDAT_FT_V1.csv. Jumlah kandidat tetap 421; lima ID pertama dari batch 02 kini berstatus telah direview.
 
 ### Review sumber FT-011–FT-015
 
@@ -87,7 +87,7 @@ Review terarah lima entri batch 03 selesai. FT-011 泼水节, FT-013 那达慕, 
 ### Review sumber FT-016–FT-020 — 2026-12-21
 Lima rekaman dari `batch_04_hasil.json` diperiksa terhadap rekaman asli dan sumber resmi. FT-016 三月街: Komisi Urusan Etnis Nasional mendukung tanggal mulai 三月十五, pasar, kegiatan budaya/olahraga, dan masa pasar tradisional sekitar 7–10 hari; durasi diperjelas dan cakupan tetap di Dali. FT-017 目瑙纵歌节: sumber ICH nasional mendukung festival Jingpo di Dehong, tarian massal, 目瑙示栋, serta tanggal tradisional 正月十五–十六; tidak perlu patch substantif. FT-018 盘王节: NEAC mengonfirmasi penetapan tanggal bersama 十月十六 pada 1984 dan variasi praktik Yao; tidak perlu patch substantif. FT-019 望果节: sumber ICH nasional mengonfirmasi festival agraris komunal, waktu berdasarkan kematangan tanaman dan kesepakatan warga desa, serta durasi 1–3 hari; rincian ini ditambahkan. FT-020 阿露窝罗节: sumber resmi Yunnan/NEAC mengonfirmasi penyatuan 窝罗节 Lianghe dan 阿露节 Husa pada 1993 serta tanggal tradisional sekitar 20–21 Maret; catatan diperjelas bahwa acara publik tahunan dapat bergeser. Review bersifat terarah, bukan verifikasi menyeluruh seluruh klaim.
 
-Validasi tahap ini: jumlah kandidat tetap 420; lima ID FT-016–FT-020 telah ditandai telah direview pada manifest. Dataset tetap kandidat kerja, bukan rilis produksi.
+Validasi tahap ini: jumlah kandidat tetap 421; lima ID FT-016–FT-020 telah ditandai telah direview pada manifest. Dataset tetap kandidat kerja, bukan rilis produksi.
 
 
 ### Review sumber FT-021–FT-025 — 2026-12-21
@@ -230,3 +230,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-135 彝族花脸节: dipertahankan; sumber lokal mendukung tradisi Yi Qiu bei pada hari pertama bershio Ular atau Babi dalam bulan keenam kalender lunar, dengan jelaga wajah, jamuan, gulat, nyanyian, dan弦子舞.
 - Dataset kandidat, manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
 - Pemeriksaan ini bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+### Review sumber terarah — FT-136–140 — 2026-12-21
+- FT-136 都江堰放水节: ICH nasional mengonfirmasi perayaan pada istilah matahari 清明 setelah pemeliharaan tahunan, dengan祭祀 di 二王庙 dan upacara pembukaan air di 鱼嘴. Tanggal bukan tanggal lunar tetap.
+- FT-137 祭孔大典: cakupan tetap pada 公祭孔子大典 di Qufu sebagai inti 中国国际孔子文化节. Tanggal kelahiran tradisional lunar 8/27 dibedakan dari rentang penyelenggaraan modern 26 September–10 Oktober yang dicatat ICH.
+- FT-138 妈祖祭典: ICH nasional mengonfirmasi upacara di lapangan Kuil Leluhur Mazu dan Tianhou pada lunar 3/23, dengan tata prosesi publik. Cakupan Meizhou dibedakan dari praktik kuil Mazu lain.
+- FT-139 太昊伏羲祭典: koreksi penting membedakan 公祭 resmi modern Tianshui (22 Juni sejak penetapan 2007) dari 民祭/庙会 musim semi pada bulan pertama lunar. Kedua rangkaian tidak boleh disatukan sebagai satu jadwal.
+- FT-140 女娲祭典: ICH nasional mengonfirmasi庙会 Wahuanggong berlangsung lunar 3/1–18, mencakup民祭、公祭 dan朝拜; lunar 3/18 sebagai hari lahir Nüwa ditandai sebagai kepercayaan setempat. Cakupan hanya Shexian, Hebei.
+
+Review ini merupakan pemeriksaan terarah terhadap rekaman batch dan sumber ICH/pemerintah yang relevan, bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
