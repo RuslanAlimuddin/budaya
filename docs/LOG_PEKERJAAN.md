@@ -1484,3 +1484,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-160 白云观庙会: rentang tradisional正月初一至十九 dan tradisi庙会 dikonfirmasi; narasi pemulihan 1987 diperhalus berdasarkan kajian akademik yang membedakan pembukaan kembali庙会 dari kegiatan会神仙/燕九.
 - Lima entri tetap dipertahankan. Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-161–165
+- FT-161 蒲县朝山会: ICH nasional mengonfirmasi ziarah tahunan pada lunar 3/28, catatan prasasti 1504, empat kelompok祭醮, dan organisasi warga; tidak diperlukan patch substantif.
+- FT-162 泰伯庙会: ICH nasional dan Arsip/Sejarah Wuxi mengonfirmasi tanggal lunar 1/9, kuil sejak 154 M, serta perpaduan upacara dan pasar; tidak diperlukan patch substantif.
+- FT-163 宝顶架香庙会: direkonsiliasi dengan review bersyarat terdahulu; masa tradisional 40–50 hari di sekitar lunar 2/19 dibedakan dari kegiatan modern yang umumnya 3–7 hari. Tetap dipertahankan sebagai pekan ziarah publik.
+- FT-164 丰都庙会: ICH nasional mengonfirmasi pemulihan pada Maret 1988 dan pola penyelenggaraan satu atau dua tahun sekali; kandidat tidak mengasumsikan tanggal lunar tetap.
+- FT-165 千军台庄户幡会: diperbaiki urutan lokasi utama prosesi; sumber pemerintah daerah 2026 menyebut Qianjuntai pada lunar 1/15 dan Zhuanghu pada lunar 1/16.
+- Manifest, kandidat bagian 03, README, dan catatan proyek diperbarui; batch historis tidak diubah.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
