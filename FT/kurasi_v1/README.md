@@ -140,3 +140,9 @@ FT-071 恩施土家女儿会: sumber ICH nasional dan penelitian menjelaskan aka
 
 Perubahan kandidat hanya pada FT-071 (tanggal tradisional) dan FT-075 (penjelasan perbedaan durasi). FT-072, FT-073, dan FT-074 tidak memerlukan perubahan JSON baru. Kelima ID ditandai selesai direview pada manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
 
+### Review sumber FT-076–FT-080 — 2026-12-21
+
+FT-076 禾丰布依族六月六歌节: pemerintah Kaiyang mengonfirmasi tanggal lunar 六月初六 dan kegiatan祭神祭祖 serta doa agar tanaman terhindar dari kekeringan/banjir; contoh kalimat yang menyebut 'merayakan panen' diperbaiki menjadi doa agar panen melimpah. FT-077 苗族赶秋节: ICH nasional dan pemerintah Hunan mengonfirmasi perayaan pada 立秋, dengan 祭祖、迎宾、八人秋、苗鼓、山歌 dan kegiatan budaya; cakupan Xiangxi tetap dibatasi. FT-078 壮族蚂虫另节: ICH nasional mengonfirmasi tradisi katak di aliran Hongshui dan rangkaian ritual 正月初一–二月初二; karakter khusus 虫另 dibaca guǎi, sehingga pinyin yang salah dikoreksi dari mǎ chóng lìng menjadi mǎ guǎi pada judul dan kata kunci. FT-079 宾阳炮龙节: ICH nasional dan sumber pemerintah mengonfirmasi hari utama 正月十一 serta struktur游彩架、灯酒会、舞炮龙; kisah Di Qing dipertahankan sebagai legenda, bukan fakta sejarah. FT-080 渔民开洋谢洋节: ICH nasional mengonfirmasi dua bagian tradisi dan persebaran multi-lokasi; jadwal Xiangshan (开洋 三月十五–二十三; 谢洋 六月二十–二十三) dibedakan dari Daishan dan tradisi 谷雨 di Shandong. Nama lokasi 院夼村 diperbaiki, dan duplikasi batas cakupan dibersihkan.
+
+Perubahan kandidat diterapkan pada FT-076, FT-078, dan FT-080. FT-077 dan FT-079 tidak memerlukan patch baru. Kelima ID ditandai selesai direview pada manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
