@@ -312,3 +312,13 @@ Review terarah terhadap rekaman batch 34 dan sumber ICH/pemerintah; kelima entri
 - FT-175 方岩庙会: ICH nasional mengonfirmasi rentang awal lunar bulan 8 hingga Chongyang, lebih dari 50 hari, dengan dua puncak kegiatan.
 
 Review terarah terhadap batch 35 dan sumber ICH nasional; kelima entri tetap dipertahankan sebagai kandidat FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-176–180 — 2026-12-21
+- FT-176 绍兴舜王庙会: ICH nasional mencatat rangkaian 舜王诞 pada lunar 九月廿四至廿八, dengan hari kelahiran Shun pada tanggal 27 dan sekitar 30 kuil terkait. Rentang tanggal kandidat diperluas dari 26–28 menjadi 24–28.
+- FT-177 商丘火神台庙会: ICH nasional mengonfirmasi tiga pertemuan tahunan pada lunar 正月初七、四月初四、六月廿三; tanggal 1/7 adalah yang terbesar.
+- FT-178 南岳庙会: ICH nasional mengonfirmasi tiga rangkaian: pekan Tahun Baru, 赶八月, dan天符庙会 dengan kalender berbeda.
+- FT-179 佛山祖庙庙会: ICH nasional mengonfirmasi 北帝诞 pada lunar 三月初三 sebagai puncak, serta kegiatan terkait pada tanggal-tanggal lain.
+- FT-180 药王山庙会: Dinas Kebudayaan Shaanxi mencatat durasi tradisional sepuluh hari lunar 二月初二至十一, dengan opera mulai tanggal 6. Jadwal kontemporer dibedakan dari pola tradisional.
+
+Review terarah terhadap batch 36 dan sumber ICH/pemerintah; kelima entri tetap dipertahankan sebagai kandidat FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
