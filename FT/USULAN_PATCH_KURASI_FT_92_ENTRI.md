@@ -168,4 +168,9 @@ Instruksi di atas diturunkan dari laporan berikut; sumber primer/pemerintah/ICH 
 Persetujuan terhadap dokumen ini berarti menyetujui **arah patch editorial yang tercantum**, bukan menyetujui pengeditan batch historis, penghapusan arsip, perpindahan kategori, perubahan prompt resmi/master registry, atau perubahan branch `main`. Penerapan ke keluaran kurasi akan diajukan sebagai langkah terpisah dengan diff yang dapat diperiksa.
 
 ---
-**Kesimpulan:** dokumen ini merangkum 92 keputusan editorial yang sudah direview. Tiga entri tetap ditahan, satu objek generik (FT-232) dikeluarkan dari FT, dan tiga entri lain dipertahankan hanya sebagai unsur festival induk. Belum ada data kurasi yang diterapkan.
+**Kesimpulan:** dokumen ini merangkum 92 keputusan editorial utama yang sudah direview. Tiga entri dari kelompok bersyarat tetap ditahan (FT-109, FT-115, FT-256); FT-254 juga tetap ditahan dari review 58 entri, tetapi berada di luar cakupan 92 entri utama. FT-232 dikeluarkan dari FT karena objeknya adalah jieqi generik, dan FT-376/FT-382/FT-395 dipertahankan hanya sebagai unsur festival induk. Belum ada data kurasi yang diterapkan.
+
+
+## Addendum konsistensi cakupan — 2026-12-21
+
+Dokumen ini memiliki 92 entri utama (31 + 20 + 41). FT-254 disebut sebagai keputusan terkait dari kelompok 58 entri yang direkonsiliasi, bukan bagian dari 92 entri utama. Dengan demikian terdapat empat entri yang saat ini ditahan dari rilis FT di seluruh pekerjaan terkait: FT-109, FT-115, FT-256, dan FT-254. Selain itu, 29 entri tetap di luar FT dan 8 entri tidak dirilis terpisah karena duplikasi/relasi; rincian tetap mengacu pada `FT/REVIEW_REKAMAN_KELUARKAN_SEMENTARA_FT_080_463.md`.
