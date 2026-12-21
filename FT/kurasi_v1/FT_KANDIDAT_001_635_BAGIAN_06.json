@@ -1638,7 +1638,7 @@
         "uang"
       ],
       "tingkat": "menengah",
-      "catatan": "Kegiatan berlangsung dari 腊月廿八 sampai malam 除夕 menurut dokumentasi resmi untuk bentuk tradisi yang dicatat di Guangzhou Yuexiu. Karena memiliki rentang beberapa hari, tanggal_lunar mencatat hari pembukaan 腊月廿八; bukan berarti kegiatan hanya berlangsung sehari. Di tempat lain, jadwal pasar dapat disesuaikan dengan penyelenggaraan setempat.",
+      "catatan": "Kegiatan berlangsung dari 腊月廿八 sampai malam 除夕 menurut dokumentasi resmi untuk bentuk tradisi yang dicatat di Guangzhou Yuexiu. Karena memiliki rentang beberapa hari, tanggal_lunar mencatat hari pembukaan 腊月廿八; bukan berarti kegiatan hanya berlangsung sehari. Di tempat lain, jadwal pasar dapat disesuaikan dengan penyelenggaraan setempat. Batas cakupan kurasi: pasar bunga publik menjelang Imlek; jadwal spesifik harus dibatasi pada contoh lokal Guangzhou/Yuexiu.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《春节（行花街）》 https://www.ihchina.cn/art/detail/id/23860.html",
@@ -1717,7 +1717,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal Paskah Ortodoks berubah menurut perhitungan kalender gerejawi dan dapat berbeda dari tanggal Paskah gereja Barat. Sumber warisan budaya menyebut perayaan setempat umumnya berlangsung pada akhir April hingga awal Mei menurut kalender Gregorian dan berlangsung sekitar satu minggu. Karena bukan tanggal tetap kalender lunar Tiongkok, tanggal_lunar diisi null.",
+      "catatan": "Tanggal Paskah Ortodoks berubah menurut perhitungan kalender gerejawi dan dapat berbeda dari tanggal Paskah gereja Barat. Sumber warisan budaya menyebut perayaan setempat umumnya berlangsung pada akhir April hingga awal Mei menurut kalender Gregorian dan berlangsung sekitar satu minggu. Karena bukan tanggal tetap kalender lunar Tiongkok, tanggal_lunar diisi null. Batas cakupan kurasi: Paskah komunitas Rusia Ortodoks; jangan samakan tanggal gerejawi Ortodoks dengan Paskah Barat.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《俄罗斯族巴斯克节》 https://www.ihchina.cn/project_details/15281/",
@@ -1803,7 +1803,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival mengikuti kalender tradisional Kazakh, bukan kalender lunar Tiongkok. Bulan pertama kalender Kazakh bertepatan dengan bulan Maret Gregorian; 21 atau 22 Maret, saat 春分 (ekuinoks musim semi), diperingati sebagai awal tahun. Perayaan tradisional dapat berlangsung sekitar dua minggu. Karena tanggalnya ditentukan oleh kalender etnis dan ekuinoks, tanggal_lunar diisi null.",
+      "catatan": "Festival mengikuti kalender tradisional Kazakh, bukan kalender lunar Tiongkok. Bulan pertama kalender Kazakh bertepatan dengan bulan Maret Gregorian; 21 atau 22 Maret, saat 春分 (ekuinoks musim semi), diperingati sebagai awal tahun. Perayaan tradisional dapat berlangsung sekitar dua minggu. Karena tanggalnya ditentukan oleh kalender etnis dan ekuinoks, tanggal_lunar diisi null. Batas cakupan kurasi: tahun baru Kazakh dengan kunjungan antarkampung; gunakan kalender Kazakh/ekuinoks, bukan kalender lunar Tiongkok.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《诺茹孜节》 https://www.ihchina.cn/project_details/15283.html",
@@ -1901,7 +1901,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber resmi mencatat rentang 藏历四月初十至二十八. Karena tanggal ini berasal dari kalender Tibet, bukan tanggal lunar Tiongkok, tanggal_lunar diisi null. Pada catatan sejarah tahun 1408, kegiatan ritual berlangsung hingga tanggal 27 dan hiburan dimulai pada tanggal 28.",
+      "catatan": "Tanggal festival mengikuti kalender Tibet, bukan kalender lunar Tiongkok. Sumber resmi mencatat rentang 藏历四月初十至二十八. Karena tanggal ini berasal dari kalender Tibet, bukan tanggal lunar Tiongkok, tanggal_lunar diisi null. Pada catatan sejarah tahun 1408, kegiatan ritual berlangsung hingga tanggal 27 dan hiburan dimulai pada tanggal 28. Batas cakupan kurasi: festival Gyantse yang menggabungkan ritual, olahraga, seni dan perdagangan; tanggal mengikuti kalender Tibet.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《江孜达玛节》 https://www.ihchina.cn/project_details/15101/",
@@ -1980,7 +1980,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber dokumentasi warisan budaya untuk Tacheng menyebut waktu tradisional pada musim semi saat pekerjaan membajak, yang kemudian bergeser ke pertengahan hingga akhir Juni karena perubahan iklim. Catatan proyek untuk bentuk lain menyebut perayaan pada 20–25 Juni. Karena tanggal dan rentang dapat berbeda menurut komunitas/daerah dan sumber, tanggal_lunar diisi null; rentang Gregorian bukan tanggal lunar baku.",
+      "catatan": "Sumber dokumentasi warisan budaya untuk Tacheng menyebut waktu tradisional pada musim semi saat pekerjaan membajak, yang kemudian bergeser ke pertengahan hingga akhir Juni karena perubahan iklim. Catatan proyek untuk bentuk lain menyebut perayaan pada 20–25 Juni. Karena tanggal dan rentang dapat berbeda menurut komunitas/daerah dan sumber, tanggal_lunar diisi null; rentang Gregorian bukan tanggal lunar baku. Batas cakupan kurasi: festival agraris Tatar; bedakan jadwal/bentuk Tacheng dan Qitai.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《塔塔尔族撒班节》 https://www.ihchina.cn/project_details/15102.html ; https://www.ihchina.cn/project_details/15103.html",
@@ -2059,7 +2059,7 @@
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi ini dilakukan dalam konteks perayaan 春节, tetapi sumber utama tidak menetapkan satu tanggal lunar tunggal untuk pertunjukan 春官送福; tanggal_lunar diisi null. Persebaran yang terdokumentasi meliputi Xiji, Longde, Pengyang, dan sebagian wilayah Yuanzhou di Kota Guyuan, Ningxia. Jangan menganggap seluruh bentuk syair atau jadwalnya seragam di semua desa.",
+      "catatan": "Tradisi ini dilakukan dalam konteks perayaan 春节, tetapi sumber utama tidak menetapkan satu tanggal lunar tunggal untuk pertunjukan 春官送福; tanggal_lunar diisi null. Persebaran yang terdokumentasi meliputi Xiji, Longde, Pengyang, dan sebagian wilayah Yuanzhou di Kota Guyuan, Ningxia. Jangan menganggap seluruh bentuk syair atau jadwalnya seragam di semua desa. STATUS UNSUR FESTIVAL, BUKAN FESTIVAL MANDIRI. Tampilkan sebagai tradisi syair/pertunjukan dalam konteks 春节.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《春节（六盘山区春官送福）》 https://www.ihchina.cn/project_details/23861.html",
@@ -2138,7 +2138,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian tradisi berlangsung dari 腊月二十三 hingga 二月初二, sekitar 40 hari, sehingga tidak memiliki satu tanggal-hari tunggal; tanggal_lunar diisi null. Tahapan penting meliputi pemilihan 灯官 pada 腊月二十三, kegiatan puncak 正月十四至十六, dan penutupan pada 二月初二. Wilayah yang dimaksud adalah 下董寨村 dan komunitas sekitarnya di 娘子关镇, 平定县, 山西省.",
+      "catatan": "Rangkaian tradisi berlangsung dari 腊月二十三 hingga 二月初二, sekitar 40 hari, sehingga tidak memiliki satu tanggal-hari tunggal; tanggal_lunar diisi null. Tahapan penting meliputi pemilihan 灯官 pada 腊月二十三, kegiatan puncak 正月十四至十六, dan penutupan pada 二月初二. Wilayah yang dimaksud adalah 下董寨村 dan komunitas sekitarnya di 娘子关镇, 平定县, 山西省. Batas cakupan kurasi: rangkaian komunal sekitar 40 hari di 下董寨 dan komunitas sekitar; pertahankan batas lokal dan tahapan kalender.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《春节（娘子关跑马排春节习俗）》 https://www.ihchina.cn/art/detail/id/23859.html",
@@ -2217,7 +2217,7 @@
         "nasihat_hidup"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber resmi menyebut tradisi 旺火 berlangsung selama periode 春节 dan 元宵节, tetapi tidak menetapkan satu hari lunar khusus untuk bentuk tradisi secara keseluruhan; tanggal_lunar diisi null. Tradisi ini terdokumentasi di 怀仁县 (kini 怀仁市), 山西省. Makna keberuntungan dan kemakmuran ditulis sebagai kepercayaan budaya masyarakat, bukan klaim sebab-akibat faktual.",
+      "catatan": "Sumber resmi menyebut tradisi 旺火 berlangsung selama periode 春节 dan 元宵节, tetapi tidak menetapkan satu hari lunar khusus untuk bentuk tradisi secara keseluruhan; tanggal_lunar diisi null. Tradisi ini terdokumentasi di 怀仁县 (kini 怀仁市), 山西省. Makna keberuntungan dan kemakmuran ditulis sebagai kepercayaan budaya masyarakat, bukan klaim sebab-akibat faktual. Batas cakupan kurasi: tradisi 旺火 dalam 春节/元宵节 dengan partisipasi publik; makna keberuntungan dinyatakan sebagai kepercayaan lokal.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《春节（怀仁旺火习俗）》 https://www.ihchina.cn/project_details/14905.html",
@@ -2296,7 +2296,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Persiapan dimulai pada 正月十二, lampion dan tiang dipasang pada 正月十四, sedangkan acara inti 拜灯山 berlangsung pada malam 正月十五. Karena tanggal inti jelas ditetapkan pada kalender lunar Tiongkok, tanggal_lunar = 正月十五. Lokasi khusus yang terdokumentasi adalah 上苏庄村, 宋家庄镇, 蔚县, 河北省.",
+      "catatan": "Persiapan dimulai pada 正月十二, lampion dan tiang dipasang pada 正月十四, sedangkan acara inti 拜灯山 berlangsung pada malam 正月十五. Karena tanggal inti jelas ditetapkan pada kalender lunar Tiongkok, tanggal_lunar = 正月十五. Lokasi khusus yang terdokumentasi adalah 上苏庄村, 宋家庄镇, 蔚县, 河北省. Batas cakupan kurasi: prosesi/perayaan lampion lokal di 上苏庄村; jangan digeneralisasi ke seluruh Hebei.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（蔚县拜灯山习俗）》 https://www.ihchina.cn/project_details/15072.html",
@@ -2379,7 +2379,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival berlangsung pada 七月半, yakni tanggal 十五 bulan ketujuh kalender lunar Tiongkok; tanggal_lunar diisi 七月十五. Tradisi ini berkembang di 资源镇、中峰乡、梅溪乡, 资源县, 桂林市, 广西壮族自治区. Penjelasan mengenai arwah, perlindungan, dan keberuntungan merupakan makna kepercayaan masyarakat, bukan klaim faktual.",
+      "catatan": "Festival berlangsung pada 七月半, yakni tanggal 十五 bulan ketujuh kalender lunar Tiongkok; tanggal_lunar diisi 七月十五. Tradisi ini berkembang di 资源镇、中峰乡、梅溪乡, 资源县, 桂林市, 广西壮族自治区. Penjelasan mengenai arwah, perlindungan, dan keberuntungan merupakan makna kepercayaan masyarakat, bukan klaim faktual. Batas cakupan kurasi: festival lokal Ziyuan dalam konteks 中元节, dengan penghormatan kepada korban sungai dan pelepasan lampion komunal.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《中元节（资源河灯节）》 https://www.ihchina.cn/Article/Index/detail?id=15278",
@@ -2458,7 +2458,7 @@
         "kesehatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Kegiatan utama 跑黄河 berlangsung 正月十四、十五、十六, bukan satu hari lunar tunggal; tanggal_lunar diisi null. Persiapan formasi dimulai 正月初八. Tradisi ini terutama terdokumentasi di 朱碌科镇 dan wilayah Jianping, Chaoyang, Liaoning, serta beberapa wilayah sekitarnya di Liaoxi dan Mongolia Dalam bagian timur. Harapan akan keselamatan, kesehatan, dan keturunan ditulis sebagai makna/kepercayaan masyarakat, bukan klaim faktual.",
+      "catatan": "Kegiatan utama 跑黄河 berlangsung 正月十四、十五、十六, bukan satu hari lunar tunggal; tanggal_lunar diisi null. Persiapan formasi dimulai 正月初八. Tradisi ini terutama terdokumentasi di 朱碌科镇 dan wilayah Jianping, Chaoyang, Liaoning, serta beberapa wilayah sekitarnya di Liaoxi dan Mongolia Dalam bagian timur. Harapan akan keselamatan, kesehatan, dan keturunan ditulis sebagai makna/kepercayaan masyarakat, bukan klaim faktual. Batas cakupan kurasi: perayaan Yuanxiao; batasi ciri formasi lampion pada Zhuluke/Jianping.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（辽西朱碌科黄河阵）》 https://www.ihchina.cn/art/detail/id/23871.html",
@@ -2541,7 +2541,7 @@
         "usaha_ketekunan"
       ],
       "tingkat": "menengah",
-      "catatan": "Pertunjukan resmi diadakan setiap 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Wilayah utama yang terdokumentasi adalah 大店子村 dan daerah sekitarnya di 火斗山乡, 滦平县, 河北省. Tradisi ini melibatkan percikan api; uraian ini bersifat dokumenter dan bukan petunjuk untuk membuat atau melakukan pertunjukan.",
+      "catatan": "Pertunjukan resmi diadakan setiap 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Wilayah utama yang terdokumentasi adalah 大店子村 dan daerah sekitarnya di 火斗山乡, 滦平县, 河北省. Tradisi ini melibatkan percikan api; uraian ini bersifat dokumenter dan bukan petunjuk untuk membuat atau melakukan pertunjukan. STATUS UNSUR FESTIVAL, BUKAN FESTIVAL MANDIRI. Tampilkan sebagai pertunjukan rakyat pada 元宵节; jangan mengubah uraian menjadi petunjuk teknis.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（抡花）》 https://www.ihchina.cn/project_details/15084.html",
@@ -2620,7 +2620,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi ini dilakukan pada 元宵节, yaitu 正月十五; tanggal_lunar ditulis 正月十五. Lokasi yang terdokumentasi adalah 上坂村曹家自然村, 罗亭镇, 湾里区, 南昌市, 江西省. Kisah Guan Yu dari 《三国演义》 harus dipahami sebagai narasi tradisional yang dikaitkan dengan penamaan, bukan sejarah faktual.",
+      "catatan": "Tradisi ini dilakukan pada 元宵节, yaitu 正月十五; tanggal_lunar ditulis 正月十五. Lokasi yang terdokumentasi adalah 上坂村曹家自然村, 罗亭镇, 湾里区, 南昌市, 江西省. Kisah Guan Yu dari 《三国演义》 harus dipahami sebagai narasi tradisional yang dikaitkan dengan penamaan, bukan sejarah faktual. Batas cakupan kurasi: tradisi 板凳龙 komunal yang mengunjungi rumah pada Yuanxiao. Kisah Guan Yu dari 《三国演义》 adalah narasi penamaan.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（上坂关公灯）》 https://www.ihchina.cn/project_details/15082.html",
@@ -2699,7 +2699,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi ini merupakan bagian dari perayaan 元宵节 yang berpusat pada malam 正月十五; tanggal_lunar ditetapkan 正月十五. Sumber utama mengidentifikasi persebaran terutama di 毛卜喇村, 红山窑乡, 永昌县, 甘肃省. Angka 361 tiang dan simbolisasi 360 hari merupakan penjelasan yang tercantum dalam dokumentasi resmi; simbolisme tersebut tidak disamakan dengan hitungan kalender modern.",
+      "catatan": "Tradisi ini merupakan bagian dari perayaan 元宵节 yang berpusat pada malam 正月十五; tanggal_lunar ditetapkan 正月十五. Sumber utama mengidentifikasi persebaran terutama di 毛卜喇村, 红山窑乡, 永昌县, 甘肃省. Angka 361 tiang dan simbolisasi 360 hari merupakan penjelasan yang tercantum dalam dokumentasi resmi; simbolisme tersebut tidak disamakan dengan hitungan kalender modern. Batas cakupan kurasi: tradisi lampion/prosesi publik Yuanxiao; batasi pada 毛卜喇村 dan jelaskan simbol sesuai makna tradisional.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（永昌县卍字灯俗）》 https://www.ihchina.cn/project_details/15079.html",
@@ -2782,7 +2782,7 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian 数宫灯 dimulai 正月十三 dan berlangsung tiga hari; tanggal_lunar diisi null karena kegiatan mencakup beberapa hari, bukan hanya satu tanggal. Puncak ritual berlangsung pada tengah malam Festival Lentera, 正月十五. Lokasi yang terdokumentasi adalah 晋江市东石镇 di 福建省 dan 东石乡 di 嘉义县, 台湾. Uraian mengenai harapan keturunan dan keberuntungan merupakan makna kepercayaan tradisional.",
+      "catatan": "Rangkaian 数宫灯 dimulai 正月十三 dan berlangsung tiga hari; tanggal_lunar diisi null karena kegiatan mencakup beberapa hari, bukan hanya satu tanggal. Puncak ritual berlangsung pada tengah malam Festival Lentera, 正月十五. Lokasi yang terdokumentasi adalah 晋江市东石镇 di 福建省 dan 东石乡 di 嘉义县, 台湾. Uraian mengenai harapan keturunan dan keberuntungan merupakan makna kepercayaan tradisional. Batas cakupan kurasi: tradisi lampion lintas komunitas Dongshi; jelaskan lokasi Fujian dan Taiwan serta urutan beberapa hari secara terpisah.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（闽台东石灯俗）》 https://www.ihchina.cn/project_details/15077.html",
@@ -2865,7 +2865,7 @@
         "bahasa_permainan_kata"
       ],
       "tingkat": "menengah",
-      "catatan": "Perayaan utama berlangsung pada 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Rangkaian kegiatan dapat dimulai sebelum malam puncak dan berbeda antarlingkungan di Quanzhou. Sumber resmi mencatat 元宵丸 dan 润饼菜 dalam konteks adat setempat; keduanya dimasukkan sebagai hidangan yang disebut sumber, bukan diasumsikan mewakili seluruh Fujian.",
+      "catatan": "Perayaan utama berlangsung pada 正月十五, sehingga tanggal_lunar ditetapkan 正月十五. Rangkaian kegiatan dapat dimulai sebelum malam puncak dan berbeda antarlingkungan di Quanzhou. Sumber resmi mencatat 元宵丸 dan 润饼菜 dalam konteks adat setempat; keduanya dimasukkan sebagai hidangan yang disebut sumber, bukan diasumsikan mewakili seluruh Fujian. Batas cakupan kurasi: rangkaian festival publik dengan beberapa kegiatan komunitas; jangan gambarkan sebagai satu pertunjukan tunggal yang seragam.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《元宵节（泉州闹元宵习俗）》 https://www.ihchina.cn/project_details/15076.html",
@@ -2961,7 +2961,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi inti berlangsung 七月初七, sehingga tanggal_lunar ditetapkan 七月初七. Praktik terdokumentasi di kawasan lembah 汉江、天河 dan 金钱河 di Kabupaten Yunxi, Hubei. Keterangan tentang hubungan天河 dengan tradisi Jepang atau 万叶集 merupakan hipotesis yang dikutip oleh sumber, bukan fakta asal-usul yang telah terbukti.",
+      "catatan": "Tradisi inti berlangsung 七月初七, sehingga tanggal_lunar ditetapkan 七月初七. Praktik terdokumentasi di kawasan lembah 汉江、天河 dan 金钱河 di Kabupaten Yunxi, Hubei. Keterangan tentang hubungan天河 dengan tradisi Jepang atau 万叶集 merupakan hipotesis yang dikutip oleh sumber, bukan fakta asal-usul yang telah terbukti. Batas cakupan kurasi: tradisi Qixi komunal dengan ritual 请、问、送. Hipotesis hubungan sejarah/antarnegara tidak boleh ditulis sebagai fakta.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《七夕节（郧西七夕）》 https://www.ihchina.cn/project_details/14930.html",
@@ -3044,7 +3044,7 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal_lunar wajib null karena perayaan ditentukan oleh istilah matahari 霜降, bukan hari tetap kalender lunar Tiongkok. Di Tiandeng, Daxin, Debao, Jingxi, dan Napo, kegiatan berlangsung dalam sembilan hari setelah 霜降; karena itu tanggal Masehi bergeser dari tahun ke tahun. Kisaran kalendernya umumnya akhir Oktober hingga awal November, tetapi tanggal tahunan harus dihitung dari kalender jieqi tahun terkait.",
+      "catatan": "Tanggal_lunar wajib null karena perayaan ditentukan oleh istilah matahari 霜降, bukan hari tetap kalender lunar Tiongkok. Di Tiandeng, Daxin, Debao, Jingxi, dan Napo, kegiatan berlangsung dalam sembilan hari setelah 霜降; karena itu tanggal Masehi bergeser dari tahun ke tahun. Kisaran kalendernya umumnya akhir Oktober hingga awal November, tetapi tanggal tahunan harus dihitung dari kalender jieqi tahun terkait. Batas cakupan kurasi: perayaan komunal Zhuang setelah jieqi 霜降; tanggal mengikuti kalender matahari dan wilayah.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《农历二十四节气（壮族霜降节）》 https://www.ihchina.cn/project_details/15066.html",
@@ -3127,7 +3127,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal_lunar null karena 清明节 ditentukan oleh istilah matahari 清明, bukan tanggal lunar tetap. Secara umum Qingming jatuh sekitar 4–6 April; tanggal tepat berubah menurut tahun. Di kawasan Maoshan, persiapan dan kegiatan perahu desa dapat dimulai dalam sepuluh hari sebelum Qingming, sedangkan ritual utama berlangsung pada hari Qingming. Jangan menyamakan tradisi ini dengan 溱潼会船.",
+      "catatan": "Tanggal_lunar null karena 清明节 ditentukan oleh istilah matahari 清明, bukan tanggal lunar tetap. Secara umum Qingming jatuh sekitar 4–6 April; tanggal tepat berubah menurut tahun. Di kawasan Maoshan, persiapan dan kegiatan perahu desa dapat dimulai dalam sepuluh hari sebelum Qingming, sedangkan ritual utama berlangsung pada hari Qingming. Jangan menyamakan tradisi ini dengan 溱潼会船. Batas cakupan kurasi: pertemuan perahu dan penghormatan komunal dalam konteks Qingming; bedakan dari 溱潼会船.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《清明节（茅山会船）》 https://www.ihchina.cn/project_details/14910/",
@@ -3210,7 +3210,7 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival ditetapkan pada 腊月初八, sehingga tanggal_lunar ditulis 腊月初八. Entri ini secara khusus mendokumentasikan praktik di Kuil Lingyin, Hangzhou, bukan seluruh variasi Festival Laba di Tiongkok. Sumber menyebut pembagian bubur skala besar, relawan, sebelas tahap memasak, dan proses sekitar dua setengah jam.",
+      "catatan": "Festival ditetapkan pada 腊月初八, sehingga tanggal_lunar ditulis 腊月初八. Entri ini secara khusus mendokumentasikan praktik di Kuil Lingyin, Hangzhou, bukan seluruh variasi Festival Laba di Tiongkok. Sumber menyebut pembagian bubur skala besar, relawan, sebelas tahap memasak, dan proses sekitar dua setengah jam. Batas cakupan kurasi: praktik Laba publik yang berpusat pada Kuil Lingyin dan pembagian bubur; bukan semua variasi Laba.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《腊八节习俗》 https://www.ihchina.cn/art/detail/id/23622.html",
@@ -3300,7 +3300,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal utama mengikuti hari kelima bulan kelima kalender lunar, yaitu 五月初五. Sumber resmi menyebut kegiatan mendayung dimulai pada hari utama dan biasanya berlanjut lima sampai tujuh hari. 粽子 disebut sebagai makanan umum Festival Duanwu dalam uraian sumber, tetapi tidak diklaim sebagai makanan khas eksklusif Luodian.",
+      "catatan": "Tanggal utama mengikuti hari kelima bulan kelima kalender lunar, yaitu 五月初五. Sumber resmi menyebut kegiatan mendayung dimulai pada hari utama dan biasanya berlanjut lima sampai tujuh hari. 粽子 disebut sebagai makanan umum Festival Duanwu dalam uraian sumber, tetapi tidak diklaim sebagai makanan khas eksklusif Luodian. Batas cakupan kurasi: lomba/persembahan perahu naga komunal beberapa hari di Luodian; jelaskan pemulihan setelah sempat terhenti.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《端午节（罗店划龙船习俗）》 https://www.ihchina.cn/project_details/14917.html",
@@ -3390,7 +3390,7 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi ini berlangsung pada 五月初五, hari kelima bulan kelima kalender lunar. Sumber menyebut pada hari itu pula keluarga Anhai melakukan 煎饦补天, mengikat 粽子, dan memasang 松艾 di pintu. Jangan menganggap semua kegiatan tersebut eksklusif bagi Anhai tanpa pembanding sumber lain.",
+      "catatan": "Tradisi ini berlangsung pada 五月初五, hari kelima bulan kelima kalender lunar. Sumber menyebut pada hari itu pula keluarga Anhai melakukan 煎饦补天, mengikat 粽子, dan memasang 松艾 di pintu. Jangan menganggap semua kegiatan tersebut eksklusif bagi Anhai tanpa pembanding sumber lain. Batas cakupan kurasi: prosesi/ritual publik Anhai dalam konteks Duanwu; batasi pada komunitas Anhai.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《端午节（安海嗦啰嗹习俗）》 https://www.ihchina.cn/project_details/14919.html",
@@ -3490,7 +3490,7 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain.",
+      "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain. Batas cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》 https://www.ihchina.cn/project_details/14937.html",
@@ -3602,7 +3602,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Ritual utama umumnya berlangsung pada bulan pertama atau kedua kalender lunar, tetapi waktu dapat dipindahkan ke bulan lain sesuai kegiatan produksi, kehidupan masyarakat, atau peristiwa penting. Karena itu tanggal_lunar dibiarkan null dan tidak boleh dipatok pada satu hari tertentu. Sumber utama tidak menyebut makanan festival tertentu; makanan_khas dikosongkan.",
+      "catatan": "Ritual utama umumnya berlangsung pada bulan pertama atau kedua kalender lunar, tetapi waktu dapat dipindahkan ke bulan lain sesuai kegiatan produksi, kehidupan masyarakat, atau peristiwa penting. Karena itu tanggal_lunar dibiarkan null dan tidak boleh dipatok pada satu hari tertentu. Sumber utama tidak menyebut makanan festival tertentu; makanan_khas dikosongkan. Batas cakupan kurasi: festival leluhur komunal Dong; jelaskan variasi bulan, desa dan peran peserta/gender menurut lokasi.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《侗族萨玛节》 https://www.ihchina.cn/project_details/14968/",
@@ -3684,7 +3684,7 @@
         "usaha_ketekunan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi ini ditampilkan pada perayaan 元宵节, yang jatuh pada 正月十五. Sumber resmi yang dirujuk menjelaskan bahan dan proses kerajinan, tetapi tidak menyebut hidangan khas khusus Nanzhuang untuk kegiatan ini; karena itu makanan_khas dikosongkan.",
+      "catatan": "Tradisi ini ditampilkan pada perayaan 元宵节, yang jatuh pada 正月十五. Sumber resmi yang dirujuk menjelaskan bahan dan proses kerajinan, tetapi tidak menyebut hidangan khas khusus Nanzhuang untuk kegiatan ini; karena itu makanan_khas dikosongkan. STATUS UNSUR FESTIVAL, BUKAN FESTIVAL MANDIRI. Tampilkan sebagai tradisi 架火 yang menjadi bagian perayaan 元宵节; jangan menjadikan teknik kerajinan sebagai objek festival.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《民间社火（南庄无根架火）》 https://www.ihchina.cn/project_details/15027/",
@@ -3767,7 +3767,7 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal utama 四月十四. Pekan kuil biasanya berlangsung tiga hari. Sumber menyebut 天医院 sebagai bagian kegiatan, tetapi tidak merinci metode atau cakupan layanan medis.",
+      "catatan": "Tanggal utama 四月十四. Pekan kuil biasanya berlangsung tiga hari. Sumber menyebut 天医院 sebagai bagian kegiatan, tetapi tidak merinci metode atau cakupan layanan medis. Batas cakupan kurasi: pekan kuil publik tiga hari di Suzhou; hari utama 四月十四. Jangan melebihkan rincian kegiatan di luar sumber.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《庙会（苏州轧神仙庙会）》 https://www.ihchina.cn/project_details/15138.html",
@@ -3850,7 +3850,7 @@
         "uang"
       ],
       "tingkat": "menengah",
-      "catatan": "Memiliki dua tanggal tahunan: 春社 pada 正月十五 dan 秋社 pada 十月十五. Karena satu entri mencakup dua periode, tanggal_lunar diisi null. Sumber mencatat perdagangan teh dan obat-obatan, tetapi tidak merinci makanan khas.",
+      "catatan": "Memiliki dua tanggal tahunan: 春社 pada 正月十五 dan 秋社 pada 十月十五. Karena satu entri mencakup dua periode, tanggal_lunar diisi null. Sumber mencatat perdagangan teh dan obat-obatan, tetapi tidak merinci makanan khas. Batas cakupan kurasi: dua pekan kuil/pasar tahunan 春社 dan 秋社; jangan satukan tanggal atau kegiatannya.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《庙会（赶茶场）》 https://www.ihchina.cn/project_details/15123.html",
@@ -3933,7 +3933,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Hari utama 三月初三. Sumber juga mencatat kegiatan terkait pada 正月初一至十五, setiap 初一 dan 十五, 二月十五, 八月十五, serta 九月初九. Tanggal tambahan adalah kalender kegiatan kuil, bukan tanggal utama 北帝诞.",
+      "catatan": "Hari utama 三月初三. Sumber juga mencatat kegiatan terkait pada 正月初一至十五, setiap 初一 dan 十五, 二月十五, 八月十五, serta 九月初九. Tanggal tambahan adalah kalender kegiatan kuil, bukan tanggal utama 北帝诞. Batas cakupan kurasi: pekan kuil publik dengan hari utama 北帝诞; bedakan tanggal kegiatan kuil lain.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《庙会（佛山祖庙庙会）》 https://www.ihchina.cn/project_details/15127.html",
@@ -4016,7 +4016,7 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Dua rentang waktu: 腊月二十三至次年三月十六 dan 九月初一至九月初十. Karena ada dua periode dan satu rentang lintas tahun, tanggal_lunar diisi null. Dua puncak utama disebut 三月初三 dan 九月初九.",
+      "catatan": "Dua rentang waktu: 腊月二十三至次年三月十六 dan 九月初一至九月初十. Karena ada dua periode dan satu rentang lintas tahun, tanggal_lunar diisi null. Dua puncak utama disebut 三月初三 dan 九月初九. Batas cakupan kurasi: dua periode pekan kuil/ziarah Wudang; bedakan tanggal puncak dari rentang kegiatan.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《庙会（武当山庙会）》 https://www.ihchina.cn/project_details/15125",
@@ -4099,7 +4099,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber hanya menyebut pekan kuil diadakan pada musim semi atau musim gugur; tidak ada hari atau bulan lunar tertentu. Tanggal_lunar diisi null dan tidak diganti dengan tanggal perayaan Guan Yu dari daerah lain.",
+      "catatan": "Sumber hanya menyebut pekan kuil diadakan pada musim semi atau musim gugur; tidak ada hari atau bulan lunar tertentu. Tanggal_lunar diisi null dan tidak diganti dengan tanggal perayaan Guan Yu dari daerah lain. Batas cakupan kurasi: pekan kuil berkala musim semi/gugur dengan ritual, pertunjukan dan pasar; sumber tidak menetapkan tanggal lunar tetap.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《庙会（当阳关陵庙会）》 https://www.ihchina.cn/project_details/15135/",
@@ -4182,7 +4182,7 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang ditetapkan adalah sekitar 五月十五; pelaksanaan modern berlangsung empat tahunan sejak 1997 dan lokasi penyelenggaraan bergilir di komunitas Hezhe. Sumber menyebut 塔尔卡 sebagai makanan yang disantap peserta, tetapi tidak menjelaskan komposisi atau padanan yang cukup untuk menguraikannya lebih jauh.",
+      "catatan": "Tanggal yang ditetapkan adalah sekitar 五月十五; pelaksanaan modern berlangsung empat tahunan sejak 1997 dan lokasi penyelenggaraan bergilir di komunitas Hezhe. Sumber menyebut 塔尔卡 sebagai makanan yang disantap peserta, tetapi tidak menjelaskan komposisi atau padanan yang cukup untuk menguraikannya lebih jauh. Batas cakupan kurasi: pertemuan budaya/olahraga Hezhe modern yang diwariskan secara periodik empat tahunan; jangan menyebut format modern tidak berubah sejak zaman kuno.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《赫哲族乌日贡大会》 https://www.ihchina.cn/project_details/23619/",
@@ -4265,7 +4265,7 @@
         "persahabatan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal utama 六月十三, berlangsung lima hari setiap tahun. Istilah 花儿 digunakan untuk tradisi nyanyian rakyat yang tersebar di beberapa provinsi dan komunitas; entri ini khusus membahas pertemuan Danma di Huzhu, bukan seluruh tradisi Hua’er.",
+      "catatan": "Tanggal utama 六月十三, berlangsung lima hari setiap tahun. Istilah 花儿 digunakan untuk tradisi nyanyian rakyat yang tersebar di beberapa provinsi dan komunitas; entri ini khusus membahas pertemuan Danma di Huzhu, bukan seluruh tradisi Hua’er. Batas cakupan kurasi: pertemuan rakyat lima hari dengan nyanyian, opera dan perdagangan; fokus pada bentuk Danma, bukan semua genre 花儿.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《花儿（丹麻土族花儿会）》 https://www.ihchina.cn/project_details/20074",
@@ -4348,7 +4348,7 @@
         "moral"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal utama 七月十五 dan rangkaian berlangsung lima hari. Tradisi ini mengambil tempat pada Festival Zhongyuan, tetapi jangan disamakan dengan seluruh praktik Zhongyuan di Tiongkok: ciri khusus Ningcun adalah prosesi Tang He dan penghormatan kepada korban gangguan bajak laut di pesisir.",
+      "catatan": "Tanggal utama 七月十五 dan rangkaian berlangsung lima hari. Tradisi ini mengambil tempat pada Festival Zhongyuan, tetapi jangan disamakan dengan seluruh praktik Zhongyuan di Tiongkok: ciri khusus Ningcun adalah prosesi Tang He dan penghormatan kepada korban gangguan bajak laut di pesisir. Batas cakupan kurasi: kegiatan komunal lima hari pada 中元节, dengan prosesi 汤和出巡, penghormatan kepada korban, penyambutan warga dan seni rakyat.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《民间信俗（汤和信俗）》 https://www.ihchina.cn/project_details/15146",
@@ -4926,7 +4926,7 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal menurut sumber adalah 农历六月十四至十六, selama tiga hari. 花儿 (Hua’er) adalah genre nyanyian rakyat yang dalam dokumentasi sumber dibedakan dari 宴席曲 (lagu jamuan/lagu rumah); istilah 野曲 juga digunakan untuk menyebut nyanyian yang dilantunkan di luar lingkungan rumah atau jamuan. Entri ini khusus pada pertemuan di Kuil Qutan, bukan uraian menyeluruh semua 花儿会 di Qinghai atau wilayah lain.",
+      "catatan": "Tanggal menurut sumber adalah 农历六月十四至十六, selama tiga hari. 花儿 (Hua’er) adalah genre nyanyian rakyat yang dalam dokumentasi sumber dibedakan dari 宴席曲 (lagu jamuan/lagu rumah); istilah 野曲 juga digunakan untuk menyebut nyanyian yang dilantunkan di luar lingkungan rumah atau jamuan. Entri ini khusus pada pertemuan di Kuil Qutan, bukan uraian menyeluruh semua 花儿会 di Qinghai atau wilayah lain. Batas cakupan kurasi: pertemuan nyanyian tiga hari sekaligus pekan kuil Qutan. Tonjolkan bentuk pertemuan/festival; jangan mengklaim genre 花儿 sendiri sebagai festival.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
       "sumber_ref": "中国非物质文化遗产网《花儿（瞿昙寺花儿会）》 https://www.ihchina.cn/project_details/12439.html",
