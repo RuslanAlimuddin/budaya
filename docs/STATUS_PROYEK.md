@@ -185,3 +185,10 @@ Batch awal dibuat dengan prompt v1.1 MODE ISI, masing-masing lima entri dari daf
 - Perlakuan hasil review: 20 kembali ke PERTAHANKAN; 29 tetap di luar FT; 8 duplikat/relasi tidak dirilis terpisah; FT-254 ditahan.
 - Manifest tetap menyimpan status keputusan awal register KELUARKAN sementara untuk jejak audit, sedangkan proposed_action dan source_record_review merekam hasil pemeriksaan aktual.
 - Tidak ada batch historis, prompt resmi, master registry, atau branch main diubah. Belum ada keluaran kurasi baru yang dibuat.
+
+
+### Usulan patch editorial FT — 2026-12-21
+- Dokumen baru: `FT/USULAN_PATCH_KURASI_FT_92_ENTRI.md`, berisi instruksi editorial per ID untuk 92 entri yang sudah melalui review (31 bersyarat, 20 dikembalikan, 41 sementara).
+- Tiga entri dari kelompok bersyarat tetap ditahan (FT-109, FT-115, FT-256); FT-254 juga tetap ditahan dari rekonsiliasi 58 entri, di luar cakupan 92. FT-232 tidak dirilis sebagai festival generik. FT-376, FT-382, FT-395 hanya dipertahankan sebagai unsur festival induk.
+- Proposal belum diterapkan. Batch historis tetap arsip, 29 entri tetap di luar FT, 8 relasi/duplikat tidak dirilis terpisah. Belum ada keluaran data kurasi final.
+- Tahap berikutnya menunggu persetujuan pengguna terhadap arah patch editorial; setelah itu baru disusun keluaran kurasi baru beserta diff dan validasi.
