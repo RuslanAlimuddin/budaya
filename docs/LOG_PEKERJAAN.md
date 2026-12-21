@@ -1403,3 +1403,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-120 仡佬族拜树节: hasil review bersyarat terdahulu direkonsiliasi. 正月十四 merupakan penghormatan tingkat rumah tangga; 八月十五 merupakan pertemuan klan di 祖宗树. Kandidat membatasi cakupan FT pada bentuk komunal/klan dan tidak menggabungkan keduanya sebagai satu ritual seragam.
 - Tidak ada perubahan pada JSON kandidat dalam tahap ini karena koreksi FT-116 dan FT-120 sudah tercermin dan FT-117–119 tidak memerlukan patch editorial. Manifest, README, LOG, dan STATUS diperbarui. Total kandidat aktif tetap 421.
 - Pemeriksaan sumber bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## Review sumber per ID — pembaruan 2026-12-21 (FT-121–125)
+- FT-121 佤族新火节: dipertahankan. NEAC mendokumentasikan kegiatan komunal pembaruan api, pengambilan api dari gunung keramat, dan pembagian api ke rumah tangga. Rentang waktu bulan kedua belas kalender lunar atau bulan pertama tahun berikutnya dipertahankan tanpa dipaksakan menjadi satu tanggal.
+- FT-122 佤族播种节: dipertahankan. NEAC mendukung waktu sekitar农历三月十五, pemilihan hari tanam oleh tetua, persembahan kepada谷魂, dimulainya penanaman, serta pertemuan warga pada malam hari.
+- FT-123 纳西族祭天节: tetap di luar FT sesuai hasil review sebelumnya. Bentuk yang ditinjau merupakan upacara Dongba/kelompok ritual desa, bukan satu festival publik yang dapat digeneralisasi; status di luar kandidat tidak berubah.
+- FT-124 纳西族棒棒会: dipertahankan. NEAC dan Dinas Kebudayaan dan Pariwisata Yunnan mendukung tanggal 正月十五, pasar alat pertanian/bibit/bunga, serta perkembangan lokasi dan bentuk pasar. Asal-usul memiliki beberapa versi lokal sehingga tidak dinyatakan sebagai satu kronologi pasti.
+- FT-125 彝族插花节: dipertahankan dengan cakupan dipersempit ke masyarakat Yi Tanhua, Dayao, pada农历二月初八. Sumber Pusat Perlindungan Warisan Budaya Takbenda Yunnan mendukung upacara dewa bunga, Bimo, pertemuan, musik dan tarian. Festival 马缨花节 di Bendantshan, Chuxiong, dibedakan sebagai penyelenggaraan lokal di lokasi lain.
+- JSON kandidat diperbarui pada FT-124 dan FT-125. Manifest, README, LOG, dan STATUS diperbarui. FT-121 dan FT-122 tidak memerlukan patch isi; FT-123 tetap di luar kandidat. Total kandidat aktif tetap 421.
+- Pemeriksaan bersifat terarah terhadap sumber dan cakupan, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
