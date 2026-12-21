@@ -1454,3 +1454,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-145 丫髻山庙会: catatan historis Ming/Qing dipisahkan dari jadwal kontemporer. Sumber pemerintah 2026 mencatat pelaksanaan lunar 4/1–18.
 - Kandidat part03 dan manifest diperbarui; status FT-141–145 dicatat setelah review. Register_decision serta batch historis tidak diubah.
 - Pemeriksaan ini terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-21 — Review sumber kandidat FT-146–150
+- FT-146 晋祠庙会: ICH nasional mengonfirmasi kegiatan mulai lunar 7/1, hari utama penghormatan 7/2, dan opera di 水镜台 selama lima hari sejak hari utama.
+- FT-147 上海龙华庙会: diperjelas pergeseran historis hari utama dari lunar 3/3 ke 3/15 pada masa Qing, terkait musim bunga persik; pelaksanaan umumnya sekitar Qingming.
+- FT-148 武当山庙会: dicatat perbedaan frekuensi antara ICH nasional (dua periode setiap tahun lunar) dan ICH Provinsi Hubei 2017 (dua periode setiap dua tahun). Kandidat tidak memutuskan salah satu tanpa bukti tambahan.
+- FT-149 秦淮灯会: periode tradisi春节至元宵节 dikonfirmasi; edisi 2026 berlangsung lunar 1/1–1/18 dan diperpanjang sampai 31 Maret.
+- FT-150 豫园灯会: pola tradisional lunar 1/1–1/18, 上灯日 1/13 dan 落灯日 1/18 dikonfirmasi; edisi 2026 berlangsung 36 hari dan mencakup enam zona.
+- Kandidat bagian 03 dan manifest diperbarui; register_decision serta batch historis tidak diubah. FT-146–150 dicatat telah ditinjau.
+- Pemeriksaan ini terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
