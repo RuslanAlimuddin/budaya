@@ -432,3 +432,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-128: nama diselaraskan menjadi珠拉格乃日（马奶节） dan ruang lingkup kalender dibatasi ke Hanggin Banner.
 - FT-129–130: tanggal kalender Tibet dan praktik komunal didukung sumber budaya/pemerintah.
 - Total kandidat aktif tetap 421.
+
+
+### Review sumber FT-131–135 — 2026-12-21
+- Selesai: pemeriksaan FT-131–135.
+- FT-131: ruang lingkup tradisi赛装节 dibatasi pada直苴村, Yongren.
+- FT-132: review lama direkonsiliasi; ritual sakral密枝林 tetap dibedakan dari festival publik desa.
+- FT-133: 百种节 dan农夫节 diperlakukan sebagai dua nama untuk tradisi yang sama.
+- FT-134: nama dikoreksi menjadi桑衎新年（桑衎比迈） dan variasi regional/tanggal diperjelas.
+- FT-135: tanggal dan praktik dibatasi pada komunitas Yi Qiu bei.
+- Total kandidat aktif tetap 421.
