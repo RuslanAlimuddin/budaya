@@ -182,20 +182,20 @@
       "asal_usul_legenda": "Legenda populer menyebut Yandi Shennong mencoba tanaman untuk mengenali khasiatnya dan membantu masyarakat. Kisah tersebut merupakan tradisi mitologis, bukan laporan medis yang terbukti.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Peserta melakukan penghormatan dan persembahan di kompleks makam.",
-          "daerah": "Makam Yandi, Yanling, Zhuzhou, Hunan"
+          "kegiatan": "Pemerintah dan pengelola menyelenggarakan 公祭 atau 告祭 sebagai bentuk penghormatan publik; jadwal mengikuti keputusan penyelenggara dan tidak diasumsikan berlangsung setiap tahun.",
+          "daerah": "Kompleks makam Yandi, Yanling, Zhuzhou, Hunan"
         },
         {
-          "kegiatan": "Ritual文祭 menggunakan pembacaan teks penghormatan.",
+          "kegiatan": "Upacara 文祭 mencakup pembacaan teks penghormatan dan tata persembahan.",
           "daerah": "Kompleks makam Yandi, Yanling"
         },
         {
-          "kegiatan": "Musik dan pertunjukan ritual menjadi bagian tata upacara setempat.",
+          "kegiatan": "Musik dan rangkaian ritual menjadi bagian dari tata upacara publik yang terdokumentasi.",
           "daerah": "Kompleks makam Yandi, Yanling"
         },
         {
-          "kegiatan": "Kegiatan peringatan publik diselenggarakan menurut keputusan pemerintah atau pengelola pada tahun terkait.",
-          "daerah": "Kabupaten Yanling, Hunan"
+          "kegiatan": "Praktik 民祭 oleh masyarakat dibedakan dari upacara resmi; bentuk dan waktunya mengikuti komunitas setempat.",
+          "daerah": "Komunitas masyarakat di Yanling, Hunan"
         }
       ],
       "makanan_khas": [
@@ -219,7 +219,7 @@
         }
       ],
       "makna_filosofis": "Upacara menghubungkan ingatan leluhur budaya dengan pertanian, pengobatan tradisional, dan rasa terima kasih kepada alam. Narasi asal-usul pertanian dan pengobatan tetap dikenali sebagai warisan mitologis.",
-      "variasi_daerah": "Entri ini membahas kompleks makam Yandi di Yanling, Hunan. Upacara penghormatan Yandi di lokasi lain tidak otomatis mengikuti tanggal atau tata ritual yang sama."
+      "variasi_daerah": "Entri ini terbatas pada penghormatan publik di kompleks makam Yandi, Yanling, Hunan. 公祭/告祭 merupakan kegiatan resmi yang jadwalnya ditentukan penyelenggara dan tidak boleh disebut selalu tahunan; 民祭 adalah praktik masyarakat yang dapat berbeda menurut komunitas. Upacara Yandi di lokasi lain tidak otomatis mengikuti tanggal atau tata ritual Yanling."
     },
     {
       "id": "FT-143",
