@@ -1324,3 +1324,12 @@ Kelima ID ditandai selesai direview. Pemeriksaan terarah, bukan verifikasi menye
 FT-071 恩施土家女儿会: ICH nasional dan penelitian mendukung akar tradisi赶场、相亲、对歌 serta tanggal tradisional lunar 七月十二; kandidat diperjelas pada tanggal dan membedakan praktik lokal dari festival modern. FT-072 祭敖包: review terdahulu direkonsiliasi; cakupan dan variasi waktu Xilingol tetap, tanpa patch baru. FT-073 沃其贝节: ICH nasional menyebut lunar 六月初八, sementara laman pemerintah Tacheng lama menyebut 8 Juni Masehi; konflik dicatat dan tanggal tidak diseragamkan. FT-074 老爷山花儿会: ICH nasional mendukung lunar 六月初六 dan sifatnya sebagai pertemuan nyanyian lintas etnis; tidak perlu patch. FT-075 莲花山花儿会: rentang utama lunar 六月初一至初六 dikonfirmasi; perbedaan penyebutan empat hari empat malam, enam hari, dan rangkaian di beberapa lokasi diperjelas.
 
 Perubahan kandidat hanya pada FT-071 dan FT-075. FT-072–074 tidak menerima perubahan JSON baru. Kelima ID ditandai selesai direview di manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+## 2026-12-21 — Review sumber FT-076–FT-080
+
+Review sumber FT-076–FT-080 — 2026-12-21
+
+FT-076 禾丰布依族六月六歌节: pemerintah Kaiyang mengonfirmasi tanggal lunar 六月初六 dan kegiatan祭神祭祖 serta doa agar tanaman terhindar dari kekeringan/banjir; contoh kalimat yang menyebut 'merayakan panen' diperbaiki menjadi doa agar panen melimpah. FT-077 苗族赶秋节: ICH nasional dan pemerintah Hunan mengonfirmasi perayaan pada 立秋, dengan 祭祖、迎宾、八人秋、苗鼓、山歌 dan kegiatan budaya; cakupan Xiangxi tetap dibatasi. FT-078 壮族蚂虫另节: ICH nasional mengonfirmasi tradisi katak di aliran Hongshui dan rangkaian ritual 正月初一–二月初二; karakter khusus 虫另 dibaca guǎi, sehingga pinyin yang salah dikoreksi dari mǎ chóng lìng menjadi mǎ guǎi pada judul dan kata kunci. FT-079 宾阳炮龙节: ICH nasional dan sumber pemerintah mengonfirmasi hari utama 正月十一 serta struktur游彩架、灯酒会、舞炮龙; kisah Di Qing dipertahankan sebagai legenda, bukan fakta sejarah. FT-080 渔民开洋谢洋节: ICH nasional mengonfirmasi dua bagian tradisi dan persebaran multi-lokasi; jadwal Xiangshan (开洋 三月十五–二十三; 谢洋 六月二十–二十三) dibedakan dari Daishan dan tradisi 谷雨 di Shandong. Nama lokasi 院夼村 diperbaiki, dan duplikasi batas cakupan dibersihkan.
+
+Perubahan kandidat diterapkan pada FT-076, FT-078, dan FT-080. FT-077 dan FT-079 tidak memerlukan patch baru. Kelima ID ditandai selesai direview pada manifest. Pemeriksaan terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
