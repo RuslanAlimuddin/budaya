@@ -2069,25 +2069,17 @@
       "asal_usul_legenda": "Tidak ditemukan satu legenda asal-usul khusus yang dapat dipastikan dari sumber utama; dokumentasi menjelaskan perkembangan tradisi dari peran 春官 dan kegiatan agraris serta perayaan rakyat.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "由扮装春官的艺人走村串户，表演春官词并向居民送祝福",
-          "daerah": "宁夏回族自治区固原市西吉县、隆德县、彭阳县及原州区部分乡镇"
+          "kegiatan": "Pada kegiatan 春节/社火, pelaku yang memerankan 春官 berkeliling desa dan menyampaikan 春官词 berupa ucapan selamat, harapan baik, dan nasihat.",
+          "daerah": "Sejumlah wilayah Pegunungan Liupan, terutama Xiji, Guyuan, Ningxia"
         },
         {
-          "kegiatan": "在春节社火活动中安排春官说唱，以方言吟诵押韵的四句七言春官词",
-          "daerah": "宁夏六盘山区，尤其是固原市西吉县"
-        },
-        {
-          "kegiatan": "整理、出版和传习《海原春官词》《西吉春官词》等地方口头文本",
-          "daerah": "宁夏回族自治区固原市及中卫市海原县"
-        },
-        {
-          "kegiatan": "在传统送春活动中传递二十四节气知识、农事提醒和礼仪道德劝诫",
-          "daerah": "宁夏南部六盘山区相关乡镇"
+          "kegiatan": "Syair 春官词 dilantunkan dengan dialek lokal sebagai bagian tradisi送春 dan perayaan Tahun Baru Imlek.",
+          "daerah": "Komunitas di Xiji, Longde, Pengyang, dan sebagian Yuanzhou; bentuk lokal bervariasi"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Tradisi ini menghubungkan pergantian musim dengan kehidupan sosial dan pertanian. Syair yang jenaka dan mudah diingat menjadi sarana berbagi harapan, menyampaikan pengetahuan praktis, serta menguatkan norma dan hubungan antarwarga.",
-      "variasi_daerah": "Tradisi tersebar di beberapa wilayah Pegunungan Liupan, tetapi dokumentasi resmi menonjolkan syair Xiji sebagai bentuk yang memiliki pengaruh luas. Isi syair memakai dialek dan dapat berbeda menurut desa serta pelaku. Tidak ada satu teks baku yang mewakili seluruh kawasan."
+      "variasi_daerah": "春官送福 dipertahankan sebagai tradisi syair dan pertunjukan yang menyertai 春节 di sejumlah wilayah Pegunungan Liupan, Ningxia, bukan festival mandiri. Syair memakai dialek dan dapat berbeda menurut desa serta pelaku; tidak ada satu teks baku yang mewakili seluruh kawasan."
     },
     {
       "id": "FT-377",
@@ -2551,25 +2543,17 @@
       "asal_usul_legenda": "Dokumentasi resmi mencatat kisah keluarga Liang yang memulai tradisi pada masa Kangxi. Kisah ini disajikan sebagai riwayat tradisi yang tercatat dalam berkas warisan budaya, bukan legenda supernatural yang diverifikasi secara independen.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "在正月十五举行抡花表演",
-          "daerah": "河北省承德市滦平县火斗山乡大店子村"
+          "kegiatan": "Pada 元宵节, pelaku tradisi 抡花 menampilkan pertunjukan percikan api di hadapan masyarakat.",
+          "daerah": "Desa Dadianzi, Kecamatan Huodoushan, Luanping, Chengde, Hebei"
         },
         {
-          "kegiatan": "按传统工艺准备锅铁碎片、木炭、花筒和花架等表演器具",
-          "daerah": "河北省滦平县大店子村"
-        },
-        {
-          "kegiatan": "由传承者掌握装填材料的层次与比例，并控制抡花时的节奏和速度",
-          "daerah": "河北省滦平县大店子村梁氏家族传承群体"
-        },
-        {
-          "kegiatan": "以火神祭祀和节庆表演延续祈愿风调雨顺、五谷丰登的地方传统",
-          "daerah": "河北省滦平县火斗山乡及周边地区"
+          "kegiatan": "Pertunjukan diselenggarakan sebagai bagian dari perayaan Festival Lentera dan tradisi penghormatan lokal kepada 火神.",
+          "daerah": "Desa Dadianzi dan komunitas setempat di Luanping"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Pertunjukan ini menggabungkan keterampilan teknis, ekspresi artistik, dan harapan masyarakat agraris. Pewarisan antargenerasi memperlihatkan bagaimana pengetahuan kerajinan dan ritual lokal dipertahankan melalui praktik bersama.",
-      "variasi_daerah": "Sumber resmi mengaitkan 抡花 secara khusus dengan Desa Dadianzi dan komunitas keluarga Liang di Luanping. Ia bukan nama umum bagi semua pertunjukan api pada Festival Lentera di Hebei."
+      "variasi_daerah": "抡花 dipertahankan hanya sebagai pertunjukan rakyat penyerta 元宵节 di Desa Dadianzi dan komunitas keluarga Liang di Luanping. Ia bukan festival mandiri dan tidak mewakili semua pertunjukan api pada Festival Lentera di Hebei."
     },
     {
       "id": "FT-383",
@@ -3694,29 +3678,17 @@
       "asal_usul_legenda": "Menurut cerita yang dikutip situs resmi, setelah Zhu Yuanzhang naik takhta, perayaan besar diumumkan; dua bersaudara Lü Fu dan Lü Gui yang tinggal di Nanzhuang kemudian memadukan seni dari Jiangnan dengan tradisi lokal. Cerita ini disajikan sebagai versi asal-usul yang dituturkan, bukan sebagai kepastian dokumenter untuk setiap detail.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "设计整体图案，并对架火各部分进行雕刻和彩绘",
-          "daerah": "山西省晋中市榆次区南庄村"
+          "kegiatan": "Pada 元宵节, warga menampilkan dan menyalakan 南庄无根架火 sebagai bagian dari perayaan rakyat setempat.",
+          "daerah": "Desa Nanzhuang, Distrik Yuci, Jinzhong, Shanxi"
         },
         {
-          "kegiatan": "以高粱秆和手绘纸张制作主体框架及装饰",
-          "daerah": "山西省晋中市榆次区南庄村"
-        },
-        {
-          "kegiatan": "编织彩炮、制作彩灯，并逐层组合楼阁形结构",
-          "daerah": "山西省晋中市榆次区南庄村"
-        },
-        {
-          "kegiatan": "制作陪衬品并进行裱糊、组装，使各层结构成形",
-          "daerah": "山西省晋中市榆次区南庄村"
-        },
-        {
-          "kegiatan": "在元宵节期间展示并燃放架火，作为地方节庆活动",
-          "daerah": "山西省晋中市榆次区南庄村"
+          "kegiatan": "Struktur 架火 bertingkat dihias dan dipertunjukkan dalam rangkaian perayaan Festival Lentera.",
+          "daerah": "Desa Nanzhuang, Distrik Yuci, Jinzhong, Shanxi"
         }
       ],
       "makanan_khas": [],
       "makna_filosofis": "Pembuatan struktur besar melalui kerja tangan yang rumit menonjolkan ketekunan, keahlian kolektif, dan kesinambungan antargenerasi. Karya tersebut menjadi lambang kebanggaan desa serta ruang pertemuan warga dalam perayaan tahunan.",
-      "variasi_daerah": "Ciri tanpa tiang utama dan penggunaan batang sorgum serta kertas yang dilukis tangan merupakan karakter khusus Nanzhuang. Sumber menyebut pewarisan kerajinan melalui 27 generasi; bentuk dan teknik ini tidak boleh digeneralisasi ke seluruh tradisi Shehuo atau 架火 di Shanxi."
+      "variasi_daerah": "南庄无根架火 dipertahankan sebagai unsur pertunjukan dalam perayaan 元宵节 di Desa Nanzhuang, Distrik Yuci, Jinzhong, Shanxi, bukan festival mandiri. Ciri konstruksi tanpa tiang utama dan penggunaan bahan lokal adalah karakter khusus Nanzhuang; tidak digeneralisasi ke seluruh tradisi 社火 atau 架火 di Shanxi."
     },
     {
       "id": "FT-396",
