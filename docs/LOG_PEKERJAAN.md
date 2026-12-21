@@ -1190,3 +1190,11 @@ Kirim ketiga tautan batch YY, GY, dan GE kepada Claude untuk evaluasi per entri.
 - Batas: belum dilakukan penulisan ulang menyeluruh field asal_usul, adat_dan_kegiatan, makanan_khas, dan variasi_daerah. Sebanyak 332 entri awal PERTAHANKAN belum diverifikasi satu per satu. Dataset tetap kandidat kerja, bukan rilis produksi.
 - Anomali FT-413 (`conto例` berdampingan dengan `contoh`) tetap dicatat dan belum dinormalisasi.
 - Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
+
+## 2026-12-21 — Koreksi kegiatan dan variasi lokal kandidat FT
+- Koreksi terarah pada `adat_dan_kegiatan` dan `variasi_daerah` untuk 15 rekaman: FT-099, FT-114, FT-120, FT-132, FT-181, FT-201, FT-252, FT-264, FT-266, FT-267, FT-268, FT-376, FT-382, FT-395, FT-490.
+- Fokus: pembatasan peserta ritual inti (FT-099/114/132), pemisahan praktik rumah tangga dari observansi klan (FT-120), pemisahan dua pertemuan 春社/秋社 (FT-181), penegasan pertunjukan unsur 春节/元宵节 bukan festival mandiri (FT-201/376/382/395), pemisahan ritual keluarga tahunan dan 大祭 berkala (FT-252), serta pemisahan tanggal/komunitas Neiyang dan Meiyang (FT-490).
+- Struktur kegiatan FT-252, FT-264, FT-266, FT-267, dan FT-268 diseragamkan menjadi objek `kegiatan` dan `daerah` setelah ditemukan format daftar string lama.
+- Validasi dataset: 420 rekaman, 420 ID unik, tanpa duplikasi; 635 baris manifest; 420 kandidat; lima ID ditahan/dikeluarkan tetap tidak masuk. Seluruh 15 rekaman sasaran memiliki daftar kegiatan dan variasi daerah.
+- Batas: 26 rekaman lain pada kelompok FT-226–FT-270 masih memakai daftar string pada `adat_dan_kegiatan`, dan FT-413 masih memiliki field typo `conto例` berdampingan dengan `contoh`. Tidak diperbaiki karena di luar patch saat ini. 332 kandidat awal belum diverifikasi satu per satu; dataset belum siap produksi.
+- Batch historis, prompt resmi, master registry, dan branch `main` tidak diubah.
