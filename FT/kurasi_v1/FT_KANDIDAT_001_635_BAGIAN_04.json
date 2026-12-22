@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
-    "editorial_text_changes": "BELUM_DITERAPKAN"
+    "source_manifest_sha": "a73fdc1b76c4192b12c7120394d2a674edaa645a",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF"
   },
   "entri": [
     {
@@ -2375,8 +2375,8 @@
       "hanzi_tradisional": null,
       "pinyin": "miáo zú lú shēng jié",
       "arti_harfiah": "Festival Lusheng masyarakat Miao",
-      "makna": "苗族芦笙节 adalah perayaan masyarakat Miao yang berpusat pada permainan alat musik tiup 芦笙 dan tarian kelompok. Kegiatan dapat mencakup pertunjukan musik, tarian melingkar, pertemuan antardesa, nyanyian, serta kegiatan sosial kaum muda. Nama, waktu, dan susunan acara berbeda menurut wilayah.",
-      "asal_usul": "Festival ini tumbuh dari tradisi musik, tari, dan pertemuan komunitas Miao. Di sejumlah daerah, acara diawali dengan penghormatan leluhur yang dipimpin tetua desa. Lusheng bukan hanya alat pertunjukan, tetapi juga sarana komunikasi budaya dan pengikat identitas komunitas.",
+      "makna": "芦笙节是苗族地区以芦笙踩堂、赛芦笙和社区集会为核心的一类传统节庆，并非全体苗族共享同一日期和仪式的单一全国性节日。可明确举例的地方节会包括凯里舟溪甘囊香芦笙节和黄平谷陇“九·二七”芦笙会；各地活动与日程依当地传统而异。",
+      "asal_usul": "芦笙节植根于苗族社区的音乐、舞蹈和周期性聚会传统。不同地方节会可能与祭祖、庆丰收、歌会及青年社交相连，但这些功能并非所有芦笙节都完全相同。",
       "contoh": [
         {
           "hanzi": "苗族芦笙节很热闹。",
@@ -2417,10 +2417,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tidak ada satu tanggal nasional untuk seluruh festival Lusheng. Sumber daerah mencatat jadwal berbeda, misalnya pertemuan 舟溪 dan 谷陇. Entri ini membahas tradisi festival secara umum; jangan menganggap semua komunitas Miao menjalankan rangkaian acara yang sama.",
+      "catatan": "“苗族芦笙节”是地方性节会的概括名称，不存在适用于所有苗族社区的统一日期。例：凯里舟溪甘囊香芦笙节的地方资料记载为农历正月十六至二十一；黄平谷陇“九·二七”芦笙会为农历九月二十七至二十九。应将日期与活动明确归属于相应地点，不可推广为全体苗族的统一节期。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "国家民族事务委员会《风俗习惯：苗族》https://www.neac.gov.cn/seac/ztzl/mz/fswh.shtml ; 人民日报海外版《节日文化：苗族的岁时节日》https://paper.people.com.cn/rmrbhwb/html/2017-02/18/content_1751261.htm ; 凯里文明网《2026年凯里舟溪甘囊香芦笙节拉开帷幕》https://gzkl.wenming.cn/wmdjr/202603/t20260305_3590666.html",
+      "sumber_ref": "国家民族事务委员会《风俗习惯：苗族》https://www.neac.gov.cn/seac/ztzl/mz/fswh.shtml ; 人民日报海外版《节日文化：苗族的岁时节日》https://paper.people.com.cn/rmrbhwb/html/2017-02/18/content_1751261.htm ; 凯里文明网《2026年凯里舟溪甘囊香芦笙节拉开帷幕》https://gzkl.wenming.cn/wmdjr/202603/t20260305_3590666.html ; 河池市非物质文化遗产项目汇总（广西民族大学所藏地方项目资料，记载舟溪与谷陇节期）https://tjy.gxmzu.edu.cn/__local/A/C7/B7/C60CE72AC76714534F9CB6ED62A_C669B720_2470BF.pdf ; 人民网《贵州黄平：苗族同胞盛装庆祝“芦笙会”》https://gz.people.com.cn/n2/2023/1111/c222152-40636714.html ; 国际在线《贵州黄平苗族同胞欢度“九·二七”芦笙会》https://gz.cri.cn/n/20251117/7af192af-3bce-33eb-2a50-477281ff13c8.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
@@ -2449,7 +2449,7 @@
         }
       ],
       "makna_filosofis": "Musik dan tarian menjadi ruang untuk mewariskan keterampilan, mempertemukan desa, serta memperkuat hubungan antargenerasi. Kegiatan sosial kaum muda merupakan salah satu fungsi di beberapa daerah, bukan tujuan tunggal semua perayaan.",
-      "variasi_daerah": "舟溪芦笙会 di Kaili dan 谷陇芦笙会 di Huangping memiliki jadwal dan rincian kegiatan berbeda. Ada pula pertemuan Lusheng lain yang dinamai menurut 坡会 setempat."
+      "variasi_daerah": "舟溪甘囊香芦笙节（凯里）与谷陇“九·二七”芦笙会（黄平）是两个不同的地方节会，日期、活动组织和参与范围各有传统。其他地区也有以坡会或村寨命名的芦笙集会。"
     },
     {
       "id": "FT-248",
@@ -2458,8 +2458,8 @@
       "hanzi_tradisional": null,
       "pinyin": "miáo zú xīn hé jié",
       "arti_harfiah": "Festival Padi Baru masyarakat Miao",
-      "makna": "苗族新禾节 adalah perayaan masyarakat Miao di wilayah Rongshui, Guangxi, yang menandai masa padi tumbuh atau mulai menghasilkan bulir baru. Keluarga dan warga desa berkumpul, menyantap hidangan, menyanyikan lagu Miao, menari dengan Lusheng, dan dalam sejumlah tempat mengadakan kegiatan hiburan. Hari pelaksanaannya mengikuti kebiasaan desa dan keadaan tanaman.",
-      "asal_usul": "Perayaan ini berakar pada siklus pertanian padi dan rasa syukur atas pertumbuhan tanaman. Karena waktu pematangan padi berbeda antardesa, festival tidak memiliki satu tanggal tetap. Sumber kontemporer menggambarkannya sebagai salah satu perayaan penting masyarakat Miao setempat.",
+      "makna": "苗族新禾节（又称吃新节）是广西融水苗族自治县部分苗族村寨围绕夏季稻禾长势和早稻成熟举行的传统节日。村民与亲友聚餐，分享新米或时令食物，并举行苗歌、芦笙舞等活动。各村依当地习俗和稻作情况择日，日期并不统一。",
+      "asal_usul": "节日与稻作周期、尝新和庆祝收成有关。早稻成熟时间会因村寨的水土、气候和种植情况而不同，因此各村选择的节日日期也有先后。",
       "contoh": [
         {
           "hanzi": "苗族新禾节庆祝稻谷生长。",
@@ -2500,17 +2500,17 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Nama 新禾节 juga kadang dijelaskan sebagai 吃新节 dalam sumber mengenai komunitas Miao di Rongshui. Waktunya tidak seragam; jangan menetapkan satu tanggal lunar untuk semua desa. Bedakan konteks lokal Miao ini dari perayaan makan hasil baru milik kelompok etnis lain.",
+      "catatan": "新禾节/吃新节在融水苗族社区没有统一规定日期。人民网资料称通常约在农历小暑至大暑之间，适逢夏季稻禾长势旺、早稻逐渐成熟；各村依稻作状况和习俗择日。不要将其描述为稻谷刚开始生长时的庆典，也不要推广为所有苗族社区的统一节日。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "人民网《苗族新禾节》https://travel.people.com.cn/n1/2019/0411/c41570-31025124.html ; 人民网广西频道《大苗山深处的别样“新禾节”》https://gx.people.com.cn/n2/2021/0723/c390645-34834849-3.html ; 新华网《我为脱贫攻坚“留影”一个记者在苗寨的蹲点笔记》https://www.xinhuanet.com/politics/2020-11/06/c_1126703666.htm",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": null,
+      "tanggal_masehi_kira_kira": "约在夏季小暑至大暑前后；具体日期由融水各村寨依当地稻作情况选择，公历日期每年不同。",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "按稻禾生长情况择日过节（menentukan hari perayaan berdasarkan pertumbuhan padi）",
-        "部分家庭到田间取谷穗并举行尝新仪式（sebagian keluarga mengambil bulir padi dan menjalankan ritual mencicipi hasil baru）",
+        "按夏季稻禾长势和早稻成熟情况择日过节（menentukan hari perayaan berdasarkan kondisi padi musim panas dan kematangan padi awal）",
+        "部分家庭到田间取新谷并举行尝新仪式（sebagian keluarga mengambil hasil padi baru dan menjalankan ritual mencicipi hasil panen）",
         "亲友聚餐并分享新米食品（kerabat makan bersama dan berbagi makanan dari beras baru）",
         "举行芦笙舞、苗歌和村寨娱乐活动（mengadakan tarian Lusheng, nyanyian Miao, dan hiburan desa）"
       ],
@@ -2532,7 +2532,7 @@
         }
       ],
       "makna_filosofis": "Perayaan ini menghubungkan kerja pertanian dengan rasa syukur, berbagi pangan, dan kebersamaan desa. Penentuan waktu berdasarkan keadaan tanaman menunjukkan pengetahuan lokal terhadap musim dan lingkungan.",
-      "variasi_daerah": "Dokumentasi paling jelas dalam sumber yang digunakan berasal dari Rongshui Miao Autonomous County, Guangxi. Setiap desa dapat memilih hari berbeda sesuai kebiasaan dan keadaan padi."
+      "variasi_daerah": "现有资料重点记录广西融水苗族自治县的大苗山村寨；村寨间稻谷成熟时间和择日习惯不同，因此节日日期可能相差数日。"
     },
     {
       "id": "FT-249",
@@ -2541,8 +2541,8 @@
       "hanzi_tradisional": null,
       "pinyin": "lì sù zú zǎo táng huì",
       "arti_harfiah": "Pertemuan Pemandian Air Panas masyarakat Lisu",
-      "makna": "澡塘会, juga disebut 春浴节 atau 澡塘赛歌会, adalah pertemuan masyarakat Lisu di sekitar sumber air panas, terutama kawasan Denggeng di Nujiang, Yunnan. Warga datang untuk mandi, beristirahat, bernyanyi, berbalas puisi, dan bersosialisasi. Dalam perkembangannya, pertemuan ini juga menjadi perayaan budaya dan hiburan masyarakat.",
-      "asal_usul": "Asal-usulnya berkaitan dengan kebiasaan masyarakat setempat berkumpul di mata air panas pada masa tahun baru. Cerita rakyat menyebut masyarakat menemukan manfaat mata air tersebut, tetapi klaim penyembuhan tidak boleh dianggap sebagai fakta medis. Sumber pemerintah daerah dan lembaga etnis mencatat tradisi berkumpul, mandi, dan pertunjukan lagu.",
+      "makna": "澡塘会是云南怒江泸水登埂温泉一带傈僳族的春浴聚会。当地群众在木棉花开时节（约每年十二月至次年三月）来到温泉沐浴、相聚、对歌和跳锅庄；在阔时节或春节期间也可形成持续数日的集中聚会。",
+      "asal_usul": "澡塘会源于怒江沿岸社区在温泉边春浴和聚会的地方传统。关于温泉起源、疗效或仪式年代的传说应作为地方叙事呈现；现有资料支持的是沐浴、对歌、舞蹈和社区交往，不构成医疗功效证明。",
       "contoh": [
         {
           "hanzi": "傈僳族在温泉边举行澡塘会。",
@@ -2584,13 +2584,13 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Waktu pelaksanaan berbeda menurut sumber dan komunitas; sebagian catatan menyebut masa Tahun Baru Lisu atau bulan pertama lunar. Tanggal tidak diisi sebagai satu tanggal baku. Mandi air panas adalah praktik budaya; jangan menyatakan bahwa kegiatan ini terbukti menyembuhkan penyakit.",
+      "catatan": "登埂澡塘会的地方时间描述包括木棉花开季节，约公历十二月至次年三月；另有资料记载在阔时节或春节期间集中聚会三至五天。二者应视为地方季节和聚会时段的描述，不应强行换算成一个固定农历日期。温泉沐浴属于文化实践，不代表已证实的疾病治疗效果。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "怒江州民族宗教事务委员会《风俗习惯：傈僳族》https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml ; 维西傈僳族自治县人民政府《傈僳族的风俗》https://www.weixi.gov.cn/mlwx/wxgs/201305/20130527_127661.html ; 西南大学西南民族教育与心理研究中心《傈僳族》https://epc.swu.edu.cn/info/1078/4021.htm",
+      "sumber_ref": "怒江州民族宗教事务委员会《风俗习惯：傈僳族》https://www.neac.gov.cn/seac/ztzl/ssz/fsxg.shtml ; 维西傈僳族自治县人民政府《傈僳族的风俗》https://www.weixi.gov.cn/mlwx/wxgs/201305/20130527_127661.html ; 西南大学西南民族教育与心理研究中心《傈僳族》https://epc.swu.edu.cn/info/1078/4021.htm ; 文化和旅游部《怒江州“天境怒江·峡谷探秘”之旅》（登埂澡塘在阔时节或春节聚会）https://zhuanti.mct.gov.cn/xcszbwg2022/yunnan/detail/1984.html ; 文化和旅游部《云南·纵享峡谷乡愁 畅购怒江好物》（木棉花开时节约12月至次年3月）https://zhuanti.mct.gov.cn/xcss2024_nlhwzzxc/yunnan/detail/8180.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": null,
+      "tanggal_masehi_kira_kira": "约每年十二月至次年三月（木棉花开季节）；部分集中活动与阔时节或春节相连，具体安排随当地情况变化。",
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
         "携带年食和生活用品前往温泉（membawa makanan perayaan dan perlengkapan ke mata air panas）",
