@@ -519,3 +519,11 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-194: cakupan desa, peran warga, dan batas kronologi sejarah diperjelas.
 - FT-195: kalender Qingming, persiapan, ritual penghormatan, serta lapisan sejarah yang berbeda dicatat.
 - Kelima entri tetap dipertahankan; jumlah kandidat tetap.
+
+
+### Review sumber FT-196–200 — selesai 2026-12-22
+- FT-196: koreksi usia tradisi menjadi >390 tahun dan normalisasi lokasi inti.
+- FT-197–198: kalender serta urutan ritual dikonfirmasi terhadap ICH nasional.
+- FT-199: siklus 五年三度 (tiga tahun pelaksanaan, dua tahun jeda) diperbaiki; bukan jadwal tahunan terus-menerus.
+- FT-200: urutan hari tradisional dan nama kawasan 园林城区 diperjelas.
+- Kelima entri tetap dipertahankan sebagai kandidat; jumlah kandidat tetap.
