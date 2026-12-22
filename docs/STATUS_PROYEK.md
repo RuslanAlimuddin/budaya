@@ -638,3 +638,9 @@ Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan F
 - FT-261–263 ditinjau dan dipertahankan; FT-261 dikoreksi dari Ewenki menjadi Oroqen sesuai sumber ICH nasional.
 - FT-264 tetap dipertahankan berdasarkan review sebelumnya; FT-265 tetap di luar FT.
 - Jumlah kandidat aktif tetap 418 entri.
+
+
+### Review kandidat FT-266–270 — selesai 2026-12-22
+- FT-266 dan FT-270 ditinjau per sumber; keduanya dipertahankan dengan kualifikasi cakupan dan riwayat.
+- FT-267 dan FT-268 sudah ditinjau pada tahap sebelumnya dan tetap dipertahankan dengan batasan komunitas; FT-269 tetap di luar FT.
+- Jumlah kandidat aktif tetap 418.
