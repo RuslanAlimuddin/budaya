@@ -578,3 +578,15 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - Jumlah kandidat aktif berkurang dari 421 menjadi 419. FT-222 dan FT-225 tetap tercatat dalam manifest sebagai keputusan review, bukan dihapus dari arsip sumber.
 
 Status dataset setelah review FT-221–225: **419 kandidat aktif**. Delapan file JSON tetap valid; jumlah manifest tetap 635 ID unik. FT-222 dan FT-225 berada di luar keluaran kandidat tanpa penghapusan rekaman sumber.
+
+
+## Review sumber FT-226–230 — selesai 2026-12-22
+
+- FT-226 花朝节: dipertahankan. Kalender ICH nasional mencatat tanggal tradisional berbeda: umumnya 二月十五 di utara dan 二月十二 di selatan. Kegiatan yang didokumentasikan meliputi 踏青赏花 dan 赏红. Kegiatan pelestarian kontemporer setempat tidak dianggap sebagai bukti perayaan seragam nasional.
+- FT-227 浴佛节: dipertahankan. Museum Istana mengonfirmasi tanggal tradisional Han Tiongkok 四月初八 serta praktik浴佛, 放生, dan吃乌饭, termasuk ritual istana Qing. Catatan diperjelas bahwa tanggal dan bentuk ritual tidak universal untuk semua tradisi Buddhis dunia.
+- FT-228 寒衣节: dipertahankan dengan pembatasan wilayah. Kalender ICH nasional mengonfirmasi 十月初一. Arsip sejarah Shandong mencatat praktik komunal berbasis klan di beberapa wilayah, termasuk祭祠堂 dan庙会 tiga hari pada sebagian komunitas; ini bukan bentuk seragam di seluruh Tiongkok.
+- FT-229 填仓节: dipertahankan dengan cakupan khusus Lüliang, Shanxi. Sumber lokal membedakan 小填仓 pada正月二十 dan老填仓 pada正月二十五; sejumlah desa juga memiliki pertemuan komunal, persembahan,锣鼓 dan秧歌. Kisah仓官 tetap ditandai sebagai legenda.
+- FT-230 送穷节: dikeluarkan dari keluaran kandidat tanpa menghapus arsip. Sumber ICH dan pemerintah yang diperiksa terutama menggambarkan pembersihan rumah/pembuangan sampah dan ritual keluarga pada tanggal yang bervariasi (初五、初六, bahkan 晦日). Bukti struktur festival komunal mandiri tidak memadai.
+- Jumlah kandidat aktif berkurang dari 419 menjadi 418. FT-230 tetap tercatat dalam manifest sebagai hasil review.
+
+Status dataset setelah review FT-226–230: **418 kandidat aktif**. Delapan JSON tetap valid; manifest berisi 635 ID unik. FT-230 di luar keluaran kandidat, rekaman sumber tetap diarsipkan.
