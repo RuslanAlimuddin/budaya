@@ -1620,3 +1620,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-229 填仓节: dipertahankan dengan cakupan khusus Lüliang, Shanxi. Sumber lokal membedakan 小填仓 pada正月二十 dan老填仓 pada正月二十五; sejumlah desa juga memiliki pertemuan komunal, persembahan,锣鼓 dan秧歌. Kisah仓官 tetap ditandai sebagai legenda.
 - FT-230 送穷节: dikeluarkan dari keluaran kandidat tanpa menghapus arsip. Sumber ICH dan pemerintah yang diperiksa terutama menggambarkan pembersihan rumah/pembuangan sampah dan ritual keluarga pada tanggal yang bervariasi (初五、初六, bahkan 晦日). Bukti struktur festival komunal mandiri tidak memadai.
 - Jumlah kandidat aktif berkurang dari 419 menjadi 418. FT-230 tetap tercatat dalam manifest sebagai hasil review.
+
+
+## Review sumber FT-231–235 — selesai 2026-12-22
+
+- FT-231 人日节: dipertahankan. Sumber ICH nasional mencatat tanggal 正月初七, asal-usul penanggalan 人日, hiasan 人胜, kegiatan登高踏青/吟诗 dan makanan 七宝羹; 捞鱼生 dibatasi sebagai kebiasaan sebagian komunitas selatan.
+- FT-232 立春: tidak diproses ulang. Keputusan sebelumnya tetap berlaku: dikeluarkan karena 立春 generik adalah salah satu dari 24 节气, bukan festival mandiri. Tradisi spesifik seperti 九华立春祭 perlu diperlakukan sebagai entri tersendiri bila lolos pemeriksaan duplikasi.
+- FT-233 二月二龙抬头: dipertahankan. Sumber ICH nasional mendokumentasikan tanggal 二月初二, tradisi musim pertanian, pengharapan hujan, pengusiran serangga, serta variasi utara-selatan. Hubungan sejarahnya dengan 中和节、春社 dan 挑菜节 dijelaskan sebagai percampuran tradisi, bukan identitas yang sepenuhnya sama.
+- FT-234 腊日: dikeluarkan dari keluaran kandidat tanpa menghapus arsip. Sumber ICH menjelaskan ritual 腊祭 dan penanggalan kuno (pada masa Han ditetapkan berdasarkan 戌日 setelah冬至), serta evolusi historis menuju腊八节. Bukti yang diperiksa tidak menunjukkan festival komunal mandiri kontemporer sebagai entri FT tersendiri.
+- FT-235 观音诞: tidak diproses ulang. Keputusan sebelumnya tetap berlaku: tetap di luar FT karena sumber Huadu yang diperiksa tidak membuktikan adanya struktur perayaan publik komunal yang memadai.
+- Jumlah kandidat aktif tetap **418**: dua entri dipertahankan (FT-231, FT-233), satu dikeluarkan dari keluaran kandidat (FT-234), dan dua keputusan lama dipertahankan (FT-232, FT-235).
