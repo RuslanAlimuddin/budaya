@@ -1561,3 +1561,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-199 东山转灯: koreksi substantif atas pola penyelenggaraan 五年三度 (tiga tahun aktif, dua tahun jeda); jadwal ini menggantikan implikasi penyelenggaraan tahunan. Lokasi inti dan rangkaian kegiatan disesuaikan dengan ICH.
 - FT-200 潜江灯会: urutan 上灯日、正月十五游灯日、正月十六燃灯日 dan empat kategori kegiatan tradisional dikonfirmasi; nama lokasi 园林城区 ditulis sebagai kawasan perkotaan, bukan kota tersendiri.
 - Semua lima entri dipertahankan. Batch sumber historis dan main tidak diubah.
+
+
+## 2026-12-22 — Review sumber FT-201–205
+- FT-201 苇子灯阵: angka 24 lampion besar, 9 lampion kecil, dan 32 penampil diperjelas dari ICH nasional; dipastikan hanya sebagai komponen pertunjukan 春节/灯会, bukan festival mandiri.
+- FT-202 南安英都拔拔灯: tanggal 正月初九, keterkaitan dengan kerja纤夫, urutan年俗 Yingdu, dan tradisi >700 tahun (menurut arsip ICH) diselaraskan.
+- FT-203 泮村灯会: perbedaan sumber dicatat—ICH nasional menyebut tradisi tahunan, pemerintah lokal mencatat edisi besar tiga tahunan sejak 2005.
+- FT-204 胜芳灯会: cakupan dikoreksi agar memuat tiga komponen, termasuk中元灯会 pada 七月十五; kalender tradisional dipisahkan dari program 2026.
+- FT-205 河曲河灯会: tanggal, durasi tiga hari,祭禹, persembahan, dan partisipasi lintas晋陕蒙 dikonfirmasi.
+- Kelima rekaman ditinjau dan dipertahankan; FT-201 tetap hanya komponen festival. Batch historis dan main tidak diubah.
