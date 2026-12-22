@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "7acb5f051a6c9d0ac0d7d61073ae8260258cd950",
-    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN"
+    "source_manifest_sha": "26fc5ffc8d07393b742ec2ce25c9f1bc62af27b1",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED"
   },
   "entri": [
     {
@@ -2932,10 +2932,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber historis menyebut sebagian komunitas Gelao dahulu memakai bulan kesepuluh sebagai awal tahun; kemudian kalender bergeser mengikuti praktik lunar yang lebih luas. Daftar festival lain mencatat kegiatan tahun baru dari akhir bulan kedua belas hingga pertengahan bulan pertama. Karena variasi ini, tanggal lunar tunggal tidak ditetapkan.",
+      "catatan": "Sumber historis menyebut sebagian komunitas Gelao dahulu memakai bulan kesepuluh sebagai awal tahun; kemudian kalender bergeser mengikuti praktik lunar yang lebih luas. Daftar festival lain mencatat kegiatan tahun baru dari akhir bulan kedua belas hingga pertengahan bulan pertama. Karena variasi ini, tanggal lunar tunggal tidak ditetapkan. Pusat Bahasa Etnis Universitas Minzu mencatat春节 sebagai节日 paling penting masyarakat Gelao dan menjelaskan variasi praktik antarwilayah. Tabel tradisi dalam artikel《体育科技》2016 mencatat仡佬年 dari除夕至正月十五; rincian ini adalah sumber sekunder dan tidak boleh dianggap sebagai kalender seragam semua komunitas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "《参考消息》2002-02-13《仡佬族的节日》https://cn.govopendata.com/cankaoxiaoxi/2002/02/13/4/ ; 中国民族文化资源库《仡佬族节日》https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html ; 《体育科技》2016年第37卷第5期表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B9%96%E5%8D%97%E7%9C%81%E4%BD%93%E8%82%B2%E8%88%9E%E8%B9%88%E6%8E%A8%E5%B9%BF%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E2%80%94%E2%80%94%E4%BB%A5%E9%95%BF%E6%A0%AA%E6%BD%AD%E4%B8%BA%E4%BE%8B&rid=197121#page=3",
+      "sumber_ref": "《参考消息》2002-02-13《仡佬族的节日》https://cn.govopendata.com/cankaoxiaoxi/2002/02/13/4/ ; 中国民族文化资源库《仡佬族节日》https://minwang.com.cn/mzwhzyk/674771/682393/682394/671440/index.html ; 《体育科技》2016年第37卷第5期表7 https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B9%96%E5%8D%97%E7%9C%81%E4%BD%93%E8%82%B2%E8%88%9E%E8%B9%88%E6%8E%A8%E5%B9%BF%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E2%80%94%E2%80%94%E4%BB%A5%E9%95%BF%E6%A0%AA%E6%BD%AD%E4%B8%BA%E4%BE%8B&rid=197121#page=3 ; 中国民族文化资源库《仡佬族节日》（记录二月春社日、仡佬族春节及节日因地域而异）https://minzunet.cn/eportal/ui?articleKey=671440&columnId=682394&pageId=663068 ; 国家语言资源监测与研究民族语言中心《仡佬族习俗》（春节为仡佬族最隆重节日，记录年节祭祖及地域差异）https://nmlr.muc.edu.cn/info/1120/1319.htm ; 《体育科技》2016年第37卷第5期表7（仡佬年除夕至正月十五，舞草龙、舞狮、斗鸡会）https://www.cgl.org.cn/auto/dbfile/file?db=171029&fid=30201&fname=%E4%BC%A0%E6%92%AD%E5%AD%A6%E8%A7%86%E8%A7%92%E4%B8%8B%E7%9A%84%E6%B9%96%E5%8D%97%E7%9C%81%E4%BD%93%E8%82%B2%E8%88%9E%E8%B9%88%E6%8E%A8%E5%B9%BF%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E2%80%94%E2%80%94%E4%BB%A5%E9%95%BF%E6%A0%AA%E6%BD%AD%E4%B8%BA%E4%BE%8B&rid=197121#page=3",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
