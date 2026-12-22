@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "Kandidat data kurasi FT — bagian 4/9",
+    "title": "Kandidat data kurasi FT — bagian 4/8",
     "status": "KANDIDAT_BELUM_FINAL",
     "branch": "audit-bagian3-v1.6-penanggalan-festival",
     "source_batches": [
@@ -20,7 +20,7 @@
       "batch_56_hasil.json"
     ],
     "records_in_part": 55,
-    "total_candidate_records": 420,
+    "total_candidate_records": 418,
     "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
     "editorial_text_changes": "BELUM_DITERAPKAN"
   },
@@ -1714,7 +1714,7 @@
       "pinyin": "tiān kuàng jié",
       "arti_harfiah": "Festival Anugerah Langit",
       "makna": "天贶节 adalah tradisi pada tanggal enam bulan keenam kalender lunar. Nama 天贶 berarti anugerah dari langit. Dalam catatan sejarah, perayaan ini berkaitan dengan penetapan hari tersebut pada masa Song, sedangkan kebiasaan masyarakat kemudian menonjolkan kegiatan menjemur pakaian, buku, kitab, dan benda berharga setelah musim lembap.",
-      "asal_usul": "Nama 天贶节 dikaitkan dengan Kaisar Song Zhenzong yang pada 1008 mengumumkan penerimaan kitab dari langit dan menetapkan tanggal tersebut sebagai hari 天贶. Tradisi menjemur barang memiliki akar praktis yang lebih luas; kisah Xuanzang menjemur kitab setelah perjalanan laut merupakan legenda populer, bukan bukti tunggal asal-usul festival.",
+      "asal_usul": "Nama 天贶节 dikaitkan dengan Kaisar Song Zhenzong. Catatan 《宋史·真宗本纪》 menyebut bahwa pada tahun 大中祥符四年 (1011), kaisar menetapkan tanggal enam bulan keenam sebagai 天贶节 untuk memperingati klaim turunnya kitab dari langit pada tanggal tersebut. Peristiwa yang diklaim terjadi pada 1008 harus dibedakan dari penetapan nama festival pada 1011. Tradisi menjemur barang memiliki akar praktis yang lebih luas; kisah Xuanzang menjemur kitab setelah perjalanan laut merupakan legenda populer, bukan bukti tunggal asal-usul festival.",
       "contoh": [
         {
           "hanzi": "农历六月初六是天贶节。",
@@ -1755,10 +1755,10 @@
         "belajar"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tetap 六月初六. Jangan menyamakan legenda Xuanzang dengan bukti sejarah asal penamaan. Kebiasaan dan cakupan perayaan berbeda menurut daerah; di Huai'an dikenal 晒红绿, sedangkan di lingkungan perpustakaan dan kolektor tradisi 晒书 lebih menonjol.",
+      "catatan": "Tanggal tetap 六月初六. Bedakan peristiwa klaim turunnya kitab pada 1008 dari penetapan 天贶节 pada 1011 menurut 《宋史》. Jangan menyamakan legenda Xuanzang dengan bukti sejarah asal penamaan. Kebiasaan dan cakupan perayaan berubah menurut zaman dan daerah; tradisi menjemur pakaian, buku, kitab, dan benda berharga lebih menonjol dalam praktik rakyat kemudian.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》 https://www.ihchina.cn/project_details/18325 ; 人民网《六月初六“洗晒节”，有什么有趣的习俗？》 https://culture.people.com.cn/n1/2020/0723/c1013-31794367.html ; 北京市古籍保护中心《2019年首都图书馆“晒书”活动纪要》 https://www.bjgujibaohu.com/news/default/detail?id=588",
+      "sumber_ref": "《宋史·真宗本纪》卷八（大中祥符四年正月：诏以六月六日天书再降日为天贶节） https://zh.wikisource.org/zh-hans/宋史/卷008 ; 中国非物质文化遗产网《2019年民俗年历》 https://www.ihchina.cn/project_details/18325 ; 故宫博物院《六月六洗晒日》 https://www.dpm.org.cn/Uploads/pdf/6178/T00188_00.pdf",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "六月初六",
       "tanggal_masehi_kira_kira": null,
@@ -1796,7 +1796,7 @@
       "pinyin": "tǔ jiā zú liù yuè liù shài lóng páo jié",
       "arti_harfiah": "Festival Menjemur Jubah Naga Tujia pada Tanggal Enam Bulan Enam",
       "makna": "Dalam komunitas Tujia di sebagian wilayah Xiangxi dan Zhangjiajie, tanggal enam bulan keenam lunar dikenal sebagai 晒龙袍. Tradisi ini memadukan penjemuran pakaian pada musim lembap dengan penghormatan kepada pemimpin lokal yang dikenang sebagai 土王 atau 土司王. Bentuk perayaannya berbeda antardesa dan tidak mewakili seluruh masyarakat Tujia.",
-      "asal_usul": "Versi legenda yang populer menghubungkan hari tersebut dengan kematian pemimpin Tujia bernama 覃垕. Masyarakat dikisahkan menyelamatkan dan membersihkan jubahnya yang berlumuran darah, lalu menjemur pakaian untuk mengenangnya. Catatan lokal mengaitkan praktik ini dengan ritual penghormatan kepada 土王; rincian cerita berasal dari tradisi lisan dan perlu dibedakan dari dokumentasi sejarah.",
+      "asal_usul": "Versi legenda yang populer menghubungkan hari tersebut dengan kematian pemimpin Tujia yang namanya ditulis berbeda dalam sumber lokal, antara lain 覃篨、覃垢 dan 覃垕. Dalam cerita, jubahnya yang berlumuran darah dibawa pulang, dibersihkan, lalu dijemur untuk mengenangnya. Tradisi setempat juga mengaitkan hari ini dengan penghormatan kepada 土王. Rincian cerita berasal dari tradisi lisan dan harus dibedakan dari dokumentasi sejarah.",
       "contoh": [
         {
           "hanzi": "土家族六月六有晒龙袍的习俗。",
@@ -1837,10 +1837,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tetap 六月初六. Perayaan ini merupakan tradisi Tujia di wilayah tertentu, terutama bagian Xiangxi/Zhangjiajie. Legenda 覃垕 adalah versi cerita rakyat yang paling dikenal, bukan satu-satunya penjelasan yang terdokumentasi.",
+      "catatan": "Tanggal 六月初六. Tradisi ini terdokumentasi di komunitas Tujia tertentu di Xiangxi, terutama sejumlah wilayah Zhangjiajie seperti Yongding, Cili, dan Sangzhi; bukan festival eksklusif atau seragam seluruh masyarakat Tujia. Sumber menuliskan nama tokoh dengan variasi 覃篨、覃垢 dan 覃垕; jangan memaksakan satu bentuk sebagai ejaan historis pasti. Legenda asal-usul harus tetap diberi label cerita rakyat.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "湖南省人民政府《六月六》 https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685298.html ; 中国文明网《土家族六月六》 https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_tjz/201108/t20110829_96779.html ; 新湖南《土家族“六月六”因何而来？》 https://m.voc.com.cn/xhn/news/202605/32772350.html",
+      "sumber_ref": "湖南省人民政府《六月六》 https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685298.html ; 中国文明网《土家族六月六》 https://fz.wenming.cn/zgwmw/wmdjr/ssmzctjr/ssmz_tjz/201108/t20110829_96779.html ; 新湖南（张家界市地方志编纂室）《土家族“六月六”因何而来？》 https://m.voc.com.cn/xhn/news/202605/32772350.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "六月初六",
       "tanggal_masehi_kira_kira": null,
@@ -1878,8 +1878,8 @@
       "hanzi_tradisional": null,
       "pinyin": "mǎn zú chóng wáng jié",
       "arti_harfiah": "Festival Raja Serangga Manchu",
-      "makna": "虫王节 adalah tradisi yang pernah dijalankan oleh sebagian komunitas Manchu di kawasan Xiuyan dan Fengcheng, Liaoning, pada tanggal enam bulan keenam lunar. Masyarakat mendatangi kuil yang berkaitan dengan 虫王 dan memohon agar hama tidak merusak tanaman. Dalam catatan setempat, praktik ritual tersebut kemudian banyak memudar, sementara kebiasaan menjemur pakaian untuk mencegah ngengat atau serangga tetap dikenal.",
-      "asal_usul": "Tradisi ini tumbuh dari kehidupan pertanian di wilayah yang rentan terhadap serangan serangga pada musim panas. Ritual kepada 虫王 dipahami sebagai permohonan perlindungan tanaman. Sumber yang tersedia menggambarkan praktik lokal masa lalu; tidak cukup dasar untuk menyatakan bahwa semua orang Manchu menjalankannya.",
+      "makna": "虫王节 adalah perayaan komunal yang dahulu berlangsung pada 六月初六 di komunitas Manchu sekitar 岫岩 dan 凤城, Liaoning. 《岫岩县志》 mencatat bahwa rumah tangga petani berkumpul di 财神庙 untuk memberi persembahan kepada 虫王, mengadakan jamuan bersama, dan mengumpulkan iuran; petani di desa-desa sekitar juga menyelenggarakan 虫王会 di kuil setempat. Tradisi ini memohon perlindungan tanaman dari hama. Sumber kemudian menyebut praktik ritualnya telah memudar, sedangkan penjemuran pakaian tetap dilakukan.",
+      "asal_usul": "Tradisi ini tumbuh dari kehidupan pertanian di wilayah yang rentan terhadap serangan serangga pada musim panas. Ritual kepada 虫王 dipahami sebagai permohonan perlindungan tanaman. Catatan sejarah lokal memperlihatkan bentuk pertemuan dan jamuan komunal, bukan sekadar persembahan rumah tangga; sumber modern menyebut praktik ritual tersebut kini tidak lagi umum dilakukan.",
       "contoh": [
         {
           "hanzi": "满族虫王节在六月初六举行。",
@@ -1920,18 +1920,19 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang dilaporkan adalah 六月初六. Tradisi ini secara khusus terdokumentasi di kalangan Manchu di sekitar 岫岩 dan 凤城, Liaoning; bukan festival universal seluruh orang Manchu. Praktik ritual masa lalu perlu dibedakan dari kebiasaan menjemur pakaian yang masih tercatat di sumber modern.",
+      "catatan": "Tanggal 六月初六. Cakupan yang terdokumentasi adalah komunitas Manchu sekitar 岫岩 dan 凤城, Liaoning. 《岫岩县志》 merekam pertemuan petani di 财神庙 serta 虫王会 di kuil desa; sumber universitas menyatakan ritualnya kini tidak lagi dilakukan, sementara penjemuran pakaian bertahan. Jangan menggeneralisasi tradisi ini ke semua orang Manchu atau menyebutnya masih aktif secara luas.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "怀柔区人民政府《满族传统节日综述》 https://www.bj.hr.gov.cn/zjhr/lswh/tswh/201910/t20191010_414322.html ; 东北石油大学党委统战部《少数民族风俗介绍》 https://dwtzb.nepu.edu.cn/info/1042/1276.htm",
+      "sumber_ref": "《民国岫岩县志》卷三《人事志·岁事》 https://www.shidianguji.com/book/DBFZ0095/chapter/1m0qkrgr6a33m ; 东北石油大学党委统战部《少数民族风俗介绍》 https://dwtzb.nepu.edu.cn/info/1042/1276.htm",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "六月初六",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
-        "过去由家庭派代表到虫王庙祭拜（dahulu keluarga mengutus wakil untuk bersembahyang di kuil 虫王）",
-        "举行祭祀并祈求农作物免受虫害（mengadakan ritual dan memohon tanaman terlindung dari hama）",
-        "在部分家庭中翻晒衣物以防虫蛀（di sebagian keluarga menjemur pakaian untuk mencegah kerusakan akibat serangga）"
+        "城内种田各户集中到财神庙向虫王焚香祭祀，并设席宴会（rumah tangga petani di kota berkumpul di Kuil Dewa Kekayaan untuk memberi persembahan kepada 虫王 dan mengadakan jamuan）",
+        "参加者共同出资，四乡农民也在本村寺庙举办虫王会（peserta menyumbang biaya bersama; petani desa sekitar juga mengadakan pertemuan 虫王 di kuil desa masing-masing）",
+        "订立看护青苗的约章，祈求庄稼免受虫害（menetapkan kesepakatan menjaga tanaman muda dan memohon agar tanaman terlindung dari hama）",
+        "六月初六晾晒书籍和皮服，以防虫蚀（menjemur buku dan pakaian kulit untuk mencegah kerusakan akibat serangga）"
       ],
       "makanan_khas": [
         {
