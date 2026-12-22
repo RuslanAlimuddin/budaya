@@ -536,3 +536,13 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-204: tiga komponen 胜芳灯会 dan dua musim kalender dibedakan; program 2026 tidak disamakan dengan kalender tradisional.
 - FT-205: jadwal 七月十五 dan durasi tiga hari dikonfirmasi.
 - Lima rekaman tetap terwakili dalam dataset; jumlah kandidat tidak berubah.
+
+
+## Review sumber FT-206–210 — selesai 2026-12-22
+
+- FT-206 三门祭冬: menindaklanjuti review bersyarat terdahulu. ICH nasional mengonfirmasi ritual 冬至 di desa-desa berbasis marga, terutama Yangjia, Shang keng, dan Xiaopu; cakupan dibatasi pada komunitas pewaris, bukan kebiasaan seluruh Zhejiang.
+- FT-207 安仁赶分社: ICH nasional mengonfirmasi festival pasar dan ritual春分社日; inti sekitar tiga hari sebelum/sesudah 春分 dan keseluruhan kegiatan sekitar setengah bulan. Kegiatan 神农/祈谷, pasar, pertunjukan, dan开耕 didokumentasikan.
+- FT-208 泽林旱龙舟: Pemerintah Ezhou mengonfirmasi 大端午 pada 五月十五至十八, rangkaian 太平船会 dan饯舟 pada tanggal 18. Sumber yang tidak terkait langsung dengan festival dihapus dari daftar rujukan.
+- FT-209 吉安中秋烧塔习俗: ICH nasional mengonfirmasi lokasi penting di Anfu, terutama enam wilayah aliran Chenshan, tahapan 垒塔、烧塔、封塔, dan tanggal 八月十五. Klaim asal-usul disajikan secara hati-hati.
+- FT-210 大坑舞火龙: ICH nasional dan Pemerintah Hong Kong mengonfirmasi ritual komunitas Hakka Tai Hang selama tiga malam sekitar Mid-Autumn, pembukaan pada 八月十四 dan 龙归天 pada 八月十六.
+- Kelima entri dipertahankan. FT-206 tetap memiliki batasan cakupan bersyarat; jumlah kandidat tidak berubah.
