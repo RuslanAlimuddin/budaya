@@ -4927,7 +4927,7 @@
       "hanzi_tradisional": null,
       "pinyin": "huǒ gōng diàn miào huì",
       "arti_harfiah": "Pekan Kuil Huogongdian",
-      "makna": "Tradisi pekan kuil di Changsha yang berpusat pada penghormatan kepada 火神祝融. Kegiatan menggabungkan ritual api, opera Xiang, pertunjukan rakyat, kerajinan, dan kuliner khas Hunan. Huogongdian juga berkembang menjadi ruang perdagangan dan budaya makanan.",
+      "makna": "Pekan kuil di Changsha yang berpusat pada penghormatan kepada 火神祝融. Sumber ICH nasional mencatat祭祀火神, pertunjukan 湘剧 selama tiga hari setelah upacara,社戏,杂耍,长沙弹词, serta makanan khas. Tempat ini juga menjadi ruang pertemuan budaya dan perdagangan.",
       "asal_usul": "Pemujaan api menjadi dasar tradisi ini. Catatan sejarah lokal tentang Kuil Dewa Api tercantum dalam sumber sejarah Changsha sejak masa Ming dan Qing. Kegiatan kuil kemudian berkembang menjadi pertemuan rakyat yang memadukan upacara, hiburan, dan perdagangan.",
       "contoh": [
         {
@@ -4969,17 +4969,17 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Pekan kuil tradisional utama berlangsung pada 六月廿三, hari peringatan Dewa Api menurut kalender lunar. Festival Tahun Baru yang kini diselenggarakan di lokasi yang sama merupakan program musiman kontemporer dan tidak boleh disamakan dengan tanggal tradisional utama.",
+      "catatan": "Sumber ICH nasional mencatat bahwa secara historis祭祀火神 berlangsung pada bulan tengah musim semi dan musim gugur; setelah upacara ditampilkan 湘剧 selama tiga hari. Sumber tersebut tidak menetapkan 六月廿三 sebagai tanggal baku pekan kuil. Tanggal kegiatan kontemporer dapat mengikuti penyelenggara setempat; tanggal_lunar null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "湖南省人民政府, 长沙火宫殿庙会: https://www.hunan.gov.cn/jxxx/hxwh/gms/201711/t20171111_4685336.html ; 湖南省人民政府, 长沙老字号之：火宫殿: https://www.hunan.gov.cn/jxxx/hxwh/cwd/201711/t20171111_4685378.html ; 中国非物质文化遗产网, 庙会（火宫殿庙会）: https://www.ihchina.cn/project_details/15126.html",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（火宫殿庙会）: https://www.ihchina.cn/project_details/15126/",
       "keyakinan": "yakin",
-      "tanggal_lunar": "六月廿三",
-      "tanggal_masehi_kira_kira": "Hari ke-23 bulan keenam kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": "Secara historis pada bulan tengah musim semi dan musim gugur menurut kalender tradisional; tanggal acara kontemporer dapat berubah dan tidak memiliki satu tanggal lunar baku yang dapat dipastikan dari sumber ICH nasional.",
       "asal_usul_legenda": "Versi populer menghubungkan pemujaan api dengan 祝融 sebagai figur penguasa api dalam tradisi Tiongkok kuno. Hubungan mitologis ini menjelaskan keyakinan masyarakat, bukan bukti sejarah tentang keberadaan figur tersebut.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Warga dan kelompok masyarakat mengadakan ritual penghormatan kepada 火神 di kompleks kuil.",
+          "kegiatan": "Warga dan kelompok masyarakat mengadakan ritual penghormatan kepada 火神; catatan ICH menyebut祭祀 pada bulan tengah musim semi dan musim gugur.",
           "daerah": "火宫殿, 坡子街, Tianxin, Changsha, Hunan"
         },
         {
@@ -5067,7 +5067,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian utama berlangsung selama lima hari pada sekitar 元宵节. Upacara pembukaan 开光大典 dilaksanakan 正月初五; prosesi penutupan 化灯 berlangsung pada akhir rangkaian. Karena tanggal keseluruhan tidak hanya satu hari, tanggal_lunar null.",
+      "catatan": "Rangkaian berlangsung lima hari di sekitar 元宵节. 开光大典 dilaksanakan 正月初五; rangkaian mencakup出灯、闹元宵 dan化灯. Hari puncak serta urutan prosesi mengikuti jadwal setempat; tanggal_lunar null karena rangkaian berlangsung beberapa hari.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 元宵节（河上龙灯胜会）: https://www.ihchina.cn/project_details/15085 ; 中国非物质文化遗产网, 傅叶茂（代表性传承人）: https://www.ihchina.cn/ccr_detail/3725.html",
@@ -5165,7 +5165,7 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Festival biasanya berlangsung tiga hari, dari 正月十四 hingga 正月十六, dengan puncak pada 元宵节 正月十五. Karena mencakup beberapa tanggal, tanggal_lunar null.",
+      "catatan": "Sumber ICH nasional mencatat kegiatan utama berlangsung tiga hari, dari 正月十四 hingga 正月十六, dengan puncak pada 正月十五. Sejak 腊月, perajin menyiapkan lampion; kelompok pertunjukan berkeliling pada 正月初八至十三 sebelum seleksi untuk acara kota.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 元宵节（淄博花灯会）: https://www.ihchina.cn/project_details/15087/ ; 国务院, 第四批国家级非物质文化遗产代表性项目名录: https://www.ihchina.cn/zhengce_details/11662",
@@ -5212,7 +5212,8 @@
         }
       ],
       "makna_filosofis": "Lampion menjadi simbol cahaya, harapan, dan kebersamaan pada awal tahun. Pertunjukan serta pasar mempertemukan seni tradisional, keluarga, dan kehidupan ekonomi kota.",
-      "variasi_daerah": "淄博花灯会 tersebar dengan pusat kegiatan di Zhangdian dan wilayah Zibo. Ragam lampion dan pertunjukan dapat berubah menurut penyelenggara dan tahun."
+      "variasi_daerah": "淄博花灯会 tersebar dengan pusat kegiatan di Zhangdian dan wilayah Zibo. Ragam lampion dan pertunjukan dapat berubah menurut penyelenggara dan tahun.",
+      "tanggal_masehi_kira_approx": "Tanggal 14–16 bulan pertama kalender lunar; puncak pada tanggal 15 saat Festival Lentera. Tanggal Gregorian berubah setiap tahun."
     },
     {
       "id": "FT-194",
@@ -5221,8 +5222,8 @@
       "hanzi_tradisional": null,
       "pinyin": "bīn xiàn dēng shān huì",
       "arti_harfiah": "Perayaan Gunung Lampion Binxian",
-      "makna": "Tradisi Festival Lentera di Huaguoshan, 水帘村, Binzhou, Shaanxi, yang menyalakan ratusan hingga ribuan lampu minyak pada lubang-lubang yang dibuat di permukaan tebing. Susunan cahaya membentuk gambar bangunan, menara, bintang, dan pola simbolik yang terlihat dari kejauhan.",
-      "asal_usul": "Wilayah Binzhou memiliki tradisi kuil yang tercatat dalam sejarah lokal sejak masa Tang. Susunan 灯山 yang dikenal sekarang diperluas pada masa Ming, lalu organisasi warga menjaga urutan penyalaan dan pewarisan tugas antargenerasi.",
+      "makna": "Tradisi Festival Lentera di Huaguoshan, 水帘村, Binzhou (nama lama Binxian), Shaanxi. Warga secara kolektif menyalakan ratusan hingga lebih dari seribu lampu minyak pada lubang-lubang tebing, membentuk gambar besar. Penyelenggaraan dilakukan bergiliran oleh warga menurut urutan tempat tinggal.",
+      "asal_usul": "Catatan lokal yang dikutip arsip ICH menyebut pekan kuil Binxian telah ramai pada masa Zhenguan Dinasti Tang. Susunan 灯山 diperbaiki dan diperluas pada masa Ming hingga membentuk skala yang dikenal sekarang. Jangan menyatakan bahwa seluruh bentuk lampion tebing yang kini ada telah identik sejak Tang.",
       "contoh": [
         {
           "hanzi": "彬县灯山会在正月十五举行。",
@@ -5277,7 +5278,7 @@
           "daerah": "Huaguoshan, 水帘村, Binzhou, Shaanxi"
         },
         {
-          "kegiatan": "Penduduk bergiliran mengorganisasi kegiatan dan menyiapkan lampu minyak serta sumbu.",
+          "kegiatan": "Warga bergiliran mengorganisasi kegiatan menurut urutan tempat tinggal; komunitas menyiapkan lampu minyak dan perlengkapan ritual.",
           "daerah": "水帘村, Binzhou, Shaanxi"
         },
         {
@@ -5319,8 +5320,8 @@
       "hanzi_tradisional": null,
       "pinyin": "máo shān huì chuán",
       "arti_harfiah": "Pertemuan Perahu Maoshan",
-      "makna": "Tradisi 清明 di Maoshan, Xinghua, Jiangsu, yang menggabungkan prosesi perahu, penghormatan kepada orang-orang yang gugur dalam konflik masa lalu, dan pertunjukan keterampilan mengemudikan perahu dengan galah. Perahu-perahu dihias bendera dan bergerak bersama di jaringan sungai setempat.",
-      "asal_usul": "Tradisi ini memiliki sejarah lebih dari 800 tahun dan dikaitkan dengan peristiwa pertempuran pada masa Song Selatan. Masyarakat kemudian memperingati para korban dengan berlayar menuju lokasi pemakaman dan medan perang lama untuk memberikan persembahan.",
+      "makna": "Tradisi 清明 di Maoshan, Xinghua, Jiangsu, yang berpusat pada rombongan perahu kolektif menuju makam lama dan lokasi konflik untuk menaburkan 麦饭 serta mempersembahkan arak. Setelah ritual penghormatan, peserta memperagakan keterampilan mengemudikan perahu dengan galah. Tradisi ritual ini kini juga disertai pertemuan dan pertunjukan perahu berskala besar.",
+      "asal_usul": "ICH nasional menghubungkan tradisi ini dengan beberapa lapisan ingatan sejarah: pertempuran 得胜湖 pada masa Shaoxing Dinasti Song Selatan, konflik pada akhir Yuan, perlawanan terhadap perompak Jepang pada masa Ming, serta korban perang modern. Karena itu, asal-usulnya tidak tepat disederhanakan menjadi satu peristiwa atau satu kelompok korban saja.",
       "contoh": [
         {
           "hanzi": "茅山会船在清明节举行。",
@@ -5361,10 +5362,10 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Kegiatan inti berlangsung pada 清明节 dan persiapannya dimulai sekitar sepuluh hari sebelumnya. Qingming ditentukan oleh 节气 dalam kalender matahari, bukan tanggal lunar tetap; karena itu tanggal_lunar wajib null.",
+      "catatan": "Persiapan kelompok perahu dimulai sekitar sepuluh hari sebelum 清明. Pada hari Qingming, rombongan menjalankan ritual penghormatan di makam lama dan lokasi konflik; setelahnya perahu bergerak di sungai untuk memperagakan keterampilan dan formasi. Qingming ditentukan oleh 节气 dalam kalender matahari, bukan tanggal lunar tetap; tanggal_lunar null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 清明节（茅山会船）: https://www.ihchina.cn/project_details/14910.html ; 江苏省人民政府, 兴化：茅山会船激情上演: https://www.jiangsu.gov.cn/art/2025/4/5/art_84347_11534411.html ; 兴化市人民政府, 江苏兴化：旗幡如海锣鼓喧 千年会船续乡魂: https://www.xinghua.gov.cn/ztzl/gjlswhmczt/rwxh/art/2025/art_419234781.html",
+      "sumber_ref": "中国非物质文化遗产网, 清明节（茅山会船）: https://www.ihchina.cn/project_details/14910.html ; 兴化市人民政府, 江苏兴化：旗幡如海锣鼓喧 千年会船续乡魂 (2025): https://www.xinghua.gov.cn/ztzl/gjlswhmczt/rwxh/art/2025/art_419234781.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Sekitar awal April, pada periode Qingming menurut kalender matahari; tanggal tepat berubah setiap tahun.",
@@ -5408,7 +5409,8 @@
         }
       ],
       "makna_filosofis": "Tradisi ini menekankan penghormatan terhadap korban perang, solidaritas antardesa, dan kerja sama kolektif. Perahu menjadi sarana ritual sekaligus lambang ingatan sejarah serta identitas masyarakat perairan.",
-      "variasi_daerah": "茅山会船 berpusat di Maoshan, Xinghua, dan berbeda dari 溱潼会船 meskipun keduanya memiliki akar tradisi serupa. Waktu persiapan, lokasi ritual, dan bentuk prosesi dapat bervariasi menurut desa."
+      "variasi_daerah": "茅山会船 berpusat di Maoshan, Xinghua, dan berbeda dari 溱潼会船 meskipun keduanya memiliki akar tradisi serupa. Waktu persiapan, lokasi ritual, dan bentuk prosesi dapat bervariasi menurut desa.",
+      "tanggal_masehi_kira_approx": "Sekitar awal April, pada periode Qingming menurut kalender matahari; tanggal tepat berubah setiap tahun."
     },
     {
       "id": "FT-196",
