@@ -1600,3 +1600,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-219 羌年: dipertahankan. ICH nasional mengonfirmasi tanggal umum 农历十月初一 dan durasi tiga sampai lima hari, dengan variasi antardesa serta sejarah gangguan dan upaya pemulihan pewarisan. Asal-usul awal dinyatakan tidak dapat dipastikan.
 - FT-220 畲族三月三: dipertahankan. ICH nasional mengonfirmasi tanggal 农历三月初三 dan tradisi Jingning, termasuk penghormatan leluhur, 乌饭, dan歌会. Legenda 乌稔 dicatat sebagai legenda komunitas; tidak dicampur dengan 三月三 milik kelompok etnis lain.
 - Kelima entri memenuhi ruang lingkup FT sebagai perayaan tradisional dengan praktik komunal. Tidak ada perubahan jumlah kandidat.
+
+
+## Review sumber FT-221–225 — selesai 2026-12-22
+
+- FT-221 上巳节: dipertahankan sebagai festival historis. ICH nasional dan museum menjelaskan perkembangan tanggal dari hari 巳 pertama bulan ketiga menjadi 三月初三 sejak Wei-Jin; tradisi klasik kemudian memudar setelah Song. Praktik masa kini seperti kegiatan budaya Fuzhou Xihu adalah pelestarian lokal, bukan bukti perayaan seragam secara nasional.
+- FT-222 寒食节: dikeluarkan dari keluaran kandidat mandiri, tetapi rekaman sumber tidak dihapus. ICH nasional mencatat tradisi Jiexiu sebagai 清明节（介休寒食清明习俗）, yang telah memadukan kebiasaan Hanshi, Shangsi, dan Qingming. Mengeluarkan entri terpisah menghindari tumpang tindih dengan FT-002 Qingming.
+- FT-223 春社日: dipertahankan sebagai tradisi社日 musiman historis yang memiliki persembahan komunitas dan pertemuan warga. Sumber pemerintah menjelaskan penentuan hari melalui 戊日 kelima setelah 立春; praktik masa kini tidak boleh digeneralisasi.
+- FT-224 秋社日: dipertahankan sebagai pasangan musiman 春社, berfokus pada ungkapan syukur setelah panen. Sumber pemerintah menjelaskan penentuan hari melalui 戊日 kelima setelah 立秋; praktik dan keberlangsungannya berbeda menurut daerah.
+- FT-225 天穿节: dikeluarkan dari keluaran kandidat, rekaman sumber tetap diarsipkan. Kajian Beijing Normal University menyimpulkan kegiatan utamanya dilakukan masing-masing rumah tangga, berskala kecil, dan umumnya tidak melibatkan kegiatan komunal lintas komunitas; tidak memenuhi batas FT untuk entri festival komunal mandiri.
+- Jumlah kandidat aktif berkurang dari 421 menjadi 419. FT-222 dan FT-225 tetap tercatat dalam manifest sebagai keputusan review, bukan dihapus dari arsip sumber.
