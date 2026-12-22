@@ -1659,3 +1659,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-249 dipertahankan; kalender登埂澡塘会 diperjelas sebagai春浴 saat musim kapuk sekitar Desember–Maret, juga terkait阔时节/春节 pada sejumlah sumber.
 - FT-250 dipertahankan; bulan lunar 9–10 dan kegiatan komunal saat panen didukung sumber Pusat Bahasa Etnis Universitas Minzu.
 - Manifest diperbarui untuk FT-247–250; dataset kandidat tetap 418. Tidak ada batch sumber historis yang diubah.
+
+
+### Review sumber FT-251–255 — 2026-12-22
+- FT-251 dipertahankan dan diperjelas:洗泥节 merupakan perayaan agraris平地瑶 pada lunar五月十三 setelah春耕; sumber pemerintah menyebut sebaran historis lebih dari 100 desa di perbatasan湘桂粤, sementara pelestarian paling utuh kini terutama di勾蓝瑶寨.
+- FT-252: status dan patch terdahulu direkonsiliasi, tanpa mengulang audit sumber.
+- FT-253 tetap di luar FT sebagai ritual leluhur desa di老人房, bukan festival mandiri.
+- FT-254 tetap ditahan; sumber Gelao 三月三祭婆王 ada, tetapi perlu klarifikasi etnografis lokal agar tidak tercampur dengan Mulao 花婆/婆王节.
+- FT-255 tetap di luar FT karena sumber menggambarkan terutama praktik keluarga dalam menghormati sapi, tanpa struktur festival komunal mandiri yang cukup.
+- Manifest dan kandidat diselaraskan; jumlah kandidat aktif tetap 418.
