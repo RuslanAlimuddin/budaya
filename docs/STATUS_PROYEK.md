@@ -556,3 +556,13 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-214 河东劝耕节: tetap di luar keluaran FT. Sumber ICH mencatat praktik historis pejabat daerah memegang bajak pada 农历二月初二, tetapi tidak memberi bukti cukup tentang festival komunal tersendiri yang masih berlangsung; rekaman sumber tidak dihapus.
 - FT-215 小年祭灶节: dipertahankan. Sumber ICH mengonfirmasi 小年/祭灶 sebagai rangkaian perayaan pra-Tahun Baru, dengan tanggal dan isi berbeda menurut daerah; hindari generalisasi sederhana utara–selatan.
 - Jumlah kandidat tidak berubah. FT-212, FT-213, dan FT-215 sudah ada dalam dataset dan kini berstatus selesai direview; FT-214 tetap di luar dataset kandidat. FT-211 telah direkonsiliasi ke status selesai direview.
+
+
+## Review sumber FT-216–220 — selesai 2026-12-22
+
+- FT-216 侗年: dipertahankan. ICH nasional mengonfirmasi praktik bergiliran di komunitas Rongjiang barat laut dan ritual 斗莎. Kalender ICH menjelaskan bahwa tanggal lunar 十一月初一 merupakan tanggal yang disepakati pada awal 1980-an di sejumlah wilayah; riwayat 杨节 sebelumnya berbeda antardaerah.
+- FT-217 苗年: dipertahankan. ICH nasional menegaskan perayaan mengikuti 苗历, bukan satu tanggal lunar Han yang seragam, berlangsung setelah panen dan diatur bergiliran antardesa. Cakupan dipersempit pada komunitas Danzhai/Leishan yang didokumentasikan; narasi 蚩尤 diperlakukan sebagai ingatan/kepercayaan tradisional, bukan fakta sejarah terverifikasi.
+- FT-218 彝族年: dipertahankan. ICH nasional mengonfirmasi nama 库史, perayaan di Liangshan sekitar 20 November pada hari baik setelah panen, tanpa tanggal tetap. Catatan Tang/Nanzhao tidak disamakan dengan bukti bahwa bentuk modern tidak berubah sejak masa itu.
+- FT-219 羌年: dipertahankan. ICH nasional mengonfirmasi tanggal umum 农历十月初一 dan durasi tiga sampai lima hari, dengan variasi antardesa serta sejarah gangguan dan upaya pemulihan pewarisan. Asal-usul awal dinyatakan tidak dapat dipastikan.
+- FT-220 畲族三月三: dipertahankan. ICH nasional mengonfirmasi tanggal 农历三月初三 dan tradisi Jingning, termasuk penghormatan leluhur, 乌饭, dan歌会. Legenda 乌稔 dicatat sebagai legenda komunitas; tidak dicampur dengan 三月三 milik kelompok etnis lain.
+- Kelima entri memenuhi ruang lingkup FT sebagai perayaan tradisional dengan praktik komunal. Tidak ada perubahan jumlah kandidat.
