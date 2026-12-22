@@ -555,4 +555,4 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-213 土族鸡蛋会节: dipertahankan. ICH nasional mencatat komunitas Tu di Huzhu dan Datong, tanggal berbeda (三月初三、初八、十八), persembahan kuil, 酬神舞, serta permainan telur. Cakupan dan tanggal dibatasi menurut lokasi.
 - FT-214 河东劝耕节: tetap di luar keluaran FT. Sumber ICH mencatat praktik historis pejabat daerah memegang bajak pada 农历二月初二, tetapi tidak memberi bukti cukup tentang festival komunal tersendiri yang masih berlangsung; rekaman sumber tidak dihapus.
 - FT-215 小年祭灶节: dipertahankan. Sumber ICH mengonfirmasi 小年/祭灶 sebagai rangkaian perayaan pra-Tahun Baru, dengan tanggal dan isi berbeda menurut daerah; hindari generalisasi sederhana utara–selatan.
-- Kandidat bertambah tiga entri (FT-212, FT-213, FT-215); FT-214 tetap tidak masuk dataset kandidat. FT-211 sudah ada dan telah direview sebelumnya.
+- Jumlah kandidat tidak berubah. FT-212, FT-213, dan FT-215 sudah ada dalam dataset dan kini berstatus selesai direview; FT-214 tetap di luar dataset kandidat. FT-211 telah direkonsiliasi ke status selesai direview.
