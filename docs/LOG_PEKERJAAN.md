@@ -1676,3 +1676,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-259 tetap di luar FT: NEAC/MUC mencatat ritual persembahan kepada秧苗土地 pada lunar六月初六 di wilayah tertentu, tetapi bukan festival komunal mandiri yang jelas.
 - FT-260 仡佬年 dipertahankan setelah review. Pusat Bahasa Etnis Universitas Minzu mendukung praktik Tahun Baru Gelao dan variasi lokal; tabel jurnal 2016 memberi rincian除夕至正月十五 serta kegiatan tradisional. Klaim kalender lama bulan kesepuluh tetap dikualifikasi.
 - Manifest dan metadata kandidat disinkronkan; jumlah kandidat aktif tetap 418.
+
+
+### Review sumber FT-261–265 — selesai 2026-12-22
+- FT-261 五大连池药泉会: dipertahankan. ICH nasional dan pemerintah provinsi mengonfirmasi festival Duanwu lintas komunitas Daur, Oroqen, Mongol, Manchu, dan Han, dengan rangkaian kegiatan ritual, seni, sosial, dan rekreasi selama tiga hari pada lunar 五月初四–初六. Koreksi penting: entri kandidat sebelumnya menyebut Ewenki; sumber ICH nasional menyebut Oroqen (鄂伦春族), sehingga kandidat diperbaiki.
+- FT-262 朝鲜族流头节: dipertahankan. Pemerintah Heilongjiang mengonfirmasi lunar 六月十五 dan rangkaian荐新, penghormatan dewa pertanian/leluhur, mandi di air mengalir ke timur, 流头面 dan jamuan. Sumber pemerintah 2026 di Ning'an juga mencatat festival tahunan di 江西村.
+- FT-263 达斡尔族抹黑节: dipertahankan. Pemerintah provinsi mengonfirmasi tradisi Meilisi pada 正月十六; laporan 2026 yang bersumber dari Departemen Propaganda Qiqihar mendokumentasikan perayaan komunal di莽格吐乡. Cerita asal-usul Khitan/惊鬼 tetap diperlakukan sebagai legenda.
+- FT-264 锡伯族鱼清明: tidak diaudit ulang karena sudah direview sebelumnya dan dikembalikan ke PERTAHANKAN; sumber pemerintah provinsi mendukung rangkaian komunal捕鱼、鱼宴、赛马、射箭、摔跤、音乐、歌舞 dan pertemuan哈拉.
+- FT-265 多克多尔山祭祀: tetap di luar FT; sumber menggambarkan ritual penghormatan gunung dengan tata persembahan khusus, tanpa bukti rangkaian festival publik mandiri.
+- Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah.
