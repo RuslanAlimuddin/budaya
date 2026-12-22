@@ -438,3 +438,12 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-264 锡伯族鱼清明: tidak diaudit ulang karena sudah direview sebelumnya dan dikembalikan ke PERTAHANKAN; sumber pemerintah provinsi mendukung rangkaian komunal捕鱼、鱼宴、赛马、射箭、摔跤、音乐、歌舞 dan pertemuan哈拉.
 - FT-265 多克多尔山祭祀: tetap di luar FT; sumber menggambarkan ritual penghormatan gunung dengan tata persembahan khusus, tanpa bukti rangkaian festival publik mandiri.
 - Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah.
+
+
+### Review sumber FT-266–270 — selesai 2026-12-22
+- FT-266 扎崇节: dipertahankan sebagai festival pasar/perdagangan publik. Pemerintah Kabupaten Aba mengonfirmasi pasar perdagangan tembikar dan pertemuan lintas wilayah Sichuan–Gansu–Qinghai. Klaim pemulihan 1985 dan tanggal modern 15–17 Juni hanya didukung profil daerah sekunder; kandidat kini menyatakan batas kekuatan sumber itu secara eksplisit.
+- FT-267 若木纽节: tidak diaudit ulang karena telah ditinjau sebelumnya dan dipertahankan dengan batasan komunitas Jiarong serta variasi 仁古若木纽/党日若木纽. Sumber pemerintah daerah menjelaskan dua pertemuan, kalender, durasi, kegiatan, dan partisipasi antardesa.
+- FT-268 新山傈僳族约德节: tidak diaudit ulang karena telah ditinjau sebelumnya dan dipertahankan khusus untuk komunitas Lisu Xinshan, Miyi.
+- FT-269 合江开秧门习俗: tetap di luar FT. Ini adalah adat pembukaan musim tanam dan ritual agraris; lomba serta demonstrasi pertanian modern tidak menjadikannya festival mandiri.
+- FT-270 川兴大蜡会: dipertahankan dengan batasan. 《四川省志·民俗志》 mencatat prosesi historis pada 正月初八; 西昌市文化馆 mencatat巡游 pada 2023, dan sumber pers daerah Sichuan mendokumentasikan prosesi publik pada 2026. Kandidat kini menyebut pelestarian/penghidupan kembali, bukan mengklaim kesinambungan tanpa putus.
+- Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah.
