@@ -457,3 +457,12 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-275 米阔勒节: duplikat FT-069 鄂温克族米阔鲁节; FT-069 dipertahankan sebagai entri lebih awal yang sudah memuat atribusi etnis dan cakupan lebih jelas.
 - Kelima entri dikeluarkan dari keluaran kandidat aktif, tetapi rekaman batch sumber dan register_decision awal tidak dihapus/diubah. Ini adalah deduplikasi berdasarkan identitas festival, bukan penilaian bahwa tradisinya tidak layak sebagai FT.
 - Jumlah kandidat aktif berkurang dari 418 menjadi 413.
+
+
+### Review sumber FT-276–280 dan deduplikasi — 2026-12-22
+- FT-276 西和乞巧节: dipertahankan sebagai varian regional 乞巧 yang tercatat dalam proyek warisan budaya nasional. Tanggal diperjelas: mulai malam 六月三十, atau 六月二十九 pada bulan kecil, sampai malam 七月初七; cakupan mencakup Xihe dan wilayah terkait di Lixian.
+- FT-277 瑶族耍望节: dikeluarkan sebagai duplikat FT-088 瑶族耍歌堂. Sumber Minzu University menjelaskan 耍望节 sebagai nama lain dari 耍歌堂, sehingga tidak layak dihitung sebagai festival tersendiri.
+- FT-278 朝鲜族秋夕节: dipertahankan sebagai ID kanonis lebih awal. Konten diperkaya dengan sumber resmi warisan budaya yang lebih rinci; FT-393 (judul/identitas tradisi sama) dikeluarkan dari keluaran aktif.
+- FT-279 延边朝鲜族老年节: dipertahankan sebagai perayaan komunitas modern khusus Yanbian. Kronologi diperjelas: usulan pada 1983 dan keputusan pemerintah prefektur pada April 1984; tanggal perayaan 15 Agustus Masehi.
+- FT-280 赫哲族开江节: dipertahankan dengan batasan komunitas Siping, Raohe. Sumber pemerintah mengonfirmasi kegiatan tahunan awal Mei dengan祭江、醒网 dan祈福; unsur wisata kontemporer dipisahkan dari inti tradisi.
+- FT-277 dan FT-393 diarsipkan di luar keluaran aktif; rekaman sumber dan register awal tetap dipertahankan.
