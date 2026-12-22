@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "26fc5ffc8d07393b742ec2ce25c9f1bc62af27b1",
-    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED"
+    "source_manifest_sha": "93ca165c2457357b9bd31a3d0b254ecfba84f901",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED;FT_261_ETHNIC_GROUP_CORRECTION;FT_262_2026_LOCAL_EVENT_SOURCE;FT_263_2026_COMMUNAL_EVENT_SOURCE"
   },
   "entri": [
     {
@@ -2973,7 +2973,7 @@
       "hanzi_tradisional": null,
       "pinyin": "wǔ dà lián chí yào quán huì",
       "arti_harfiah": "Perayaan Mata Air Obat Wudalianchi",
-      "makna": "五大连池药泉会, juga disebut 圣水节, adalah perayaan rakyat di kawasan Wudalianchi, Heilongjiang. Perayaan ini melibatkan masyarakat Daur, Ewenki, Mongol, Manchu, dan Han. Isinya memadukan penghormatan kepada alam, ritual mata air, pertunjukan rakyat, dan kegiatan rekreasi. Karena melibatkan beberapa komunitas, perayaan ini tidak tepat disebut festival eksklusif satu kelompok etnis.",
+      "makna": "五大连池药泉会, juga disebut 圣水节, adalah perayaan rakyat di kawasan Wudalianchi, Heilongjiang. Perayaan ini melibatkan masyarakat Daur, Oroqen, Mongol, Manchu, dan Han. Isinya memadukan penghormatan kepada alam, ritual mata air, pertunjukan rakyat, dan kegiatan rekreasi. Karena melibatkan beberapa komunitas, perayaan ini tidak tepat disebut festival eksklusif satu kelompok etnis.",
       "asal_usul": "Menurut dokumentasi pemerintah provinsi, tradisi ini dikaitkan dengan kisah pemburu Daur yang menemukan mata air mineral di kaki Yaquanshan lebih dari dua ratus tahun lalu. Masyarakat kemudian mengadakan kegiatan tahunan di sekitar mata air. Kisah penemuan tersebut adalah asal-usul tradisi yang dicatat secara lokal, bukan bukti medis mengenai khasiat air.",
       "contoh": [
         {
@@ -3015,10 +3015,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Diselenggarakan sekitar Festival Duanwu, pada tanggal empat hingga enam bulan kelima lunar menurut catatan provinsi. Program masa kini mencakup berbagai atraksi dan pertunjukan; kegiatan wisata kontemporer jangan dianggap seluruhnya sebagai unsur ritual lama. Klaim khasiat medis air mineral tidak disimpulkan dari catatan festival.",
+      "catatan": "Diselenggarakan sekitar Festival Duanwu, pada tanggal empat hingga enam bulan kelima lunar menurut catatan provinsi. Program masa kini mencakup berbagai atraksi dan pertunjukan; kegiatan wisata kontemporer jangan dianggap seluruhnya sebagai unsur ritual lama. Klaim khasiat medis air mineral tidak disimpulkan dari catatan festival. Daftar proyek warisan budaya takbenda nasional menyebut kelompok peserta sebagai达斡尔、鄂伦春、蒙古、满、汉; karena itu penyebutan鄂温克 dalam versi sebelumnya dikoreksi menjadi鄂伦春 (Oroqen).",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml ; 中国非物质文化遗产网《端午节（五大连池药泉会）》https://www.ihchina.cn/project_details/14920.html ; 黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "五月初四至初六（端午节前后）",
       "tanggal_masehi_kira_kira": null,
@@ -3098,10 +3098,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang dicatat adalah 农历六月十五. Praktik tradisional mencakup persembahan kepada dewa pertanian dan leluhur, mandi di air yang mengalir ke timur, serta jamuan. Pelaksanaan kontemporer dapat berbeda menurut komunitas.",
+      "catatan": "Tanggal yang dicatat adalah 农历六月十五. Praktik tradisional mencakup persembahan kepada dewa pertanian dan leluhur, mandi di air yang mengalir ke timur, serta jamuan. Pelaksanaan kontemporer dapat berbeda menurut komunitas. Pemerintah Provinsi Heilongjiang menyebut Ning安市文化馆 sebagai pelindung proyek dan merinci empat kegiatan pokok; laporan pemerintah tahun 2026 menyebut 江西村 mengadakan流头节 setiap tahun pada lunar六月十五.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml ; 黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml ; 住房和城乡建设部传统村落保护利用信息《宁安市：黑土地上的传统村落数字化挖掘和传播》https://www.mohurdic.org.cn/zz/tbgz/art/2026/art_faacce90bd5b4c99a6fe47ef75578e45.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "六月十五",
       "tanggal_masehi_kira_kira": null,
@@ -3181,10 +3181,10 @@
         "cerita_rakyat"
       ],
       "tingkat": "menengah",
-      "catatan": "Dirayakan pada 正月十六 di wilayah Meilisi, Qiqihar. Bahan hitam yang digunakan dalam praktik modern dapat berbeda dari abu tungku yang disebut dalam cerita asal-usul. Legenda tentang leluhur Khitan tidak diperlakukan sebagai fakta sejarah yang terverifikasi.",
+      "catatan": "Dirayakan pada 正月十六 di wilayah Meilisi, Qiqihar. Bahan hitam yang digunakan dalam praktik modern dapat berbeda dari abu tungku yang disebut dalam cerita asal-usul. Legenda tentang leluhur Khitan tidak diperlakukan sebagai fakta sejarah yang terverifikasi. Laporan pemerintah daerah yang diterbitkan melalui人民网 pada 2026 mengonfirmasi perayaan publik di莽格吐乡 pada正月十六, dengan saling mengoleskan锅底灰 dan partisipasi warga; ini mendukung bentuk komunal kontemporer, bukan berarti semua unsur program modern identik dengan bentuk lama.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml",
+      "sumber_ref": "黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c114266/201706/c00_31086894.shtml ; 黑龙江省文化和旅游厅《民俗类（42项）》https://wlt.hlj.gov.cn/wlt/c115582/202211/c00_31410750.shtml ; 人民网黑龙江频道《齐齐哈尔市梅里斯达斡尔族区举办抹黑节活动》（2026-03-05，来源：齐齐哈尔市委宣传部）https://hlj.people.com.cn/n2/2026/0305/c220005-41515868.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十六",
       "tanggal_masehi_kira_kira": null,
