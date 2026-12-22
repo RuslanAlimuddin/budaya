@@ -627,3 +627,8 @@ Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan F
 - FT-251 dipertahankan dan diperjelas dengan pembatasan cakupan平地瑶 serta勾蓝瑶寨 sebagai contoh pelestarian paling utuh.
 - FT-252 direkonsiliasi dengan hasil review sebelumnya; FT-253 dan FT-255 tetap di luar FT; FT-254 tetap ditahan untuk bukti lokal tambahan.
 - Kandidat aktif tetap 418 entri; manifest mencakup 635 ID unik. Tidak ada batch sumber historis yang diubah.
+
+
+### Review kandidat FT-256–260 — selesai 2026-12-22
+- FT-256 tetap ditahan untuk bukti komunitas/lokasi spesifik; FT-257–259 tetap di luar FT; FT-260 仡佬年 dipertahankan setelah review sumber.
+- Dataset kandidat aktif tetap 418 entri; manifest tetap mencakup 635 ID unik. Batch sumber historis tidak diubah.
