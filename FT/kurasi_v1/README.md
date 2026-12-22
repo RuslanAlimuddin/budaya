@@ -352,3 +352,13 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-194 彬县灯山会: ICH nasional mengonfirmasi pelaksanaan komunal tahunan pada 正月十五, lampu minyak di lubang tebing, serta tanggung jawab bergilir warga; kronologi Tang/Ming dibatasi sesuai sumber.
 - FT-195 茅山会船: ICH nasional mengonfirmasi ritual Qingming, persiapan sekitar sepuluh hari sebelumnya, dan lapisan sejarah yang beragam; tidak direduksi menjadi satu pertempuran.
 - Kelima entri dipertahankan; jumlah kandidat tidak berubah.
+
+
+## Review sumber FT-196–200 — 2026-12-22
+
+- FT-196 嵩山百节龙: ICH nasional menyebut usia tradisi lebih dari 390 tahun, 101 ruas, panjang lebih dari 400 meter, serta pusat di 严家畈湾, 燕矶镇; lokasi salah tulis “Kota Yanji” dinormalisasi.
+- FT-197 德江炸龙习俗: urutan 起水、出龙、游龙、炸龙、烧龙 dan puncak 正月十五 dikonfirmasi ICH nasional.
+- FT-198 苗族舞龙嘘花习俗: cakupan 156 desa dan jadwal 正月初五至十七 dikonfirmasi; puncak 正月十四至十五 dan 化龙 pada 十七.
+- FT-199 东山转灯: dikoreksi siklus yang sangat penting—五年三度, yaitu tiga tahun berturut-turut diadakan lalu jeda dua tahun; bukan tahunan tanpa jeda. Lokasi inti dan tahapan ritual dibatasi sesuai ICH nasional.
+- FT-200 潜江灯会: empat kelompok kegiatan dan urutan 上灯日、正月十五游灯日、正月十六燃灯日 dikonfirmasi; 园林城区 bukan “Kota Yuanlin”.
+- Kelima entri dipertahankan; jumlah kandidat tidak berubah.
