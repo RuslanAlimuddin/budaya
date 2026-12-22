@@ -1260,10 +1260,10 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal berbeda menurut wilayah dan periode; sumber kalender menyebut tanggal 12 atau 15 bulan kedua lunar. Makanan berikut merupakan pangan musim semi yang dapat dijumpai di beberapa tempat, bukan hidangan wajib atau seragam 花朝节.",
+      "catatan": "花朝节的传统日期存在南北差异。中国非遗网《2019年民俗年历》记载清代北方多以农历二月十五为花朝，南方多以二月十二为百花生日。传统活动包括结伴踏青赏花、以五色彩纸装饰花枝（赏红）。不同地区的当代复兴活动不代表全国统一举行。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》: https://www.ihchina.cn/project_details/18325",
+      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》: https://www.ihchina.cn/project_details/18325.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "二月十二或二月十五（因地区而异）",
       "tanggal_masehi_kira_kira": null,
@@ -1291,7 +1291,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini mencerminkan hubungan manusia dengan alam, keluarga, komunitas, dan harapan akan kehidupan yang lebih baik. Maknanya perlu dipahami dalam konteks wilayah dan masa tertentu, bukan sebagai kebiasaan seragam seluruh masyarakat Tiongkok.",
-      "variasi_daerah": "Praktik dan penanggalan berbeda menurut daerah. Entri ini membedakan catatan sejarah, kebiasaan setempat, dan simbolisme; makanan yang disebut bukan menu wajib universal."
+      "variasi_daerah": "北方常见农历二月十五，南方常见二月十二；具体日期受地区气候和历史习惯影响。传统汉族节日，现代一些地方有文化活动或复兴实践，不能据此推定各地持续普遍举行。"
     },
     {
       "id": "FT-227",
@@ -1300,7 +1300,7 @@
       "hanzi_tradisional": null,
       "pinyin": "yù fó jié",
       "arti_harfiah": "Festival Pemandian Buddha",
-      "makna": "浴佛节 adalah peringatan hari kelahiran Buddha Gautama dalam tradisi Buddhis Tiongkok. Pada sejumlah komunitas, umat menuangkan air bersih atau air harum ke atas rupang bayi Buddha sebagai lambang penyucian batin, penghormatan, dan tekad memperbaiki diri. Tanggal yang lazim dipakai dalam tradisi Han Tiongkok adalah tanggal delapan bulan keempat lunar.",
+      "makna": "浴佛节是汉传佛教纪念佛诞的重要节日，传统日期为农历四月初八。信众以净水或香汤浴洗佛像，并举行礼佛、诵经、供花等活动。浴佛象征净化身心、感念佛恩；不同佛教传统和地区的佛诞日期及仪式可能不同。",
       "asal_usul": "Ritual pemandian rupang Buddha berkembang dalam komunitas Buddhis Asia Timur dan menjadi bagian dari peringatan kelahiran Buddha. Catatan Museum Istana mengenai praktik di lingkungan istana Qing juga menyebut pemandian rupang Buddha serta tata persembahan.",
       "contoh": [
         {
@@ -1338,14 +1338,14 @@
       ],
       "tema": [
         "budaya_tradisi",
-        "kesehatan",
-        "moral"
+        "moral",
+        "agama"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal delapan bulan keempat lunar berlaku dalam tradisi yang dibahas Museum Istana; kalender peringatan kelahiran Buddha berbeda di berbagai negara dan aliran Buddhis. 乌饭 disebut sebagai kebiasaan rakyat tertentu, bukan aturan universal Buddhis.",
+      "catatan": "农历四月初八是中国汉地传统浴佛节日期。故宫博物院资料记录民间浴佛、放生、吃乌饭及清宫浴佛仪式；这些具体做法并非所有佛教地区或寺院的统一规定。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "故宫博物院《浴佛节》: https://www.dpm.org.cn/lemmas/244260.html",
+      "sumber_ref": "故宫博物院《浴佛节》: https://www.dpm.org.cn/lemmas/244260.html ; 故宫博物院《浴佛承应》: https://www.dpm.org.cn/lemmas/239933.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "四月初八（传统汉地纪日）",
       "tanggal_masehi_kira_kira": null,
@@ -1373,7 +1373,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini mencerminkan hubungan manusia dengan alam, keluarga, komunitas, dan harapan akan kehidupan yang lebih baik. Maknanya perlu dipahami dalam konteks wilayah dan masa tertentu, bukan sebagai kebiasaan seragam seluruh masyarakat Tiongkok.",
-      "variasi_daerah": "Praktik dan penanggalan berbeda menurut daerah. Entri ini membedakan catatan sejarah, kebiasaan setempat, dan simbolisme; makanan yang disebut bukan menu wajib universal."
+      "variasi_daerah": "此条主要描述中国汉传佛教传统。东亚、南亚及东南亚不同佛教传统对佛诞日的历法和庆祝方式并不完全相同；不应将农历四月初八表述为全球佛教统一日期。"
     },
     {
       "id": "FT-228",
@@ -1382,7 +1382,7 @@
       "hanzi_tradisional": null,
       "pinyin": "hán yī jié",
       "arti_harfiah": "Festival Pakaian Musim Dingin",
-      "makna": "寒衣节 adalah hari tradisional untuk mengenang leluhur dan menyampaikan simbol pakaian hangat bagi mereka yang telah meninggal. Dalam kebiasaan tertentu, keluarga menyiapkan pakaian dari kertas atau perlengkapan persembahan, lalu membakarnya sebagai lambang pengiriman. Tradisi ini berkaitan dengan penghormatan leluhur dan ingatan keluarga.",
+      "makna": "寒衣节通常在农历十月初一举行，是部分汉族地区祭奠先亡、象征性送寒衣的传统节日。常见形式包括扫墓、祭祖、焚献纸衣。山东地方志还记录鄄城等地以宗族为单位祭扫祖坟、祭祠堂；部分宗族会结合三天庙会和戏曲活动。不能把这种公共宗族活动推广为所有地区的统一习俗。",
       "asal_usul": "Praktik mengirim pakaian musim dingin tercatat dalam sumber-sumber sejarah dan adat, terutama pada masyarakat di wilayah utara. Kajian yang diterbitkan Museum Istana mengutip catatan era Qing dan sumber lokal tentang persembahan pada hari pertama bulan kesepuluh lunar.",
       "contoh": [
         {
@@ -1424,10 +1424,10 @@
         "emosi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal tradisionalnya adalah hari pertama bulan kesepuluh lunar. Bentuk ritual berbeda menurut daerah; pembakaran kertas bukan praktik universal dan perlu memperhatikan aturan keselamatan serta lingkungan setempat.",
+      "catatan": "农历十月初一是传统日期。焚献纸衣和家庭祭扫较常见；山东部分地区有宗族集体祭祀、庙会或戏曲活动。具体做法依地区和宗族而异，焚烧活动须遵守当地安全与环保规定。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "故宫博物院专题 PDF《十月初一烧衣节——从寄寒衣谈中国的孝道思想》: https://www.dpm.org.cn/Uploads/File/pdf/7a/e5/e6/7ae5e6679af117b1e21e83c8e47c945c.pdf",
+      "sumber_ref": "中国非物质文化遗产网《2019年民俗年历》: https://www.ihchina.cn/project_details/18325.html ; 山东地情档案《寒衣节、冬至》: https://shandong-chorography.org/database/a/section/81/article/213/ ; 山东地情档案《第一节传统节日｜鄄城县志》: https://shandong-chorography.org/database/ch8/section/1/article/543/",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "十月初一",
       "tanggal_masehi_kira_kira": null,
@@ -1455,7 +1455,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini mencerminkan hubungan manusia dengan alam, keluarga, komunitas, dan harapan akan kehidupan yang lebih baik. Maknanya perlu dipahami dalam konteks wilayah dan masa tertentu, bukan sebagai kebiasaan seragam seluruh masyarakat Tiongkok.",
-      "variasi_daerah": "Praktik dan penanggalan berbeda menurut daerah. Entri ini membedakan catatan sejarah, kebiasaan setempat, dan simbolisme; makanan yang disebut bukan menu wajib universal."
+      "variasi_daerah": "山东地方志记载，鄄城等地以族为单位祭祖、祭祠堂，鄄南刘氏宗族曾结合三天庙会和戏曲；惠民、滕州等地另有城隍出巡，庆云有庙会。其他地区多以家庭或宗族扫墓为主，不能概括为普遍大型公共节庆。"
     },
     {
       "id": "FT-229",
@@ -1464,7 +1464,7 @@
       "hanzi_tradisional": null,
       "pinyin": "tián cāng jié",
       "arti_harfiah": "Festival Mengisi Lumbung",
-      "makna": "填仓节 adalah tradisi rakyat yang berkaitan dengan harapan agar persediaan pangan dan hasil panen mencukupi. Di sejumlah wilayah utara, terutama catatan tentang Lüliang di Shanxi, tanggal 25 bulan pertama lunar disebut 老填仓, sedangkan tanggal 20 disebut 小填仓. Keluarga membuat bentuk lumbung dari abu atau menaburkan biji-bijian sebagai lambang kemakmuran.",
+      "makna": "填仓节是山西吕梁等地与农耕和粮食储备相关的地方年俗。吕梁地区以农历正月二十为小填仓、正月二十五为老填仓，家家在院落或打谷场画灰囤、撒五谷，祈愿粮食充足。部分村庄还举行集体供会、锣鼓、秧歌和说唱等活动。",
       "asal_usul": "Salah satu legenda lokal mengisahkan pejabat penjaga lumbung yang membagikan gandum kepada rakyat saat kelaparan, lalu membakar lumbung kerajaan. Namun kisah ini adalah legenda penjelas setempat, bukan fakta sejarah yang telah dibuktikan. Inti adatnya adalah doa untuk kecukupan pangan.",
       "contoh": [
         {
@@ -1507,7 +1507,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal 25 bulan pertama lunar terutama didokumentasikan sebagai kebiasaan masyarakat Lüliang, Shanxi; beberapa tempat mengenal tanggal 20 sebagai 小填仓. Cerita asal-usul tentang penjaga lumbung diperlakukan sebagai legenda lokal.",
+      "catatan": "日期和活动以山西吕梁地区资料为限：正月二十为小填仓，正月二十五为老填仓。仓官救灾故事属于地方传说，不是已证实的历史事件；当地一些村庄的公共供会与家户填仓习俗应加以区分。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "吕梁日报《吕梁填仓节文化趣谈》: https://www.sxllnews.cn/xyllwb/pc/con/202302/15/c139190.html",
@@ -1538,90 +1538,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini mencerminkan hubungan manusia dengan alam, keluarga, komunitas, dan harapan akan kehidupan yang lebih baik. Maknanya perlu dipahami dalam konteks wilayah dan masa tertentu, bukan sebagai kebiasaan seragam seluruh masyarakat Tiongkok.",
-      "variasi_daerah": "Praktik dan penanggalan berbeda menurut daerah. Entri ini membedakan catatan sejarah, kebiasaan setempat, dan simbolisme; makanan yang disebut bukan menu wajib universal."
-    },
-    {
-      "id": "FT-230",
-      "kategori": "FT",
-      "hanzi": "送穷节",
-      "hanzi_tradisional": null,
-      "pinyin": "sòng qióng jié",
-      "arti_harfiah": "Festival Mengusir Kemiskinan",
-      "makna": "送穷节 merujuk pada kebiasaan rakyat mengusir simbol kemiskinan dan kesialan melalui pembersihan rumah serta pembuangan sampah. Penanggalannya tidak tunggal: sejumlah daerah melakukannya pada hari kelima atau keenam bulan pertama lunar, sementara catatan lama juga menyebut hari terakhir bulan pertama. Tradisi ini sering berkaitan dengan 破五 dan kebiasaan menyambut kembali kegiatan sehari-hari.",
-      "asal_usul": "Kebiasaan 送穷 telah dikenal pada masa Tang dan disebut dalam karya Han Yu《送穷文》. Sumber pemerintah Shanghai mencatat perbedaan tanggal dan kaitannya dengan pembersihan rumah, sedangkan sumber warisan budaya takbenda menjelaskan tradisi 赶五穷 pada hari kelima bulan pertama lunar.",
-      "contoh": [
-        {
-          "hanzi": "送穷节有清扫房屋的习俗。",
-          "pinyin": "sòng qióng jié yǒu qīng sǎo fáng wū de xí sú",
-          "id": "Festival Songqiong memiliki kebiasaan membersihkan rumah."
-        },
-        {
-          "hanzi": "人们把垃圾扫出门外。",
-          "pinyin": "rén men bǎ lā jī sǎo chū mén wài",
-          "id": "Orang-orang menyapu sampah ke luar rumah."
-        },
-        {
-          "hanzi": "送穷表达辞旧迎新的愿望。",
-          "pinyin": "sòng qióng biǎo dá cí jiù yíng xīn de yuàn wàng",
-          "id": "Mengusir kemiskinan menyatakan harapan meninggalkan yang lama dan menyambut yang baru."
-        }
-      ],
-      "kata_kunci": [
-        {
-          "hanzi": "送穷",
-          "pinyin": "sòng qióng",
-          "id": "Mengusir kemiskinan secara simbolis."
-        },
-        {
-          "hanzi": "扫除",
-          "pinyin": "sǎo chú",
-          "id": "Menyapu dan membersihkan."
-        },
-        {
-          "hanzi": "破五",
-          "pinyin": "pò wǔ",
-          "id": "Hari kelima bulan pertama lunar, saat sejumlah pantangan tahun baru dianggap berakhir."
-        }
-      ],
-      "tema": [
-        "uang",
-        "keluarga",
-        "budaya_tradisi",
-        "nasihat_hidup"
-      ],
-      "tingkat": "menengah",
-      "catatan": "Tanggal bervariasi menurut wilayah dan sumber: hari kelima, keenam, ketujuh, atau akhir bulan pertama lunar. Jangan menyamakan seluruh tradisi 送穷 dengan satu tanggal nasional yang baku.",
-      "catatan_bunyi": null,
-      "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "上海市人民政府《大年初六：马日送穷开市迎客》: https://www.shhk.gov.cn/xwzx/002008/002008040/20240215/53019a70-258c-441f-b0f5-d44f792958bb.html ; 中国非物质文化遗产网《春节礼俗之正月初五赶五穷》: https://www.ihchina.cn/art/detail/id/10344.html",
-      "keyakinan": "cukup yakin",
-      "tanggal_lunar": "正月初五、初六或其他地方日期（不统一）",
-      "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
-      "adat_dan_kegiatan": [
-        "大扫除并把积存的垃圾清理出门（membersihkan rumah dan membuang sampah yang terkumpul）",
-        "部分地区举行象征性的送穷仪式（di beberapa daerah melakukan ritual simbolis mengusir kemiskinan）",
-        "商家在部分地区择日开市，寓意新年开张（di beberapa tempat pedagang membuka usaha kembali sebagai tanda awal tahun）"
-      ],
-      "makanan_khas": [
-        {
-          "hanzi": "饺子",
-          "pinyin": "jiǎo zi",
-          "id": "Pangsit yang lazim dimakan pada 破五 di banyak wilayah utara."
-        },
-        {
-          "hanzi": "煎饼",
-          "pinyin": "jiān bǐng",
-          "id": "Panekuk; disebut dalam catatan adat tertentu terkait pengusiran kemiskinan."
-        },
-        {
-          "hanzi": "年糕",
-          "pinyin": "nián gāo",
-          "id": "Kue tahun baru yang melambangkan harapan akan kemajuan; bukan hidangan khusus wajib 送穷."
-        }
-      ],
-      "makna_filosofis": "Tradisi ini mencerminkan hubungan manusia dengan alam, keluarga, komunitas, dan harapan akan kehidupan yang lebih baik. Maknanya perlu dipahami dalam konteks wilayah dan masa tertentu, bukan sebagai kebiasaan seragam seluruh masyarakat Tiongkok.",
-      "variasi_daerah": "Praktik dan penanggalan berbeda menurut daerah. Entri ini membedakan catatan sejarah, kebiasaan setempat, dan simbolisme; makanan yang disebut bukan menu wajib universal."
+      "variasi_daerah": "吕梁各县及村庄细节不同。孝义等地有正月二十小填仓、二十五老填仓；离石部分村庄举行集体制作供品、搭会会、锣鼓、秧歌和弹唱。部分旧祭祀活动已消失，不能推广为全中国统一节日。"
     },
     {
       "id": "FT-231",
