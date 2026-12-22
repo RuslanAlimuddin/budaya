@@ -6,7 +6,7 @@
 
 ## Isi
 
-- `FT_KANDIDAT_001_635_BAGIAN_01.json` sampai `BAGIAN_08.json`: 421 rekaman kandidat yang dipertahankan, dipisahkan agar mudah diperiksa.
+- `FT_KANDIDAT_001_635_BAGIAN_01.json` sampai `BAGIAN_08.json`: 419 rekaman kandidat yang dipertahankan, dipisahkan agar mudah diperiksa.
 - `MANIFEST_KANDIDAT_FT_V1.csv`: seluruh 635 ID, asal batch, keputusan register, hasil review, dan status kandidat.
 
 ## Komposisi
@@ -16,7 +16,7 @@
 - 20 entri yang dikembalikan ke PERTAHANKAN setelah review, dengan catatan editorial.
 - 41 entri hasil review yang dipertahankan dengan pembatasan cakupan.
 - 1 entri yang semula berkeputusan KELUARKAN dikembalikan ke FT setelah review sumber.
-- Total kandidat: **421 rekaman**.
+- Total kandidat: **419 rekaman**.
 
 Tidak masuk kandidat:
 - 170 entri dengan keputusan register KELUARKAN yang belum ditinjau per ID.
@@ -34,9 +34,9 @@ Catatan batas editorial telah diterapkan pada field `catatan` dan diringkas kemb
 
 ## Validasi terakhir
 
-- 8 JSON berisi 421 rekaman.
-- 421 ID unik; tidak ada ID ganda.
-- Set ID JSON sama persis dengan 421 baris kandidat pada manifest.
+- 8 JSON berisi 419 rekaman.
+- 419 ID unik; tidak ada ID ganda.
+- Set ID JSON sama persis dengan 419 baris kandidat pada manifest.
 - Seluruh 88 ID sasaran memiliki catatan editorial di `catatan` dan ringkasan batas pada `makna`.
 - FT-109, FT-115, FT-256, FT-254, dan FT-232 tidak muncul dalam dataset kandidat.
 - FT-376, FT-382, dan FT-395 memiliki penanda unsur festival.
