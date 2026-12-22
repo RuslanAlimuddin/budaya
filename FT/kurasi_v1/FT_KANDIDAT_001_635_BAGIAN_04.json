@@ -3784,10 +3784,10 @@
     {
       "id": "FT-278",
       "kategori": "FT",
-      "hanzi": "中秋节（朝鲜族秋夕节）",
+      "hanzi": "朝鲜族秋夕节",
       "hanzi_tradisional": null,
-      "pinyin": "zhōng qiū jié ( cháo xiǎn zú qiū xī jié )",
-      "arti_harfiah": "Festival Pertengahan Musim Gugur (Festival Chuseok masyarakat Korea).",
+      "pinyin": "cháo xiǎn zú qiū xī jié",
+      "arti_harfiah": "Festival Chuseok masyarakat Korea di Tiongkok.",
       "makna": "朝鲜族秋夕节, disebut 秋夕 atau 嘉徘, adalah salah satu dari empat hari raya tradisional utama masyarakat Korea. Di wilayah Tieling, Liaoning, tradisi ini diwariskan antara lain di komunitas Korea di Kaiyuan, Changtu, dan Xifeng. Kegiatan utamanya mencakup penghormatan kepada leluhur, perawatan makam, jamuan keluarga dengan hasil panen baru, serta permainan dan tarian rakyat. Walaupun bertepatan dengan tanggal lunar yang sama dengan Festival Pertengahan Musim Gugur, bentuk budaya dan praktiknya memiliki ciri khas masyarakat Korea. Cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
       "asal_usul": "Dokumentasi resmi mengutip 《三国史记》 abad ke-12 yang mencatat kisah 嘉徘 pada masa awal kerajaan Silla: perempuan dari enam kelompok dibagi menjadi dua tim untuk berlomba menenun, lalu pada tanggal 15 bulan kedelapan hasilnya dinilai dan kelompok yang kalah menjamu kelompok pemenang. Kisah ini merupakan narasi asal-usul yang dicatat dalam sumber sejarah tersebut; entri ini tidak menyatakan bahwa seluruh praktik Chuseok masa kini berasal langsung dari satu perlombaan itu.",
       "contoh": [
@@ -3833,7 +3833,7 @@
       "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain. Batas cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
       "catatan_bunyi": null,
       "sumber": "data_internet",
-      "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》 https://www.ihchina.cn/project_details/14937.html",
+      "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》https://www.ihchina.cn/project_details/14937.html；辽宁省民族和宗教事务委员会《铁岭市朝鲜族“秋夕节”入选国家级非物质文化遗产项目名录》https://mzw.ln.gov.cn/mzw/xxgk/dtxw/zhyw/3D0BA5544D034D7B90AED47F5CEDAF21/index.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月十五",
       "tanggal_masehi_kira_kira": null,
