@@ -20,7 +20,7 @@
       "batch_42_hasil.json"
     ],
     "records_in_part": 70,
-    "total_candidate_records": 420,
+    "total_candidate_records": 421,
     "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
     "editorial_text_changes": "BELUM_DITERAPKAN"
   },
@@ -4437,7 +4437,7 @@
       "hanzi_tradisional": null,
       "pinyin": "jiǔ huá shān miào huì",
       "arti_harfiah": "Pekan Kuil Gunung Jiuhua",
-      "makna": "Ruang kegiatan keagamaan dan kemasyarakatan di Gunung Jiuhua, Chizhou, Anhui, yang berpusat pada penghormatan kepada 地藏菩萨. Rangkaian tahunannya mencakup upacara Buddha, peringatan Kṣitigarbha, kegiatan pasar, serta pertunjukan rakyat.",
+      "makna": "Ruang kegiatan keagamaan dan kemasyarakatan berkala di Gunung Jiuhua, Chizhou, Anhui, yang berpusat pada penghormatan kepada 地藏菩萨. Rangkaian mencakup 佛诞节、 自恣日、地藏诞日 dan 阴骘大会, disertai upacara Buddhis, ziarah, pertunjukan rakyat, dan pasar.",
       "asal_usul": "Tradisi berkembang di sekitar pusat ziarah Buddha Gunung Jiuhua. Ingatan keagamaan setempat menghubungkan gunung ini dengan 金乔觉, seorang biksu asal Silla yang dihormati sebagai 地藏菩萨; kisah tersebut merupakan tradisi keagamaan.",
       "contoh": [
         {
@@ -4479,13 +4479,13 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian tidak memiliki satu tanggal tunggal: 佛诞节 pada 四月初八, 自恣日 pada 七月十五, 地藏诞日 secara tradisional pada 七月三十, serta 阴骘大会 pada 十月十五. Tanggal_lunar null karena beberapa hari perayaan berbeda.",
+      "catatan": "Rangkaian memiliki beberapa hari utama: 佛诞节 pada 四月初八, 自恣日 pada 七月十五, 地藏诞日 pada 七月三十, serta 阴骘大会 pada 十月十五. Sumber ICH nasional menyebut keempatnya sebagai pertemuan berkala; tanggal Gregorian berubah setiap tahun.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 九华山庙会: https://www.ihchina.cn/art/detail/id/15132.html ; 中国风景名胜区协会, 九华山文化活动: https://www.china-npa.org/info/2205.jspx",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（九华山庙会）: https://www.ihchina.cn/project_details/15132.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Rangkaian tahunan pada hari ke-8 bulan ke-4, hari ke-15 bulan ke-7, sekitar hari ke-30 bulan ke-7, dan hari ke-15 bulan ke-10 kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Hari ke-8 bulan ke-4, hari ke-15 dan ke-30 bulan ke-7, serta hari ke-15 bulan ke-10 kalender lunar; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Versi populer dalam tradisi Buddhis setempat menyebut 金乔觉 sebagai biksu yang menjalani laku spiritual di Jiuhua dan kemudian dihormati sebagai penjelmaan 地藏菩萨. Ini adalah kisah keagamaan yang diwariskan umat, bukan kesimpulan sejarah yang harus diterima secara literal.",
       "adat_dan_kegiatan": [
         {
@@ -4497,7 +4497,7 @@
           "daerah": "Biara-biara Gunung Jiuhua, Chizhou, Anhui"
         },
         {
-          "kegiatan": "Peziarah mengikuti 大愿法会 untuk memperingati 地藏诞日.",
+          "kegiatan": "Peziarah mengikuti 大愿法会 untuk memperingati 地藏诞日 pada 七月三十.",
           "daerah": "Kuil-kuil utama Gunung Jiuhua, Chizhou, Anhui"
         },
         {
@@ -4577,13 +4577,13 @@
         "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Hari-hari utama meliputi 四月初八 (佛诞), 四月十八 (娘娘庙会), 四月廿八 (药王庙会), dan 五月十三 (关帝庙会). Karena terdiri atas beberapa hari pertemuan, tanggal_lunar null.",
+      "catatan": "Hari-hari utama yang dicatat sumber ICH nasional meliputi 四月初八 (佛诞), 四月十八 (娘娘庙会), 四月廿八 (药王庙会), dan 五月十三 (关帝庙会). Catatan sejarah daerah juga menyebut tanggal pertemuan Guandi lain, sehingga daftar ini tidak dianggap sebagai satu-satunya bentuk kalender historis. Karena terdiri atas beberapa hari pertemuan, tanggal_lunar null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 北山庙会: https://www.ihchina.cn/project_details/15129.html ; 吉林省地方志编纂委员会, 北山庙会: https://dfz.jl.gov.cn/fwzwhyc/xy/201709/t20170926_5217510.html",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（北山庙会）: https://www.ihchina.cn/project_details/15129.html ; 吉林省地方志编纂委员会, 北山庙会: https://dfz.jl.gov.cn/fwzwhyc/xy/201709/t20170926_5217510.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Pertemuan utama berlangsung pada hari ke-8, ke-18, dan ke-28 bulan ke-4 serta hari ke-13 bulan ke-5 kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Pertemuan utama menurut daftar ICH nasional berlangsung pada hari ke-8, ke-18, dan ke-28 bulan ke-4 serta hari ke-13 bulan ke-5 kalender lunar; catatan lokal lama juga merekam hari Guandi lain. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Tradisi ini tidak bertumpu pada satu legenda asal-usul tunggal. Cerita mengenai para dewa yang dihormati merupakan bagian dari kepercayaan kuil dan perlu dibedakan dari sejarah pembangunan kompleks kuil.",
       "adat_dan_kegiatan": [
         {
@@ -4633,8 +4633,8 @@
       "hanzi_tradisional": null,
       "pinyin": "liǎn qiǎo fàn xí sú",
       "arti_harfiah": "Kebiasaan Mengumpulkan Bahan untuk Hidangan Qiaofan",
-      "makna": "Tradisi makan bersama warga Yangshudi Xia Village, Huairou, Beijing, pada Festival Lentera hari keenam belas. Bahan pangan dikumpulkan dari rumah-rumah, dimasak bersama, lalu dibagikan sebagai lambang kebersamaan, rasa syukur kepada burung, dan harapan memperoleh keterampilan serta keberuntungan.",
-      "asal_usul": "Tradisi ini berkembang sejak masa Jiaqing–Daoguang pada Dinasti Qing di Yangshudi Xia Village, Liulimiao. Masyarakat setempat mewariskan kisah tentang burung pipit yang membantu leluhur desa memperoleh benih tanaman; kisah ini menjadi penjelasan folklor atas kebiasaan memberi makan burung.",
+      "makna": "Tradisi makan bersama warga 杨树下村 (Yangshuxia), Liulimiao, Huairou, Beijing, pada tanggal 16 bulan pertama lunar, sehari setelah Festival Lentera. Bahan pangan dikumpulkan dari rumah-rumah, dimasak bersama, lalu disantap warga; sebelum makan, masyarakat menaburkan makanan untuk burung sebagai ungkapan rasa syukur dan harapan panen.",
+      "asal_usul": "Tradisi ini berkembang sejak masa Jiaqing–Daoguang pada Dinasti Qing di 杨树下村, Liulimiao. Masyarakat setempat mewariskan kisah tentang burung pipit yang membantu leluhur desa memperoleh benih tanaman; kisah tersebut merupakan legenda lokal yang menjelaskan kebiasaan memberi makan burung.",
       "contoh": [
         {
           "hanzi": "敛巧饭习俗已有很长的历史。",
@@ -4686,19 +4686,19 @@
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Anak perempuan mengumpulkan millet, jagung, sayuran, daging, dan bahan pangan dari rumah-rumah warga.",
-          "daerah": "Yangshudi Xia Village, Liulimiao, Huairou, Beijing"
+          "daerah": "Yangshuxia Village, Liulimiao, Huairou, Beijing"
         },
         {
           "kegiatan": "Perempuan dewasa memasak 百家饭 dan 百家菜 dalam kuali besar untuk dimakan bersama.",
-          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+          "daerah": "Yangshuxia Village, Huairou, Beijing"
         },
         {
           "kegiatan": "Sebelum makan, warga melakukan 扬饭喂鸟 sambil mengucapkan doa untuk panen dan kecukupan pangan.",
-          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+          "daerah": "Yangshuxia Village, Huairou, Beijing"
         },
         {
           "kegiatan": "Jarum, benang, bidal, atau uang logam dimasukkan secara simbolis ke dalam hidangan; pertunjukan rakyat dapat menyertai acara.",
-          "daerah": "Yangshudi Xia Village, Huairou, Beijing"
+          "daerah": "Yangshuxia Village, Huairou, Beijing"
         }
       ],
       "makanan_khas": [
@@ -4722,7 +4722,7 @@
         }
       ],
       "makna_filosofis": "Tradisi ini menekankan gotong royong, rasa syukur terhadap alam, kepedulian kepada burung, dan kebersamaan lintas keluarga. Unsur乞巧 menjadi simbol harapan agar anggota masyarakat memperoleh kecakapan dan kehidupan yang baik.",
-      "variasi_daerah": "Kebiasaan ini terutama diwariskan di Yangshudi Xia Village, Liulimiao, Huairou. Festival budaya modern dapat menambahkan panggung, pameran, dan kegiatan wisata, yang tidak semuanya merupakan unsur tradisi lama."
+      "variasi_daerah": "Tradisi ini terutama diwariskan di 杨树下村 (Yangshuxia), Liulimiao, Huairou. Festival budaya modern dapat menambahkan panggung, pameran, dan kegiatan wisata yang bukan seluruhnya unsur tradisi lama."
     },
     {
       "id": "FT-189",
@@ -4731,7 +4731,7 @@
       "hanzi_tradisional": null,
       "pinyin": "ài huī shàng yuán jié",
       "arti_harfiah": "Festival Shangyuan Aihui",
-      "makna": "Perayaan Festival Lentera khas Aihui, Heihe, Heilongjiang, yang terbentuk melalui perjumpaan budaya Han, Manchu, Daur, Evenki, dan Oroqen. Tradisi menampilkan pejabat lampion, Yangge, teka-teki, arak-arakan, serta permainan rakyat musim dingin.",
+      "makna": "Perayaan Festival Lentera khas Aihui, Heihe, Heilongjiang, yang berkembang sebagai perayaan rakyat lintas kelompok etnis setempat. Tradisi menampilkan pengangkatan simbolis 灯官, arak-arakan, Yangge, teka-teki, dan permainan rakyat musim dingin; kegiatan Yangge dimulai pada hari ketiga Tahun Baru lunar dan mencapai puncak pada malam 元宵节.",
       "asal_usul": "Tradisi ini berkembang sejak masa Kangxi pada Dinasti Qing di Aihui. Kemakmurannya pernah digambarkan dalam puisi bambu tentang malam Yuanxiao karya Yang Xiheng, sehingga perayaan tersebut memiliki jejak dalam sastra lokal.",
       "contoh": [
         {
@@ -4773,10 +4773,10 @@
         "anak"
       ],
       "tingkat": "menengah",
-      "catatan": "Berpusat pada 元宵节, yaitu 正月十五. Kegiatan dapat dimulai dan disiapkan pada hari-hari sekitar tanggal tersebut, tetapi hari inti perayaan adalah tanggal lima belas bulan pertama lunar.",
+      "catatan": "Hari inti adalah 元宵节, 正月十五. Menurut arsip ICH nasional, 闹秧歌 dimulai 正月初三 dan mencapai puncak pada malam 元宵节; kegiatan lain seperti 立灯官 dan 布阵容 berlangsung dalam rangkaian perayaan. Tanggal Gregorian berubah setiap tahun.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 瑷珲上元节: https://www.ihchina.cn/project_details/23872/ ; 黑河市爱辉区文化馆, 项目资料见国家级非遗名录",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（瑷珲上元节）: https://www.ihchina.cn/project_details/23872/ ; 中国非物质文化遗产网, 字里拾“遗”丨“瑷”: https://www.ihchina.cn/news_1_details/24629.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
       "tanggal_masehi_kira_kira": "Hari ke-15 bulan pertama kalender lunar, saat Festival Lentera; tanggal Gregorian berubah setiap tahun.",
@@ -4829,7 +4829,7 @@
       "hanzi_tradisional": null,
       "pinyin": "gàn nán kè jiā chàng chuán xí sú",
       "arti_harfiah": "Tradisi Nyanyian Perahu Hakka Gannan",
-      "makna": "Rangkaian tradisi Tahun Baru masyarakat Hakka di Nan Kang, Ganzhou, Jiangxi, yang berpusat pada perahu ritual atau 神船. Kegiatannya mencakup pembuatan perahu kertas, penyambutan, nyanyian ritual berbahasa Hakka, arak-arakan, tarian naga dan singa, serta pelepasan atau pembakaran perahu pada penutupan.",
+      "makna": "Rangkaian tradisi Tahun Baru masyarakat Hakka di Nan Kang, Ganzhou, Jiangxi, yang berpusat pada perahu ritual 神船. Kegiatannya mencakup pembuatan perahu kertas, penyambutan dan kunjungan perahu ke balai leluhur, nyanyian ritual berbahasa Hakka, arak-arakan, serta pengantaran atau pembakaran perahu pada penutupan.",
       "asal_usul": "Tradisi ini berakar pada kebiasaan ritual akhir tahun dan berkembang di komunitas Hakka Gannan. Nyanyian serta ritual perahu diwariskan antargenerasi melalui kelompok marga dan balai leluhur; tradisi setempat menghubungkan sejumlah nyanyian dengan penghormatan kepada 屈原.",
       "contoh": [
         {
@@ -4871,13 +4871,13 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian umumnya dimulai 腊月廿七 atau 腊月廿八 dan berakhir 正月十六, sekitar dua puluh hari. Karena melintasi dua bulan lunar dan tidak ditetapkan pada satu tanggal, tanggal_lunar null.",
+      "catatan": "Rangkaian berlangsung sekitar 腊月廿七 atau 腊月廿八 hingga 正月十六, sekitar 20 hari. 神船 dibuat pada 正月初一至初五; 正月初六至十五, kelompok marga bergiliran menerima perahu dan gambar ritual di balai leluhur; rangkaian berakhir pada 正月十六. Karena melintasi dua bulan lunar, tanggal_lunar null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 元宵节（赣南客家唱船习俗）: https://www.ihchina.cn/project_details/23873/ ; 南康区人民政府, 南康传统文化之民俗篇: https://www.nkjx.gov.cn/nkqrmzf/c104117/202304/129078f5d22c4d40ad57c052120801cc.shtml ; 南康区信息公开, 载满乡音乡韵的祈福之舟: https://www.nkjx.gov.cn/nkqxxgk/c116370/202502/b801027f81d94b62bd038a47b70e3f15.shtml",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（赣南客家唱船习俗）: https://www.ihchina.cn/project_details/23873/ ; 南康区人民政府, 载满乡音乡韵的祈福之舟: https://www.nkjx.gov.cn/nkqxxgk/c116370/202502/b801027f81d94b62bd038a47b70e3f15.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Dari hari ke-27 atau ke-28 bulan kedua belas lunar hingga hari ke-16 bulan pertama lunar berikutnya; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Sekitar hari ke-27 atau ke-28 bulan kedua belas lunar hingga hari ke-16 bulan pertama lunar berikutnya; pembuatan 神船 berlangsung hari ke-1 sampai ke-5 bulan pertama, kunjungan ke balai leluhur hari ke-6 sampai ke-15. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Versi populer dalam penjelasan masyarakat mengaitkan nyanyian dan perahu ritual dengan penghormatan kepada 屈原 serta harapan mengusir wabah dan menyambut keberuntungan. Penjelasan ini merupakan ingatan ritual komunitas dan tidak boleh dianggap sebagai bukti bahwa seluruh unsur tradisi berasal langsung dari zaman 屈原.",
       "adat_dan_kegiatan": [
         {
