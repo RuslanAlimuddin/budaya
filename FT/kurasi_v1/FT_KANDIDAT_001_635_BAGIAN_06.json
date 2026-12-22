@@ -21,8 +21,8 @@
     ],
     "records_in_part": 62,
     "total_candidate_records": 418,
-    "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
-    "editorial_text_changes": "BELUM_DITERAPKAN"
+    "source_manifest_sha": "2f5ea2c4fe982a1d406bf440b4b79b77d823a987",
+    "editorial_text_changes": "BELUM_DITERAPKAN;FT_393_DUPLICATE_FT_278"
   },
   "entri": [
     {
@@ -3424,118 +3424,6 @@
       ],
       "makna_filosofis": "Prosesi ini mengungkapkan harapan kolektif akan kesehatan dan keselamatan. Kunjungan rumah ke rumah, pemberian bunga, dan balasan angpao membentuk hubungan timbal balik antara rombongan ritual dan keluarga yang dikunjungi.",
       "variasi_daerah": "嗦啰嗹 merupakan bentuk khas Anhai. Unsur arak-arakan kepala Raja Naga, tokoh 花婆, dan kunjungan rumah ke rumah tidak boleh digeneralisasi sebagai tata cara semua perayaan Duanwu di Fujian."
-    },
-    {
-      "id": "FT-393",
-      "kategori": "FT",
-      "hanzi": "中秋节（朝鲜族秋夕节）",
-      "hanzi_tradisional": null,
-      "pinyin": "zhōng qiū jié ( cháo xiǎn zú qiū xī jié )",
-      "arti_harfiah": "Festival Pertengahan Musim Gugur (Festival Chuseok masyarakat Korea).",
-      "makna": "朝鲜族秋夕节, disebut 秋夕 atau 嘉徘, adalah salah satu dari empat hari raya tradisional utama masyarakat Korea. Di wilayah Tieling, Liaoning, tradisi ini diwariskan antara lain di komunitas Korea di Kaiyuan, Changtu, dan Xifeng. Kegiatan utamanya mencakup penghormatan kepada leluhur, perawatan makam, jamuan keluarga dengan hasil panen baru, serta permainan dan tarian rakyat. Walaupun bertepatan dengan tanggal lunar yang sama dengan Festival Pertengahan Musim Gugur, bentuk budaya dan praktiknya memiliki ciri khas masyarakat Korea. Cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
-      "asal_usul": "Dokumentasi resmi mengutip 《三国史记》 abad ke-12 yang mencatat kisah 嘉徘 pada masa awal kerajaan Silla: perempuan dari enam kelompok dibagi menjadi dua tim untuk berlomba menenun, lalu pada tanggal 15 bulan kedelapan hasilnya dinilai dan kelompok yang kalah menjamu kelompok pemenang. Kisah ini merupakan narasi asal-usul yang dicatat dalam sumber sejarah tersebut; entri ini tidak menyatakan bahwa seluruh praktik Chuseok masa kini berasal langsung dari satu perlombaan itu.",
-      "contoh": [
-        {
-          "hanzi": "秋夕时，家人一起祭拜祖先。",
-          "pinyin": "qiū xī shí ， jiā rén yì qǐ jì bài zǔ xiān",
-          "id": "Pada perayaan Chuseok, keluarga bersama-sama menghormati leluhur."
-        },
-        {
-          "hanzi": "大家用新米做饭，也准备松糕。",
-          "pinyin": "dà jiā yòng xīn mǐ zuò fàn ， yě zhǔn bèi sōng gāo",
-          "id": "Semua orang memasak nasi dari beras baru dan menyiapkan songpyeon."
-        },
-        {
-          "hanzi": "节日里，人们还会跳农乐舞。",
-          "pinyin": "jié rì lǐ ， rén men hái huì tiào nóng yuè wǔ",
-          "id": "Saat hari raya, orang-orang juga menarikan tarian nongak."
-        }
-      ],
-      "kata_kunci": [
-        {
-          "hanzi": "秋夕",
-          "pinyin": "qiū xī",
-          "id": "Nama perayaan Chuseok dalam masyarakat Korea."
-        },
-        {
-          "hanzi": "伐草省墓",
-          "pinyin": "fá cǎo xǐng mù",
-          "id": "Membersihkan rumput dan merawat makam leluhur."
-        },
-        {
-          "hanzi": "松糕",
-          "pinyin": "sōng gāo",
-          "id": "Kue beras tradisional Korea yang disebut sebagai salah satu makanan perayaan."
-        }
-      ],
-      "tema": [
-        "keluarga",
-        "budaya_tradisi",
-        "makanan"
-      ],
-      "tingkat": "menengah",
-      "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain. Batas cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
-      "catatan_bunyi": null,
-      "sumber": "data_internet",
-      "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》 https://www.ihchina.cn/project_details/14937.html",
-      "keyakinan": "yakin",
-      "tanggal_lunar": "八月十五",
-      "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": "Riwayat perlombaan menenun pada masa Silla disampaikan melalui catatan 《三国史记》 sebagaimana dikutip situs warisan budaya. Karena merupakan narasi sejarah asal-usul yang diwariskan, uraian ini diatribusikan kepada sumber dan tidak diperlakukan sebagai kepastian tunggal tentang pembentukan semua unsur festival.",
-      "adat_dan_kegiatan": [
-        {
-          "kegiatan": "前往祖坟伐草省墓，摆放食物并焚香祭礼",
-          "daerah": "辽宁省铁岭市开原市、昌图县、西丰县朝鲜族聚居区"
-        },
-        {
-          "kegiatan": "家族成员在宗家举行茶礼，表达对祖先的敬意",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "kegiatan": "用当年新米做新稻米饭、酿米酒并共享节日饮食",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "kegiatan": "举行黄牛游戏，为老黄牛盖草帘并牵行村庄",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "kegiatan": "搭建并点燃月亮房，进行赏月、拜月和祈愿活动",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "kegiatan": "跳农乐舞、圆月游戏及江江水月来等民俗歌舞",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        }
-      ],
-      "makanan_khas": [
-        {
-          "hanzi": "新稻米饭",
-          "pinyin": "xīn dào mǐ fàn",
-          "id": "Nasi yang dibuat dari hasil panen padi tahun berjalan sebagai ungkapan syukur atas panen baru.",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Arak beras yang dibuat untuk jamuan keluarga pada perayaan.",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "hanzi": "松糕",
-          "pinyin": "sōng gāo",
-          "id": "Kue beras tradisional Korea yang disiapkan dalam perayaan Chuseok.",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        },
-        {
-          "hanzi": "打糕",
-          "pinyin": "dǎ gāo",
-          "id": "Kue beras ketan yang dibuat dengan cara ditumbuk; termasuk makanan tradisional yang disebut sumber.",
-          "daerah": "辽宁省铁岭市朝鲜族社区"
-        }
-      ],
-      "makna_filosofis": "Chuseok menghubungkan rasa syukur atas hasil panen dengan penghormatan kepada leluhur dan kebersamaan keluarga. Permainan serta tarian bersama memperluas perayaan dari ruang keluarga ke ruang komunal.",
-      "variasi_daerah": "Entri ini merujuk khusus pada komunitas Korea di wilayah Tieling, Liaoning. Sumber menyebut variasi kegiatan menurut tempat dan keluarga; bentuknya tidak identik dengan seluruh tradisi Zhongqiu masyarakat Han maupun semua komunitas Korea di luar Tieling."
     },
     {
       "id": "FT-394",
