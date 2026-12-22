@@ -19,7 +19,7 @@
       "batch_55_hasil.json",
       "batch_56_hasil.json"
     ],
-    "records_in_part": 55,
+    "records_in_part": 52,
     "total_candidate_records": 418,
     "source_manifest_sha": "29b8e4cdc98af54e6e693a911a9bb061c0b562d9",
     "editorial_text_changes": "BELUM_DITERAPKAN"
@@ -2367,89 +2367,6 @@
       ],
       "makna_filosofis": "额节 menghubungkan pergantian tahun dalam kalender Shui dengan rasa syukur atas panen, penghormatan leluhur, dan pemeliharaan hubungan sosial. Penanggalan lokal menunjukkan bahwa kelompok etnis dapat memiliki sistem waktu yang berbeda.",
       "variasi_daerah": "Dokumentasi kontemporer menyoroti 黎明关水族乡 di Libo, khususnya 太吉村. Penjelasan tentang hari 酉 atau 亥 tidak boleh diterapkan pada semua perayaan Shui yang memiliki nama dan aturan kalender berbeda."
-    },
-    {
-      "id": "FT-245",
-      "kategori": "FT",
-      "hanzi": "畲族打尘日",
-      "hanzi_tradisional": null,
-      "pinyin": "shē zú dǎ chén rì",
-      "arti_harfiah": "Hari Bersih-Bersih Akhir Tahun She",
-      "makna": "打尘日 adalah kebiasaan rumah tangga menjelang tahun baru pada sebagian komunitas She di Zhejiang selatan: keluarga membersihkan dapur, mencuci perabot, dan membuang kotoran rumah. Sumber pemerintah membedakan kebiasaan ini dari 谢神日 di komunitas She Guangdong timur, ketika keluarga membawa persembahan ke aula leluhur atau kuil untuk berterima kasih kepada dewa. Kedua praktik berdekatan waktunya tetapi bukan satu tradisi yang identik.",
-      "asal_usul": "Kebiasaan ini berkaitan dengan pembersihan rumah menjelang pergantian tahun dan penutupan siklus kegiatan tahunan. Sumber pemerintah provinsi membedakan istilah regional 浙南畲族的打尘日 dan 粤东畲族的谢神日. Keduanya memiliki kedekatan waktu tetapi tidak boleh dianggap persis ritual yang sama.",
-      "contoh": [
-        {
-          "hanzi": "浙南部分畲村有打尘日。",
-          "pinyin": "zhè nán bù fèn shē cūn yǒu dǎ chén rì",
-          "id": "Sebagian desa She di Zhejiang selatan memiliki Hari Bersih-Bersih."
-        },
-        {
-          "hanzi": "家家户户清扫厨房和家具。",
-          "pinyin": "jiā jiā hù hù qīng sǎo chú fáng hé jiā jù",
-          "id": "Setiap keluarga membersihkan dapur dan perabot."
-        },
-        {
-          "hanzi": "粤东部分畲村把这类日子称为谢神日。",
-          "pinyin": "yuè dōng bù fèn shē cūn bǎ zhè lèi rì zi chēng wéi xiè shén rì",
-          "id": "Sebagian desa She di Guangdong timur menyebut hari semacam ini sebagai Hari Berterima Kasih kepada Dewa."
-        }
-      ],
-      "kata_kunci": [
-        {
-          "hanzi": "打尘",
-          "pinyin": "dǎ chén",
-          "id": "Membersihkan debu dan kotoran rumah menjelang tahun baru."
-        },
-        {
-          "hanzi": "谢神",
-          "pinyin": "xiè shén",
-          "id": "Menyampaikan penghormatan atau rasa terima kasih kepada dewa."
-        },
-        {
-          "hanzi": "祠堂",
-          "pinyin": "cí táng",
-          "id": "Aula leluhur tempat keluarga atau komunitas menjalankan ritual."
-        }
-      ],
-      "tema": [
-        "keluarga",
-        "kesehatan",
-        "budaya_tradisi"
-      ],
-      "tingkat": "menengah",
-      "catatan": "打尘日 terutama berupa pembersihan rumah tangga pada tanggal 12/15 atau 12/24 lunar; tidak ditemukan bukti cukup bahwa kegiatan ini sendiri memiliki struktur perayaan publik/komunal. 谢神日 di Guangdong timur adalah praktik penghormatan di kuil yang berbeda, dan tidak boleh digabungkan sebagai satu entri. Karena itu FT-245 dikeluarkan dari keluaran kandidat FT, sementara rekaman sumber tetap diarsipkan.",
-      "catatan_bunyi": null,
-      "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "福建省人民政府《畲族有哪些风俗习惯？》 https://www.fujian.gov.cn/hdjl/hdjlzsk/mzzjt/mz/201809/t20180929_4521588.htm ; 国家语言资源监测与研究民族语言中心《畲族习俗》 https://nmlr.muc.edu.cn/info/1120/1344.htm",
-      "keyakinan": "cukup yakin",
-      "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
-      "adat_dan_kegiatan": [
-        "打扫灶房并清除积尘（membersihkan dapur dan menghilangkan debu yang menumpuk）",
-        "洗刷家具和生活器具（mencuci perabot dan peralatan rumah tangga）",
-        "清扫庭院并清理垃圾（menyapu halaman dan membuang sampah）",
-        "粤东部分村落准备牲畜到祠堂或宫庙谢神（di sebagian desa Guangdong timur membawa persembahan hewan ke aula leluhur atau kuil untuk berterima kasih kepada dewa）"
-      ],
-      "makanan_khas": [
-        {
-          "hanzi": "祭牲",
-          "pinyin": "jì shēng",
-          "id": "Hewan persembahan yang disiapkan dalam sebagian praktik 谢神 di Guangdong timur."
-        },
-        {
-          "hanzi": "米酒",
-          "pinyin": "mǐ jiǔ",
-          "id": "Arak beras yang lazim dalam jamuan dan persembahan lokal."
-        },
-        {
-          "hanzi": "糯米食品",
-          "pinyin": "nuò mǐ shí pǐn",
-          "id": "Makanan berbahan ketan yang dapat hadir dalam jamuan lokal; bukan hidangan wajib yang terverifikasi untuk 打尘日."
-        }
-      ],
-      "makna_filosofis": "Pembersihan akhir tahun melambangkan penataan kembali ruang hidup dan kesiapan menyambut siklus baru. Praktik 谢神 memperlihatkan dimensi rasa syukur dalam kepercayaan lokal, tetapi keduanya tidak harus dipahami sebagai satu ritual yang identik.",
-      "variasi_daerah": "浙南畲族 disebut menjalankan 打尘日 pada tanggal 15 atau 24 bulan kedua belas lunar; 粤东畲族 menyebut 谢神日 dan berkunjung ke tempat ibadah. Waktu dan kegiatan berbeda antarkawasan."
     },
     {
       "id": "FT-247",
