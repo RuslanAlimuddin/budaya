@@ -130,8 +130,8 @@
       "hanzi_tradisional": null,
       "pinyin": "yún qiū shān zhōng hé jié",
       "arti_harfiah": "Festival Zhonghe Gunung Yunqiu",
-      "makna": "Perayaan tradisional di Gunung Yunqiu, Kabupaten Xiangning, Shanxi, yang berpusat pada penghormatan kepada dewa tanah dan permohonan panen. Rangkaian kegiatannya mencakup pendakian ziarah ke puncak, pertunjukan rakyat, pasar desa, dan ritual memohon kesejahteraan.",
-      "asal_usul": "中和节 merupakan perayaan tradisional yang berakar pada ritual pertanian dan penghormatan kepada kekuatan pelindung tanah. Di Yunqiu Shan, kebiasaan 朝顶 atau mendaki ke puncak dipandang sebagai kelanjutan tradisi persembahan setelah memperoleh hasil panen. Festival ini terdaftar sebagai warisan budaya takbenda nasional Tiongkok pada 2011.",
+      "makna": "Festival tradisional di Gunung Yunqiu, Kabupaten Xiangning, Shanxi, dengan hari utama 农历二月十五. Kegiatan komunitas meliputi pertemuan desa, ziarah朝顶 ke puncak, prosesi dengan genderang dan秧歌, persembahan di kuil土地, serta permohonan panen dan kesejahteraan. Ini adalah bentuk lokal 中和节 yang berpusat di Yunqiu Shan.",
+      "asal_usul": "Dokumentasi ICH mengaitkan 中和节 dengan tradisi ritual pertanian dan persembahan setelah panen, serta menyebut narasi penghormatan kepada 后稷. Penjelasan tentang asal-usul sejak zaman Xia merupakan narasi sejarah-tradisi dalam dokumentasi warisan, bukan bukti bahwa bentuk festival sekarang telah berlangsung tanpa perubahan sejak masa itu.",
       "contoh": [
         {
           "hanzi": "云丘山中和节以二月十五为正日。",
@@ -172,10 +172,10 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Hari utama 云丘山中和节 adalah 农历二月十五. Tanggal Gregorian berubah setiap tahun. Perayaan berpusat di Gunung Yunqiu, Kabupaten Xiangning, Shanxi, dan tradisinya juga tersebar di sejumlah wilayah晋南 seperti Jishan, Xinjiang, Hejin, Wanrong, Xiangfen, dan Quwo.",
+      "catatan": "Hari utama 云丘山中和节 adalah 农历二月十五. Festival ini terdaftar sebagai warisan budaya takbenda nasional pada 2011 atas pengajuan Kabupaten Xiangning. Kegiatan dan会儿 diselenggarakan oleh desa-desa sekitar; variasi antardesa harus dipertahankan. Jangan menyamakan bentuk Yunqiu dengan seluruh tradisi 中和节 di Tiongkok.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 中和节（云丘山中和节）: https://www.ihchina.cn/project_details/15280/ ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
+      "sumber_ref": "中国非物质文化遗产网, 中和节（云丘山中和节）, 项目编号Ⅹ-123: https://www.ihchina.cn/project_details/15280/ ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
       "keyakinan": "yakin",
       "tanggal_lunar": "二月十五",
       "tanggal_masehi_kira_kira": "Hari ke-15 bulan kedua kalender lunar; tanggal Gregorian berubah setiap tahun.",
@@ -228,8 +228,8 @@
       "hanzi_tradisional": null,
       "pinyin": "tǔ zú jī dàn huì jié",
       "arti_harfiah": "Festival Pertemuan Telur Suku Tu",
-      "makna": "Perayaan tradisional masyarakat Tu di wilayah Huzhu dan Datong, Qinghai. Warga membawa telur rebus ke tempat ibadah, mengikuti persembahan dan doa yang dipimpin pemuka agama, serta saling mengetukkan telur sebagai permainan dan tanda kebersamaan. Ritualnya berkaitan dengan permohonan keselamatan, panen, dan kesejahteraan ternak.",
-      "asal_usul": "Festival ini tumbuh dalam kehidupan masyarakat Tu yang memadukan kebiasaan desa, keyakinan setempat, dan praktik keagamaan. Telur menjadi benda utama karena mudah dibawa, dibagikan, dan dimainkan bersama. Rangkaian ritual dan permainan diwariskan melalui komunitas setempat, dengan waktu pelaksanaan yang berbeda menurut wilayah.",
+      "makna": "Perayaan komunal masyarakat Tu di Huzhu dan Datong, Qinghai, yang dikenal melalui persembahan di kuil, doa dan酬神舞 oleh法师, serta permainan saling mengetukkan telur rebus. Kegiatan tersebut dimaksudkan dalam kepercayaan setempat untuk memohon perlindungan dari bencana, hasil panen baik, dan kesejahteraan ternak.",
+      "asal_usul": "Sumber ICH nasional mendokumentasikan 鸡蛋会 sebagai tradisi masyarakat Tu di Huzhu dan Datong, tetapi tidak menetapkan satu kisah asal-usul tunggal. Karena itu, entri ini menjelaskan praktik dan makna ritual yang tercatat tanpa mengarang kronologi atau legenda asal-usul.",
       "contoh": [
         {
           "hanzi": "土族鸡蛋会节在青海举行。",
@@ -270,10 +270,10 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal pelaksanaan tidak seragam: sumber mencatat hari ketiga, kedelapan, atau kedelapan belas bulan ketiga lunar menurut komunitas di Huzhu dan Datong. Karena tidak ada satu tanggal baku untuk seluruh tradisi, tanggal_lunar diisi null. Jadwal dan praktik harus ditautkan ke desa penyelenggara, bukan digeneralisasi ke semua masyarakat Tu.",
+      "catatan": "Tanggal berbeda menurut lokasi: sumber ICH nasional mencatat 农历三月初三、初八 atau十八, bukan satu tanggal seragam. Upacara kuil, 酬神舞, dan permainan telur merupakan unsur yang terdokumentasi; desa penyelenggara dan susunan ritual perlu disebut secara lokal, bukan digeneralisasi kepada seluruh masyarakat Tu.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 2019年民俗年历（鸡蛋会节）: https://www.ihchina.cn/project_details/18325 ; 青海省民族宗教事务委员会, 土族传统节庆资料: https://mzw.qinghai.gov.cn/ (portal lembaga; jadwal lokal perlu konfirmasi lebih lanjut)",
+      "sumber_ref": "中国非物质文化遗产网, 2019年民俗年历（鸡蛋会节）: https://www.ihchina.cn/project_details/18325 ; 中国国家地理, 生活在三大高原交汇处的民族——土族: https://www.dili360.com/cng/article/p5d11e783d61a981.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Umumnya berada pada bulan ketiga kalender lunar, dengan tanggal 3, 8, atau 18 menurut daerah; tanggal Gregorian berubah setiap tahun.",
@@ -326,7 +326,7 @@
       "hanzi_tradisional": null,
       "pinyin": "xiǎo nián jì zào jié",
       "arti_harfiah": "Festival Xiaonian untuk Menghormati Dewa Dapur",
-      "makna": "Rangkaian adat menjelang Tahun Baru Imlek yang berpusat pada penghormatan kepada 灶神, dewa dapur yang dipercaya menjaga urusan rumah tangga. Keluarga menyiapkan persembahan manis, mengadakan 送灶 atau mengantar dewa dapur, membersihkan rumah, dan mulai menyiapkan kebutuhan tahun baru.",
+      "makna": "小年 adalah perayaan menjelang春节 yang menandai dimulainya rangkaian persiapan Tahun Baru. Salah satu kegiatan utamanya di banyak komunitas adalah 祭灶 atau 送灶, yakni memberi persembahan kepada 灶神 menurut kepercayaan rakyat; keluarga juga membersihkan rumah dan menyiapkan kebutuhan perayaan. Isi dan tanggalnya berbeda menurut daerah.",
       "asal_usul": "Penghormatan kepada 灶神 telah lama menjadi bagian dari kepercayaan rumah tangga Tiongkok. Dalam cerita rakyat, dewa dapur naik ke langit menjelang tahun baru untuk melaporkan perilaku keluarga kepada 玉皇大帝. Persembahan manis berkembang sebagai simbol harapan agar laporan yang disampaikan membawa kebaikan.",
       "contoh": [
         {
@@ -368,10 +368,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal Xiaonian berbeda menurut komunitas. Banyak wilayah di Tiongkok utara melaksanakannya pada 腊月二十三, sedangkan sejumlah wilayah selatan pada 腊月二十四; tradisi masyarakat perairan juga pernah mencatat 腊月二十五. Karena tidak ada satu tanggal lunar yang berlaku untuk seluruh Tiongkok, tanggal_lunar diisi null. Perbedaan daerah tidak selalu dapat diringkas hanya sebagai utara versus selatan.",
+      "catatan": "Tanggal 小年 tidak seragam dan tidak dapat diringkas hanya sebagai perbedaan utara–selatan: 腊月二十三 lazim di sebagian wilayah utara, 腊月二十四 di banyak komunitas lain, dan tradisi perairan pernah mencatat 腊月二十五. Sumber ICH juga mencatat wilayah yang menggunakan tanggal berbeda atau makna 小年 yang lain. Karena itu tanggal_lunar=null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, “小年”不小: https://www.ihchina.cn/news_1_details/9700.html ; 中国非物质文化遗产网, 留住年俗: https://www.ihchina.cn/art/detail/id/10274.html ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
+      "sumber_ref": "中国非物质文化遗产网, “小年”不小: https://www.ihchina.cn/news_1_details/9700.html ; 中国非物质文化遗产网, 进入腊月啦！干完这几件大事，咱就过年啦！: https://www.ihchina.cn/news_1_details/9725.html ; 中国非物质文化遗产网, 河东传统节俗述略: https://www.ihchina.cn/Article/Index/detail?id=21332",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Umumnya pada hari ke-23 atau ke-24 bulan kedua belas lunar; sebagian tradisi perairan mencatat hari ke-25. Tanggal Gregorian berubah setiap tahun.",
