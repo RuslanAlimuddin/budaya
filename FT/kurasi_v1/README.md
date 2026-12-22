@@ -402,3 +402,12 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-219 羌年: dipertahankan. ICH nasional mengonfirmasi tanggal umum 农历十月初一 dan durasi tiga sampai lima hari, dengan variasi antardesa serta sejarah gangguan dan upaya pemulihan pewarisan. Asal-usul awal dinyatakan tidak dapat dipastikan.
 - FT-220 畲族三月三: dipertahankan. ICH nasional mengonfirmasi tanggal 农历三月初三 dan tradisi Jingning, termasuk penghormatan leluhur, 乌饭, dan歌会. Legenda 乌稔 dicatat sebagai legenda komunitas; tidak dicampur dengan 三月三 milik kelompok etnis lain.
 - Kelima entri memenuhi ruang lingkup FT sebagai perayaan tradisional dengan praktik komunal. Tidak ada perubahan jumlah kandidat.
+
+
+### Review sumber FT-246–250 — selesai 2026-12-22
+- FT-246 查干淖尔冬捕习俗: keputusan sebelumnya untuk tetap di luar keluaran FT dipertahankan. ICH nasional mengategorikannya sebagai adat penangkapan ikan musim dingin; festival wisata modern di sekitar kegiatan tersebut tidak otomatis menjadikan adat kerja itu festival mandiri.
+- FT-247 苗族芦笙节: dipertahankan sebagai kelompok festival lokal, bukan satu perayaan Miao dengan tanggal universal. Kandidat diperjelas dengan contoh 舟溪甘囊香芦笙节 (Kaili; lunar 正月十六至二十一 menurut dokumentasi daerah) dan 谷陇“九·二七”芦笙会 (Huangping; lunar 九月二十七至二十九).
+- FT-248 苗族新禾节: dipertahankan dan diperbaiki. Sumber menyebut waktu sekitar 小暑至大暑 ketika padi musim panas tumbuh baik/awal mulai matang; desa memilih tanggal sesuai adat dan keadaan tanaman. Redaksi yang mengesankan padi baru mulai tumbuh telah dikoreksi.
+- FT-249 傈僳族澡塘会: dipertahankan dan kalender diperjelas. Untuk 登埂, sumber Kementerian Kebudayaan mencatat musim mekarnya kapuk sekitar Desember–Maret, serta pertemuan pada 阔时节 atau春节; tidak ada tanggal lunar tunggal.
+- FT-250 傈僳族收获节: dipertahankan. Pusat Bahasa Etnis Universitas Minzu mendukung waktu lunar bulan 9–10 saat padi baru dan jagung dipanen, dengan jamuan, api unggun, nyanyian, dan tari.
+- FT-247–250 kini berstatus selesai ditinjau pada manifest. FT-246 tetap di luar kandidat. Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah. Review ini bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah.
