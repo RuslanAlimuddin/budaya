@@ -1659,3 +1659,9 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-249 dipertahankan; kalender登埂澡塘会 diperjelas sebagai春浴 saat musim kapuk sekitar Desember–Maret, juga terkait阔时节/春节 pada sejumlah sumber.
 - FT-250 dipertahankan; bulan lunar 9–10 dan kegiatan komunal saat panen didukung sumber Pusat Bahasa Etnis Universitas Minzu.
 - Manifest diperbarui untuk FT-247–250; dataset kandidat tetap 418. Tidak ada batch sumber historis yang diubah.
+
+
+### Review kandidat FT-246–250 — selesai 2026-12-22
+- FT-246 tetap di luar keluaran kandidat; FT-247–250 dipertahankan setelah review sumber terarah.
+- Koreksi editorial diterapkan pada FT-247 (pembatasan contoh festival lokal), FT-248 (waktu festival dikaitkan dengan padi musim panas dan padi awal matang), serta FT-249 (musim 登埂澡塘会 dan variasi waktu lokal). FT-250 diverifikasi tanpa patch substantif.
+- Jumlah kandidat aktif tetap 418; manifest tetap mencakup 635 ID unik. Dataset masih kandidat kerja, bukan rilis produksi.
