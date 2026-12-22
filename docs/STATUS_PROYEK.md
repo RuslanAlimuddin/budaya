@@ -655,3 +655,11 @@ Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan F
 - Empat entri dipertahankan (FT-276, FT-278, FT-279, FT-280) setelah koreksi cakupan/tanggal/kronologi dan penambahan rujukan.
 - Dua duplikat dikeluarkan dari dataset aktif: FT-277 (duplikat FT-088) dan FT-393 (duplikat FT-278). ID kanonis yang lebih awal dipertahankan.
 - Jumlah kandidat aktif setelah deduplikasi: 411. Batch sumber dan keputusan register awal tetap dipertahankan.
+
+
+### Review FT-281–285 — 2026-12-22
+- Lima entri diperiksa terhadap sumber pemerintah/ICH dan dibandingkan dengan dataset aktif; tidak ditemukan duplikat langsung.
+- FT-281, FT-282, FT-285 dipertahankan setelah penguatan sumber/cakupan.
+- FT-283 dipertahankan dengan batasan kalender dan pemisahan dari 虎节 tradisional.
+- FT-284 syarat editorial sebelumnya diselesaikan dengan pembatasan pada perayaan komunal Hongwan, Maitreya.
+- Jumlah kandidat aktif tetap 411; tidak ada ID baru dikeluarkan atau ditambahkan.
