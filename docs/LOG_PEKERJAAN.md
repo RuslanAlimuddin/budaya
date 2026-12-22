@@ -1524,3 +1524,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-180 药王山庙会: durasi tradisional diperjelas menjadi sepuluh hari lunar 2/2–2/11, dengan pertunjukan opera mulai 2/6; jadwal kontemporer dibedakan.
 - Kandidat bagian 03, manifest, README, dan catatan proyek diperbarui; batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah/etnografi.
+
+
+## 2026-12-22 — Review sumber kandidat FT-181–185
+- FT-181 赶茶场: tanggal kedua pertemuan dikonsolidasikan sesuai dua sumber ICH nasional: 春社 1/15 dan 秋社 bulan 10 tanggal 15. Klaim 10/16 dari kandidat lama dihapus karena tidak mendapat dukungan setara dalam pemeriksaan ini.
+- FT-182 前童元宵行会: jadwal 1/10, 1/14, dan malam 1/14–15 diperjelas sesuai ICH nasional dan sumber Ningbo.
+- FT-183 柳林盘子会: alias, cakupan Liulin/Mucun, rentang 1/13–26, dan puncak 1/15 diverifikasi.
+- FT-184 石城灯会: periode 1/1 sampai谢灯 pada元宵节 dan variasi灯彩 dikonfirmasi.
+- FT-185 渔灯节: lebih dari sepuluh desa nelayan dan urutan ritual diverifikasi; tanggal tradisional berbeda menurut desa. Acara kontemporer dibedakan dari urutan ritual lama.
+- Kandidat Bagian 03, manifest, README, log, dan status proyek diperbarui. Batch historis tidak diubah.
+- Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
