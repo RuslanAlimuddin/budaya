@@ -1713,3 +1713,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-279 延边朝鲜族老年节: dipertahankan sebagai perayaan komunitas modern khusus Yanbian. Kronologi diperjelas: usulan pada 1983 dan keputusan pemerintah prefektur pada April 1984; tanggal perayaan 15 Agustus Masehi.
 - FT-280 赫哲族开江节: dipertahankan dengan batasan komunitas Siping, Raohe. Sumber pemerintah mengonfirmasi kegiatan tahunan awal Mei dengan祭江、醒网 dan祈福; unsur wisata kontemporer dipisahkan dari inti tradisi.
 - FT-277 dan FT-393 diarsipkan di luar keluaran aktif; rekaman sumber dan register awal tetap dipertahankan.
+
+
+### Review sumber FT-281–285 — 2026-12-22
+- FT-281 牟定三月会: dipertahankan sebagai pertemuan publik tahunan Mouding dengan 左脚舞, pertunjukan dan pasar. Jadwal edisi modern berubah; 2026 berlangsung 13–15 Mei.
+- FT-282 陇端节: dipertahankan sebagai festival komunal Zhuang di Funing. Sumber ICH Yunnan mencatat undangan antardesa, opera 壮戏, 对歌, permainan, pasar, dan 长街宴; rentang jadwal lunar ditentukan desa tuan rumah.
+- FT-283 双柏彝族虎文化节: dipertahankan dengan batasan sebagai festival budaya kabupaten modern sejak 2007, umumnya sekitar 二月初八. Edisi 2025 berlangsung 7–10 Maret (农历二月初八至十一). Dibedakan dari 虎节 tradisional Xiaomaidi pada 正月初八至十五.
+- FT-284 彝族阿细祭火: syarat review sebelumnya diselesaikan. Uraian dibatasi pada perayaan komunal Hongwan, Xiyi, Maitreya pada 二月初三; program 2026 mencatat迎宾、敬献神龙树、松毛宴、钻木取火、送旧火迎新火 dan祭火狂欢.
+- FT-285 石宝山歌会: dipertahankan. ICH nasional mengonfirmasi pertemuan Bai di Shibao Mountain pada 七月二十七至八月初一, dengan peserta lintas wilayah dan nyanyian berbalasan sebagai inti.
+- Penelusuran duplikasi tidak menemukan duplikat langsung untuk lima identitas tersebut dalam dataset aktif. FT-283 dibedakan dari 虎节 tradisional; kemiripan tema tidak menjadikannya satu acara yang sama.
