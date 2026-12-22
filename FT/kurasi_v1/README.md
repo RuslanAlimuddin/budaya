@@ -447,3 +447,13 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-269 合江开秧门习俗: tetap di luar FT. Ini adalah adat pembukaan musim tanam dan ritual agraris; lomba serta demonstrasi pertanian modern tidak menjadikannya festival mandiri.
 - FT-270 川兴大蜡会: dipertahankan dengan batasan. 《四川省志·民俗志》 mencatat prosesi historis pada 正月初八; 西昌市文化馆 mencatat巡游 pada 2023, dan sumber pers daerah Sichuan mendokumentasikan prosesi publik pada 2026. Kandidat kini menyebut pelestarian/penghidupan kembali, bukan mengklaim kesinambungan tanpa putus.
 - Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah.
+
+
+### Review sumber dan deduplikasi FT-271–275 — 2026-12-22
+- FT-271 特懋克节: duplikat FT-037 特懋克节; FT-037 dipertahankan sebagai rekaman kanonis.
+- FT-272 泮村灯会: duplikat FT-203 泮村灯会; FT-203 dipertahankan.
+- FT-273 三门祭冬: duplikat FT-206 三门祭冬; FT-206 dipertahankan.
+- FT-274 佤族木鼓节: duplikat FT-101 佤族木鼓节; FT-101 dipertahankan.
+- FT-275 米阔勒节: duplikat FT-069 鄂温克族米阔鲁节; FT-069 dipertahankan sebagai entri lebih awal yang sudah memuat atribusi etnis dan cakupan lebih jelas.
+- Kelima entri dikeluarkan dari keluaran kandidat aktif, tetapi rekaman batch sumber dan register_decision awal tidak dihapus/diubah. Ini adalah deduplikasi berdasarkan identitas festival, bukan penilaian bahwa tradisinya tidak layak sebagai FT.
+- Jumlah kandidat aktif berkurang dari 418 menjadi 413.
