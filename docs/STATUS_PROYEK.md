@@ -511,3 +511,11 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-189: urutan kegiatan dari 正月初三 hingga puncak 元宵节 diperjelas.
 - FT-190: urutan kegiatan dan rentang sekitar 20 hari diselaraskan dengan ICH nasional serta sumber pemerintah Nan Kang.
 - Seluruh FT-186–190 dipertahankan sebagai kandidat; jumlah kandidat tidak berubah.
+
+
+### Review sumber FT-191–195 — selesai 2026-12-22
+- FT-191: tanggal lunar baku yang tidak didukung sumber ICH dihapus; kalender musim semi/gugur dan bentuk pekan kuil diperjelas.
+- FT-192–193: rentang hari, pembukaan, puncak, dan persiapan festival dikonfirmasi.
+- FT-194: cakupan desa, peran warga, dan batas kronologi sejarah diperjelas.
+- FT-195: kalender Qingming, persiapan, ritual penghormatan, serta lapisan sejarah yang berbeda dicatat.
+- Kelima entri tetap dipertahankan; jumlah kandidat tetap.
