@@ -342,3 +342,13 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-189 瑷珲上元节: asal-usul, tradisi lintas kelompok etnis, dan rangkaian闹秧歌 sejak 正月初三 hingga puncak malam 正月十五 dikonfirmasi ICH nasional.
 - FT-190 赣南客家唱船习俗: rentang sekitar 20 hari, pembuatan神船, kunjungan ke balai leluhur, nyanyian, dan penutupan dikonfirmasi ICH nasional serta pemerintah Nan Kang.
 - Kelima entri tetap berada dalam cakupan FT; tidak ada perubahan jumlah kandidat.
+
+
+## Review sumber FT-191–195 — 2026-12-22
+
+- FT-191 火宫殿庙会: ICH nasional mendukung祭祀火神 pada bulan tengah musim semi dan musim gugur, 湘剧 tiga hari, serta seni rakyat; tanggal lunar 6/23 yang tercantum dalam kandidat lama tidak didukung halaman ICH dan dihapus sebagai tanggal baku.
+- FT-192 河上龙灯胜会: ICH nasional mengonfirmasi kegiatan lima hari dan 开光大典 pada 正月初五; kandidat membedakan pembukaan dari rangkaian keseluruhan.
+- FT-193 淄博花灯会: ICH nasional mengonfirmasi periode 正月十四–十六 dan persiapan kelompok pertunjukan sejak 正月初八.
+- FT-194 彬县灯山会: ICH nasional mengonfirmasi pelaksanaan komunal tahunan pada 正月十五, lampu minyak di lubang tebing, serta tanggung jawab bergilir warga; kronologi Tang/Ming dibatasi sesuai sumber.
+- FT-195 茅山会船: ICH nasional mengonfirmasi ritual Qingming, persiapan sekitar sepuluh hari sebelumnya, dan lapisan sejarah yang beragam; tidak direduksi menjadi satu pertempuran.
+- Kelima entri dipertahankan; jumlah kandidat tidak berubah.
