@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "93ca165c2457357b9bd31a3d0b254ecfba84f901",
-    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED;FT_261_ETHNIC_GROUP_CORRECTION;FT_262_2026_LOCAL_EVENT_SOURCE;FT_263_2026_COMMUNAL_EVENT_SOURCE"
+    "source_manifest_sha": "4d4334565a041d709b2505a0d3c60a892eb2f5c4",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED;FT_261_ETHNIC_GROUP_CORRECTION;FT_262_2026_LOCAL_EVENT_SOURCE;FT_263_2026_COMMUNAL_EVENT_SOURCE;FT_266_GOVERNMENT_SCOPE_AND_DATE_SOURCE_QUALIFICATION;FT_270_HISTORICAL_AND_CONTEMPORARY_REVIVAL_EVIDENCE"
   },
   "entri": [
     {
@@ -3322,7 +3322,7 @@
       "pinyin": "zhā chóng jié",
       "arti_harfiah": "Festival Pasar Perdagangan Zha",
       "makna": "Perayaan perdagangan tradisional di Kabupaten Aba, Sichuan. 扎 merujuk pada tembikar, sedangkan 崇 berarti pasar. Secara historis, pertemuan ini menjadi ajang perdagangan yang mempertemukan masyarakat dari kawasan Sichuan, Gansu, dan Qinghai. Penyelenggaraan modern juga mencakup pameran budaya dan produk lokal. Cakupan kurasi: pasar/pertemuan dagang publik di Aba. Bedakan tradisi historis dari format pariwisata modern yang dipulihkan pada 1985.",
-      "asal_usul": "Dokumentasi pemerintah Kabupaten Aba menyebut festival ini berawal sebagai pertemuan dagang dengan perdagangan tembikar sebagai salah satu kegiatan utama. Pemerintah daerah memulihkan penyelenggaraannya pada 1985 dan menetapkan tanggal 15–17 Juni untuk perayaan modern; tanggal tersebut tidak otomatis mencerminkan waktu tradisi pada masa awal.",
+      "asal_usul": "Pemerintah Kabupaten Aba menjelaskan 扎崇节 sebagai pertemuan dagang tradisional yang berpusat pada perdagangan tembikar dan menarik pedagang/pengunjung dari Sichuan, Gansu, dan Qinghai. Profil daerah sekunder menyebut pemerintah memulihkan festival pada Februari 1985 dan menetapkan 15–17 Juni sebagai tanggal modern; sumber pemerintah yang ditinjau untuk audit ini mengonfirmasi sifat festival perdagangannya, tetapi tidak secara langsung mengonfirmasi penetapan tanggal tersebut.",
       "contoh": [
         {
           "hanzi": "扎崇节是阿坝县的传统贸易节日。",
@@ -3363,10 +3363,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Pemerintah daerah menyebut festival dipulihkan pada 1985 dan tanggal modernnya ditetapkan pada 15–17 Juni. Jangan menganggap semua pameran wisata kontemporer sebagai bagian dari bentuk perdagangan awal. Batas cakupan kurasi: pasar/pertemuan dagang publik di Aba. Bedakan tradisi historis dari format pariwisata modern yang dipulihkan pada 1985.",
+      "catatan": "Pemerintah Kabupaten Aba mengonfirmasi festival perdagangan tembikar dan kegiatan lintas wilayah. Klaim pemulihan pada 1985 serta tanggal modern 15–17 Juni berasal dari profil daerah sekunder, bukan halaman pemerintah yang ditinjau. Jangan menganggap tanggal modern itu sebagai tanggal tradisi historis atau seluruh program pariwisata sebagai bentuk awal festival.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "阿坝县人民政府《阿坝县扎崇文化旅游季启动》https://abazhou.gov.cn/abazhou/c101955/202306/ed656d0b39df456bae09e1749603e859.shtml；地方资料 https://www.keyun100.com/zhengfu_aba/",
+      "sumber_ref": "阿坝县人民政府《阿坝县扎崇文化旅游季启动》https://abazhou.gov.cn/abazhou/c101955/202306/ed656d0b39df456bae09e1749603e859.shtml；阿坝县概况（地方资料，记载1985年恢复及6月15—17日现代节期）https://www.huochepw100.com/zhengfu_aba/",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "15–17 Juni (tanggal penyelenggaraan modern yang ditetapkan pemerintah daerah)",
@@ -3610,8 +3610,8 @@
       "hanzi_tradisional": null,
       "pinyin": "chuān xīng dà là huì",
       "arti_harfiah": "Perayaan Lilin Besar Chuanxing",
-      "makna": "Pertemuan kuil dan perayaan rakyat yang secara historis berlangsung di kawasan Chuanxing, Xichang, Sichuan. Catatan lokal menggambarkan warga mengarak sebuah lilin besar berhias naga dan phoenix menuju Kuil Dongshan pada tanggal delapan bulan pertama lunar. Prosesi diiringi lampion naga-singa dan kelompok musik, lalu menarik pengunjung dari kota dan desa sekitar.",
-      "asal_usul": "Informasi yang tersedia berasal dari catatan etnografi dan sejarah lokal tentang adat wilayah Anning River Valley. Sumber menggambarkan bentuk perayaan pada masa lalu, tetapi tidak memberikan bukti cukup untuk menetapkan tanggal pendirian atau kesinambungan penyelenggaraan hingga masa kini. Entri ini mendeskripsikan praktik yang tercatat secara historis.",
+      "makna": "Pertemuan kuil dan perayaan rakyat di kawasan Chuanxing, Xichang, Sichuan. Catatan sejarah lokal menggambarkan warga mengarak lilin besar berhias naga dan phoenix menuju Kuil Dongshan pada 正月初八, diiringi lampion naga-singa dan kelompok musik. Dokumentasi modern menunjukkan tradisi ini kembali diselenggarakan sebagai prosesi dan doa publik, termasuk kegiatan yang tercatat pada 2023 dan 2026.",
+      "asal_usul": "《四川省志·民俗志》 mencatat perayaan ini sebagai庙会 yang dahulu berlangsung di kawasan Xichang pada 正月初八. Catatan tersebut menjelaskan prosesi lilin besar menuju东山寺, iringan lampion naga/singa, musik, pasar dan kerumunan warga.西昌市文化馆 mencatat巡游民俗 pada 2023; dokumentasi pemerintah/pers daerah Sichuan mencatat kegiatan巡游祈福 pada 2026. Data ini mendukung pelestarian dan penyelenggaraan kontemporer, tetapi tidak membuktikan kesinambungan tanpa putus dari masa lalu.",
       "contoh": [
         {
           "hanzi": "川兴大蜡会曾在正月初八举行。",
@@ -3651,10 +3651,10 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Catatan sejarah lokal menyebut tanggal 正月初八 dan prosesi menuju 东山寺. Karena sumber yang ditemukan bersifat dokumentasi historis, jangan menyatakan bahwa perayaan masih berlangsung rutin pada masa kini.",
+      "catatan": "Catatan sejarah lokal menyebut tanggal 正月初八 dan prosesi menuju东山寺.西昌市文化馆 mencatat巡游 pada 2023, sedangkan sumber pers daerah Sichuan mendokumentasikan prosesi publik pada 2026-02-24 (正月初八). Deskripsikan sebagai tradisi historis yang kini dilestarikan/dihidupkan kembali; jangan menyatakan kesinambungan tanpa putus selama enam abad sebagai fakta yang telah dibuktikan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "《四川省志·民俗志》相关章节（PDF）https://www.scdfz.org.cn/upload/main/contentmanage/article/file/201701161613102946.pdf",
+      "sumber_ref": "《四川省志·民俗志》相关章节（PDF，川兴大蜡会）https://www.scsqw.cn/upload/main/contentmanage/article/file/201701161613102946.pdf#page=44；西昌市文化馆《2023年工作年报》（记录川兴大蜡会民俗文化巡游）https://www.xcswhg.cn/sys-nd/94.html；四川在线《到月城欢乐过新春！西昌20余项特色文旅活动邀你来》（2026年川兴镇活动安排）https://liangshan.scol.com.cn/xc/202602/83206880.html；四川在线《新春佳节与“冬季暖阳”深度融合》（2026年2月24日巡游记录）https://sichuan.scol.com.cn/ggxw/202603/83214900.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "正月初八（menurut catatan historis lokal）",
       "tanggal_masehi_kira_kira": null,
