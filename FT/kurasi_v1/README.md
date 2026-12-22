@@ -332,3 +332,13 @@ Review terarah terhadap batch 36 dan sumber ICH/pemerintah; kelima entri tetap d
 - FT-185 渔灯节: ICH nasional mengonfirmasi lebih dari sepuluh desa nelayan dan urutan送灯祭神、祭船、祭海、海边放灯; arsip Yantai menunjukkan tanggal dapat berbeda menurut desa.
 
 Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 37 dan sumber ICH/pemerintah; bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## Review sumber FT-186–190 — 2026-12-22
+
+- FT-186 九华山庙会: empat pertemuan utama dan tanggal lunar dikonfirmasi melalui ICH nasional; referensi diperbarui ke halaman proyek ICH yang aktif.
+- FT-187 北山庙会: empat hari utama sesuai ICH nasional; catatan lokal juga merekam hari Guandi lain, sehingga variasi historis dicatat.
+- FT-188 敛巧饭习俗: praktik komunal 正月十六 dan rincian kegiatan dikonfirmasi pemerintah Beijing/Huairou; nama desa diseragamkan menjadi 杨树下村 (Yangshuxia).
+- FT-189 瑷珲上元节: asal-usul, tradisi lintas kelompok etnis, dan rangkaian闹秧歌 sejak 正月初三 hingga puncak malam 正月十五 dikonfirmasi ICH nasional.
+- FT-190 赣南客家唱船习俗: rentang sekitar 20 hari, pembuatan神船, kunjungan ke balai leluhur, nyanyian, dan penutupan dikonfirmasi ICH nasional serta pemerintah Nan Kang.
+- Kelima entri tetap berada dalam cakupan FT; tidak ada perubahan jumlah kandidat.
