@@ -411,3 +411,12 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-249 傈僳族澡塘会: dipertahankan dan kalender diperjelas. Untuk 登埂, sumber Kementerian Kebudayaan mencatat musim mekarnya kapuk sekitar Desember–Maret, serta pertemuan pada 阔时节 atau春节; tidak ada tanggal lunar tunggal.
 - FT-250 傈僳族收获节: dipertahankan. Pusat Bahasa Etnis Universitas Minzu mendukung waktu lunar bulan 9–10 saat padi baru dan jagung dipanen, dengan jamuan, api unggun, nyanyian, dan tari.
 - FT-247–250 kini berstatus selesai ditinjau pada manifest. FT-246 tetap di luar kandidat. Jumlah kandidat aktif tetap 418; batch sumber historis tidak diubah. Review ini bersifat terarah, bukan verifikasi menyeluruh semua klaim sejarah.
+
+
+### Review sumber FT-251–255 — selesai 2026-12-22
+- FT-251 瑶族洗泥节: dipertahankan. Pemerintah Hunan/Yongzhou mendukung perayaan agraris komunal pada lunar 5/13 setelah春耕, secara historis tersebar di lebih dari 100 desa平地瑶 di kawasan perbatasan Hunan-Guangxi-Guangdong. Tradisi yang paling utuh terdokumentasi kini terutama di勾蓝瑶寨, Jiangyong. Kandidat diperbaiki agar tidak menggeneralisasi satu desa untuk semua komunitas.
+- FT-252 仡佬族敬雀节: status pertahankan bersyarat dan koreksi yang telah diselesaikan pada audit sebelumnya tetap berlaku; review ini hanya rekonsiliasi, bukan audit ulang.
+- FT-253 布依族祭老人房: tetap di luar FT. Sumber warisan budaya Yunnan mendeskripsikannya sebagai ritual penghormatan leluhur di bangunan desa, bukan festival komunal mandiri dengan struktur perayaan yang cukup jelas.
+- FT-254 仡佬族祭婆王节: tetap ditahan untuk bukti lokal tambahan. Ada dokumentasi Gelao tentang 三月三全村祭婆王, tetapi istilah 婆王/花婆 juga terdokumentasi kuat dalam tradisi Mulao; identitas dan batas praktik entri khusus ini belum cukup terverifikasi secara lokal.
+- FT-255 瑶族牛节: tetap di luar FT. Sumber pemerintah menggambarkan praktik utama rumah tangga: membersihkan kandang, memberi sapi istirahat dan pakan, serta persembahan keluarga kepada 牛神. Belum ada bukti cukup tentang struktur festival komunal mandiri.
+- Dataset kandidat tetap 418 entri; batch sumber historis tidak diubah.
