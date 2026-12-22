@@ -1630,3 +1630,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-234 腊日: dikeluarkan dari keluaran kandidat tanpa menghapus arsip. Sumber ICH menjelaskan ritual 腊祭 dan penanggalan kuno (pada masa Han ditetapkan berdasarkan 戌日 setelah冬至), serta evolusi historis menuju腊八节. Bukti yang diperiksa tidak menunjukkan festival komunal mandiri kontemporer sebagai entri FT tersendiri.
 - FT-235 观音诞: tidak diproses ulang. Keputusan sebelumnya tetap berlaku: tetap di luar FT karena sumber Huadu yang diperiksa tidak membuktikan adanya struktur perayaan publik komunal yang memadai.
 - Jumlah kandidat aktif tetap **418**: dua entri dipertahankan (FT-231, FT-233), satu dikeluarkan dari keluaran kandidat (FT-234), dan dua keputusan lama dipertahankan (FT-232, FT-235).
+
+
+## 2026-12-22 — Review sumber FT-236–240
+- FT-236 天贶节 dipertahankan. Tahun klaim 天书 pada 1008 dibedakan dari dekret penetapan 天贶节 pada 1011 menurut 《宋史·真宗本纪》; kisah Xuanzang tetap diperlakukan sebagai legenda.
+- FT-237 土家族六月六晒龙袍节 dipertahankan dengan cakupan komunitas Tujia tertentu di Xiangxi/Zhangjiajie. Variasi penulisan nama tokoh dalam legenda dicatat, tanpa menetapkan satu ejaan sebagai fakta historis.
+- FT-238 满族虫王节 dipertahankan sebagai perayaan komunal historis di 岫岩 dan 凤城. 《民国岫岩县志》 mencatat pertemuan petani di 财神庙, iuran, jamuan, dan 虫王会 di kuil desa; sumber universitas menyebut ritualnya kemudian memudar.
+- FT-239 满族开山节 dipertahankan sebagai tradisi musiman komunitas Manchu dengan doa syukur terkait pengumpulan hasil hutan; waktu tidak tetap dan cakupan tidak digeneralisasi.
+- FT-240 满族吃肉节 dipertahankan secara terbatas pada konteks keluarga/kerabat dan istana Qing; tidak digeneralisasi sebagai festival universal seluruh masyarakat Manchu.
+- Kelima entri tetap berada dalam kandidat; manifest diperbarui menjadi MASUK_KANDIDAT_SETELAH_REVIEW. Jumlah kandidat tetap 418.
+- Metadata total kandidat pada delapan berkas JSON diselaraskan menjadi 418. Pemeriksaan ini merupakan review terarah terhadap sumber dan batas klaim, bukan verifikasi menyeluruh seluruh fakta sejarah.
