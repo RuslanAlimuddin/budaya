@@ -2127,7 +2127,7 @@
       "hanzi_tradisional": null,
       "pinyin": "shē zú fēn lóng jié",
       "arti_harfiah": "Festival Pembagian Naga She",
-      "makna": "分龙节 adalah tradisi sebagian komunitas She untuk memohon hujan yang cukup dan hasil panen baik. Hari pelaksanaannya ditentukan menurut hari 辰 setelah 夏至 dalam penanggalan tradisional; di Xiapu, Fujian, terdapat praktik lokal pada tanggal lima bulan kelima lunar yang disebut 立秋分龙. Tradisi ini tidak memiliki satu tanggal yang berlaku bagi semua komunitas She.",
+      "makna": "分龙节 adalah tradisi sebagian komunitas She untuk memohon hujan yang cukup dan hasil panen baik. Secara umum, waktunya dipilih pada hari 辰 setelah 夏至 menurut penanggalan tradisional. Di Xiapu, Fujian, terdapat penanggalan lokal pada 五月二十四 yang disebut 立秋分龙. Tradisi ini tidak memiliki satu tanggal yang berlaku bagi semua komunitas She.",
       "asal_usul": "Dalam kepercayaan rakyat, hari 分龙 dipahami sebagai saat penguasa langit membagi atau mengatur hujan bagi wilayah pegunungan. Penjelasan ini merupakan mitologi setempat, bukan uraian meteorologi. Tradisi tersebut berkembang dalam masyarakat agraris yang menggantungkan hasil panen pada curah hujan.",
       "contoh": [
         {
@@ -2169,7 +2169,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Waktu utama: hari 辰 setelah 夏至; di komunitas She Xiapu, disebut tanggal 五月二十四 dan dinamai 立秋分龙 menurut sumber lokal. Karena dasar tanggal dan praktik berbeda antardaerah, tanggal_lunar diisi null. Bedakan dari 毛南族分龙节 (FT-040), yang merupakan tradisi etnis dan konteks daerah lain.",
+      "catatan": "Sumber pemerintah Fujian membedakan pola umum setelah 夏至 pada hari 辰 dan praktik lokal komunitas She Xiapu pada 五月二十四 yang disebut 立秋分龙. Larangan bekerja, penggunaan alat besi, dan pertemuan lagu adalah praktik komunitas yang dilaporkan, bukan aturan universal. Bedakan dari 毛南族分龙节 (FT-040).",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "福建省人民政府《畲族有哪些风俗习惯？》 https://www.fujian.gov.cn/hdjl/hdjlzsk/mzzjt/mz/201809/t20180929_4521588.htm ; 人民日报海外版《民族节日与传统习俗》 https://paper.people.com.cn/rmrbhwb/html/2017-06/24/content_1785432.htm",
@@ -2210,7 +2210,7 @@
       "hanzi_tradisional": null,
       "pinyin": "shē zú yuán shuài jié",
       "arti_harfiah": "Festival Panglima She",
-      "makna": "元帅节 adalah perayaan keagamaan rakyat yang dijalankan oleh sebagian komunitas She di Fujian timur yang menghormati 田公元帅. Pada tanggal 23 bulan kedelapan lunar, keluarga yang mengikuti tradisi menyiapkan persembahan, melakukan penghormatan kepada dewa pelindung, lalu berkumpul untuk minum 元帅酒. Ini adalah praktik komunitas tertentu, bukan festival seluruh kelompok She.",
+      "makna": "元帅节 adalah perayaan ritual tahunan yang dijalankan oleh sebagian komunitas She di Fujian timur yang menghormati 田公元帅. Pada tanggal 23 bulan kedelapan lunar, keluarga yang mengikuti tradisi menyiapkan persembahan, melakukan penghormatan kepada dewa pelindung, lalu berkumpul untuk minum 元帅酒. Sumber yang tersedia terutama mendokumentasikan pelaksanaan pada tingkat keluarga; jangan menggambarkannya sebagai festival publik berskala luas atau tradisi seluruh masyarakat She.",
       "asal_usul": "Tradisi ini berhubungan dengan pemujaan lokal terhadap 田公元帅, tokoh dewa yang dihormati dalam kepercayaan rakyat setempat. Sumber pemerintah daerah mencatat praktik di kalangan She wilayah Fujian timur, tetapi tidak menjelaskan satu kisah asal-usul historis yang dapat dipastikan; karena itu entri ini tidak mengarang legenda.",
       "contoh": [
         {
@@ -2251,10 +2251,10 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang tercatat adalah 农历八月二十三. Cakupan terbatas pada komunitas She di Fujian timur yang menghormati 田公元帅. Persembahan ayam jantan dan 元帅酒 adalah praktik lokal yang dilaporkan sumber, bukan kewajiban bagi semua komunitas She.",
+      "catatan": "Tanggal yang tercatat adalah 农历八月二十三. Cakupan terbatas pada keluarga/komunitas She di Fujian timur yang menghormati 田公元帅. Sumber pemerintah menyebut persembahan ayam jantan dan minum 元帅酒 bersama keluarga; bukti yang tersedia belum menunjukkan satu perayaan publik besar. Dipertahankan sebagai perayaan ritual lokal, dengan skala keluarga dinyatakan secara eksplisit.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "福建省人民政府《畲族有哪些风俗习惯？》 https://www.fujian.gov.cn/hdjl/hdjlzsk/mzzjt/mz/201809/t20180929_4521588.htm ; 国家语言资源监测与研究民族语言中心《畲族习俗》 https://nmlr.muc.edu.cn/info/1120/1344.htm",
+      "sumber_ref": "福建省人民政府《畲族有哪些风俗习惯？》 https://www.fujian.gov.cn/hdjl/hdjlzsk/mzzjt/mz/201809/t20180929_4521588.htm ; 国家语言资源监测与研究民族语言中心《畲族习俗》 https://nmlr.muc.edu.cn/info/1120/1344.htm ; 福州田公元帅信俗 https://www.minduonline.net.cn/?p=5779",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "八月二十三",
       "tanggal_masehi_kira_kira": null,
@@ -2292,7 +2292,7 @@
       "hanzi_tradisional": null,
       "pinyin": "shuǐ zú é jié",
       "arti_harfiah": "Festival E Suku Shui",
-      "makna": "额节, dalam bahasa Shui disebut 借额, adalah perayaan tahun baru dan syukuran panen pada sebagian komunitas Shui di wilayah Libo, Guizhou. Hari pelaksanaannya mengikuti hari 酉 atau 亥 pada bulan pertama kalender Shui, yang kira-kira bertepatan dengan bulan kesembilan kalender lunar Tiongkok. Perayaan ini menjadi kesempatan menyambut tahun baru, menghormati leluhur, dan berkumpul dengan kerabat.",
+      "makna": "额节, dalam bahasa Shui disebut 借额, adalah perayaan tahun baru dan syukuran panen di komunitas Shui di 黎明关水族乡, Libo, Guizhou. Waktunya mengikuti 水历正月的酉亥日，约对应汉历农历九月. Perayaan ini mencakup penyambutan tahun baru, penghormatan leluhur, pertemuan kerabat, serta kegiatan publik di tingkat desa.",
       "asal_usul": "额节 berkembang dalam sistem kalender Shui dan tradisi pertanian masyarakat setempat. Kalender Shui memulai tahun baru pada bulan yang berbeda dari kalender lunar Han; karena itu hari perayaan ditentukan dengan penanggalan Shui dan siklus cabang bumi, bukan tanggal lunar Tiongkok yang tetap.",
       "contoh": [
         {
@@ -2334,10 +2334,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Mengikuti 水历正月的酉日或亥日，约对应农历九月. Tanggal tepatnya ditentukan menurut kalender dan komunitas lokal, sehingga tanggal_lunar diisi null. Jangan menyamakannya dengan 水族端节 (FT-022), walaupun keduanya sama-sama berfungsi sebagai perayaan tahun baru dan syukuran panen;额节 merupakan tradisi lokal tersendiri di wilayah Libo.",
+      "catatan": "Sumber kontemporer mendokumentasikan perayaan tahunan di 太吉村水族文化广场, 黎明关水族乡. Tanggal mengikuti 水历正月的酉亥日, kira-kira bulan kesembilan kalender lunar Han; jangan mengubahnya menjadi tanggal lunar tetap. Ini tradisi lokal Libo dan bukan nama lain 水族端节 (FT-022).",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "国家民族事务委员会《风俗习惯：水族》 https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml ; 人民网贵州频道《荔波黎明关水族乡欢度水族“额节”》 https://gz.people.com.cn/n2/2026/1028/c392513-41735183.html ; 国家语言资源监测与研究民族语言中心《水族习俗》 https://nmlr.muc.edu.cn/info/1120/1347.htm",
+      "sumber_ref": "贵州日报/人民网贵州频道《共赏民俗盛景 同享丰收喜悦！荔波黎明关水族乡欢度水族“额节”》 https://gz.people.com.cn/n2/2026/1028/c392513-41735183.html ; 国家民族事务委员会《风俗习惯：水族》 https://www.neac.gov.cn/seac/ztzl/shuiz/fsxg.shtml ; 国家语言资源监测与研究民族语言中心《水族习俗》 https://nmlr.muc.edu.cn/info/1120/1347.htm",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": null,
@@ -2375,7 +2375,7 @@
       "hanzi_tradisional": null,
       "pinyin": "shē zú dǎ chén rì",
       "arti_harfiah": "Hari Bersih-Bersih Akhir Tahun She",
-      "makna": "打尘日 adalah kebiasaan menjelang tahun baru pada sebagian komunitas She di Zhejiang selatan. Keluarga membersihkan dapur, mencuci perabot, dan membuang kotoran rumah sebagai persiapan menyambut tahun baru. Di komunitas She di Guangdong timur, tanggal yang berdekatan dikenal sebagai 谢神日, yaitu hari untuk menyampaikan terima kasih kepada dewa-dewa pelindung di kuil atau tempat ibadah setempat.",
+      "makna": "打尘日 adalah kebiasaan rumah tangga menjelang tahun baru pada sebagian komunitas She di Zhejiang selatan: keluarga membersihkan dapur, mencuci perabot, dan membuang kotoran rumah. Sumber pemerintah membedakan kebiasaan ini dari 谢神日 di komunitas She Guangdong timur, ketika keluarga membawa persembahan ke aula leluhur atau kuil untuk berterima kasih kepada dewa. Kedua praktik berdekatan waktunya tetapi bukan satu tradisi yang identik.",
       "asal_usul": "Kebiasaan ini berkaitan dengan pembersihan rumah menjelang pergantian tahun dan penutupan siklus kegiatan tahunan. Sumber pemerintah provinsi membedakan istilah regional 浙南畲族的打尘日 dan 粤东畲族的谢神日. Keduanya memiliki kedekatan waktu tetapi tidak boleh dianggap persis ritual yang sama.",
       "contoh": [
         {
@@ -2417,7 +2417,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggal yang dilaporkan untuk Zhejiang selatan adalah 农历十二月十五或廿四; sumber menyebut variasi tanggal, sehingga tanggal_lunar diisi null. Di Guangdong timur, istilah 谢神日 digunakan untuk kegiatan penghormatan kepada dewa di kuil. Entri ini mencatat dua praktik regional yang berdekatan, bukan menyatakan semua komunitas She memiliki satu hari yang sama.",
+      "catatan": "打尘日 terutama berupa pembersihan rumah tangga pada tanggal 12/15 atau 12/24 lunar; tidak ditemukan bukti cukup bahwa kegiatan ini sendiri memiliki struktur perayaan publik/komunal. 谢神日 di Guangdong timur adalah praktik penghormatan di kuil yang berbeda, dan tidak boleh digabungkan sebagai satu entri. Karena itu FT-245 dikeluarkan dari keluaran kandidat FT, sementara rekaman sumber tetap diarsipkan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "福建省人民政府《畲族有哪些风俗习惯？》 https://www.fujian.gov.cn/hdjl/hdjlzsk/mzzjt/mz/201809/t20180929_4521588.htm ; 国家语言资源监测与研究民族语言中心《畲族习俗》 https://nmlr.muc.edu.cn/info/1120/1344.htm",
@@ -4660,6 +4660,90 @@
       ],
       "makna_filosofis": "Ritual pembukaan sungai mengungkapkan rasa hormat terhadap alam dan kesadaran bahwa kehidupan bergantung pada keseimbangan sungai. Persiapan jaring bersama menegaskan kerja kolektif.",
       "variasi_daerah": "Terutama mencatat kegiatan di Siping Hezhe Township, Raohe, Heilongjiang; tradisi sungai dapat berbeda di komunitas Hezhe lain."
+    },
+    {
+      "id": "FT-244",
+      "kategori": "FT",
+      "hanzi": "水族敬霞节",
+      "hanzi_tradisional": null,
+      "pinyin": "shuǐ zú jìng xiá jié",
+      "arti_harfiah": "Ritual Penghormatan Xia Suku Shui",
+      "makna": "敬霞节, juga disebut 拜霞, adalah ritual komunal masyarakat Shui untuk memohon hujan dan hasil pertanian yang baik. 霞 dalam bahasa Shui dijelaskan sebagai 水神 dan disimbolkan oleh batu yang dihormati sebagai entitas keramat. Tradisi ini terutama terdokumentasi di 九阡, Sandu, serta desa-desa Shui yang berdekatan di Libo dan Rongjiang. Beberapa kelompok keluarga/klan dan desa menyelenggarakannya bersama, dengan siklus dua, enam, atau dua belas tahun sesuai tradisi setempat.",
+      "asal_usul": "Tradisi ini tumbuh dari kepercayaan masyarakat Shui terhadap 霞 sebagai kekuatan yang berkaitan dengan air dan hujan. Penjelasan etnografis menggambarkan batu 霞 sebagai batu berbentuk menyerupai manusia yang dihormati sebagai 水神. Cerita penemuan batu dan kisah asal-usul berbeda menurut desa; semuanya harus diperlakukan sebagai tradisi lisan/kepercayaan, bukan sejarah yang telah dipastikan.",
+      "contoh": [
+        {
+          "hanzi": "敬霞节是水族的祈雨仪式。",
+          "pinyin": "jìng xiá jié shì shuǐ zú de qí yǔ yí shì",
+          "id": "Festival Jingxia adalah ritual permohonan hujan masyarakat Shui."
+        },
+        {
+          "hanzi": "水书先生按照水书选择日期。",
+          "pinyin": "shuǐ shū xiān sheng àn zhào shuǐ shū xuǎn zé rì qī",
+          "id": "Ahli kitab Shui memilih tanggal berdasarkan kitab Shui."
+        },
+        {
+          "hanzi": "祭祀活动与祈求丰收有关。",
+          "pinyin": "jì sì huó dòng yǔ qí qiú fēng shōu yǒu guān",
+          "id": "Kegiatan ritual berkaitan dengan permohonan hasil panen yang baik."
+        }
+      ],
+      "kata_kunci": [
+        {
+          "hanzi": "敬霞",
+          "pinyin": "jìng xiá",
+          "id": "Menghormati 霞 melalui ritual masyarakat Shui."
+        },
+        {
+          "hanzi": "拜霞",
+          "pinyin": "bài xiá",
+          "id": "Nama lain ritual penghormatan kepada 霞."
+        },
+        {
+          "hanzi": "水书",
+          "pinyin": "shuǐ shū",
+          "id": "Kitab tradisional Shui yang digunakan untuk penanggalan dan ritual."
+        }
+      ],
+      "tema": [
+        "alam",
+        "cuaca",
+        "budaya_tradisi"
+      ],
+      "tingkat": "menengah",
+      "catatan": "Bukan festival tahunan. Siklus pelaksanaan berbeda menurut kelompok: dua, enam, atau dua belas tahun; tanggal dipilih oleh 水书先生 berdasarkan 水书, umumnya pada hari 酉 dalam rentang bulan kalender Shui yang berbeda menurut lokalitas. Praktik komunal lintas kelompok keluarga/desa didokumentasikan di 九阡 dan wilayah sekitarnya. Penjelasan tentang 水神 dan batu 霞 merupakan kepercayaan setempat, bukan klaim empiris.",
+      "catatan_bunyi": null,
+      "sumber": "daftar_pengguna_dilengkapi_gpt",
+      "sumber_ref": "贵州数字出版云村寨平台《水族敬霞节文化内涵探析》 https://www.yuncunzhai.com/book/221173.jhtml ; 民族网《水族节日的敬霞节》 https://www.minzu56.net/szu/jr/12753.html ; 民族网《水族节日》 https://www.minzunet.cn/eportal/ui?articleKey=671539&columnId=682394&pageId=663068",
+      "keyakinan": "cukup yakin",
+      "tanggal_lunar": null,
+      "tanggal_masehi_kira_kira": null,
+      "asal_usul_legenda": null,
+      "adat_dan_kegiatan": [
+        "由水书先生依据水书择定吉日（seorang ahli kalender Shui memilih hari baik berdasarkan kitab Shui）",
+        "各房族准备酒、糯米等祭品（kelompok keluarga menyiapkan arak, beras ketan, dan persembahan lain）",
+        "举行敬真霞与公开祭霞等仪式（melaksanakan ritual rahasia kepada batu 霞 asli dan ritual umum）",
+        "祭祀时诵念祈雨词并向霞石洒酒（membacakan doa hujan dan menuangkan arak ke batu 霞）",
+        "仪式后分食供品并祈愿农作物丰收（setelah ritual, persembahan dibagikan dan masyarakat berharap panen baik）"
+      ],
+      "makanan_khas": [
+        {
+          "hanzi": "糯米",
+          "pinyin": "nuò mǐ",
+          "id": "Beras ketan yang digunakan sebagai bahan persembahan."
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dituangkan atau disajikan dalam ritual."
+        },
+        {
+          "hanzi": "猪肉",
+          "pinyin": "zhū ròu",
+          "id": "Daging babi yang disebut sebagai salah satu persembahan pada beberapa bentuk ritual."
+        }
+      ],
+      "makna_filosofis": "Ritual ini menunjukkan bagaimana masyarakat agraris mengungkapkan ketergantungan terhadap air melalui simbol, kalender, dan kerja kolektif antarkelompok keluarga. Penjelasan tersebut bersifat antropologis dan tidak mengesahkan klaim supernatural.",
+      "variasi_daerah": "Praktik paling rinci tercatat di Ji Qian, Sandu, dan desa-desa Shui di sekitarnya. Jarak tahun, susunan persembahan, dan tata cara berbeda menurut kelompok 霞 dan desa."
     }
   ]
 }
