@@ -1534,3 +1534,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-185 渔灯节: lebih dari sepuluh desa nelayan dan urutan ritual diverifikasi; tanggal tradisional berbeda menurut desa. Acara kontemporer dibedakan dari urutan ritual lama.
 - Kandidat Bagian 03, manifest, README, log, dan status proyek diperbarui. Batch historis tidak diubah.
 - Pemeriksaan bersifat terarah, bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
+
+
+## 2026-12-22 — Review sumber FT-186–190
+- FT-186 九华山庙会: empat hari/pertemuan utama (四月初八、七月十五、七月三十、十月十五) diverifikasi pada ICH nasional; tautan sumber kandidat diperbarui.
+- FT-187 北山庙会: kalender utama menurut ICH nasional dikonfirmasi; variasi tanggal Guandi pada catatan sejarah lokal dicatat agar daftar tanggal tidak dianggap eksklusif.
+- FT-188 敛巧饭习俗: tanggal 正月十六, pengumpulan bahan pangan, 百家饭/百家菜, dan 扬饭喂鸟 dikonfirmasi pemerintah Beijing/Huairou; nama desa dinormalisasi sebagai 杨树下村.
+- FT-189 瑷珲上元节: kegiatan lintas etnis dan rangkaian闹秧歌 mulai 正月初三 hingga puncak malam 元宵节 dikonfirmasi ICH nasional.
+- FT-190 赣南客家唱船习俗: jadwal腊月廿七/廿八至正月十六 dan tahapan扎船、迎船、唱船、送船 dikonfirmasi ICH nasional dan pemerintah Nan Kang.
+- Semua lima rekaman dipertahankan. Pembaruan hanya menyentuh dataset kandidat, manifest, dokumentasi kurasi, log, dan status; batch sumber historis serta main tidak diubah.
