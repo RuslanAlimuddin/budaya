@@ -420,3 +420,12 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-254 仡佬族祭婆王节: tetap ditahan untuk bukti lokal tambahan. Ada dokumentasi Gelao tentang 三月三全村祭婆王, tetapi istilah 婆王/花婆 juga terdokumentasi kuat dalam tradisi Mulao; identitas dan batas praktik entri khusus ini belum cukup terverifikasi secara lokal.
 - FT-255 瑶族牛节: tetap di luar FT. Sumber pemerintah menggambarkan praktik utama rumah tangga: membersihkan kandang, memberi sapi istirahat dan pakan, serta persembahan keluarga kepada 牛神. Belum ada bukti cukup tentang struktur festival komunal mandiri.
 - Dataset kandidat tetap 418 entri; batch sumber historis tidak diubah.
+
+
+### Review sumber FT-256–260 — selesai 2026-12-22
+- FT-256 仡佬族春社节: tetap ditahan. China Ethnic Culture Resource Database secara eksplisit mencatat 二月春社日 dalam tradisi Gelao (糍粑, persembahan leluhur, membawa menantu perempuan pulang, dan pengumpulan dana bersama untuk persembahan daging); artikel jurnal 2016 juga mencatat tanggal lunar 二月初二. Namun sumber yang ditemukan belum mengidentifikasi komunitas/lokasi spesifik atau menyediakan dokumentasi lapangan yang cukup untuk memastikan skala komunal dan mencegah generalisasi. Status tahan dipertahankan, tetapi dasar atribusi kini lebih kuat.
+- FT-257 仡佬族祭三界公: tetap di luar FT. Sumber yang ditemukan hanya tabel sekunder yang menggambarkannya sebagai ritual di lahan pertanian untuk mengusir hama; tidak menunjukkan festival komunal mandiri.
+- FT-258 仡佬族保苗节: tetap di luar FT. Tabel sekunder hanya mencatat persembahan kepada 保苗神 pada lunar 六月初八, tanpa struktur perayaan komunal yang cukup.
+- FT-259 仡佬族六月初六敬秧苗土地: tetap di luar FT. Sumber NEAC/MUC mencatat persembahan ayam dan粽子 kepada 秧苗土地 di sejumlah wilayah Gelao; bukti mendukung ritual agraria lokal, bukan festival komunal mandiri.
+- FT-260 仡佬年: dipertahankan dan kini ditandai selesai ditinjau. Sumber Pusat Bahasa Etnis Universitas Minzu mendukung春节 sebagai perayaan terpenting Gelao dengan penghormatan leluhur dan variasi lokal; tabel jurnal 2016 mencatat rentang除夕至正月十五 serta舞草龙、舞狮、斗鸡会. Klaim kalender lama bulan kesepuluh tetap diberi kualifikasi sebagai sumber sekunder.
+- Jumlah kandidat aktif tetap 418; batch historis tidak diubah.
