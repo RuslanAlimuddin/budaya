@@ -621,3 +621,9 @@ Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan F
 - FT-246 tetap di luar keluaran kandidat; FT-247–250 dipertahankan setelah review sumber terarah.
 - Koreksi editorial diterapkan pada FT-247 (pembatasan contoh festival lokal), FT-248 (waktu festival dikaitkan dengan padi musim panas dan padi awal matang), serta FT-249 (musim 登埂澡塘会 dan variasi waktu lokal). FT-250 diverifikasi tanpa patch substantif.
 - Jumlah kandidat aktif tetap 418; manifest tetap mencakup 635 ID unik. Dataset masih kandidat kerja, bukan rilis produksi.
+
+
+### Review kandidat FT-251–255 — selesai 2026-12-22
+- FT-251 dipertahankan dan diperjelas dengan pembatasan cakupan平地瑶 serta勾蓝瑶寨 sebagai contoh pelestarian paling utuh.
+- FT-252 direkonsiliasi dengan hasil review sebelumnya; FT-253 dan FT-255 tetap di luar FT; FT-254 tetap ditahan untuk bukti lokal tambahan.
+- Kandidat aktif tetap 418 entri; manifest mencakup 635 ID unik. Tidak ada batch sumber historis yang diubah.
