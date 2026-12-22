@@ -1547,8 +1547,8 @@
       "hanzi_tradisional": null,
       "pinyin": "rén rì jié",
       "arti_harfiah": "Festival Hari Manusia",
-      "makna": "人日节 adalah penanda tradisional hari ketujuh bulan pertama lunar, yang dalam kepercayaan lama dipandang sebagai hari penciptaan atau perayaan manusia. Nama lainnya antara lain 人胜节 dan 人庆节. Kebiasaannya meliputi mengenakan hiasan berbentuk manusia, menikmati hidangan tertentu, serta menyampaikan harapan untuk keselamatan dan kesejahteraan.",
-      "asal_usul": "Tradisi ini berhubungan dengan kepercayaan penanggalan kuno yang mengaitkan tujuh hari pertama tahun baru dengan penciptaan atau penentuan nasib berbagai makhluk. Catatan tentang 人日 muncul dalam karya sastra sejak masa Dinasti Sui dan kebiasaan mengenakan 人胜 dikenal pada masa berikutnya.",
+      "makna": "人日节是农历正月初七的传统节日，又称人胜节、人庆节。古代以正月前七日分别占候鸡、狗、猪、羊、牛、马和人，因此第七日被视为人的节日。传统活动包括佩戴人胜、登高踏青、吟诗，以及部分地区食用七宝羹或面条。",
+      "asal_usul": "《占书》所见正月七日占人的观念，见于古代岁时信仰；隋代卢思道《人日思归》也表明当时已有“人日”称谓。戴人胜、登高赋诗和食用七宝羹等习俗见于后世文献及地方记录。",
       "contoh": [
         {
           "hanzi": "正月初七是传统的人日。",
@@ -1589,7 +1589,7 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya adalah 正月初七. Jenis makanan dan bentuk perayaan berbeda menurut daerah; 捞鱼生 terutama merupakan kebiasaan beberapa komunitas di Tiongkok selatan, bukan tradisi universal.",
+      "catatan": "传统日期为农历正月初七。国家级非遗网资料记载戴人胜、登高踏青、吟诗及食七宝羹；捞鱼生主要见于中国南方部分地区，不是所有地区的统一习俗。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网《正月初七是“人日”》: https://www.ihchina.cn/news_1_details/11193.html",
@@ -1629,8 +1629,8 @@
       "hanzi_tradisional": null,
       "pinyin": "èr yuè èr lóng tái tóu",
       "arti_harfiah": "Hari Kedua Bulan Kedua: Naga Mengangkat Kepala",
-      "makna": "二月二龙抬头 adalah perayaan rakyat pada tanggal dua bulan kedua lunar yang melambangkan kebangkitan musim semi, meningkatnya aktivitas pertanian, dan harapan akan hujan yang cukup. Istilah 龙抬头 dikaitkan dengan kemunculan bagian kepala rasi Naga Timur di langit menjelang musim semi, lalu berkembang menjadi simbol keberuntungan dan kesuburan.",
-      "asal_usul": "Hari kedua bulan kedua memiliki lapisan sejarah yang beragam. Tradisi lama pada tanggal ini berhubungan dengan musim pertanian, pergantian musim, dan kebiasaan masyarakat. Sebutan 龙抬头 telah tercatat dalam sumber zaman Yuan; kemudian berkembang beragam kebiasaan seperti memotong rambut, menabur abu sebagai naga, dan menyantap makanan yang diberi nama simbolis naga.",
+      "makna": "二月二龙抬头是农历二月初二的民间节日，常与春耕开始、祈雨和驱虫等愿望相关。北方多称龙抬头或春龙节；南方一些地区称踏青节、挑菜节。不同地区将引田龙、围社、理发及食用龙主题食品等习俗融入这一天。",
+      "asal_usul": "二月初二的岁时活动经历长期演变。国家级非遗网资料指出，唐代已有相关民俗，元代文献《析津志·风俗》记载“二月二日，谓之龙抬头”。其形成融合春耕、惊蛰前后的季节观念及多种地方节俗；龙抬头的天象解释属于传统星宿观念，不应当作现代天文学的字面描述。",
       "contoh": [
         {
           "hanzi": "二月二龙抬头是春天的民俗节日。",
@@ -1672,10 +1672,10 @@
         "usaha_ketekunan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya 正月? Tidak: 二月初二 dalam kalender lunar. Tradisi dan makanan berbeda menurut wilayah. Entri ini membahas perayaan rakyat umum 二月二龙抬头, bukan menyamakan seluruhnya dengan 中和节 atau 春社日 yang memiliki sejarah dan bentuk ritual tersendiri.",
+      "catatan": "日期为农历二月初二。国家级非遗网资料记载北方常称龙抬头、春龙节，南方部分地区称踏青节或挑菜节。相关习俗有引田龙、熏虫、理发和龙主题食俗。其历史与中和节、春社、挑菜节等岁时文化存在交融，但各传统不宜简单视为完全相同。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网《二月二 龙抬头》: https://www.ihchina.cn/project_details/10632/ ; 中国非物质文化遗产网《二月二民俗：元朝时就有“二月二龙抬头”之说》: https://www.ihchina.cn/art/detail/id/10343.html",
+      "sumber_ref": "中国非物质文化遗产网《二月二 龙抬头》: https://www.ihchina.cn/project_details/10632/ ; 中国非物质文化遗产网《二月二民俗：元朝时就有“二月二龙抬头”之说》: https://www.ihchina.cn/news_1_details/10343.html ; 中国非物质文化遗产网《二月二“龙抬头”且看习俗有说法》: https://www.ihchina.cn/news_1_details/11173.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "二月初二",
       "tanggal_masehi_kira_kira": null,
