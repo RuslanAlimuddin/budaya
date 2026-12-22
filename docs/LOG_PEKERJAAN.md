@@ -1640,3 +1640,13 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-240 满族吃肉节 dipertahankan secara terbatas pada konteks keluarga/kerabat dan istana Qing; tidak digeneralisasi sebagai festival universal seluruh masyarakat Manchu.
 - Kelima entri tetap berada dalam kandidat; manifest diperbarui menjadi MASUK_KANDIDAT_SETELAH_REVIEW. Jumlah kandidat tetap 418.
 - Metadata total kandidat pada delapan berkas JSON diselaraskan menjadi 418. Pemeriksaan ini merupakan review terarah terhadap sumber dan batas klaim, bukan verifikasi menyeluruh seluruh fakta sejarah.
+
+
+## 2026-12-22 — Review sumber FT-241–245
+- FT-241 畲族分龙节 dipertahankan. Sumber pemerintah Fujian membedakan waktu umum hari 辰 setelah 夏至 dan praktik lokal Xiapu pada 五月二十四 (立秋分龙); tanggal tidak diseragamkan.
+- FT-242 畲族元帅节 dipertahankan dengan batasan skala keluarga/komunitas She di Fujian timur yang menghormati 田公元帅. Bukti yang tersedia tidak menunjukkan festival publik besar.
+- FT-243 水族额节 dipertahankan. Sumber kontemporer mendokumentasikan perayaan tahunan di 太吉村, 黎明关水族乡, menurut 水历正月的酉亥日, dengan kegiatan publik, syukuran panen, penghormatan leluhur, dan pertemuan warga.
+- FT-244 水族敬霞节 dikaji ulang terhadap sumber etnografis: praktik dilakukan bersama oleh kelompok keluarga/klan dan desa, dengan siklus 2/6/12 tahun. Keputusan register awal KELUARKAN sementara direvisi menjadi PERTAHANKAN_DI_FT; cakupan dibatasi sebagai ritual komunal berkala, bukan festival tahunan.
+- FT-245 畲族打尘日 dikeluarkan dari keluaran kandidat karena terutama merupakan kegiatan bersih-bersih rumah tangga. 谢神日 Guangdong timur dibedakan sebagai praktik kuil terpisah, bukan digabungkan ke entri ini.
+- Kandidat bersih menjadi 418 setelah FT-244 dipulihkan dan FT-245 dikeluarkan; manifest dan metadata akan diselaraskan pada pemeriksaan akhir batch.
+- Review ini bersifat terarah dan tidak mengklaim verifikasi menyeluruh seluruh fakta sejarah.
