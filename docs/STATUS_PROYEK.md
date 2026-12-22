@@ -494,3 +494,11 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-179: puncak 北帝诞 lunar 3/3 diverifikasi; rujukan ICH nasional langsung ditambahkan.
 - FT-180: durasi tradisional sepuluh hari lunar 2/2–2/11 dicatat, dibedakan dari jadwal edisi kontemporer.
 - Total kandidat aktif tetap 421; batch historis tidak diubah. Dataset tetap kandidat kerja, bukan rilis produksi.
+
+
+### Review sumber FT-181–185 — 2026-12-22
+- Lima entri diperiksa terhadap batch 37, sumber ICH nasional, dan sumber pemerintah daerah; semuanya tetap dipertahankan sebagai kandidat FT.
+- FT-181: 春社 1/15 dan 秋社 10/15; klaim 10/16 dihapus karena tidak didukung sumber pembanding yang sebanding.
+- FT-182–184: urutan prosesi, alias, periode dan puncak perayaan diperjelas.
+- FT-185: cakupan lebih dari sepuluh desa dan perbedaan jadwal antardesa dicatat.
+- Jumlah kandidat kerja tetap 421; batch historis tidak diubah.
