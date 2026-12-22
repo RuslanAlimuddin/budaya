@@ -5922,8 +5922,8 @@
       "hanzi_tradisional": null,
       "pinyin": "wěi zi dēng zhèn",
       "arti_harfiah": "Formasi Lampion Gelagah",
-      "makna": "Pertunjukan rakyat di Desa Dongwangkan, Fengfeng, Handan, Hebei. Penampil membawa lampion dari batang gelagah dan membentuk pola atau aksara melalui gerakan terkoordinasi, diiringi perkusi. Cakupan kurasi: klasifikasikan 苇子灯阵 hanya sebagai tradisi pertunjukan penyerta dalam rangkaian 春节/灯会 yang mencapai puncak sekitar 元宵节. Jangan merilisnya sebagai festival mandiri.",
-      "asal_usul": "Menurut tradisi lokal, seni lampion pernah dipentaskan di kawasan Jia bi pada masa Negara-Negara Berperang. Pada masa Ming, warga Dongwangkan mempelajari keterampilan itu dari desa tetangga dan mewariskannya di komunitas mereka.",
+      "makna": "Pertunjukan rakyat di Desa Dongwangkan, Yijing, Fengfeng, Handan, Hebei. Penampil membawa 24 lampion gelagah besar dan 9 lampion kecil; 32 pemuda menampilkan formasi gerak membentuk pola dan aksara dengan iringan perkusi. Dalam kurasi ini, 苇子灯阵 hanya dicatat sebagai pertunjukan penyerta 春节/灯会 yang mencapai puncak sekitar 元宵节, bukan festival mandiri.",
+      "asal_usul": "Arsip ICH nasional mencatat cerita bahwa warga Dongwangkan mempelajari seni lampion dari pertunjukan di Jia bi pada masa Ming; cerita tentang pertunjukan yang lebih awal di Jia bi pada masa Negara-Negara Berperang merupakan riwayat tradisi setempat, bukan fakta sejarah yang terverifikasi secara independen.",
       "contoh": [
         {
           "hanzi": "苇子灯阵在春节期间表演。",
@@ -5964,26 +5964,26 @@
         "alam"
       ],
       "tingkat": "menengah",
-      "catatan": "Pertunjukan berlangsung pada malam Tahun Baru Imlek, dengan puncak sekitar 正月十五. Warga mulai menyiapkan bahan sejak 腊月. Karena berupa periode pertunjukan, tanggal_lunar diisi null. Batas cakupan kurasi: klasifikasikan 苇子灯阵 hanya sebagai tradisi pertunjukan penyerta dalam rangkaian 春节/灯会 yang mencapai puncak sekitar 元宵节. Jangan merilisnya sebagai festival mandiri.",
+      "catatan": "苇子灯阵多在春节期间表演，腊月开始准备，元宵节为表演高峰。Arsip ICH nasional menyebut 24 batang/lampion besar melambangkan 24 节气, dengan 32 pemuda sebagai penampil: 24 membawa lampion gelagah dan 8 membawa lampion kecil. Batas kurasi: komponen pertunjukan penyerta, bukan festival mandiri; tanggal_lunar=null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（苇子灯阵）: https://www.ihchina.cn/project_details/15104.html ; 河北省文化和旅游厅: https://whly.hebei.gov.cn/c/2012-12-21/558047.html",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（苇子灯阵）: https://www.ihchina.cn/project_details/15104.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Persiapan dimulai bulan lunar kedua belas; pertunjukan berlangsung selama Tahun Baru Imlek hingga sekitar Festival Lentera. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Versi populer menyebut warga Dongwangkan mempelajari seni lampion dengan mengamati pertunjukan di Jia bi. Kisah ini merupakan ingatan asal-usul lokal, bukan catatan sejarah yang sepenuhnya terverifikasi.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Dalam rangkaian 春节 dan 灯会, kelompok penampil membawa lampion gelagah berukuran besar dan kecil untuk pertunjukan komunal.",
-          "daerah": "Desa Dongwangkan, Yijing, Fengfeng, Handan, Hebei"
+          "kegiatan": "Warga Desa Dongwangkan menyiapkan minyak lampu, kertas warna, serta perlengkapan formasi sejak bulan 腊月.",
+          "daerah": "Dongwangkan, Yijing, Fengfeng, Handan, Hebei"
         },
         {
-          "kegiatan": "Penampil bergerak mengikuti irama drum dan gong untuk membentuk lingkaran, pola, serta aksara seperti 天下太平.",
-          "daerah": "Jalan dan lapangan Desa Dongwangkan, Fengfeng"
+          "kegiatan": "Sebanyak 32 pemuda tampil pada malam hari; 24 membawa lampion gelagah dan 8 membawa lampion kecil.",
+          "daerah": "Dongwangkan, Fengfeng"
         },
         {
-          "kegiatan": "Pertunjukan 苇子灯阵 menjadi salah satu kegiatan penyerta perayaan yang mencapai puncak sekitar 元宵节.",
-          "daerah": "Desa Dongwangkan, Fengfeng"
+          "kegiatan": "Gerakan mengikuti irama drum dan gong membentuk lingkaran, pola, dan aksara seperti 天下太平.",
+          "daerah": "Jalan dan lapangan Desa Dongwangkan"
         }
       ],
       "makanan_khas": [
@@ -6016,8 +6016,8 @@
       "hanzi_tradisional": null,
       "pinyin": "nán ān yīng dū bá bá dēng",
       "arti_harfiah": "Tradisi Lampion Tarik Yingdu, Nan'an",
-      "makna": "Tradisi Tahun Baru di Yingdu, Nan'an, Quanzhou, Fujian. Rombongan menarik rangkaian lampion yang diikat pada tali besar, menirukan pekerja perahu yang menarik kapal melawan arus. Kegiatan memadukan kepercayaan rakyat, musik, tari, dan hubungan antarkeluarga.",
-      "asal_usul": "Tradisi berkembang dari kehidupan pekerja perahu di Sungai Yingxi. Mereka mengubah gerak menarik perahu menjadi prosesi lampion untuk memohon kelancaran pelayaran dan kehidupan. Tradisi diwariskan lebih dari tujuh abad.",
+      "makna": "Tradisi Tahun Baru di Yingdu, Nan'an, Quanzhou, Fujian. Rombongan menarik rangkaian puluhan hingga ratusan lampion yang digantung pada tali besar, menirukan pekerja perahu yang menarik kapal melawan arus. Prosesi disertai penghormatan kepada 仁福王, musik, tari, dan kunjungan antarkeluarga.",
+      "asal_usul": "Arsip ICH nasional mengaitkan tradisi dengan pekerja perahu di Sungai Yingxi pada masa Song; kegiatan menarik kapal diubah menjadi prosesi lampion untuk memohon kelancaran pelayaran dan kesejahteraan. Riwayat ICH menyebut tradisi berlangsung lebih dari 700 tahun; rincian asal-usul mengikuti penjelasan arsip dan tradisi lokal.",
       "contoh": [
         {
           "hanzi": "英都拔拔灯在正月初九举行。",
@@ -6058,33 +6058,29 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Perayaan utama berlangsung pada 正月初九, yang juga dikenal sebagai 天公生. Rangkaian Tahun Baru Yingdu mencakup 祭祖 pada 正月初二, 拔拔灯 pada 正月初九, dan 割香 pada 正月十一.",
+      "catatan": "拔拔灯会 berlangsung pada 正月初九 dan menjadi puncak rangkaian年俗 Yingdu: 祭祖 pada 正月初二, 拔拔灯 pada 正月初九, dan 割香 pada 正月十一. Hari kesembilan berkaitan dengan 天诞日/供天 menurut kepercayaan setempat. Sumber ICH nasional dan Pemerintah Fujian mengonfirmasi tradisi tahunan.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（南安英都拔拔灯）: https://www.ihchina.cn/project_details/15108.html ; 福建省人民政府: https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202502/t20250210_6712837.htm ; 闽南文化生态保护区: https://www.mnwhstq.com/whdt_347/202412/t20241205_214398.htm",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（南安英都拔拔灯）: https://www.ihchina.cn/project_details/15108.html ; 福建省人民政府, 南安英都灯灯相照传千年 (2025-02-10): https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202502/t20250210_6712837.htm",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月初九",
       "tanggal_masehi_kira_kira": "Hari kesembilan bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Versi populer mengaitkan tradisi ini dengan permohonan pekerja perahu agar perjalanan sungai aman dan angin mendukung. Kisah ini menjelaskan ingatan kerja masyarakat, bukan bukti ritual mengendalikan cuaca.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "Pada 正月初九, keluarga mengadakan 供天 menurut kepercayaan setempat.",
+          "kegiatan": "Pada 正月初九, keluarga dan kelompok warga mengikuti 供天 serta penghormatan kepada 仁福王 menurut tata cara lokal.",
           "daerah": "Yingdu, Nan'an, Quanzhou, Fujian"
         },
         {
-          "kegiatan": "Warga membawa persembahan ke 昭惠庙 untuk menghormati 仁福王 dan dewa setempat.",
-          "daerah": "Dongshan Gong, Yingdu, Nan'an"
-        },
-        {
-          "kegiatan": "Setiap kelompok mengikat lampion pada tali besar dalam tahap 缚灯; menjelang petang kelompok berkumpul untuk 会灯.",
+          "kegiatan": "Kelompok keluarga atau宗支 menyiapkan tali besar hampir seratus meter dan menggantungkan puluhan hingga lebih dari seratus lampion per灯阵.",
           "daerah": "Desa-desa Yingdu, Nan'an"
         },
         {
-          "kegiatan": "Setelah 起驾, rombongan mengitari lahan Wudou tiga kali, lalu menuju kuil keluarga Hong untuk penghormatan leluhur.",
-          "daerah": "Yingdu dan Hongshi Jiāmiao, Nan'an"
+          "kegiatan": "Setelah 会灯 dan 起驾,灯首 memanggul tali dan menarik灯阵; peserta lain menjaga tali sambil bergerak mengikuti aba-aba/号子.",
+          "daerah": "昭惠庙 dan jalur prosesi Yingdu"
         },
         {
-          "kegiatan": "Rombongan mengelilingi desa; keluarga menyalakan api penyambutan di depan rumah, lalu mengantar dewa kembali ke kuil dalam 回銮.",
+          "kegiatan": "Rombongan bergerak melewati desa; warga menyambut dengan lampu dan kembang api. Kelompok pertunjukan dapat menampilkan 大鼓吹、车鼓舞、花鼓唱 dan 刣狮.",
           "daerah": "Desa-desa Yingdu, Nan'an"
         }
       ],
@@ -6109,7 +6105,7 @@
         }
       ],
       "makna_filosofis": "Gerakan menarik tali lampion mengingatkan pada kerja para pekerja sungai. Prosesi menjadi lambang gotong royong, ikatan keluarga, dan kepulangan perantau.",
-      "variasi_daerah": "Tradisi ini khas Yingdu, Nan'an. Tali lampion, urutan prosesi, dan penghormatan kepada 仁福王 membedakannya dari pawai lampion biasa."
+      "variasi_daerah": "Tradisi ini khas Yingdu, Nan'an. Jumlah灯阵 dan lampion dapat berubah menurut partisipasi宗支 serta edisi penyelenggaraan. Sumber pemerintah 2025 mencatat 27灯阵 dan lebih dari 10.000 peserta pada edisi yang diberitakan; angka tersebut bukan ukuran tetap."
     },
     {
       "id": "FT-203",
@@ -6118,7 +6114,7 @@
       "hanzi_tradisional": null,
       "pinyin": "pàn cūn dēng huì",
       "arti_harfiah": "Festival Lampion Pancun",
-      "makna": "Perayaan rakyat di Desa Pancun, Shuikou, Kaiping, Guangdong. Warga dari puluhan desa membawa lampion besar berkeliling kampung, diiringi payung upacara, barongsai, naga, gong, drum, dan petasan.",
+      "makna": "Perayaan rakyat komunal di wilayah 泮村乡, 水口镇, Kaiping, Guangdong. Lebih dari 40 desa alamiah berpartisipasi dalam prosesi mengusung lampion besar keliling desa, diiringi payung upacara, barongsai, naga, gong, drum, dan petasan.",
       "asal_usul": "Tradisi setempat menyebut perayaan bermula pada masa Ming. Kisah populer menghubungkannya dengan nasihat Chen Baisha agar warga menyalakan lampion dan membuat bunyi untuk membangunkan singa penjaga desa, sebagai simbol mengusir kesialan.",
       "contoh": [
         {
@@ -6160,13 +6156,13 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi secara historis diselenggarakan pada 正月十三. Sumber pemerintah Kaiping menyebut sejak 2005 pelaksanaannya berubah menjadi sekali setiap tiga tahun; tahun penyelenggaraan perlu diperiksa dari pengumuman lokal.",
+      "catatan": "Tanggal tradisionalnya 正月十三. Arsip ICH nasional menggambarkan kegiatan sebagai tradisi tahunan; sumber Pemerintah Kota Kaiping dan Pemerintah Kota Shuikou yang lebih baru menyatakan penyelenggaraan besar berlangsung setiap tiga tahun sejak 2005 (status yang masih dipakai dalam dokumentasi pemerintah 2024). Karena itu bedakan tanggal tradisi dari frekuensi edisi besar modern: jangan menyebut festival ini berlangsung setiap tahun tanpa kualifikasi.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（泮村灯会）: https://www.ihchina.cn/project_details/15111.html ; 开平市人民政府: https://www.kaiping.gov.cn/kpswhgdlytyj/kptsg/btwh/kpfwzwhyc/content/post_2334557.html ; 开平市水口镇人民政府: https://www.kaiping.gov.cn/jmkpsskz/gkmlpt/content/3/3042/post_3042621.html",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（泮村灯会）: https://www.ihchina.cn/project_details/15111.html ; 江门开平市水口镇人民政府 (2024-06-19), 传承群体: https://www.kaiping.gov.cn/jmkpsskz/gkmlpt/content/3/3113/post_3113497.html ; 江门开平市水口镇人民政府 (2024-03-15), 保护传承: https://www.kaiping.gov.cn/jmkpsskz/gkmlpt/content/3/3052/mpost_3052321.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十三",
-      "tanggal_masehi_kira_kira": "Hari ketiga belas bulan pertama lunar pada tahun penyelenggaraan; sejak 2005 dilaporkan berlangsung tiga tahunan.",
+      "tanggal_masehi_kira_kira": "Tanggal tradisional 13 bulan pertama lunar pada tahun penyelenggaraan; sejak 2005 edisi besar tercatat setiap tiga tahun. Tanggal Gregorian dan tahun edisi berikutnya harus diperiksa melalui pengumuman pemerintah lokal.",
       "asal_usul_legenda": "Versi populer menyebut Chen Baisha menyarankan warga menyalakan lampion, membunyikan gong, dan petasan untuk membangunkan singa batu penjaga desa. Ini legenda asal-usul lokal, bukan sejarah yang dapat dipastikan.",
       "adat_dan_kegiatan": [
         {
@@ -6207,7 +6203,7 @@
         }
       ],
       "makna_filosofis": "Rangkaian lampion menghubungkan desa-desa dan keluarga dalam satu perayaan bersama. Kisah singa penjaga desa mencerminkan harapan kolektif akan ketenteraman dan kesejahteraan.",
-      "variasi_daerah": "泮村灯会 berpusat di Shuikou, Kaiping. Sejak 2005 pelaksanaan disebut berlangsung tiga tahunan; jadwal tahunan harus diperiksa pada pengumuman lokal."
+      "variasi_daerah": "泮村灯会 berpusat di 42 desa alamiah di wilayah 水口镇, Kaiping, dan secara khusus terkait komunitas marga 邝. Sumber ICH nasional menuliskan tradisi tahunan, sedangkan pemerintah lokal mencatat edisi besar setiap tiga tahun sejak 2005; frekuensi aktual perlu mengikuti keterangan penyelenggara lokal."
     },
     {
       "id": "FT-204",
@@ -6216,8 +6212,8 @@
       "hanzi_tradisional": null,
       "pinyin": "shèng fāng dēng huì",
       "arti_harfiah": "Festival Lampion Shengfang",
-      "makna": "Perayaan Tahun Baru dan Festival Lentera di kota tua Shengfang, Bazhou, Hebei. Tradisi menggabungkan pemasangan lampion, pertunjukan kelompok 花会, parade seni rakyat, dan kunjungan pasar di lingkungan kota tua.",
-      "asal_usul": "Shengfang dikenal sebagai kota air dan pusat budaya rakyat di Hebei. Festival lampion berkembang bersama perayaan musim semi dan tradisi 花会, yakni kelompok pertunjukan masyarakat yang menampilkan seni dan tari setempat.",
+      "makna": "Tradisi灯会 di kota tua Shengfang, Bazhou, Hebei, memiliki tiga bagian yang harus dibedakan: 盂兰盆灯会/中元灯会 pada malam 七月十五 dengan pelepasan河灯 untuk mengenang orang meninggal; 元宵冰灯; dan 元宵花灯. Dua bagian terakhir menjadi rangkaian灯会 sekitar Festival Lentera, dengan lampion, kelompok seni 花会, parade, pertunjukan, dan kegiatan pasar.",
+      "asal_usul": "Arsip ICH nasional menyatakan胜芳花灯 telah dikenal sejak awal Dinasti Ming di kawasan Beijing-Tianjin-Hebei. Perkembangannya mencakup tradisi lampion Zhongyuan dan kegiatan lampion es serta lampion hias saat Festival Lentera; perubahan kota dan lingkungan kemudian menambah bentuk pertunjukan baru.",
       "contoh": [
         {
           "hanzi": "胜芳灯会在春节期间举行。",
@@ -6258,13 +6254,13 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Jadwal berpusat pada Tahun Baru Imlek dan Festival Lentera. Pengumuman pemerintah Bazhou tahun 2026 menyebut lampion mulai dinyalakan 正月初二 dan kelompok 花会 tampil 正月十二至十五; karena periode perayaan dan jadwal pertunjukan dapat berubah, tanggal_lunar diisi null.",
+      "catatan": "Jadwal tradisional dalam arsip ICH: 中元灯会 pada 七月十五; rangkaian元宵冰灯 dan元宵花灯 berlangsung lima hari, 正月十三至十八. Untuk edisi 2026, pengumuman Pemerintah Kota Bazhou menyebut lampion mulai dinyalakan 正月初二 dan 花会摆会 tampil 正月十二至十五. Jadwal edisi 2026 tidak boleh menggantikan kalender tradisional historis.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（胜芳灯会）: https://www.ihchina.cn/art/detail/id/15105.html ; 霸州市人民政府, 2026: https://bazhou.genzi.win/index.do?id=%7BDCC17F8A-FFFF-FFFF-9763-5D0500000574%7D&templet=content_new",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（胜芳灯会）: https://www.ihchina.cn/project_details/15105.html ; 霸州市人民政府/胜芳镇 (2026-02-25), 给全镇人民的一封信: https://bazhou.genzi.win/index.do?id=%7BDCC17F8A-FFFF-FFFF-9763-5D0500000574%7D&templet=content_new",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Periode Tahun Baru Imlek hingga Festival Lentera; pada 2026 lampion mulai hari kedua bulan pertama lunar dan 花会 berlangsung hari ke-12 sampai ke-15.",
+      "tanggal_masehi_kira_kira": "Dua musim: 七月十五 untuk中元灯会; 正月十三至十八 untuk rangkaian tradisional灯会 saat Festival Lentera. Program modern dapat dimulai lebih awal, seperti edisi 2026 yang menyalakan lampion sejak 正月初二.",
       "asal_usul_legenda": "Asal-usul umum dikaitkan dengan kebiasaan menyambut musim semi dan menghidupkan pasar kota tua. Tidak ada satu legenda pendirian tunggal yang cukup kuat untuk dinyatakan sebagai fakta.",
       "adat_dan_kegiatan": [
         {
@@ -6305,7 +6301,7 @@
         }
       ],
       "makna_filosofis": "Festival ini menjaga ruang pertemuan warga kota tua melalui seni pertunjukan, lampion, dan pasar. Tradisi 花会 memperlihatkan bagaimana kelompok komunitas mempertahankan keterampilan dan identitas lokal.",
-      "variasi_daerah": "Jadwal dan jenis kelompok 花会 dapat berubah menurut tahun. Festival Shengfang harus dibedakan dari festival lampion lain di Hebei."
+      "variasi_daerah": "胜芳灯会 terdiri atas中元灯会、元宵冰灯 dan元宵花灯. Periode dan program kontemporer dapat berubah mengikuti penataan kota; edisi 2026 menempatkan lampion di kota tua, taman lahan basah, dan jalan utama serta mengadakan花会 pada 正月十二至十五."
     },
     {
       "id": "FT-205",
@@ -6314,7 +6310,7 @@
       "hanzi_tradisional": null,
       "pinyin": "hé qǔ hé dēng huì",
       "arti_harfiah": "Festival Lampion Sungai Hequ",
-      "makna": "Perayaan rakyat di Kabupaten Hequ, Shanxi, di kawasan pertemuan Shanxi, Shaanxi, dan Mongolia Dalam. Masyarakat menghormati Yu Agung, menempatkan lampion sungai di altar, lalu melepas lampion di Sungai Kuning pada malam hari.",
+      "makna": "Perayaan komunal di Kabupaten Hequ, Xinzhou, Shanxi, yang menarik warga dari kawasan perbatasan Shanxi, Shaanxi, dan Mongolia Dalam. Rangkaian menggabungkan penghormatan kepada Yu Agung, persembahan lampion sungai di altar, pelepasan河灯 di Sungai Kuning, serta pertunjukan opera dan musik.",
       "asal_usul": "Catatan lokal menyebut kegiatan祭禹 dan放河灯 telah berlangsung sejak masa Ming. Tradisi berkembang di lingkungan masyarakat sungai dan kelompok transportasi air, serta menjadi perayaan bersama warga lintas wilayah.",
       "contoh": [
         {
@@ -6356,13 +6352,13 @@
         "politik_sejarah"
       ],
       "tingkat": "menengah",
-      "catatan": "Perayaan dimulai pada 七月十五 dan berlangsung selama tiga hari. Rangkaian mencakup penghormatan kepada Yu Agung, persembahan lampion di altar, dan pelepasan lampion di sungai pada malam hari.",
+      "catatan": "Menurut arsip ICH nasional, 河曲河灯会 diselenggarakan setiap tahun pada 七月十五 dan berlangsung tiga hari. Urutan yang didokumentasikan mencakup祭禹, pembacaan sutra oleh biksu, persembahan lampion di depan神龛, lalu pelepasan河灯 pada malam hari oleh organisasi tradisional terkait河运. Ini adalah tradisi lokal di Hequ, bukan kebiasaan seragam seluruh masyarakat tiga wilayah.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（河曲河灯会）: https://www.ihchina.cn/art/detail/id/15106.html ; 山西文化资源网: https://www.sxwhzyw.cn/pd567734258.html ; 忻州市非物质文化遗产中心: https://xzfy.superlib.libsou.com/info/71145.jspx",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（河曲河灯会）: https://www.ihchina.cn/project_details/15106.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "七月十五",
-      "tanggal_masehi_kira_kira": "Hari kelima belas bulan ketujuh kalender lunar; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Dimulai pada tanggal 15 bulan ketujuh kalender lunar dan berlangsung tiga hari; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Kepercayaan setempat mengaitkan penghormatan kepada Yu Agung dengan harapan sungai dan musim memberi kehidupan yang aman. Doa untuk keselamatan dan cuaca baik merupakan keyakinan masyarakat, bukan jaminan hasil.",
       "adat_dan_kegiatan": [
         {
@@ -6407,7 +6403,7 @@
         }
       ],
       "makna_filosofis": "Tradisi lampion menggabungkan penghormatan leluhur, ingatan terhadap sungai, dan doa keselamatan. Partisipasi warga lintas wilayah memperkuat identitas bersama masyarakat perbatasan tiga kawasan.",
-      "variasi_daerah": "河曲河灯会 berlangsung pada bulan ketujuh lunar dan berbeda dari festival lampion Tahun Baru. Kegiatan utamanya terhubung dengan Sungai Kuning dan masyarakat lintas Shanxi, Shaanxi, serta Mongolia Dalam."
+      "variasi_daerah": "Tradisi berpusat di Kabupaten Hequ, di kawasan pertemuan Shanxi, Shaanxi, dan Mongolia Dalam. Partisipasi warga lintas wilayah tidak berarti seluruh masyarakat di ketiga wilayah menjalankan ritual yang sama."
     },
     {
       "id": "FT-206",
