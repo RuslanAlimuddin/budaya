@@ -5417,8 +5417,8 @@
       "hanzi_tradisional": null,
       "pinyin": "sōng shān bǎi jié lóng",
       "arti_harfiah": "Naga Seratus Ruas Songshan",
-      "makna": "Tradisi arak-arakan dan ritual lampion naga dari Desa Songshan, Ezhou. Naga utamanya memiliki 101 ruas dan panjang lebih dari 400 meter; kegiatan menggabungkan kerajinan, ritual, pertunjukan, dan kunjungan antarkampung.",
-      "asal_usul": "Tradisi diwariskan komunitas Desa Songshan selama lebih dari tiga abad. Bentuk naga panjang menjadi lambang kebersamaan warga dan hubungan kekerabatan.",
+      "makna": "Tradisi arak-arakan dan ritual lampion naga yang diselenggarakan warga Desa Songshan, Ezhou. Naga utama terdiri atas 101 ruas dengan panjang lebih dari 400 meter; rangkaian menggabungkan ritual, pertunjukan, dan kunjungan antarkampung.",
+      "asal_usul": "Arsip ICH nasional menyebut tradisi ini telah diwariskan lebih dari 390 tahun. Bentuk naga 101 ruas menjadi lambang identitas komunitas Songshan dan hubungan kekerabatan marga Yan; klaim usia mengikuti keterangan arsip ICH.",
       "contoh": [
         {
           "hanzi": "嵩山百节龙有一百零一节。",
@@ -5462,7 +5462,7 @@
       "catatan": "Rangkaian berlangsung dari 腊月二十四 hingga 正月十八; naga tampil berkeliling terutama 正月初一至十五. Karena terdiri dari beberapa tahap, tanggal_lunar diisi null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 元宵节（百节龙习俗）: https://www.ihchina.cn/project_details/23874.html ; 鄂州市人民政府: https://www.ezhou.gov.cn/gk/zdlyxxgk/whty/feiyi/202111/t20211104_438916.html",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（百节龙习俗）: https://www.ihchina.cn/project_details/23874.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Dimulai bulan lunar kedua belas dan berlanjut hingga hari ke-18 bulan pertama; tanggal Gregorian berubah setiap tahun.",
@@ -5470,7 +5470,7 @@
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Warga merakit naga dan perlengkapan lampion beberapa bulan sebelum perayaan.",
-          "daerah": "Desa Songshan, Kota Yanji, Ezhou, Hubei"
+          "daerah": "Desa Songshan, Kota Ezhou, Hubei"
         },
         {
           "kegiatan": "Pada 腊月二十四, warga mengadakan 斗灯 dan ritual pembukaan lampion.",
@@ -5478,7 +5478,7 @@
         },
         {
           "kegiatan": "Dari 正月初一 hingga 正月十五, rombongan membawa naga berkeliling.",
-          "daerah": "Desa Songshan dan desa sekitar Ezhou"
+          "daerah": "Desa Songshan, Kecamatan Yanji (燕矶镇), Ezhou dan desa sekitar"
         },
         {
           "kegiatan": "Pada 正月十八, warga mengadakan ritual penutup setelah menentukan waktu perayaan berikutnya.",
@@ -5506,7 +5506,7 @@
         }
       ],
       "makna_filosofis": "Naga panjang melambangkan kerja bersama, kesinambungan antargenerasi, dan identitas desa. Kunjungan lintas kampung memperkuat ikatan kekerabatan.",
-      "variasi_daerah": "Jumlah 101 ruas dan ritual Songshan khas komunitas setempat, bukan bentuk seragam semua tradisi naga Hubei."
+      "variasi_daerah": "Tradisi khusus warga Desa Songshan, terutama kawasan 严家畈湾 di Kecamatan Yanji (燕矶镇), Ezhou. Ukuran 101 ruas dan rangkaian ritualnya tidak mewakili semua tradisi naga di Hubei."
     },
     {
       "id": "FT-197",
@@ -5557,10 +5557,10 @@
         "keluarga"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian berlangsung selama Tahun Baru lunar. Puncak 炸龙 pada 正月十五; 正月初九 ada 起水, 正月十二出龙, dan 正月十六烧龙.",
+      "catatan": "Rangkaian berlangsung selama Tahun Baru lunar: 起水 pada 正月初九, 出龙 pada 正月十二, 游龙 pada 正月十四至十五, puncak 炸龙 pada malam 正月十五, dan 烧龙 pada 正月十六.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 元宵节（德江炸龙习俗）: https://www.ihchina.cn/project_details/23875 ; 贵州法治报: https://szb.fzshb.cn/fzshb/20240417/html/content_20240417008001.htm",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（德江炸龙习俗）: https://www.ihchina.cn/project_details/23875.html ; 贵州法治报, 2024-04-17.",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
       "tanggal_masehi_kira_kira": "Tanggal 15 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
@@ -5608,7 +5608,7 @@
         }
       ],
       "makna_filosofis": "Naga menjadi simbol doa kolektif untuk keselamatan, cuaca baik, dan panen. Kegiatan bersama memperlihatkan gotong royong dan keterampilan tradisional.",
-      "variasi_daerah": "Penyalaan petasan di sekitar naga merupakan ciri khas Dejiang dan tidak identik dengan semua tari naga."
+      "variasi_daerah": "Bentuk yang didokumentasikan berpusat di wilayah perkotaan Kabupaten Dejiang. Tradisi炸龙 dengan petasan merupakan ciri lokal dan tidak boleh digeneralisasi ke semua tradisi tari naga."
     },
     {
       "id": "FT-198",
@@ -5617,7 +5617,7 @@
       "hanzi_tradisional": null,
       "pinyin": "miáo zú wǔ lóng xū huā xí sú",
       "arti_harfiah": "Tradisi Tari Naga dan Kembang Api Miao",
-      "makna": "Tradisi Festival Lentera di Taijiang, Guizhou, yang memadukan tari naga, pembuatan lampion, pembuatan perangkat 嘘花, kunjungan rumah ke rumah, dan pertunjukan antardesa. Tradisi ini memiliki ciri budaya Miao setempat.",
+      "makna": "Tradisi Festival Lentera komunitas Miao di Kabupaten Taijiang, Qiandongnan, Guizhou. Rangkaian menggabungkan tari naga, pembuatan lampion, pembuatan 嘘花, kunjungan rumah ke rumah, dan pertemuan kelompok desa; Taijiang merupakan pusat praktik yang terdokumentasi.",
       "asal_usul": "Tradisi berawal dari permainan lampion naga yang diwariskan dan diolah masyarakat Miao di Qiandongnan. Keterampilan merakit naga dan membuat 嘘花 diwariskan melalui keluarga dan hubungan guru-murid.",
       "contoh": [
         {
@@ -5658,7 +5658,7 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian berlangsung 正月初五至十七. Kegiatan meliputi ritual awal, kunjungan desa 正月初七 atau 初九, puncak tari naga dan 嘘花 正月十四至十五, serta 化龙 正月十七. Karena multi-hari, tanggal_lunar null.",
+      "catatan": "Menurut ICH nasional, 156 desa ikut serta dan rangkaian berlangsung 正月初五至十七. 请龙出水 dilakukan pada 初五; 出龙 dan拜年 pada 初七 atau 初九; puncak舞龙嘘花 pada 初十四至十五; 化龙 pada 初十七.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
       "sumber_ref": "中国非物质文化遗产网, 元宵节（苗族舞龙嘘花习俗）: https://www.ihchina.cn/art/detail/id/23876.html",
@@ -5709,7 +5709,7 @@
         }
       ],
       "makna_filosofis": "Tradisi menonjolkan kerja kolektif, pewarisan keterampilan, dan identitas komunitas Miao. Pertemuan kelompok desa memperkuat hubungan sosial.",
-      "variasi_daerah": "Bentuk yang didokumentasikan berpusat di Taijiang; tata cara dan jadwal tidak mewakili semua komunitas Miao."
+      "variasi_daerah": "Bentuk yang didokumentasikan berpusat di Kabupaten Taijiang dan komunitas Miao setempat. Jumlah 156 desa merujuk cakupan praktik yang dicatat ICH, bukan seluruh desa Miao di Guizhou."
     },
     {
       "id": "FT-199",
@@ -5719,7 +5719,7 @@
       "pinyin": "dōng shān zhuǎn dēng",
       "arti_harfiah": "Tradisi Memutar Lampion Dongshan",
       "makna": "Tradisi rakyat di Dongshan, Zhouqu, Gansu, yang memadukan ritual, pembuatan lampion, seni kertas, musik, tari, dan gerak berbaris di ladang. Ciri khasnya peserta membawa lampion dan membentuk pola atau aksara di tanah.",
-      "asal_usul": "Dokumentasi warisan budaya setempat menyebut tradisi ini diwariskan sejak masa Tang. Bentuk awal dikaitkan dengan ritual lampu dan obor untuk menghadapi bencana alam, lalu berkembang menjadi kegiatan seni dan ritual masyarakat.",
+      "asal_usul": "Arsip ICH nasional menyatakan tradisi telah diwariskan sejak Dinasti Tang dan berkembang dari ritual lampu/obor yang dilakukan masyarakat untuk menghadapi bencana alam seperti wabah belalang. Penjelasan ini disajikan sebagai riwayat tradisi dalam arsip ICH, bukan verifikasi independen atas setiap detail asal-usul.",
       "contoh": [
         {
           "hanzi": "东山转灯在正月举行。",
@@ -5760,13 +5760,13 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Persiapan dan kegiatan dimulai sejak 腊月 dan berakhir 正月十七. Tahapnya meliputi迎旗起灯, 转灯, 迎灯, 踩道, dan议事. Karena rangkaian panjang dan jadwal komunitas, tanggal_lunar null.",
+      "catatan": "Rangkaian persiapan berlangsung sejak 腊月 hingga 正月十七. Tahap utama meliputi办会、迎旗起灯、转灯、迎灯、踩道 dan议事. Puncak ritual berlangsung 正月十四至十五. Penting: pola penyelenggaraan adalah 五年三度—dilaksanakan tiga tahun berturut-turut, lalu jeda dua tahun; bukan festival tahunan tanpa jeda.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 元宵节（东山转灯）: https://www.ihchina.cn/project_details/23877.html ; 舟曲县人民政府: https://www.zqx.gov.cn/info/1040/40418.htm",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（东山转灯）: https://www.ihchina.cn/project_details/23877.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Persiapan dimulai bulan lunar kedua belas dan berakhir hari ke-17 bulan pertama; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Persiapan dimulai pada bulan lunar kedua belas dan rangkaian berakhir 正月十七 pada tahun penyelenggaraan; pelaksanaan mengikuti siklus tiga tahun aktif dan dua tahun jeda.",
       "asal_usul_legenda": "Kisah lokal mengaitkan asal tradisi dengan upaya menghadapi wabah belalang dan bencana alam; ini dicatat sebagai penjelasan tradisi setempat, bukan sebab sejarah yang pasti.",
       "adat_dan_kegiatan": [
         {
@@ -5811,7 +5811,7 @@
         }
       ],
       "makna_filosofis": "Pola aksara di ladang menyatakan harapan akan ketenteraman, panen, dan kehidupan bersama. Tradisi memperlihatkan hubungan simbolis masyarakat dengan tanah serta kerja kolektif.",
-      "variasi_daerah": "东山转灯 berpusat di desa-desa Dongshan, Zhouqu, dengan tata cara khusus yang tidak identik dengan tradisi lampion lain di Gansu."
+      "variasi_daerah": "Tradisi tersebar di beberapa wilayah koridor Longxi, dengan pusat praktik di desa-desa Dongshan, Zhouqu—termasuk Hangou, Shijiashan, Zhenjie, Pingli, Dianziwan, Wanli, Luojia, dan Lujia. Siklus lima tahun tiga kali merupakan tata kelola tradisi Dongshan yang terdokumentasi."
     },
     {
       "id": "FT-200",
@@ -5820,7 +5820,7 @@
       "hanzi_tradisional": null,
       "pinyin": "qián jiāng dēng huì",
       "arti_harfiah": "Festival Lampion Qianjiang",
-      "makna": "Perayaan rakyat di Qianjiang, Hubei, selama Tahun Baru Imlek dan Festival Lentera. Kegiatannya meliputi berdoa di kuil, memamerkan lampion, arak-arakan, pertunjukan, dan pasar rakyat.",
+      "makna": "Perayaan rakyat di wilayah Qianjiang, Hubei, selama Tahun Baru Imlek dan Festival Lentera. Warga terlibat dalam doa di kuil, menikmati dan memamerkan lampion, arak-arakan, pertunjukan rakyat, serta pasar musiman. Arsip ICH nasional membagi kegiatan tradisional menjadi 拜庙祈福、赏灯赛亮、游灯闹春 dan互赠节礼.",
       "asal_usul": "Dokumentasi warisan budaya menyebut tradisi ini dalam karya Dinasti Tang dan catatan lokal masa Qing. Kebiasaan masyarakat berkembang menjadi rangkaian dengan tata cara dari拜庙祈福 hingga还愿封灯.",
       "contoh": [
         {
@@ -5862,10 +5862,10 @@
         "uang"
       ],
       "tingkat": "menengah",
-      "catatan": "Tradisi berlangsung selama Tahun Baru dan Festival Lentera. Tahap pentingnya 上灯日, 正月十五 sebagai 游灯日, dan 正月十六 sebagai 燃灯日. Karena terdiri dari beberapa hari khusus, tanggal_lunar null.",
+      "catatan": "Rangkaian tradisional memiliki tiga penanda utama: 上灯日 sebagai hari pembukaan (tanggal mengikuti komunitas penyelenggara), 正月十五 sebagai 游灯日, dan 正月十六 sebagai 燃灯日/封灯. Arsip ICH nasional tidak menetapkan satu tanggal lunar universal untuk 上灯日; tanggal_lunar tetap null.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "中国非物质文化遗产网, 灯会（潜江灯会）: https://www.ihchina.cn/project_details/23878.html ; 潜江市人民政府: https://www.hbqj.gov.cn/swhhlyj/xwzx/gzdt/202602/t20260212_5876771.html",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（潜江灯会）: https://www.ihchina.cn/project_details/23878 ; 潜江市人民政府, 2026潜江灯会正式启幕: https://www.hbqj.gov.cn/swhhlyj/xwzx/gzdt/202602/t20260212_5876771.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Berlangsung selama Tahun Baru dan Festival Lentera; hari ke-15 dan ke-16 bulan pertama lunar merupakan tahap penting. Tanggal Gregorian berubah setiap tahun.",
@@ -5873,7 +5873,7 @@
       "adat_dan_kegiatan": [
         {
           "kegiatan": "Pada 上灯日, keluarga membersihkan halaman, menyalakan lampion, dan拜庙祈福.",
-          "daerah": "Kota Yuanlin dan wilayah Qianjiang, Hubei"
+          "daerah": "Kawasan perkotaan 园林城区 dan wilayah Qianjiang, Hubei"
         },
         {
           "kegiatan": "Kelompok pertunjukan berkeliling desa mengikuti tata cara urutan lokal.",
@@ -5913,7 +5913,7 @@
         }
       ],
       "makna_filosofis": "Lampion melambangkan harapan, perayaan, dan kebersamaan. Pasar dan kunjungan warga mempertemukan fungsi ritual, hiburan, serta pertukaran sosial-ekonomi.",
-      "variasi_daerah": "潜江灯会 berpusat di Qianjiang. Pameran modern dapat memakai teknologi baru, tetapi tidak seluruhnya identik dengan bentuk tradisi lama."
+      "variasi_daerah": "Pusat tradisi yang tercatat adalah 园林城区 (Yuanlin urban area) di Qianjiang, dengan kegiatan menyebar ke beberapa kecamatan dan desa sekitar. Festival kontemporer dapat menambah pameran lampion dan program wisata; jadwal dan bentuknya dapat berbeda dari rangkaian tradisional."
     },
     {
       "id": "FT-201",
