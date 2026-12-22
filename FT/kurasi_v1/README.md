@@ -362,3 +362,13 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-199 东山转灯: dikoreksi siklus yang sangat penting—五年三度, yaitu tiga tahun berturut-turut diadakan lalu jeda dua tahun; bukan tahunan tanpa jeda. Lokasi inti dan tahapan ritual dibatasi sesuai ICH nasional.
 - FT-200 潜江灯会: empat kelompok kegiatan dan urutan 上灯日、正月十五游灯日、正月十六燃灯日 dikonfirmasi; 园林城区 bukan “Kota Yuanlin”.
 - Kelima entri dipertahankan; jumlah kandidat tidak berubah.
+
+
+## Review sumber FT-201–205 — selesai 2026-12-22
+
+- FT-201 苇子灯阵: ICH nasional menjelaskan 24 lampion gelagah besar, 9 lampion kecil, 32 penampil, dan puncak pada 元宵节. Sesuai keputusan cakupan terdahulu, entri hanya dipertahankan sebagai komponen pertunjukan 春节/灯会, bukan festival mandiri.
+- FT-202 南安英都拔拔灯: ICH nasional dan Pemerintah Fujian mengonfirmasi prosesi 正月初九, rangkaian tahun baru Yingdu, asal yang terkait kerja纤夫, dan kesinambungan lebih dari 700 tahun menurut arsip/tradisi.
+- FT-203 泮村灯会: tanggal tradisional 正月十三; ICH nasional menggambarkan tradisi tahunan, sementara sumber pemerintah lokal 2024 menyebut edisi besar setiap tiga tahun sejak 2005. Kedua konteks dicatat tanpa menyamakan kalender tradisional dengan frekuensi edisi modern.
+- FT-204 胜芳灯会: diperjelas menjadi tiga komponen—中元灯会 pada 七月十五, 元宵冰灯, dan 元宵花灯. Jadwal historis 正月十三至十八 dibedakan dari program edisi 2026.
+- FT-205 河曲河灯会: ICH nasional mengonfirmasi tanggal 七月十五, durasi tiga hari, ritual祭禹, persembahan lampion, dan partisipasi warga lintas kawasan晋陕蒙.
+- Kelima rekaman tetap dalam dataset kandidat; FT-201 hanya komponen festival, bukan entri festival mandiri.
