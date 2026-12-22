@@ -602,3 +602,10 @@ Status dataset setelah review FT-226–230: **418 kandidat aktif**. Delapan JSON
 - Jumlah kandidat aktif tetap **418**: dua entri dipertahankan (FT-231, FT-233), satu dikeluarkan dari keluaran kandidat (FT-234), dan dua keputusan lama dipertahankan (FT-232, FT-235).
 
 Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan FT-235 tetap di luar kandidat sesuai hasil review sebelumnya; FT-234 juga dikeluarkan dari keluaran kandidat dan tetap diarsipkan.
+
+
+### Review sumber FT-236–240 — selesai 2026-12-22
+- Kelima entri dipertahankan dalam kandidat setelah review sumber terarah.
+- Koreksi utama: FT-236 membedakan klaim 天书 tahun 1008 dari penetapan festival pada 1011; FT-237 mencatat variasi penulisan nama dalam legenda; FT-238 diperkuat dengan bukti arsip kabupaten tentang 虫王圣会 komunal dan dibatasi sebagai praktik historis; FT-239 mempertahankan waktu musiman yang tidak tetap; FT-240 dibatasi pada konteks keluarga/kerabat dan istana Qing.
+- Manifest mencatat FT-236–240 sebagai MASUK_KANDIDAT_SETELAH_REVIEW. Jumlah kandidat tetap 418; metadata jumlah pada delapan berkas kandidat diselaraskan menjadi 418.
+- Pemeriksaan ini adalah review terarah terhadap rekaman dan sumber relevan, bukan verifikasi menyeluruh semua klaim sejarah.
