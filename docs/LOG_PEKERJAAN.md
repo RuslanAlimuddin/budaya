@@ -1650,3 +1650,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-245 畲族打尘日 dikeluarkan dari keluaran kandidat karena terutama merupakan kegiatan bersih-bersih rumah tangga. 谢神日 Guangdong timur dibedakan sebagai praktik kuil terpisah, bukan digabungkan ke entri ini.
 - Kandidat bersih menjadi 418 setelah FT-244 dipulihkan dan FT-245 dikeluarkan; manifest dan metadata akan diselaraskan pada pemeriksaan akhir batch.
 - Review ini bersifat terarah dan tidak mengklaim verifikasi menyeluruh seluruh fakta sejarah.
+
+
+### Review sumber FT-246–250 — 2026-12-22
+- FT-246 tetap di luar FT: ICH nasional mengategorikan查干淖尔冬捕 sebagai adat penangkapan ikan musim dingin; festival wisata tahunan dibedakan dari adat penangkapan itu sendiri.
+- FT-247 dipertahankan dengan pembatasan: 芦笙节 adalah kelompok perayaan lokal. Contoh舟溪甘囊香芦笙节 dan谷陇“九·二七”芦笙会 dicatat dengan kalender masing-masing, bukan digeneralisasi ke semua komunitas Miao.
+- FT-248 dipertahankan; redaksi dikoreksi agar waktu perayaan dikaitkan dengan padi musim panas dan kematangan padi awal, umumnya sekitar小暑至大暑, dengan tanggal pilihan tiap desa.
+- FT-249 dipertahankan; kalender登埂澡塘会 diperjelas sebagai春浴 saat musim kapuk sekitar Desember–Maret, juga terkait阔时节/春节 pada sejumlah sumber.
+- FT-250 dipertahankan; bulan lunar 9–10 dan kegiatan komunal saat panen didukung sumber Pusat Bahasa Etnis Universitas Minzu.
+- Manifest diperbarui untuk FT-247–250; dataset kandidat tetap 418. Tidak ada batch sumber historis yang diubah.
