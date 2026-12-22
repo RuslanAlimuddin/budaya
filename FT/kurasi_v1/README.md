@@ -322,3 +322,13 @@ Review terarah terhadap batch 35 dan sumber ICH nasional; kelima entri tetap dip
 - FT-180 药王山庙会: Dinas Kebudayaan Shaanxi mencatat durasi tradisional sepuluh hari lunar 二月初二至十一, dengan opera mulai tanggal 6. Jadwal kontemporer dibedakan dari pola tradisional.
 
 Review terarah terhadap batch 36 dan sumber ICH/pemerintah; kelima entri tetap dipertahankan sebagai kandidat FT. Bukan verifikasi menyeluruh seluruh klaim sejarah atau etnografi.
+
+
+### Review sumber terarah — FT-181–185 — 2026-12-22
+- FT-181 赶茶场: ICH nasional mencatat 春社 pada 正月十五 dan 秋社 pada 十月十五. Klaim 十月十六 dari versi kandidat sebelumnya tidak dipertahankan karena sumber yang diperiksa tidak mendukungnya.
+- FT-182 前童元宵行会: kronologi dipertegas: rapat 1/10,祭祖 dan巡游 1/14,灯会 malam 1/14–15 dengan puncak 1/15.
+- FT-183 柳林盘子会: alias 天官会会 / 小子会会, lokasi Liulin dan Mucun, periode 1/13–26 dengan puncak 1/15 dikonfirmasi ICH nasional.
+- FT-184 石城灯会: mulai 1/1 dan berakhir setelah 谢灯 pada 元宵节; ragam lampion serta musik lokal dikonfirmasi.
+- FT-185 渔灯节: ICH nasional mengonfirmasi lebih dari sepuluh desa nelayan dan urutan送灯祭神、祭船、祭海、海边放灯; arsip Yantai menunjukkan tanggal dapat berbeda menurut desa.
+
+Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 37 dan sumber ICH/pemerintah; bukan verifikasi menyeluruh seluruh klaim sejarah/etnografi.
