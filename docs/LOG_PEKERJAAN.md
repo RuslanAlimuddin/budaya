@@ -1543,3 +1543,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-189 瑷珲上元节: kegiatan lintas etnis dan rangkaian闹秧歌 mulai 正月初三 hingga puncak malam 元宵节 dikonfirmasi ICH nasional.
 - FT-190 赣南客家唱船习俗: jadwal腊月廿七/廿八至正月十六 dan tahapan扎船、迎船、唱船、送船 dikonfirmasi ICH nasional dan pemerintah Nan Kang.
 - Semua lima rekaman dipertahankan. Pembaruan hanya menyentuh dataset kandidat, manifest, dokumentasi kurasi, log, dan status; batch sumber historis serta main tidak diubah.
+
+
+## 2026-12-22 — Review sumber FT-191–195
+- FT-191 火宫殿庙会: sumber ICH nasional tidak mendukung tanggal baku 六月廿三; tanggal tersebut dihapus. Kalender tradisional dicatat sebagai祭祀 pada bulan tengah musim semi dan musim gugur; pertunjukan 湘剧 tiga hari setelah ritual dikonfirmasi.
+- FT-192 河上龙灯胜会: durasi lima hari dan pembukaan开光大典 pada 正月初五 dikonfirmasi.
+- FT-193 淄博花灯会: periode 正月十四–十六, puncak 正月十五, dan persiapan lampion/rombongan dikonfirmasi.
+- FT-194 彬县灯山会: pelaksanaan 正月十五, partisipasi seluruh desa dan organisasi bergilir dikonfirmasi; kronologi sejarah dibatasi sesuai arsip ICH.
+- FT-195 茅山会船: ritual 清明, persiapan sepuluh hari sebelumnya, beberapa lapisan ingatan sejarah, dan perkembangan kontemporer sebagai pertemuan perahu diperjelas.
+- Semua lima entri dipertahankan. Batch sumber historis dan main tidak diubah.
