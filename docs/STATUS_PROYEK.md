@@ -502,3 +502,12 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-182–184: urutan prosesi, alias, periode dan puncak perayaan diperjelas.
 - FT-185: cakupan lebih dari sepuluh desa dan perbedaan jadwal antardesa dicatat.
 - Jumlah kandidat kerja tetap 421; batch historis tidak diubah.
+
+
+### Review sumber FT-186–190 — selesai 2026-12-22
+- Kelima entri diperiksa terhadap batch sumber dan rujukan ICH/pemerintah.
+- FT-186–187: kalender dan variasi historis pekan kuil diperjelas.
+- FT-188: tradisi komunal Yangshuxia pada 正月十六 dan nama lokasi dinormalisasi.
+- FT-189: urutan kegiatan dari 正月初三 hingga puncak 元宵节 diperjelas.
+- FT-190: urutan kegiatan dan rentang sekitar 20 hari diselaraskan dengan ICH nasional serta sumber pemerintah Nan Kang.
+- Seluruh FT-186–190 dipertahankan sebagai kandidat; jumlah kandidat tidak berubah.
