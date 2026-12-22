@@ -3948,7 +3948,7 @@
       "pinyin": "gǎn chá chǎng",
       "arti_harfiah": "赶茶场",
       "makna": "赶茶场 merupakan tradisi rakyat setempat yang memadukan ritual, kegiatan warga, dan pertunjukan budaya. Yushan, Pan'an, Zhejiang. Cakupan kurasi: jelaskan dua pertemuan komunal di Yushan, Pan'an: 春社 sekitar 正月十五 dengan drama/lampion/naga lampion dan 秋社 sekitar 十月十五 dengan pasar/perdagangan serta pertunjukan rakyat. Pertahankan perbedaan sumber bila tanggal 秋社 bervariasi; jangan satukan sebagai satu tanggal.",
-      "asal_usul": "Tradisi ini berkembang melalui pewarisan komunitas setempat dan tercatat dalam dokumentasi warisan budaya takbenda. 春社 ditetapkan 正月十五. Sumber resmi menyebut 秋社 十月十五, sementara sumber daerah lain menyebut 十月十六; perbedaan ini perlu dipertahankan.",
+      "asal_usul": "Tradisi ini berkembang di sekitar 玉山古茶场, pusat perdagangan teh yang dibangun pada masa Song dan diperbaiki pada masa Qianlong. Warga menghormati 许逊 sebagai 茶神 menurut tradisi setempat; dua pekan kuil 春社 dan 秋社 berkembang dengan perdagangan teh dan kegiatan komunal.",
       "contoh": [
         {
           "hanzi": "赶茶场是磐安的传统庙会。",
@@ -3989,13 +3989,13 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "春社固定于正月十五。秋社也在农历十月举行，但来源对具体日期存在差异：中国非遗网记载十月十五，部分地方资料记载十月十六。保留这一差异，不将其强行统一。 Batas cakupan kurasi: jelaskan dua pertemuan komunal di Yushan, Pan'an: 春社 sekitar 正月十五 dengan drama/lampion/naga lampion dan 秋社 sekitar 十月十五 dengan pasar/perdagangan serta pertunjukan rakyat. Pertahankan perbedaan sumber bila tanggal 秋社 bervariasi; jangan satukan sebagai satu tanggal.",
+      "catatan": "中国非遗网 mencatat 春社 pada 正月十五 dan 秋社 pada 农历十月十五. Sumber nasional yang diperiksa konsisten pada tanggal tersebut; klaim tanggal 十月十六 pada versi kandidat sebelumnya tidak dipertahankan karena belum ditemukan dukungan sumber primer yang sebanding.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "https://www.ihchina.cn/project_details/15123/ ; https://www.ihchina.cn/art/detail/id/26231.html",
+      "sumber_ref": "中国非物质文化遗产网, 庙会（赶茶场）: https://www.ihchina.cn/project_details/15123.html ; 中国非物质文化遗产网, 荣登“人类非遗”的浙茶，到底有多绝？: https://www.ihchina.cn/news_1_details/26231.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十五",
-      "tanggal_masehi_kira_kira": "春社在正月十五举行。秋社在农历十月；中国非遗网资料记为十月十五，浙江地方资料另有十月十六的记载。",
+      "tanggal_masehi_kira_kira": "春社 berlangsung pada tanggal 15 bulan pertama lunar; 秋社 pada tanggal 15 bulan kesepuluh lunar. Tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
@@ -4036,7 +4036,7 @@
         }
       ],
       "makna_filosofis": "Tradisi 赶茶场 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
-      "variasi_daerah": "赶茶场 berpusat di 玉山, Pan'an, Zhejiang, dan terdiri atas dua pertemuan komunal yang berbeda: 春社 sekitar 正月十五 dengan penghormatan kepada dewa teh, 社戏, lampion, dan naga lampion; 秋社 sekitar 十月十五 dengan pasar/perdagangan teh serta pertunjukan rakyat. Tanggal dan rincian 秋社 harus mengikuti variasi sumber lokal. Kedua pertemuan ini tidak mewakili seluruh Zhejiang."
+      "variasi_daerah": "赶茶场 berpusat di 玉山古茶场, Yushan, Pan'an, Zhejiang. 春社 berlangsung pada 正月十五 dengan penghormatan 茶神, 社戏, lampion, dan naga lampion; 秋社 berlangsung pada 十月十五 dengan pasar teh/perdagangan dan pertunjukan rakyat. Dua pertemuan ini memiliki fungsi musiman berbeda dan tidak mewakili seluruh Zhejiang."
     },
     {
       "id": "FT-182",
@@ -4087,29 +4087,29 @@
         "kerja"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian berlangsung pada bulan pertama lunar. Rapat persiapan 正月初十; penghormatan leluhur dan prosesi utama 正月十四; 元宵节 jatuh 正月十五. Tanggal_lunar null karena inti prosesi lokal dan puncak kalender umum tidak sama.",
+      "catatan": "Rangkaian berlangsung selama bulan pertama lunar: rapat persiapan 正月初十; penghormatan leluhur dan prosesi utama 正月十四; 元宵节 正月十五 menjadi puncak, dengan kegiatan lampion dan巡游 berlanjut pada malam tanggal 15. Tanggal_lunar null karena tradisi berlangsung beberapa hari.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "https://www.ihchina.cn/project_details/15086 ; https://www.ihchina.cn/project_details/9680",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（前童元宵行会）: https://www.ihchina.cn/project_details/15086 ; 宁波市非物质文化遗产网, 前童元宵行会: https://www.ihningbo.cn/directory/show/21",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "正月初十，各房房长在童氏总宗祠商议行会事宜。",
+          "kegiatan": "正月初十，各房房长在童氏总宗祠召开堂会，商议行会事宜并通知各户准备。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "正月十四凌晨，族人在宗祠、塔山庙和秧田头摆放祭品祭祖。",
+          "kegiatan": "正月十四凌晨，族人在总宗祠、塔山庙和秧田头摆放祭品祭祖。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "正月十四下午，鼓亭、抬阁、彩船、龙舞和狮舞队伍巡游前童各村。",
+          "kegiatan": "正月十四下午，鼓亭、抬阁、秋千、彩船、龙舞和狮舞队伍巡游各村，并迎出濠公神像。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         },
         {
-          "kegiatan": "巡游队伍迎出濠公神像，并按传统路线前往相关庙宇拜岁。",
+          "kegiatan": "正月十四夜与十五夜举行灯会和巡游；十五日活动达到高潮。",
           "daerah": "Qiantong, Ninghai, Zhejiang"
         }
       ],
@@ -4185,13 +4185,13 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Berlangsung 正月十三至正月廿六 dan mencapai puncak 元宵节, 正月十五. Tanggal_lunar null karena merupakan rangkaian beberapa hari.",
+      "catatan": "又称“天官会会”或“小子会会”，流行于山西省柳林县县城及城郊穆村一带。活动每年农历正月十三至二十六，以正月十五元宵节为高潮；各街巷轮值布置彩盘、张灯结彩，并举行社火、秧歌、弹唱、转九曲和斗活龙等活动。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "https://www.ihchina.cn/art/detail/id/15073.html ; https://www.ihchina.cn/art/detail/id/10125.html",
+      "sumber_ref": "中国非物质文化遗产网, 元宵节（柳林盘子会）: https://www.ihchina.cn/project_details/15073.html ; 中国非物质文化遗产网, 如何消得此良辰——正月十五“闹元宵”（中篇）: https://www.ihchina.cn/art/detail/id/10125.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Rangkaian berlangsung pada tanggal 13–26 bulan pertama kalender lunar, dengan puncak pada tanggal 15; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
@@ -4283,13 +4283,13 @@
         "musik_lagu"
       ],
       "tingkat": "menengah",
-      "catatan": "Rangkaian dimulai 正月初一 dan berakhir pada 元宵节, 正月十五, saat dilakukan 谢灯. Tanggal_lunar null karena merupakan periode.",
+      "catatan": "石城灯会在农历正月初一开始，村中舞灯队伍走村串户，至元宵节（正月十五）举行谢灯后结束。灯彩包括龙灯、狮灯、马灯、蛇灯、菜篮灯、鲤鱼灯等多种，伴奏使用石城民间打击乐和赣南采茶戏曲调。tanggal_lunar diisi null karena merupakan rangkaian periode.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "https://www.ihchina.cn/project_details/15109.html ; https://www.shicheng.gov.cn/scxzf/c114481/201810/ef2218011bc3411b82659c73c7151a1c.shtml",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（石城灯会）: https://www.ihchina.cn/project_details/15109.html ; 石城县人民政府, 石城灯会资料: https://www.shicheng.gov.cn/scxzf/c114481/201810/ef2218011bc3411b82659c73c7151a1c.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
-      "tanggal_masehi_kira_kira": "Tanggal/periode mengikuti kalender lunar Tiongkok sebagaimana dijelaskan dalam catatan; tanggal Gregorian berubah setiap tahun.",
+      "tanggal_masehi_kira_kira": "Rangkaian berlangsung dari tanggal 1 hingga Festival Lentera, tanggal 15 bulan pertama kalender lunar; tanggal Gregorian berubah setiap tahun.",
       "asal_usul_legenda": "Unsur kepercayaan dalam tradisi ini dipaparkan sebagai keyakinan komunitas, bukan klaim objektif tentang kekuatan supranatural.",
       "adat_dan_kegiatan": [
         {
@@ -4381,10 +4381,10 @@
         "perjalanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Ritual utama dilakukan sore hari 正月十三 dan 正月十四; jadwal dapat berbeda menurut desa nelayan.",
+      "catatan": "中国非遗网 mencatat kegiatan tradisional pada sore hari 正月十三 dan 十四: warga membawa persembahan dan lampion ke kuil 龙王 atau 海神娘娘, kemudian melakukan 祭船 dan 祭海 di perahu, lalu melepas lampion di tepi laut. Tradisi tersebar di lebih dari sepuluh desa nelayan; sumber arsip Yantai mencatat sebagian desa melaksanakan pada tanggal 13 dan sebagian pada tanggal 14. Pertunjukan panggung dan festival kota masa kini merupakan pengembangan kontemporer.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "https://www.ihchina.cn/project_details/15110.html ; https://www.yantai.gov.cn/module/download/downfile.jsp?classid=0&filename=a8662f55cd764bceaf27d7d1dfd72c65.pdf",
+      "sumber_ref": "中国非物质文化遗产网, 灯会（渔灯节）: https://www.ihchina.cn/project_details/15110.html ; 烟台市人民政府, “渔”见山东丨烟台：渔灯节里话丰年: https://www.yantai.gov.cn/art/2023/8/29/art_11768_3171842.html ; 烟台市地方史志研究院, 岁时节令民俗: https://dsyjy.yantai.gov.cn/art/2010/7/26/art_1335_378565.html ; 烟台市人民政府, 闯海精神传承百年 烟台黄渤海新区第三十三届渔灯节“美”不胜收: https://www.yantai.gov.cn/art/2025/2/10/art_11766_3237826.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "正月十三至正月十四",
       "tanggal_masehi_kira_kira": "Sore hari tanggal 13 dan 14 bulan pertama lunar; tanggal Gregorian berubah setiap tahun.",
@@ -4428,7 +4428,7 @@
         }
       ],
       "makna_filosofis": "Tradisi 渔灯节 memperkuat identitas lokal, ingatan kolektif, dan kerja sama masyarakat.",
-      "variasi_daerah": "Praktik ini khusus terkait Desa 山后初家、芦洋、八角 di Yantai, Shandong; bentuk kegiatan dan adatnya tidak boleh digeneralisasi ke seluruh Tiongkok."
+      "variasi_daerah": "渔灯节 tersebar di lebih dari sepuluh desa nelayan pesisir Yantai. 山后初家（初旺）、芦洋 dan 八角 termasuk lokasi representatif dengan skala dan pengaruh besar; jadwal tradisional dapat berbeda antardesa, antara 正月十三 dan 正月十四. Bentuk ritual serta acara publik kontemporer tidak boleh digeneralisasi sebagai satu susunan seragam untuk semua desa."
     },
     {
       "id": "FT-186",
