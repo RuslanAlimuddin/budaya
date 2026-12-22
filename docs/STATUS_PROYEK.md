@@ -527,3 +527,12 @@ Review sumber terarah FT-156–160 selesai. Kelima entri dipertahankan. Pembarua
 - FT-199: siklus 五年三度 (tiga tahun pelaksanaan, dua tahun jeda) diperbaiki; bukan jadwal tahunan terus-menerus.
 - FT-200: urutan hari tradisional dan nama kawasan 园林城区 diperjelas.
 - Kelima entri tetap dipertahankan sebagai kandidat; jumlah kandidat tetap.
+
+
+### Review sumber FT-201–205 — selesai 2026-12-22
+- FT-201: dipertahankan hanya sebagai komponen pertunjukan festival, bukan festival mandiri.
+- FT-202: prosesi dan tanggal 正月初九 diperjelas.
+- FT-203: perbedaan deskripsi tahunan dalam arsip ICH dan frekuensi edisi besar tiga tahunan dalam sumber pemerintah lokal dicatat.
+- FT-204: tiga komponen 胜芳灯会 dan dua musim kalender dibedakan; program 2026 tidak disamakan dengan kalender tradisional.
+- FT-205: jadwal 七月十五 dan durasi tiga hari dikonfirmasi.
+- Lima rekaman tetap terwakili dalam dataset; jumlah kandidat tidak berubah.
