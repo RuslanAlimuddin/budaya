@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "9753d8d2c35fd8f7e7a6cb3aa2f0822610b2e1d1",
-    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED;FT_261_ETHNIC_GROUP_CORRECTION;FT_262_2026_LOCAL_EVENT_SOURCE;FT_263_2026_COMMUNAL_EVENT_SOURCE;FT_266_GOVERNMENT_SCOPE_AND_DATE_SOURCE_QUALIFICATION;FT_270_HISTORICAL_AND_CONTEMPORARY_REVIVAL_EVIDENCE;FT_271_DUPLICATE_FT_037;FT_272_DUPLICATE_FT_203;FT_273_DUPLICATE_FT_206;FT_274_DUPLICATE_FT_101;FT_275_DUPLICATE_FT_069",
+    "source_manifest_sha": "2f5ea2c4fe982a1d406bf440b4b79b77d823a987",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN;FT_260_SOURCES_AND_SCOPE_NOTE_UPDATED;FT_261_ETHNIC_GROUP_CORRECTION;FT_262_2026_LOCAL_EVENT_SOURCE;FT_263_2026_COMMUNAL_EVENT_SOURCE;FT_266_GOVERNMENT_SCOPE_AND_DATE_SOURCE_QUALIFICATION;FT_270_HISTORICAL_AND_CONTEMPORARY_REVIVAL_EVIDENCE;FT_271_DUPLICATE_FT_037;FT_272_DUPLICATE_FT_203;FT_273_DUPLICATE_FT_206;FT_274_DUPLICATE_FT_101;FT_275_DUPLICATE_FT_069;FT_276_DATE_SCOPE_CORRECTED;FT_277_DUPLICATE_FT_088;FT_278_CANONICAL_CONTENT_ENRICHED;FT_279_ORIGIN_CHRONOLOGY_CORRECTED;FT_280_CURRENT_LOCAL_EVENT_SOURCE_ADDED",
     "editorial_note": " Five duplicate festival records FT-271–275 removed from active output; earlier canonical records retained."
   },
   "entri": [
@@ -3693,8 +3693,8 @@
       "hanzi_tradisional": null,
       "pinyin": "xī hé qǐ qiǎo jié",
       "arti_harfiah": "Festival Memohon Keterampilan Xihe",
-      "makna": "Perayaan lokal di Kabupaten Xihe, Gansu, berlangsung tujuh hari delapan malam dari malam tanggal 30 bulan keenam hingga malam tanggal 7 bulan ketujuh lunar. Perempuan muda mengikuti rangkaian ritual menyambut, memuja, menghibur, dan mengantar 巧娘娘 melalui nyanyian serta tarian. Ini adalah bentuk regional khas adat 乞巧 yang berkaitan dengan Qixi, bukan tradisi yang sepenuhnya terpisah.",
-      "asal_usul": "Tradisi tumbuh di kawasan aliran Sungai Xihan dan Yangshui. Cerita rakyat menghubungkannya dengan penghormatan kepada 巧娘娘 dan harapan perempuan memperoleh kecakapan, kecerdasan, serta kehidupan baik. Narasi tentang usia ribuan tahun adalah penuturan budaya, bukan kronologi sejarah yang telah dipastikan.",
+      "makna": "Perayaan 乞巧 regional di Xihe, Gansu, dan wilayah terkait di Lixian, yang berlangsung tujuh hari delapan malam. Rangkaian dimulai malam hari terakhir bulan keenam lunar—tanggal 30, atau 29 pada bulan kecil—hingga malam tanggal 7 bulan ketujuh. Perempuan muda mengikuti ritual menyambut, memuja, menghibur, dan mengantar 巧娘娘 melalui nyanyian dan tarian. Ini merupakan varian lokal yang terdokumentasi dari tradisi Qixi/乞巧, bukan festival yang terpisah dari keluarga tradisi Qixi.",
+      "asal_usul": "Situs Warisan Budaya Takbenda Nasional Tiongkok mencatat tradisi ini muncul sejak masa Han, berkembang pada Tang-Song, dan mencapai kemakmuran pada Ming-Qing. Kronologi tersebut merupakan keterangan sejarah yang dicantumkan dalam berkas warisan budaya; tidak boleh ditafsirkan sebagai bukti bahwa seluruh bentuk ritual masa kini telah berlangsung tanpa perubahan sejak masa Han.",
       "contoh": [
         {
           "hanzi": "姑娘们在乞巧节唱歌跳舞。",
@@ -3736,12 +3736,12 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Jadwal khusus Xihe adalah malam 农历六月三十 hingga malam 农历七月初七. Berkaitan erat dengan 乞巧 pada Qixi (FT-005), sehingga dicatat sebagai varian regional khas. Ritualnya meliputi 坐巧、迎巧、祭巧、拜巧、娱巧、卜巧、送巧.",
+      "catatan": "Menurut proyek nasional 七夕节（乞巧节）, rangkaian dimulai malam 农历六月三十日（小月为二十九日） dan berakhir malam 七月初七, berlangsung tujuh hari delapan malam. Tahapan: 坐巧、迎巧、祭巧、拜巧、娱巧、卜巧、送巧. Cakupan geografis utama adalah Xihe serta wilayah Yongxing dan Yanguan di Lixian, Gansu.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "甘肃省文化和旅游厅《唱起那古老的歌谣——乞巧歌》https://www.gswbj.gov.cn/a/2024/08/15/21648.html；甘肃省文化和旅游厅《甘肃陇南打造“中国女儿节”活态传承千年乞巧文化》https://www.gswbj.gov.cn/a/2024/08/02/21460.html；文化和旅游部民族民间文艺发展中心《西和乞巧节》https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/202408/t20240812_954636.html",
+      "sumber_ref": "中国非物质文化遗产网《七夕节（乞巧节）》https://www.ihchina.cn/project_details/14927/；甘肃省文化和旅游厅《唱起那古老的歌谣——乞巧歌》https://www.gswbj.gov.cn/a/2024/08/15/21648.html；文化和旅游部民族民间文艺发展中心《西和乞巧节》https://www.mct.gov.cn/whzx/zsdw/whbmzmjwyfzzx/202408/t20240812_954636.html",
       "keyakinan": "yakin",
-      "tanggal_lunar": "六月三十至七月初七",
+      "tanggal_lunar": "六月三十（小月为二十九）至七月初七",
       "tanggal_masehi_kira_kira": null,
       "asal_usul_legenda": null,
       "adat_dan_kegiatan": [
@@ -3782,187 +3782,116 @@
       "variasi_daerah": "Berfokus pada Xihe dan kawasan aliran Xihan serta Yangshui di Longnan, Gansu; durasi dan urutan ritual tidak mewakili seluruh tradisi Qiqiao."
     },
     {
-      "id": "FT-277",
-      "kategori": "FT",
-      "hanzi": "瑶族耍望节",
-      "hanzi_tradisional": null,
-      "pinyin": "yáo zú shuǎ wàng jié",
-      "arti_harfiah": "Festival Shuawang masyarakat Yao",
-      "makna": "Pertemuan tradisional masyarakat Yao yang memberi kesempatan kaum muda untuk berkenalan dan menyampaikan perasaan melalui nyanyian berbalasan. Sumber Komisi Urusan Etnis Nasional menyebut perayaan ini umumnya diadakan setiap tiga atau lima tahun sekitar tanggal 16 bulan kesepuluh lunar; jadwal dan bentuknya berbeda antarkomunitas.",
-      "asal_usul": "Tradisi berkembang dari pertemuan sosial dan nyanyian antarkelompok muda. Ia menjadi ruang pergaulan dan pencarian pasangan. Sumber resmi menjelaskan fungsi sosial dan waktu umum, tetapi tidak menetapkan satu kisah asal-usul historis.",
-      "contoh": [
-        {
-          "hanzi": "耍望节是瑶族的传统节日。",
-          "pinyin": "shuǎ wàng jié shì yáo zú de chuán tǒng jié rì",
-          "id": "Festival Shuawang adalah perayaan tradisional masyarakat Yao."
-        },
-        {
-          "hanzi": "年轻人聚在一起对唱山歌。",
-          "pinyin": "nián qīng rén jù zài yì qǐ duì chàng shān gē",
-          "id": "Kaum muda berkumpul menyanyikan lagu rakyat secara berbalasan."
-        },
-        {
-          "hanzi": "节日让青年男女有机会相识。",
-          "pinyin": "jié rì ràng qīng nián nán nǚ yǒu jī huì xiāng shí",
-          "id": "Festival memberi kesempatan kaum muda untuk saling mengenal."
-        }
-      ],
-      "kata_kunci": [
-        {
-          "hanzi": "耍望节",
-          "pinyin": "shuǎ wàng jié",
-          "id": "Festival Shuawang."
-        },
-        {
-          "hanzi": "对歌",
-          "pinyin": "duì gē",
-          "id": "Bernyanyi secara berbalasan."
-        },
-        {
-          "hanzi": "青年男女",
-          "pinyin": "qīng nián nán nǚ",
-          "id": "Pemuda dan pemudi."
-        }
-      ],
-      "tema": [
-        "cinta",
-        "persahabatan",
-        "musik_lagu",
-        "budaya_tradisi"
-      ],
-      "tingkat": "menengah",
-      "catatan": "Sumber nasional menyebut penyelenggaraan setiap tiga atau lima tahun, umumnya sekitar 农历十月十六日前后. Jangan menyamakan 耍望节 dengan 瑶族耍歌堂 (FT-088); sumber membedakan nama dan fungsi tradisinya.",
-      "catatan_bunyi": null,
-      "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "国家民族事务委员会《瑶族风俗习惯》https://www.neac.gov.cn/seac/ztzl/yaoz/fsxg.shtml",
-      "keyakinan": "yakin",
-      "tanggal_lunar": "农历十月十六日前后，每三年或五年举行一次",
-      "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
-      "adat_dan_kegiatan": [
-        {
-          "kegiatan": "青年男女聚集参加节日活动（kaum muda berkumpul mengikuti festival）",
-          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
-        },
-        {
-          "kegiatan": "通过山歌对唱交流感情（menyampaikan perasaan lewat nyanyian berbalasan）",
-          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
-        },
-        {
-          "kegiatan": "借节日机会结识朋友（menggunakan festival untuk berkenalan）",
-          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
-        },
-        {
-          "kegiatan": "举行地方歌唱和社交活动（mengadakan kegiatan nyanyian dan pergaulan lokal）",
-          "daerah": "瑶族耍望节举办地；具体村寨因地而异"
-        }
-      ],
-      "makanan_khas": [],
-      "makna_filosofis": "Nyanyian berbalasan memperlihatkan pentingnya komunikasi, pergaulan, dan pilihan pasangan. Pertemuan berkala membantu menjaga hubungan antarkelompok dan meneruskan lagu rakyat.",
-      "variasi_daerah": "Sumber nasional menyebut praktik komunitas Yao tanpa menetapkan satu lokasi atau tata acara seragam."
-    },
-    {
       "id": "FT-278",
       "kategori": "FT",
-      "hanzi": "朝鲜族秋夕节",
+      "hanzi": "中秋节（朝鲜族秋夕节）",
       "hanzi_tradisional": null,
-      "pinyin": "cháo xiǎn zú qiū xī jié",
-      "arti_harfiah": "Festival Chuseok masyarakat Korea di Tiongkok",
-      "makna": "Perayaan panen masyarakat Korea di Tiongkok yang bertepatan dengan tanggal 15 bulan kedelapan lunar. Keluarga berkumpul, menghormati leluhur, membersihkan makam, dan menyiapkan makanan dari hasil panen baru. Di sejumlah komunitas juga ada tarian rakyat, permainan, dan kegiatan menikmati bulan.",
-      "asal_usul": "秋夕 berakar pada tradisi panen musim gugur masyarakat Korea. Di komunitas Korea di Tiongkok, perayaan mempertahankan pertemuan keluarga, penghormatan leluhur, dan syukur atas hasil panen. Pemerintah Liaoning mendokumentasikan praktik komunitas di Tieling, Kaiyuan, Changtu, dan Xifeng.",
+      "pinyin": "zhōng qiū jié ( cháo xiǎn zú qiū xī jié )",
+      "arti_harfiah": "Festival Pertengahan Musim Gugur (Festival Chuseok masyarakat Korea).",
+      "makna": "朝鲜族秋夕节, disebut 秋夕 atau 嘉徘, adalah salah satu dari empat hari raya tradisional utama masyarakat Korea. Di wilayah Tieling, Liaoning, tradisi ini diwariskan antara lain di komunitas Korea di Kaiyuan, Changtu, dan Xifeng. Kegiatan utamanya mencakup penghormatan kepada leluhur, perawatan makam, jamuan keluarga dengan hasil panen baru, serta permainan dan tarian rakyat. Walaupun bertepatan dengan tanggal lunar yang sama dengan Festival Pertengahan Musim Gugur, bentuk budaya dan praktiknya memiliki ciri khas masyarakat Korea. Cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
+      "asal_usul": "Dokumentasi resmi mengutip 《三国史记》 abad ke-12 yang mencatat kisah 嘉徘 pada masa awal kerajaan Silla: perempuan dari enam kelompok dibagi menjadi dua tim untuk berlomba menenun, lalu pada tanggal 15 bulan kedelapan hasilnya dinilai dan kelompok yang kalah menjamu kelompok pemenang. Kisah ini merupakan narasi asal-usul yang dicatat dalam sumber sejarah tersebut; entri ini tidak menyatakan bahwa seluruh praktik Chuseok masa kini berasal langsung dari satu perlombaan itu.",
       "contoh": [
         {
-          "hanzi": "朝鲜族秋夕节在农历八月十五举行。",
-          "pinyin": "cháo xiǎn zú qiū xī jié zài nóng lì bā yuè shí wǔ jǔ xíng",
-          "id": "Chuseok masyarakat Korea di Tiongkok dirayakan pada tanggal 15 bulan kedelapan lunar."
+          "hanzi": "秋夕时，家人一起祭拜祖先。",
+          "pinyin": "qiū xī shí ， jiā rén yì qǐ jì bài zǔ xiān",
+          "id": "Pada perayaan Chuseok, keluarga bersama-sama menghormati leluhur."
         },
         {
-          "hanzi": "家人一起祭祖，感谢丰收。",
-          "pinyin": "jiā rén yì qǐ jì zǔ gǎn xiè fēng shōu",
-          "id": "Keluarga bersama menghormati leluhur dan bersyukur atas panen."
+          "hanzi": "大家用新米做饭，也准备松糕。",
+          "pinyin": "dà jiā yòng xīn mǐ zuò fàn ， yě zhǔn bèi sōng gāo",
+          "id": "Semua orang memasak nasi dari beras baru dan menyiapkan songpyeon."
         },
         {
-          "hanzi": "节日期间，人们制作松糕和打糕。",
-          "pinyin": "jié rì qī jiān rén men zhì zuò sōng gāo hé dǎ gāo",
-          "id": "Selama festival, masyarakat membuat songpyeon dan kue beras tumbuk."
+          "hanzi": "节日里，人们还会跳农乐舞。",
+          "pinyin": "jié rì lǐ ， rén men hái huì tiào nóng yuè wǔ",
+          "id": "Saat hari raya, orang-orang juga menarikan tarian nongak."
         }
       ],
       "kata_kunci": [
         {
-          "hanzi": "秋夕节",
-          "pinyin": "qiū xī jié",
-          "id": "Festival Chuseok."
+          "hanzi": "秋夕",
+          "pinyin": "qiū xī",
+          "id": "Nama perayaan Chuseok dalam masyarakat Korea."
         },
         {
-          "hanzi": "祭祖",
-          "pinyin": "jì zǔ",
-          "id": "Menghormati leluhur."
+          "hanzi": "伐草省墓",
+          "pinyin": "fá cǎo xǐng mù",
+          "id": "Membersihkan rumput dan merawat makam leluhur."
         },
         {
           "hanzi": "松糕",
           "pinyin": "sōng gāo",
-          "id": "Kue beras khas Chuseok."
+          "id": "Kue beras tradisional Korea yang disebut sebagai salah satu makanan perayaan."
         }
       ],
       "tema": [
         "keluarga",
-        "makanan",
-        "alam",
-        "budaya_tradisi"
+        "budaya_tradisi",
+        "makanan"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya 农历八月十五. Sumber khusus Tieling menyebut ritual makam dan makanan panen. Praktik dapat berbeda menurut keluarga dan daerah; jangan menganggap seluruh kebiasaan Korea sama dengan praktik komunitas Korea di Tiongkok.",
+      "catatan": "Tanggal perayaan adalah 八月十五, tanggal 15 bulan kedelapan kalender lunar. Sumber menyebut jamuan dari beras baru, arak beras, 松糕, 蒸糕, dan 打糕. Istilah 松糕 di sini merujuk pada songpyeon yang disebut dalam dokumentasi tradisi Korea setempat; jangan disamakan begitu saja dengan semua kue yang memiliki nama serupa dalam budaya lain. Batas cakupan kurasi: Chuseok komunitas Korea dengan ritual leluhur, jamuan, permainan dan tari; jangan samakan semua detail dengan Mid-Autumn Han.",
       "catatan_bunyi": null,
-      "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "辽宁省民族和宗教事务委员会《铁岭市朝鲜族“秋夕节”入选国家级非物质文化遗产项目名录》https://mzw.ln.gov.cn/mzw/xxgk/dtxw/zhyw/3D0BA5544D034D7B90AED47F5CEDAF21/index.shtml",
+      "sumber": "data_internet",
+      "sumber_ref": "中国非物质文化遗产网《中秋节（朝鲜族秋夕节）》 https://www.ihchina.cn/project_details/14937.html",
       "keyakinan": "yakin",
       "tanggal_lunar": "八月十五",
       "tanggal_masehi_kira_kira": null,
-      "asal_usul_legenda": null,
+      "asal_usul_legenda": "Riwayat perlombaan menenun pada masa Silla disampaikan melalui catatan 《三国史记》 sebagaimana dikutip situs warisan budaya. Karena merupakan narasi sejarah asal-usul yang diwariskan, uraian ini diatribusikan kepada sumber dan tidak diperlakukan sebagai kepastian tunggal tentang pembentukan semua unsur festival.",
       "adat_dan_kegiatan": [
         {
-          "kegiatan": "全家团聚，共同准备节日食品（keluarga berkumpul menyiapkan makanan）",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "kegiatan": "前往祖坟伐草省墓，摆放食物并焚香祭礼",
+          "daerah": "辽宁省铁岭市开原市、昌图县、西丰县朝鲜族聚居区"
         },
         {
-          "kegiatan": "祭拜祖先，并为祖坟除草扫墓（menghormati leluhur dan membersihkan makam keluarga）",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "kegiatan": "家族成员在宗家举行茶礼，表达对祖先的敬意",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         },
         {
-          "kegiatan": "制作松糕、打糕和新米饭（membuat songpyeon, kue ketan tumbuk, dan nasi beras baru）",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "kegiatan": "用当年新米做新稻米饭、酿米酒并共享节日饮食",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         },
         {
-          "kegiatan": "品尝新米酒，庆祝秋收（menikmati arak beras baru dan merayakan panen）",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "kegiatan": "举行黄牛游戏，为老黄牛盖草帘并牵行村庄",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         },
         {
-          "kegiatan": "举行农乐舞、赏月和传统游戏（mengadakan tarian nongak, menikmati bulan, dan permainan tradisional）",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "kegiatan": "搭建并点燃月亮房，进行赏月、拜月和祈愿活动",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "kegiatan": "跳农乐舞、圆月游戏及江江水月来等民俗歌舞",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         }
       ],
       "makanan_khas": [
         {
+          "hanzi": "新稻米饭",
+          "pinyin": "xīn dào mǐ fàn",
+          "id": "Nasi yang dibuat dari hasil panen padi tahun berjalan sebagai ungkapan syukur atas panen baru.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
+          "hanzi": "米酒",
+          "pinyin": "mǐ jiǔ",
+          "id": "Arak beras yang dibuat untuk jamuan keluarga pada perayaan.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
+        },
+        {
           "hanzi": "松糕",
           "pinyin": "sōng gāo",
-          "id": "Kue beras ketan khas Chuseok.",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "id": "Kue beras tradisional Korea yang disiapkan dalam perayaan Chuseok.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         },
         {
           "hanzi": "打糕",
           "pinyin": "dǎ gāo",
-          "id": "Kue ketan yang ditumbuk hingga kenyal.",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
-        },
-        {
-          "hanzi": "新米饭",
-          "pinyin": "xīn mǐ fàn",
-          "id": "Nasi dari beras hasil panen baru.",
-          "daerah": "铁岭市及开原、昌图、西丰等朝鲜族社区，辽宁省"
+          "id": "Kue beras ketan yang dibuat dengan cara ditumbuk; termasuk makanan tradisional yang disebut sumber.",
+          "daerah": "辽宁省铁岭市朝鲜族社区"
         }
       ],
-      "makna_filosofis": "Perayaan menghubungkan syukur atas panen dengan ingatan leluhur dan keutuhan keluarga. Hidangan dari hasil panen baru melambangkan berbagi berkah.",
-      "variasi_daerah": "Berfokus pada komunitas Korea di Tieling, Liaoning, termasuk Kaiyuan, Changtu, dan Xifeng."
+      "makna_filosofis": "Chuseok menghubungkan rasa syukur atas hasil panen dengan penghormatan kepada leluhur dan kebersamaan keluarga. Permainan serta tarian bersama memperluas perayaan dari ruang keluarga ke ruang komunal.",
+      "variasi_daerah": "Entri ini merujuk khusus pada komunitas Korea di wilayah Tieling, Liaoning. Sumber menyebut variasi kegiatan menurut tempat dan keluarga; bentuknya tidak identik dengan seluruh tradisi Zhongqiu masyarakat Han maupun semua komunitas Korea di luar Tieling."
     },
     {
       "id": "FT-279",
@@ -3972,7 +3901,7 @@
       "pinyin": "yán biān cháo xiǎn zú lǎo nián jié",
       "arti_harfiah": "Hari Lansia masyarakat Korea di Yanbian",
       "makna": "Hari penghormatan kepada warga lanjut usia yang diperingati setiap 15 Agustus kalender Masehi di Prefektur Otonom Korea Yanbian. Perkembangan perayaannya berkaitan dengan pembentukan asosiasi lansia di Dongshengyong pada 1982; penetapan 15 Agustus sebagai 老人节 untuk tingkat prefektur dilakukan pada 1984. Keluarga dan komunitas menyampaikan penghormatan kepada orang tua, mengunjungi lansia, menyiapkan jamuan, dan mengadakan kegiatan sosial. Ini adalah penetapan lokal modern, bukan festival kuno seluruh masyarakat Korea.",
-      "asal_usul": "Pada 1982, asosiasi lansia dibentuk di Dongshengyong dan kegiatan perayaan lokal mulai berkembang. Pada 1984, pemerintah Prefektur Otonom Korea Yanbian menetapkan 15 Agustus sebagai 老人节 untuk wilayah prefektur. Kedua tahun tersebut merujuk pada peristiwa berbeda dan tidak boleh disatukan sebagai satu tanggal penetapan.",
+      "asal_usul": "Pada 15 Agustus 1983, kegiatan peringatan pembebasan wilayah di Dongshengyong, Longjing, menjadi kesempatan bagi para lansia setempat mengusulkan agar tanggal itu dijadikan Hari Lansia Yanbian. Pemerintah Prefektur Yanbian membahas usulan tersebut dan memutuskan pada April 1984 untuk menetapkan 15 Agustus sebagai 老人节 tingkat prefektur. Sumber lain menyebut 1982 sebagai awal kegiatan penghormatan; kronologi tersebut tidak disamakan dengan keputusan resmi 1984.",
       "contoh": [
         {
           "hanzi": "延边老年节定在八月十五日。",
@@ -4013,10 +3942,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Tanggalnya 15 Agustus kalender Masehi, bukan tanggal lunar. Tahun 1982 berkaitan dengan pembentukan asosiasi lansia di Dongshengyong dan perkembangan awal perayaan lokal; penetapan 老人节 untuk tingkat Prefektur Yanbian dilakukan pada 1984. Bukan festival kuno atau hari libur nasional seluruh Tiongkok.",
+      "catatan": "Tanggal 15 Agustus kalender Masehi, bukan tanggal lunar. Sumber Jilin menjelaskan usulan pada 1983 dan keputusan pemerintah prefektur pada April 1984. Hari ini merupakan perayaan modern khusus Prefektur Otonom Korea Yanbian, bukan festival kuno atau hari libur nasional seluruh Tiongkok.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "吉林省民族事务委员会《延边老年节》https://mw.jl.gov.cn/xwzx/wjdt/202508/t20250814_9303673.html；吉林省人力资源和社会保障厅《延边州社保协会“8.15”老年节走访慰问离退休老人》https://jlsi.jl.gov.cn/tpxw/201008/t20100825_7152002.html；吉林省政府《龙井朝鲜族老人节》https://www.jl.gov.cn/szfzt/xwfb/xwfbh/2019/2016sejesschy_158680/wzzb/201908/t20190809_6528986.html",
+      "sumber_ref": "吉林省民族事务委员会《延边老年节》https://mw.jl.gov.cn/mzw/xxgk/dtxw/zhyw/3D0BA5544D034D7B90AED47F5CEDAF21/index.shtml；中国吉林网《延边独有节日—老人节》https://yb.cnjiwang.com/xx/201604/2026353.html；吉林省文化和旅游厅《朝鲜族花甲宴》https://whhlyt.jl.gov.cn/ggfw/whcg/mfms/200808/t20080820_2597526.html",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "15 Agustus setiap tahun; penetapan untuk tingkat Prefektur Yanbian dilakukan pada 1984.",
@@ -4112,10 +4041,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Sumber pemerintah Raohe menyebut perayaan pada awal Mei, tetapi tanggal dapat mengikuti kondisi sungai dan pencairan es. Entri ini merujuk pada kegiatan kontemporer di komunitas Hezhe Raohe, bukan klaim bahwa semua komunitas Hezhe memiliki jadwal identik.",
+      "catatan": "Pemerintah Provinsi Heilongjiang mencatat bahwa 每年五月初, komunitas di Siping Hezhe Township mengadakan 开江文化节 dengan ritual 祭江、醒网 dan 祈福 oleh pewaris budaya Hezhe. Bedakan inti ritual komunitas dari zona pengalaman kuliner dan program wisata yang ditambahkan dalam penyelenggaraan kontemporer. Waktu aktual mengikuti pembukaan sungai dan kondisi es.",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "黑龙江省文化和旅游厅《饶河 奏响全域旅游发展新乐章》https://wlt.hlj.gov.cn/wlt/c114164/202606/c00_31949074.shtml；黑龙江省文化和旅游厅《赫哲文化瑰宝“伊玛堪”》https://wlt.hlj.gov.cn/wlt/c115584/202409/c00_31769789.shtml；同江市人民政府《关于推动赫哲地区文旅产业融合发展提案的答复》https://www.tongjiang.gov.cn/tjs/c100125/202506/c04_224981.shtml",
+      "sumber_ref": "黑龙江省人民政府《饶河：奏响全域旅游发展新乐章》https://www.hlj.gov.cn/hlj/c107858/202606/c00_31948657.shtml；央广网《渔歌声声乌苏里 赫哲人撒下幸福网》https://hlj.cnr.cn/jdt/20230417/t20230417_526220819.shtml；黑龙江省文化和旅游厅《“开江节”成为黑龙江特色文旅名片》https://wlt.hlj.gov.cn/wlt/c114169/202404/c00_31729144.shtml",
       "keyakinan": "yakin",
       "tanggal_lunar": null,
       "tanggal_masehi_kira_kira": "Umumnya awal Mei di Raohe, mengikuti pembukaan sungai dan kondisi es.",
