@@ -382,3 +382,13 @@ Kelima entri dipertahankan sebagai kandidat FT. Pemeriksaan terarah pada batch 3
 - FT-209 吉安中秋烧塔习俗: ICH nasional mengonfirmasi lokasi penting di Anfu, terutama enam wilayah aliran Chenshan, tahapan 垒塔、烧塔、封塔, dan tanggal 八月十五. Klaim asal-usul disajikan secara hati-hati.
 - FT-210 大坑舞火龙: ICH nasional dan Pemerintah Hong Kong mengonfirmasi ritual komunitas Hakka Tai Hang selama tiga malam sekitar Mid-Autumn, pembukaan pada 八月十四 dan 龙归天 pada 八月十六.
 - Kelima entri dipertahankan. FT-206 tetap memiliki batasan cakupan bersyarat; jumlah kandidat tidak berubah.
+
+
+## Review sumber FT-211–215 — selesai 2026-12-22
+
+- FT-211 下元节: sudah ditinjau sebelumnya dalam review entri bersyarat. Status dipertahankan; ICH nasional mengonfirmasi 农历十月十五, kaitan 三官/水官, praktik kuil dan keluarga, serta kenyataan bahwa tradisi telah memudar di banyak tempat. Tidak dilakukan audit ulang.
+- FT-212 云丘山中和节: dipertahankan. ICH nasional menetapkan hari utama 农历二月十五 dan mendokumentasikan会儿 desa, 朝顶, genderang/秧歌, persembahan, dan variasi晋南. Asal-usul kuno tidak dinyatakan sebagai fakta pasti.
+- FT-213 土族鸡蛋会节: dipertahankan. ICH nasional mencatat komunitas Tu di Huzhu dan Datong, tanggal berbeda (三月初三、初八、十八), persembahan kuil, 酬神舞, serta permainan telur. Cakupan dan tanggal dibatasi menurut lokasi.
+- FT-214 河东劝耕节: tetap di luar keluaran FT. Sumber ICH mencatat praktik historis pejabat daerah memegang bajak pada 农历二月初二, tetapi tidak memberi bukti cukup tentang festival komunal tersendiri yang masih berlangsung; rekaman sumber tidak dihapus.
+- FT-215 小年祭灶节: dipertahankan. Sumber ICH mengonfirmasi 小年/祭灶 sebagai rangkaian perayaan pra-Tahun Baru, dengan tanggal dan isi berbeda menurut daerah; hindari generalisasi sederhana utara–selatan.
+- Kandidat bertambah tiga entri (FT-212, FT-213, FT-215); FT-214 tetap tidak masuk dataset kandidat. FT-211 sudah ada dan telah direview sebelumnya.
