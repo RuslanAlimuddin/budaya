@@ -1552,3 +1552,12 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-194 彬县灯山会: pelaksanaan 正月十五, partisipasi seluruh desa dan organisasi bergilir dikonfirmasi; kronologi sejarah dibatasi sesuai arsip ICH.
 - FT-195 茅山会船: ritual 清明, persiapan sepuluh hari sebelumnya, beberapa lapisan ingatan sejarah, dan perkembangan kontemporer sebagai pertemuan perahu diperjelas.
 - Semua lima entri dipertahankan. Batch sumber historis dan main tidak diubah.
+
+
+## 2026-12-22 — Review sumber FT-196–200
+- FT-196 嵩山百节龙: usia tradisi diselaraskan dengan ICH nasional (>390 tahun); 101 ruas, panjang >400 m, dan lokasi inti 严家畈湾/燕矶镇 dikonfirmasi. Kesalahan transliterasi lokasi “Kota Yanji” diperbaiki.
+- FT-197 德江炸龙习俗: urutan tahap dan tanggal起水(初九)、出龙(十二)、游龙/炸龙(十四至十五)、烧龙(十六) diverifikasi.
+- FT-198 苗族舞龙嘘花习俗: 156 desa, tanggal 初五至十七, puncak 初十四至十五, dan 化龙 pada 十七 dikonfirmasi.
+- FT-199 东山转灯: koreksi substantif atas pola penyelenggaraan 五年三度 (tiga tahun aktif, dua tahun jeda); jadwal ini menggantikan implikasi penyelenggaraan tahunan. Lokasi inti dan rangkaian kegiatan disesuaikan dengan ICH.
+- FT-200 潜江灯会: urutan 上灯日、正月十五游灯日、正月十六燃灯日 dan empat kategori kegiatan tradisional dikonfirmasi; nama lokasi 园林城区 ditulis sebagai kawasan perkotaan, bukan kota tersendiri.
+- Semua lima entri dipertahankan. Batch sumber historis dan main tidak diubah.
