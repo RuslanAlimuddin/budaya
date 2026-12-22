@@ -644,3 +644,8 @@ Status dataset setelah review FT-231–235: **418 kandidat aktif**. FT-232 dan F
 - FT-266 dan FT-270 ditinjau per sumber; keduanya dipertahankan dengan kualifikasi cakupan dan riwayat.
 - FT-267 dan FT-268 sudah ditinjau pada tahap sebelumnya dan tetap dipertahankan dengan batasan komunitas; FT-269 tetap di luar FT.
 - Jumlah kandidat aktif tetap 418.
+
+
+### Deduplikasi kandidat FT-271–275 — 2026-12-22
+- Lima ID baru ternyata merupakan duplikat festival yang sudah terwakili oleh FT-037, FT-203, FT-206, FT-101, dan FT-069. Entri lebih awal dipertahankan; FT-271–275 diarsipkan di luar keluaran aktif.
+- Kandidat aktif menjadi 413 entri; sumber batch dan keputusan register awal tetap dipertahankan.
