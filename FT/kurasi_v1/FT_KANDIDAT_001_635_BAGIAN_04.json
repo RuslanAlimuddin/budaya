@@ -21,8 +21,8 @@
     ],
     "records_in_part": 52,
     "total_candidate_records": 418,
-    "source_manifest_sha": "a73fdc1b76c4192b12c7120394d2a674edaa645a",
-    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF"
+    "source_manifest_sha": "b8f203b64f505b3dfc45f2d72780abdb6fc1a20c",
+    "editorial_text_changes": "PATCH_EDITORIAL_FT_247_249_DITERAPKAN;FT_250_DIVERIFIKASI_TANPA_PATCH_SUBSTANTIF;PATCH_FT_251_SCOPE_AND_ORIGIN"
   },
   "entri": [
     {
@@ -2709,8 +2709,8 @@
       "hanzi_tradisional": null,
       "pinyin": "yáo zú xǐ ní jié",
       "arti_harfiah": "Festival Membersihkan Lumpur masyarakat Yao",
-      "makna": "洗泥节 adalah perayaan agraris masyarakat 平地瑶, terutama komunitas 勾蓝瑶 di Jiangyong, Hunan. Perayaan berlangsung setelah pekerjaan musim semi selesai, sebagai waktu beristirahat, berkumpul kembali dengan keluarga, menerima kerabat, dan merayakan berakhirnya masa kerja di ladang. Kegiatan khasnya meliputi ritual penghormatan, 洗泥摸鱼, jamuan, dan pertunjukan budaya.",
-      "asal_usul": "Menurut penjelasan sejarah lokal, dahulu sebagian warga tinggal di pondok ladang selama masa sibuk bertani karena sawah jauh dari desa. Setelah musim tanam selesai, mereka membersihkan lumpur dari kaki dan pulang berkumpul dengan keluarga. Kebiasaan itu berkembang menjadi perayaan desa; kisah asal ini merupakan penjelasan tradisi lokal, bukan bukti bahwa semua komunitas Yao menjalankan festival yang sama.",
+      "makna": "洗泥节是平地瑶社区在春耕忙种结束后举行的农耕庆典，主要见于湘桂粤交界的平地瑶村寨。传统日期为农历五月十三，活动包括村寨祭拜、迎接亲友、洗泥、摸鱼、宴饮和歌舞。历史上流传范围较广，但目前传承较完整、最具代表性的活动集中在湖南江永兰溪瑶族乡勾蓝瑶寨。",
+      "asal_usul": "地方解释认为，过去部分勾蓝瑶村民因田地远离村寨，在农忙时住于田边牛庄屋；春耕结束后回村团聚、洗去泥土，逐渐形成节庆。此说应作为当地口述传统理解，不宜据此断言所有平地瑶村寨的节日均源于完全相同的历史过程。",
       "contoh": [
         {
           "hanzi": "洗泥节在春耕结束后举行。",
@@ -2752,10 +2752,10 @@
         "budaya_tradisi"
       ],
       "tingkat": "menengah",
-      "catatan": "Dirayakan terutama oleh komunitas 勾蓝瑶 pada tanggal 13 bulan kelima lunar setelah musim tanam semi. Kegiatan modern dapat mencakup pertunjukan dan atraksi wisata; jangan menganggap seluruh acara kontemporer sebagai ritual lama.",
+      "catatan": "湖南地方政府资料称洗泥节在湘桂粤交界100多个平地瑶村寨流传，传统日期为农历五月十三；但目前保存较完整的主要是江永勾蓝瑶寨。各村具体活动可能不同。现代节庆加入的游客摸鱼、舞台表演、旅游宴席等，应与传统村寨礼仪和农耕习俗区分。",
       "catatan_bunyi": null,
       "sumber": "daftar_pengguna_dilengkapi_gpt",
-      "sumber_ref": "湖南省人民政府《洗泥节》https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685345.html ; 湖南省人民政府《瑶寨欢腾“洗泥节”》https://www.hunan.gov.cn/hnszf/hnyw/jdt2/202606/t20260629_34014851.html ; 湖南省文化和旅游厅《永州市江永勾蓝瑶寨欢迎“新瑶民”共度佳节》https://whhlyt.hunan.gov.cn/whhlyt/news/tpxw/201909/t20190910_5481342.html",
+      "sumber_ref": "湖南省人民政府《洗泥节》https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685345.html ; 湖南省人民政府《瑶寨欢腾“洗泥节”》https://www.hunan.gov.cn/hnszf/hnyw/jdt2/202606/t20260629_34014851.html ; 湖南省文化和旅游厅《永州市江永勾蓝瑶寨欢迎“新瑶民”共度佳节》https://whhlyt.hunan.gov.cn/whhlyt/news/tpxw/201909/t20190910_5481342.html ; 永州政府网《瑶文化》https://www.yzcity.gov.cn/cnyz/ywh/202603/fee33c145bb44bb6a119e8fa12ab27e3.shtml ; 湖南省文化和旅游厅《在这座千年瑶寨，被中式美学“硬控”了》https://whhlyt.hunan.gov.cn/whhlyt/news/mtjj/202408/t20240822_33436458.html ; 湖南省人民政府《洗泥节》https://www.hunan.gov.cn/hnszf/jxxx/hxwh/gms/201711/t20171111_4685345.html",
       "keyakinan": "cukup yakin",
       "tanggal_lunar": "五月十三",
       "tanggal_masehi_kira_kira": null,
@@ -2785,7 +2785,7 @@
         }
       ],
       "makna_filosofis": "Festival ini menandai peralihan dari kerja pertanian yang intensif menuju masa istirahat dan pertemuan keluarga. Kegiatan menangkap ikan menjadi permainan kolektif sekaligus simbol harapan akan hasil panen yang baik.",
-      "variasi_daerah": "Tradisi paling dikenal di 勾蓝瑶寨, 兰溪瑶族乡, 江永县, Hunan. Catatan pemerintah menyebut tradisi tersebar pada sejumlah desa 平地瑶 di perbatasan Hunan-Guangxi-Guangdong, tetapi pelaksanaan yang masih terpelihara paling jelas di Goulanyao."
+      "variasi_daerah": "洗泥节历史上见于湘桂粤交界的多个平地瑶村寨；江永县兰溪瑶族乡勾蓝瑶寨是目前传承较完整、资料最充分的代表地点。其他村寨是否仍举行、保留哪些仪式，应逐地核实，不可将勾蓝瑶寨的完整流程推广至全部平地瑶。"
     },
     {
       "id": "FT-252",
