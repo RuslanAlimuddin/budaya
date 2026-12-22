@@ -1668,3 +1668,11 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-254 tetap ditahan; sumber Gelao 三月三祭婆王 ada, tetapi perlu klarifikasi etnografis lokal agar tidak tercampur dengan Mulao 花婆/婆王节.
 - FT-255 tetap di luar FT karena sumber menggambarkan terutama praktik keluarga dalam menghormati sapi, tanpa struktur festival komunal mandiri yang cukup.
 - Manifest dan kandidat diselaraskan; jumlah kandidat aktif tetap 418.
+
+
+### Review sumber FT-256–260 — 2026-12-22
+- FT-256 tetap ditahan. Sumber China Ethnic Culture Resource Database secara eksplisit mencatat 二月春社日 pada tradisi Gelao, dan tabel artikel jurnal 2016 mencatat lunar 二月初二; tetapi komunitas/lokasi spesifik dan dokumentasi lapangan belum cukup jelas untuk menyatakan cakupan serta skala komunal secara aman.
+- FT-257 dan FT-258 tetap di luar FT: bukti yang tersedia hanya menunjukkan ritual agraria persembahan/ perlindungan tanaman tanpa struktur festival komunal mandiri.
+- FT-259 tetap di luar FT: NEAC/MUC mencatat ritual persembahan kepada秧苗土地 pada lunar六月初六 di wilayah tertentu, tetapi bukan festival komunal mandiri yang jelas.
+- FT-260 仡佬年 dipertahankan setelah review. Pusat Bahasa Etnis Universitas Minzu mendukung praktik Tahun Baru Gelao dan variasi lokal; tabel jurnal 2016 memberi rincian除夕至正月十五 serta kegiatan tradisional. Klaim kalender lama bulan kesepuluh tetap dikualifikasi.
+- Manifest dan metadata kandidat disinkronkan; jumlah kandidat aktif tetap 418.
