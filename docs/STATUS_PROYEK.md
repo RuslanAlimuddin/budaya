@@ -1,6 +1,21 @@
 # STATUS PROYEK — PERPUSTAKAAN BUDAYA MANDARIN
 
-Terakhir diperbarui: 2026-12-19
+Terakhir diperbarui: 2026-12-28
+
+## CHECKPOINT SERAH-TERIMA — 2026-12-28
+
+- Branch aktif: `audit-bagian3-v1.6-penanggalan-festival`. HEAD sebelum commit checkpoint: `26f1ee48f574f7c5fa5a38852ce5e12e12c5690b` (status/log FT-281–285).
+- Titik kerja review kandidat FT yang terakhir selesai: **FT-281–285**. FT-286–290 belum dimulai; tidak ada batch, unit, kategori, atau fitur baru yang dimulai untuk serah-terima ini.
+- Kandidat FT: 411 rekaman aktif dari 635 ID; delapan JSON bagian dengan jumlah `[70,63,70,46,56,61,38,7]`. Manifest 635/635 ID unik; 411 ID aktif cocok persis dengan dataset; metadata semua bagian cocok dengan SHA manifest dan total 411.
+- Status manifest kandidat: 264 setelah review; 43 setelah review dengan batasan; 5 perlu patch editorial; 99 belum ditinjau per ID. Di luar keluaran aktif: 224 ID dalam status ditahan/di luar FT/duplikat/objek tidak tepat, dengan rincian pada README dan manifest.
+- FT-281–285: kelima rekaman telah ditinjau terhadap sumber pemerintah/ICH; seluruhnya dipertahankan, FT-283 dan FT-284 dengan batasan cakupan. Tidak ditemukan duplikat langsung untuk lima identitas tersebut pada penelusuran saat review.
+- Keputusan penting yang tetap berlaku: empat ID yang sebelumnya ditahan (FT-109, FT-115, FT-256, FT-254) tidak boleh otomatis dimasukkan; FT-232 tetap di luar FT sebagai 节气 generik; FT-376/382/395 hanya unsur festival induk; duplikat historis tidak dirilis dua kali. Manifest mempertahankan keputusan register awal untuk jejak audit.
+- Batas mutu: review ini terarah, bukan verifikasi historis/etnografis menyeluruh seluruh 635 rekaman. Dataset bukan rilis produksi. Prompt resmi, skema, master registry, batch historis, branch `main`, dan repo `mandarin_app` tidak diubah.
+- Dokumen sumber status/log sebelumnya memiliki bagian historis yang belum sepenuhnya diselaraskan; checkpoint ini menjadi titik rujukan terbaru. README kandidat diperbarui agar tidak lagi menyebut hitungan lama 418/419.
+- Validasi teknis dilakukan pada manifest dan delapan JSON: parse JSON berhasil; 635 baris/ID unik; 411 kandidat/ID unik; himpunan ID aktif cocok persis; metadata total dan SHA manifest cocok. Tidak ada hasil CI yang dijalankan sebagai bagian checkpoint ini.
+- Pekerjaan yang belum selesai: 99 kandidat belum direview per ID; 5 kandidat masih perlu patch editorial; normalisasi penuh variasi field lama belum dilakukan; judul metadata nomor bagian JSON masih tidak konsisten; FT-286–290 belum dimulai.
+- Langkah berikutnya yang paling konkret setelah instruksi pengguna: lanjutkan review sumber FT-286–290 dengan alur yang sama, tanpa menyentuh prompt resmi/skema/batch historis dan tanpa mengulang FT-001–285.
+- Perubahan lokal: akses yang tersedia hanya menunjukkan isi branch GitHub; working tree lokal pengguna tidak dapat diperiksa. Tidak ada hasil percakapan review FT-281–285 yang tertinggal dari repo; semuanya telah tersimpan pada kandidat, manifest, README, dan log. Catatan serah-terima ini sedang ditambahkan dalam commit checkpoint.
 
 ## STATUS TERKINI — SUMBER KEBENARAN
 - Blueprint induk: `docs/BLUEPRINT_INDUK.md` (arah jangka panjang, tahap, gerbang mutu, dan urutan prioritas).
