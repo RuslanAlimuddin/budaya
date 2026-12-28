@@ -1722,3 +1722,14 @@ FT-091 诺茹孜节: ICH nasional mengonfirmasi awal tahun pada 21/22 Maret saat
 - FT-284 彝族阿细祭火: syarat review sebelumnya diselesaikan. Uraian dibatasi pada perayaan komunal Hongwan, Xiyi, Maitreya pada 二月初三; program 2026 mencatat迎宾、敬献神龙树、松毛宴、钻木取火、送旧火迎新火 dan祭火狂欢.
 - FT-285 石宝山歌会: dipertahankan. ICH nasional mengonfirmasi pertemuan Bai di Shibao Mountain pada 七月二十七至八月初一, dengan peserta lintas wilayah dan nyanyian berbalasan sebagai inti.
 - Penelusuran duplikasi tidak menemukan duplikat langsung untuk lima identitas tersebut dalam dataset aktif. FT-283 dibedakan dari 虎节 tradisional; kemiripan tema tidak menjadikannya satu acara yang sama.
+
+
+## 2026-12-28 — Checkpoint serah-terima FT-281–285
+- Serah-terima dilakukan tanpa memulai batch/unit/kategori/fitur baru. Titik kerja review sumber terakhir yang selesai adalah FT-281–285; FT-286–290 belum dimulai.
+- FT-281 牟定三月会, FT-282 陇端节, FT-283 双柏彝族虎文化节, FT-284 彝族阿细祭火, dan FT-285 石宝山歌会 dipertahankan. FT-283 dan FT-284 diberi batasan cakupan/jenis perayaan sebagaimana dicatat pada kandidat; tidak ditemukan duplikat langsung untuk lima identitas ini.
+- Kandidat aktif tetap 411/635; delapan JSON berisi [70, 63, 70, 46, 56, 61, 38, 7] rekaman. Manifest memiliki 635 baris/635 ID unik; 411 ID aktif cocok persis dengan himpunan ID JSON.
+- Metadata semua delapan JSON cocok dengan total kandidat 411 dan SHA manifest `bfe04564d90c7290a21417fdd71a49c38a42f4d4`. Validasi struktur/ID/metadata berhasil; ini bukan verifikasi menyeluruh semua fakta sejarah/etnografi.
+- README `FT/kurasi_v1/README.md` diselaraskan dari hitungan lama menjadi 411 dan mencatat komposisi status manifest, batasan, serta titik lanjut.
+- STATUS_PROYEK dan dokumen checkpoint diperbarui untuk serah-terima. Tidak ada prompt resmi, skema, master registry, batch historis, branch main, atau repo mandarin_app yang diubah.
+- Belum selesai: 99 kandidat belum direview per ID; 5 kandidat perlu patch editorial; variasi field lama belum dinormalisasi penuh; metadata judul nomor bagian JSON belum konsisten; FT-286–290 belum dimulai.
+- Perubahan lokal pengguna tidak dapat diperiksa melalui akses GitHub ini. Semua hasil review FT-281–285 yang menjadi lingkup checkpoint sudah berada di repo; tidak ada hasil review batch tersebut yang sengaja ditinggalkan di luar repo.
